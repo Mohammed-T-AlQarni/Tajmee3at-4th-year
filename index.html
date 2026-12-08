@@ -280,9 +280,9 @@ function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>
     <p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
-    <details><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>
-    <details><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>
-    <details><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
+    <details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>
+    <details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>
+    <details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
