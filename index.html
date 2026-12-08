@@ -125,11 +125,36 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const inBlock=(q,b)=>b==='all'||q.b===b;
 const isRep=q=>!!(q.au&&q.au.dup);
-const shown=q=>S.repeats!=='hide'||!isRep(q);
+const shown=q=>!S.noDup||!isRep(q);
+/* Stable "random" order: originals keep source order, each repeat is placed far from its original. */
+function hsh(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+const RANK={};
+(function(){
+  const rots={};Q.forEach(q=>{(rots[q.r]=rots[q.r]||[]).push(q);});
+  const twinsOf={};Q.forEach(x=>{if(isRep(x)){(twinsOf[x.au.dup]=twinsOf[x.au.dup]||new Set([x.au.dup])).add(x.i);}});
+  for(const r in rots){
+    const res=rots[r].filter(q=>!isRep(q)).map(q=>q.i);
+    const reps=rots[r].filter(isRep).sort((a,b)=>hsh(a.i)-hsh(b.i));
+    reps.forEach(q=>{
+      const L=res.length, oi=res.indexOf(q.au.dup), gap=Math.max(3,Math.floor(L/3)), h=hsh(q.i+'#'), tw=twinsOf[q.au.dup];
+      const cand=[];
+      for(let p=0;p<=L;p++){
+        if(oi>=0&&Math.abs(p-oi)<=gap)continue;
+        if((p>0&&tw.has(res[p-1]))||(p<L&&tw.has(res[p])))continue;
+        cand.push(p);
+      }
+      const pos=cand.length?cand[h%cand.length]:((oi<0||oi<L/2)?L:0);
+      res.splice(pos,0,q.i);
+    });
+    res.forEach((id,k)=>{RANK[id]=k;});
+  }
+})();
+const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
+window.RQC_RANK=RANK;
 const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':'Block '+b;
 
 /* ---------- storage ---------- */
-let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',repeats:'hide'};
+let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false};
 let storageOK=true;
 function load(){
   try{
@@ -149,7 +174,7 @@ function load(){
     }
   }catch(e){storageOK=false;}
   if(['all','1-2','3','4'].indexOf(S.block)<0)S.block='all';
-  if(S.repeats!=='show')S.repeats='hide';
+  delete S.repeats; S.noDup=!!S.noDup;
   for(const id in S.mistakes)if(!BY[id])delete S.mistakes[id];
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
@@ -169,9 +194,11 @@ function renderHeader(){
   const n=mistakeIds().length;
   document.getElementById('blocks').innerHTML=BLOCKS.map(([k,l])=>
     `<button class="chip" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
-    `<span class="grow"></span><a class="btn pri" href="#review" id="revbtn">Review mistakes (${n})</a>`;
+    `<span class="grow"></span><button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`+
+    `<a class="btn pri" href="#review" id="revbtn">Review mistakes (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
+  if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();renderHeader();route();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
   S.block=b.dataset.block;save();renderHeader();route();
 });
@@ -201,7 +228,7 @@ function renderHome(){
 let V=null; // view state: {mode:'rot'|'review', rot, list:[ids], idx, sel, checked, fresh}
 function rotByslug(s){const r=[...new Set(Q.map(q=>q.r))].find(r=>slug(r)===s);return r||null;}
 function buildList(){
-  let qs=V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q));
+  let qs=(V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q))).sort(byRank);
   if(V.mode==='rot'){
     if(S.type!=='all')qs=qs.filter(q=>q.t===S.type);
     if(S.practice==='unanswered')qs=qs.filter(q=>!S.answers[q.i]);
@@ -213,7 +240,7 @@ function freshMode(){return V.mode==='review'||S.practice==='mistakes';}
 function openRot(rot){
   V={mode:'rot',rot:rot,idx:0,sel:null,checked:false};
   buildList();
-  const p=S.pos[rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+S.repeats];
+  const p=S.pos[rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')];
   if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
   primeCurrent();renderQuiz();
 }
@@ -232,7 +259,6 @@ function renderQuiz(focusCard){
     html+=`<div class="filters">
       <label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>
       <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
-      <label>Repeats <select id="frep"><option value="hide">Hide repeated questions</option><option value="show">Include repeats</option></select></label>
       ${rotProgress()}</div>`;
   }else{
     html+=`<p class="src">Each question is shown as a fresh attempt. A correct answer removes it from this list; a wrong answer keeps it here.</p>`;
@@ -263,7 +289,7 @@ function srcLine(q){
 }
 function questionHTML(q){
   const a=V.checked, right=q.a;
-  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeat from another paper</span>':''}</div>
+  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}</div>
     <div class="src">Source: ${esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){h+=`<figure class="fig"><img src="${esc(q.fig.src)}" alt="${esc(q.fig.alt)}" loading="lazy"><figcaption>${esc(q.fig.c)}</figcaption></figure>`;}
@@ -299,7 +325,6 @@ function wireFilters(){
   const ft=document.getElementById('ftype'),fp=document.getElementById('fprac');
   if(ft){ft.value=S.type;ft.onchange=()=>{S.type=ft.value;save();openRot(V.rot);};}
   if(fp){fp.value=S.practice;fp.onchange=()=>{S.practice=fp.value;save();openRot(V.rot);};}
-  const fr=document.getElementById('frep');if(fr){fr.value=S.repeats;fr.onchange=()=>{S.repeats=fr.value;save();renderHeader();openRot(V.rot);};}
 }
 function choose(i){
   if(V.checked)return;const q=cur();if(i<0||i>=q.o.length)return;
@@ -321,7 +346,7 @@ function move(to){
   if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
   if(!V.list.length){V.idx=0;renderQuiz();return;}
   V.idx=Math.max(0,Math.min(V.list.length-1,to));V.checkedNow=false;
-  if(V.mode==='rot')S.pos[V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+S.repeats]=V.list[V.idx];save();
+  if(V.mode==='rot')S.pos[V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
   primeCurrent();renderQuiz(true);
 }
 function wireQuiz(){
