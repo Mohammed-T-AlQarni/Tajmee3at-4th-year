@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Rotations Quiz</title>
+<meta name="claude:search" content="A practice question bank for clinical rotations: pick a block and a rotation, answer MCQs and EMQs one at a time, check each answer and read a short explanation with references. Dark study app with rotation cards, progress bars and a mistake review queue, similar to a medical exam qbank.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE clinical, calm, focused study tool
+   IDEA a pocket exam card deck: one question card at a time, rotation tabs like ward lists
+   PICTURE the live question card itself, with a ward-board of rotation cards on the home view
+   COLOUR canvas #15161c, cards #1c1e27, plum to navy header gradient, pink #ff8dbb actions
+   TYPE Figtree 800 for titles, Figtree for text; LAYOUT single column under 860px, cards in a responsive grid */
+:root{color-scheme:dark;--bg:#15161c;--card:#1c1e27;--card2:#232634;--line:#30344a;--ink:#f3f1ee;--mut:#a9adbf;--pink:#ff8dbb;--pinkd:#e86fa0;--ok:#5fd3a0;--bad:#ff7a7a;--warn:#ffd27a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,14px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;white-space:nowrap;border:0;border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--card2);color:var(--ink);font-weight:600}
+.btn:hover{background:#2b2f40}
+.btn.pri{background:var(--pink);color:#2a0e1b}.btn.pri:hover{background:var(--pinkd)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#2a0e1b;font-weight:700}
+select{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hd{background:linear-gradient(120deg,#392432 0%,#2b2a3c 55%,#202e44 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
+.hd h1{font-size:clamp(28px,5vw,44px)}
+.hd p{margin:6px 0 0;color:#e7dfe6;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px}
+.stat b{display:block;font-size:24px;font-weight:800}.stat span{font-size:13px;color:#d8cfda}
+.bar-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+.bar-row .grow{flex:1}
+</style>
+<header class="hd">
+  <div class="wrap">
+    <h1><a href="#home" style="color:inherit;text-decoration:none">Clinical Rotations Quiz</a></h1>
+    <p>Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+    <div class="bar-row" role="group" aria-label="Block filter" id="blocks"></div>
+  </div>
+</header>
+
+<style>
+main{padding:22px 0 60px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.toolbar .grow{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.rc{display:block;text-decoration:none;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;color:var(--ink)}
+.rc:hover{border-color:#4a4f6c}
+.rc h3{font-size:19px;margin-bottom:4px}
+.rc .meta{font-size:13px;color:var(--mut)}
+.prog{height:8px;border-radius:99px;background:#2a2d3d;overflow:hidden;margin:12px 0 6px}
+.prog i{display:block;height:100%;background:var(--pink)}
+.rc .row{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.empty{background:var(--card);border-radius:16px;padding:28px;text-align:center}
+.foot{color:var(--mut);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
+.foot a{color:var(--pink)}
+</style>
+<main class="wrap" id="app" tabindex="-1"><p>Loading questions…</p></main>
+
+<style>
+.qtop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.qtop h2{font-size:clamp(22px,3.4vw,30px);flex:1 1 220px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.filters label{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,26px)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.bdg{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--card2);color:#d9dbea}
+.bdg.t{background:#3a2433;color:#ffc5dc}
+.src{font-size:13px;color:var(--mut);margin-bottom:12px}
+.set{background:#191b23;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:14px}
+.set b{display:block;margin-bottom:4px}
+.stem{font-size:18px;margin:0 0 14px;white-space:pre-wrap}
+.opts{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--card2);border:2px solid transparent;border-radius:12px;padding:11px 14px;min-height:48px;cursor:pointer;color:var(--ink)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:8px;background:#2f3346;display:grid;place-items:center;font-weight:700}
+.opt[aria-checked=true]{border-color:var(--pink)}
+.opt[aria-checked=true] .k{background:var(--pink);color:#2a0e1b}
+.opt.right{border-color:var(--ok);background:#18342b}.opt.right .k{background:var(--ok);color:#06251a}
+.opt.wrong{border-color:var(--bad);background:#3a1d22}.opt.wrong .k{background:var(--bad);color:#2b0708}
+.opt .tag{margin-left:auto;font-size:13px;font-weight:700;white-space:nowrap}
+.opt[disabled]{cursor:default}
+.fig{margin:0 0 14px}.fig img{max-width:100%;border-radius:10px;display:block;background:#000}.fig figcaption{font-size:13px;color:var(--mut);margin-top:4px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.acts .grow{flex:1}
+.fb{margin-top:16px;border-radius:14px;padding:14px 16px;background:#191b23;border-left:5px solid var(--ok)}
+.fb.no{border-left-color:var(--bad)}
+.fb h3{font-size:20px;margin-bottom:6px}
+.fb p{margin:6px 0}
+.fb details{margin-top:10px;background:var(--card2);border-radius:10px;padding:8px 12px}
+.fb summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center}
+.fb ul{margin:6px 0;padding-left:20px}
+.fb .refs li{font-size:14px;color:#cfd2e2}
+.note{font-size:14px;background:#2b2418;border-radius:10px;padding:8px 12px;color:#ffe7b8;margin-top:10px}
+.jump{display:flex;gap:6px;align-items:center}
+.jump input{width:80px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;font-size:16px}
+.kbd{font-size:13px;color:var(--mut);margin-top:12px}
+.ulist .card{margin-bottom:10px}
+@media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:1}}
+</style>
+
+<script src="data/questions.js"></script>
+<script>
+{
+const KEY='clinical-rotations-block-1-2-v1';
+const D=window.RQC_DATA||{q:[],u:[]};
+const Q=D.q, U=D.u, BY={};
+Q.forEach((q,i)=>{BY[q.i]=q;});
+const app=document.getElementById('app');
+const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','Block 4']];
+const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const inBlock=(q,b)=>b==='all'||q.b===b;
+const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':'Block '+b;
+
+/* ---------- storage ---------- */
+let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all'};
+let storageOK=true;
+function load(){
+  try{
+    const raw=localStorage.getItem(KEY);
+    if(!raw)return;
+    const o=JSON.parse(raw);
+    if(o&&o.schema==='rcq2'){S=Object.assign(S,o);}
+    else{
+      // earlier version of the site: keep a backup, then carry over any answers that match current ids
+      localStorage.setItem(KEY+'-backup',raw);
+      const src=(o&&(o.answers||o.progress))||{};
+      for(const id in src){const v=src[id];if(BY[id]&&v&&typeof v==='object'){
+        const sel=v.sel||v.selected||v.answer; const ok=('ok' in v)?!!v.ok:!!v.correct;
+        if(typeof sel==='string'){S.answers[id]={sel:sel,ok:ok,n:1,t:Date.now()}; if(!ok)S.mistakes[id]=1;}
+      }}
+      save();
+    }
+  }catch(e){storageOK=false;}
+  if(['all','1-2','3','4'].indexOf(S.block)<0)S.block='all';
+  for(const id in S.mistakes)if(!BY[id])delete S.mistakes[id];
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
+load();
+
+/* ---------- header ---------- */
+function blockQ(){return Q.filter(q=>inBlock(q,S.block));}
+function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&inBlock(BY[id],S.block));}
+function renderHeader(){
+  const qs=blockQ(); let ans=0,ok=0;
+  qs.forEach(q=>{const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
+  document.getElementById('stats').innerHTML=
+    `<div class="stat"><b>${qs.length}</b><span>questions</span></div>`+
+    `<div class="stat"><b>${ans}</b><span>answered</span></div>`+
+    `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered</span></div>`+
+    (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
+  const n=mistakeIds().length;
+  document.getElementById('blocks').innerHTML=BLOCKS.map(([k,l])=>
+    `<button class="chip" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
+    `<span class="grow"></span><a class="btn pri" href="#review" id="revbtn">Review mistakes (${n})</a>`;
+}
+document.getElementById('blocks').addEventListener('click',e=>{
+  const b=e.target.closest('[data-block]');if(!b)return;
+  S.block=b.dataset.block;save();renderHeader();route();
+});
+
+/* ---------- home ---------- */
+function rotations(){
+  const m=new Map();
+  blockQ().forEach(q=>{if(!m.has(q.r))m.set(q.r,[]);m.get(q.r).push(q);});
+  return [...m.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
+}
+function renderHome(){
+  const rs=rotations();
+  const nu=U.filter(u=>inBlock(u,S.block)).length;
+  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Rotations</h2></div>`+
+  (rs.length?`<div class="grid">`+rs.map(([r,qs])=>{
+    let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
+    const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
+    return `<a class="rc" href="#r-${slug(r)}"><h3>${esc(r)}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
+      <div class="prog" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></div>
+      <div class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span></div></a>`;
+  }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
+  `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
+   Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. Progress is saved in this browser only.</div>`;
+}
+
+/* ---------- quiz ---------- */
+let V=null; // view state: {mode:'rot'|'review', rot, list:[ids], idx, sel, checked, fresh}
+function rotByslug(s){const r=[...new Set(Q.map(q=>q.r))].find(r=>slug(r)===s);return r||null;}
+function buildList(){
+  let qs=V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&inBlock(q,S.block));
+  if(V.mode==='rot'){
+    if(S.type!=='all')qs=qs.filter(q=>q.t===S.type);
+    if(S.practice==='unanswered')qs=qs.filter(q=>!S.answers[q.i]);
+    if(S.practice==='mistakes')qs=qs.filter(q=>S.mistakes[q.i]);
+  }
+  V.list=qs.map(q=>q.i);
+}
+function freshMode(){return V.mode==='review'||S.practice==='mistakes';}
+function openRot(rot){
+  V={mode:'rot',rot:rot,idx:0,sel:null,checked:false};
+  buildList();
+  const p=S.pos[rot+'|'+S.block+'|'+S.type+'|'+S.practice];
+  if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
+  primeCurrent();renderQuiz();
+}
+function openReview(){V={mode:'review',idx:0,sel:null,checked:false};buildList();primeCurrent();renderQuiz();}
+function primeCurrent(){
+  V.sel=null;V.checked=false;
+  const id=V.list[V.idx];if(!id)return;
+  const a=S.answers[id];
+  if(a&&!freshMode()){V.sel=a.sel;V.checked=true;}
+}
+function cur(){return BY[V.list[V.idx]];}
+function renderQuiz(focusCard){
+  const title=V.mode==='review'?'Review mistakes':V.rot;
+  let html=`<div class="qtop"><a class="btn" href="#home">← Rotations</a><h2>${esc(title)}</h2></div>`;
+  if(V.mode==='rot'){
+    html+=`<div class="filters">
+      <label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>
+      <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
+      ${rotProgress()}</div>`;
+  }else{
+    html+=`<p class="src">Each question is shown as a fresh attempt. A correct answer removes it from this list; a wrong answer keeps it here.</p>`;
+  }
+  if(!V.list.length){
+    html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
+      <p>${V.mode==='review'?'Questions you get wrong appear here until you answer them correctly.':'Change the filters above or pick another rotation.'}</p>
+      <a class="btn pri" href="#home">Back to rotations</a></div>`;
+    app.innerHTML=html;wireFilters();return;
+  }
+  if(V.idx>=V.list.length)V.idx=V.list.length-1;
+  const q=cur();
+  html+=`<div class="card" id="qcard" tabindex="-1">${questionHTML(q)}</div>
+   <div class="acts"><button class="btn" id="prev" ${V.idx===0?'disabled':''}>← Previous</button>
+   <span class="grow" style="text-align:center;color:var(--mut)">Question ${V.idx+1} of ${V.list.length}</span>
+   <button class="btn" id="next" ${V.idx>=V.list.length-1?'disabled':''}>Next →</button></div>
+   <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
+   <p class="kbd">Keys: 1-9 or A-J choose an option · Enter checks · ← → move between questions.</p>`;
+  app.innerHTML=html;wireFilters();wireQuiz();
+  if(focusCard){const c=document.getElementById('qcard');c&&c.focus({preventScroll:false});}
+}
+function rotProgress(){
+  const qs=Q.filter(q=>q.r===V.rot&&inBlock(q,S.block));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
+  return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation</span>`;
+}
+function srcLine(q){
+  const s=q.src;let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
+}
+function questionHTML(q){
+  const a=V.checked, right=q.a;
+  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}</div>
+    <div class="src">Source: ${esc(srcLine(q))}</div>`;
+  if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
+  if(q.fig){h+=`<figure class="fig"><img src="${esc(q.fig.src)}" alt="${esc(q.fig.alt)}" loading="lazy"><figcaption>${esc(q.fig.c)}</figcaption></figure>`;}
+  h+=`<p class="stem" id="stem">${esc(q.s)}</p><ul class="opts" role="radiogroup" aria-labelledby="stem">`;
+  q.o.forEach((o,i)=>{
+    const L=LET[i], selIdx=V.sel==null?-1:LET.indexOf(V.sel);
+    let cls='',tag='';
+    if(a){ if(i===right){cls='right';tag=i===selIdx?'✓ Your answer, correct':'✓ Correct answer';}
+           else if(i===selIdx){cls='wrong';tag='✗ Your answer';} }
+    h+=`<li><button class="opt ${cls}" role="radio" aria-checked="${i===selIdx}" data-i="${i}" ${a?'disabled':''}><span class="k">${L}</span><span>${esc(o)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button></li>`;
+  });
+  h+=`</ul>`;
+  if(!a){h+=`<div class="acts"><button class="btn pri" id="check" ${V.sel==null?'disabled':''}>Check answer</button></div>`;}
+  else{h+=feedbackHTML(q);}
+  return h;
+}
+function feedbackHTML(q){
+  const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
+  let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>
+    <p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
+    <details><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>
+    <details><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>
+    <details><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
+  const au=q.au||{};
+  if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
+  else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
+  else if(au.rc){h+=`<div class="note">Rebuilt question: ${esc(typeof au.rc==='string'?au.rc:'options were incomplete in the source and plausible distractors were added.')}</div>`;}
+  else if(au.cn){h+=`<div class="note">Editor's note: ${esc(au.cn)}</div>`;}
+  if(!V.checkedNow&&!freshMode()){h+=`<div class="acts"><button class="btn" id="retry">Try again</button></div>`;}
+  return h+`</div>`;
+}
+function wireFilters(){
+  const ft=document.getElementById('ftype'),fp=document.getElementById('fprac');
+  if(ft){ft.value=S.type;ft.onchange=()=>{S.type=ft.value;save();openRot(V.rot);};}
+  if(fp){fp.value=S.practice;fp.onchange=()=>{S.practice=fp.value;save();openRot(V.rot);};}
+}
+function choose(i){
+  if(V.checked)return;const q=cur();if(i<0||i>=q.o.length)return;
+  V.sel=LET[i];
+  document.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-checked',String(+b.dataset.i===i)));
+  const c=document.getElementById('check');if(c)c.disabled=false;
+}
+function check(){
+  if(V.checked||V.sel==null)return;const q=cur();const ok=LET.indexOf(V.sel)===q.a;
+  const prev=S.answers[q.i];
+  S.answers[q.i]={sel:V.sel,ok:ok,n:(prev?prev.n:0)+1,t:Date.now()};
+  if(ok)delete S.mistakes[q.i];else S.mistakes[q.i]=1;
+  save();V.checked=true;V.checkedNow=true;
+  if(freshMode()&&ok){V.removed=q.i;} // leave it on screen; it is dropped from the list when moving on
+  renderHeader();renderQuiz();
+  const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({block:'nearest'});
+}
+function move(to){
+  if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
+  if(!V.list.length){V.idx=0;renderQuiz();return;}
+  V.idx=Math.max(0,Math.min(V.list.length-1,to));V.checkedNow=false;
+  if(V.mode==='rot')S.pos[V.rot+'|'+S.block+'|'+S.type+'|'+S.practice]=V.list[V.idx];save();
+  primeCurrent();renderQuiz(true);
+}
+function wireQuiz(){
+  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(+b.dataset.i));
+  const c=document.getElementById('check');c&&(c.onclick=check);
+  const r=document.getElementById('retry');r&&(r.onclick=()=>{V.sel=null;V.checked=false;V.checkedNow=false;renderQuiz(true);});
+  document.getElementById('prev').onclick=()=>move(V.idx-1);
+  document.getElementById('next').onclick=()=>move(freshMode()&&V.removed?V.idx+1:V.idx+1);
+  const go=()=>{const n=parseInt(document.getElementById('jmp').value,10);if(n>=1)move(n-1);};
+  document.getElementById('go').onclick=go;
+  document.getElementById('jmp').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go();}};
+}
+document.addEventListener('keydown',e=>{
+  if(!V||!location.hash.match(/^#(r-|review)/))return;
+  const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  const k=e.key;
+  if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
+  else if(/^[a-jA-J]$/.test(k)&&!V.checked){choose(LET.indexOf(k.toUpperCase()));e.preventDefault();}
+  else if(k==='Enter'&&!V.checked&&V.sel!=null&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){check();e.preventDefault();}
+  else if(k==='ArrowRight'&&V.list.length){move(V.idx+1);e.preventDefault();}
+  else if(k==='ArrowLeft'&&V.list.length){move(V.idx-1);e.preventDefault();}
+});
+
+/* ---------- unscored ---------- */
+function renderUnscored(){
+  const us=U.filter(u=>inBlock(u,S.block));
+  app.innerHTML=`<div class="qtop"><a class="btn" href="#home">← Rotations</a><h2>Unscored items (${us.length})</h2></div>
+   <p class="src">These questions could not be given one defensible answer from the source, so they are listed for reference and never scored.</p>
+   <div class="ulist">`+us.map(u=>`<div class="card"><div class="badges"><span class="bdg">${esc(blockLabel(u.b))}</span><span class="bdg t">${u.t}</span><span class="bdg">${esc(u.r)}</span></div>
+   <div class="src">Source: ${esc(srcLine(u))}${u.pk?` · printed key ${esc(u.pk)}`:''}</div><p class="stem" style="font-size:16px">${esc(u.s)}</p>
+   ${u.o.length?`<ol type="A">${u.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`:''}<div class="note">Why unscored: ${esc(u.why)}</div></div>`).join('')+`</div>`;
+}
+
+/* ---------- routing ---------- */
+function route(){
+  const h=location.hash.replace('#','');
+  renderHeader();
+  if(h==='review'){openReview();}
+  else if(h.indexOf('r-')===0){const r=rotByslug(h.slice(2));if(r)openRot(r);else{V=null;renderHome();}}
+  else if(h==='unscored'){V=null;renderUnscored();}
+  else{V=null;renderHome();}
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+if(!Q.length){app.innerHTML='<div class="empty">The question file did not load. Keep the data folder next to index.html.</div>';}
+else route();
+}
+</script>
+</body>
+</html>
