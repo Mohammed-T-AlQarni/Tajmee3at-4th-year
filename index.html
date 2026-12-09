@@ -198,9 +198,10 @@ function renderHeader(){
     `<a class="btn pri" href="#review" id="revbtn">Review mistakes (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
-  if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();renderHeader();route();return;}
+  const goHome=()=>{if(location.hash===''||location.hash==='#home')route();else location.hash='#home';};
+  if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();goHome();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
-  S.block=b.dataset.block;save();renderHeader();route();
+  S.block=b.dataset.block;save();goHome();
 });
 
 /* ---------- home ---------- */
