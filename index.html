@@ -91,6 +91,7 @@ main{padding:22px 0 60px}
 .opt.right{border-color:var(--ok);background:#18342b}.opt.right .k{background:var(--ok);color:#06251a}
 .opt.wrong{border-color:var(--bad);background:#3a1d22}.opt.wrong .k{background:var(--bad);color:#2b0708}
 .opt .tag{margin-left:auto;font-size:13px;font-weight:700;white-space:nowrap}
+.opt.pdf{border-color:var(--warn);background:#3a3018}.opt.pdf .k{background:var(--warn);color:#2b2105}.opt.pdf .tag{color:var(--warn);white-space:normal;text-align:right;max-width:46%}
 .opt[disabled]{cursor:default}
 .fig{margin:0 0 14px}.fig img{max-width:100%;border-radius:10px;display:block;background:#000}.fig figcaption{font-size:13px;color:var(--mut);margin-top:4px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
@@ -298,7 +299,9 @@ function questionHTML(q){
   q.o.forEach((o,i)=>{
     const L=LET[i], selIdx=V.sel==null?-1:LET.indexOf(V.sel);
     let cls='',tag='';
+    const isPdf=!!(q.au&&q.au.px&&q.au.px.includes(i));
     if(a){ if(i===right){cls='right';tag=i===selIdx?'✓ Your answer, correct':'✓ Correct answer';}
+           else if(isPdf){cls='pdf';tag=(i===selIdx?'✗ Your answer · ':'')+'PDF answer · see explanation ↓';}
            else if(i===selIdx){cls='wrong';tag='✗ Your answer';} }
     h+=`<li><button class="opt ${cls}" role="radio" aria-checked="${i===selIdx}" data-i="${i}" ${a?'disabled':''}><span class="k">${L}</span><span>${esc(o)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button></li>`;
   });
@@ -315,7 +318,7 @@ function feedbackHTML(q){
     <details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>
     <details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
   const au=q.au||{};
-  if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
+  if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
   else if(au.rc){h+=`<div class="note">Rebuilt question: ${esc(typeof au.rc==='string'?au.rc:'options were incomplete in the source and plausible distractors were added.')}</div>`;}
   else if(au.cn){h+=`<div class="note">Editor's note: ${esc(au.cn)}</div>`;}
