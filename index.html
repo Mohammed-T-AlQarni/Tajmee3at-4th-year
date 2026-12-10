@@ -317,7 +317,7 @@ function renderQuiz(focusCard){
    <span class="grow" style="text-align:center;color:var(--mut)">Question ${V.idx+1} of ${V.list.length}</span>
    <button class="btn" id="next" ${V.idx>=V.list.length-1?'disabled':''}>Next →</button></div>
    <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
-   <p class="kbd">Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks · ← → move between questions.</p>`;
+   <p class="kbd">Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ← → move between questions.</p>`;
   app.innerHTML=html;wireFilters();wireQuiz();
   if(focusCard){const c=document.getElementById('qcard');c&&c.focus({preventScroll:false});}
 }
@@ -413,6 +413,7 @@ document.addEventListener('keydown',e=>{
   else if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
   else if(/^[a-jA-J]$/.test(k)&&!V.checked){choose(LET.indexOf(k.toUpperCase()));e.preventDefault();}
   else if(k==='Enter'&&!V.checked&&V.sel!=null&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){check();e.preventDefault();}
+  else if(k==='Enter'&&V.checked&&V.list.length&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){move(V.idx+1);e.preventDefault();}
   else if(k==='ArrowRight'&&V.list.length){move(V.idx+1);e.preventDefault();}
   else if(k==='ArrowLeft'&&V.list.length){move(V.idx-1);e.preventDefault();}
 });
