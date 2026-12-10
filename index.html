@@ -59,6 +59,16 @@ main{padding:22px 0 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .rc{display:block;text-decoration:none;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;color:var(--ink)}
 .rc:hover{border-color:#4a4f6c}
+.rcw{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px}.rcw:hover{border-color:#4a4f6c}
+.rcw .rc{border:0;background:transparent;flex:1}.rcw .rc:hover{border:0}
+.rcw.done{border-color:var(--ok)}.rcw.done .prog i{background:var(--ok)}
+.donebtn{margin:0 16px 14px;align-self:flex-start;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer;font-size:13px;font-weight:600}
+.donebtn:hover{color:var(--ink);border-color:#4a4f6c}.rcw.done .donebtn{color:var(--ok);border-color:var(--ok)}
+.dtag{color:var(--ok);font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:440px;width:100%}
+.modal h3{font-size:20px;margin-bottom:10px}.modal p,.modal li{color:var(--mut);font-size:15px;line-height:1.5}.modal ul{margin:8px 0 16px 18px}
+.modal .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 .rc h3{font-size:19px;margin-bottom:4px}
 .rc .meta{font-size:13px;color:var(--mut)}
 .prog{height:8px;border-radius:99px;background:#2a2d3d;overflow:hidden;margin:12px 0 6px}
@@ -155,7 +165,7 @@ window.RQC_RANK=RANK;
 const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':'Block '+b;
 
 /* ---------- storage ---------- */
-let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false};
+let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false,done:{}};
 let storageOK=true;
 function load(){
   try{
@@ -175,7 +185,7 @@ function load(){
     }
   }catch(e){storageOK=false;}
   if(['all','1-2','3','4'].indexOf(S.block)<0)S.block='all';
-  delete S.repeats; S.noDup=!!S.noDup;
+  delete S.repeats; S.noDup=!!S.noDup; if(!S.done||typeof S.done!=='object')S.done={};
   for(const id in S.mistakes)if(!BY[id])delete S.mistakes[id];
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
@@ -185,12 +195,12 @@ load();
 function blockQ(){return Q.filter(q=>inBlock(q,S.block)&&shown(q));}
 function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&inBlock(BY[id],S.block)&&shown(BY[id]));}
 function renderHeader(){
-  const qs=blockQ(); let ans=0,ok=0;
-  qs.forEach(q=>{const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
+  const qs=blockQ(); let ans=0,ok=0,done=0,cnt=0;
+  qs.forEach(q=>{if(isDone(q.r)){done++;return;}const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
   document.getElementById('stats').innerHTML=
     `<div class="stat"><b>${qs.length}</b><span>questions</span></div>`+
-    `<div class="stat"><b>${ans}</b><span>answered</span></div>`+
-    `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered</span></div>`+
+    `<div class="stat"><b>${ans+done}</b><span>${done?'answered or marked done':'answered'}</span></div>`+
+    `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered${done?' (done rotations not counted)':''}</span></div>`+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
   document.getElementById('blocks').innerHTML=BLOCKS.map(([k,l])=>
@@ -203,6 +213,33 @@ document.getElementById('blocks').addEventListener('click',e=>{
   if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();goHome();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
   S.block=b.dataset.block;save();goHome();
+});
+
+/* ---------- done rotations ---------- */
+function isDone(r){return !!(S.done&&S.done[r]);}
+function closeModal(){const m=document.getElementById('modal');if(m)m.remove();}
+function askDone(r){
+  const n=Q.filter(q=>q.r===r&&shown(q)).length;
+  closeModal();
+  const d=document.createElement('div');d.className='modal';d.id='modal';
+  d.innerHTML=`<div class="box" role="dialog" aria-modal="true" aria-labelledby="mdh"><h3 id="mdh">Mark ${esc(r)} as done?</h3>
+   <p>Use this for a rotation you have already finished or don't need to practise here.</p>
+   <ul><li>All ${n} questions will count as done, and the rotation's progress bar will show 100%.</li>
+   <li>The rotation is taken out of your correct percentage, so it will not raise or lower your score.</li>
+   <li>Your saved answers are kept, and you can still open and practise it.</li>
+   <li>You can undo this at any time with "Undo done".</li></ul>
+   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn pri" id="mok">Confirm, mark as done</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener('click',e=>{if(e.target===d)closeModal();});
+  document.getElementById('mcancel').onclick=closeModal;
+  document.getElementById('mok').onclick=()=>{S.done[r]=Date.now();save();closeModal();route();};
+  document.getElementById('mok').focus();
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('modal'))closeModal();});
+document.getElementById('app').addEventListener('click',e=>{
+  const b=e.target.closest('.donebtn');if(!b)return;e.preventDefault();
+  const r=rotByslug(b.dataset.rot);if(!r)return;
+  if(isDone(r)){delete S.done[r];save();route();}else askDone(r);
 });
 
 /* ---------- home ---------- */
@@ -218,9 +255,11 @@ function renderHome(){
   (rs.length?`<div class="grid">`+rs.map(([r,qs])=>{
     let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
-    return `<a class="rc" href="#r-${slug(r)}"><h3>${esc(r)}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
-      <div class="prog" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></div>
-      <div class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span></div></a>`;
+    const dn=isDone(r);
+    return `<div class="rcw${dn?' done':''}"><a class="rc" href="#r-${slug(r)}"><h3>${esc(r)}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
+      <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
+      <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
+      <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button></div>`;
   }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
    Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. Progress is saved in this browser only.</div>`;
@@ -278,13 +317,13 @@ function renderQuiz(focusCard){
    <span class="grow" style="text-align:center;color:var(--mut)">Question ${V.idx+1} of ${V.list.length}</span>
    <button class="btn" id="next" ${V.idx>=V.list.length-1?'disabled':''}>Next →</button></div>
    <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
-   <p class="kbd">Keys: 1-9 or A-J choose an option · Enter checks · ← → move between questions.</p>`;
+   <p class="kbd">Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks · ← → move between questions.</p>`;
   app.innerHTML=html;wireFilters();wireQuiz();
   if(focusCard){const c=document.getElementById('qcard');c&&c.focus({preventScroll:false});}
 }
 function rotProgress(){
   const qs=Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
-  return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation</span>`;
+  return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation${isDone(V.rot)?' · marked as done':''}</span>`;
 }
 function srcLine(q){
   const s=q.src;let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
@@ -364,11 +403,14 @@ function wireQuiz(){
   document.getElementById('jmp').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go();}};
 }
 document.addEventListener('keydown',e=>{
+  if(document.getElementById('modal'))return;
   if(!V||!location.hash.match(/^#(r-|review)/))return;
   const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key;
-  if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
+  if((k==='q'||k==='Q')&&!V.checked&&V.list.length){const n=cur().o.length;const i=V.sel==null?0:(LET.indexOf(V.sel)+1)%n;choose(i);
+    const b=document.querySelector('.opt[data-i="'+i+'"]');if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});}e.preventDefault();}
+  else if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
   else if(/^[a-jA-J]$/.test(k)&&!V.checked){choose(LET.indexOf(k.toUpperCase()));e.preventDefault();}
   else if(k==='Enter'&&!V.checked&&V.sel!=null&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){check();e.preventDefault();}
   else if(k==='ArrowRight'&&V.list.length){move(V.idx+1);e.preventDefault();}
