@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinical Rotations Quiz</title>
+<title>Tajme3at</title>
 <meta name="claude:search" content="A practice question bank for clinical rotations: pick a block and a rotation, answer MCQs and EMQs one at a time, check each answer and read a short explanation with references. Dark study app with rotation cards, progress bars and a mistake review queue, similar to a medical exam qbank.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE clinical, calm, focused study tool
    IDEA a pocket exam card deck: one question card at a time, rotation tabs like ward lists
@@ -30,6 +30,41 @@ button,select,input{font:inherit;color:inherit}
 .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;color:var(--ink)}
 .chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#2a0e1b;font-weight:700}
 select{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px}
+body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
+/* ---------- AI mode: NeuroState theme (gold on charcoal) ---------- */
+body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#F0B45A;--pinkd:#DDA048;
+  background:radial-gradient(ellipse at top right,#1C2833 0%,#121A21 55%,#0E151B 100%) fixed;background-color:#0E151B}
+body.ai .btn:hover{background:#303c47}
+body.ai .btn.pri,body.ai .chip[aria-pressed=true],body.ai .opt[aria-checked=true] .k{color:#121A21}
+body.ai .btn.pri:hover{background:var(--pinkd)}
+body.ai .prog{background:#121A21}
+body.ai .opt .k{background:#121A21;color:#F0B45A}
+body.ai .bdg{background:#121A21;color:#cfd6dc}
+body.ai .bdg.t{background:#3a2e17;color:#F0B45A}
+body.ai .set,body.ai .fb{background:#121A21}
+body.ai .fb .refs li{color:#cfd6dc}
+body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
+/* mode bar */
+.mode{position:sticky;top:0;z-index:40;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);background:#2a1b26}
+.mode .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.mode .msg{flex:1 1 240px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center}
+.mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#ff8dbb;box-shadow:0 0 0 4px rgba(255,141,187,.2)}
+.mode .sw{border-radius:999px;padding:10px 18px;min-height:44px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.mode .sw.toai{background:linear-gradient(90deg,#3D4A55,#F0B45A);color:#121A21;box-shadow:0 0 0 1px #F0B45A inset}
+.mode .sw.toai:hover{filter:brightness(1.1)}
+.mode .sw.topast{background:#ff8dbb;color:#2a0e1b}
+.mode .sw.topast:hover{background:#e86fa0}
+body.ai .mode{background:#121A21;border-bottom:2px solid #F0B45A}
+body.ai .mode .dotm{background:#F0B45A;box-shadow:0 0 0 4px rgba(240,180,90,.22)}
+body.ai .mode .msg{color:#F0B45A}
+.aitag{display:inline-block;font:700 12px/1 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#F0B45A;border:1px solid #F0B45A;border-radius:999px;padding:6px 10px;margin-bottom:10px}
+body.ai .hd{background:linear-gradient(120deg,#121A21 0%,#1C2833 60%,#2a2a22 100%);border-bottom:3px solid #F0B45A}
+body.ai .hd h1{font-family:Lora,Georgia,serif;font-style:italic;font-weight:600;color:#F0B45A}
+body.ai .hd p{color:#cfd6dc}
+body.ai .stat b{color:#F0B45A}
+body.ai .stat span{color:#A9B3BC}
+.bdg.ai{background:#F0B45A;color:#121A21;font-weight:700}
+.based{font-size:14px;color:var(--mut);margin-top:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -43,10 +78,12 @@ select{background:var(--card2);border:1px solid var(--line);border-radius:10px;p
 .bar-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
 .bar-row .grow{flex:1}
 </style>
+<div class="mode" id="modebar" role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>You are now solving past questions</span></div><a class="sw toai" id="modesw" href="#ai">Click here for AI made questions →</a></div></div>
 <header class="hd">
   <div class="wrap">
-    <h1><a href="#home" style="color:inherit;text-decoration:none">Clinical Rotations Quiz</a></h1>
-    <p>Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.</p>
+    <div id="aitag"></div>
+    <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
+    <p id="sub">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
     <div class="stats" id="stats" aria-live="polite"></div>
     <div class="bar-row" role="group" aria-label="Block filter" id="blocks"></div>
   </div>
@@ -123,12 +160,17 @@ main{padding:22px 0 60px}
 </style>
 
 <script src="data/questions.js"></script>
+<script src="data/ai_questions.js"></script>
 <script>
 {
 const KEY='clinical-rotations-block-1-2-v1';
 const D=window.RQC_DATA||{q:[],u:[]};
-const Q=D.q, U=D.u, BY={};
-Q.forEach((q,i)=>{BY[q.i]=q;});
+const PQ=D.q, AQ=window.RQC_AI||[], U=D.u, BYP={}, BYA={};
+PQ.forEach(q=>{BYP[q.i]=q;});AQ.forEach(q=>{BYA[q.i]=q;});
+let Q=PQ, BY=BYP, MODE='past';
+const AI=()=>MODE==='ai';
+const H=k=>(AI()?'#ai-':'#')+k;               // H('home') H('r-x') H('review')
+const HOME=()=>AI()?'#ai':'#home';
 const app=document.getElementById('app');
 const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','Block 4']];
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -159,7 +201,22 @@ const RANK={};
     });
     res.forEach((id,k)=>{RANK[id]=k;});
   }
+  // AI questions follow the order of the past question they were built from
+  AQ.forEach(q=>{const b=q.src&&RANK[q.src.base];const v=+(q.i.match(/-v(\d+)$/)||[0,0])[1];RANK[q.i]=(b==null?1e5:b)+0.1+v*0.01;});
 })();
+function setMode(m){
+  if(m===MODE&&document.body.classList.contains('ready'))return;
+  MODE=m;Q=AI()?AQ:PQ;BY=AI()?BYA:BYP;
+  document.body.classList.add('ready');document.body.classList.toggle('ai',AI());
+  document.title=AI()?'Tajme3at AI · AI made questions':'Tajme3at';
+  document.getElementById('modemsg').innerHTML='<span class="dotm"></span><span>'+(AI()?'You are now solving AI made questions that are variations of past questions':'You are now solving past questions')+'</span>';
+  const sw=document.getElementById('modesw');
+  sw.className='sw '+(AI()?'topast':'toai');sw.href=AI()?'#home':'#ai';
+  sw.textContent=AI()?'← Back to Tajme3at past questions':'Click here for AI made questions →';
+  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">AI made · not past papers</span>':'';
+  const t=document.getElementById('ttl');t.textContent=AI()?'Tajme3at AI':'Tajme3at';t.href=HOME();
+  document.getElementById('sub').innerHTML=AI()?'Questions written by AI from the clinical variations under each past question, in the same blocks and rotations. They are <b>not</b> past-paper questions. Your progress here is kept separate from your past-question progress.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+}
 const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
 window.RQC_RANK=RANK;
 const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':'Block '+b;
@@ -186,7 +243,7 @@ function load(){
   }catch(e){storageOK=false;}
   if(['all','1-2','3','4'].indexOf(S.block)<0)S.block='all';
   delete S.repeats; S.noDup=!!S.noDup; if(!S.done||typeof S.done!=='object')S.done={};
-  for(const id in S.mistakes)if(!BY[id])delete S.mistakes[id];
+  for(const id in S.mistakes)if(!BYP[id]&&!BYA[id])delete S.mistakes[id];
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
 load();
@@ -205,18 +262,19 @@ function renderHeader(){
   const n=mistakeIds().length;
   document.getElementById('blocks').innerHTML=BLOCKS.map(([k,l])=>
     `<button class="chip" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
-    `<span class="grow"></span><button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`+
-    `<a class="btn pri" href="#review" id="revbtn">Review mistakes (${n})</a>`;
+    `<span class="grow"></span>`+(AI()?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
+    `<a class="btn pri" href="${H('review')}" id="revbtn">Review mistakes (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
-  const goHome=()=>{if(location.hash===''||location.hash==='#home')route();else location.hash='#home';};
+  const goHome=()=>{const h=HOME();if(location.hash===h||(!AI()&&location.hash===''))route();else location.hash=h;};
   if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();goHome();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
   S.block=b.dataset.block;save();goHome();
 });
 
 /* ---------- done rotations ---------- */
-function isDone(r){return !!(S.done&&S.done[r]);}
+const dkey=r=>(AI()?'ai:':'')+r;
+function isDone(r){return !!(S.done&&S.done[dkey(r)]);}
 function closeModal(){const m=document.getElementById('modal');if(m)m.remove();}
 function askDone(r){
   const n=Q.filter(q=>q.r===r&&shown(q)).length;
@@ -232,14 +290,14 @@ function askDone(r){
   document.body.appendChild(d);
   d.addEventListener('click',e=>{if(e.target===d)closeModal();});
   document.getElementById('mcancel').onclick=closeModal;
-  document.getElementById('mok').onclick=()=>{S.done[r]=Date.now();save();closeModal();route();};
+  document.getElementById('mok').onclick=()=>{S.done[dkey(r)]=Date.now();save();closeModal();route();};
   document.getElementById('mok').focus();
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('modal'))closeModal();});
 document.getElementById('app').addEventListener('click',e=>{
   const b=e.target.closest('.donebtn');if(!b)return;e.preventDefault();
   const r=rotByslug(b.dataset.rot);if(!r)return;
-  if(isDone(r)){delete S.done[r];save();route();}else askDone(r);
+  if(isDone(r)){delete S.done[dkey(r)];save();route();}else askDone(r);
 });
 
 /* ---------- home ---------- */
@@ -251,18 +309,19 @@ function rotations(){
 function renderHome(){
   const rs=rotations();
   const nu=U.filter(u=>inBlock(u,S.block)).length;
-  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Rotations</h2></div>`+
+  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">${AI()?'AI made questions · rotations':'Rotations'}</h2></div>`+
   (rs.length?`<div class="grid">`+rs.map(([r,qs])=>{
     let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
     const dn=isDone(r);
-    return `<div class="rcw${dn?' done':''}"><a class="rc" href="#r-${slug(r)}"><h3>${esc(r)}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
+    return `<div class="rcw${dn?' done':''}"><a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
       <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button></div>`;
   }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
+  (AI()?`<div class="foot">Every question here was written by AI from one of the clinical variations listed under a past question, and each one names the past question it came from. They are practice material, not past-paper questions. Progress is saved in this browser only, separately from your past-question progress.</div>`:
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
-   Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. Progress is saved in this browser only.</div>`;
+   Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. Progress is saved in this browser only.</div>`);
 }
 
 /* ---------- quiz ---------- */
@@ -281,7 +340,7 @@ function freshMode(){return V.mode==='review'||S.practice==='mistakes';}
 function openRot(rot){
   V={mode:'rot',rot:rot,idx:0,sel:null,checked:false};
   buildList();
-  const p=S.pos[rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')];
+  const p=S.pos[MODE+'|'+rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')];
   if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
   primeCurrent();renderQuiz();
 }
@@ -295,7 +354,7 @@ function primeCurrent(){
 function cur(){return BY[V.list[V.idx]];}
 function renderQuiz(focusCard){
   const title=V.mode==='review'?'Review mistakes':V.rot;
-  let html=`<div class="qtop"><a class="btn" href="#home">← Rotations</a><h2>${esc(title)}</h2></div>`;
+  let html=`<div class="qtop"><a class="btn" href="${HOME()}">← Rotations</a><h2>${esc(title)}</h2></div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
       <label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>
@@ -307,7 +366,7 @@ function renderQuiz(focusCard){
   if(!V.list.length){
     html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
       <p>${V.mode==='review'?'Questions you get wrong appear here until you answer them correctly.':'Change the filters above or pick another rotation.'}</p>
-      <a class="btn pri" href="#home">Back to rotations</a></div>`;
+      <a class="btn pri" href="${HOME()}">Back to rotations</a></div>`;
     app.innerHTML=html;wireFilters();return;
   }
   if(V.idx>=V.list.length)V.idx=V.list.length-1;
@@ -326,11 +385,11 @@ function rotProgress(){
   return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation${isDone(V.rot)?' · marked as done':''}</span>`;
 }
 function srcLine(q){
-  const s=q.src;let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
+  const s=q.src;if(q.au&&q.au.ai){const b=BYP[s.base];return 'AI made variation of a past question'+(b?' ('+srcLine(b)+')':'');}let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
 }
 function questionHTML(q){
   const a=V.checked, right=q.a;
-  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}</div>
+  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${AI()?'<span class="bdg ai">AI made</span>':''}</div>
     <div class="src">Source: ${esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){h+=`<figure class="fig"><img src="${esc(q.fig.src)}" alt="${esc(q.fig.alt)}" loading="lazy"><figcaption>${esc(q.fig.c)}</figcaption></figure>`;}
@@ -353,8 +412,9 @@ function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>
     <p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
-    <details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>
-    <details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>
+    ${q.m?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
+    ${q.v&&q.v.length?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
     <details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
@@ -389,7 +449,7 @@ function move(to){
   if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
   if(!V.list.length){V.idx=0;renderQuiz();return;}
   V.idx=Math.max(0,Math.min(V.list.length-1,to));V.checkedNow=false;
-  if(V.mode==='rot')S.pos[V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
+  if(V.mode==='rot')S.pos[MODE+'|'+V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
   primeCurrent();renderQuiz(true);
 }
 function wireQuiz(){
@@ -404,7 +464,7 @@ function wireQuiz(){
 }
 document.addEventListener('keydown',e=>{
   if(document.getElementById('modal'))return;
-  if(!V||!location.hash.match(/^#(r-|review)/))return;
+  if(!V||!location.hash.match(/^#(ai-)?(r-|review)/))return;
   const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key;
@@ -430,12 +490,14 @@ function renderUnscored(){
 
 /* ---------- routing ---------- */
 function route(){
-  const h=location.hash.replace('#','');
+  let h=location.hash.replace('#','');
+  if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h=h==='ai'?'home':h.slice(3);if(h==='unscored')h='home';}else setMode('past');
   renderHeader();
   if(h==='review'){openReview();}
   else if(h.indexOf('r-')===0){const r=rotByslug(h.slice(2));if(r)openRot(r);else{V=null;renderHome();}}
   else if(h==='unscored'){V=null;renderUnscored();}
   else{V=null;renderHome();}
+  const ae=document.activeElement;if(ae&&ae.closest&&ae.closest('#modebar'))ae.blur();
   window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',route);
