@@ -155,6 +155,11 @@ main{padding:22px 0 60px}
 .jump{display:flex;gap:6px;align-items:center}
 .jump input{width:80px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;font-size:16px}
 #qcard:focus{outline:none}
+.grade{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.grade .btn{flex:1 1 150px;min-height:48px;font-weight:800}
+.grade .ny{background:#3a1d22;color:#ffb3b3;border:1px solid var(--bad)}.grade .ny:hover{background:#4a242b}
+.grade .un{background:#18342b;color:#9ff0c9;border:1px solid var(--ok)}.grade .un:hover{background:#1e4337}
+.grade small{font-weight:500;opacity:.8}
 .kbd{font-size:13px;color:var(--mut);margin-top:12px}
 .ulist .card{margin-bottom:10px}
 @media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:1}}
@@ -362,7 +367,7 @@ function renderQuiz(focusCard){
       <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
       ${rotProgress()}</div>`;
   }else{
-    html+=`<p class="src">Each question is shown as a fresh attempt. A correct answer removes it from this list; a wrong answer keeps it here.</p>`;
+    html+=`<p class="src">Each question is shown as a fresh attempt. After you answer, choose <b>Understood</b> to take it off this list, or <b>Not yet</b> to see it again after about 10% of the remaining questions — even if you got it right.</p>`;
   }
   if(!V.list.length){
     html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
@@ -377,7 +382,7 @@ function renderQuiz(focusCard){
    <span class="grow" style="text-align:center;color:var(--mut)">Question ${V.idx+1} of ${V.list.length}</span>
    <button class="btn" id="next" ${V.idx>=V.list.length-1?'disabled':''}>Next →</button></div>
    <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
-   <p class="kbd">Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ← → move between questions.</p>`;
+   <p class="kbd">${freshMode()?'After answering: 1 or N = Not yet · 2 or U = Understood · Enter = Understood if correct, Not yet if wrong. ':''}Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ← → move between questions.</p>`;
   app.innerHTML=html;wireFilters();wireQuiz();
   if(focusCard)centerQ();
 }
@@ -422,7 +427,8 @@ function questionHTML(q){
 }
 function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
-  let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>
+  let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
+    (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
     <p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
     ${q.m?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
     ${q.v&&q.v.length?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
@@ -451,11 +457,22 @@ function check(){
   if(V.checked||V.sel==null)return;const q=cur();const ok=LET.indexOf(V.sel)===q.a;
   const prev=S.answers[q.i];
   S.answers[q.i]={sel:V.sel,ok:ok,n:(prev?prev.n:0)+1,t:Date.now()};
-  if(ok)delete S.mistakes[q.i];else S.mistakes[q.i]=1;
+  if(!freshMode()){if(ok)delete S.mistakes[q.i];else S.mistakes[q.i]=1;}
+  else if(!ok)S.mistakes[q.i]=1;           // in review, Understood / Not yet decides
   save();V.checked=true;V.checkedNow=true;
-  if(freshMode()&&ok){V.removed=q.i;} // leave it on screen; it is dropped from the list when moving on
   renderHeader();renderQuiz();
-  const fb=document.querySelector('.fb');fb&&fb.scrollIntoView({block:'nearest'});
+  const fb=document.querySelector('.fb');if(fb){const bar=document.getElementById('modebar').getBoundingClientRect().bottom,t=fb.getBoundingClientRect().top;if(t<bar+8||t>window.innerHeight-180)window.scrollBy({top:t-bar-12,behavior:'smooth'});}
+}
+/* Anki-style: Understood takes it off the list; Not yet puts it back after ~10% of what is left. */
+function grade(understood){
+  if(!V||!V.checked||!freshMode())return;
+  const id=V.list[V.idx];if(!id)return;
+  V.list.splice(V.idx,1);
+  if(understood){delete S.mistakes[id];}
+  else{S.mistakes[id]=1;const rest=V.list.length-V.idx;const gap=Math.max(1,Math.round(rest*0.1));V.list.splice(Math.min(V.list.length,V.idx+gap),0,id);}
+  save();V.removed=null;V.checkedNow=false;
+  if(V.idx>=V.list.length)V.idx=Math.max(0,V.list.length-1);
+  primeCurrent();renderHeader();renderQuiz(true);
 }
 function move(to){
   if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
@@ -467,6 +484,8 @@ function move(to){
 function wireQuiz(){
   app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(+b.dataset.i));
   const c=document.getElementById('check');c&&(c.onclick=check);
+  const ny=document.getElementById('notyet');ny&&(ny.onclick=()=>grade(false));
+  const un=document.getElementById('understood');un&&(un.onclick=()=>grade(true));
   const r=document.getElementById('retry');r&&(r.onclick=()=>{V.sel=null;V.checked=false;V.checkedNow=false;renderQuiz(true);});
   document.getElementById('prev').onclick=()=>move(V.idx-1);
   document.getElementById('next').onclick=()=>move(freshMode()&&V.removed?V.idx+1:V.idx+1);
@@ -480,6 +499,11 @@ document.addEventListener('keydown',e=>{
   const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key;
+  if(V.checked&&V.checkedNow&&freshMode()&&V.list.length){
+    if(k==='1'||k==='n'||k==='N'){grade(false);e.preventDefault();return;}
+    if(k==='2'||k==='u'||k==='U'){grade(true);e.preventDefault();return;}
+    if(k==='Enter'&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){grade(LET.indexOf(V.sel)===cur().a);e.preventDefault();return;}
+  }
   if((k==='q'||k==='Q')&&!V.checked&&V.list.length){const n=cur().o.length;const i=V.sel==null?0:(LET.indexOf(V.sel)+1)%n;choose(i);
     const b=document.querySelector('.opt[data-i="'+i+'"]');if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});}e.preventDefault();}
   else if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
