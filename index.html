@@ -154,6 +154,7 @@ main{padding:22px 0 60px}
 .note{font-size:14px;background:#2b2418;border-radius:10px;padding:8px 12px;color:#ffe7b8;margin-top:10px}
 .jump{display:flex;gap:6px;align-items:center}
 .jump input{width:80px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;font-size:16px}
+#qcard:focus{outline:none}
 .kbd{font-size:13px;color:var(--mut);margin-top:12px}
 .ulist .card{margin-bottom:10px}
 @media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:1}}
@@ -378,7 +379,18 @@ function renderQuiz(focusCard){
    <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
    <p class="kbd">Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ← → move between questions.</p>`;
   app.innerHTML=html;wireFilters();wireQuiz();
-  if(focusCard){const c=document.getElementById('qcard');c&&c.focus({preventScroll:false});}
+  if(focusCard)centerQ();
+}
+/* Put the new question in the middle of the screen: stem at the top, every option visible. */
+function centerQ(){
+  const c=document.getElementById('qcard');if(!c)return;
+  const ol=c.querySelector('.opts')||c, bar=document.getElementById('modebar');
+  const top0=bar?bar.getBoundingClientRect().bottom:0, avail=window.innerHeight-top0;
+  const r1=c.getBoundingClientRect(), r2=ol.getBoundingClientRect(), h=r2.bottom-r1.top;
+  const y=window.scrollY+r1.top-top0-(h<avail?(avail-h)/2:8);
+  const smooth=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({top:Math.max(0,y),behavior:smooth?'smooth':'auto'});
+  c.focus({preventScroll:true});
 }
 function rotProgress(){
   const qs=Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
