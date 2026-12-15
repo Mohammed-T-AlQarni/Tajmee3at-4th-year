@@ -137,7 +137,8 @@ main{padding:22px 0 60px}
 .opt[aria-checked=true] .k{background:var(--pink);color:#2a0e1b}
 .opt.right{border-color:var(--ok);background:#18342b}.opt.right .k{background:var(--ok);color:#06251a}
 .opt.wrong{border-color:var(--bad);background:#3a1d22}.opt.wrong .k{background:var(--bad);color:#2b0708}
-.opt .tag{margin-left:auto;font-size:13px;font-weight:700;white-space:nowrap}
+.opt .tag{margin-left:auto;font-size:13px;font-weight:700;flex:0 0 auto;max-width:42%;text-align:right}
+.opt>span[dir]{flex:1 1 auto;min-width:0}
 .opt.pdf{border-color:var(--warn);background:#3a3018}.opt.pdf .k{background:var(--warn);color:#2b2105}.opt.pdf .tag{color:var(--warn);white-space:normal;text-align:right;max-width:46%}
 .opt[disabled]{cursor:default}
 .fig{margin:0 0 14px}.fig img{max-width:100%;border-radius:10px;display:block;background:#000}.fig figcaption{font-size:13px;color:var(--mut);margin-top:4px}
@@ -155,6 +156,12 @@ main{padding:22px 0 60px}
 .jump{display:flex;gap:6px;align-items:center}
 .jump input{width:80px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;font-size:16px}
 #qcard:focus{outline:none}
+.hbtn{flex:1 0 100%;border:1px solid #b08a63;border-radius:14px;min-height:48px;padding:12px 18px;cursor:pointer;
+  font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#3b2414;text-align:left;
+  background:linear-gradient(100deg,#ffffff 0%,#f3e7d8 40%,#c9a27a 75%,#7a4b2a 100%);box-shadow:0 2px 10px rgba(122,75,42,.25)}
+.hbtn:hover{filter:brightness(1.05)}
+.hbtn[aria-pressed=true]{border:2px solid #fff;box-shadow:0 0 0 3px #7a4b2a}
+.hbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .grade{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .grade .btn{flex:1 1 150px;min-height:48px;font-weight:800}
 .grade .ny{background:#3a1d22;color:#ffb3b3;border:1px solid var(--bad)}.grade .ny:hover{background:#4a242b}
@@ -167,11 +174,13 @@ main{padding:22px 0 60px}
 
 <script src="data/questions.js"></script>
 <script src="data/ai_questions.js"></script>
+<script src="data/health_questions.js"></script>
 <script>
 {
 const KEY='clinical-rotations-block-1-2-v1';
 const D=window.RQC_DATA||{q:[],u:[]};
-const PQ=D.q, AQ=window.RQC_AI||[], U=D.u, BYP={}, BYA={};
+const HD=window.RQC_HEALTH||{q:[],u:[]};
+const PQ=D.q.concat(HD.q), AQ=window.RQC_AI||[], U=D.u.concat(HD.u), BYP={}, BYA={};
 PQ.forEach(q=>{BYP[q.i]=q;});AQ.forEach(q=>{BYA[q.i]=q;});
 let Q=PQ, BY=BYP, MODE='past';
 const AI=()=>MODE==='ai';
@@ -182,7 +191,8 @@ const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const inBlock=(q,b)=>b==='all'||q.b===b;
+// Health questions (b:'H') show in every block tab; the Health button ('health') shows only them.
+const inBlock=(q,b)=>b==='all'||(b==='health'?(AI()||q.b==='H'):(q.b===b||q.b==='H'));
 const isRep=q=>!!(q.au&&q.au.dup);
 const shown=q=>!S.noDup||!isRep(q);
 /* Stable "random" order: originals keep source order, each repeat is placed far from its original. */
@@ -225,7 +235,7 @@ function setMode(m){
 }
 const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
 window.RQC_RANK=RANK;
-const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':'Block '+b;
+const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':b==='H'?'Health':'Block '+b;
 
 /* ---------- storage ---------- */
 let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false,done:{}};
@@ -247,7 +257,7 @@ function load(){
       save();
     }
   }catch(e){storageOK=false;}
-  if(['all','1-2','3','4'].indexOf(S.block)<0)S.block='all';
+  if(['all','1-2','3','4','health'].indexOf(S.block)<0)S.block='all';
   delete S.repeats; S.noDup=!!S.noDup; if(!S.done||typeof S.done!=='object')S.done={};
   for(const id in S.mistakes)if(!BYP[id]&&!BYA[id])delete S.mistakes[id];
 }
@@ -266,14 +276,16 @@ function renderHeader(){
     `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered${done?' (done rotations not counted)':''}</span></div>`+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
-  document.getElementById('blocks').innerHTML=BLOCKS.map(([k,l])=>
-    `<button class="chip" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
+  const hOn=S.block==='health'&&!AI();
+  document.getElementById('blocks').innerHTML=(AI()?'':`<button class="hbtn" id="hbtn" aria-pressed="${hOn}">${hOn?'Showing Health past questions only · tap to show everything':'Click here for Health past questions'}</button>`)+BLOCKS.map(([k,l])=>
+    `<button class="chip" data-block="${k}" aria-pressed="${S.block===k||(AI()&&S.block==='health'&&k==='all')}">${esc(l)}</button>`).join('')+
     `<span class="grow"></span>`+(AI()?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
     `<a class="btn pri" href="${H('review')}" id="revbtn">Review mistakes (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
   const goHome=()=>{const h=HOME();if(location.hash===h||(!AI()&&location.hash===''))route();else location.hash=h;};
   if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();goHome();return;}
+  if(e.target.closest('#hbtn')){S.block=S.block==='health'?'all':'health';save();goHome();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
   S.block=b.dataset.block;save();goHome();
 });
@@ -326,8 +338,9 @@ function renderHome(){
       <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button></div>`;
   }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
   (AI()?`<div class="foot">Every question here was written by AI from one of the clinical variations listed under a past question, and each one names the past question it came from. They are practice material, not past-paper questions. Progress is saved in this browser only, separately from your past-question progress.</div>`:
+  (S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear in every block tab.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
-   Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. Progress is saved in this browser only.</div>`);
+   ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
 }
 
 /* ---------- quiz ---------- */
@@ -410,7 +423,7 @@ function questionHTML(q){
     <div class="src">Source: ${esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){h+=`<figure class="fig"><img src="${esc(q.fig.src)}" alt="${esc(q.fig.alt)}" loading="lazy"><figcaption>${esc(q.fig.c)}</figcaption></figure>`;}
-  h+=`<p class="stem" id="stem">${esc(q.s)}</p><ul class="opts" role="radiogroup" aria-labelledby="stem">`;
+  h+=`<p class="stem" id="stem" dir="auto">${esc(q.s)}</p><ul class="opts" role="radiogroup" aria-labelledby="stem">`;
   q.o.forEach((o,i)=>{
     const L=LET[i], selIdx=V.sel==null?-1:LET.indexOf(V.sel);
     let cls='',tag='';
@@ -418,7 +431,7 @@ function questionHTML(q){
     if(a){ if(i===right){cls='right';tag=i===selIdx?'✓ Your answer, correct':'✓ Correct answer';}
            else if(isPdf){cls='pdf';tag=(i===selIdx?'✗ Your answer · ':'')+'PDF answer · see explanation ↓';}
            else if(i===selIdx){cls='wrong';tag='✗ Your answer';} }
-    h+=`<li><button class="opt ${cls}" role="radio" aria-checked="${i===selIdx}" data-i="${i}" ${a?'disabled':''}><span class="k">${L}</span><span>${esc(o)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button></li>`;
+    h+=`<li><button class="opt ${cls}" role="radio" aria-checked="${i===selIdx}" data-i="${i}" ${a?'disabled':''}><span class="k">${L}</span><span dir="auto">${esc(o)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button></li>`;
   });
   h+=`</ul>`;
   if(!a){h+=`<div class="acts"><button class="btn pri" id="check" ${V.sel==null?'disabled':''}>Check answer</button></div>`;}
@@ -429,11 +442,12 @@ function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
     (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
-    <p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
+    <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>
     ${q.m?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
     ${q.v&&q.v.length?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
-    <details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`;
+    ${q.f&&q.f.length?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
+    ${q.hl?`<p class="based">Health past question: the answer is the one given in the past-paper file. It has not been reviewed and has no explanation.</p>`:''}`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
