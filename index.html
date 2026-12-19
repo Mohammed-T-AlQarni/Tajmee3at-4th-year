@@ -426,7 +426,7 @@ function srcLine(q){
 }
 function questionHTML(q){
   const a=V.checked, right=q.a;
-  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${AI()?'<span class="bdg ai">AI made</span>':''}${q.nw?'<span class="bdg nw">NEW</span>':''}</div>
+  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${AI()?'<span class="bdg ai">AI made</span>':''}</div>
     <div class="src">Source: ${esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){(Array.isArray(q.fig)?q.fig:[q.fig]).forEach(f=>{h+=`<figure class="fig"><img src="${esc(f.src)}" alt="${esc(f.alt)}" loading="lazy"><figcaption>${esc(f.c)}</figcaption></figure>`;});}
