@@ -12,9 +12,9 @@
 /* VOICE clinical, calm, focused study tool
    IDEA a pocket exam card deck: one question card at a time, rotation tabs like ward lists
    PICTURE the live question card itself, with a ward-board of rotation cards on the home view
-   COLOUR canvas #15161c, cards #1c1e27, plum to navy header gradient, soft rose #d68ca9 actions, dimmed accents
+   COLOUR canvas #101115, cards #1c1e27, plum to navy header gradient, soft rose #d68ca9 actions, dimmed accents
    TYPE Figtree 800 for titles, Figtree for text; LAYOUT single column under 860px, cards in a responsive grid */
-:root{color-scheme:dark;--bg:#15161c;--card:#1c1e27;--card2:#232634;--line:#30344a;--ink:#f3f1ee;--mut:#a9adbf;--pink:#d68ca9;--pinkd:#c47a97;--ok:#6dbb98;--bad:#d97f7f;--warn:#d9bb7c;--vio:#8a7bbd}
+:root{color-scheme:dark;--bg:#101115;--card:#1c1e27;--card2:#232634;--line:#30344a;--ink:#f3f1ee;--mut:#a9adbf;--pink:#d68ca9;--pinkd:#c47a97;--ok:#6dbb98;--bad:#d97f7f;--warn:#d9bb7c;--vio:#8a7bbd}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -30,7 +30,7 @@ button,select,input{font:inherit;color:inherit}
 .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;color:var(--ink)}
 .chip[aria-pressed=true]{background:linear-gradient(120deg,var(--pink),var(--pinkd));border-color:transparent;color:#2a0e1b;font-weight:700}
 select{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px}
-body{background:linear-gradient(180deg,#1a191f 0%,#15161c 420px) no-repeat,var(--bg)}
+body{background:linear-gradient(180deg,#131318 0%,#101115 420px) no-repeat,var(--bg)}
 body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
 /* ---------- AI mode: NeuroState theme (gold on charcoal) ---------- */
 body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#d3ab6c;--pinkd:#b98f51;
@@ -86,7 +86,7 @@ a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(-
 </head>
 <body>
 <style>
-.hd{background:linear-gradient(180deg,rgba(21,22,28,0) 55%,#15161c 100%),linear-gradient(120deg,#33242e 0%,#262433 50%,#1e2a3a 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
+.hd{background:linear-gradient(180deg,rgba(16,17,21,0) 45%,#101115 100%),linear-gradient(120deg,#1d181c 0%,#17171d 50%,#151a21 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
 .hd h1{font-size:clamp(28px,5vw,44px)}
 .hd p{margin:6px 0 0;color:#e7dfe6;max-width:60ch}
 .stats[hidden],.bar-row[hidden]{display:none!important}
