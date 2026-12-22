@@ -1,0 +1,7 @@
+use radiology-b1-03 s027-1 radiology-b1-03 s027b crop=0,.12,1,.9 mask=0.293,0.2539,0.4336,0.3457 mask=0.2266,0.3594,0.4023,0.416 mask=0.1074,0.4746,0.3438,0.5703 mask=0.2188,0.6133,0.4004,0.6836 mask=0.3125,0.5117,0.4062,0.6172 mask=0.5938,0.2617,0.8281,0.3242 mask=0.707,0.4102,0.8887,0.4844 mask=0.6484,0.4258,0.7109,0.4746 mask=0.6445,0.5508,0.8242,0.6172 mask=0.5625,0.5176,0.6484,0.5703 mask=0.5547,0.5977,0.6836,0.6992
+use radiology-b1-03 s045-3 radiology-b1-03 s045c mask=0,0,.09,.13 mask=.7,0,1,.06 crop=0,.02,1,1
+use radiology-b1-03 s045-2 radiology-b1-03 s045b crop=0,.0,.9,1
+slide radiology-b1-03 6 radiology-b1-03 s006a crop=.52,.395,.94,.73
+slide radiology-b1-03 4 radiology-b1-03 s004a crop=.54,.28,.92,.8 mask=.775,.755,.862,.8
+use radiology-b1-03 s037-1 radiology-b1-03 s037a crop=.44,.04,.98,.98
+use radiology-b1-03 s052-3 radiology-b1-03 s052c mask=.1,.2,.24,.28

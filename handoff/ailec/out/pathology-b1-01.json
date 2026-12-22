@@ -137,7 +137,7 @@
   },
   {
    "n": 5,
-   "stem": "A 60-year-old woman with known liver cirrhosis has a swollen abdomen. She has no fever or pain. A needle tap gives clear, straw-coloured fluid with protein 1.2 g/dL, specific gravity 1.008 and no neutrophils. How should this fluid be classified?",
+   "stem": "A 60-year-old woman with known liver cirrhosis has a swollen abdomen. She has no fever or pain. A needle tap is done and the fluid is shown. Its protein is 1.2 g/dL and specific gravity 1.008. How should this fluid be classified?",
    "correct": "Transudate",
    "wrong": [
     {
@@ -153,7 +153,7 @@
      "why": "A hemorrhagic fluid is blood-stained; this fluid is clear and straw-coloured."
     }
    ],
-   "why": "Low protein (below 2 g), specific gravity below 1.012, no neutrophils and a clear straw colour all describe a non-inflammatory fluid. It is pushed out by a pressure imbalance across normal vessels. An exudate leaks through abnormally permeable vessels in inflammation.",
+   "why": "The tube holds clear, straw-coloured fluid. Protein below 2 g and specific gravity below 1.012 fit a non-inflammatory fluid, pushed out by a pressure imbalance across normal vessels. An exudate leaks through abnormally permeable vessels in inflammation and is often cloudy.",
    "key": "Transudate = protein <2 g, SG <1.012, no neutrophils. Exudate = the opposite, from high permeability.",
    "slides": [
     31,
@@ -166,7 +166,13 @@
     "pr-path1-p016-q53",
     "pr-path1-p022-q72"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Abdominal fluid in a test tube"
+    }
+   ]
   },
   {
    "n": 6,
@@ -203,7 +209,7 @@
   },
   {
    "n": 7,
-   "stem": "A 48-year-old woman with long-standing mitral stenosis dies of heart failure. Her lungs are firm and brown. Microscopy shows thick fibrotic alveolar septa, and the alveoli contain many macrophages filled with golden-brown granules. What are these granules?",
+   "stem": "A 48-year-old woman with long-standing mitral stenosis dies of heart failure. Her lungs are firm and brown. A section of the lung is shown. What is the material inside the cell marked by the arrow?",
    "correct": "Hemosiderin",
    "wrong": [
     {
@@ -219,7 +225,7 @@
      "why": "Melanin is a brown-black pigment of melanocytes and has no link with lung congestion."
     }
    ],
-   "why": "Mitral stenosis causes chronic pulmonary congestion. Congested capillaries rupture, red cells enter the alveoli, and macrophages turn the hemoglobin into hemosiderin. These macrophages are the heart failure cells, and with septal fibrosis they give brown induration of the lung.",
+   "why": "The alveoli are full of macrophages packed with golden-brown granules. Mitral stenosis causes chronic pulmonary congestion: capillaries rupture, red cells enter the alveoli, and macrophages turn the hemoglobin into hemosiderin. These are the heart failure cells, and with septal fibrosis they give brown induration of the lung.",
    "key": "Heart failure cells = hemosiderin-laden macrophages in chronic (left-sided) lung congestion.",
    "slides": [
     7,
@@ -232,11 +238,23 @@
     "pr-path1-p041-q37",
     "pr-path1-p043-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Lung, H&E stain, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s012b",
+     "cap": "The arrow marks a hemosiderin-laden macrophage (heart failure cell)"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 66-year-old man with severe chronic lung disease and right-sided heart failure dies. The cut surface of his liver is speckled, with many dark red-brown spots separated by tan areas. Which part of the liver lobule forms the dark spots?",
+   "stem": "A 66-year-old man with severe chronic lung disease and swollen legs dies. The cut surface of his liver is shown. Which part of the liver lobule forms the dark spots?",
    "correct": "Tissue around the central vein",
    "wrong": [
     {
@@ -252,7 +270,7 @@
      "why": "The capsule covers the organ and does not form the pattern seen on the cut surface."
     }
    ],
-   "why": "Right heart failure sends back-pressure through the hepatic veins to the central veins. The centrilobular regions fill with blood and become red-brown, while the uncongested tissue around them stays tan. This pattern is the nutmeg liver of chronic passive congestion.",
+   "why": "The cut surface is speckled: dark red-brown spots separated by tan-yellow areas. Right heart failure sends back-pressure through the hepatic veins to the central veins, so the centrilobular regions fill with blood while the tissue around them stays tan. This is the nutmeg liver of chronic passive congestion.",
    "key": "Nutmeg liver = centrilobular congestion = chronic right-sided heart failure.",
    "slides": [
     13,
@@ -264,7 +282,19 @@
     "pr-path1-p004-q5",
     "pr-path1-p043-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Liver, cut surface"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s014a",
+     "cap": "Microscopy: marked congestion around the central vein"
+    }
+   ]
   },
   {
    "n": 9,
@@ -296,7 +326,13 @@
     "pr-path1-p003-q3",
     "pr-path1-p042-q2"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s039a",
+     "cap": "Intact endothelium inhibits thrombosis; injured endothelium favors it"
+    }
+   ]
   },
   {
    "n": 10,
@@ -393,7 +429,7 @@
   },
   {
    "n": 13,
-   "stem": "At autopsy of a 63-year-old man, a mass is found in the aorta, attached to the wall. On section it shows pale layers of platelets and fibrin alternating with dark layers of red cells. What do these layers prove about the mass?",
+   "stem": "At autopsy of a 63-year-old man, a mass is found in the aorta, attached to the wall. A section is shown. What does this pattern prove about the mass?",
    "correct": "It formed in flowing blood before death",
    "wrong": [
     {
@@ -402,14 +438,14 @@
     },
     {
      "t": "It travelled there from a distant vein",
-     "why": "Layers show how a clot was formed, not that it moved; this mass is attached to the wall."
+     "why": "Bands show how a clot was formed, not that it moved; this mass is attached to the wall."
     },
     {
      "t": "It is being replaced by granulation tissue",
      "why": "Organization shows ingrowing capillaries and fibroblasts, not layers of platelets and red cells."
     }
    ],
-   "why": "The alternating pale and dark layers are the lines of Zahn. They form only when platelets and fibrin settle from moving blood, so they show a thrombus made during life. A clot that forms after death has no lamination.",
+   "why": "The section shows pale bands of platelets and fibrin alternating with dark bands of red cells. These are the lines of Zahn. They form only when platelets and fibrin settle from moving blood, so they show a thrombus made during life. A clot that forms after death has no lamination.",
    "key": "Lines of Zahn = antemortem thrombus formed in flowing blood.",
    "slides": [
     55
@@ -419,7 +455,19 @@
     "pr-path1-p006-q15",
     "pr-path1-p041-q38"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Section of the mass, H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055b",
+     "cap": "Pale bands of platelets and fibrin (lines of Zahn) between red cell bands"
+    }
+   ]
   },
   {
    "n": 14,
@@ -455,24 +503,24 @@
   },
   {
    "n": 15,
-   "stem": "A 26-year-old man has a fractured femur and pelvis. Two days later he becomes breathless and confused, with petechiae on the chest, Hb 8.1 g/dL and platelets 80 x 10^9/L. He dies. What would his pulmonary vessels most likely contain?",
-   "correct": "Clear vacuoles with blood-forming cells",
+   "stem": "A 26-year-old man dies two days after a road traffic accident. He had become breathless and confused, with small red spots on the chest. A section of his lung is shown. Which event best explains the material in the vessel?",
+   "correct": "Fracture of a long bone",
    "wrong": [
     {
-     "t": "Laminated swirls of squamous cells",
-     "why": "Fetal squames in lung arterioles are seen in amniotic fluid embolism after labor."
+     "t": "Tear of a uterine vein",
+     "why": "This leads to amniotic fluid embolism in a woman in labor; the vessel would hold swirls of fetal squames."
     },
     {
-     "t": "Frothy masses of coalesced gas bubbles",
-     "why": "This is air embolism, for example after chest wall injury or a vascular procedure."
+     "t": "Rupture of a carotid plaque",
+     "why": "This sends cholesterol crystals into systemic arteries, not into the lung."
     },
     {
-     "t": "Crystals of cholesterol with debris",
-     "why": "These come from an atheromatous plaque and lodge in systemic arteries of older patients."
+     "t": "Clotting in a femoral vein",
+     "why": "This gives a thromboembolus of platelets, fibrin and red cells, without fat spaces or marrow cells."
     }
    ],
-   "why": "Breathlessness, confusion, anemia, low platelets and petechiae 1-3 days after a long bone fracture is fat embolism syndrome. Fatty marrow enters torn veins and travels to the lungs. Under the microscope the fat looks like empty vacuoles, mixed with hematopoietic cells.",
-   "key": "Long bone fracture + dyspnea + confusion + petechiae = fat (marrow) embolism.",
+   "why": "The vessel holds round empty vacuoles (marrow fat) mixed with small dark blood-forming cells, next to an early organizing thrombus. This is a marrow embolus: fatty marrow enters torn veins after a long bone fracture and travels to the lungs. Dyspnea, confusion and petechiae 1-3 days later make the fat embolism syndrome.",
+   "key": "Fat vacuoles + hematopoietic cells in a lung vessel = marrow (fat) embolus after a long bone fracture.",
    "slides": [
     79,
     80,
@@ -483,28 +531,34 @@
     "pr-path1-p005-q11",
     "pr-path1-p026-q86"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s081a",
+     "cap": "Pulmonary artery branch, H&E stain"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A healthy 34-year-old woman suddenly becomes breathless, blue and hypotensive minutes after a normal delivery. She then has a seizure and starts to bleed from the uterus and from all needle sites. What is the most likely diagnosis?",
+   "stem": "A healthy 34-year-old woman suddenly becomes breathless and hypotensive, has a seizure and dies. A section of her lung is shown. What is the most likely diagnosis?",
    "correct": "Amniotic fluid embolism",
    "wrong": [
     {
-     "t": "Pulmonary thromboembolism",
-     "why": "It can cause sudden dyspnea after delivery, but not a seizure with bleeding from every needle site."
+     "t": "Fat embolism of the lung",
+     "why": "The vessel would hold round clear vacuoles and marrow cells after a fracture."
     },
     {
-     "t": "Postpartum septic shock",
-     "why": "This needs an overwhelming infection with fever and develops over hours to days, not minutes."
+     "t": "Pulmonary thromboembolism",
+     "why": "The vessel would hold platelets, fibrin and red cells, not swirls of flat cells."
     },
     {
      "t": "Air embolism of the lung",
-     "why": "It can follow obstetric procedures, but generalized bleeding from DIC is not expected."
+     "why": "Gas bubbles form frothy masses; they do not leave layers of cells in the arterioles."
     }
    ],
-   "why": "Amniotic fluid enters the mother's veins through a tear in the placental membranes or uterine veins. The order is typical: sudden dyspnea, cyanosis and shock, then neurologic signs, then DIC. Lung arterioles contain fetal squames, hair and mucin, and mortality is up to 80%.",
-   "key": "Labor or just after + sudden dyspnea and shock, then seizure and DIC = amniotic fluid embolism.",
+   "why": "Two small arterioles are packed with laminated swirls of fetal squamous cells. Amniotic fluid has entered the mother's veins through a tear in the placental membranes or uterine veins. The picture is sudden dyspnea, cyanosis and shock during or just after labor, then neurologic signs and DIC; mortality is up to 80%.",
+   "key": "Laminated fetal squames in lung arterioles = amniotic fluid embolism (labor: sudden dyspnea, shock, seizure, DIC).",
    "slides": [
     85,
     86,
@@ -515,7 +569,13 @@
     "pr-path1-p005-q9",
     "pr-path1-p026-q84"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s087a",
+     "cap": "Lung, H&E stain"
+    }
+   ]
   },
   {
    "n": 17,
@@ -607,38 +667,255 @@
    "note": ""
   },
   {
-   "n": 20,
-   "stem": "Four patients are in shock on the same day. Which one has a low cardiac output caused by loss of circulating volume, and the best chance of survival with prompt treatment?",
-   "correct": "A 22-year-old with severe watery diarrhea",
+   "n": 21,
+   "stem": "A 58-year-old man has a massive anterior myocardial infarction and dies the same day with severe breathlessness. A section of his lung is shown. Which change does it show?",
+   "correct": "Engorged alveolar capillaries",
    "wrong": [
     {
-     "t": "A 25-year-old with a high spinal cord injury",
-     "why": "This is neurogenic shock: volume is not lost but pools in dilated vessels."
+     "t": "Thick fibrotic alveolar septa",
+     "why": "Fibrosis needs months of back-pressure; it belongs to chronic congestion."
     },
     {
-     "t": "A 64-year-old with a massive anterior infarct",
-     "why": "This is cardiogenic shock: the pump fails, and the outcome is much poorer."
+     "t": "Hemosiderin-laden macrophages",
+     "why": "These brown cells fill the alveoli in chronic congestion, after repeated small bleeds."
     },
     {
-     "t": "A 58-year-old with E. coli in the blood",
-     "why": "This is septic shock: vessels dilate and blood pools, and the outcome is much poorer."
+     "t": "Neutrophils filling the alveoli",
+     "why": "This is seen in bacterial pneumonia, which is an inflammation."
     }
    ],
-   "why": "Hypovolemic shock follows massive hemorrhage or fluid loss such as vomiting, diarrhea or severe burns. Low volume gives low cardiac output, hypotension and cell hypoxia. More than 90% of young healthy patients survive with proper management, while septic and cardiogenic shock do much worse.",
-   "key": "Bleeding, diarrhea or burns = hypovolemic shock; best prognosis if treated early.",
+   "why": "The septal capillaries are packed with red cells, and a few red cells lie free in the alveoli. Sudden failure of the left ventricle causes acute pulmonary congestion: engorged capillaries, septal edema and intra-alveolar hemorrhage. There has been no time for fibrosis or heart failure cells.",
+   "key": "Acute lung congestion = engorged capillaries, septal edema, alveolar bleeding. Chronic = fibrosis + heart failure cells.",
    "slides": [
-    92,
-    94,
-    96,
-    97
+    10,
+    11,
+    12
    ],
    "tag": "similar",
    "past": [
-    "pr-path1-p005-q12",
-    "pr-path1-p026-q87"
+    "pr-path1-p006-q14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Lung, H&E stain"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 62-year-old woman is in bed for 6 days after a hip replacement. Her legs are shown. The right calf is soft, and the left is warm and tender. What is the main mechanism of the swelling?",
+   "correct": "Raised venous hydrostatic pressure",
+   "wrong": [
+    {
+     "t": "Reduced plasma oncotic pressure",
+     "why": "This follows a low albumin and swells both legs, not one."
+    },
+    {
+     "t": "Blocked lymphatic drainage",
+     "why": "This gives a pale, firm limb that develops slowly after surgery, irradiation or filariasis."
+    },
+    {
+     "t": "Sodium and water retention",
+     "why": "This occurs in renal and heart failure and gives edema on both sides."
+    }
+   ],
+   "why": "The left leg is swollen and dusky compared with the right. After surgery and bed rest this is a deep vein thrombosis. The blocked vein raises the pressure behind it, so fluid leaves the capillaries of that leg only.",
+   "key": "One swollen, dusky leg after surgery = DVT: localized edema from increased hydrostatic pressure.",
+   "slides": [
+    7,
+    19,
+    58,
+    62
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p003-q1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Both legs of the patient"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 70-year-old man collapses and dies 8 days after bowel surgery. A cut section through a pulmonary artery is shown. Where did the material in the artery most likely form?",
+   "correct": "Deep veins of the leg",
+   "wrong": [
+    {
+     "t": "Varicose superficial veins",
+     "why": "Superficial saphenous clots are painful but rarely embolize."
+    },
+    {
+     "t": "Left ventricular wall",
+     "why": "A mural thrombus after an infarct goes to systemic arteries, not to the lungs."
+    },
+    {
+     "t": "Aortic atheromatous plaque",
+     "why": "This is a source of systemic emboli to the legs, brain or kidneys."
+    }
+   ],
+   "why": "A dark red, coiled clot is lodged where the pulmonary artery branches. In more than 95% of cases a pulmonary embolus comes from a deep leg vein. It travels through the right side of the heart to the lungs, and a clot across the main bifurcation is called a saddle embolus.",
+   "key": "Pulmonary embolus: more than 95% come from deep leg veins; superficial clots rarely embolize.",
+   "slides": [
+    60,
+    61,
+    72,
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "Lung, cut surface with an opened pulmonary artery"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 45-year-old man from a tropical village has had slow, painless swelling of one leg for 12 years. His leg is shown. Serum albumin is normal. Which process most likely caused this?",
+   "correct": "Parasites blocking the lymphatics",
+   "wrong": [
+    {
+     "t": "Thrombus blocking the femoral vein",
+     "why": "A deep vein clot gives a painful swelling over days, not years of slowly growing thick skin."
+    },
+    {
+     "t": "Heart failure raising vein pressure",
+     "why": "This gives soft pitting edema of both legs."
+    },
+    {
+     "t": "Kidney disease with loss of albumin",
+     "why": "This gives generalized edema that often starts in the eyelids, and the albumin would be low."
+    }
+   ],
+   "why": "The leg is hugely swollen with thick, rough, folded skin: elephantiasis. In filariasis, parasites damage and block the lymphatic vessels, so interstitial fluid is not cleared. The legs and external genitalia are the usual sites.",
+   "key": "Elephantiasis = lymphatic obstruction by filariasis (legs and external genitalia).",
+   "slides": [
+    22,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p003-q1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Leg of the patient"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 50-year-old man with lymphoma has a large left pleural effusion. He has no fever and the fluid culture is negative. The drained fluid is shown. What best explains its appearance?",
+   "correct": "Leak of lipid-rich lymph from blocked lymphatics",
+   "wrong": [
+    {
+     "t": "Leak of plasma water from high venous pressure",
+     "why": "This gives a clear, straw-coloured transudate, as in heart failure."
+    },
+    {
+     "t": "Leak of protein and white cells in inflammation",
+     "why": "This cloudy exudate comes with infection; he has no fever and the culture is negative."
+    },
+    {
+     "t": "Leak of whole blood from damaged small vessels",
+     "why": "This gives a red hemorrhagic effusion."
+    }
+   ],
+   "why": "The fluid is milky and opaque. When a tumor blocks the lymphatics, lymph that carries lipids absorbed from the gut escapes into the body cavity. This is a chylous effusion.",
+   "key": "Milky effusion = chylous: lymphatic blockage with lipids absorbed from the gut.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029b",
+     "cap": "Fluid drained from the chest"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 68-year-old man with earlier coronary bypass surgery wakes at night with severe breathlessness. His chest X-ray is shown. Which failure most often causes this lung picture?",
+   "correct": "Left ventricular failure",
+   "wrong": [
+    {
+     "t": "Right ventricular failure",
+     "why": "This congests the liver and systemic veins and spares the pulmonary veins."
+    },
+    {
+     "t": "Chronic renal failure",
+     "why": "Salt and water retention can add fluid, but it is not the most frequent cause."
+    },
+    {
+     "t": "Acute liver failure",
+     "why": "A low albumin mainly gives ascites and leg edema."
+    }
+   ],
+   "why": "The X-ray shows hazy shadowing spreading from both hila: pulmonary edema. When the left ventricle fails, blood backs up in the pulmonary veins and the raised hydrostatic pressure pushes fluid into the interstitium and alveoli. This impedes gas exchange and favors bacterial infection.",
+   "key": "Pulmonary edema is most often due to left ventricular failure; it causes hypoxemia and favors infection.",
+   "slides": [
+    7,
+    8,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A 38-year-old man with fever and a new heart murmur dies. The opened left side of his heart is shown. If pieces of the lesion below the aorta had broken off, where would they most often lodge?",
+   "correct": "Arteries of the legs",
+   "wrong": [
+    {
+     "t": "Pulmonary arteries",
+     "why": "These receive emboli from leg veins or the right side of the heart."
+    },
+    {
+     "t": "Arteries of the brain",
+     "why": "About 10% of systemic emboli go to the brain; it is an important site but not the commonest."
+    },
+    {
+     "t": "Portal vein branches",
+     "why": "Emboli from the heart travel in arteries; the portal vein is fed by blood from the gut."
+    }
+   ],
+   "why": "Dark, crumbly vegetations sit on the valve just below the aorta. Fragments enter the aorta and become systemic emboli. Most systemic emboli stop in the lower extremities (75%) and about 10% in the brain.",
+   "key": "Systemic emboli (mural thrombus, vegetations, plaque): 75% to the legs, 10% to the brain.",
+   "slides": [
+    76,
+    77,
+    78
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Opened heart, gross specimen"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 27
 }

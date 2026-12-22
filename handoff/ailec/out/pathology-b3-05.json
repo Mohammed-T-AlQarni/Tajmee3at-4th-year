@@ -5,23 +5,23 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 9-year-old boy has morning headache and an unsteady gait. MRI shows a well-defined cyst in the cerebellum with a bright nodule on its wall. Biopsy shows compact and loose areas, thin bipolar cells and thick, bright pink, corkscrew-like fibres. What is the diagnosis?",
+   "stem": "A 9-year-old boy has morning headache and an unsteady gait. MRI after contrast is shown. What is the most likely diagnosis?",
    "correct": "Pilocytic astrocytoma",
    "wrong": [
     {
      "t": "Medulloblastoma",
-     "why": "It is also cerebellar in children, but shows dense sheets of small dark cells with many mitoses."
+     "why": "It is also cerebellar in children, but it is a solid, usually midline mass of small dark cells."
     },
     {
      "t": "Ganglioglioma",
-     "why": "It can also be a cyst with a nodule, but it is usually in the temporal lobe and contains neoplastic ganglion cells."
+     "why": "It can also be a cyst with a nodule, but it is usually in the temporal lobe and causes seizures."
     },
     {
      "t": "Infratentorial ependymoma",
-     "why": "It sits in the 4th ventricle and shows pseudorosettes around vessels."
+     "why": "It fills the 4th ventricle, which is not where this cyst lies."
     }
    ],
-   "why": "A child with a cerebellar cyst and an enhancing mural nodule is the classic picture of pilocytic astrocytoma. The biopsy is biphasic with hair-like cells and Rosenthal fibres. It is a circumscribed WHO grade 1 tumor with MAPK pathway changes.",
+   "why": "The MRI shows a well-defined cyst in one cerebellar hemisphere with a small bright nodule on its wall. In a child this is the classic picture of pilocytic astrocytoma. The biopsy is biphasic, with hair-like cells and Rosenthal fibres. It is a circumscribed WHO grade 1 tumor with MAPK pathway changes.",
    "key": "Child + cerebellar cyst with mural nodule + Rosenthal fibres = pilocytic astrocytoma, grade 1.",
    "slides": [
     38,
@@ -36,7 +36,19 @@
     "pr-path3-p022-q10",
     "pr-path3-p117-q196"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Axial MRI of the head after contrast"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s040a",
+     "cap": "The biopsy: compact and loose areas; the inset shows thin, hair-like cells"
+    }
+   ]
   },
   {
    "n": 2,
@@ -71,7 +83,7 @@
   },
   {
    "n": 3,
-   "stem": "A 66-year-old man has headache and right-sided weakness for six weeks. MRI shows a large mass with a dark centre that crosses the corpus callosum. Biopsy shows a diffuse astrocytic glioma with rows of tumor cells around necrosis and clusters of new small vessels. Which molecular profile is expected?",
+   "stem": "A 66-year-old man has headache and right-sided weakness for six weeks. MRI shows a large mass that crosses the corpus callosum. The biopsy of this diffuse astrocytic glioma is shown. Which molecular profile is expected?",
    "correct": "IDH-wildtype, 1p/19q intact",
    "wrong": [
     {
@@ -87,8 +99,8 @@
      "why": "This combination defines oligodendroglioma, which has a much better outcome."
     }
    ],
-   "why": "An older patient with necrosis and microvascular proliferation in a diffuse astrocytic glioma has a glioblastoma. Glioblastoma is by definition IDH-wildtype and WHO grade 4. Its survival is shorter than that of a grade 4 IDH-mutant astrocytoma.",
-   "key": "Glioblastoma = IDH-wildtype, grade 4, necrosis and microvascular proliferation.",
+   "why": "The biopsy shows crowded tumor cells lined up around pale areas of necrosis (palisading necrosis). In an older patient with a diffuse astrocytic glioma this is a glioblastoma. Glioblastoma is by definition IDH-wildtype and WHO grade 4, and 1p/19q is not codeleted.",
+   "key": "Diffuse astrocytic glioma in an older adult + palisading necrosis = glioblastoma, IDH-wildtype, grade 4.",
    "slides": [
     32,
     33,
@@ -99,7 +111,13 @@
     "pr-path3-p114-q191",
     "pr-path3-p024-q18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 4,
@@ -162,7 +180,7 @@
   },
   {
    "n": 6,
-   "stem": "A 4-year-old girl has vomiting and morning headache. MRI shows a circumscribed mass filling the 4th ventricle and blocking CSF flow. Microscopy shows uniform cells with speckled nuclei. Around the blood vessels there is a pink fibrillary zone without nuclei. What is the diagnosis?",
+   "stem": "A 4-year-old girl has vomiting and morning headache. MRI shows a circumscribed mass that fills the 4th ventricle and blocks CSF flow. The biopsy is shown. What is the diagnosis?",
    "correct": "Ependymoma",
    "wrong": [
     {
@@ -178,7 +196,7 @@
      "why": "It grows in the lateral or 3rd ventricle of adults aged 20-40 years."
     }
    ],
-   "why": "The nucleus-free zones around vessels are perivascular pseudorosettes, and the nuclei are described as salt and pepper. Together with a circumscribed 4th ventricle mass in a child, this is posterior fossa ependymoma. It often causes secondary hydrocephalus.",
+   "why": "The biopsy shows pink fibrillary zones without nuclei around the blood vessels. These are perivascular pseudorosettes. Together with a circumscribed 4th ventricle mass in a child, this is posterior fossa ependymoma. It often causes secondary hydrocephalus.",
    "key": "Child + 4th ventricle mass + perivascular pseudorosettes = ependymoma.",
    "slides": [
     45,
@@ -191,11 +209,23 @@
     "pr-path3-p029-q14",
     "pr-path3-p016-q11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s045c",
+     "cap": "Close-up: a clear fibrillary zone around a small vessel"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 6-year-old boy has vomiting and falls to both sides when he walks. MRI shows a midline cerebellar mass. Microscopy shows sheets of small cells with scant cytoplasm, dark carrot-shaped nuclei and many mitoses. Some cells form rings around pink fibrils. What is the diagnosis?",
+   "stem": "A 6-year-old boy has vomiting and falls to both sides when he walks. MRI shows a midline cerebellar mass. The biopsy is shown. What is the diagnosis?",
    "correct": "Medulloblastoma",
    "wrong": [
     {
@@ -211,7 +241,7 @@
      "why": "This is a tumor mainly of older adults, with necrosis and microvascular proliferation."
     }
    ],
-   "why": "Dense sheets of undifferentiated small cells with carrot-shaped nuclei are typical of medulloblastoma. The rings around fibrils are Homer-Wright rosettes, seen in up to 40% of cases. It is an embryonal tumor of the cerebellum or 4th ventricle and is WHO grade 4.",
+   "why": "The biopsy shows crowded small dark cells with scant cytoplasm. Many of them form rings around pale fibrils, with no lumen and no vessel in the centre: Homer-Wright rosettes, seen in up to 40% of cases. This is medulloblastoma, an embryonal tumor of the cerebellum or 4th ventricle, WHO grade 4.",
    "key": "Child + cerebellar small dark cells + Homer-Wright rosettes = medulloblastoma, grade 4.",
    "slides": [
     55,
@@ -223,11 +253,17 @@
     "pr-path3-p033-q7",
     "pr-path3-p114-q189"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 7-year-old girl has a grade 4 embryonal tumor removed from the cerebellum. Before more treatment, the doctor orders an MRI of the whole spine, although she has no back pain. Which feature of this tumor is the reason?",
+   "stem": "A 7-year-old girl has a tumor removed from the cerebellum. The specimen is shown. Before more treatment, the doctor orders an MRI of the whole spine, although she has no back pain. Which feature of this tumor is the reason?",
    "correct": "Spread along the CSF pathways",
    "wrong": [
     {
@@ -243,21 +279,28 @@
      "why": "Spinal ependymoma is linked with NF2, not with this tumor."
     }
    ],
-   "why": "A grade 4 embryonal tumor of the cerebellum is a medulloblastoma. Primary CNS tumors rarely leave the CNS, but some spread inside it through the CSF. The lecture names medulloblastoma, germ cell tumor and CNS lymphoma, and also lists CSF spread for ependymoma.",
+   "why": "The specimen shows dense sheets of undifferentiated small dark cells with scant cytoplasm. In the cerebellum of a child this is medulloblastoma. Primary CNS tumors rarely leave the CNS, but some spread inside it through the CSF. The lecture names medulloblastoma, germ cell tumor and CNS lymphoma, and also lists CSF spread for ependymoma.",
    "key": "Tumors that seed the CSF: medulloblastoma, germ cell tumor, CNS lymphoma (also ependymoma).",
    "slides": [
     11,
-    55
+    55,
+    56
    ],
    "tag": "asked",
    "past": [
     "pr-path3-p115-q193"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 28-year-old man has headaches and papilloedema. MRI shows a mass inside the lateral ventricle. Microscopy shows sheets of uniform small round cells in a neuropil-like background, and synaptophysin is positive. What is the most likely diagnosis?",
+   "stem": "A 28-year-old man has headaches and papilloedema. MRI shows a mass inside the lateral ventricle. The biopsy is shown, and the tumor cells are positive for synaptophysin. What is the most likely diagnosis?",
    "correct": "Central neurocytoma",
    "wrong": [
     {
@@ -273,7 +316,7 @@
      "why": "Its round cells can look similar, but it grows in the frontal lobe and not in a ventricle."
     }
    ],
-   "why": "Synaptophysin shows a neuronal phenotype, and the tumor lies within a ventricle in a young adult. This is central neurocytoma, found in the lateral or 3rd ventricle at 20-40 years. It is WHO grade 2 with a favorable prognosis.",
+   "why": "The biopsy shows sheets of uniform small round cells. Synaptophysin proves a neuronal phenotype, and the tumor lies within a ventricle in a young adult. This is central neurocytoma, found in the lateral or 3rd ventricle at 20-40 years. It is WHO grade 2 with a favorable prognosis.",
    "key": "Young adult + lateral or 3rd ventricle + uniform neuronal cells = central neurocytoma, grade 2.",
    "slides": [
     50,
@@ -286,27 +329,33 @@
     "pr-path3-p030-q15",
     "pr-path3-p013-q30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 19-year-old man has seizures that do not respond well to drugs. MRI shows a cyst with an enhancing nodule in the temporal lobe. Microscopy shows abnormal large nerve cells mixed with neoplastic glial cells. What is the diagnosis?",
+   "stem": "A 19-year-old man has seizures that do not respond well to drugs. MRI shows a cyst with an enhancing nodule in the temporal lobe. The biopsy is shown. What is the diagnosis?",
    "correct": "Ganglioglioma",
    "wrong": [
     {
      "t": "Pilocytic astrocytoma",
-     "why": "It also forms a cyst with a nodule, but usually in the cerebellum and without neoplastic nerve cells."
-    },
-    {
-     "t": "Central neurocytoma",
-     "why": "It is a neuronal tumor, but it lies in a ventricle and has uniform small cells."
+     "why": "It also forms a cyst with a nodule, but it is usually in the cerebellum and has thin hair-like cells, not large nerve cells."
     },
     {
      "t": "Oligodendroglioma",
      "why": "It also causes seizures, but it infiltrates the frontal lobe and has no ganglion cells."
+    },
+    {
+     "t": "Central neurocytoma",
+     "why": "It is a neuronal tumor, but it lies in a ventricle and has uniform small cells."
     }
    ],
-   "why": "The key is the mixture of neoplastic ganglion cells and glial cells. With a temporal lobe site and seizures, this is ganglioglioma. It is a slow-growing WHO grade 1 tumor, and the diagnosis needs proof of the neoplastic neuronal part.",
+   "why": "The biopsy shows abnormal large nerve cells, some with two nuclei, mixed with smaller glial cells. With a temporal lobe site and seizures, this is ganglioglioma. It is a slow-growing WHO grade 1 tumor, and the diagnosis needs proof of the neoplastic neuronal part.",
    "key": "Temporal lobe + seizures + ganglion and glial cells = ganglioglioma, grade 1.",
    "slides": [
     50,
@@ -317,11 +366,23 @@
    "past": [
     "pr-path3-p033-q8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052b",
+     "cap": "H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s052a",
+     "cap": "Another field: large ganglion cells with a clear nucleolus between glial cells"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 52-year-old woman has slowly increasing headache. MRI shows a bright mass attached to the dura over the frontal lobe, with a tail of dural enhancement. The removed tumor shows tight whorls and round layered calcified bodies. From which cells does it most likely arise?",
+   "stem": "A 52-year-old woman has slowly increasing headache. Her MRI after contrast is shown. From which cells does this tumor most likely arise?",
    "correct": "Arachnoid meningothelial cells",
    "wrong": [
     {
@@ -337,8 +398,8 @@
      "why": "These give intra-axial gliomas within the brain tissue."
     }
    ],
-   "why": "An extra-axial mass with a dural tail, whorls and psammoma bodies is a meningioma. It is the most common primary brain tumor in adults. It most likely derives from the meningothelial cells of the arachnoid mater.",
-   "key": "Meningioma: extra-axial, dural tail, whorls + psammoma bodies, from arachnoid meningothelial cells.",
+   "why": "The MRI shows a bright mass outside the brain, broadly attached to the dura. The arrow marks the tail of dural enhancement. This is a meningioma, the most common primary brain tumor in adults. It most likely derives from the meningothelial cells of the arachnoid mater.",
+   "key": "Meningioma: extra-axial, dural tail, from arachnoid meningothelial cells.",
    "slides": [
     58,
     59,
@@ -352,11 +413,27 @@
     "pr-path3-p028-q11",
     "pr-path3-p114-q190"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "MRI of the head after contrast"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s059b",
+     "cap": "The arrow marks the dural tail"
+    },
+    {
+     "f": "s061a",
+     "cap": "Microscopy: tight whorls and round layered psammoma bodies"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 47-year-old man was cured of childhood leukaemia with treatment that included cranial therapy. He now has a slow-growing extra-axial mass with psammoma bodies. Which past exposure is the main established environmental risk factor for this tumor?",
+   "stem": "A 47-year-old man was cured of leukaemia in childhood. He now has a slow-growing mass attached to the dura. The resected tumor is shown. Which past exposure is the main established environmental risk factor for this tumor?",
    "correct": "Ionizing radiation",
    "wrong": [
     {
@@ -372,7 +449,7 @@
      "why": "This virus is linked with some lymphomas, not with meningioma."
     }
    ],
-   "why": "A slow extra-axial tumor with psammoma bodies is a meningioma. The primary established environmental risk factor is exposure to ionizing radiation, as in earlier cranial radiotherapy.",
+   "why": "The tumor contains many round, layered psammoma bodies, so this slow extra-axial mass is a meningioma. The primary established environmental risk factor is exposure to ionizing radiation, as in cranial radiotherapy for childhood leukaemia.",
    "key": "Main environmental risk factor for meningioma = ionizing radiation.",
    "slides": [
     58,
@@ -380,11 +457,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 55-year-old man has had slowly worsening hearing loss and ringing in the left ear for a year. MRI shows one enhancing mass at the left cerebellopontine angle. Microscopy shows compact areas with rows of parallel nuclei next to loose areas. What is the diagnosis?",
+   "stem": "A 55-year-old man has had slowly worsening hearing loss and ringing in the left ear for a year. MRI shows one enhancing mass at the left cerebellopontine angle. The resected tumor is shown. What is the diagnosis?",
    "correct": "Schwannoma",
    "wrong": [
     {
@@ -400,7 +483,7 @@
      "why": "It lies in or near the ventricles or spinal cord and shows rosettes."
     }
    ],
-   "why": "Slow one-sided hearing loss and tinnitus with a cerebellopontine angle mass suggest a tumor of the 8th nerve. The biphasic pattern of compact and loose areas confirms schwannoma. More than 90% are solitary and sporadic.",
+   "why": "The section is biphasic. Compact pink areas with rows of parallel nuclei lie next to loose pale areas. With slow one-sided hearing loss and a cerebellopontine angle mass, this is a schwannoma of the 8th nerve. More than 90% are solitary and sporadic.",
    "key": "Unilateral hearing loss + cerebellopontine angle mass + compact and loose areas = schwannoma.",
    "slides": [
     62,
@@ -411,7 +494,13 @@
     "pr-path3-p024-q19",
     "pr-path3-p116-q195"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 14,
@@ -535,7 +624,7 @@
   },
   {
    "n": 18,
-   "stem": "A 33-year-old man with many skin neurofibromas and cafe-au-lait macules has a deep thigh mass. It has grown quickly for three months and is painful. MRI shows that it arises from the sciatic nerve. What is the most likely diagnosis?",
+   "stem": "A 33-year-old man with many skin neurofibromas and cafe-au-lait macules has a painful deep thigh mass that has grown quickly for three months. MRI shows that it arises from the sciatic nerve. The biopsy is shown. What is the most likely diagnosis?",
    "correct": "Malignant peripheral nerve sheath tumor",
    "wrong": [
     {
@@ -551,7 +640,7 @@
      "why": "This arises in the spinal canal and not from a nerve in the thigh."
     }
    ],
-   "why": "The skin signs show neurofibromatosis type 1. A fast-growing mass of a large nerve in such a patient is a malignant peripheral nerve sheath tumor until proven otherwise. The sciatic nerve is the most common nerve, and the prognosis is worse in NF1 than in sporadic cases.",
+   "why": "The skin signs show neurofibromatosis type 1. The biopsy shows very crowded dark spindle cells, not the loose pale tissue of a neurofibroma. A fast-growing, cellular mass of a large nerve in NF1 is a malignant peripheral nerve sheath tumor. The sciatic nerve is the most common nerve, and the prognosis is worse in NF1 than in sporadic cases.",
    "key": "NF1 + rapidly growing nerve mass (often sciatic) = MPNST, poor prognosis.",
    "slides": [
     62,
@@ -559,7 +648,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 19,
@@ -618,7 +713,156 @@
     "pr-path3-p048-q42"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 14-year-old girl has a cystic brain tumor with an enhancing mural nodule. A high-power view of the tumor is shown. What is the thick, bright pink structure in the centre?",
+   "correct": "Rosenthal fibre",
+   "wrong": [
+    {
+     "t": "Psammoma body",
+     "why": "This is a round, layered calcified body, typical of meningioma."
+    },
+    {
+     "t": "Granular body",
+     "why": "The eosinophilic granular body is also seen in pilocytic astrocytoma, but it is a round cluster of pink droplets and not a long fibre."
+    },
+    {
+     "t": "Homer-Wright rosette",
+     "why": "This is a ring of tumor cells around fibrils, typical of medulloblastoma."
+    }
+   ],
+   "why": "The picture shows a long, thick, corkscrew-like bright pink fibre between thin cell processes. This is a Rosenthal fibre. Together with hair-like bipolar cells and a cyst with a mural nodule it points to pilocytic astrocytoma.",
+   "key": "Rosenthal fibre = thick, bright pink, corkscrew-like fibre; think of pilocytic astrocytoma.",
+   "slides": [
+    25,
+    38,
+    39,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p012-q25"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "H&E stain, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s041b",
+     "cap": "Compare: round pink eosinophilic granular bodies in the same tumor type"
+    }
+   ]
+  },
+  {
+   "stem": "A 39-year-old man has a diffuse astrocytoma of the frontal lobe. It is IDH-mutant, 1p/19q is intact and CDKN2A/B is not deleted. One field of the tumor is shown. Which feature in this field makes the tumor WHO grade 4?",
+   "correct": "Microvascular proliferation",
+   "wrong": [
+    {
+     "t": "Palisading tumor necrosis",
+     "why": "This also gives grade 4, but it appears as a pale dead area with tumor cells lined up around it, and this field has none."
+    },
+    {
+     "t": "Brisk mitotic activity",
+     "why": "This alone raises the tumor only to grade 3."
+    },
+    {
+     "t": "Marked nuclear atypia",
+     "why": "This is part of grade 3 and is not enough for grade 4."
+    }
+   ],
+   "why": "The centre of the field shows thick, branching vessels with walls made of many layers of crowded cells. This is microvascular proliferation. In an IDH-mutant astrocytoma, microvascular proliferation, necrosis or homozygous CDKN2A/B deletion gives grade 4.",
+   "key": "Astrocytoma: mitoses and atypia = grade 3; microvascular proliferation or necrosis = grade 4.",
+   "slides": [
+    12,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p028-q10"
+   ],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 34-year-old woman has slowly increasing weakness of both legs. MRI shows a circumscribed tumor inside the cervical spinal cord. The biopsy is shown. What are the ring-like structures?",
+   "correct": "True ependymal rosettes",
+   "wrong": [
+    {
+     "t": "Perivascular pseudorosettes",
+     "why": "These have a blood vessel in the centre with a pink zone free of nuclei around it."
+    },
+    {
+     "t": "Homer-Wright rosettes",
+     "why": "These have a centre of fibrils with no lumen and are seen in medulloblastoma."
+    },
+    {
+     "t": "Meningothelial whorls",
+     "why": "These are tight concentric layers of cells without a lumen, seen in meningioma."
+    }
+   ],
+   "why": "The picture shows columnar cells arranged around an open central lumen. These are true ependymal rosettes. With a circumscribed tumor in the cervical cord, the diagnosis is spinal ependymoma, which is linked with neurofibromatosis type 2.",
+   "key": "Lumen in the centre = true ependymal rosette; vessel = pseudorosette; fibrils = Homer-Wright.",
+   "slides": [
+    45,
+    49
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 23,
+   "pics": [
+    {
+     "f": "s045b",
+     "cap": "H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 24-year-old man has several slow-growing masses along his spinal nerve roots. His father had similar lumps. One mass is removed and shown. A mutation of which gene is most likely in this family?",
+   "correct": "NF1",
+   "wrong": [
+    {
+     "t": "NF2",
+     "why": "Multiple paraspinal tumors in this syndrome are schwannomas, which show compact areas with rows of nuclei next to loose areas."
+    },
+    {
+     "t": "TP53",
+     "why": "This causes Li-Fraumeni syndrome, with sarcomas, breast cancer and brain tumors."
+    },
+    {
+     "t": "TSC2",
+     "why": "This causes tuberous sclerosis, with cortical tubers, cardiac rhabdomyoma and renal angiomyolipoma."
+    }
+   ],
+   "why": "The section shows scattered thin, wavy nuclei in a loose myxoid matrix with pink collagen bundles. This is a neurofibroma. Multiple paraspinal neurofibromas are common in neurofibromatosis type 1, which is autosomal dominant.",
+   "key": "Multiple paraspinal neurofibromas = NF1; multiple paraspinal schwannomas = NF2.",
+   "slides": [
+    63,
+    64,
+    67
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 24,
+   "pics": [
+    {
+     "f": "s064a",
+     "cap": "H&E stain"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 24
 }

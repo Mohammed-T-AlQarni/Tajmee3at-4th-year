@@ -41,6 +41,13 @@ def save(im,lid,name,opt):
     im.thumbnail((1000,1000)); os.makedirs(f'{R}/pics/{lid}',exist_ok=True); f=f'{R}/pics/{lid}/{name}.jpg'
     im.convert('RGB').save(f,quality=80,optimize=True,progressive=True); print(f,im.size,os.path.getsize(f)//1024,'KB  -> view it now')
 if __name__=='__main__':
+    if sys.argv[1] in('use','slide'):   # recipe, so the picture can be made again from the slides
+        k=sys.argv[1:]; os.makedirs(f'{R}/recipes',exist_ok=True); open(f'{R}/recipes/{k[3]}.txt','a').write(' '.join(k)+'\n')
+    if sys.argv[1]=='redo':   # redo <lecture-id>: make missing pictures again from recipes/<lecture-id>.txt
+        last={l.split()[4]:l.split() for l in open(f'{R}/recipes/{sys.argv[2]}.txt') if l.strip()}
+        for n,a in last.items():
+            if not os.path.exists(f'{R}/pics/{sys.argv[2]}/{n}.jpg'): subprocess.run(['python3',__file__,*a])
+        sys.exit()
     cmd,src=sys.argv[1:3]; d=f'{R}/src/{src}'; doc=pymupdf.open(d+'/deck.pdf')
     if cmd=='list':
         o=d+'/pics'; os.makedirs(o,exist_ok=True); [os.remove(f) for f in glob.glob(o+'/*')]
