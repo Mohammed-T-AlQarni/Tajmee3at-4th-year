@@ -1,0 +1,435 @@
+{
+ "lecture_id": "orthopaedic-surgery-04",
+ "title": "Osteoarthritis: presentation and common treatment",
+ "slide_count": 41,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 59-year-old woman has had pain in both knees for two years. It is worse at the end of the day and when climbing stairs. The knees are stiff for 10 minutes after sitting. There is crepitus, a small cool effusion and pain at the end of flexion. What is the most likely diagnosis?",
+   "correct": "Osteoarthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This gives morning stiffness of more than one hour and warm swelling of the small hand joints."
+    },
+    {
+     "t": "Psoriatic arthritis",
+     "why": "This is inflammatory, with long stiffness and often a scaly rash or nail changes."
+    },
+    {
+     "t": "Chronic gout",
+     "why": "This gives sudden attacks of a hot, red joint, often the big toe, before it becomes chronic."
+    }
+   ],
+   "why": "Pain with use, short stiffness after inactivity, crepitus and pain at the end of the range are typical of osteoarthritis. The knee is one of the most commonly affected sites, and OA in women rises after the menopause.",
+   "key": "OA = pain with use + short stiffness (<30 min) + crepitus + cool joint.",
+   "slides": [
+    9,
+    13,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p067e",
+    "sh-orthopaedic-surgery-07",
+    "pr-path2-p004-q4"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 64-year-old man has suspected knee osteoarthritis. A standing X-ray of both knees is done. Which pair of X-ray findings would best support this diagnosis?",
+   "correct": "Joint space narrowing and osteophytes",
+   "wrong": [
+    {
+     "t": "Marginal erosions and osteopenia",
+     "why": "These are typical of rheumatoid arthritis."
+    },
+    {
+     "t": "Periosteal reaction and bone lysis",
+     "why": "These suggest infection or a bone tumour."
+    },
+    {
+     "t": "Punched-out erosions and soft tophi",
+     "why": "These are typical of long-standing gout."
+    }
+   ],
+   "why": "The four cardinal X-ray signs of OA are joint space narrowing, subchondral sclerosis, osteophytes and subchondral cysts. Plain X-ray is the main imaging test; CT and MRI are needed only sometimes.",
+   "key": "OA on X-ray: narrowing, sclerosis, osteophytes, cysts.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p010-q22",
+    "b12-p224a-45"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 71-year-old woman with long-standing knee pain has an X-ray. The medial joint space is almost completely lost, with large osteophytes and marked subchondral sclerosis. Which Kellgren-Lawrence grade is this?",
+   "correct": "Grade 4",
+   "wrong": [
+    {
+     "t": "Grade 1",
+     "why": "This is doubtful OA, with only a small osteophyte."
+    },
+    {
+     "t": "Grade 2",
+     "why": "This is mild OA, with definite osteophytes but a normal joint space."
+    },
+    {
+     "t": "Grade 3",
+     "why": "This is moderate OA, with moderate reduction of the joint space."
+    }
+   ],
+   "why": "The Kellgren-Lawrence system grades OA from 1 (doubtful) to 4 (severe). A greatly reduced joint space together with subchondral sclerosis is grade 4.",
+   "key": "KL: 1 doubtful, 2 osteophyte with normal space, 3 moderate narrowing, 4 severe narrowing + sclerosis.",
+   "slides": [
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-orthopaedic-surgery-08"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 70-year-old woman has severe osteoarthritis of all compartments of the right knee. She has pain at night and can walk only 50 metres. Weight loss, exercise, NSAIDs and two steroid injections in the last year did not help. What is the best treatment now?",
+   "correct": "Total knee arthroplasty",
+   "wrong": [
+    {
+     "t": "High tibial osteotomy",
+     "why": "This suits a younger, active patient with disease in one compartment only."
+    },
+    {
+     "t": "Arthroscopic joint lavage",
+     "why": "This is not recommended, because there is not enough evidence that it works."
+    },
+    {
+     "t": "Hyaluronan injection",
+     "why": "Evidence for benefit is lacking, and she has already failed injections."
+    }
+   ],
+   "why": "She has severe disease of the whole knee and conservative treatment has failed. This is the main indication for joint replacement. All three compartments are affected, so a total knee replacement is needed.",
+   "key": "Severe knee OA + failed conservative treatment = total knee arthroplasty.",
+   "slides": [
+    29,
+    34,
+    38,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p058b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 42-year-old builder has pain on the inner side of the left knee despite one year of conservative treatment. The knee is stable with 11 degrees of varus. X-rays show OA of the medial compartment, with normal lateral and patellofemoral compartments. What is the best treatment?",
+   "correct": "High tibial osteotomy",
+   "wrong": [
+    {
+     "t": "Total knee arthroplasty",
+     "why": "At his age and work level an implant would wear out early, and two compartments are normal."
+    },
+    {
+     "t": "Knee joint fusion",
+     "why": "This removes all movement and is kept for knees that cannot be saved in other ways."
+    },
+    {
+     "t": "Arthroscopic joint lavage",
+     "why": "It does not correct the varus load and is not recommended in OA."
+    }
+   ],
+   "why": "He is young and active, with OA in one compartment and a varus deformity. An osteotomy realigns the leg and moves the load to the healthy lateral side. This relieves pain and delays the need for replacement.",
+   "key": "Young + one compartment + varus + stable knee = high tibial osteotomy.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p067b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 56-year-old man asks why he has developed knee osteoarthritis. Which one of the following in his history is NOT a recognised risk factor for this disease?",
+   "correct": "Smoking for 20 years",
+   "wrong": [
+    {
+     "t": "Body mass index of 36",
+     "why": "Obesity is a strong risk factor, mainly for knee and hand OA."
+    },
+    {
+     "t": "Old meniscal injury",
+     "why": "Previous injury changes joint stability and shape, which leads to OA."
+    },
+    {
+     "t": "His age of 56 years",
+     "why": "OA is strongly associated with increasing age."
+    }
+   ],
+   "why": "Risk factors for OA are age, female gender, genes, obesity, abnormal joint shape, previous injury, neuromuscular problems and repeated joint loading. Smoking is not on this list. It is a risk factor for osteoporosis instead.",
+   "key": "OA risks: age, female, obesity, genes, injury, joint shape, overuse. Smoking is not one.",
+   "slides": [
+    11,
+    12,
+    13,
+    14,
+    16,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p085a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 62-year-old woman is told that some of her features increase her risk of hip and knee osteoarthritis. Which one of her features is linked with a LOWER risk of the disease?",
+   "correct": "Low bone mineral density",
+   "wrong": [
+    {
+     "t": "Past hip dysplasia",
+     "why": "An abnormal joint shape increases the risk of hip OA."
+    },
+    {
+     "t": "Raised body mass index",
+     "why": "Obesity increases the risk, especially in the knee and hand."
+    },
+    {
+     "t": "Postmenopausal state",
+     "why": "Knee OA in women rises sharply after the menopause."
+    }
+   ],
+   "why": "High bone mineral density is a risk factor for OA at the knee and hip, and low density is protective. The reason is not understood. So osteoporosis and OA are affected by bone density in opposite ways.",
+   "key": "Low bone density protects from OA; high bone density is a risk factor.",
+   "slides": [
+    13,
+    14,
+    15,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p085a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 60-year-old overweight man has early osteoarthritis of the knee. In which part of the joint is the cartilage loss most likely to be found?",
+   "correct": "Medial tibiofemoral compartment",
+   "wrong": [
+    {
+     "t": "Lateral tibiofemoral compartment",
+     "why": "This is affected less often, for example in a valgus knee."
+    },
+    {
+     "t": "Medial facet of the patella",
+     "why": "In the patellofemoral joint the lateral facet is the usual site."
+    },
+    {
+     "t": "Posterior part of the lateral condyle",
+     "why": "This is not a typical early site of OA."
+    }
+   ],
+   "why": "In the knee, OA mainly affects the anteromedial part of the tibiofemoral joint and the lateral facet of the patellofemoral joint. Medial loss explains why many patients develop a varus (bow-leg) deformity.",
+   "key": "Knee OA: medial tibiofemoral and lateral patellar facet; hip OA: superolateral.",
+   "slides": [
+    9
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p083c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 66-year-old woman has painful hard swellings at the distal interphalangeal joints of both hands and pain at the base of both thumbs. The metacarpophalangeal joints are normal. Which blood test results are most likely?",
+   "correct": "Normal ESR and CRP",
+   "wrong": [
+    {
+     "t": "Raised ESR and CRP",
+     "why": "This suggests an inflammatory arthritis, which mainly affects the MCP and PIP joints."
+    },
+    {
+     "t": "Raised serum urate",
+     "why": "This suggests gout, which gives sudden hot attacks in single joints."
+    },
+    {
+     "t": "Positive anti-CCP",
+     "why": "This is specific for rheumatoid arthritis, which usually spares the DIP joints."
+    }
+   ],
+   "why": "DIP joints and the thumb base are the typical hand sites of OA. Blood tests are generally normal in OA. ESR and CRP are useful mainly to separate it from inflammatory arthritis.",
+   "key": "OA: DIP + thumb base, normal ESR and CRP. RA: MCP + PIP, raised ESR and CRP.",
+   "slides": [
+    9,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p213d",
+    "b12-p076b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A researcher studies cartilage samples from patients with very early osteoarthritis. The cartilage is swollen and soft, but it has not yet cracked. Which process is responsible for this first change?",
+   "correct": "Collagenase breaks the type II collagen",
+   "wrong": [
+    {
+     "t": "Antibodies attack the synovial lining",
+     "why": "An autoimmune attack on the synovium is the start of rheumatoid arthritis."
+    },
+    {
+     "t": "Urate crystals enter the cartilage",
+     "why": "Crystal deposits belong to gout, not to primary OA."
+    },
+    {
+     "t": "Osteoclasts resorb the subchondral bone",
+     "why": "Bone changes such as sclerosis and cysts come later, after the cartilage is damaged."
+    }
+   ],
+   "why": "OA is a chemically mediated process. Collagenase enzymes first damage the type II collagen network that holds the proteoglycans, so water enters and the cartilage swells and softens. Fissures and loss of cartilage come later.",
+   "key": "Early OA: collagenase damages type II collagen, water content rises, cartilage softens.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path2-p019-q64"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 57-year-old woman with a body mass index of 34 has mild knee osteoarthritis. She has pain only after long walks and takes no medicines. Which management should be offered first?",
+   "correct": "Weight loss and muscle strengthening",
+   "wrong": [
+    {
+     "t": "Regular oral NSAIDs for three months",
+     "why": "Drugs are the next level, used for symptoms, and long use has stomach and kidney risks."
+    },
+    {
+     "t": "Intra-articular steroid injection",
+     "why": "This is a more advanced step, for pain not controlled by simple measures."
+    },
+    {
+     "t": "Rest from exercise and a wheelchair",
+     "why": "Rest weakens the quadriceps and makes the joint less stable."
+    }
+   ],
+   "why": "The base of the treatment pyramid is for all patients: education, weight loss, exercise and lifestyle change. Losing weight lowers the load on the knee, and strong muscles support the joint. Drugs, injections and surgery follow if needed.",
+   "key": "First step in every OA patient: education, weight loss and exercise.",
+   "slides": [
+    28,
+    29,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p058b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 73-year-old man has knee osteoarthritis. He already does exercises and paracetamol did not help. He had a bleeding peptic ulcer last year. Which drug option is the most suitable next step for his pain?",
+   "correct": "Topical NSAID gel on the knee",
+   "wrong": [
+    {
+     "t": "Oral NSAID tablets twice a day",
+     "why": "These carry a high risk of another bleed after his recent ulcer."
+    },
+    {
+     "t": "Oral prednisolone every morning",
+     "why": "Systemic steroids are not a treatment for OA and have many side effects."
+    },
+    {
+     "t": "Weekly methotrexate tablets",
+     "why": "This treats rheumatoid arthritis; no drug is proven to change the course of OA."
+    }
+   ],
+   "why": "Topical NSAIDs are one of the drug options for OA and work well for a superficial joint such as the knee. Very little drug enters the blood, so the stomach risk is much lower. This matters after his bleeding ulcer.",
+   "key": "OA with peptic ulcer: choose a topical NSAID, not an oral one.",
+   "slides": [
+    28,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p036e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 65-year-old man with moderate knee osteoarthritis has read about \"washing the joint\" through an arthroscope. His knee has no locking and no loose body. What is the best advice about arthroscopic lavage?",
+   "correct": "It is not recommended for lack of proven benefit",
+   "wrong": [
+    {
+     "t": "It is the first surgical step before replacement",
+     "why": "Lavage does not replace or delay a needed arthroplasty."
+    },
+    {
+     "t": "It slows the loss of cartilage in early disease",
+     "why": "No treatment is proven to change the course of the disease."
+    },
+    {
+     "t": "It is best for patients who refuse injections",
+     "why": "Refusing injections does not make an ineffective operation useful."
+    }
+   ],
+   "why": "Arthroscopic lavage is not recommended in OA, because there is insufficient evidence that it works. Surgical options with a clear role are osteotomy, fusion and joint replacement.",
+   "key": "Arthroscopic lavage has no role in simple knee OA.",
+   "slides": [
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 58-year-old man with diabetes for 25 years has a swollen, deformed ankle with only little pain. He cannot feel a monofilament on either foot. X-ray shows severe joint destruction with bone fragments. ESR and white cell count are normal. What is the most likely diagnosis?",
+   "correct": "Charcot joint",
+   "wrong": [
+    {
+     "t": "Septic arthritis",
+     "why": "This gives severe pain, fever and raised inflammatory markers."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This is painful, affects several small joints and raises the ESR."
+    },
+    {
+     "t": "Gouty arthritis",
+     "why": "This gives very painful sudden attacks, and he has little pain."
+    }
+   ],
+   "why": "Loss of sensation lets repeated small injuries destroy the joint without pain. This severe variant of OA in neurological disease is the Charcot (neuropathic) joint. Diabetic neuropathy is the classic cause.",
+   "key": "Destroyed joint + little pain + neuropathy = Charcot joint.",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

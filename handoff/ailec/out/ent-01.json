@@ -4,6 +4,7 @@
  "slide_count": 50,
  "questions": [
   {
+   "n": 1,
    "stem": "A 58-year-old man who smokes has had a blocked feeling and reduced hearing in his right ear for 4 months. He has no pain or fever. The right drum is dull with an amber fluid level behind it. The left ear is normal. What is the most appropriate next step?",
    "correct": "Fibreoptic nasopharyngoscopy",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 41-year-old woman has had scanty, foul-smelling discharge from her left ear for a year, with worsening hearing and recent vertigo. Otoscopy shows a marginal perforation in the upper part of the drum filled with white keratin debris. What is the best management plan?",
    "correct": "CT scan, then tympano-mastoidectomy",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 26-year-old man has had repeated copious purulent discharge from his right ear for 5 months, usually after swimming. Otoscopy shows a central perforation of the drum with moist mucosa and no keratin. There is no vertigo and the face moves normally. What is the best initial treatment?",
    "correct": "Water precautions and antibiotic ear drops",
    "wrong": [
@@ -93,6 +96,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 30-year-old man was slapped on his right ear. He has mild hearing loss on that side, and otoscopy shows a perforation of the right drum. The left ear is normal. Which tuning fork result is expected?",
    "correct": "Rinne negative on the right, Weber to the right",
    "wrong": [
@@ -123,6 +127,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 33-year-old woman has slowly worsening hearing in both ears. She has no ear discharge or pain, and both drums look normal. A vibrating tuning fork is heard longer on the mastoid than in front of the ear on both sides. Which condition best explains these findings?",
    "correct": "Otosclerosis",
    "wrong": [
@@ -154,6 +159,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 60-year-old woman has gradual hearing loss and ringing in her left ear for one year, and she feels unsteady. Both drums are normal. Audiometry shows moderate sensorineural loss on the left and normal hearing on the right. Which investigation should be done next?",
    "correct": "MRI of the internal auditory canals",
    "wrong": [
@@ -183,6 +189,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 14-month-old girl has had a cold for 4 days. Today she has a temperature of 39.4 °C, cries and pulls her left ear. The left drum is red and bulging. She has no drug allergy and has taken no antibiotics recently. Which drug is the first choice?",
    "correct": "High-dose amoxicillin",
    "wrong": [
@@ -213,6 +220,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 3-year-old boy with acute otitis media has taken high-dose amoxicillin for 3 days. He still has fever of 39 °C and ear pain, and the drum is still red and bulging. The face is symmetrical and there is no swelling behind the ear. What is the best next step?",
    "correct": "Change to amoxicillin-clavulanate",
    "wrong": [
@@ -241,6 +249,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 6-year-old girl with acute otitis media develops weakness of the whole left side of her face, including the forehead. The left drum is red and bulging, and she has no swelling behind the ear. Besides antibiotics, which procedure is indicated?",
    "correct": "Myringotomy with ventilation tube",
    "wrong": [
@@ -268,6 +277,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 70-year-old man with poorly controlled diabetes has had severe deep right ear pain for 3 weeks, worse at night. Ear drops did not help. The canal has discharge and granulation tissue, and his ESR is 90 mm/h. The drum is intact. What is the most likely diagnosis?",
    "correct": "Necrotizing otitis externa",
    "wrong": [
@@ -299,6 +309,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 66-year-old diabetic woman has severe otitis externa with granulations in the canal. She now has weakness of the right side of her face and hoarseness. CT shows erosion of the skull base. Along with glucose control and canal cleaning, what is the main treatment?",
    "correct": "Intravenous antibiotics for at least 6 weeks",
    "wrong": [
@@ -328,6 +339,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 52-year-old woman has sudden spinning for less than a minute each time she rolls over in bed or looks up. Between attacks she is well, with normal hearing and no ringing. The Dix-Hallpike test on the right causes vertigo and nystagmus. What is the best treatment?",
    "correct": "Canalith repositioning (Epley) manoeuvre",
    "wrong": [
@@ -357,6 +369,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 69-year-old man with hypertension suddenly develops drooping of the right corner of his mouth. He can wrinkle both sides of his forehead equally. The ears and parotid glands are normal. Where is the lesion?",
    "correct": "Left supranuclear pathway",
    "wrong": [
@@ -385,6 +398,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 48-year-old man has severe left ear pain for 3 days, followed by weakness of the whole left face and vertigo. There are small blisters on the auricle and in the ear canal. Which treatment is most appropriate?",
    "correct": "Antiviral, steroid and eye protection",
    "wrong": [
@@ -414,6 +428,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 44-year-old man woke up two days ago with very poor hearing in his right ear and ringing. He had no trauma and takes no drugs. The drum is normal, Weber goes to the left, and audiometry shows a 50 dB loss at 3 neighbouring frequencies. What should be started now?",
    "correct": "High-dose oral steroids",
    "wrong": [
@@ -442,5 +457,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

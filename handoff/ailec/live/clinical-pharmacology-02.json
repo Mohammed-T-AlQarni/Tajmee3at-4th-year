@@ -1,0 +1,553 @@
+{
+ "lecture_id": "clinical-pharmacology-02",
+ "title": "Antihypertensive drugs",
+ "slide_count": 35,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 54-year-old woman has an average blood pressure of 134/84 mm Hg over two visits. She has no diabetes, kidney disease or cardiovascular disease, and her 10-year cardiovascular risk is 3%. What is the best initial management?",
+   "correct": "Lifestyle changes, then recheck in 3-6 months",
+   "wrong": [
+    {
+     "t": "One drug plus lifestyle, recheck in 1 month",
+     "why": "This is for stage 1 with diabetes, CKD, cardiovascular disease or 10-year risk of 7.5% or more."
+    },
+    {
+     "t": "Two drugs plus lifestyle, recheck in 1 month",
+     "why": "Two drugs are for stage 2, from 140/90 mm Hg."
+    },
+    {
+     "t": "No treatment, then recheck in 12 months",
+     "why": "A one-year recheck is for normal pressure below 120/80 mm Hg."
+    }
+   ],
+   "why": "A pressure of 134/84 is stage 1 hypertension. She has none of the conditions that need a drug at once, and her risk is low. She starts non-pharmacological therapy and is reassessed after 3-6 months; one drug is added if the pressure is still 130/80 or more.",
+   "key": "Stage 1 with low risk: lifestyle only, recheck in 3-6 months.",
+   "slides": [
+    3,
+    22,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p245c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 50-year-old man who smokes has an average blood pressure of 152/96 mm Hg on repeated visits. Glucose, lipids and kidney function are normal, and he already exercises regularly. Together with lifestyle advice, which drug treatment is most appropriate?",
+   "correct": "Lisinopril with hydrochlorothiazide",
+   "wrong": [
+    {
+     "t": "Lisinopril together with losartan",
+     "why": "An ACE inhibitor must not be combined with an ARB: risk of kidney injury and hyperkalemia."
+    },
+    {
+     "t": "Hydrochlorothiazide as a single drug",
+     "why": "One drug is for stage 1 with high risk; stage 2 starts with two drugs."
+    },
+    {
+     "t": "Atenolol together with hydralazine",
+     "why": "Neither a beta-blocker nor a direct vasodilator is a first-line class."
+    }
+   ],
+   "why": "A pressure of 140/90 or more is stage 2, which is treated with lifestyle changes plus two drugs, preferably in one pill. The two drugs should come from different first-line classes. An ACE inhibitor with a thiazide also balances the serum potassium.",
+   "key": "Stage 2 (≥140/90): start two first-line drugs of different classes, but not ACE inhibitor + ARB.",
+   "slides": [
+    12,
+    22,
+    24,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 59-year-old woman with type 2 diabetes has blood pressure of 144/92 mm Hg on two visits. Her urine albumin is raised, serum potassium is 4.1 mmol/L and eGFR is 62 mL/min. Which drug should be part of her first treatment?",
+   "correct": "Lisinopril",
+   "wrong": [
+    {
+     "t": "Amlodipine",
+     "why": "It is an option in diabetes, but it is not the preferred class when albuminuria is present."
+    },
+    {
+     "t": "Hydrochlorothiazide",
+     "why": "It is an option in diabetes, but it does not have the preference that albuminuria gives to an ACE inhibitor."
+    },
+    {
+     "t": "Metoprolol",
+     "why": "It has no special indication here and can mask the symptoms of hypoglycemia."
+    }
+   ],
+   "why": "Diabetes and albuminuria are the clues. ACE inhibitors, ARBs, calcium channel blockers and thiazides can all be used in diabetes, but an ACE inhibitor or ARB is preferred when albuminuria is present. The same choice applies in chronic kidney disease.",
+   "key": "Hypertension + diabetes with albuminuria, or CKD: ACE inhibitor or ARB.",
+   "slides": [
+    23,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p245b-48",
+    "b12-p252a",
+    "b12-p282a-79"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 61-year-old man started a new antihypertensive drug 5 weeks ago. He now has a dry cough that disturbs his sleep. He has no fever, wheeze or leg swelling, and his chest X-ray is normal. The drug is stopped. Which drug is the best replacement?",
+   "correct": "Losartan",
+   "wrong": [
+    {
+     "t": "Enalapril",
+     "why": "It is also an ACE inhibitor, so the cough would return."
+    },
+    {
+     "t": "Captopril",
+     "why": "It belongs to the same class as the drug that caused the cough."
+    },
+    {
+     "t": "Perindopril",
+     "why": "Changing to another drug of the ACE inhibitor class does not solve a class effect."
+    }
+   ],
+   "why": "A dry cough a few weeks after a new antihypertensive points to an ACE inhibitor. The cough is a class effect. An ARB such as losartan is the recommended alternative because it causes much less cough.",
+   "key": "ACE inhibitor cough: change to an ARB.",
+   "slides": [
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p243c",
+    "sh-clinical-pharmacology-07"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 57-year-old woman develops swelling of the lips and tongue while taking enalapril. The drug is stopped and she recovers. She has albuminuria, and the team would like to use valsartan later. How long after stopping enalapril can valsartan be given?",
+   "correct": "6 weeks",
+   "wrong": [
+    {
+     "t": "36 hours",
+     "why": "This is the gap between an ACE inhibitor and sacubitril/valsartan, not after angioedema."
+    },
+    {
+     "t": "2 weeks",
+     "why": "This is too early after ACE inhibitor angioedema."
+    },
+    {
+     "t": "4 weeks",
+     "why": "This is how long a mineralocorticoid antagonist is stopped before aldosterone testing."
+    }
+   ],
+   "why": "She had angioedema from an ACE inhibitor, so no ACE inhibitor may be used again. An ARB can be given, but only 6 weeks after the ACE inhibitor was stopped. Do not mix this up with the 36-hour gap for sacubitril/valsartan.",
+   "key": "ACE inhibitor angioedema: ARB after 6 weeks. ACE inhibitor and Entresto: 36 hours apart.",
+   "slides": [
+    14,
+    16,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p243c",
+    "sh-clinical-pharmacology-08"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 63-year-old woman takes four drugs for hypertension. For the last month both ankles have been swollen at the end of the day. She has no breathlessness, and her heart, liver and kidney tests are normal. Which of her drugs is the most likely cause?",
+   "correct": "Amlodipine",
+   "wrong": [
+    {
+     "t": "Losartan",
+     "why": "A RAAS blocker reduces this type of leg swelling; it does not cause it."
+    },
+    {
+     "t": "Indapamide",
+     "why": "A thiazide-type diuretic removes fluid; its problems are low sodium and potassium."
+    },
+    {
+     "t": "Bisoprolol",
+     "why": "Its typical effects are bradycardia, fatigue, depression and impotence."
+    }
+   ],
+   "why": "Leg edema without heart, liver or kidney disease suggests a drug effect. Dihydropyridine calcium channel blockers cause dose-related lower leg edema, and it is more common in women. Flushing, headache and reflex tachycardia are other effects.",
+   "key": "Dihydropyridine (amlodipine): dose-related ankle edema, more in women.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p249c",
+    "sh-clinical-pharmacology-09"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 56-year-old woman has ankle swelling since she started felodipine. Her blood pressure is still 142/88 mm Hg, and a second drug is needed. Adding which drug gives better control and also reduces the risk of this swelling?",
+   "correct": "Perindopril",
+   "wrong": [
+    {
+     "t": "Hydralazine",
+     "why": "This direct vasodilator causes peripheral edema itself."
+    },
+    {
+     "t": "Diltiazem",
+     "why": "This non-dihydropyridine calcium channel blocker can also cause peripheral edema."
+    },
+    {
+     "t": "Minoxidil",
+     "why": "This direct vasodilator causes edema and is an add-on for resistant cases only."
+    }
+   ],
+   "why": "Felodipine is a dihydropyridine, and its leg swelling is a known side effect. Combining it with a RAAS inhibitor, such as an ACE inhibitor or an ARB, reduces the risk of the swelling. It also adds a second first-line class for pressure control.",
+   "key": "Dihydropyridine + RAAS inhibitor: good combination, less leg swelling.",
+   "slides": [
+    18,
+    21,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p249c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 68-year-old man was started on a diuretic for hypertension. Four weeks later his tests show sodium 129 mmol/L, potassium 3.0 mmol/L, corrected calcium 10.9 mg/dL (8.5-10.5) and high uric acid. Which drug is he most likely taking?",
+   "correct": "Chlorthalidone",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "It also lowers potassium, but it increases calcium loss in urine, so serum calcium does not rise."
+    },
+    {
+     "t": "Spironolactone",
+     "why": "It keeps potassium in the body, so potassium would be normal or high."
+    },
+    {
+     "t": "Amiloride",
+     "why": "It is potassium-sparing and would not cause hypokalemia."
+    }
+   ],
+   "why": "Low sodium and low potassium can come from several diuretics, but the high calcium is the key. Thiazide and thiazide-type drugs lower sodium, potassium and magnesium. They raise calcium, uric acid and triglycerides.",
+   "key": "Thiazide: low Na, K, Mg; high calcium, uric acid, triglycerides.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p250a",
+    "sh-clinical-pharmacology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 66-year-old woman with osteoporosis is newly diagnosed with hypertension. She has no diabetes, kidney disease or heart disease. The doctor wants a first-line drug that also helps her body keep calcium. Which drug fits best?",
+   "correct": "Indapamide",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "A loop diuretic increases urinary calcium loss, which is bad for bone, and it is not first-line."
+    },
+    {
+     "t": "Ramipril",
+     "why": "It is first-line, but it has no calcium-saving effect."
+    },
+    {
+     "t": "Eplerenone",
+     "why": "It saves potassium, not calcium, and is used for aldosteronism or resistant hypertension."
+    }
+   ],
+   "why": "The osteoporosis points to a drug that reduces calcium loss in urine. Thiazide-type diuretics act on the distal tubule, where calcium is taken back, and serum calcium rises. Indapamide belongs to this group and is a first-line class.",
+   "key": "Hypertension + osteoporosis: thiazide-type diuretic.",
+   "slides": [
+    12,
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p072a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 30-year-old woman with chronic hypertension takes losartan. She plans to become pregnant in the next few months. Her blood pressure is 136/84 mm Hg and her kidney function is normal. Which drug should replace losartan?",
+   "correct": "Labetalol",
+   "wrong": [
+    {
+     "t": "Atenolol",
+     "why": "It is linked to fetal bradycardia, growth restriction and low birth weight."
+    },
+    {
+     "t": "Lisinopril",
+     "why": "ACE inhibitors must be avoided in pregnancy, like ARBs."
+    },
+    {
+     "t": "Spironolactone",
+     "why": "It may cause growth restriction and feminization of a male fetus."
+    }
+   ],
+   "why": "Losartan and all other ARBs must be stopped before pregnancy. Labetalol and extended-release nifedipine are the first-line drugs, and methyldopa is another safe choice. The trap is atenolol, a beta-blocker that is not safe in pregnancy.",
+   "key": "Pregnancy: labetalol or nifedipine ER first, methyldopa also safe. No ACE inhibitor, ARB, atenolol or MRA.",
+   "slides": [
+    28,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p249d",
+    "b12-p244b-89",
+    "sh-clinical-pharmacology-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 27-year-old woman at 33 weeks of pregnancy has a blood pressure of 168/112 mm Hg. It is 166/110 mm Hg when repeated 15 minutes later. She has no symptoms. How quickly should drug treatment lower her pressure below 160/110 mm Hg?",
+   "correct": "Within 30-60 minutes",
+   "wrong": [
+    {
+     "t": "Within 6-12 hours",
+     "why": "This is too slow for severe-range pressure in pregnancy."
+    },
+    {
+     "t": "Within 24-48 hours",
+     "why": "Such a delay leaves the mother at risk of serious complications."
+    },
+    {
+     "t": "Within 5-10 minutes",
+     "why": "A drop this fast is not the goal; the time limit is 30-60 minutes."
+    }
+   ],
+   "why": "Severe-range pressure in pregnancy is 160 systolic or more, or 110 diastolic or more. It was confirmed on repeat within 15 minutes, so treatment is urgent even without symptoms. The pressure should be below 160/110 within 30-60 minutes.",
+   "key": "Pregnancy with BP ≥160/110 confirmed in 15 minutes: lower it within 30-60 minutes.",
+   "slides": [
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p244b-89"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 49-year-old woman with chronic kidney disease had stable blood pressure for years. After several new drugs were started two months ago, her pressure rose to 158/98 mm Hg. Volume status and kidney function have not changed. Which new drug is the most likely cause?",
+   "correct": "Erythropoietin",
+   "wrong": [
+    {
+     "t": "Ferrous sulfate",
+     "why": "Oral iron does not raise pressure; it matters because it reduces methyldopa absorption."
+    },
+    {
+     "t": "Calcitriol",
+     "why": "Active vitamin D is not on the list of drugs that cause hypertension."
+    },
+    {
+     "t": "Sevelamer",
+     "why": "This phosphate binder is not known to raise blood pressure."
+    }
+   ],
+   "why": "A new rise in pressure after a drug change should make you check for drug-induced hypertension. Erythropoietin is a recognized cause. Others are methylphenidate and amphetamines, NSAIDs, corticosteroids, oral contraceptives, decongestants, caffeine and cocaine.",
+   "key": "Drugs that raise BP: erythropoietin, methylphenidate, NSAIDs, steroids, contraceptive pills, decongestants.",
+   "slides": [
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p075a",
+    "b12-p249b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 65-year-old man takes a drug for hypertension and stable angina. He now has new constipation, and his dentist notes overgrowth of the gums. His heart rate is 56/min. Which drug is most likely responsible?",
+   "correct": "Verapamil",
+   "wrong": [
+    {
+     "t": "Nifedipine",
+     "why": "It can cause gum overgrowth, but it gives reflex tachycardia, and constipation points to verapamil."
+    },
+    {
+     "t": "Metoprolol",
+     "why": "It slows the heart, but it does not cause gum overgrowth."
+    },
+    {
+     "t": "Doxazosin",
+     "why": "This alpha-1 blocker does not cause gum overgrowth or a slow heart rate."
+    }
+   ],
+   "why": "Gum overgrowth can occur with both groups of calcium channel blockers. Constipation is more typical of verapamil, and the slow heart rate fits a non-dihydropyridine that acts on the heart. Dihydropyridines act on vessels and cause reflex tachycardia.",
+   "key": "Verapamil: constipation, gum overgrowth, slow heart rate.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-clinical-pharmacology-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 47-year-old man with uncomplicated hypertension needs his first drug. He has no angina, heart failure or arrhythmia. A trainee suggests four possible drugs. Which one does NOT belong to a first-line class for him?",
+   "correct": "Bisoprolol",
+   "wrong": [
+    {
+     "t": "Candesartan",
+     "why": "It is an ARB, one of the four first-line classes."
+    },
+    {
+     "t": "Perindopril",
+     "why": "It is an ACE inhibitor, one of the four first-line classes."
+    },
+    {
+     "t": "Amlodipine",
+     "why": "It is a long-acting dihydropyridine, one of the four first-line classes."
+    }
+   ],
+   "why": "The four first-line classes are ACE inhibitors, ARBs, long-acting dihydropyridines and thiazides. Beta-blockers are in the second group. They become a good choice with a compelling indication such as ischemic heart disease or heart failure with reduced ejection fraction.",
+   "key": "Beta-blockers are not first-line for uncomplicated hypertension.",
+   "slides": [
+    12,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p243b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 60-year-old man takes full doses of valsartan, amlodipine and chlorthalidone. His blood pressure is 154/94 mm Hg in clinic and also high at home. He takes his tablets correctly, and tests for secondary causes are negative. eGFR is 74 mL/min and potassium 4.0 mmol/L. Which drug should be added next?",
+   "correct": "Spironolactone",
+   "wrong": [
+    {
+     "t": "Hydralazine",
+     "why": "A direct vasodilator is a later step, after other classes have been tried."
+    },
+    {
+     "t": "Lisinopril",
+     "why": "He already takes an ARB, and an ACE inhibitor must not be added to it."
+    },
+    {
+     "t": "Furosemide",
+     "why": "A loop diuretic replaces the thiazide in CKD, but his eGFR is good."
+    }
+   ],
+   "why": "Pressure above goal on three classes including a diuretic, with good adherence and high home readings, is true resistant hypertension. A mineralocorticoid receptor antagonist is the common add-on when eGFR is 45 or more. Vasodilators come later.",
+   "key": "Resistant hypertension with eGFR ≥45: add spironolactone.",
+   "slides": [
+    14,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p252c-40"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 52-year-old woman with resistant hypertension had a fourth drug added 4 months ago. She now has new dark hair growth on her face and arms. Echocardiography, done for mild breathlessness, shows a pericardial effusion. Which drug is the most likely cause?",
+   "correct": "Minoxidil",
+   "wrong": [
+    {
+     "t": "Hydralazine",
+     "why": "It is also a direct vasodilator, but its typical problem is a lupus-like syndrome."
+    },
+    {
+     "t": "Clonidine",
+     "why": "Its main effects are sleepiness, dizziness and impotence, and rebound if stopped suddenly."
+    },
+    {
+     "t": "Methyldopa",
+     "why": "It can cause drug-induced lupus and hemolytic anemia, not hair growth."
+    }
+   ],
+   "why": "Hair growth together with a pericardial effusion is typical of minoxidil. It is a strong direct vasodilator and is used only as an add-on, with a diuretic and a beta-blocker. Hydralazine is in the same class but has a different typical side effect.",
+   "key": "Minoxidil: hirsutism and pericardial effusion. Hydralazine: lupus-like syndrome.",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p252c-40"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 58-year-old man is brought to hospital with severe breathlessness. His blood pressure is 218/128 mm Hg. He has crackles over both lungs, a chest X-ray showing pulmonary edema, and a new rise in creatinine. What is the correct classification?",
+   "correct": "Hypertensive emergency",
+   "wrong": [
+    {
+     "t": "Severe hypertension",
+     "why": "This has the same high pressure, but without acute organ damage."
+    },
+    {
+     "t": "Resistant hypertension",
+     "why": "This means above goal on three drugs, not an acute crisis with organ damage."
+    },
+    {
+     "t": "Stage 2 hypertension",
+     "why": "This is from 140/90 mm Hg and does not describe a crisis with organ failure."
+    }
+   ],
+   "why": "A pressure above 180/120 mm Hg is a hypertensive crisis. The next question is whether there is acute organ damage. Pulmonary edema and a rising creatinine show acute damage, so this is an emergency and not severe hypertension, the new name for urgency.",
+   "key": "BP >180/120: with acute organ damage = emergency; without = severe hypertension (old 'urgency').",
+   "slides": [
+    4,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 46-year-old man has clinic blood pressure of 124/76 mm Hg on three visits. Because of a strong family history, he had ambulatory monitoring, which shows an average of 146/92 mm Hg. He takes no drugs. What is the correct term for this pattern?",
+   "correct": "Masked hypertension",
+   "wrong": [
+    {
+     "t": "White coat hypertension",
+     "why": "This is the opposite: high in the clinic and normal at home."
+    },
+    {
+     "t": "Sustained hypertension",
+     "why": "This needs high readings both in the clinic and at home."
+    },
+    {
+     "t": "Isolated systolic hypertension",
+     "why": "This needs a diastolic pressure below 80 mm Hg, and his is 92."
+    }
+   ],
+   "why": "His clinic pressure is normal, but the ambulatory pressure is high. This pattern is masked hypertension. It is easily missed because the clinic reading looks safe.",
+   "key": "Masked: normal in clinic, high at home. White coat: high in clinic, normal at home.",
+   "slides": [
+    4,
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 18
+}

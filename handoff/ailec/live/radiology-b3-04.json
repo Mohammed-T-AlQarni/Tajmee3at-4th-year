@@ -1,0 +1,611 @@
+{
+ "lecture_id": "radiology-b3-04",
+ "title": "CNS imaging (part 2)",
+ "slide_count": 47,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 69-year-old man with atrial fibrillation has had weakness of the left face and arm since this morning. Non-contrast CT shows a dark, wedge-shaped area in the right frontal and parietal lobes. It involves both the cortex and the white matter and stays inside one arterial territory. What is the diagnosis?",
+   "correct": "Ischemic infarction",
+   "wrong": [
+    {
+     "t": "Vasogenic tumor edema",
+     "why": "Edema around a tumor spreads through the white matter and spares the cortex. It does not follow one artery."
+    },
+    {
+     "t": "Early brain abscess",
+     "why": "An abscess gives a ring-enhancing cavity and usually fever. It does not follow an arterial territory."
+    },
+    {
+     "t": "Intracerebral bleeding",
+     "why": "Fresh blood is bright on plain CT, not dark."
+    }
+   ],
+   "why": "Two clues make the diagnosis: the dark area fits the middle cerebral artery territory, and grey and white matter are both involved. This combination is very typical of infarction.",
+   "key": "Dark area + one arterial territory + grey and white matter together = infarction.",
+   "slides": [
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p030-q30",
+    "pr-rad3-p011-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 63-year-old woman has sudden loss of speech and right-sided weakness. Plain CT done 5 hours later shows a hypodense area in the left middle cerebral artery territory. What is happening in the tissue to make it look dark?",
+   "correct": "Water moves into the injured cells",
+   "wrong": [
+    {
+     "t": "Water leaks out of damaged capillaries",
+     "why": "This is vasogenic edema, seen around tumors and abscesses. It affects mainly the white matter."
+    },
+    {
+     "t": "Blood collects between the neurons",
+     "why": "Fresh blood would make the area bright, not dark."
+    },
+    {
+     "t": "Fluid is pushed out of the ventricles",
+     "why": "This is interstitial edema from hydrocephalus. It lies around the ventricles."
+    }
+   ],
+   "why": "Without oxygen the cell pumps fail and water enters the cells. This is cytotoxic edema. More water means lower density, so grey and white matter both become dark.",
+   "key": "Hypodensity in acute stroke = cytotoxic edema.",
+   "slides": [
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p003-q4"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 72-year-old man is scanned 2 hours after sudden right-sided weakness and aphasia. Plain CT shows no bleeding. The left lentiform nucleus has lost its sharp outline and cannot be separated from the tissue around it. Which artery is most likely blocked?",
+   "correct": "Middle cerebral artery",
+   "wrong": [
+    {
+     "t": "Anterior cerebral artery",
+     "why": "This artery supplies the medial frontal and parietal lobes. Leg weakness is the main sign."
+    },
+    {
+     "t": "Posterior cerebral artery",
+     "why": "This artery supplies the occipital lobe. Loss of half of the visual field is typical."
+    },
+    {
+     "t": "Posterior inferior cerebellar artery",
+     "why": "This artery supplies the lower cerebellum and lateral medulla, with vertigo and ataxia."
+    }
+   ],
+   "why": "A blurred lentiform nucleus is one of the earliest and most frequent CT signs of infarction. The basal ganglia are almost always involved when the middle cerebral artery is blocked.",
+   "key": "Blurred basal ganglia = early sign of MCA infarction.",
+   "slides": [
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p008-q3",
+    "pr-rad3-p005-q9"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 66-year-old woman has had left-sided weakness for 1 hour. On plain CT the brain tissue looks normal, but one short bright line runs along the course of the right middle cerebral artery. No contrast was given. What does this bright line represent?",
+   "correct": "A clot inside the artery",
+   "wrong": [
+    {
+     "t": "Bleeding around the artery",
+     "why": "Subarachnoid blood fills the cisterns and sulci. It is not one thin line along a vessel."
+    },
+    {
+     "t": "Slow flow of normal blood",
+     "why": "Flowing blood is less dense than clot and would look the same in both arteries."
+    },
+    {
+     "t": "Swelling of the insular cortex",
+     "why": "Loss of the insular ribbon is another early sign, but it makes the cortex darker."
+    }
+   ],
+   "why": "This is the dense MCA sign. Fresh thrombus is denser than flowing blood, so the vessel looks bright on plain CT. It can appear before any change in the brain. CT angiography then confirms the blockage.",
+   "key": "Bright MCA on non-contrast CT = thrombus in the vessel (dense MCA sign).",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p008-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 58-year-old man arrives 4 hours after a stroke. CT perfusion shows a large area with a long mean transit time. In most of this area blood flow is moderately low, but blood volume is normal. What does this pattern mean?",
+   "correct": "Threatened but living tissue",
+   "wrong": [
+    {
+     "t": "Dead tissue that cannot recover",
+     "why": "In the infarct core, both blood flow and blood volume are markedly reduced."
+    },
+    {
+     "t": "Normal tissue with an artefact",
+     "why": "Normal tissue has a normal transit time and normal blood flow."
+    },
+    {
+     "t": "Tissue that has started to bleed",
+     "why": "Bleeding is looked for on the plain CT. Perfusion maps do not show it this way."
+    }
+   ],
+   "why": "This is the penumbra. Vessels open widely, so blood volume stays near normal or rises even though flow is low. In the core, volume also falls. The aim of urgent treatment is to save the penumbra.",
+   "key": "Penumbra: MTT up, CBF moderately down, CBV normal or up. Core: CBV markedly down.",
+   "slides": [
+    5,
+    11,
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 54-year-old man has had mild left hand weakness for 3 hours. His CT and CT angiogram are normal. MRI is done to look for a small acute infarct. Which combination of signals would confirm it?",
+   "correct": "Bright on DWI and dark on ADC",
+   "wrong": [
+    {
+     "t": "Dark on DWI and bright on ADC",
+     "why": "This means water moves freely, the opposite of an acute infarct."
+    },
+    {
+     "t": "Bright on DWI and bright on ADC",
+     "why": "This is T2 shine-through, seen in older lesions or edema. It is not true restricted diffusion."
+    },
+    {
+     "t": "Dark on DWI and dark on ADC",
+     "why": "Dark on both is usually due to blood products or calcium, not fresh infarction."
+    }
+   ],
+   "why": "In an acute infarct, water is trapped inside swollen cells and cannot diffuse. DWI becomes bright and the ADC map becomes dark. MRI is slower than CT, but it is much more sensitive in the first hours.",
+   "key": "Acute infarct: DWI bright, ADC dark.",
+   "slides": [
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p011-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 57-year-old man stopped his blood pressure tablets 2 months ago. He has sudden occipital headache, repeated vomiting and cannot stand without falling to the right. His blood pressure is 224/118 mmHg. What is the non-contrast CT most likely to show?",
+   "correct": "A bright area inside the right cerebellum",
+   "wrong": [
+    {
+     "t": "A dark area inside the right cerebellum",
+     "why": "A dark area means infarction. Very high pressure, headache and vomiting point to bleeding."
+    },
+    {
+     "t": "A bright layer around the right cerebellum",
+     "why": "Blood outside the brain is extra-axial and mostly follows trauma."
+    },
+    {
+     "t": "A bright area in the left temporal lobe",
+     "why": "This would cause speech or memory problems, not falling to the right."
+    }
+   ],
+   "why": "Falling to one side and trouble standing point to the cerebellum on that side. Severe hypertension causes bleeding in the basal ganglia, pons and cerebellum. Fresh blood is bright on CT.",
+   "key": "Hypertension + headache + ataxia = bright cerebellar hemorrhage.",
+   "slides": [
+    4,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p030-q26",
+    "pr-rad3-p031-q31",
+    "pr-rad3-p030-q28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 79-year-old woman with mild memory loss has sudden confusion and a headache. She has never had high blood pressure and takes no blood thinners. CT shows a large bright area near the surface of the left parietal lobe, with normal basal ganglia. What is the most likely cause?",
+   "correct": "Cerebral amyloid angiopathy",
+   "wrong": [
+    {
+     "t": "Hypertensive small vessel disease",
+     "why": "This typically bleeds deep: basal ganglia, pons or cerebellum. She also has normal blood pressure."
+    },
+    {
+     "t": "Rupture of a saccular aneurysm",
+     "why": "An aneurysm bleeds mainly into the cisterns and sulci, not into one lobe."
+    },
+    {
+     "t": "Tearing of a middle meningeal artery",
+     "why": "This gives an epidural hematoma after head trauma, outside the brain."
+    }
+   ],
+   "why": "Site gives the cause. A lobar bleed in an old person with normal blood pressure suggests amyloid in the vessel walls. Other causes of lobar bleeding are venous infarct, vascular malformation and tumor.",
+   "key": "Deep bleed = hypertension; lobar bleed in an old normotensive patient = amyloid angiopathy.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p018-q3",
+    "pr-rad3-p030-q28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 46-year-old woman collapses after a sudden, very severe headache. She has had no trauma. Non-contrast CT shows bright material filling the basal cisterns, both Sylvian fissures and the sulci. What is the most common cause of this picture?",
+   "correct": "A ruptured aneurysm",
+   "wrong": [
+    {
+     "t": "Long-standing hypertension",
+     "why": "Hypertension usually causes bleeding inside the brain, such as in the basal ganglia."
+    },
+    {
+     "t": "Amyloid in vessel walls",
+     "why": "Amyloid causes bleeding in one lobe, mostly in old people."
+    },
+    {
+     "t": "Cocaine-related vasospasm",
+     "why": "Drug use can cause this bleeding, but it is one of the less common causes."
+    }
+   ],
+   "why": "Blood in the cisterns and sulci lies in the subarachnoid space. Without trauma, about 80% of these bleeds come from an aneurysm. The next step is to look for it with vessel imaging.",
+   "key": "Spontaneous subarachnoid hemorrhage: 80% are from an aneurysm.",
+   "slides": [
+    15,
+    16,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p030-q29",
+    "pr-rad3-p016-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 20-year-old man is hit on the side of the head by a cricket ball. He wakes up, talks normally for an hour, and then becomes drowsy. CT shows a bright collection against the inner skull. Its inner edge bulges towards the brain, so both surfaces are curved outwards. What is the diagnosis?",
+   "correct": "Epidural hematoma",
+   "wrong": [
+    {
+     "t": "Subdural hematoma",
+     "why": "A subdural collection is crescent-shaped. Its inner edge follows the surface of the brain."
+    },
+    {
+     "t": "Subarachnoid hemorrhage",
+     "why": "Subarachnoid blood spreads thinly into the sulci and cisterns and has no such shape."
+    },
+    {
+     "t": "Hemorrhagic contusion",
+     "why": "Contusions are patchy bright spots inside the brain, often in the frontal and temporal lobes."
+    }
+   ],
+   "why": "A collection that is convex on both sides (lens shape) lies between the skull and the dura. The dura is firmly attached at the sutures, so the blood cannot spread and it pushes inwards. A lucid interval fits.",
+   "key": "Lens-shaped (biconvex) = epidural.",
+   "slides": [
+    18,
+    19,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p004-q7",
+    "pr-rad3-p014-q12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "An 81-year-old woman who takes warfarin falls at home. CT shows a thin bright crescent that spreads along almost the whole right hemisphere, crosses the coronal suture and does not cross the midline. In which space is the blood?",
+   "correct": "Between the dura and the arachnoid",
+   "wrong": [
+    {
+     "t": "Between the skull and the dura",
+     "why": "This is the epidural space. The collection would be lens-shaped and would stop at the sutures."
+    },
+    {
+     "t": "Between the arachnoid and the pia",
+     "why": "This is the subarachnoid space. Blood would enter the sulci and cisterns."
+    },
+    {
+     "t": "Within the cortex under the pia",
+     "why": "This would be a contusion, which is inside the brain (intra-axial)."
+    }
+   ],
+   "why": "A crescent that spreads widely and crosses sutures is a subdural hematoma. The blood lies under the dura and is not stopped by the sutures. Falls in old people and anticoagulants are typical risks.",
+   "key": "Crescent that crosses sutures = subdural, between dura and arachnoid.",
+   "slides": [
+    19,
+    20,
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p018-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 23-year-old man was thrown from a rolling car. His GCS is 5, but the CT shows only two tiny bright dots in the white matter and no collection. MRI with a gradient-echo sequence shows many small black dots in the lobar white matter and corpus callosum. What is the diagnosis?",
+   "correct": "Diffuse axonal injury",
+   "wrong": [
+    {
+     "t": "Frontal lobe contusions",
+     "why": "Contusions lie in the cortex next to bone, as larger patchy bright areas on CT."
+    },
+    {
+     "t": "Multiple cavernomas",
+     "why": "Cavernomas also give black dots, but they do not explain deep coma right after a crash."
+    },
+    {
+     "t": "Acute lacunar infarcts",
+     "why": "These are small deep infarcts from small vessel disease in older patients, not after trauma."
+    }
+   ],
+   "why": "The coma is much worse than the CT. Fast rotation and sudden stopping stretch the axons and cause tiny bleeds. MRI grades it in three stages: lobar white matter, then corpus callosum, then brainstem.",
+   "key": "Deep coma + near-normal CT after high-speed trauma = diffuse axonal injury; use MRI (GRE).",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 28-year-old woman has had seizures since the age of 12 that begin with a rising feeling in the stomach and then staring. Three drugs have failed. Coronal MRI shows that the left hippocampus is small and bright on FLAIR. What is the most likely diagnosis?",
+   "correct": "Mesial temporal sclerosis",
+   "wrong": [
+    {
+     "t": "Focal cortical dysplasia",
+     "why": "This shows thick cortex with a blurred grey-white border, mostly outside the temporal lobe."
+    },
+    {
+     "t": "Herpes simplex encephalitis",
+     "why": "This is an acute illness with fever and confusion, and the temporal lobe is swollen, not small."
+    },
+    {
+     "t": "Temporal lobe ganglioglioma",
+     "why": "This tumor is usually a cyst with an enhancing nodule, often with calcification."
+    }
+   ],
+   "why": "A small hippocampus means loss of neurons, and a bright signal means gliosis. This is the most common cause of complex partial epilepsy in adults. Surgery stops the seizures in up to 80% of one-sided cases.",
+   "key": "Small + bright hippocampus = mesial temporal sclerosis.",
+   "slides": [
+    26,
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p004-q5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 9-year-old boy has focal seizures that do not respond to drugs. MRI shows an area of thick frontal cortex with a blurred border to the white matter. On FLAIR a bright band runs from this cortex down to the lateral ventricle. What is the most likely diagnosis?",
+   "correct": "Focal cortical dysplasia",
+   "wrong": [
+    {
+     "t": "Mesial temporal sclerosis",
+     "why": "This affects the hippocampus, which becomes small and bright. It is typical in adults."
+    },
+    {
+     "t": "Tuberous sclerosis complex",
+     "why": "Tuberous sclerosis gives many tubers and nodules along the ventricles, plus skin signs."
+    },
+    {
+     "t": "Cavernous hemangioma",
+     "why": "A cavernoma is a round popcorn-like lesion with a dark hemosiderin rim."
+    }
+   ],
+   "why": "The bright band from cortex to ventricle is the transmantle sign. With thick cortex and a blurred grey-white border, it points to this malformation. It is the most common cause of refractory extratemporal epilepsy, especially in children.",
+   "key": "Transmantle sign + blurred grey-white border = focal cortical dysplasia.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad3-p004-q5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 34-year-old man has his first seizure. T2 MRI shows a 2 cm round lesion in the right parietal lobe. Its centre is lobulated with mixed bright and dark signal, and a complete black rim surrounds it. There is no edema. What is the most likely diagnosis?",
+   "correct": "Cavernoma",
+   "wrong": [
+    {
+     "t": "Brain abscess",
+     "why": "An abscess has a smooth enhancing wall, a lot of edema and often fever."
+    },
+    {
+     "t": "Ganglioglioma",
+     "why": "This is typically a cyst with an enhancing nodule, without a complete dark rim."
+    },
+    {
+     "t": "Metastasis",
+     "why": "Metastases enhance, usually have much edema, and are rare at this age without known cancer."
+    }
+   ],
+   "why": "The mixed centre looks like popcorn. The black rim is hemosiderin from old small bleeds. Cavernomas are a known cause of epilepsy and may have a developmental venous anomaly nearby.",
+   "key": "Popcorn centre + dark hemosiderin rim on T2 = cavernoma.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p015-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 40-year-old woman and her brother both have cavernomas of the brain. Her CT is normal. The neurologist wants the MRI sequence that will find even the smallest lesions, seen as black dots larger than their real size. Which sequence is best?",
+   "correct": "Susceptibility-weighted imaging (SWI)",
+   "wrong": [
+    {
+     "t": "Diffusion-weighted imaging (DWI)",
+     "why": "DWI is best for acute infarction, where trapped water looks bright."
+    },
+    {
+     "t": "Fluid-attenuated sequence (FLAIR)",
+     "why": "FLAIR is best for bright lesions near CSF, such as multiple sclerosis plaques."
+    },
+    {
+     "t": "Contrast-enhanced T1 sequence (T1+C)",
+     "why": "This is best for tumors, abscesses and the draining venous anomaly."
+    }
+   ],
+   "why": "Old blood contains hemosiderin, which disturbs the magnetic field. T2* and SWI sequences make this look larger and blacker, called blooming. CT misses about half of cavernomas.",
+   "key": "Cavernoma or tiny old bleeds: T2*/SWI is the most sensitive (blooming).",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p015-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 17-year-old girl has temporal lobe epilepsy. MRI shows a cyst in the right temporal lobe with a small nodule on its wall that enhances with contrast. CT shows calcification in the nodule. Which tumor is most likely?",
+   "correct": "Ganglioglioma",
+   "wrong": [
+    {
+     "t": "Meningioma",
+     "why": "A meningioma is a solid extra-axial mass on the dura, typical in older women."
+    },
+    {
+     "t": "DNET",
+     "why": "This low-grade tumor also causes epilepsy, but calcification is much less common and helps to separate them."
+    },
+    {
+     "t": "Glioblastoma",
+     "why": "Glioblastoma is an aggressive tumor of older adults, with irregular ring enhancement and edema."
+    }
+   ],
+   "why": "A cyst with an enhancing wall nodule plus calcification is the typical picture. This is the most common tumor linked to temporal lobe epilepsy. Up to half of them calcify.",
+   "key": "Temporal epilepsy + cyst with enhancing nodule + calcification = ganglioglioma.",
+   "slides": [
+    27,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 44-year-old man has had frontal sinusitis for 3 weeks. He now has fever, vomiting and a weak right arm. Contrast CT shows a 4 cm dark lesion in the left frontal lobe with a thin, smooth, bright wall and wide edema around it. What is the most likely diagnosis?",
+   "correct": "Brain abscess",
+   "wrong": [
+    {
+     "t": "Brain metastasis",
+     "why": "A metastasis can also show a bright ring, but the wall is often thick and uneven, and fever is not expected."
+    },
+    {
+     "t": "Early cerebritis",
+     "why": "In early cerebritis there is no capsule or pus yet, so no complete ring is seen."
+    },
+    {
+     "t": "Arachnoid cyst",
+     "why": "This cyst is outside the brain, looks like CSF, and has no bright wall or edema."
+    }
+   ],
+   "why": "Sinus infection spread to the frontal lobe. The dark centre is pus and the smooth bright wall is the capsule. Infection passes from cerebritis to a capsule in about 10-14 days.",
+   "key": "Fever + smooth ring-enhancing lesion = brain abscess.",
+   "slides": [
+    39,
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p010-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 50-year-old man has 3 days of fever, strange behaviour and a seizure. FLAIR MRI shows high signal in the insula and medial temporal lobe, with normal basal ganglia. Which organism is the most likely cause?",
+   "correct": "Herpes simplex virus",
+   "wrong": [
+    {
+     "t": "Neisseria meningitidis",
+     "why": "This causes meningitis with neck stiffness. MRI shows no typical temporal lobe lesion."
+    },
+    {
+     "t": "Mycobacterium tuberculosis",
+     "why": "Tuberculosis is slower and affects the meninges at the skull base, often with hydrocephalus."
+    },
+    {
+     "t": "Staphylococcus aureus",
+     "why": "This bacterium causes abscesses, seen as ring-enhancing lesions."
+    }
+   ],
+   "why": "Fever with a change in behaviour and seizures means encephalitis, not only meningitis. The temporal lobe and insula are the typical sites for this virus. It is the most common cause of fatal sporadic viral encephalitis, so acyclovir should not wait.",
+   "key": "Fever + confusion + temporal lobe/insula signal = HSV encephalitis.",
+   "slides": [
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad3-p004-q5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 31-year-old woman had blurred vision in one eye last year and now has numb legs. FLAIR MRI shows several oval bright lesions in the white matter beside the lateral ventricles. They lie at a right angle to the ventricles. What is the most likely diagnosis?",
+   "correct": "Multiple sclerosis",
+   "wrong": [
+    {
+     "t": "Migraine white matter spots",
+     "why": "Migraine can give small white spots of uncertain meaning, but not attacks of visual loss and leg numbness."
+    },
+    {
+     "t": "Disseminated encephalomyelitis",
+     "why": "This disease (ADEM) is usually a single attack after an infection or vaccine, most often in children, with large lesions."
+    },
+    {
+     "t": "Small vessel ischemia",
+     "why": "This is seen in older patients with hypertension or diabetes, not in a young woman."
+    }
+   ],
+   "why": "There are two attacks at different times and at different places in the CNS. Oval lesions beside the ventricles are typical plaques. MRI shows white matter disease far better than CT.",
+   "key": "Young adult + attacks separated in time and place + periventricular oval lesions = MS.",
+   "slides": [
+    36,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p030-q27"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

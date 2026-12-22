@@ -1,0 +1,426 @@
+{
+ "lecture_id": "cardiac-surgery-01",
+ "title": "Introduction to cardiac surgery and surgical anatomy of the heart and great vessels",
+ "slide_count": 51,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 58-year-old man with severe aortic valve disease and three-vessel coronary disease is booked for combined valve replacement and bypass grafting on the heart-lung machine. Which incision is the standard approach for this operation?",
+   "correct": "Full median sternotomy",
+   "wrong": [
+    {
+     "t": "Posterolateral thoracotomy",
+     "why": "This is the usual open approach to the lung (for example lobectomy), not to the whole heart."
+    },
+    {
+     "t": "Anterolateral thoracotomy",
+     "why": "It gives limited access to one side of the chest; it is used mainly in emergency chest trauma."
+    },
+    {
+     "t": "Thoracoabdominal incision",
+     "why": "This is for injuries or disease that cross the diaphragm, such as lung plus spleen."
+    }
+   ],
+   "why": "The patient needs access to the aorta, the valve and all coronary territories. Splitting the sternum in the midline exposes the whole heart and great vessels. Minimally invasive and robotic approaches exist, but median sternotomy is the standard one.",
+   "key": "Open heart surgery = median sternotomy unless told otherwise.",
+   "slides": [
+    28,
+    29,
+    49
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p005d",
+    "b12-p007a-3",
+    "sh-cardiac-surgery-14"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 34-year-old woman is having surgical closure of a large atrial septal defect. The surgeon must stop the heart and open the right atrium. Cannulas are placed and she is connected to the heart-lung machine. What does this machine do during the repair?",
+   "correct": "Pumps and oxygenates blood for the whole body",
+   "wrong": [
+    {
+     "t": "Pumps blood to the brain and oxygenates it only",
+     "why": "The circuit perfuses the whole systemic circulation, not the brain alone."
+    },
+    {
+     "t": "Pumps blood to the lungs to keep gas exchange",
+     "why": "The lungs are bypassed; the machine does the gas exchange instead of them."
+    },
+    {
+     "t": "Pumps blood to the coronary arteries only",
+     "why": "The heart is usually stopped; the machine supports the whole body, not only the myocardium."
+    }
+   ],
+   "why": "Open cardiac surgery is done on-pump. The heart-lung machine replaces both organs in its name: the pump does the work of the heart and the oxygenator does the work of the lungs. This keeps all organs perfused while the heart is open.",
+   "key": "Cardiopulmonary bypass = systemic perfusion + oxygenation for the whole body.",
+   "slides": [
+    31,
+    32,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p004c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 67-year-old man with multivessel coronary disease unsuitable for stenting also has chronic kidney disease. The team wants to graft his coronary arteries while the heart keeps beating, without using the heart-lung machine. Which procedure is this?",
+   "correct": "Off-pump coronary bypass",
+   "wrong": [
+    {
+     "t": "On-pump coronary bypass",
+     "why": "This uses the heart-lung machine, which the team wants to avoid here."
+    },
+    {
+     "t": "Percutaneous angioplasty",
+     "why": "This is a catheter treatment, not grafting, and his disease is unsuitable for stenting."
+    },
+    {
+     "t": "Transcatheter implantation",
+     "why": "This is used to implant a valve through a catheter; it does not treat blocked coronary arteries."
+    }
+   ],
+   "why": "Grafting on a beating heart without the heart-lung machine is off-pump (closed, beating-heart) surgery. It is a way to avoid the effects of cardiopulmonary bypass in patients with other organ disease, such as renal failure.",
+   "key": "Beating heart + no heart-lung machine = off-pump CABG (OPCAB).",
+   "slides": [
+    31,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p008c-60",
+    "sh-cardiac-surgery-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "During coronary bypass surgery, the surgeon frees the left internal mammary artery from the inner chest wall and joins its end to a coronary artery beyond a tight stenosis. Which coronary artery is the classic target for this graft?",
+   "correct": "Left anterior descending artery",
+   "wrong": [
+    {
+     "t": "Posterior descending artery",
+     "why": "It lies on the inferior surface and is commonly grafted with a saphenous vein instead."
+    },
+    {
+     "t": "Distal right coronary artery",
+     "why": "It is on the right side, far from the left mammary artery; a vein graft is commonly used."
+    },
+    {
+     "t": "Obtuse marginal artery",
+     "why": "This lateral wall branch of the circumflex can be grafted, but it is not the classic LIMA target."
+    }
+   ],
+   "why": "The standard graft shown is LIMA to LAD. The left internal mammary artery runs behind the left side of the sternum, close to the LAD on the front of the heart. It is also the graft with the best long-term patency, so it is given to the most important artery.",
+   "key": "LIMA goes to LAD: the best conduit for the most important artery.",
+   "slides": [
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p010c",
+    "sh-cardiac-surgery-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "After coronary bypass surgery, a 60-year-old man is moved from the ICU to the ward with a chest drain connected to an underwater seal. The nurse asks where the drainage unit should be kept. What is the best advice?",
+   "correct": "About 100 cm below the patient",
+   "wrong": [
+    {
+     "t": "About 100 cm above the patient",
+     "why": "Above the chest, fluid from the bottle can siphon back into the chest."
+    },
+    {
+     "t": "At the level of the patient's chest",
+     "why": "There is no gravity drainage at this level, and fluid may return to the chest."
+    },
+    {
+     "t": "On the bed between the patient's legs",
+     "why": "This is a common mistake during transport; it is almost level with the chest."
+    }
+   ],
+   "why": "Chest drains work by gravity and a one-way water seal. Keeping the unit about 100 cm below the patient lets blood and air leave, and prevents fluid in the bottle from being sucked back during deep inspiration.",
+   "key": "Underwater-seal bottle: 100 cm (1 m) below the chest.",
+   "slides": [
+    47,
+    49
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p021d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A patient has a pleural drain connected to a single bottle. The end of the tube lies 2 cm under the water and bubbles appear when he coughs. A new nurse empties all the water from the bottle. Which function is lost first?",
+   "correct": "One-way seal against air entry",
+   "wrong": [
+    {
+     "t": "Collection of the drained blood",
+     "why": "The empty bottle can still collect blood; the danger is air going back."
+    },
+    {
+     "t": "Control of the suction strength",
+     "why": "This is the job of the third (manometer) bottle, not of the single-bottle water."
+    },
+    {
+     "t": "Measurement of the drained volume",
+     "why": "Volume can still be read on the bottle without any water in it."
+    }
+   ],
+   "why": "In the single-bottle system the tube ends about 2 cm below water. Air can bubble out of the chest but cannot return, so the water acts as a one-way valve. Without water, room air can enter the pleural space with each inspiration and cause a pneumothorax.",
+   "key": "Tube tip 2 cm under water = one-way valve: air out, not in.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "After valve surgery, a woman has a three-bottle chest drainage system connected to wall suction. The wall suction is turned up, but the suction reaching her chest does not change. What sets the strength of suction in this system?",
+   "correct": "Water level in the manometer bottle",
+   "wrong": [
+    {
+     "t": "Blood level in the collection bottle",
+     "why": "This bottle only traps drained fluid; its level does not set the negative pressure."
+    },
+    {
+     "t": "Tube length to the collection bottle",
+     "why": "Tube length is about position and gravity drainage, not control of suction."
+    },
+    {
+     "t": "Air bubbling in the water-seal bottle",
+     "why": "Bubbling here shows an air leak from the chest, not the suction setting."
+    }
+   ],
+   "why": "In the three-bottle system, the first bottle collects fluid, the second is the water seal and the third controls suction. The depth of the vent tube under the water in the third bottle equals the negative pressure. More wall suction only makes more bubbles.",
+   "key": "Three bottles: collection, water seal, suction control. Suction strength = water level.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "The cardiac team reviews four patients for surgery. One of them has a disease that belongs to the three main (most common) indications for cardiac surgery. Which patient is this?",
+   "correct": "A child with a large atrial septal defect",
+   "wrong": [
+    {
+     "t": "A man with an ascending aortic dissection",
+     "why": "It needs urgent surgery, but dissection is listed under the other indications."
+    },
+    {
+     "t": "A man with a stab wound to the ventricle",
+     "why": "Cardiac trauma is one of the other indications, not one of the main three."
+    },
+    {
+     "t": "A woman with end-stage pump failure",
+     "why": "Transplantation for heart failure is a less common, other indication."
+    }
+   ],
+   "why": "The three main indications are ischemic, valvular and congenital heart disease. An atrial septal defect is congenital. Endocarditis, dissection, aneurysm, transplantation and trauma are the other indications.",
+   "key": "Main 3 indications: ischemic, valvular, congenital heart disease.",
+   "slides": [
+    12,
+    13,
+    15,
+    16,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 62-year-old hypertensive man has sudden tearing back pain. CT shows a dissection that starts just beyond the left subclavian artery and continues below the diaphragm to the iliac arteries. The ascending aorta is normal. What is the DeBakey type?",
+   "correct": "DeBakey type IIIb",
+   "wrong": [
+    {
+     "t": "DeBakey type IIIa",
+     "why": "It also starts in the descending aorta, but it stays above the diaphragm."
+    },
+    {
+     "t": "DeBakey type II",
+     "why": "This type is limited to the ascending aorta, which is normal here."
+    },
+    {
+     "t": "DeBakey type I",
+     "why": "This type starts in the ascending aorta and extends along the whole aorta."
+    }
+   ],
+   "why": "DeBakey III spares the ascending aorta and begins in the descending aorta. When it is limited to the thorax it is IIIa. When it extends into the abdominal aorta, as here, it is IIIb.",
+   "key": "DeBakey: I = whole aorta, II = ascending only, IIIa = descending thoracic, IIIb = descending + abdominal.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p037c-33"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "Coronary angiography is done in a 55-year-old man before bypass surgery. The posterior descending artery (PDA) is seen arising as the terminal branch of the left circumflex artery. The right coronary artery is small and ends early. How is his coronary circulation described?",
+   "correct": "Left dominant",
+   "wrong": [
+    {
+     "t": "Right dominant",
+     "why": "Here the PDA would come from the right coronary artery, as in 70-80% of people."
+    },
+    {
+     "t": "Codominant",
+     "why": "Here both the right coronary and the circumflex would supply the PDA territory."
+    },
+    {
+     "t": "Left main dominant",
+     "why": "This is not a dominance type; dominance is named by the artery giving the PDA."
+    }
+   ],
+   "why": "Dominance is decided by the artery that gives the PDA. When it comes from the circumflex, the system is left dominant, seen in about 5-10% of people. Right dominance is the usual pattern.",
+   "key": "PDA from RCA = right dominant (70-80%); from LCx = left dominant (5-10%); both = codominant.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 11,
+   "stem": "A 59-year-old woman with angina has an 80% narrowing of the left anterior descending artery (LAD). On angiography it lies between the ostium and the first major septal perforator. How should the surgeon describe the site of this lesion?",
+   "correct": "Proximal LAD stenosis",
+   "wrong": [
+    {
+     "t": "Mid LAD stenosis",
+     "why": "The mid segment runs from the first perforator to the second diagonal (D2)."
+    },
+    {
+     "t": "Distal LAD stenosis",
+     "why": "The distal segment starts after the second diagonal and runs to the end."
+    },
+    {
+     "t": "Left main stenosis",
+     "why": "The left main is before the division into LAD and circumflex, so before the LAD ostium."
+    }
+   ],
+   "why": "The proximal LAD runs from its ostium to the first major septal perforator or the first diagonal, whichever comes first. This lesion is before the first perforator, so it is proximal. A proximal LAD lesion is important because it threatens a large part of the left ventricle.",
+   "key": "LAD: proximal = ostium to S1/D1; mid = S1 to D2; distal = after D2.",
+   "slides": [
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p010a",
+    "sh-cardiac-surgery-09"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 12,
+   "stem": "A 63-year-old man has a tight right coronary artery lesion. On the angiogram the lesion is after the first right ventricular branch and before the acute marginal branch. In which segment of the right coronary artery is the lesion?",
+   "correct": "Mid segment",
+   "wrong": [
+    {
+     "t": "Proximal segment",
+     "why": "This runs from the ostium only as far as the first main right ventricular branch."
+    },
+    {
+     "t": "Distal segment",
+     "why": "This runs from the acute margin of the heart to the crux."
+    },
+    {
+     "t": "Ostial segment",
+     "why": "An ostial lesion lies at the very origin of the artery from the aorta."
+    }
+   ],
+   "why": "The right coronary artery is divided by its branches. The part between the first right ventricular branch and the acute marginal branch is the mid segment. The distal part continues from the acute margin to the crux.",
+   "key": "RCA: proximal to 1st RV branch, mid to acute marginal, distal to the crux.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 13,
+   "stem": "A 66-year-old man has a lateral wall myocardial infarction. Angiography shows a blocked first obtuse marginal branch, and the surgeon plans a vein graft to it. From which artery does this branch arise?",
+   "correct": "Left circumflex artery",
+   "wrong": [
+    {
+     "t": "Left anterior descending artery",
+     "why": "The LAD gives diagonal and anterior septal branches, not obtuse marginals."
+    },
+    {
+     "t": "Right coronary artery",
+     "why": "It gives the acute marginal branch. The names acute and obtuse marginal are easily confused."
+    },
+    {
+     "t": "Posterior descending artery",
+     "why": "It runs in the posterior interventricular groove and gives inferior septal branches."
+    }
+   ],
+   "why": "Obtuse marginal branches come from the circumflex artery and supply the lateral wall of the left ventricle. The LAD gives the diagonals and septals. The acute marginal belongs to the right coronary artery.",
+   "key": "Obtuse Marginal = circumflex; Diagonal = LAD; Acute marginal = RCA.",
+   "slides": [
+    7,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 14,
+   "stem": "During aortic valve surgery, the aorta is opened and the surgeon looks at the three cusps and their sinuses. No coronary ostium is seen above one of the cusps, and this is normal. Which cusp is it?",
+   "correct": "Posterior cusp",
+   "wrong": [
+    {
+     "t": "Left cusp",
+     "why": "The left main coronary artery opens above this cusp."
+    },
+    {
+     "t": "Right cusp",
+     "why": "The right coronary artery opens above this cusp."
+    },
+    {
+     "t": "Anterior cusp",
+     "why": "The aortic valve has left, right and posterior cusps; the anterior cusp named here belongs to the mitral valve."
+    }
+   ],
+   "why": "The aortic valve has a left coronary, a right coronary and a posterior non-coronary cusp. The coronary arteries arise from the sinuses above the left and right cusps only.",
+   "key": "Aortic cusps: left coronary, right coronary, posterior = non-coronary.",
+   "slides": [
+    3,
+    4,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  }
+ ],
+ "max_n": 14
+}

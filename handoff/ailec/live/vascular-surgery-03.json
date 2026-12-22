@@ -1,0 +1,486 @@
+{
+ "lecture_id": "vascular-surgery-03",
+ "title": "Diabetic foot and gangrene",
+ "slide_count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 66-year-old man with diabetes smokes and gets calf pain after walking 100 m. He now has painful ulcers at the tips of two toes. The foot is cold, pale and hairless with shiny skin, and there are no calluses. Pedal pulses cannot be felt. What type of ulcer is this?",
+   "correct": "Ischemic ulcer",
+   "wrong": [
+    {
+     "t": "Neuropathic ulcer",
+     "why": "This is painless, on plantar pressure areas, with callus, a warm foot and normal pulses."
+    },
+    {
+     "t": "Venous ulcer",
+     "why": "This is a large shallow ulcer in the gaiter area with edema and dilated veins."
+    },
+    {
+     "t": "Pressure ulcer",
+     "why": "This lies over bony points such as the heel in a patient who does not move."
+    }
+   ],
+   "why": "Claudication, cold shiny hairless skin and absent pulses show arterial disease. Ischemic ulcers are painful and sit at the tips of the toes, where the blood supply is poorest. Capillary refill is delayed and the ABI is less than 0.9.",
+   "key": "Painful ulcer + tips of toes + cold foot + no pulses = ischemic ulcer.",
+   "slides": [
+    16,
+    72,
+    73
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p090b-15",
+    "b4-p091a-24",
+    "b12-p050a-15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 61-year-old woman with type 2 diabetes for 15 years has a punched-out ulcer under the first metatarsal head. She found it only when she saw blood on her sock. Which other finding fits best with this ulcer?",
+   "correct": "Callus around it and normal pulses",
+   "wrong": [
+    {
+     "t": "Loss of hair and shiny pale skin",
+     "why": "These are signs of poor arterial supply, as in an ischemic ulcer."
+    },
+    {
+     "t": "Severe pain at night in the toes",
+     "why": "Rest pain means critical ischemia; her ulcer is painless."
+    },
+    {
+     "t": "Brown skin and veins at the ankle",
+     "why": "These belong to a venous ulcer in the gaiter area."
+    }
+   ],
+   "why": "A painless ulcer on a plantar pressure area is a neuropathic (neurotrophic) ulcer. She cannot feel the pressure. The skin around it has callus and is dry and warm, and pulses and capillary refill are normal if there is no arterial disease.",
+   "key": "Neuropathic ulcer: painless, plantar pressure point, callus, warm, pulses present.",
+   "slides": [
+    27,
+    47,
+    72,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p090b-18",
+    "b4-p091a-25",
+    "b12-p050c-25",
+    "b12-p050a-18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 58-year-old man with diabetes has a foot ulcer that has not healed for 3 years in spite of debridement, dressings and antibiotics. The edges are raised and rolled outwards, and the floor is irregular. Pulses are normal. Which type of ulcer must be suspected?",
+   "correct": "Malignant ulcer",
+   "wrong": [
+    {
+     "t": "Neurotrophic ulcer",
+     "why": "Its edge is punched out with callus around it, not everted."
+    },
+    {
+     "t": "Traumatic ulcer",
+     "why": "This has a sloping edge at the site of an injury and heals with time."
+    },
+    {
+     "t": "Arterial ulcer",
+     "why": "This is small and deep, with absent pulses and a painful cold foot."
+    }
+   ],
+   "why": "An everted or rolled edge is the typical sign of a malignant ulcer. Failure to heal for years with correct treatment is also a warning sign. A biopsy of the edge is needed.",
+   "key": "Everted or rolled edge + chronic non-healing = malignant ulcer: take a biopsy.",
+   "slides": [
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p090b-16",
+    "b4-p090a-8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 55-year-old woman with type 1 diabetes for 30 years has a deformed right foot. The arch has collapsed and the sole is convex like the base of a rocking chair. She has no pain. X-ray shows destroyed, dislocated midfoot joints. What is the most likely diagnosis?",
+   "correct": "Chronic Charcot foot",
+   "wrong": [
+    {
+     "t": "Advanced osteoarthritis",
+     "why": "This is painful and does not usually destroy and dislocate the midfoot."
+    },
+    {
+     "t": "Chronic osteomyelitis",
+     "why": "This would usually have an ulcer, sinus or discharge over the infected bone."
+    },
+    {
+     "t": "Chronic tophaceous gout",
+     "why": "This gives painful attacks and tophi, with punched-out erosions."
+    }
+   ],
+   "why": "The joint has lost pain and position sense, so repeated small injuries destroy it. The result is a painless, deformed joint. Midfoot collapse with a rocker-bottom foot is the hallmark. Diabetic neuropathy is a common cause; others are tabes dorsalis, syringomyelia and leprosy.",
+   "key": "Painless deformed foot + rocker-bottom + joint destruction on X-ray = Charcot foot.",
+   "slides": [
+    32,
+    33,
+    34,
+    38,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p089b-125",
+    "b4-p089b-126",
+    "b4-p016c-217"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 52-year-old man with diabetic neuropathy has had a red, warm, swollen foot for 10 days. There is no ulcer or fever, and the white cell count and CRP are normal. X-ray is normal, and MRI shows bone marrow edema of the midfoot. What is the most important treatment now?",
+   "correct": "Immobilization without weight bearing",
+   "wrong": [
+    {
+     "t": "Intravenous antibiotics for cellulitis",
+     "why": "Acute Charcot is often mistaken for cellulitis; he has no signs of infection."
+    },
+    {
+     "t": "Early fusion of the midfoot joints",
+     "why": "Surgery is for severe deformity later, not for the hot early stage."
+    },
+    {
+     "t": "Custom shoes with normal walking",
+     "why": "Special shoes are used after the bones have healed."
+    }
+   ],
+   "why": "A hot swollen foot in a patient with neuropathy, without infection, is acute (stage 0) Charcot foot. X-ray is often normal at first, and marrow edema on MRI is the earliest sign. The bones are weak, so complete non-weight bearing prevents collapse.",
+   "key": "Hot swollen neuropathic foot, no infection = acute Charcot: immobilize, no weight bearing.",
+   "slides": [
+    36,
+    38,
+    39,
+    54,
+    55
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p089b-125",
+    "b4-p016c-217"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 60-year-old man with diabetes has a warm, swollen midfoot. X-ray shows bone fragmentation. The team cannot decide between Charcot foot and osteomyelitis. Which test helps most to separate these two conditions?",
+   "correct": "Labeled leukocyte scan",
+   "wrong": [
+    {
+     "t": "Technetium bone scan",
+     "why": "Uptake is increased in both conditions, so it does not separate them."
+    },
+    {
+     "t": "Repeat plain foot X-ray",
+     "why": "Bone destruction and fragments can be seen in both conditions."
+    },
+    {
+     "t": "Ankle-brachial index",
+     "why": "This measures arterial supply and tells nothing about bone infection."
+    }
+   ],
+   "why": "A bisphosphonate bone scan shows increased uptake in any active bone, so it is positive in both. Labeled white cells collect at the site of infection. A positive leukocyte scan therefore supports osteomyelitis.",
+   "key": "Charcot or osteomyelitis? Labeled leukocyte (white cell) scan.",
+   "slides": [
+    39
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p055a-1"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 70-year-old woman with long-standing diabetes and renal failure has an ulcer at the tip of a toe. The foot is cold and no pedal pulses are felt. The ankle-brachial index is 1.4 (normal 0.9-1.3). What is the best explanation for this result?",
+   "correct": "Calcified arteries that cannot be compressed",
+   "wrong": [
+    {
+     "t": "Good collateral flow through the foot arteries",
+     "why": "A cold, pulseless foot with a toe ulcer does not have good flow."
+    },
+    {
+     "t": "Neuropathic ulcer with a normal blood supply",
+     "why": "Neuropathic ulcers are plantar, and the foot is warm with pulses."
+    },
+    {
+     "t": "Arteriovenous shunts opened by neuropathy",
+     "why": "Shunts make the foot warm; they do not explain an ABI above normal."
+    }
+   ],
+   "why": "In diabetes and renal failure, the artery wall can calcify (medial calcification, Mönckeberg sclerosis). The cuff cannot close the stiff artery, so the ankle pressure looks too high. Do not trust a normal or high ABI here; use the toe-brachial index and other vascular tests.",
+   "key": "Diabetes or renal failure: ABI can be falsely normal or high because of calcified vessels.",
+   "slides": [
+    48,
+    70,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085c",
+    "b12-p048a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 63-year-old woman with diabetes has clawed toes, prominent metatarsal heads and thin small foot muscles. She does not feel light touch or vibration up to both ankles. Pulses are normal. Which type of neuropathy explains these findings?",
+   "correct": "Sensorimotor polyneuropathy",
+   "wrong": [
+    {
+     "t": "Pure autonomic neuropathy",
+     "why": "This gives dry skin and AV shunts, without muscle wasting or numbness."
+    },
+    {
+     "t": "Mononeuritis multiplex",
+     "why": "This affects separate single nerves and is not symmetrical."
+    },
+    {
+     "t": "Diabetic amyotrophy",
+     "why": "This gives painful weakness and wasting of the thigh muscles."
+    }
+   ],
+   "why": "She has a motor and a sensory problem on both sides. Motor nerve damage wastes the small foot muscles, so flexors and extensors are out of balance and the toes claw. Sensory loss hides the injury. Together they lead to callus and ulcers.",
+   "key": "Foot deformity (motor) + reduced sensation (sensory) = sensorimotor polyneuropathy.",
+   "slides": [
+    21,
+    22,
+    25,
+    27,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p050a",
+    "sh-vascular-surgery-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 57-year-old man with diabetes has very dry skin on both feet with deep cracks around the heels. The feet are warm with full veins and strong pulses. Muscle power and foot shape are normal. Damage to which nerves explains the dry, cracked skin?",
+   "correct": "Autonomic nerves",
+   "wrong": [
+    {
+     "t": "Sensory nerves",
+     "why": "Loss of these removes pain and touch, so injuries are not noticed."
+    },
+    {
+     "t": "Motor nerves",
+     "why": "Loss of these causes muscle wasting and claw toes."
+    },
+    {
+     "t": "Cranial nerves",
+     "why": "These do not supply the skin or glands of the feet."
+    }
+   ],
+   "why": "Autonomic nerves control sweat glands and small vessels. Their loss reduces sweating, so skin becomes dry and cracks, and bacteria enter. It also opens AV shunts: the foot is warm with full veins, but the capillaries of the skin receive less blood.",
+   "key": "Warm, dry, cracked diabetic foot = autonomic neuropathy (less sweat, AV shunts).",
+   "slides": [
+    23,
+    26,
+    27,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p050a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 68-year-old man with diabetes has numb feet and clawed toes. He now has an ulcer on the side of the big toe that does not hurt. The foot is cold and pale, pedal pulses are absent, and the ankle-brachial index is 0.5. How is this foot best described?",
+   "correct": "Neuroischemic foot",
+   "wrong": [
+    {
+     "t": "Purely neuropathic foot",
+     "why": "Neuropathy alone gives a warm foot with palpable pulses."
+    },
+    {
+     "t": "Purely ischemic foot",
+     "why": "An ischemic ulcer is painful, and ischemia does not cause numb clawed feet."
+    },
+    {
+     "t": "Acute Charcot foot",
+     "why": "This is a hot, swollen foot, usually without an ulcer or ischemia."
+    }
+   ],
+   "why": "He has both problems. Numbness, claw toes and a painless ulcer come from neuropathy. A cold pale foot, absent pulses and a low ABI come from atherosclerosis. Neuropathy hides the pain, so severe ischemia is easily missed.",
+   "key": "Diabetic foot is often mixed: neuropathy (numb, deformed) + ischemia (cold, no pulses). Always check pulses.",
+   "slides": [
+    3,
+    48,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-vascular-surgery-09"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 64-year-old woman with diabetes has a black, dry second toe. The line between black and healthy skin is clear. The rest of the foot is pink and warm, and she has no fever. Which Wagner grade is this foot lesion?",
+   "correct": "Grade 4",
+   "wrong": [
+    {
+     "t": "Grade 2",
+     "why": "This is a deep ulcer through skin, fat and ligaments, without bone or abscess."
+    },
+    {
+     "t": "Grade 3",
+     "why": "This is a deep ulcer with abscess or bone infection, without gangrene."
+    },
+    {
+     "t": "Grade 5",
+     "why": "This is gangrene of the whole foot with systemic effects."
+    }
+   ],
+   "why": "Black tissue is gangrene, which means grade 4 or 5. It is limited to one toe, so it is grade 4. Grade 5 is extensive gangrene of the complete foot.",
+   "key": "Wagner: 0 at risk, 1 superficial, 2 deep, 3 abscess/bone, 4 limited gangrene, 5 whole foot.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "In the slide table, the text for grade 3 repeats the text of grade 4 by mistake. In the Wagner classification, grade 3 is a deep ulcer with abscess or osteomyelitis."
+  },
+  {
+   "n": 12,
+   "stem": "A 72-year-old man with diabetes has a foul-smelling, black, wet foot. The necrosis covers the whole foot and passes the ankle. He is confused, with a temperature of 39.2 °C and a blood pressure of 88/50 mmHg. After resuscitation and IV antibiotics are started, what is the definitive treatment?",
+   "correct": "Urgent amputation",
+   "wrong": [
+    {
+     "t": "Local debridement",
+     "why": "This is for limited dead tissue in a foot that can be saved."
+    },
+    {
+     "t": "Bypass surgery",
+     "why": "Blood flow cannot save a foot that is already completely dead."
+    },
+    {
+     "t": "Daily dressings",
+     "why": "Dressings do not control the source of sepsis."
+    }
+   ],
+   "why": "This is extensive wet gangrene with sepsis (Wagner grade 5). The dead infected tissue is the source, so antibiotics alone fail. Amputation is indicated for uncontrolled infection and for extensive tissue destruction.",
+   "key": "Extensive or wet gangrene with sepsis = amputation.",
+   "slides": [
+    45,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p051a-29",
+    "b12-p047b",
+    "b12-p048d",
+    "b12-p046b-34"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 59-year-old woman with diabetes has a plantar ulcer covered with yellow dead tissue and surrounded by thick callus. The bone is not exposed. She has no fever, her pulses are normal, and her ABI is 1.0. What is the first step in treating the ulcer?",
+   "correct": "Debridement down to bleeding tissue",
+   "wrong": [
+    {
+     "t": "Dressing over the dead tissue only",
+     "why": "A dressing is needed, but it cannot work well over necrotic tissue and callus."
+    },
+    {
+     "t": "Amputation through the metatarsals",
+     "why": "This is for uncontrolled infection, osteomyelitis or extensive destruction."
+    },
+    {
+     "t": "Bypass of the leg arteries by graft",
+     "why": "Her pulses and ABI are normal, so she has no ischemia to treat."
+    }
+   ],
+   "why": "The treatment of a diabetic foot ulcer starts with surgical debridement. Callus, necrotic and infected tissue are removed until the wound bed is healthy and bleeds. Then come dressings, assessment for infection, and pressure relief.",
+   "key": "Diabetic ulcer: debride to a healthy bleeding bed → dressing → look for infection.",
+   "slides": [
+    59,
+    60,
+    61
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 65-year-old man with diabetes has had an ulcer under the fifth metatarsal head for 3 months. Bone is visible in the floor. X-ray shows periosteal reaction and destruction of the metatarsal head. Pulses are good. What is the most appropriate treatment?",
+   "correct": "Remove the infected bone, then IV antibiotics",
+   "wrong": [
+    {
+     "t": "Oral antibiotics for one week, then review",
+     "why": "Bone infection needs removal of the bone and IV drugs for good tissue levels."
+    },
+    {
+     "t": "Complete non-weight bearing in a cast only",
+     "why": "This is the treatment of acute Charcot foot without infection."
+    },
+    {
+     "t": "Balloon angioplasty, then simple dressings",
+     "why": "His pulses are good, so ischemia is not the reason for poor healing."
+    }
+   ],
+   "why": "Visible bone in an ulcer with periosteal reaction and bone destruction means osteomyelitis. The infected bone is removed surgically, followed by IV antibiotics. Diabetic foot infection is often caused by several organisms.",
+   "key": "Ulcer with exposed bone + periosteal reaction = osteomyelitis: remove bone + IV antibiotics.",
+   "slides": [
+    61,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p055a-1"
+   ],
+   "note": "IWGDF/IDSA guidelines (2023) accept antibiotics alone (6 weeks) in some forefoot osteomyelitis, but only without exposed bone or arterial disease. This patient has exposed bone."
+  },
+  {
+   "n": 15,
+   "stem": "A 62-year-old man with diabetes who smokes has had cramping pain in his calf after walking 250 m for 6 months. It stops when he rests. He has no rest pain and no ulcer, and his ABI is 0.7. What is the best first treatment?",
+   "correct": "Exercise, antiplatelet drug and risk control",
+   "wrong": [
+    {
+     "t": "Surgical bypass using his saphenous vein",
+     "why": "Bypass is for failure of exercise and drugs with severe limitation."
+    },
+    {
+     "t": "Balloon angioplasty and stent of the artery",
+     "why": "This is considered later or when the limb is threatened."
+    },
+    {
+     "t": "Intravenous heparin and clot removal",
+     "why": "This is for acute limb ischemia with sudden pain and a cold limb."
+    }
+   ],
+   "why": "Leg pain on walking that is relieved by rest is intermittent claudication from peripheral arterial disease. The limb is not threatened. Start with risk factor control (smoking, sugar, lipids, pressure), an antiplatelet drug, exercise and foot care.",
+   "key": "Claudication only: medical treatment + exercise first; revascularize if this fails or the limb is threatened.",
+   "slides": [
+    16,
+    51,
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085a",
+    "b4-p084e"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

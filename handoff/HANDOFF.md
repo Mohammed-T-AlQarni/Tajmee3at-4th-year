@@ -24,6 +24,14 @@ Tajme3at is a quiz website for 4th-year medical students. It is one page plus da
 
 Steps for each lecture: write (`ailec/out/<id>.json`), blind check by a different agent (`ailec/check/<id>.json`), publish.
 
+## 2b. The current job: slide pictures in the AI questions
+The owner confirmed that the doctors agreed to show pictures from their slides on the site. Pictures come from the slides ONLY, never from the web. All 152 lectures are included: Radiology and Pathology first, then every clinical lecture with useful pictures. Questions may be added, rewritten or deleted for this.
+- Rules: `ailec/PICS.md` (writers) and `ailec/PICCHECK.md` (checkers). Tool: `ailec/pics.py`.
+- A finished lecture has `ailec/picdone/<id>.json`; a checked one has `ailec/piccheck/<id>.json`.
+- `status.py` prints what is left and ready prompts for this job too.
+- `tools/pub_checked.sh` keeps the last published version (`ailec/live/`) of every lecture that is changed but not checked, so publishing is always safe.
+- Never change a question's number `n`: students' saved answers depend on it. `ailec/order.json` keeps the option order of published questions.
+
 ## 3. How to continue
 1. Run `status.py` (see above).
 2. Start one agent for each printed WRITER prompt. Each lecture is saved when finished, so a stop loses little.
@@ -38,7 +46,7 @@ If there is no tool for agents, do the prompts yourself, one by one.
 1. `cd /home/claude/work/tools && ./pub_checked.sh` builds `data/lecture_questions.js` from checked lectures only. The others show "Coming soon".
 2. `python3 test_site.py` must end with all tests passed (needs Playwright and Chrome).
 3. `./deploy.sh "message"` pushes the site and this handoff folder to GitHub. In a new chat, change the Claude-Session line in it first.
-4. Update the artifact: `get_artifact` for the live version, then `publish_files` with that base_version, shared_live "public", artifact_title "Tajme3at", files `index.html` and `data/lecture_questions.js` from `/home/claude/work/out/site/`.
+4. Update the artifact: `get_artifact` for the live version, then `publish_files` with that base_version, shared_live "public", artifact_title "Tajme3at", files `index.html`, `data/lecture_questions.js` and every new or changed picture in `assets/lec/` from `/home/claude/work/out/site/` (at most 256 files in one call).
 5. Open the live site to confirm, then report in a few simple lines.
 
 To save progress without publishing questions, run `./save_progress.sh "message"`.
@@ -60,5 +68,5 @@ To save progress without publishing questions, run `./save_progress.sh "message"
 - The website itself is the rest of the repo.
 
 ## 7. Ideas not started
-- More or harder questions for any lecture. Pictures inside the Radiology and Pathology AI questions (now described in words).
+- More or harder questions for any lecture.
 - Cataract radiation dose: Radiology B4 past questions use 0.5 Gy (ICRP), B2 and B3 use 5 Gy. Change if the lecture says otherwise.

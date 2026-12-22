@@ -1,0 +1,449 @@
+{
+ "lecture_id": "rheumatology-04",
+ "title": "Rheumatoid arthritis",
+ "slide_count": 61,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 46-year-old woman has 3 months of swelling in the MCP and PIP joints of both hands, with morning stiffness of 2 hours. CRP is 31 mg/L (normal <5). Rheumatoid factor is negative. Which antibody would best support the suspected diagnosis?",
+   "correct": "Anti-CCP (ACPA)",
+   "wrong": [
+    {
+     "t": "Anti-dsDNA",
+     "why": "This supports SLE. Her picture has no rash, ulcers or kidney disease."
+    },
+    {
+     "t": "Anti-centromere",
+     "why": "This is seen in limited systemic sclerosis with tight skin and telangiectasia."
+    },
+    {
+     "t": "Anti-Jo-1",
+     "why": "This is seen in polymyositis with muscle weakness and lung disease."
+    }
+   ],
+   "why": "Symmetrical arthritis of small hand joints with long morning stiffness is rheumatoid arthritis. RF can be negative, as its sensitivity is only 26-90%. Antibodies to citrullinated proteins (ACPA) count the same as RF in the 2010 criteria.",
+   "key": "RA: symmetrical MCP/PIP arthritis + long stiffness; a negative RF does not exclude it, so check anti-CCP.",
+   "slides": [
+    43,
+    46,
+    47,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p218c",
+    "b12-p213c",
+    "b12-p200a-4",
+    "sh-rheumatology-06"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 52-year-old woman is referred with possible rheumatoid arthritis of the hands. Swelling in which group of joints should make you look for another diagnosis?",
+   "correct": "Distal interphalangeal joints",
+   "wrong": [
+    {
+     "t": "Proximal interphalangeal joints",
+     "why": "PIP joints are among the most typical joints in RA."
+    },
+    {
+     "t": "Metacarpophalangeal joints",
+     "why": "MCP joints are typically swollen on both sides in RA."
+    },
+    {
+     "t": "Wrist and radiocarpal joints",
+     "why": "The wrist is commonly affected, and erosion of the ulnar styloid is typical."
+    }
+   ],
+   "why": "RA affects MCP, PIP, wrist and MTP joints. The DIP joints are not on its joint list, and they are even excluded from the joint count in the 2010 criteria. DIP disease suggests osteoarthritis or psoriatic arthritis.",
+   "key": "RA spares the DIP joints; DIP swelling = think OA or psoriatic arthritis.",
+   "slides": [
+    13,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p221a",
+    "sh-rheumatology-07"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 60-year-old man with rheumatoid arthritis for 15 years has pain in several joints of the central skeleton. Which joint is NOT usually affected by his disease?",
+   "correct": "Sacroiliac joint",
+   "wrong": [
+    {
+     "t": "Atlantoaxial joint",
+     "why": "This joint can be affected, and instability here can press on the spinal cord."
+    },
+    {
+     "t": "Cricoarytenoid joint",
+     "why": "This small joint of the larynx can be affected and cause hoarseness."
+    },
+    {
+     "t": "Temporomandibular joint",
+     "why": "This joint is on the list of central joints affected in RA."
+    }
+   ],
+   "why": "RA can involve the sternoclavicular, acromioclavicular, temporomandibular, atlantoaxial and cricoarytenoid joints, as well as hips and shoulders. It does not affect the sacroiliac joint, which is the joint of the spondyloarthropathies.",
+   "key": "Sacroiliitis is not RA; think of spondyloarthropathy.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p214a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 63-year-old woman with long-standing erosive rheumatoid arthritis is booked for knee replacement. She has had neck pain for 2 months and tingling in both hands. Which imaging is most important before she is intubated?",
+   "correct": "Flexion-extension X-ray of the neck",
+   "wrong": [
+    {
+     "t": "Ultrasound of both carotid arteries",
+     "why": "Carotid disease does not explain neck pain with tingling in both hands."
+    },
+    {
+     "t": "Standard X-ray of both the hands",
+     "why": "It would show erosions, but would not change the risk of intubation."
+    },
+    {
+     "t": "High-resolution CT scan of the chest",
+     "why": "This looks for interstitial lung disease, which does not cause her neck symptoms."
+    }
+   ],
+   "why": "RA can affect the atlantoaxial joint and make C1 slide on C2. Moving the neck during intubation could then compress the spinal cord. Lateral neck views show an increased gap in front of the odontoid.",
+   "key": "Long-standing RA + neck pain or tingling: exclude atlantoaxial subluxation before anesthesia.",
+   "slides": [
+    13,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 44-year-old woman has swelling of six small joints in both hands for 10 weeks. Anti-CCP is five times the upper limit of normal, and CRP is 24 mg/L (normal <5). No other disease explains the synovitis. What is her score in the 2010 ACR/EULAR criteria?",
+   "correct": "8 points",
+   "wrong": [
+    {
+     "t": "6 points",
+     "why": "This would leave out both the raised CRP and the duration of more than 6 weeks, which give one point each."
+    },
+    {
+     "t": "7 points",
+     "why": "This would miss one point, for example by scoring the antibody as low positive (2 points) instead of high positive (3 points)."
+    },
+    {
+     "t": "10 points",
+     "why": "This needs more than 10 joints, which gives 5 points instead of 3."
+    }
+   ],
+   "why": "Four to ten small joints give 3 points. An antibody more than three times the upper limit is high positive and gives 3 points. Abnormal CRP gives 1, and symptoms of 6 weeks or more give 1. The total is 8, which means definite RA.",
+   "key": "2010 RA criteria: joints 0-5, serology 0-3, CRP/ESR 0-1, duration 0-1; definite RA at 6 or more.",
+   "slides": [
+    52,
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide prints the cut-off as '>6/10'. The published 2010 ACR/EULAR criteria use 6 or more out of 10."
+  },
+  {
+   "n": 6,
+   "stem": "A 61-year-old man has had seropositive rheumatoid arthritis for 18 years. He now has repeated skin infections. The spleen is felt 4 cm below the costal margin, and neutrophils are 0.8 ×10⁹/L (normal 2-7.5). What is the most likely diagnosis?",
+   "correct": "Felty's syndrome",
+   "wrong": [
+    {
+     "t": "Still's disease",
+     "why": "It causes high fever, rash and a raised white cell count, with negative RF."
+    },
+    {
+     "t": "Sjögren's syndrome",
+     "why": "It causes dry eyes and dry mouth, not a large spleen with low neutrophils."
+    },
+    {
+     "t": "Reactive arthritis",
+     "why": "It follows a gut or urogenital infection and does not cause low neutrophils."
+    }
+   ],
+   "why": "The three parts are present: seropositive RA, splenomegaly and granulocytopenia. The low neutrophil count explains his repeated infections.",
+   "key": "Felty's = RA + large spleen + low neutrophils.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 22-year-old woman has had daily fever up to 39.5 °C for 2 weeks, with sore throat, wrist pain and a salmon-colored rash. The spleen is enlarged. White cells are 18 ×10⁹/L with 85% granulocytes. ANA, RF and blood cultures are negative. What is the most likely diagnosis?",
+   "correct": "Adult-onset Still's disease",
+   "wrong": [
+    {
+     "t": "Systemic lupus erythematosus",
+     "why": "ANA is almost always positive in SLE, and white cells are usually low."
+    },
+    {
+     "t": "Early rheumatoid arthritis",
+     "why": "RA does not usually give such high daily fever, rash and leukocytosis."
+    },
+    {
+     "t": "Felty's syndrome",
+     "why": "It needs long-standing seropositive RA and a low granulocyte count."
+    }
+   ],
+   "why": "Fever of at least 39 °C for a week, joint pain, rash and leukocytosis with more than 80% granulocytes are the major criteria. Sore throat, splenomegaly and negative ANA and RF are minor criteria. Infection and lymphoma must be excluded.",
+   "key": "High spiking fever + salmon rash + leukocytosis + negative ANA/RF = Still's disease.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p216a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 50-year-old man has rheumatoid arthritis with swollen wrists and MCP joints, high anti-CCP and early erosions on X-ray. Liver and kidney tests are normal. Which drug should be started to slow the joint damage?",
+   "correct": "Methotrexate",
+   "wrong": [
+    {
+     "t": "Naproxen",
+     "why": "NSAIDs reduce pain and stiffness but do not stop erosions."
+    },
+    {
+     "t": "Allopurinol",
+     "why": "This lowers uric acid in gout and has no role in RA."
+    },
+    {
+     "t": "Paracetamol",
+     "why": "This is an analgesic only and does not change the course of the disease."
+    }
+   ],
+   "why": "Only DMARDs change the course of RA. Methotrexate is given once a week at 10-25 mg, by mouth or under the skin. Analgesics, NSAIDs and short-term steroids are used for symptoms.",
+   "key": "RA with active disease: start a DMARD early, usually weekly methotrexate.",
+   "slides": [
+    56,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p219a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 58-year-old woman has taken the same tablets for rheumatoid arthritis for 9 years. She now has difficulty reading, and the eye doctor finds damage of the central retina. Which of her drugs is the most likely cause?",
+   "correct": "Hydroxychloroquine",
+   "wrong": [
+    {
+     "t": "Auranofin (oral gold)",
+     "why": "Its listed problems are diarrhea and hypersensitivity reactions, not retinopathy."
+    },
+    {
+     "t": "Sulfasalazine",
+     "why": "It can cause liver toxicity, low blood counts and hypersensitivity, not retinopathy."
+    },
+    {
+     "t": "Methotrexate",
+     "why": "It can cause liver toxicity, low blood counts and alveolitis, not retinal damage."
+    }
+   ],
+   "why": "Antimalarial drugs such as hydroxychloroquine can damage the retina, and the risk grows with years of use. This is why patients need regular eye checks.",
+   "key": "Hydroxychloroquine = retinopathy; methotrexate = liver, marrow and lung; ciclosporin = kidney and BP.",
+   "slides": [
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 47-year-old man with rheumatoid arthritis still has active disease on full-dose methotrexate. His doctor plans to add adalimumab. What must be done before the first dose?",
+   "correct": "Screening for latent tuberculosis",
+   "wrong": [
+    {
+     "t": "Baseline examination of the retina",
+     "why": "This is needed for hydroxychloroquine, not for a TNF blocker."
+    },
+    {
+     "t": "Measurement of serum uric acid",
+     "why": "Uric acid is followed in gout and is not needed before a biologic."
+    },
+    {
+     "t": "Testing for the HLA-B27 antigen",
+     "why": "HLA-B27 is linked to spondyloarthropathy and does not affect this decision."
+    }
+   ],
+   "why": "Adalimumab is a human monoclonal antibody that blocks TNF. The lecture lists infection, including tuberculosis, as the main risk of all TNF blockers. Latent TB must therefore be found and treated first.",
+   "key": "Before any TNF inhibitor: screen for latent TB.",
+   "slides": [
+    60
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 55-year-old woman with seropositive rheumatoid arthritis has not responded to two TNF inhibitors. Her rheumatologist chooses a drug that works by depleting B cells. Which drug is this?",
+   "correct": "Rituximab",
+   "wrong": [
+    {
+     "t": "Abatacept",
+     "why": "It blocks T-cell co-stimulation and does not deplete B cells."
+    },
+    {
+     "t": "Tocilizumab",
+     "why": "It blocks the interleukin-6 receptor."
+    },
+    {
+     "t": "Anakinra",
+     "why": "It blocks the interleukin-1 receptor."
+    }
+   ],
+   "why": "Rituximab is a chimeric antibody that removes B cells, the source of RF and ACPA. It is given as two infusions two weeks apart.",
+   "key": "Rituximab = B cell; abatacept = T cell; tocilizumab = IL-6R; anakinra = IL-1R; etanercept = TNF.",
+   "slides": [
+    59,
+    60
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "Four patients have new rheumatoid arthritis with the same number of swollen joints. Which antibody result predicts the most severe disease?",
+   "correct": "RF, ACPA and anti-CarP all positive",
+   "wrong": [
+    {
+     "t": "ANA positive with RF and ACPA negative",
+     "why": "ANA is positive in 30-40% of RA patients and does not predict severity."
+    },
+    {
+     "t": "RF weakly positive with ACPA negative",
+     "why": "A single weak antibody carries a lower risk than several antibodies together."
+    },
+    {
+     "t": "HLA-B51 positive with ACPA negative",
+     "why": "HLA-B51 is linked to Behçet's disease and not to the severity of RA."
+    }
+   ],
+   "why": "Patients who are positive for RF, ACPA and anti-CarP are called triple positive, and they have more severe outcomes. Homozygous shared epitope and low socioeconomic status also mean a poor prognosis.",
+   "key": "More RA antibodies = worse disease; ACPA is a poor prognostic marker.",
+   "slides": [
+    48,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p201b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 72-year-old man has a routine blood test that shows a weakly positive rheumatoid factor. He has no joint pain, swelling or morning stiffness. ESR is normal. What is the best interpretation?",
+   "correct": "A nonspecific result that can occur with age",
+   "wrong": [
+    {
+     "t": "Early rheumatoid arthritis that needs a DMARD",
+     "why": "RA cannot be diagnosed without clinical synovitis in at least one joint."
+    },
+    {
+     "t": "Rheumatoid arthritis in complete remission",
+     "why": "He never had joint symptoms, and long remission occurs in less than 10%."
+    },
+    {
+     "t": "Sjögren's syndrome that needs a lip biopsy",
+     "why": "RF is often positive in Sjögren's, but he has no dry eyes or dry mouth."
+    }
+   ],
+   "why": "RF is found in up to 5% of normal people, and in 5-25% of people over 60. It also occurs in hepatitis, endocarditis and other infections. In people without arthritis its predictive value is low.",
+   "key": "RF alone is not RA: there must be synovitis.",
+   "slides": [
+    44,
+    45,
+    46,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 57-year-old woman with deforming arthritis of both hands has two firm, painless lumps under the skin over the back of the elbow. Which laboratory finding would you most expect?",
+   "correct": "Positive rheumatoid factor",
+   "wrong": [
+    {
+     "t": "Raised serum uric acid",
+     "why": "Tophi can appear at the elbow, but gout does not usually give symmetrical deforming hand arthritis."
+    },
+    {
+     "t": "Positive HLA-B27 antigen",
+     "why": "HLA-B27 goes with spondyloarthropathy, in which these nodules do not occur."
+    },
+    {
+     "t": "Positive anti-dsDNA titre",
+     "why": "This suggests SLE, in which arthritis is usually non-erosive and nodules are not typical."
+    }
+   ],
+   "why": "Firm painless lumps over the elbow in a patient with deforming hand arthritis are rheumatoid nodules. They occur in 20-30% of RA patients, and the lecture says that all of these patients have a positive RF.",
+   "key": "Rheumatoid nodules = seropositive RA.",
+   "slides": [
+    14,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p204a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 35-year-old woman whose mother and sister have rheumatoid arthritis asks about her own genetic risk. Which genetic marker has the strongest association with this disease?",
+   "correct": "HLA-DRB1",
+   "wrong": [
+    {
+     "t": "HLA-B27",
+     "why": "This is the marker of ankylosing spondylitis and related diseases."
+    },
+    {
+     "t": "HLA-B51",
+     "why": "This is the marker of Behçet's disease."
+    },
+    {
+     "t": "HLA-DR3",
+     "why": "The SLE lecture links HLA-DR2 and DR3 to lupus."
+    }
+   ],
+   "why": "HLA-DRB1 is the most important genetic association, mainly the *0401 and *0404 alleles that were earlier grouped as DR4. These alleles share a short amino acid sequence called the shared epitope.",
+   "key": "RA = HLA-DRB1 (DR4), shared epitope; two copies mean worse prognosis.",
+   "slides": [
+    5,
+    6,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p214a"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

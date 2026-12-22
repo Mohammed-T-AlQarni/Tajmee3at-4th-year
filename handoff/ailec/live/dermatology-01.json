@@ -1,0 +1,450 @@
+{
+ "lecture_id": "dermatology-01",
+ "title": "Structure and function of the skin",
+ "slide_count": 50,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 38-year-old woman has a deep skin biopsy. The pathologist describes the largest part of the dermis, just above the fat, made of dense irregular connective tissue with thick type I collagen bundles and elastic fibres. Which layer gives the skin its tensile strength in this way?",
+   "correct": "Reticular dermis",
+   "wrong": [
+    {
+     "t": "Papillary dermis",
+     "why": "It is the superficial part, with thin loose connective tissue, thin collagen fibres and many capillaries."
+    },
+    {
+     "t": "Stratum spinosum",
+     "why": "It is an epidermal layer of keratinocytes joined by desmosomes and has no collagen bundles."
+    },
+    {
+     "t": "Subcutaneous tissue",
+     "why": "It lies below the dermis and is made of fat lobules that cushion and insulate."
+    }
+   ],
+   "why": "The clues are the deep position next to the fat and the thick type I collagen bundles. The reticular dermis is the largest part of the dermis. Collagen resists tension and elastic fibres give recoil, so this layer gives strength and elasticity.",
+   "key": "Reticular dermis = deep, thick type I collagen: strength and elasticity.",
+   "slides": [
+    20,
+    25,
+    26,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p034d",
+    "sh-dermatology-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 76-year-old man has tense itchy blisters on the trunk and thighs. Immunofluorescence shows autoantibodies against the junctions that fix basal keratinocytes to the basement membrane. At which level does his skin split?",
+   "correct": "Subepidermal, below the basal layer",
+   "wrong": [
+    {
+     "t": "Intraepidermal, in the spinous layer",
+     "why": "This is the level in pemphigus vulgaris, where antibodies attack desmosomes between keratinocytes."
+    },
+    {
+     "t": "Subcorneal, in the granular layer",
+     "why": "A split this high does not fit damage at the basement membrane."
+    },
+    {
+     "t": "Intradermal, in the papillary dermis",
+     "why": "The hemidesmosomes sit at the dermoepidermal junction, not inside the papillary dermis."
+    }
+   ],
+   "why": "An elderly patient with tense blisters suggests bullous pemphigoid. The junctions under attack are hemidesmosomes, which hold the basal cells on the basement membrane. When they fail, the whole epidermis lifts and the blister is subepidermal.",
+   "key": "Hemidesmosome antibodies = subepidermal blister = bullous pemphigoid.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-dermatology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 48-year-old woman has painful mouth erosions and flaccid skin blisters. Biopsy shows keratinocytes that have lost adhesion to each other (acantholysis), with an intraepidermal blister. Which structure is the target of her autoantibodies?",
+   "correct": "Desmosomes",
+   "wrong": [
+    {
+     "t": "Hemidesmosomes",
+     "why": "Antibodies here cause a subepidermal blister, as in bullous pemphigoid."
+    },
+    {
+     "t": "Gap junctions",
+     "why": "They connect basal cells but are not the target in this blistering disease."
+    },
+    {
+     "t": "Basement membrane",
+     "why": "Damage at this level would separate the whole epidermis, without acantholysis."
+    }
+   ],
+   "why": "Acantholysis means that keratinocytes separate from each other. This happens when antibodies target desmosomal proteins, mainly desmoglein. The blister forms inside the epidermis, as in pemphigus vulgaris.",
+   "key": "Desmoglein (desmosome) antibodies = acantholysis = intraepidermal blister = pemphigus vulgaris.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-dermatology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 3-year-old boy has very dry skin and itchy eczema in the elbow and knee folds. His father has asthma. An inherited defect of a protein in the keratohyalin granules allows water loss and entry of allergens. Which protein is most likely abnormal?",
+   "correct": "Filaggrin",
+   "wrong": [
+    {
+     "t": "Fibrillin",
+     "why": "It surrounds elastin in dermal elastic fibres and has no role in the epidermal barrier."
+    },
+    {
+     "t": "Desmoglein",
+     "why": "It is a desmosomal protein attacked by autoantibodies in pemphigus vulgaris."
+    },
+    {
+     "t": "Collagen",
+     "why": "It gives strength to the dermis and is not found in keratohyalin granules."
+    }
+   ],
+   "why": "Dry skin with flexural eczema and a family history of atopy points to atopic dermatitis. Filaggrin is in the keratohyalin granules of the stratum granulosum. When it is abnormal the barrier leaks water and lets irritants and allergens in.",
+   "key": "Atopic dermatitis = weak epidermal barrier, including filaggrin defects.",
+   "slides": [
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p236a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 30-year-old man has well-demarcated pink plaques with thick silvery scale on his back. Which change in the epidermis best explains the scaling?",
+   "correct": "Accelerated epidermal turnover time",
+   "wrong": [
+    {
+     "t": "Loss of desmosomal cell adhesion",
+     "why": "This gives acantholysis and blisters, as in pemphigus vulgaris, not scale."
+    },
+    {
+     "t": "Reduced filaggrin in granular cells",
+     "why": "This explains the dry leaky barrier of atopic dermatitis."
+    },
+    {
+     "t": "Decreased basal cell proliferation",
+     "why": "Psoriasis shows the opposite: basal cells divide faster and reach the surface sooner."
+    }
+   ],
+   "why": "Pink plaques with silvery scale are typical of psoriasis. Normal epidermal turnover takes several weeks. In psoriasis it is markedly faster, so keratinocytes build up on the surface as scale.",
+   "key": "Psoriasis: epidermal turnover is markedly accelerated, so scale forms.",
+   "slides": [
+    16,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235a-3",
+    "sh-dermatology-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 42-year-old accountant has rubbed an itchy area on the lower leg for two years. The skin there is now thick and leathery, and the normal skin lines are more obvious. What is the correct term for this secondary lesion?",
+   "correct": "Lichenification",
+   "wrong": [
+    {
+     "t": "Excoriation",
+     "why": "This is an injury of the epidermis from scratching, seen as linear or punctate marks."
+    },
+    {
+     "t": "Epidermal atrophy",
+     "why": "The epidermis becomes thin, wrinkled and shiny, which is the opposite of this lesion."
+    },
+    {
+     "t": "Hyperkeratotic scale",
+     "why": "This is a build-up of stratum corneum and does not itself exaggerate the skin lines."
+    }
+   ],
+   "why": "Chronic rubbing with thick skin and accentuated skin lines is lichenification. The lines stand out because the epidermis is thickened. Lichen simplex chronicus is the classic example.",
+   "key": "Rubbing + thick skin + prominent skin lines = lichenification.",
+   "slides": [
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p039a",
+    "sh-dermatology-03"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A biopsy is taken from a chronically rubbed, lichenified plaque on the neck of a 50-year-old woman. The report says that the epidermis itself is thickened. Which histological term describes this thickening?",
+   "correct": "Acanthosis",
+   "wrong": [
+    {
+     "t": "Acantholysis",
+     "why": "It sounds similar but means loss of adhesion between keratinocytes, as in pemphigus vulgaris."
+    },
+    {
+     "t": "Hyperkeratosis",
+     "why": "It means thickening of the stratum corneum only, seen clinically as scale."
+    },
+    {
+     "t": "Desquamation",
+     "why": "It is the normal shedding of corneocytes from the skin surface."
+    }
+   ],
+   "why": "Lichenification reflects thickening of the epidermis, and the term for this is acanthosis. Do not mix it with acantholysis, where cells separate and form a blister.",
+   "key": "Acanthosis = thick epidermis. Acantholysis = cells come apart.",
+   "slides": [
+    41,
+    13,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p037a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 7-year-old boy with atopic dermatitis has a pale area on his left cheek. It is 3 cm wide, well circumscribed and cannot be felt when a finger passes over it. Which term best describes this primary lesion?",
+   "correct": "Hypopigmented patch",
+   "wrong": [
+    {
+     "t": "Hypopigmented macule",
+     "why": "A macule is also flat, but it is smaller than 1 cm."
+    },
+    {
+     "t": "Hypopigmented plaque",
+     "why": "A plaque is larger than 1 cm but it is raised and can be felt."
+    },
+    {
+     "t": "Hypopigmented papule",
+     "why": "A papule is raised and smaller than 1 cm."
+    }
+   ],
+   "why": "Two steps give the answer: can you feel it, and how big is it? This lesion is flat and larger than 1 cm, so it is a patch.",
+   "key": "Flat: <1 cm macule, >1 cm patch. Raised: <1 cm papule, >1 cm plaque.",
+   "slides": [
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p228b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 70-year-old woman has several raised, circumscribed lesions on the forearm. Each is about 3 cm wide and filled with clear fluid. Which primary lesion is this?",
+   "correct": "Bulla",
+   "wrong": [
+    {
+     "t": "Vesicle",
+     "why": "It is also filled with fluid but measures less than 1 cm."
+    },
+    {
+     "t": "Pustule",
+     "why": "It contains purulent fluid from its onset and is usually less than 1 cm."
+    },
+    {
+     "t": "Nodule",
+     "why": "It is larger than 1 cm but it is a solid palpable lesion in the dermis or subcutis."
+    }
+   ],
+   "why": "The lesion is raised, holds clear fluid and is larger than 1 cm. This is a bulla. Size is the only difference from a vesicle.",
+   "key": "Clear fluid: <1 cm vesicle, >1 cm bulla.",
+   "slides": [
+    38,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-dermatology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 24-year-old woman develops itchy raised lesions 15 minutes after eating shrimp. They are pale in the centre with a red rim and disappear within hours. Which dermal cell releases the mediators responsible?",
+   "correct": "Mast cells",
+   "wrong": [
+    {
+     "t": "Fibroblasts",
+     "why": "They make collagen, elastic fibres and ground substance, not vasodilator mediators."
+    },
+    {
+     "t": "Macrophages",
+     "why": "They phagocytose and present antigen to T cells, which is not an immediate reaction."
+    },
+    {
+     "t": "Plasma cells",
+     "why": "They are sparse in normal dermis and do not release histamine."
+    }
+   ],
+   "why": "Short-lived pale swellings with a red rim are wheals, caused by dermal oedema. This is urticaria, an immediate-type hypersensitivity reaction. Mast cells in the papillary dermis release histamine and other vasodilators.",
+   "key": "Urticaria, angioedema, anaphylaxis = mast cells and histamine.",
+   "slides": [
+    22,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 45-year-old man has a painful leg lesion for two months. There is full-thickness loss of the epidermis that extends into the dermis. He asks if it will leave a mark. Which lesion does he have, and how does it usually heal?",
+   "correct": "Ulcer that heals with a scar",
+   "wrong": [
+    {
+     "t": "Erosion that heals with a scar",
+     "why": "An erosion is only partial loss of the epidermis, so this depth does not fit."
+    },
+    {
+     "t": "Fissure that heals without a scar",
+     "why": "A fissure is a linear cleft in dry thick skin, such as in hand dermatitis."
+    },
+    {
+     "t": "Ulcer that heals without a scar",
+     "why": "The name is right, but loss into the dermis usually leaves a scar."
+    }
+   ],
+   "why": "Depth decides the term. Loss of the full epidermis, with or without dermis, is an ulcer, and it usually heals with a scar. An erosion is a superficial moist lesion with partial epidermal loss.",
+   "key": "Erosion = partial epidermal loss. Ulcer = full-thickness loss and usually scars.",
+   "slides": [
+    40,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 29-year-old woman gets an itchy rash where a new nickel watch touches her wrist. The allergen first meets an antigen-presenting cell that lives mainly in the stratum spinosum. Which cell is this?",
+   "correct": "Langerhans cell",
+   "wrong": [
+    {
+     "t": "Merkel cell",
+     "why": "It is a mechanosensory cell of the basal layer that serves fine touch."
+    },
+    {
+     "t": "Melanocyte cell",
+     "why": "It makes melanin in the basal layer and gives it to keratinocytes."
+    },
+    {
+     "t": "Mast cell",
+     "why": "It lies in the papillary dermis and drives immediate-type reactions such as urticaria."
+    }
+   ],
+   "why": "The question describes the epidermal immune cell. Langerhans cells sit mainly in the stratum spinosum, pick up antigen and present it. This is their role in immune surveillance of the skin.",
+   "key": "Langerhans = antigen presenting, spinosum. Merkel = touch, basale.",
+   "slides": [
+    9,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 62-year-old farmer has loose, lax skin on the neck that does not return to its shape after it is stretched. Loss of which dermal component best explains the poor recoil?",
+   "correct": "Elastic fibres",
+   "wrong": [
+    {
+     "t": "Collagen fibres",
+     "why": "They are tough and hardly stretch, so their loss mainly reduces strength against tension."
+    },
+    {
+     "t": "Hyaluronic acid",
+     "why": "This main glycosaminoglycan holds water in the ground substance and gives no recoil."
+    },
+    {
+     "t": "Keratin filaments",
+     "why": "They are made by keratinocytes and belong to the epidermis, not the dermis."
+    }
+   ],
+   "why": "Recoil after stretching is elasticity. Elastic fibres have an elastin core surrounded by fibrillin. They are less tough than collagen but extremely elastic.",
+   "key": "Collagen = strength. Elastic fibres = recoil. Hyaluronic acid = water.",
+   "slides": [
+    23,
+    24,
+    25,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p034d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 15-year-old boy complains of a new unpleasant body odour from his armpits, worse after sport. Bacteria are feeding on the fat and protein in a skin secretion. Which structure produces it?",
+   "correct": "Apocrine glands",
+   "wrong": [
+    {
+     "t": "Eccrine glands",
+     "why": "They are the most abundant sweat glands and are found all over the body, not mainly in folds."
+    },
+    {
+     "t": "Sebaceous glands",
+     "why": "They also become active at puberty, but sebum lubricates and has antimicrobial properties."
+    },
+    {
+     "t": "Hair bulbs",
+     "why": "They are the site of hair cell division and do not secrete."
+    }
+   ],
+   "why": "The site is the axilla, and the secretion is rich in fat and protein. Apocrine glands are concentrated in the axillae and groin. Bacteria break down their secretion and cause the smell.",
+   "key": "Apocrine = axilla and groin, odour. Eccrine = everywhere, most abundant.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A pathologist receives an unlabelled skin sample. Between the stratum granulosum and the stratum corneum there is an extra epidermal layer. The sample most likely came from which site?",
+   "correct": "Sole of the foot",
+   "wrong": [
+    {
+     "t": "Skin of the eyelid",
+     "why": "This is thin skin and lacks the extra layer."
+    },
+    {
+     "t": "Front of the forearm",
+     "why": "This is thin hairy skin, so granulosum is followed directly by corneum."
+    },
+    {
+     "t": "Fold of the axilla",
+     "why": "This site is known for apocrine glands, not for the extra layer."
+    }
+   ],
+   "why": "The extra layer between granulosum and corneum is the stratum lucidum. It is found only in thick skin, which means the palms and soles.",
+   "key": "Basale, Spinosum, Granulosum, Lucidum (palms and soles only), Corneum.",
+   "slides": [
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

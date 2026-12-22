@@ -1,0 +1,421 @@
+{
+ "lecture_id": "cardiac-surgery-03",
+ "title": "Surgery for the aorta and aortic valve",
+ "slide_count": 38,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 60-year-old man with long-standing hypertension has sudden, severe, tearing chest pain that moves to the area between the shoulder blades. Blood pressure is 180/100 mmHg in the right arm and 140/85 mmHg in the left. The ECG is normal. What is the most likely diagnosis?",
+   "correct": "Acute aortic dissection",
+   "wrong": [
+    {
+     "t": "Acute myocardial infarction",
+     "why": "The pain is usually heavy and builds up, and the ECG often shows ischemic changes."
+    },
+    {
+     "t": "Acute pulmonary embolism",
+     "why": "It gives pleuritic pain, dyspnea and hypoxia, without a blood pressure difference between arms."
+    },
+    {
+     "t": "Acute viral pericarditis",
+     "why": "The pain is sharp, worse lying flat, and the ECG shows widespread ST elevation."
+    }
+   ],
+   "why": "Sudden onset is the key: it suggests dissection or impending rupture. Pain between the shoulder blades, hypertension and unequal arm pressures support a tear that involves the branches of the aorta.",
+   "key": "Sudden tearing chest pain to the back + hypertension = aortic dissection.",
+   "slides": [
+    18,
+    19,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p037c-33",
+    "b12-p275a-3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 58-year-old hypertensive woman has sudden interscapular pain. Her chest X-ray shows a widened mediastinum. She is hemodynamically stable. Which test should be done next to confirm the diagnosis?",
+   "correct": "Contrast CT of the aorta",
+   "wrong": [
+    {
+     "t": "Coronary angiography",
+     "why": "It shows the coronary arteries and wastes time here; the X-ray points to the aorta."
+    },
+    {
+     "t": "Ventilation-perfusion scan",
+     "why": "It is for pulmonary embolism, which does not widen the mediastinum."
+    },
+    {
+     "t": "Serial cardiac enzymes",
+     "why": "They look for infarction and cannot show the aortic wall or a flap."
+    }
+   ],
+   "why": "Sudden back pain with a wide mediastinum suggests an acute aortic syndrome. Imaging must show the flap and its extent, because this decides the treatment. CT with contrast is fast and shows the whole aorta; echo, MRI and aortography are the other options.",
+   "key": "Stable patient with suspected dissection = CT angiography of the aorta.",
+   "slides": [
+    19,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p012-q34",
+    "pr-rad1-p034-q24"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "CT in a 55-year-old man with sudden chest pain shows an intimal flap that begins just above the aortic valve and stops before the aortic arch. The arch and descending aorta are normal. How is this dissection classified?",
+   "correct": "Stanford type A, DeBakey type II",
+   "wrong": [
+    {
+     "t": "Stanford type A, DeBakey type I",
+     "why": "Type I is also Stanford A, but the dissection continues through the whole aorta."
+    },
+    {
+     "t": "Stanford type B, DeBakey type II",
+     "why": "Stanford B means that the ascending aorta is not involved, so it cannot go with DeBakey II."
+    },
+    {
+     "t": "Stanford type B, DeBakey type IIIa",
+     "why": "This is a dissection limited to the descending thoracic aorta."
+    }
+   ],
+   "why": "Stanford asks one question: is the ascending aorta involved? Here it is, so type A. DeBakey describes the extent: only the ascending aorta is type II.",
+   "key": "Stanford A = ascending involved (DeBakey I, II). Stanford B = not involved (DeBakey IIIa, IIIb).",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 62-year-old man has an acute dissection involving the ascending aorta. He is conscious with a blood pressure of 100/60 mmHg. The heart team wants to prevent rupture into the pericardium. What is the most appropriate definitive treatment?",
+   "correct": "Open replacement with a graft",
+   "wrong": [
+    {
+     "t": "Endovascular stent-graft",
+     "why": "This is used in the descending aorta, for example in complicated type B dissection."
+    },
+    {
+     "t": "Blood pressure control only",
+     "why": "This is the base of treatment for uncomplicated type B, but alone it is not enough in type A."
+    },
+    {
+     "t": "Transcatheter valve implantation",
+     "why": "This treats severe aortic stenosis; it does not repair a torn aorta."
+    }
+   ],
+   "why": "Dissection of the ascending aorta is Stanford type A. It can rupture, cause acute aortic valve leak or block branches to the brain. The torn segment is replaced by a tube graft in an open emergency operation.",
+   "key": "Type A (ascending) dissection = emergency open graft repair.",
+   "slides": [
+    24,
+    25,
+    27,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p037b-25"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 66-year-old man has a dissection that starts just distal to the left subclavian artery. Despite good blood pressure control, the pain continues and his left leg becomes cold and pulseless. What is the best treatment?",
+   "correct": "Thoracic endovascular stent-graft",
+   "wrong": [
+    {
+     "t": "Open ascending aortic replacement",
+     "why": "The ascending aorta is not involved, so replacing it does not treat the tear."
+    },
+    {
+     "t": "Continued blood pressure control",
+     "why": "This is right for an uncomplicated type B, but limb ischemia is a complication."
+    },
+    {
+     "t": "Transcatheter valve implantation",
+     "why": "This is for aortic stenosis; its name is easily confused with TEVAR."
+    }
+   ],
+   "why": "The dissection spares the ascending aorta, so it is type B. Continuing pain and a pulseless leg mean malperfusion, so it is complicated. A stent-graft (TEVAR) covers the tear and directs blood back to the true lumen.",
+   "key": "Complicated type B (distal to left subclavian) = TEVAR; type A = open surgery.",
+   "slides": [
+    24,
+    25,
+    27,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p007a-1",
+    "sh-cardiac-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 31-year-old tall man with long fingers and a dislocated lens has an ascending aortic aneurysm. A sample of the aortic wall shows loss of smooth muscle cells and broken elastic fibers. What is this process called?",
+   "correct": "Cystic medial degeneration",
+   "wrong": [
+    {
+     "t": "Atherosclerotic plaque formation",
+     "why": "This starts in the intima with lipid deposits and is typical of older smokers."
+    },
+    {
+     "t": "Granulomatous aortic inflammation",
+     "why": "Aortitis shows inflammatory cells and giant cells, not simple loss of elastic tissue."
+    },
+    {
+     "t": "Obliterative vasa vasorum disease",
+     "why": "This is the change seen in syphilitic aortitis."
+    }
+   ],
+   "why": "The media gives the aorta its elasticity and strength. In Marfan syndrome smooth muscle cells are lost and elastin is fragmented. The wall loses its recoil, so it dilates and can also dissect.",
+   "key": "Aneurysm basic pathology = cystic medial degeneration (loss of elastin and smooth muscle in the media).",
+   "slides": [
+    8,
+    9,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p050-q17",
+    "pr-path1-p014-q46"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 38-year-old man without hypertension or a family history has a 5 cm ascending aortic aneurysm found on echocardiography. The echo also shows a congenital heart abnormality that is known to predispose to this aneurysm. Which abnormality is most likely?",
+   "correct": "Bicuspid aortic valve",
+   "wrong": [
+    {
+     "t": "Atrial septal defect",
+     "why": "It overloads the right heart and is not linked to weakness of the aortic wall."
+    },
+    {
+     "t": "Patent foramen ovale",
+     "why": "It can allow paradoxical emboli, but it does not cause aortic dilatation."
+    },
+    {
+     "t": "Pulmonary valve stenosis",
+     "why": "It affects the right ventricular outflow and not the ascending aorta."
+    }
+   ],
+   "why": "A bicuspid aortic valve is listed among the predisposing factors because it is associated with fibrillin deficiency. The aortic wall itself is weak, so the ascending aorta can dilate even when the valve works well.",
+   "key": "Bicuspid aortic valve = look for an ascending aortic aneurysm.",
+   "slides": [
+    8,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 70-year-old smoker has three months of hoarseness. Laryngoscopy shows a paralysed left vocal cord with no laryngeal mass. Chest CT shows a large aneurysm of the aortic arch. Which structure is compressed?",
+   "correct": "Recurrent laryngeal nerve",
+   "wrong": [
+    {
+     "t": "Superior laryngeal nerve",
+     "why": "It leaves the vagus high in the neck, far from the aortic arch, and mainly changes pitch."
+    },
+    {
+     "t": "Left phrenic nerve",
+     "why": "Its compression would raise the left diaphragm and cause dyspnea, not hoarseness."
+    },
+    {
+     "t": "Cervical sympathetic chain",
+     "why": "Its compression gives Horner syndrome, with a small pupil and a drooping eyelid."
+    }
+   ],
+   "why": "The left recurrent laryngeal nerve loops under the aortic arch, so an arch aneurysm can stretch it and paralyse the left cord. Other pressure effects are dysphagia from the esophagus and stridor or dyspnea from the trachea.",
+   "key": "Thoracic aneurysm: hoarseness = recurrent laryngeal nerve, dysphagia = esophagus, stridor = trachea.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "Two months after a chest injury, a 40-year-old man has a localized swelling of the descending aorta on CT. The wall of the sac is made of adventitia and surrounding tissue around a thrombus, and the intima and media are broken. What is this lesion?",
+   "correct": "False aneurysm",
+   "wrong": [
+    {
+     "t": "True aneurysm",
+     "why": "All three layers of the wall would be stretched but intact."
+    },
+    {
+     "t": "Penetrating ulcer",
+     "why": "This is an ulcer in an atherosclerotic plaque that burrows into the media, without this type of sac."
+    },
+    {
+     "t": "Intramural hematoma",
+     "why": "This is blood inside the media with no outpouching beyond the wall."
+    }
+   ],
+   "why": "The number of wall layers separates the two types. A true aneurysm contains intima, media and adventitia. Here only adventitia and nearby tissue hold the clot, so it is a pseudoaneurysm, which often follows trauma.",
+   "key": "True aneurysm = all 3 layers; false aneurysm = clot held by adventitia and surrounding tissue.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 68-year-old man with a 6.5 cm thoracic aortic aneurysm has no symptoms and asks why surgery is advised now. He was told two years ago that the risk was very low at 4.5 cm. What is his approximate yearly risk of rupture now?",
+   "correct": "About 3.6% per year",
+   "wrong": [
+    {
+     "t": "About 0.3% per year",
+     "why": "This is the risk for an aneurysm of 4-5 cm, his size two years ago."
+    },
+    {
+     "t": "About 0.6% per year",
+     "why": "This only doubles the earlier risk; the real increase above 6 cm is about twelve times."
+    },
+    {
+     "t": "About 9.0% per year",
+     "why": "This is too high; the yearly rupture risk above 6 cm is about 3.6%."
+    }
+   ],
+   "why": "Rupture risk grows with diameter. It is about 0.3% per year at 4-5 cm and about 3.6% per year above 6 cm. Untreated large aneurysms can also dissect or cause death, so repair is advised even without symptoms.",
+   "key": "Aneurysm rupture risk: 0.3%/year at 4-5 cm, 3.6%/year above 6 cm.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 65-year-old man with hypertension and atherosclerosis is told that he has a thoracic aortic aneurysm. Before seeing the CT, the student is asked which part of the thoracic aorta is most often affected. What is the best answer?",
+   "correct": "Aortic root and ascending aorta",
+   "wrong": [
+    {
+     "t": "Aortic arch and its branches",
+     "why": "Arch aneurysms occur, but they are less common than ascending ones."
+    },
+    {
+     "t": "Descending thoracic aorta",
+     "why": "This is a common site, but it comes after the root and ascending aorta."
+    },
+    {
+     "t": "Aorta at the diaphragm level",
+     "why": "Thoracoabdominal aneurysms are a smaller group."
+    }
+   ],
+   "why": "About 60% of thoracic aortic aneurysms are in the aortic root or ascending aorta. This matters because these are treated by open graft replacement and may also involve the aortic valve.",
+   "key": "60% of thoracic aneurysms = root / ascending aorta.",
+   "slides": [
+    9,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 57-year-old woman with a type A dissection suddenly becomes breathless with bilateral basal crackles. There is a new early diastolic murmur at the left sternal edge. Which complication of the dissection explains these findings?",
+   "correct": "Aortic valve insufficiency",
+   "wrong": [
+    {
+     "t": "Hemorrhagic pericardial tamponade",
+     "why": "This gives raised neck veins, muffled heart sounds and clear lungs, not a diastolic murmur."
+    },
+    {
+     "t": "Coronary malperfusion with infarct",
+     "why": "This can cause lung congestion, but it does not explain an early diastolic murmur."
+    },
+    {
+     "t": "Aortic rupture into the pleura",
+     "why": "This gives shock and a dull chest with absent breath sounds on one side."
+    }
+   ],
+   "why": "When the dissection reaches the aortic root, the cusps lose their support and the valve leaks. Blood returns to the left ventricle in diastole, which gives the murmur and acute pulmonary edema.",
+   "key": "Dissection + new early diastolic murmur = acute aortic insufficiency (type A).",
+   "slides": [
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p006b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 63-year-old man is being treated for a type B dissection. On the second day he has severe diffuse abdominal pain, but the abdomen is soft. Lactate is 6 mmol/L (normal below 2). CT shows no free fluid around the aorta. What is the most likely complication?",
+   "correct": "Gut malperfusion",
+   "wrong": [
+    {
+     "t": "Aortic rupture",
+     "why": "Free blood around the aorta and a fall in blood pressure would be expected."
+    },
+    {
+     "t": "Limb malperfusion",
+     "why": "This gives a painful, cold and pulseless leg, not abdominal pain."
+    },
+    {
+     "t": "Perforated ulcer",
+     "why": "This gives a rigid abdomen with free gas, and it is not a complication of dissection."
+    }
+   ],
+   "why": "The dissection flap can block branches of the aorta. Severe pain with a soft abdomen and high lactate means intestinal ischemia. Brain, limbs and gut are the three territories to check in every patient with dissection.",
+   "key": "Dissection malperfusion: brain (stroke), limb (pulseless), gut (pain + high lactate).",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 72-year-old hypertensive woman has sudden severe back pain. CT shows a crescent of blood inside the wall of the descending aorta. There is no intimal tear, no flap and no ulcer. Which acute aortic syndrome is this?",
+   "correct": "Intramural hematoma",
+   "wrong": [
+    {
+     "t": "Aortic dissection",
+     "why": "It needs an intimal tear with a flap that separates true and false lumens."
+    },
+    {
+     "t": "Penetrating aortic ulcer",
+     "why": "The CT would show an ulcer crater through a plaque into the media."
+    },
+    {
+     "t": "Leaking aortic aneurysm",
+     "why": "The aorta would be dilated with blood outside the wall, not only inside it."
+    }
+   ],
+   "why": "Acute aortic syndrome includes dissection, penetrating ulcer, intramural hematoma and leaking aneurysm. All give similar sudden pain, so CT separates them. Blood within the media without a tear is an intramural hematoma.",
+   "key": "Blood in the wall with no tear = intramural hematoma; tear + flap = dissection; crater in plaque = penetrating ulcer.",
+   "slides": [
+    20,
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

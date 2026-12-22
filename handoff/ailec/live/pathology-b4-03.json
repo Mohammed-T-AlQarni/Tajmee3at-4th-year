@@ -1,0 +1,622 @@
+{
+ "lecture_id": "pathology-b4-03",
+ "title": "Malignant Lymphomas",
+ "slide_count": 59,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 38-year-old man has a single painless axillary lymph node for 8 months. He has no fever or weight loss. Biopsy shows vague nodules of small lymphocytes and histiocytes with scattered large cells that have folded, multilobated nuclei. The large cells are positive for CD20, CD45 and EMA and negative for CD30 and CD15. What is the diagnosis?",
+   "correct": "Nodular lymphocyte predominant Hodgkin lymphoma",
+   "wrong": [
+    {
+     "t": "Lymphocyte-rich classical Hodgkin lymphoma",
+     "why": "It also has many small lymphocytes, but its tumor cells are CD30 positive and CD20/CD45 negative, like all classical subtypes."
+    },
+    {
+     "t": "Mixed cellularity classical Hodgkin lymphoma",
+     "why": "Its background has eosinophils, plasma cells and neutrophils, and the tumor cells express CD30, not CD45."
+    },
+    {
+     "t": "Nodular sclerosis classical Hodgkin lymphoma",
+     "why": "This is typical of a young patient with a mediastinal mass, and its tumor cells are CD30 positive."
+    }
+   ],
+   "why": "The large cells with multilobated nuclei are popcorn (L&H) cells. They keep the B-cell markers CD20, CD79a and BCL6 with CD45 and EMA, and they lack CD30 and CD15. This profile is the opposite of classical Hodgkin lymphoma. A localized peripheral node in a man of 30-50 years also fits.",
+   "key": "Popcorn cells: CD45+, CD20+, CD79a+, EMA+, BCL6+ but CD30- and CD15-.",
+   "slides": [
+    23,
+    25,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p007-q19",
+    "pr-path4-p057-q34",
+    "pr-path4-p042-q4"
+   ],
+   "note": "The International Consensus Classification 2022 renamed this disease nodular lymphocyte predominant B-cell lymphoma. The WHO 5th edition still keeps the Hodgkin name used here."
+  },
+  {
+   "n": 2,
+   "stem": "A 24-year-old man has painless rubbery cervical nodes and night sweats. Node biopsy shows scattered giant cells with two nuclei, each with a large eosinophilic nucleolus, in a background of small lymphocytes, eosinophils and plasma cells. Which marker is the most reliable one to highlight these giant cells?",
+   "correct": "CD30",
+   "wrong": [
+    {
+     "t": "CD15",
+     "why": "It is often positive too, but to a lesser extent than CD30, so it is the less reliable of the two."
+    },
+    {
+     "t": "CD20",
+     "why": "This B-cell marker is negative in classical Hodgkin cells. It is positive in the popcorn cells of the nodular lymphocyte predominant type."
+    },
+    {
+     "t": "CD45",
+     "why": "Leukocyte common antigen is negative in Reed-Sternberg cells, although the reactive lymphocytes around them express it."
+    }
+   ],
+   "why": "Giant cells with two mirror-image nuclei (owl-eye look) in a mixed inflammatory background are Reed-Sternberg cells of classical Hodgkin lymphoma. They are positive for CD30 and, less often, CD15. They are negative for CD45, CD20, CD79a, EMA and BCL6.",
+   "key": "Classical Hodgkin lymphoma: CD30+ (and usually CD15+), CD45- and CD20-.",
+   "slides": [
+    24,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p026-q88",
+    "pr-path4-p082-q75",
+    "pr-path4-p083-q77",
+    "b4-p075c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 63-year-old woman has slowly growing, painless cervical, axillary and inguinal nodes for over a year. CT shows a large spleen and the bone marrow is involved. Node biopsy shows many crowded nodules of uniform cells with faint mantle zones. FISH detects t(14;18). What is the diagnosis?",
+   "correct": "Follicular lymphoma",
+   "wrong": [
+    {
+     "t": "Mantle cell lymphoma",
+     "why": "It carries t(11;14) with cyclin D1 overexpression, affects mainly elderly men and behaves aggressively."
+    },
+    {
+     "t": "Marginal zone lymphoma",
+     "why": "It usually stays at a chronically inflamed extranodal site, and its translocation on the slides is t(1;14)."
+    },
+    {
+     "t": "Small lymphocytic lymphoma",
+     "why": "It is also indolent and widespread, but it shows deletion 13q14 or trisomy 12, not t(14;18)."
+    }
+   ],
+   "why": "The nodular pattern made of one monomorphous cell population, with t(14;18), indicates follicular lymphoma. It is the most common indolent lymphoma of adults, and it is usually disseminated to nodes, spleen and marrow at first diagnosis.",
+   "key": "Indolent, widespread, nodular pattern + t(14;18) = follicular lymphoma.",
+   "slides": [
+    48,
+    54,
+    55,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p033-q114",
+    "pr-path4-p055-q26",
+    "pr-path4-p082-q74"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 58-year-old man has an enlarged inguinal node. H&E shows a follicular pattern, and the pathologist is not sure whether the follicles are hyperplastic or neoplastic. Which immunohistochemical stain of the germinal centers will best separate the two?",
+   "correct": "BCL2",
+   "wrong": [
+    {
+     "t": "BCL6",
+     "why": "It is a germinal center marker, so it stains both reactive and neoplastic follicles and does not separate them."
+    },
+    {
+     "t": "BCL1",
+     "why": "Cyclin D1 (BCL1) supports mantle cell lymphoma. It is not expressed in either of these follicles."
+    },
+    {
+     "t": "CD20",
+     "why": "It marks B-cells, which form the follicles in both the reactive and the malignant condition."
+    }
+   ],
+   "why": "Normal germinal center cells do not express BCL2, so a reactive follicle shows a pale center with a stained mantle. In follicular lymphoma t(14;18) switches on BCL2 and the centers stain strongly.",
+   "key": "Germinal center BCL2: negative = reactive follicle, positive = follicular lymphoma.",
+   "slides": [
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p008-q21",
+    "pr-path4-p025-q84",
+    "pr-path4-p082-q73",
+    "pr-path4-p007-q18",
+    "pr-path4-p085-q83"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 70-year-old man has generalized lymphadenopathy and multiple bowel polyps made of small to medium B-cells. Cytogenetics shows t(11;14). By which mechanism does this translocation make the cells grow?",
+   "correct": "Cyclin D1 excess drives cells from G1 to S phase",
+   "wrong": [
+    {
+     "t": "BCL2 excess blocks apoptosis so cells accumulate",
+     "why": "This is the effect of t(14;18) in follicular lymphoma, where cells live too long instead of dividing fast."
+    },
+    {
+     "t": "C-MYC excess drives very rapid cell proliferation",
+     "why": "C-MYC on chromosome 8 is activated by t(8;14), the translocation of Burkitt lymphoma."
+    },
+    {
+     "t": "BCL6 excess is produced by the 3;14 translocation",
+     "why": "BCL6 overexpression from t(3;14) is one of the changes in diffuse large B-cell lymphoma."
+    }
+   ],
+   "why": "t(11;14) is the marker of mantle cell lymphoma. It puts the BCL1 gene of chromosome 11, which codes for cyclin D1, next to the Ig heavy chain gene of chromosome 14. Too much cyclin D1 pushes cells through the G1-S checkpoint.",
+   "key": "Mantle cell lymphoma: t(11;14) → BCL1/cyclin D1 → G1 to S.",
+   "slides": [
+    50,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p022-q72",
+    "pr-path4-p084-q79",
+    "g3-p145a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 60-year-old man has epigastric pain. Endoscopy shows a thick gastric fold, and biopsy shows a dense infiltrate of small lymphoid cells in the lamina propria that destroys glands. Curved bacilli are seen on the surface. Which cytogenetic change is associated with this tumor?",
+   "correct": "t(1;14)",
+   "wrong": [
+    {
+     "t": "t(8;14)",
+     "why": "This activates C-MYC and is linked to Burkitt lymphoma, an aggressive tumor mostly of children."
+    },
+    {
+     "t": "t(11;14)",
+     "why": "This is found in mantle cell lymphoma. It can involve the bowel, but it is not caused by H. pylori."
+    },
+    {
+     "t": "t(14;18)",
+     "why": "This activates BCL2 in follicular lymphoma, which arises in lymph nodes and not in inflamed mucosa."
+    }
+   ],
+   "why": "Chronic H. pylori gastritis with an infiltrate of small lymphoid cells is gastric MALT lymphoma, an indolent marginal zone tumor. The slides link it to t(1;14), which involves the BCL10 gene.",
+   "key": "H. pylori gastritis → MALT lymphoma → t(1;14), BCL10.",
+   "slides": [
+    49,
+    51,
+    56,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p022-q73",
+    "pr-path4-p012-q37"
+   ],
+   "note": "The slides call BCL10 a tumor suppressor gene that is mutated. In standard texts, t(1;14) causes overexpression of BCL10, which activates NF-kB."
+  },
+  {
+   "n": 7,
+   "stem": "A 55-year-old woman has taken levothyroxine for 12 years for hypothyroidism. Her thyroid biopsy at diagnosis showed dense lymphocytic infiltration with germinal centers and Hurthle cells. The gland has now started to enlarge on one side. Which lymphoma is she at particular risk of?",
+   "correct": "MALT (marginal zone) lymphoma",
+   "wrong": [
+    {
+     "t": "Mantle cell (cyclin D1) lymphoma",
+     "why": "It is usually nodal in elderly men, with GIT as its typical extranodal site. It is not linked to thyroiditis."
+    },
+    {
+     "t": "Burkitt (C-MYC driven) lymphoma",
+     "why": "It is linked to EBV, malaria and immunodeficiency, mainly in children."
+    },
+    {
+     "t": "Classical (CD30+) Hodgkin lymphoma",
+     "why": "It arises in lymph nodes, mostly cervical, and not in an organ with autoimmune inflammation."
+    }
+   ],
+   "why": "Her first biopsy describes Hashimoto thyroiditis. MALT lymphoma can develop in any organ with a persistent chronic lymphocytic infiltrate. Typical settings are H. pylori gastritis, Hashimoto thyroiditis and Sjögren sialoadenitis.",
+   "key": "Long-standing Hashimoto or Sjögren + new enlargement → think MALT lymphoma.",
+   "slides": [
+    8,
+    49,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p026-q89",
+    "pr-path4-p070-q37"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 6-year-old boy from a malaria area in Africa has a fast-growing abdominal mass that involves the viscera. EBV is detected in the tumor cells. Which molecular event is characteristic of this lymphoma?",
+   "correct": "C-MYC moved next to the Ig heavy chain gene",
+   "wrong": [
+    {
+     "t": "BCL2 moved next to the Ig heavy chain gene",
+     "why": "This is t(14;18) of follicular lymphoma, an indolent disease of older adults."
+    },
+    {
+     "t": "BCL1 moved next to the Ig heavy chain gene",
+     "why": "This is t(11;14) of mantle cell lymphoma, a disease of elderly men."
+    },
+    {
+     "t": "BCL6 moved next to the Ig heavy chain gene",
+     "why": "This is t(3;14), described in diffuse large B-cell lymphoma, mostly in older adults."
+    }
+   ],
+   "why": "A young African child with EBV, malaria exposure and an extranodal visceral mass has the African type of Burkitt lymphoma. Its translocation t(8;14) joins C-MYC of chromosome 8 to the Ig heavy chain gene of chromosome 14, so C-MYC is overexpressed.",
+   "key": "Burkitt = t(8;14) = C-MYC; African type: EBV+, malaria, extranodal.",
+   "slides": [
+    49,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "B-cell neoplasms are classified by the stage of normal B-cell development they resemble. Which of the following tumors corresponds to a post-germinal center B-cell?",
+   "correct": "Plasma cell myeloma",
+   "wrong": [
+    {
+     "t": "Mantle cell lymphoma",
+     "why": "It resembles naive B-cells of the mantle zone, so it is a pre-germinal center neoplasm."
+    },
+    {
+     "t": "Follicular lymphoma",
+     "why": "It copies normal germinal center B-cells (centrocytes and centroblasts)."
+    },
+    {
+     "t": "Burkitt lymphoma",
+     "why": "It is grouped with the germinal center neoplasms, together with follicular and Hodgkin lymphomas."
+    }
+   ],
+   "why": "After the germinal center reaction, centrocytes become either memory B-cells of the marginal zone or plasma cells that home to bone marrow. Tumors of these cells are post-germinal center neoplasms: marginal zone/MALT lymphoma, CLL/SLL, some DLBCL and plasma cell myeloma.",
+   "key": "Pre-GC: mantle cell. GC: follicular, Burkitt, Hodgkin. Post-GC: MALT, CLL/SLL, myeloma.",
+   "slides": [
+    12,
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p011-q34",
+    "pr-path4-p083-q78",
+    "pr-path4-p041-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 68-year-old man has painless generalized lymphadenopathy, a palpable spleen and lymphocytes 32 x10^9/L (normal 1-4). Node biopsy shows a diffuse infiltrate of small uniform lymphocytes that look almost normal. FISH shows trisomy 12, and the IGHV gene is unmutated. What is the diagnosis?",
+   "correct": "B-cell small lymphocytic lymphoma",
+   "wrong": [
+    {
+     "t": "Mantle cell lymphoma, nodal type",
+     "why": "It also affects older men, but the cytogenetic marker is t(11;14) with cyclin D1."
+    },
+    {
+     "t": "Follicular lymphoma, grade 1 and 2",
+     "why": "It is indolent and can enter the blood, but it has a nodular pattern and t(14;18)."
+    },
+    {
+     "t": "Diffuse large B-cell lymphoma, NOS",
+     "why": "It is made of large cells with prominent nucleoli and behaves aggressively."
+    }
+   ],
+   "why": "Uniform, almost normal lymphocytes in an older man with nodes, spleen and blood involved fit B-SLL. Its genetic changes are deletion 13q14 (with mutated IGHV) or trisomy 12 (with unmutated IGHV).",
+   "key": "Deletion 13q14 or trisomy 12 + IGHV status → B-SLL.",
+   "slides": [
+    46,
+    50,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p022-q74",
+    "pr-path4-p012-q36"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 35-year-old man with HIV infection has fever, weight loss, pancytopenia and enlarged abdominal nodes. Bone marrow biopsy shows many bizarre CD30-positive Reed-Sternberg cells and very few lymphocytes. Compared with other subtypes of this disease, what is expected?",
+   "correct": "Rarest subtype, with the worst prognosis",
+   "wrong": [
+    {
+     "t": "Rarest subtype, with the best prognosis",
+     "why": "The rarity is correct (below 1%), but few lymphocytes and many tumor cells mean a poor outcome."
+    },
+    {
+     "t": "Commonest subtype, with the best prognosis",
+     "why": "This describes nodular sclerosis, 70% of cases, seen in young people with a mediastinal mass."
+    },
+    {
+     "t": "Second commonest, with an average prognosis",
+     "why": "This describes mixed cellularity, about 20% of cases, which mainly involves peripheral nodes."
+    }
+   ],
+   "why": "HIV infection, abdominal and marrow disease, and many Reed-Sternberg cells with few lymphocytes indicate lymphocyte-depleted classical Hodgkin lymphoma. Prognosis gets better as reactive lymphocytes increase and worse as Reed-Sternberg cells increase.",
+   "key": "More lymphocytes = better; more Reed-Sternberg cells = worse (lymphocyte-depleted is the worst).",
+   "slides": [
+    22,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p083-q76"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 21-year-old woman has a mild cough. Chest X-ray shows a widened superior mediastinum and CT shows an anterior mediastinal mass. Biopsy shows CD30-positive large cells in nodules separated by broad collagen bands. Which subtype of Hodgkin lymphoma is most likely?",
+   "correct": "Nodular sclerosis",
+   "wrong": [
+    {
+     "t": "Mixed cellularity",
+     "why": "It is seen mostly in males, HIV patients and developing countries, and it involves peripheral nodes."
+    },
+    {
+     "t": "Lymphocyte-rich",
+     "why": "It affects the same age group, but 70% are males and it involves peripheral nodes."
+    },
+    {
+     "t": "Lymphocyte-depleted",
+     "why": "It is very rare, linked to HIV, and involves the abdomen and bone marrow."
+    }
+   ],
+   "why": "Nodular sclerosis is the commonest classical subtype (70%). It affects ages 15-34, with males and females equal, and the mediastinum is involved in 80%. It has an indolent course and a better prognosis than the other classical subtypes.",
+   "key": "Young woman + mediastinal mass + CD30 → nodular sclerosis Hodgkin lymphoma.",
+   "slides": [
+    22,
+    28,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 40-year-old man from a developing country has cervical lymphadenopathy. Biopsy shows mixed cellularity classical Hodgkin lymphoma, and the tumor cells express the viral protein LMP1. How does this virus support the tumor?",
+   "correct": "It lets the tumor cells escape apoptosis",
+   "wrong": [
+    {
+     "t": "It adds t(14;18) to tumor cell chromosomes",
+     "why": "This translocation belongs to follicular lymphoma. EBV does not work by producing it."
+    },
+    {
+     "t": "It restores antibody production",
+     "why": "Reed-Sternberg cells have lost immunoglobulin production, which is why they are called crippled."
+    },
+    {
+     "t": "It deletes the CD30 surface receptor",
+     "why": "CD30 stays strongly expressed in these cells and is their best diagnostic marker."
+    }
+   ],
+   "why": "EBV is important in classical Hodgkin lymphoma, mainly in the mixed cellularity and lymphocyte-depleted subtypes in developing countries. Its proteins LMP1 and LMP2 help Hodgkin and Reed-Sternberg cells to block apoptosis, so they survive longer.",
+   "key": "EBV LMP1/LMP2 → Reed-Sternberg cells avoid apoptosis (mixed cellularity and lymphocyte-depleted).",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 66-year-old man has had stable grade 1 follicular lymphoma for 7 years. Over the last 4 weeks one cervical node has grown quickly to 6 cm, with new fever and weight loss. What is the most appropriate next step?",
+   "correct": "Take a new biopsy of the growing node",
+   "wrong": [
+    {
+     "t": "Continue observation of the indolent disease",
+     "why": "Observation suits stable disease, but this sudden change suggests that the tumor has transformed."
+    },
+    {
+     "t": "Restart treatment based on the old biopsy",
+     "why": "The old result may no longer be valid, because an aggressive lymphoma needs different treatment."
+    },
+    {
+     "t": "Repeat the FISH test for t(14;18) on blood",
+     "why": "This translocation is already expected in follicular lymphoma and would not show a transformation."
+    }
+   ],
+   "why": "A new mutation can give one clone a growth advantage. This is tumor transformation. About 30% of follicular lymphomas become diffuse large B-cell lymphoma by 8 years, so an unexpected clinical change needs a repeat biopsy.",
+   "key": "Follicular lymphoma that suddenly grows fast → repeat biopsy to look for DLBCL.",
+   "slides": [
+    41,
+    53
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "During normal T-cell maturation, a group of thymocytes expresses only CD4 or only CD8, and is ready to leave through the blood to the paracortex of lymph nodes. What are these cells called?",
+   "correct": "Medullary thymocytes",
+   "wrong": [
+    {
+     "t": "Common thymocytes",
+     "why": "They are double positive, so they express both CD4 and CD8."
+    },
+    {
+     "t": "Cortical thymocytes",
+     "why": "On the slides these early cells are double negative, with no CD4 and no CD8."
+    },
+    {
+     "t": "Pro-thymocytes",
+     "why": "They are the T-cell progenitors that arise in bone marrow, before entering the thymus."
+    }
+   ],
+   "why": "The order on the slides is pro-thymocyte (bone marrow), cortical thymocyte (double negative), common thymocyte (double positive), then medullary thymocyte (single positive). Medullary cells leave the thymus and become naive T-cells in the interfollicular area.",
+   "key": "Cortical = double negative, common = double positive, medullary = single positive.",
+   "slides": [
+    13,
+    15,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p011-q35",
+    "pr-path4-p041-q2"
+   ],
+   "note": "One past question lists only cortical thymocytes for the CD4+CD8+ stage. Standard texts place double-positive cells in the cortex, so choose cortical if common thymocytes is not an option."
+  },
+  {
+   "n": 16,
+   "stem": "Genetic study of Reed-Sternberg cells taken from a cervical node shows clonal immunoglobulin gene rearrangement with many somatic hypermutations, but the cells do not make any immunoglobulin. What does this finding indicate about these cells?",
+   "correct": "They come from germinal center B-cells",
+   "wrong": [
+    {
+     "t": "They come from thymic cortical T-cells",
+     "why": "T-cells rearrange T-cell receptor genes, not immunoglobulin genes. T-cells only surround the tumor cells as rosettes."
+    },
+    {
+     "t": "They come from tissue macrophages",
+     "why": "Macrophages are part of the reactive background and have no rearranged immunoglobulin genes."
+    },
+    {
+     "t": "They come from naive mantle B-cells",
+     "why": "Naive cells have not yet gone through somatic hypermutation, which happens in the germinal center."
+    }
+   ],
+   "why": "Clonal Ig rearrangement proves B-cell origin, and it is found in over 98% of cases. Somatic hypermutation of IGHV shows that the cell has passed through the germinal center. Because it lost its B-cell program and Ig production, it is called a crippled B-cell.",
+   "key": "Reed-Sternberg cell = crippled germinal center B-cell.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 19-year-old student has a tender 2 cm neck node after a throat infection. The node is removed because it persists for 6 weeks. Which microscopic finding best supports a reactive follicle rather than a neoplastic one?",
+   "correct": "Mixed cell types in the center, well-defined mantle",
+   "wrong": [
+    {
+     "t": "One uniform cell type in the center, faint mantle zone",
+     "why": "This is the description of a neoplastic follicle in follicular lymphoma."
+    },
+    {
+     "t": "Back-to-back nodules that fill the whole lymph node",
+     "why": "Numerous crowded nodules that replace the node favor follicular lymphoma."
+    },
+    {
+     "t": "Diffuse sheets of large cells, no mantle left",
+     "why": "Loss of follicles with sheets of large B-cells suggests diffuse large B-cell lymphoma."
+    }
+   ],
+   "why": "A reactive germinal center contains a variety of large lymphoid cells, and the mantle zone around it is clear. In follicular lymphoma the center has one monomorphous population and the mantle is faint. In general practice, 90% of enlarged nodes are reactive.",
+   "key": "Variety of cells + clear mantle = reactive; one cell type + faint mantle = neoplastic.",
+   "slides": [
+    5,
+    53,
+    54
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 42-year-old man was treated for nodular lymphocyte predominant Hodgkin lymphoma. He asks about the future of his disease. Which description is correct?",
+   "correct": "Slow course, frequent relapse, 5% become DLBCL",
+   "wrong": [
+    {
+     "t": "Fast course, rare relapse, 30% become DLBCL",
+     "why": "The 30% figure by 8 years is for follicular lymphoma, and this Hodgkin type is not fast."
+    },
+    {
+     "t": "Slow course, rare relapse, 5% become Burkitt",
+     "why": "The course is slow, but relapses are frequent and the transformation is to diffuse large B-cell lymphoma."
+    },
+    {
+     "t": "Fast course, frequent relapse, 5% become SLL",
+     "why": "It is indolent, and transformation goes to an aggressive lymphoma, not to an indolent one."
+    }
+   ],
+   "why": "This disease usually presents as localized peripheral lymphadenopathy with an indolent course. Progression is slow but relapses are frequent, and about 5% of cases transform into diffuse large B-cell lymphoma.",
+   "key": "NLPHL: indolent, relapses often, 5% → DLBCL.",
+   "slides": [
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p085-q82"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 72-year-old man has a rapidly enlarging neck mass for 6 weeks. Biopsy shows sheets of big lymphoid cells with vesicular nuclei and several prominent nucleoli, and no follicles remain. The cells are CD20 positive and carry a BCL6 rearrangement. What is the diagnosis?",
+   "correct": "Diffuse large B-cell lymphoma",
+   "wrong": [
+    {
+     "t": "Follicular lymphoma, grade 1",
+     "why": "It keeps a nodular pattern and grows slowly. It can transform into the tumor described here."
+    },
+    {
+     "t": "Small lymphocytic lymphoma",
+     "why": "Its cells are small and uniform, similar to normal lymphocytes, and the course is indolent."
+    },
+    {
+     "t": "Classical Hodgkin lymphoma",
+     "why": "It has a few scattered CD30-positive giant cells in a reactive background, not sheets of CD20-positive cells."
+    }
+   ],
+   "why": "Sheets of large B-cells with prominent nucleoli, fast growth and older age describe diffuse large B-cell lymphoma. It is the most common lymphoma of adults. It can carry t(3;14), t(14;18) or t(8;14), with overexpression of BCL6, BCL2 or C-MYC.",
+   "key": "Older adult, fast mass, sheets of large CD20+ cells → DLBCL, the commonest adult lymphoma.",
+   "slides": [
+    46,
+    48,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "Two patients start chemotherapy: one has diffuse large B-cell lymphoma and the other has small lymphocytic lymphoma. The doctor explains that long-term cure is less likely in the second patient, although the disease grows slowly. What is the reason?",
+   "correct": "Few cells are dividing, so drugs kill fewer cells",
+   "wrong": [
+    {
+     "t": "Many cells are dividing, so resistance appears faster",
+     "why": "A high dividing rate is a feature of aggressive lymphomas, and it makes them more sensitive."
+    },
+    {
+     "t": "Tumor cells lack CD20, so drugs cannot enter",
+     "why": "These are B-cells, and cytotoxic drugs do not need a surface marker to enter the cell."
+    },
+    {
+     "t": "Tumor stays in one node, so drugs reach it late",
+     "why": "Small lymphocytic lymphoma is usually widespread in nodes, marrow, spleen and blood."
+    }
+   ],
+   "why": "Cytotoxic drugs and radiotherapy act mainly on dividing cells. Indolent lymphomas have a low proliferation rate, so they respond less and are considered incurable in the long term. Aggressive types kill within 1-2 years without treatment, but about half have long-term disease-free survival with therapy.",
+   "key": "Indolent = slow but incurable; aggressive = fast but potentially curable.",
+   "slides": [
+    41,
+    42
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

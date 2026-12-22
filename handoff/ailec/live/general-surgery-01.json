@@ -1,0 +1,346 @@
+{
+ "lecture_id": "general-surgery-01",
+ "title": "How to take a proper surgical history",
+ "slide_count": 20,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 45-year-old man comes to the surgical clinic. He says: \"I have had a burning feeling in my upper belly for two weeks.\" How should the student write the chief complaint?",
+   "correct": "Burning in the upper belly for two weeks",
+   "wrong": [
+    {
+     "t": "Epigastric dyspepsia, subacute in onset",
+     "why": "This changes the patient's words into medical terms. The chief complaint should stay in his own words."
+    },
+    {
+     "t": "Suspected peptic ulcer disease, two weeks",
+     "why": "This is a diagnosis, not a complaint. It belongs in the assessment after history and examination."
+    },
+    {
+     "t": "Upper gastrointestinal symptoms, two weeks",
+     "why": "This is vague and loses the real symptom. It names a system, not what he feels."
+    }
+   ],
+   "why": "The chief complaint is written in the patient's own words, with its duration. Medical terms and possible diagnoses come later, after the details are collected in the history of presenting illness.",
+   "key": "Chief complaint = the patient's own words + duration, never a diagnosis.",
+   "slides": [
+    5,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 62-year-old woman presents with rectal bleeding for 1 month, tiredness for 3 months and mild knee pain for 5 years. How should the student arrange these in the problem list of the chief complaint?",
+   "correct": "By the severity or the duration of each problem",
+   "wrong": [
+    {
+     "t": "By body system, starting from head to foot",
+     "why": "This order suits the systemic review or the physical examination, not the chief complaint."
+    },
+    {
+     "t": "By how likely each one is to need an operation",
+     "why": "At this stage the diagnosis is unknown, so the need for surgery cannot decide the order."
+    },
+    {
+     "t": "By the order in which the family mentioned them",
+     "why": "The order of telling is random, and it may hide the most important problem."
+    }
+   ],
+   "why": "When there is more than one complaint, make a problem list based on severity or duration. Each problem in the list is then explained in detail in the history of presenting illness.",
+   "key": "Many complaints: make a problem list ordered by severity or duration.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 45-year-old obese woman has right upper abdominal pain after fatty meals. The student asks where the pain is, when it started and what it feels like. He misses that she also feels it in her right shoulder. Which part of SOCRATES did he forget?",
+   "correct": "Radiation",
+   "wrong": [
+    {
+     "t": "Associations",
+     "why": "Associations are other symptoms that come with the pain, such as vomiting, fever or jaundice."
+    },
+    {
+     "t": "Character",
+     "why": "Character is the type of pain, such as sharp, dull or colicky. He already asked what it feels like."
+    },
+    {
+     "t": "Time course",
+     "why": "Time course is the pattern over time, such as when the pain comes and how long it stays."
+    }
+   ],
+   "why": "He covered Site, Onset and Character. The next letter is R, Radiation: does the pain go to another place? Pain that reaches the right shoulder points to the gallbladder, so missing this letter loses an important clue.",
+   "key": "SOCRATES: Site, Onset, Character, Radiation, Associations, Time course, Exacerbating/relieving, Severity.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p056a-16",
+    "b12-p045a-1"
+   ],
+   "note": "The slide words radiation as \"Does the pain stem from a different source?\". With a patient, ask: \"Does the pain move anywhere else?\""
+  },
+  {
+   "n": 4,
+   "stem": "A 38-year-old man with upper abdominal pain says: \"It comes mostly at night, stays about one hour, then goes away until the next night.\" Which part of the pain history (SOCRATES) is he describing?",
+   "correct": "Time course",
+   "wrong": [
+    {
+     "t": "Onset",
+     "why": "Onset asks when the pain first started and if it was sudden or gradual, not its daily pattern."
+    },
+    {
+     "t": "Character",
+     "why": "Character describes the quality of the pain, such as burning, sharp or dull."
+    },
+    {
+     "t": "Relieving factors",
+     "why": "These are things that make the pain better, such as food, rest or a position. He mentions only timing."
+    }
+   ],
+   "why": "He describes when the pain usually occurs and how long it stays. This is the T of SOCRATES: \"When does your pain most often occur?\" Students often mix it with onset, which is only the first start of the pain.",
+   "key": "Onset = when it first began. Time course = the pattern since then.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A student presents: \"A 20-year-old man has right lower abdominal pain since yesterday. It is sharp, does not go anywhere else, comes with nausea and loss of appetite, is constant, and is worse on coughing.\" Which part of SOCRATES is missing?",
+   "correct": "Severity",
+   "wrong": [
+    {
+     "t": "Radiation",
+     "why": "This was covered: the pain does not go anywhere else."
+    },
+    {
+     "t": "Associations",
+     "why": "This was covered: nausea and loss of appetite are associated symptoms."
+    },
+    {
+     "t": "Time course",
+     "why": "This was covered: the pain is constant, so its pattern over time is known."
+    }
+   ],
+   "why": "Go through the letters: site (right lower abdomen), onset (yesterday), character (sharp), radiation (none), associations (nausea), time course (constant) and exacerbating factor (coughing). Only the last S, severity, is missing. Ask him to rate the pain from 1 to 10.",
+   "key": "The two S letters: Site first, Severity (1 to 10) last.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-general-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 40-year-old woman comes with right upper abdominal pain for 6 hours. She had three attacks like this one in the last 6 months, and each settled at home. Where should the earlier attacks be written?",
+   "correct": "History of presenting illness",
+   "wrong": [
+    {
+     "t": "Past medical and surgical history",
+     "why": "This is for chronic illness, admissions, surgeries and transfusion, not for earlier attacks of the same complaint."
+    },
+    {
+     "t": "Systemic review of the body",
+     "why": "This screens the other systems for symptoms the patient did not mention."
+    },
+    {
+     "t": "Chief complaint, in her words",
+     "why": "The chief complaint is one short line in her words. It has no space for these details."
+    }
+   ],
+   "why": "Similar previous episodes are part of the history of presenting illness, together with the details of the problem and the direct questions about its system. Three earlier attacks are the story of the same disease, not a separate past illness.",
+   "key": "Similar episodes belong to the history of presenting illness, not to past history.",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 59-year-old smoker has left calf pain on walking that goes away with rest. The student now asks about walking distance and colour changes in the feet. These direct questions belong to the review of which system?",
+   "correct": "Cardiovascular system",
+   "wrong": [
+    {
+     "t": "Musculoskeletal system",
+     "why": "It covers joint pain, swelling, locking and gait problems. Pain that comes with walking and stops with rest is vascular."
+    },
+    {
+     "t": "Peripheral nervous system",
+     "why": "It covers numbness, tingling, weakness and paralysis, not walking distance or colour changes."
+    },
+    {
+     "t": "Respiratory system",
+     "why": "It covers cough, sputum, haemoptysis, wheeze and exercise tolerance limited by breathing."
+    }
+   ],
+   "why": "Limb pain, walking distance and colour changes in the hands and feet are listed under the cardiovascular direct questions. The case is typical of intermittent claudication, so these questions show how bad the arterial disease is.",
+   "key": "Leg pain on walking: ask the cardiovascular questions (walking distance, colour changes).",
+   "slides": [
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p047c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 50-year-old man has a perforated duodenal ulcer. He told the student: \"No doctor gave me any medicine.\" Later his wife says he buys ibuprofen from the pharmacy for toothache every day. Which question was missed in the drug history?",
+   "correct": "Over-the-counter medicines",
+   "wrong": [
+    {
+     "t": "Previous prescription drugs",
+     "why": "He already said that no doctor prescribed anything. The ibuprofen was bought without a prescription."
+    },
+    {
+     "t": "Use of illicit drugs",
+     "why": "This should also be asked, but ibuprofen is a legal pharmacy drug."
+    },
+    {
+     "t": "Allergy to medicines",
+     "why": "This is a separate part of the history. It would not show that he takes ibuprofen every day."
+    }
+   ],
+   "why": "The drug history must include over-the-counter (OTC), prescription and illicit drugs, both current and previous. Many patients do not count pharmacy painkillers as \"medicine\", so ask about them directly. Here the NSAID is the likely cause of the ulcer.",
+   "key": "Drug history = OTC + prescription + illicit, current and previous.",
+   "slides": [
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p054c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 30-year-old man has cellulitis of the leg. The nurse is ready to give the first dose of an intravenous antibiotic, but the history is not complete. Which point must be asked before the drug is given?",
+   "correct": "Allergy to any medicines",
+   "wrong": [
+    {
+     "t": "Previous hospital admissions",
+     "why": "This is part of the past history. It can wait and does not make the first dose safer."
+    },
+    {
+     "t": "Family history of diseases",
+     "why": "This is useful for inherited illness and cancer, but it does not decide if this drug is safe now."
+    },
+    {
+     "t": "Previous vaccinations taken",
+     "why": "Vaccination matters in wounds (tetanus), but it does not show the risk of a drug reaction."
+    }
+   ],
+   "why": "Allergy to medications and food is part of the drug, allergy and immunization history. It must be known before any antibiotic, because a penicillin-type drug can cause a fatal reaction in an allergic patient.",
+   "key": "Ask about drug and food allergy before the first dose of any drug.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A healthy 35-year-old man has no symptoms and no past illness. His father had colon cancer at the age of 50. Which part of the history shows that he needs to start screening earlier than other people?",
+   "correct": "Family history",
+   "wrong": [
+    {
+     "t": "Past medical history",
+     "why": "This records his own chronic illnesses, surgeries and admissions, and he has none."
+    },
+    {
+     "t": "Social history",
+     "why": "This records marital status, work, address, smoking, alcohol and travel."
+    },
+    {
+     "t": "Systemic review",
+     "why": "This asks about his own symptoms in each system, and he has no symptoms."
+    }
+   ],
+   "why": "Family history covers medical diseases and malignancy in close relatives. A first-degree relative with colon cancer changes the age at which screening starts, even when the patient feels well.",
+   "key": "In family history always ask about two things: medical diseases and malignancy.",
+   "slides": [
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p043f"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 60-year-old woman has jaundice and signs of chronic liver disease. She was in a car accident in 1988 and received four units of blood. Under which heading should the blood transfusion be recorded?",
+   "correct": "Past medical and surgical history",
+   "wrong": [
+    {
+     "t": "Drug, allergy and vaccine history",
+     "why": "This is for medicines, allergies and vaccinations. A blood transfusion is not listed here."
+    },
+    {
+     "t": "Social history and personal habits",
+     "why": "This is for occupation, address, smoking, alcohol and travel."
+    },
+    {
+     "t": "History of the presenting illness",
+     "why": "This is for details of the current problem. An event from 1988 is part of her past history."
+    }
+   ],
+   "why": "Past medical and surgical history has four points: chronic illness, previous surgeries (procedure and date), previous admissions, and blood transfusion. An old transfusion matters here because it is a possible source of viral hepatitis.",
+   "key": "Past history = chronic illness, surgeries with dates, admissions, blood transfusion.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 28-year-old man has fever, right upper abdominal pain and diarrhoea. He came back ten days ago from two months in a rural area abroad. Which part of the history would bring out this clue?",
+   "correct": "Social history",
+   "wrong": [
+    {
+     "t": "Family history",
+     "why": "This covers diseases and cancer in relatives. It does not show where the patient has been."
+    },
+    {
+     "t": "Drug history",
+     "why": "This covers medicines and illicit drugs, now and before. It does not include trips."
+    },
+    {
+     "t": "Past surgical history",
+     "why": "This covers earlier operations with their dates, not a recent stay abroad."
+    }
+   ],
+   "why": "Travel history is part of the social history, with marital status, occupation, address, smoking and alcohol. In a patient with fever and abdominal pain, recent travel raises the chance of an infection caught abroad, so it must be asked.",
+   "key": "Social history includes travel, occupation, address, smoking and alcohol.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 12
+}

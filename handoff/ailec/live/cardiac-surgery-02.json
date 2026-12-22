@@ -1,0 +1,441 @@
+{
+ "lecture_id": "cardiac-surgery-02",
+ "title": "Surgery for ischemic and valvular heart disease",
+ "slide_count": 27,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 45-year-old woman is referred with exertional dyspnea and a pansystolic murmur at the apex. The ECG and chest X-ray show left-sided enlargement but do not explain the cause. Which test is best to confirm the valve lesion and its severity?",
+   "correct": "Echocardiography",
+   "wrong": [
+    {
+     "t": "Cardiac CT scan",
+     "why": "It shows calcium and the aorta well, but it is not the first test for valve function and severity."
+    },
+    {
+     "t": "Coronary angiography",
+     "why": "It shows the coronary arteries; it may be added before surgery, but does not diagnose the valve lesion."
+    },
+    {
+     "t": "Exercise ECG test",
+     "why": "It looks for ischemia or symptoms on effort and does not show the valve."
+    }
+   ],
+   "why": "A murmur with chamber enlargement suggests valve disease. Ultrasound of the heart shows the leaflets, and color Doppler shows the direction and size of an abnormal jet. All the severe lesions in this topic are shown on echo images.",
+   "key": "Suspected valve disease: echocardiography is the best diagnostic test.",
+   "slides": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p255a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 52-year-old man has fatigue and dyspnea. Echocardiography with color Doppler shows a wide turbulent jet passing from the left ventricle back into a dilated left atrium during systole. Which valve lesion does this describe?",
+   "correct": "Severe mitral regurgitation",
+   "wrong": [
+    {
+     "t": "Severe mitral stenosis",
+     "why": "The problem would be in diastole: a narrowed opening with forward turbulent flow into the ventricle."
+    },
+    {
+     "t": "Severe aortic regurgitation",
+     "why": "The jet would go from the aorta back into the left ventricle during diastole."
+    },
+    {
+     "t": "Severe aortic stenosis",
+     "why": "The jet would go forward from the left ventricle into the aorta through calcified cusps."
+    }
+   ],
+   "why": "Valves keep blood moving one way. Here blood goes backwards from the left ventricle to the left atrium in systole, so the mitral valve is leaking. A large jet filling a dilated atrium means it is severe.",
+   "key": "Color jet LV to LA in systole = mitral regurgitation.",
+   "slides": [
+    3,
+    5,
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p277a-28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "An 84-year-old frail man with COPD and chronic kidney disease has syncope and dyspnea at rest. Echocardiography shows severe calcific aortic stenosis. The surgeons judge that he will not survive an open operation. What is the most suitable treatment?",
+   "correct": "Transcatheter aortic valve implantation",
+   "wrong": [
+    {
+     "t": "Surgical mechanical valve replacement",
+     "why": "This needs open surgery, which he cannot tolerate, and lifelong anticoagulation."
+    },
+    {
+     "t": "Surgical tissue valve replacement",
+     "why": "A tissue valve suits his age, but the open operation is too risky for him."
+    },
+    {
+     "t": "Minimally invasive valve replacement",
+     "why": "The cut is smaller but it is still surgery with bypass, so the risk stays high."
+    }
+   ],
+   "why": "He has severe symptomatic calcific aortic stenosis, so the valve must be replaced. Old age, frailty and other serious diseases are exactly the situation for TAVI, which places the valve through a catheter without opening the chest.",
+   "key": "Severe calcific AS + old, frail or co-morbid = TAVI.",
+   "slides": [
+    25,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p007a-2",
+    "b12-p012a-31",
+    "sh-cardiac-surgery-03"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 63-year-old fit man has two episodes of syncope on climbing stairs. There is a harsh ejection systolic murmur at the right second intercostal space. Aortic valve area is 0.7 cm2 (normal 3-4 cm2) with heavy calcification. His surgical risk is low. What is the definitive treatment?",
+   "correct": "Aortic valve replacement",
+   "wrong": [
+    {
+     "t": "Aortic valve repair",
+     "why": "Heavily calcified cusps cannot be repaired well; repair is mainly for the regurgitant mitral valve."
+    },
+    {
+     "t": "Balloon aortic valvuloplasty",
+     "why": "In adults with calcific disease the narrowing returns soon; it is only a temporary bridge."
+    },
+    {
+     "t": "Long-term beta-blocker use",
+     "why": "Drugs do not relieve a fixed narrowing, and survival is poor once symptoms begin."
+    }
+   ],
+   "why": "Exertional syncope with an area below 1 cm2 is severe symptomatic aortic stenosis. The calcified valve must be removed and replaced. He is fit, so an open operation is suitable.",
+   "key": "Symptomatic severe AS (area under 1 cm2) = aortic valve replacement.",
+   "slides": [
+    11,
+    13,
+    16,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p011b",
+    "b12-p008a-15",
+    "sh-cardiac-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 36-year-old teacher needs surgical replacement of a severely stenotic aortic valve. He has no bleeding risk, attends clinic regularly, accepts daily tablets with blood tests, and strongly wants to avoid a second operation. Which prosthesis suits him best?",
+   "correct": "Bileaflet mechanical valve",
+   "wrong": [
+    {
+     "t": "Stented porcine tissue valve",
+     "why": "It avoids anticoagulation, but at 36 it would wear out and a second operation is likely."
+    },
+    {
+     "t": "Stentless tissue valve",
+     "why": "It is also biological, so it has limited durability in a young patient."
+    },
+    {
+     "t": "Transcatheter tissue valve",
+     "why": "This is for old, frail or high-risk patients and it also has limited durability."
+    }
+   ],
+   "why": "The choice is between durability and freedom from anticoagulation. He is young, can take warfarin and does not want reoperation, so durability is the priority. Mechanical valves last much longer than biological ones.",
+   "key": "Young + can take warfarin + wants durability = mechanical valve.",
+   "slides": [
+    17,
+    18,
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p007a-6",
+    "sh-cardiac-surgery-01"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 27-year-old woman with rheumatic heart disease has a badly scarred, calcified mitral valve that cannot be repaired. She needs replacement now and plans to become pregnant next year. Why is a bioprosthetic valve usually advised for her?",
+   "correct": "It avoids lifelong anticoagulation",
+   "wrong": [
+    {
+     "t": "It lasts longer in young patients",
+     "why": "The opposite is true: tissue valves degenerate faster in young people."
+    },
+    {
+     "t": "It has a lower infection risk",
+     "why": "Both valve types can get endocarditis; this is not the reason for the choice."
+    },
+    {
+     "t": "It never needs to be replaced",
+     "why": "A tissue valve has limited durability, so she will probably need another operation later."
+    }
+   ],
+   "why": "A mechanical valve needs warfarin for life, and warfarin can harm the fetus and cause bleeding in pregnancy. A biological valve avoids this. The price is shorter durability, so she must know that a later reoperation is likely.",
+   "key": "Woman planning pregnancy needing replacement = tissue valve (no lifelong warfarin).",
+   "slides": [
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p005a",
+    "sh-cardiac-surgery-02"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 49-year-old man received a bileaflet mechanical mitral valve six months ago and feels well. He asks which medicine he needs to protect the valve and for how long. What is the correct advice?",
+   "correct": "Take warfarin for life",
+   "wrong": [
+    {
+     "t": "Take aspirin alone for life",
+     "why": "An antiplatelet drug alone does not prevent clots on a mechanical valve."
+    },
+    {
+     "t": "Take warfarin for one year",
+     "why": "The clot risk stays as long as the mechanical valve is in place, so it must not be stopped."
+    },
+    {
+     "t": "Take dabigatran for life",
+     "why": "Direct oral anticoagulants such as dabigatran are not used for mechanical valves; they had more clots and bleeding."
+    }
+   ],
+   "why": "The metal and carbon surfaces of a mechanical valve are thrombogenic. A clot can block the leaflets or cause a stroke. So the patient needs lifelong anticoagulation, and the drug used is a vitamin K antagonist with INR monitoring.",
+   "key": "Mechanical valve = lifelong warfarin.",
+   "slides": [
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p005c",
+    "b12-p005e",
+    "sh-cardiac-surgery-16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 71-year-old woman had aortic valve replacement with a stented tissue valve 13 years ago. She now has progressive dyspnea without fever. Echocardiography shows thick, calcified prosthetic leaflets that open poorly. What is the most likely cause?",
+   "correct": "Structural valve degeneration",
+   "wrong": [
+    {
+     "t": "Prosthetic valve endocarditis",
+     "why": "Fever, vegetations and leaflet perforation would be expected instead of slow calcification."
+    },
+    {
+     "t": "Prosthetic valve thrombosis",
+     "why": "This is more typical of mechanical valves with poor anticoagulation and is usually more sudden."
+    },
+    {
+     "t": "Recurrent rheumatic carditis",
+     "why": "Rheumatic disease affects native valves, not the leaflets of a prosthesis."
+    }
+   ],
+   "why": "The main weakness of biological valves is short durability. After years the leaflets calcify and degenerate, and the valve becomes stenotic or leaks. She may need a new valve.",
+   "key": "Tissue valve problem = durability (calcifies and degenerates); mechanical valve problem = clotting.",
+   "slides": [
+    19,
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p082a-23",
+    "sh-cardiac-surgery-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 33-year-old woman has severe mitral regurgitation from a prolapsing segment of the posterior leaflet. The rest of the valve is thin and mobile. She hopes to have children. Which operation is best for her?",
+   "correct": "Mitral valve repair",
+   "wrong": [
+    {
+     "t": "Mechanical valve replacement",
+     "why": "It would need lifelong warfarin, which is a problem in pregnancy; it is for valves that cannot be repaired."
+    },
+    {
+     "t": "Tissue valve replacement",
+     "why": "It avoids warfarin but wears out early at her age; it is second choice when repair cannot be done."
+    },
+    {
+     "t": "Transcatheter implantation",
+     "why": "This technique is for severe calcific aortic stenosis in frail or elderly patients."
+    }
+   ],
+   "why": "Only one segment is damaged and the other leaflets are healthy, so the valve can be saved. The damaged segment is removed, the edges are sewn together and a ring supports the annulus. Repair avoids both lifelong anticoagulation and prosthesis failure.",
+   "key": "Degenerative MR with a repairable valve = repair rather than replace.",
+   "slides": [
+    13,
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p008a-14",
+    "sh-cardiac-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 57-year-old man with dilated cardiomyopathy has mitral regurgitation. The leaflets and chordae look normal, but the valve ring is stretched, so the leaflets do not meet. The surgeon decides to repair the valve. Which technique corrects this problem?",
+   "correct": "Annuloplasty with a prosthetic ring",
+   "wrong": [
+    {
+     "t": "Resection of a leaflet segment",
+     "why": "This is for a prolapsing or damaged leaflet part; his leaflets are normal."
+    },
+    {
+     "t": "Insertion of artificial chordae",
+     "why": "This is for torn or stretched chordae; his chordae are normal."
+    },
+    {
+     "t": "Implantation of a tissue valve",
+     "why": "This is replacement, not repair, and the leaflets here can still be saved."
+    }
+   ],
+   "why": "In dilated cardiomyopathy the annulus stretches and pulls healthy leaflets apart. Sewing in a ring makes the annulus smaller so the leaflets touch again. The repair technique is chosen by the part that failed.",
+   "key": "Dilated annulus = ring; prolapsed segment = resection; torn chordae = artificial chordae.",
+   "slides": [
+    6,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "Three days after an inferior myocardial infarction, a 64-year-old man suddenly develops pulmonary edema and hypotension. A new systolic murmur is heard at the apex. Which cause of acute valve regurgitation is most likely?",
+   "correct": "Damage to the papillary muscle",
+   "wrong": [
+    {
+     "t": "Acute rheumatic carditis",
+     "why": "This follows a streptococcal infection in children and young people, not an infarction."
+    },
+    {
+     "t": "Infective endocarditis",
+     "why": "It can destroy a leaflet quickly, but fever and a source of infection are expected."
+    },
+    {
+     "t": "Senile leaflet degeneration",
+     "why": "This develops slowly over years and would not appear suddenly after an infarction."
+    }
+   ],
+   "why": "The papillary muscles and chordae hold the mitral leaflets closed in systole. Infarction can damage or rupture a papillary muscle, and the valve suddenly leaks. The timing after MI and the new apical systolic murmur are the clues.",
+   "key": "New apical systolic murmur + pulmonary edema days after MI = papillary muscle damage with acute MR.",
+   "slides": [
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p271c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 79-year-old man has severe aortic stenosis. He has no history of rheumatic fever and had a normal heart examination at age 60. His other valves are normal. At surgery the three aortic cusps contain large calcium deposits. What is the most likely cause?",
+   "correct": "Senile degeneration",
+   "wrong": [
+    {
+     "t": "Rheumatic carditis",
+     "why": "It usually also affects the mitral valve and there is often a history from childhood."
+    },
+    {
+     "t": "Congenital disease",
+     "why": "It usually shows earlier in life, and the valve often has two cusps instead of three."
+    },
+    {
+     "t": "Syphilitic aortitis",
+     "why": "It dilates the aortic root and causes regurgitation, not stenosis."
+    }
+   ],
+   "why": "The three principal causes of valve stenosis are congenital, rheumatic and senile. Late onset, a three-cusp valve, isolated aortic disease and heavy calcium all fit senile (age-related) degeneration.",
+   "key": "Causes of stenosis: congenital, rheumatic, senile. Old age + calcium + 3 cusps = senile.",
+   "slides": [
+    6,
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "Four patients come to the clinic after valve surgery done in other hospitals. Their reports name the prosthesis used. Which prosthesis tells you that the patient must stay on anticoagulation for life?",
+   "correct": "Caged ball valve",
+   "wrong": [
+    {
+     "t": "Stented porcine valve",
+     "why": "This is a biological valve mounted on a frame; it does not need lifelong anticoagulation by itself."
+    },
+    {
+     "t": "Stentless tissue valve",
+     "why": "This is a biological valve without a frame; its main problem is durability."
+    },
+    {
+     "t": "Transcutaneous valve",
+     "why": "The TAVI valve is a bioprosthesis; its leaflets are animal tissue inside a metal stent."
+    }
+   ],
+   "why": "Mechanical valves are the caged ball, monoleaflet and bileaflet types. Stented, stentless and transcutaneous valves are bioprosthetic. Only the mechanical group needs lifelong anticoagulation because of the valve itself.",
+   "key": "Mechanical: caged ball, monoleaflet, bileaflet. Bioprosthetic: stented, stentless, transcutaneous.",
+   "slides": [
+    18,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "An 82-year-old woman with severe calcific aortic stenosis is having transcatheter valve implantation through the femoral artery. Her daughter asks what will happen to the old, calcified valve. What is the correct explanation?",
+   "correct": "It is pushed aside by the new valve",
+   "wrong": [
+    {
+     "t": "It is cut out before the new valve",
+     "why": "This is what happens in open surgical replacement, where the calcified cusps are excised."
+    },
+    {
+     "t": "It is removed through the catheter",
+     "why": "The catheter only delivers the balloon and the new valve; nothing is taken out."
+    },
+    {
+     "t": "It is repaired with a prosthetic ring",
+     "why": "A ring is used in mitral annuloplasty, not in this aortic procedure."
+    }
+   ],
+   "why": "A balloon first opens the narrowed valve. The new tissue valve, folded inside a metal stent, is then expanded inside it. The old cusps stay in place and are pressed against the aortic wall, so no open surgery is needed.",
+   "key": "TAVI: tissue valve in a stent, expanded inside the native valve, which is not removed.",
+   "slides": [
+    23,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

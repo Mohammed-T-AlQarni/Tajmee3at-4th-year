@@ -1,0 +1,559 @@
+{
+ "lecture_id": "gastroenterology-06",
+ "title": "Inflammatory bowel diseases (IBD)",
+ "slide_count": 55,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 23-year-old woman has 5 months of cramping right lower quadrant pain after meals, with 4-5 loose stools a day without blood. She has lost 7 kg and has a low-grade fever. There are aphthous ulcers in her mouth and a tender fullness in the right iliac fossa. What is the most likely diagnosis?",
+   "correct": "Crohn's disease",
+   "wrong": [
+    {
+     "t": "Ulcerative colitis",
+     "why": "UC usually gives bloody diarrhoea, urgency and tenesmus. It stays in the colon, so an ileal mass and mouth ulcers do not fit."
+    },
+    {
+     "t": "Acute appendicitis",
+     "why": "Appendicitis causes right lower quadrant pain over hours to days, not 5 months of diarrhoea and weight loss."
+    },
+    {
+     "t": "Microscopic colitis",
+     "why": "This gives watery diarrhoea without ulcers, a mass or fever."
+    }
+   ],
+   "why": "Post-prandial pain, non-bloody diarrhoea, weight loss and a right lower quadrant mass are the typical picture of ileal Crohn's disease. Aphthous ulcers can appear in the mouth because the disease can affect the upper gut too. Rectal bleeding is rare in Crohn's disease but typical in UC.",
+   "key": "RLQ pain or mass + non-bloody diarrhoea + weight loss + mouth ulcers = Crohn's disease.",
+   "slides": [
+    15,
+    17,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p043a",
+    "b3-p042c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 34-year-old man has had bloody diarrhoea with tenesmus for 3 months. He is afebrile. Colonoscopy shows granular, ulcerated mucosa that starts at the rectum and continues without a gap to the splenic flexure. The terminal ileum is normal. What is the biopsy most likely to show?",
+   "correct": "Distorted crypts with crypt abscesses",
+   "wrong": [
+    {
+     "t": "Non-caseating granulomas in the wall",
+     "why": "Granulomas suggest Crohn's disease. They should not be present in UC."
+    },
+    {
+     "t": "Lymphoid aggregates in the muscle layer",
+     "why": "Aggregates in the submucosa and muscularis propria are a reliable sign of Crohn's disease. In UC they are basal, in the mucosa."
+    },
+    {
+     "t": "Focal inflammation on normal mucosa",
+     "why": "Focal inflammation on a normal background is the hallmark of Crohn's disease."
+    }
+   ],
+   "why": "Continuous disease that begins in the rectum, with a normal ileum, is ulcerative colitis. UC inflammation is mucosal, with distorted and atrophic crypts and crypt abscesses. Crypt abscesses can occur in both diseases, but the other three findings point to Crohn's disease.",
+   "key": "UC = continuous from the rectum, mucosal, distorted crypts and crypt abscesses. Granuloma or transmural = Crohn's.",
+   "slides": [
+    14,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p066-q57",
+    "b3-p034d",
+    "b12-p043c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 27-year-old man has had intermittent right lower quadrant pain and non-bloody diarrhoea for 3 years. He now has recurrent urinary infections and notices air bubbles and brown particles in his urine. Which bowel process best explains the new symptoms?",
+   "correct": "Transmural inflammation that penetrates the wall",
+   "wrong": [
+    {
+     "t": "Mucosal inflammation that forms pseudopolyps",
+     "why": "This is the pattern of UC. It stays superficial, so it does not usually make a fistula to the bladder."
+    },
+    {
+     "t": "Fibrotic narrowing that obstructs the lumen",
+     "why": "A stricture gives cramps, distension and vomiting, not air in the urine."
+    },
+    {
+     "t": "Colonic dilatation that thins the bowel wall",
+     "why": "This is toxic megacolon, which presents with a severe attack of colitis and a distended abdomen."
+    }
+   ],
+   "why": "Air and faeces in the urine mean an enterovesical fistula. Crohn's disease is transmural, so it can penetrate the full wall and open into the bladder, the skin or another bowel loop. This is the fistulizing type of Crohn's disease.",
+   "key": "Air or faeces in urine + chronic diarrhoea = enterovesical fistula of Crohn's disease (transmural).",
+   "slides": [
+    13,
+    16,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p068-q62",
+    "b3-p042g",
+    "b3-p094a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 45-year-old man smoked 30 cigarettes a day for 20 years and stopped 5 months ago. He now has his first attack of bloody diarrhoea, and colonoscopy shows continuous inflammation from the rectum to the sigmoid colon. What is the relation between his smoking history and this disease?",
+   "correct": "Smoking was protective, and stopping can bring it on",
+   "wrong": [
+    {
+     "t": "Smoking was the trigger, and it appears late after stopping",
+     "why": "Smoking is a risk factor in Crohn's disease, not in UC."
+    },
+    {
+     "t": "Smoking has no effect on it, and the timing is by chance",
+     "why": "Smoking has a clear, dose-dependent effect in UC."
+    },
+    {
+     "t": "Smoking was protective, and stopping has no effect on it",
+     "why": "Heavy ex-smokers have a rebound effect, so stopping does matter."
+    }
+   ],
+   "why": "The case is ulcerative colitis in a recent ex-smoker. Nicotine is associated with clinical improvement in UC, in a dose-dependent way, and with fewer hospital admissions. Heavy smokers who stop can have a rebound.",
+   "key": "Smoking: protective in UC (rebound after stopping), harmful in Crohn's disease.",
+   "slides": [
+    5
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p043c"
+   ],
+   "note": "This does not mean smoking is advised in UC. Smoking cessation is still recommended for general health."
+  },
+  {
+   "n": 5,
+   "stem": "A 29-year-old woman with colonic Crohn's disease is in an active flare. She also has several extra-intestinal problems. Which of these is most expected to improve when the bowel inflammation is controlled?",
+   "correct": "Erythema nodosum",
+   "wrong": [
+    {
+     "t": "Pyoderma gangrenosum",
+     "why": "Its course is often not parallel to intestinal activity."
+    },
+    {
+     "t": "Axial spondylitis",
+     "why": "Spinal disease is linked to HLA-B27 and usually runs its own course. It is peripheral arthritis that follows the bowel."
+    },
+    {
+     "t": "Sclerosing cholangitis",
+     "why": "PSC progresses independently and can continue even after colectomy."
+    }
+   ],
+   "why": "Erythema nodosum runs in parallel with intestinal activity, and so do peripheral arthritis and episcleritis. Treating the bowel usually treats them. Pyoderma gangrenosum, axial arthritis and PSC often follow their own course.",
+   "key": "Parallel to bowel activity: erythema nodosum, episcleritis, peripheral arthritis. Not parallel: pyoderma, axial disease, PSC.",
+   "slides": [
+    24,
+    25,
+    26,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p044f"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 38-year-old man with ulcerative colitis has normal stools and a normal calprotectin. Ten days ago he hit his shin on a table. A small pustule appeared there and quickly became a 6 cm painful ulcer. Wound swabs are negative. What is the most likely diagnosis?",
+   "correct": "Pyoderma gangrenosum",
+   "wrong": [
+    {
+     "t": "Erythema nodosum",
+     "why": "This gives tender red nodules on the shins. They do not ulcerate, and they come with active bowel disease."
+    },
+    {
+     "t": "Venous stasis ulcer",
+     "why": "Venous ulcers develop slowly near the medial ankle with oedema and skin staining, not from a pustule in days."
+    },
+    {
+     "t": "Necrotizing fasciitis",
+     "why": "This gives severe systemic illness with spreading necrosis over hours, and cultures are usually positive."
+    }
+   ],
+   "why": "A papule or pustule that turns into a large ulcer at a site of minor trauma is pyoderma gangrenosum. This response to trauma is called pathergy. It is typical on the legs or around a stoma, and it can appear while the bowel disease is quiet.",
+   "key": "IBD + pustule that becomes a large ulcer after minor trauma = pyoderma gangrenosum (pathergy).",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p040a-81",
+    "b3-p042b",
+    "b3-p046a-75"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 36-year-old man with ulcerative colitis for 9 years has 2 months of itching and fatigue. Alkaline phosphatase is 480 U/L (normal 40-130) and direct bilirubin is raised. MRCP shows short strictures that alternate with dilated segments in the bile ducts. What is the most likely diagnosis?",
+   "correct": "Primary sclerosing cholangitis",
+   "wrong": [
+    {
+     "t": "Primary biliary cholangitis",
+     "why": "PBC affects middle-aged women. It destroys small intrahepatic ducts, so the MRCP is normal."
+    },
+    {
+     "t": "Common bile duct stones",
+     "why": "Gallstones are more frequent in IBD, but they show as filling defects, not multiple strictures."
+    },
+    {
+     "t": "Autoimmune hepatitis type 1",
+     "why": "This raises mainly the transaminases and does not cause strictures of the bile ducts."
+    }
+   ],
+   "why": "Itching and a cholestatic pattern in a patient with UC should make you think of PSC. Strictures that alternate with dilated segments give the beaded appearance. PSC is more common with UC than with Crohn's disease.",
+   "key": "UC + cholestasis + beaded bile ducts = PSC. PSC also raises the risk of colorectal cancer.",
+   "slides": [
+    29,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p043b",
+    "pr-path3-p084-q108",
+    "g2-p073b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 47-year-old woman has had ulcerative colitis of the whole colon for 16 years. Her pANCA is positive, she gets episcleritis during flares, and she takes mesalamine. She asks about her risk of colorectal cancer. Which item in her history raises this risk the most?",
+   "correct": "The extent and duration of disease",
+   "wrong": [
+    {
+     "t": "The positive pANCA antibody test",
+     "why": "pANCA helps to support the diagnosis of UC. It is not a listed cancer risk factor."
+    },
+    {
+     "t": "The episcleritis during her flares",
+     "why": "Episcleritis is an extra-intestinal sign of active disease. PSC is the manifestation that raises cancer risk."
+    },
+    {
+     "t": "The long-term use of mesalamine",
+     "why": "5-ASA is not carcinogenic. It controls inflammation, which is itself a cancer risk."
+    }
+   ],
+   "why": "In extensive UC the cancer risk rises by about 0.5-1% each year after 8-10 years of disease. Extensive colitis carries about 5 times the risk. Other factors are PSC, family history, young age at diagnosis, severity and pseudopolyps.",
+   "key": "UC cancer risk = long duration (after 8-10 years) + extensive colitis + PSC + family history.",
+   "slides": [
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p073a",
+    "pr-path3-p037-q18",
+    "pr-path3-p068-q61"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 30-year-old man has 6 weeks of loose stools with small amounts of blood, 3 times a day. He is afebrile, his pulse is 78/min and his haemoglobin is 12.8 g/dL. Sigmoidoscopy shows continuous granular mucosa in the rectum and sigmoid. Stool tests exclude infection. What is the first-line treatment?",
+   "correct": "Mesalamine",
+   "wrong": [
+    {
+     "t": "Azathioprine",
+     "why": "This has a slow onset and is used to spare steroids or keep remission, not as first treatment in mild UC."
+    },
+    {
+     "t": "Infliximab",
+     "why": "Anti-TNF treatment is for moderate to severe or fistulizing disease."
+    },
+    {
+     "t": "Prednisolone",
+     "why": "Systemic steroids are for moderate to severe attacks. They are used if 5-ASA is not enough."
+    }
+   ],
+   "why": "Fewer than 4 stools a day with no fever, tachycardia or marked anaemia is mild UC on the Truelove and Witts scale. Aminosalicylates are the treatment for mild to moderate disease. They can be given as tablets, enemas or suppositories.",
+   "key": "Mild to moderate UC: start with 5-ASA (mesalamine).",
+   "slides": [
+    33,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p044b",
+    "b3-p044d",
+    "pr-path3-p066-q58"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 26-year-old woman with known ulcerative colitis comes to the ED with 9 bloody stools a day. Temperature is 38.2 °C, pulse 112/min, haemoglobin 8.1 g/dL and ESR 55 mm/hr. Stool tests are negative for C. difficile. An abdominal X-ray is normal. What is the best initial drug treatment?",
+   "correct": "Hydrocortisone 100 mg IV every 8 hours",
+   "wrong": [
+    {
+     "t": "Mesalamine 4 g orally once every day",
+     "why": "5-ASA is for mild to moderate disease. It is too weak for a severe attack."
+    },
+    {
+     "t": "Budesonide 9 mg orally once every day",
+     "why": "Budesonide acts mainly in the terminal ileum and right colon, in milder disease."
+    },
+    {
+     "t": "Azathioprine 2 mg/kg orally every day",
+     "why": "Its onset is slow, so it cannot control an acute severe attack."
+    }
+   ],
+   "why": "More than 6 bloody stools a day with fever, a pulse above 90 and anaemia is a severe attack by Truelove and Witts. Severe activity is treated in hospital with IV steroids, for example hydrocortisone 100 mg every 8 hours. About 20% of patients do not respond to steroids.",
+   "key": "Severe UC (>6 bloody stools, fever, pulse >90, anaemia, ESR >30) = admit and give IV steroids.",
+   "slides": [
+    33,
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p044d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 33-year-old man is admitted with a severe attack of ulcerative colitis. On day 2 he becomes drowsy with a distended, tender abdomen, fever and a pulse of 126/min. X-ray shows a transverse colon 8 cm wide with no haustra. Which drug on his chart most likely triggered this complication?",
+   "correct": "Morphine for his pain",
+   "wrong": [
+    {
+     "t": "Hydrocortisone for the colitis",
+     "why": "Steroids treat the attack. They can hide the signs of perforation, but they are not the listed trigger."
+    },
+    {
+     "t": "Potassium for hypokalaemia",
+     "why": "It is low potassium that triggers the dilatation. Correcting it helps to prevent this."
+    },
+    {
+     "t": "Enoxaparin for prophylaxis",
+     "why": "Heparin prevents thrombosis, which is a real risk in active IBD. It does not affect colonic motility."
+    }
+   ],
+   "why": "A transverse colon wider than 6 cm with loss of haustra in a sick patient is toxic megacolon. It occurs in about 5% of severe attacks, and narcotics and electrolyte disturbance trigger it. About half resolve with medical treatment. The others need urgent colectomy.",
+   "key": "Toxic megacolon: colon >6 cm in severe UC. Avoid opioids, correct electrolytes, and operate if no improvement.",
+   "slides": [
+    20,
+    21,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad3-p004-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 31-year-old woman has mild to moderate Crohn's disease limited to the terminal ileum and the ascending colon. She is worried about the general side effects of steroids. Which oral drug acts at this site, is cleared by first-pass liver metabolism, and works better here than mesalamine?",
+   "correct": "Budesonide",
+   "wrong": [
+    {
+     "t": "Prednisolone",
+     "why": "It works in active disease, but it is absorbed systemically and gives the side effects she fears."
+    },
+    {
+     "t": "Sulfasalazine",
+     "why": "This is released in the colon, so it is used for colonic disease, not for the ileum."
+    },
+    {
+     "t": "Methotrexate",
+     "why": "This is a steroid-sparing drug, given weekly by injection when thiopurines are not tolerated."
+    }
+   ],
+   "why": "Budesonide 9 mg is delivered to the terminal ileum and right colon. The liver removes most of it on the first pass, so systemic effects are few. The lecture states that it is better than mesalamine at this site.",
+   "key": "Ileocaecal Crohn's, mild to moderate: budesonide 9 mg (high first-pass metabolism).",
+   "slides": [
+    36,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 28-year-old man with Crohn's disease improves on prednisolone 40 mg daily. Each time the dose goes below 15 mg, his diarrhoea and pain return. He has no fistula or abscess. What is the best addition to his treatment?",
+   "correct": "Start azathioprine while tapering prednisolone",
+   "wrong": [
+    {
+     "t": "Keep prednisolone 15 mg as maintenance therapy",
+     "why": "Steroids work in the short term. They are not suitable for long-term maintenance."
+    },
+    {
+     "t": "Increase prednisolone to 80 mg, then stop it fast",
+     "why": "Doses above 40-60 mg rarely add benefit, and a very short taper gives a high risk of rebound."
+    },
+    {
+     "t": "Stop prednisolone and use an antidiarrhoeal drug",
+     "why": "Antidiarrhoeals relieve symptoms only. The inflammation would relapse."
+    }
+   ],
+   "why": "Symptoms that return when the dose is lowered mean steroid dependence. He needs a steroid-sparing drug such as azathioprine or 6-mercaptopurine. These act slowly, so they are started together with the steroid taper. The white cell count must be monitored every 1-3 months.",
+   "key": "Steroid-dependent IBD: add a thiopurine during the taper and monitor the WBC.",
+   "slides": [
+    38,
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 35-year-old man with perianal fistulizing Crohn's disease has not improved with antibiotics and azathioprine. His perianal abscess has been drained. The team plans to start infliximab. Which test must be done before the first dose?",
+   "correct": "Screening for tuberculosis",
+   "wrong": [
+    {
+     "t": "Antibody test for JC virus",
+     "why": "This is needed before natalizumab, because of the risk of PML."
+    },
+    {
+     "t": "Genotype test for HLA-B27",
+     "why": "HLA-B27 is linked to spondylitis in Crohn's disease. It does not affect anti-TNF safety."
+    },
+    {
+     "t": "Antibody test for p-ANCA",
+     "why": "pANCA supports a diagnosis of UC. It does not change the safety of infliximab."
+    }
+   ],
+   "why": "TNF helps to form and keep granulomas, so blocking it can reactivate latent TB. The result can be disseminated TB and death. All patients should be screened for TB before anti-TNF therapy, and any abscess should be drained and treated first.",
+   "key": "Before any anti-TNF drug: screen for TB and drain any abscess.",
+   "slides": [
+    12,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p097a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 40-year-old woman receives an IV biologic every 4 weeks for Crohn's disease. Over 5 weeks she develops confusion, a visual field defect and weakness of the left arm. MRI shows several white matter lesions, and JC virus is found in the CSF. Which drug is the most likely cause?",
+   "correct": "Natalizumab",
+   "wrong": [
+    {
+     "t": "Vedolizumab",
+     "why": "It blocks only α4β7, which acts in the gut and not in the brain."
+    },
+    {
+     "t": "Ustekinumab",
+     "why": "This blocks IL-12/23. It is given every 8 weeks after one IV dose."
+    },
+    {
+     "t": "Adalimumab",
+     "why": "This anti-TNF drug is given by SC injection. Its main concern is TB and other infections."
+    }
+   ],
+   "why": "Progressive multifocal leukoencephalopathy is caused by JC virus. Natalizumab blocks both α4β1 and α4β7 integrins, so white cells cannot enter the brain to control the virus. Vedolizumab targets only α4β7 and is gut-selective.",
+   "key": "Natalizumab (α4β1 + α4β7) = risk of PML. Vedolizumab (α4β7 only) = gut-selective.",
+   "slides": [
+    47,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 27-year-old woman with moderate to severe Crohn's disease needs long-term drug treatment and plans to become pregnant this year. She asks for the drug that crosses the placenta the least. Which one is the best choice?",
+   "correct": "Certolizumab pegol",
+   "wrong": [
+    {
+     "t": "Infliximab infusion",
+     "why": "It is a full IgG1 antibody. It crosses the placenta in the third trimester and stays in the infant for up to 6 months."
+    },
+    {
+     "t": "Adalimumab injection",
+     "why": "It is also a complete IgG1 antibody that crosses the placenta late in pregnancy."
+    },
+    {
+     "t": "Methotrexate weekly",
+     "why": "This is teratogenic, so it is contraindicated in a woman who plans pregnancy."
+    }
+   ],
+   "why": "Certolizumab is a pegylated Fab fragment without the Fc part. Only very limited amounts cross the placenta. Infliximab and adalimumab are complete IgG1 antibodies and can be detected in the infant for up to 6 months.",
+   "key": "IBD and pregnancy: certolizumab crosses the placenta least. Methotrexate is teratogenic.",
+   "slides": [
+    42,
+    44,
+    45,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 42-year-old man with ileal Crohn's disease for 12 years has repeated attacks of colicky pain, vomiting and distension. CRP and calprotectin are normal. CT enterography shows a short narrow ileal segment with dilated bowel above it and no mural enhancement. What is the best management?",
+   "correct": "Surgery for the fibrotic stricture",
+   "wrong": [
+    {
+     "t": "Infliximab for active inflammation",
+     "why": "Biologics treat inflammation. Here CRP, calprotectin and CT show no active inflammation."
+    },
+    {
+     "t": "Prednisolone for bowel wall oedema",
+     "why": "Steroids help an inflammatory stricture with oedema, not a fibrotic one."
+    },
+    {
+     "t": "Total colectomy to cure the disease",
+     "why": "Surgery does not cure Crohn's disease, and his colon is not the problem."
+    }
+   ],
+   "why": "Normal inflammatory markers and no wall enhancement mean the narrowing is fibrosis, not active inflammation. A fibrotic stricture with obstructive symptoms is an indication for surgery. Surgery in Crohn's disease is limited to complications, and about 30% need another operation within 5 years.",
+   "key": "Crohn's surgery is not curative: only for complications (fibrotic stricture, abscess, fistula, bleeding, cancer).",
+   "slides": [
+    13,
+    16,
+    34,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p042a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 39-year-old woman had a long ileal resection for Crohn's disease 2 years ago and has pale, greasy stools. She now has left flank pain, and CT shows a ureteric stone. The stone is calcium oxalate. Which mechanism best explains it?",
+   "correct": "Free fatty acids bind calcium in the gut lumen",
+   "wrong": [
+    {
+     "t": "Bile acids increase calcium release from bone",
+     "why": "Bile salt loss causes the fat malabsorption, but it does not release calcium from bone."
+    },
+    {
+     "t": "Volume loss makes the urine acid and concentrated",
+     "why": "This explains uric acid stones, which also occur in IBD."
+    },
+    {
+     "t": "Bacteria split urea and make the urine alkaline",
+     "why": "This explains infection (struvite) stones, not oxalate stones."
+    }
+   ],
+   "why": "After ileal resection, fat is malabsorbed and fatty acids bind calcium in the lumen. Less calcium is left to bind oxalate, so oxalate stays soluble and is absorbed. The result is hyperoxaluria and oxalate stones.",
+   "key": "Ileal resection → fat binds calcium → free oxalate absorbed → oxalate kidney stones.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p044f"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 18
+}

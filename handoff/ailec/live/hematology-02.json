@@ -1,0 +1,602 @@
+{
+ "lecture_id": "hematology-02",
+ "title": "Basic coagulation and platelet disorders",
+ "slide_count": 46,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 34-year-old woman has had headache and confusion since yesterday. She has petechiae on her legs. Hb is 7.8 g/dL, platelets 14,000/µL, LDH is very high and the film shows many schistocytes. Direct Coombs test is negative. PT, aPTT and fibrinogen are normal. Creatinine is 1.3 mg/dL. What is the most important treatment to start now?",
+   "correct": "Therapeutic plasma exchange",
+   "wrong": [
+    {
+     "t": "High-dose IV immunoglobulin",
+     "why": "This helps in severe ITP. ITP does not cause schistocytes, hemolysis or confusion."
+    },
+    {
+     "t": "Platelet and red cell transfusion",
+     "why": "Platelets do not stop the microthrombi. They are only support, for example in bleeding DIC."
+    },
+    {
+     "t": "Fresh frozen plasma with cryoprecipitate",
+     "why": "This replaces clotting factors in DIC. Her PT, aPTT and fibrinogen are normal."
+    }
+   ],
+   "why": "Hemolysis with schistocytes, low platelets, a negative Coombs test and normal coagulation tests point to TTP. Confusion supports it. It is almost always fatal without quick treatment, so plasma exchange starts on clinical suspicion and continues until platelets recover. Steroids and rituximab are added.",
+   "key": "MAHA + low platelets + normal PT/aPTT = TTP: start plasma exchange at once, do not wait for ADAMTS13.",
+   "slides": [
+    24,
+    25,
+    26,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p046e-53",
+    "sh-hematology-11",
+    "sh-hematology-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 41-year-old woman with SLE is treated for thrombotic thrombocytopenic purpura. Her ADAMTS13 activity is 4%, and an antibody against this enzyme is found. How does this defect lead to her low platelet count?",
+   "correct": "Very large VWF multimers clump platelets",
+   "wrong": [
+    {
+     "t": "IgG on platelets leads to splenic removal",
+     "why": "This is the mechanism of ITP, where macrophages in the spleen destroy the coated platelets."
+    },
+    {
+     "t": "Tissue factor release consumes platelets",
+     "why": "This describes DIC, where coagulation factors are used up too and PT and aPTT are long."
+    },
+    {
+     "t": "Marrow failure stops platelet production",
+     "why": "This occurs in infiltration or aplasia. In TTP the marrow still makes platelets."
+    }
+   ],
+   "why": "ADAMTS13 normally cuts von Willebrand factor into smaller pieces. When its activity is below 10%, very large pieces stay in the blood and make platelets stick together. The platelet-rich clots in small vessels use up platelets and break red cells.",
+   "key": "TTP = ADAMTS13 <10% → ultra-large VWF → platelet microthrombi. Most cases are due to autoantibodies.",
+   "slides": [
+    24,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p046e-53",
+    "sh-hematology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 5-year-old boy has had bloody diarrhea for one week after eating undercooked meat. He is now pale and passes little urine. Hb is 6.9 g/dL, platelets 62,000/µL and creatinine 3.4 mg/dL. The film shows schistocytes. PT, aPTT and fibrinogen are normal. What is the most likely diagnosis?",
+   "correct": "Hemolytic uremic syndrome",
+   "wrong": [
+    {
+     "t": "Disseminated intravascular coagulation",
+     "why": "It also gives schistocytes, but PT and aPTT are prolonged and fibrinogen is low."
+    },
+    {
+     "t": "Thrombotic thrombocytopenic purpura",
+     "why": "This is the closest mimic, but it has neurologic features and creatinine is usually below 2 mg/dL."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "why": "This gives isolated low platelets, with no schistocytes and no kidney failure."
+    }
+   ],
+   "why": "Hemolysis with schistocytes and low platelets is a thrombotic microangiopathy. Normal coagulation tests exclude DIC. Bloody diarrhea suggests Shiga toxin, and the kidney is the main organ affected, which is typical of HUS.",
+   "key": "TMA + bloody diarrhea + kidney failure = Shiga toxin HUS; TMA + neurologic signs + creatinine <2 = TTP.",
+   "slides": [
+    29,
+    30,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p059c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 17-year-old boy has meningococcal sepsis with hypotension. Large areas of purple skin necrosis appear on his legs, and he oozes blood from his cannula sites. The film shows schistocytes. Which set of results do you expect?",
+   "correct": "Long PT, long aPTT, low fibrinogen",
+   "wrong": [
+    {
+     "t": "Normal PT, long aPTT, normal fibrinogen",
+     "why": "This is the pattern of hemophilia, an isolated defect of the intrinsic pathway."
+    },
+    {
+     "t": "Normal PT, normal aPTT, normal fibrinogen",
+     "why": "This is seen in TTP, HUS or ITP. Schistocytes alone cannot separate TTP from DIC."
+    },
+    {
+     "t": "Long PT, long aPTT, normal fibrinogen",
+     "why": "A deficiency of one common pathway factor, such as factor V, gives this. Here fibrinogen is consumed."
+    }
+   ],
+   "why": "Sepsis is a leading cause of DIC. Clotting is switched on everywhere, so platelets, clotting factors and fibrinogen are used up. The patient clots (skin necrosis) and bleeds (oozing) at the same time. D-dimer is markedly raised.",
+   "key": "DIC: low platelets, long PT and aPTT, low fibrinogen, very high D-dimer, schistocytes.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p057c",
+    "b4-p063a-92",
+    "b4-p062e-72",
+    "sh-hematology-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 33-year-old woman at 28 weeks of pregnancy had a fetal death four weeks ago, but she has not delivered yet. She now bleeds from her gums and cannula sites. Platelets are 42,000/µL, PT and aPTT are long, and fibrinogen is 0.7 g/L (normal 2-4). FFP and platelets are being given. Which other step is essential?",
+   "correct": "Evacuation of the uterus",
+   "wrong": [
+    {
+     "t": "Daily plasma exchange",
+     "why": "This is the main treatment of TTP, where PT, aPTT and fibrinogen are normal."
+    },
+    {
+     "t": "Weekly vitamin K injection",
+     "why": "Vitamin K does not stop consumption of factors, platelets and fibrinogen."
+    },
+    {
+     "t": "Emicizumab under the skin",
+     "why": "This antibody is for bleeding prevention in hemophilia A."
+    }
+   ],
+   "why": "This is DIC caused by a retained dead fetus. Blood products only support the patient. The consumption continues until its cause is removed, so the uterus must be emptied. The same rule applies to sepsis, trauma and malignancy.",
+   "key": "DIC management: treat the underlying cause first; platelets, FFP and cryoprecipitate are support.",
+   "slides": [
+    33,
+    34,
+    36
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p062f-78",
+    "b4-p064a-97"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 6-year-old boy has a large painful swelling in his thigh after a minor fall. He had a swollen knee twice last year. Two brothers of his mother have a bleeding disease. His platelet count is normal. Which other result is most likely?",
+   "correct": "Normal PT with prolonged aPTT",
+   "wrong": [
+    {
+     "t": "Prolonged PT with normal aPTT",
+     "why": "This points to factor VII, the extrinsic pathway, as in early vitamin K deficiency."
+    },
+    {
+     "t": "Prolonged PT with prolonged aPTT",
+     "why": "This points to the common pathway or to several factors, as in DIC."
+    },
+    {
+     "t": "Normal PT with normal aPTT",
+     "why": "Platelet disorders and many cases of von Willebrand disease show this, but they cause mucosal bleeding."
+    }
+   ],
+   "why": "Muscle hematomas and joint bleeding suggest a coagulation factor defect. Affected males on the mother's side suggest X-linked inheritance, so hemophilia A or B is likely. Factors VIII and IX belong to the intrinsic pathway, which is measured by aPTT.",
+   "key": "Hemophilia: hemarthrosis or muscle hematoma, X-linked, isolated prolonged aPTT.",
+   "slides": [
+    9,
+    11,
+    37,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p063a-93",
+    "b4-p059b",
+    "b4-p062e-73",
+    "sh-hematology-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 10-year-old boy has a painful, tense, swollen knee after football. His maternal uncle has Christmas disease. PT is normal. aPTT is 82 seconds and becomes normal in a mixing study. Which treatment is most appropriate for this bleed?",
+   "correct": "Factor IX concentrate",
+   "wrong": [
+    {
+     "t": "Factor VIII concentrate",
+     "why": "This treats hemophilia A, which looks the same clinically. The family history points to the other type."
+    },
+    {
+     "t": "Desmopressin (DDAVP)",
+     "why": "It releases factor VIII and VWF from stores, so it is not effective in this disease."
+    },
+    {
+     "t": "Emicizumab injection",
+     "why": "It is approved for hemophilia A, is used as prophylaxis, and does not treat acute bleeding."
+    }
+   ],
+   "why": "Christmas disease is hemophilia B, a deficiency of factor IX. The corrected mixing study confirms a missing factor and not an inhibitor. An acute joint bleed is treated by replacing that factor without delay.",
+   "key": "Hemophilia A = factor VIII; hemophilia B (Christmas) = factor IX. DDAVP does not work in B.",
+   "slides": [
+    9,
+    37,
+    41,
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p051b-56",
+    "b4-p064a-96"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 25-year-old man with mild hemophilia A (factor VIII activity 14%) will have a tooth extraction. Last year a test dose of a drug raised his factor VIII to 55%. He has no inhibitor. Which drug should he receive before the extraction?",
+   "correct": "Desmopressin",
+   "wrong": [
+    {
+     "t": "Emicizumab",
+     "why": "It is regular prophylaxis for hemophilia A and has no role as a single dose for a small procedure."
+    },
+    {
+     "t": "Factor IX concentrate",
+     "why": "This replaces the missing factor in hemophilia B, not in A."
+    },
+    {
+     "t": "Vitamin K",
+     "why": "It helps to make factors II, VII, IX and X in deficiency. It does not raise factor VIII."
+    }
+   ],
+   "why": "Desmopressin releases stored factor VIII and VWF. It works in mild hemophilia A because the patient still has some factor to release. A test dose must show a good response first, as in this patient.",
+   "key": "Mild hemophilia A + minor bleed or procedure = DDAVP after a test dose. Useless in hemophilia B.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 12-year-old boy has had several knee bleeds after minor trauma. PT and platelets are normal, and aPTT is prolonged. Factor VIII activity is 3% of normal, and factor IX and VWF levels are normal. How should his disease be described?",
+   "correct": "Moderate hemophilia A, X-linked recessive",
+   "wrong": [
+    {
+     "t": "Severe hemophilia A, X-linked recessive",
+     "why": "Severe disease means factor activity below 1%, often with bleeding in the first 18 months of life."
+    },
+    {
+     "t": "Moderate hemophilia A, autosomal recessive",
+     "why": "The severity is right but not the inheritance. Hemophilia C (factor XI) is autosomal recessive."
+    },
+    {
+     "t": "Mild hemophilia A, X-linked recessive",
+     "why": "Mild disease means activity above 5%, often found in adults after surgery or trauma."
+    }
+   ],
+   "why": "Low factor VIII with normal VWF is hemophilia A. The factor level decides severity: below 1% is severe, 1-5% is moderate and above 5% is mild. Hemophilia A and B are both X-linked recessive.",
+   "key": "Hemophilia severity: <1% severe, 1-5% moderate, >5% mild.",
+   "slides": [
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p057b",
+    "b4-p060a",
+    "sh-hematology-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 9-year-old boy with severe hemophilia A has had many factor VIII infusions. His knee bleeds used to stop quickly, but for a month they have not responded to the usual doses. His aPTT no longer corrects in a mixing study. What is the most likely explanation?",
+   "correct": "Alloantibodies against factor VIII",
+   "wrong": [
+    {
+     "t": "Added deficiency of factor IX",
+     "why": "Mixing with normal plasma would supply the missing factor and correct the aPTT."
+    },
+    {
+     "t": "Acquired von Willebrand syndrome",
+     "why": "This is linked with aortic stenosis and causes mucosal bleeding, not a sudden failure of factor VIII."
+    },
+    {
+     "t": "Hemophilic arthropathy of the knee",
+     "why": "Joint damage causes chronic pain and stiffness, but it does not change the mixing study."
+    }
+   ],
+   "why": "A mixing study corrects when a factor is missing, and it stays prolonged when an inhibitor is present. Inhibitors develop mostly in severe hemophilia after repeated factor replacement, and they block the infused factor. Emicizumab can then be used to prevent bleeds.",
+   "key": "Severe hemophilia + poor response to factor + mixing study not corrected = inhibitor.",
+   "slides": [
+    9,
+    40,
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 23-year-old woman has bruised easily for years and bled for two days after a tooth extraction. Her menses are heavy, and her mother and brother also bleed easily. CBC, PT and aPTT are normal. What is the most likely diagnosis?",
+   "correct": "Von Willebrand disease type 1",
+   "wrong": [
+    {
+     "t": "Von Willebrand disease type 3",
+     "why": "This rare type has absent VWF and low factor VIII, so bleeding is severe and aPTT is prolonged."
+    },
+    {
+     "t": "Primary immune thrombocytopenia",
+     "why": "It gives the same type of bleeding, but the platelet count is low."
+    },
+    {
+     "t": "Mild hemophilia B in a female",
+     "why": "This is X-linked and mainly affects males, and the bleeding is deep and delayed with a long aPTT."
+    }
+   ],
+   "why": "Mucocutaneous bleeding in several family members of both sexes suggests an autosomal dominant disorder of primary hemostasis. Von Willebrand disease is the commonest inherited bleeding disorder, and type 1 is the commonest type. Routine tests are often normal, so VWF antigen and ristocetin cofactor activity are needed.",
+   "key": "Mucosal bleeding + family history + normal platelets, PT and aPTT = von Willebrand disease; test VWF antigen and activity.",
+   "slides": [
+    43,
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p058e",
+    "b4-p059a",
+    "b4-p062f-79"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 19-year-old man with known type 3 von Willebrand disease is brought in after a car accident. He has heavy bleeding from a pelvic fracture and is hypotensive. Along with resuscitation, which treatment best corrects his hemostatic defect?",
+   "correct": "Von Willebrand factor concentrate",
+   "wrong": [
+    {
+     "t": "Intravenous desmopressin infusion",
+     "why": "It releases stored VWF and suits moderate bleeding. In type 3 there is no VWF to release."
+    },
+    {
+     "t": "Oral or intravenous tranexamic acid",
+     "why": "This antifibrinolytic is enough for mild bleeding such as epistaxis or heavy menses."
+    },
+    {
+     "t": "Platelet transfusion from one donor",
+     "why": "His platelets are normal in number and function. The missing part is VWF."
+    }
+   ],
+   "why": "Treatment depends on how severe the bleeding is. Mild bleeding needs tranexamic acid, moderate bleeding DDAVP, and major bleeding VWF concentrate. He has major bleeding and also the type with no VWF at all.",
+   "key": "VWD: mild = tranexamic acid; moderate = DDAVP; major bleeding (or type 3) = VWF concentrate.",
+   "slides": [
+    43,
+    46
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p064a-98",
+    "b4-p058e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 16-year-old girl bleeds for long periods from small cuts and has frequent nosebleeds. Tests show a low level and low activity of von Willebrand factor. Which step of hemostasis is mainly impaired?",
+   "correct": "Platelet adhesion to subendothelium",
+   "wrong": [
+    {
+     "t": "Generation of thrombin from prothrombin",
+     "why": "This belongs to secondary hemostasis. Its defects cause deep hematomas and hemarthrosis."
+    },
+    {
+     "t": "Conversion of fibrinogen into fibrin",
+     "why": "This is the last step of the coagulation cascade and does not need VWF directly."
+    },
+    {
+     "t": "Removal of the clot by fibrinolysis",
+     "why": "This happens after the clot has formed. Its excess causes bleeding, but VWF is not involved."
+    }
+   ],
+   "why": "After vessel injury, VWF acts as a bridge between the exposed subendothelium and platelets. This is the first step of primary hemostasis, before activation and aggregation. A defect gives mucocutaneous bleeding: epistaxis, gum bleeding and long bleeding after small cuts.",
+   "key": "Primary hemostasis = platelets + VWF (mucosal bleeding). Secondary = coagulation factors (deep, delayed bleeding).",
+   "slides": [
+    3,
+    7,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p062e-77",
+    "b4-p058a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 38-year-old teacher has a routine blood test. Platelets are 46,000/µL, with normal Hb, white cells, film and coagulation tests. She has no bleeding, takes no medication, and has no enlarged nodes or spleen. HIV and hepatitis C tests are negative. What is the most appropriate management?",
+   "correct": "Observe and repeat the platelet count",
+   "wrong": [
+    {
+     "t": "Start oral prednisone for four weeks",
+     "why": "Steroids are first line when there is bleeding or a count below about 20,000-30,000/µL."
+    },
+    {
+     "t": "Give intravenous immunoglobulin now",
+     "why": "This is for a rapid rise in critical bleeding or when steroids are not suitable."
+    },
+    {
+     "t": "Transfuse platelets until above 100,000",
+     "why": "Transfused platelets last less than one hour in ITP. A normal count is not the goal."
+    }
+   ],
+   "why": "Isolated low platelets with no other cause is primary ITP, a diagnosis of exclusion. The aim of treatment is to prevent significant bleeding, not to normalize the count. With no bleeding and a count of 30,000/µL or more, she only needs monitoring.",
+   "key": "ITP without bleeding and platelets ≥30,000 = observe. Treat for bleeding or a count <30,000.",
+   "slides": [
+    13,
+    19,
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 27-year-old woman has petechiae on both legs and mild gum bleeding for one week. Platelets are 12,000/µL. Hb, white cells, film, PT and aPTT are normal, and the spleen is not palpable. HIV and hepatitis tests are negative. What is the preferred initial treatment?",
+   "correct": "Oral glucocorticoids",
+   "wrong": [
+    {
+     "t": "Urgent splenectomy",
+     "why": "This is one of the later options, used when initial therapy fails."
+    },
+    {
+     "t": "Rituximab infusions",
+     "why": "This is second-line therapy, and its response may take weeks."
+    },
+    {
+     "t": "Eltrombopag tablets",
+     "why": "This thrombopoietin receptor agonist is for patients who do not improve with initial therapy."
+    }
+   ],
+   "why": "She has primary ITP with minor bleeding and a count below 30,000/µL, so she needs treatment. Glucocorticoids are the preferred initial therapy. IVIG or anti-D are alternatives when steroids cannot be used or a faster rise is needed.",
+   "key": "ITP first line = glucocorticoids (or IVIG/anti-D). Later: rituximab, TPO agonist, splenectomy.",
+   "slides": [
+    20,
+    21,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 45-year-old man with known ITP has a sudden severe headache and becomes drowsy. CT shows an intracerebral hemorrhage. Platelets are 6,000/µL and PT and aPTT are normal. Which immediate treatment is most appropriate?",
+   "correct": "Platelet transfusion, IVIG and steroids",
+   "wrong": [
+    {
+     "t": "Oral prednisone and weekly rituximab",
+     "why": "These need days to weeks to raise the count. He has a life-threatening bleed now."
+    },
+    {
+     "t": "Plasma exchange, steroids and rituximab",
+     "why": "This combination treats TTP. He has no hemolysis or schistocytes."
+    },
+    {
+     "t": "Eltrombopag and emergency splenectomy",
+     "why": "These are second-line choices for chronic disease, not for the first hour of a critical bleed."
+    }
+   ],
+   "why": "Critical bleeding in ITP is the one situation where platelets are transfused. The rise is short, often less than one hour, because antibodies destroy the new platelets. IVIG (response in 1-3 days) and steroids are therefore given at the same time to hold the count.",
+   "key": "Critical bleeding in ITP = platelets + IVIG + glucocorticoids together.",
+   "slides": [
+    21,
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 31-year-old woman has had three miscarriages and one deep vein thrombosis. Platelets are 105,000/µL. PT is normal and aPTT is 64 seconds. After mixing with an equal volume of normal plasma, aPTT is still 61 seconds. What does this result show?",
+   "correct": "Presence of a coagulation inhibitor",
+   "wrong": [
+    {
+     "t": "Inherited deficiency of factor VIII",
+     "why": "Normal plasma supplies factor VIII, so the aPTT would become normal."
+    },
+    {
+     "t": "Inherited deficiency of factor XI",
+     "why": "This also prolongs aPTT, but mixing corrects it, and it causes bleeding, not clots."
+    },
+    {
+     "t": "Combined vitamin K factor deficiency",
+     "why": "PT would be the first test to be prolonged, and mixing would correct it."
+    }
+   ],
+   "why": "Mixing separates two causes of a long aPTT. If a factor is missing it corrects, and if an antibody is present it does not. Clots, miscarriages and mild thrombocytopenia with an inhibitor suggest antiphospholipid syndrome. It prolongs the aPTT in the tube but causes thrombosis in the patient.",
+   "key": "Long aPTT not corrected by mixing = inhibitor. With miscarriages or clots, think antiphospholipid syndrome.",
+   "slides": [
+    9,
+    14,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p057d-44",
+    "b4-p063a-94"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 16-year-old boy has had nosebleeds and easy bruising since childhood. Platelets and fibrinogen are normal. PT is 25 seconds and aPTT is 61 seconds. Both become normal after mixing with normal plasma. Deficiency of which factor explains these results?",
+   "correct": "Factor V",
+   "wrong": [
+    {
+     "t": "Factor VII",
+     "why": "This is only in the extrinsic pathway, so PT is long and aPTT is normal."
+    },
+    {
+     "t": "Factor VIII",
+     "why": "This is only in the intrinsic pathway, so aPTT is long and PT is normal."
+    },
+    {
+     "t": "Factor XI",
+     "why": "This is also only in the intrinsic pathway. Its deficiency is called hemophilia C."
+    }
+   ],
+   "why": "Correction by mixing means that a factor is missing. Both PT and aPTT are long, so the factor must be in the pathway that they share. The common pathway contains factors X, V, II and fibrinogen. A normal fibrinogen and platelet count make DIC unlikely.",
+   "key": "PT only = VII; aPTT only = XII, XI, IX, VIII; both long = common pathway (X, V, II, fibrinogen).",
+   "slides": [
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p057d-43"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 36-year-old woman has had heavy menses for four years. She has no fever, weight loss or splenomegaly. Hb is 7.9 g/dL, MCV 60 fL, ferritin 4 ng/mL and platelets 610,000/µL. White cells and CRP are normal. What is the most likely cause of her high platelet count?",
+   "correct": "Reactive thrombocytosis",
+   "wrong": [
+    {
+     "t": "Essential thrombocythemia",
+     "why": "This is a primary marrow disease, considered when no reactive cause is present."
+    },
+    {
+     "t": "Polycythemia vera",
+     "why": "It can raise platelets, but Hb would be high and not low at presentation."
+    },
+    {
+     "t": "Functional hyposplenism",
+     "why": "The count rises after loss of the spleen, but nothing in the history suggests this."
+    }
+   ],
+   "why": "Platelets above 450,000/µL are usually reactive, and iron deficiency is one of the common causes, with infection and inflammation. Her low MCV and very low ferritin show severe iron deficiency from menorrhagia. The count should return to normal after iron treatment.",
+   "key": "High platelets with low ferritin = reactive thrombocytosis from iron deficiency, until proven otherwise.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p051b-59",
+    "b4-p064b-132"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 19
+}

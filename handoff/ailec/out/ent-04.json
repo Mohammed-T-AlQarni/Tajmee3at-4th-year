@@ -4,6 +4,7 @@
  "slide_count": 39,
  "questions": [
   {
+   "n": 1,
    "stem": "A 4-year-old unvaccinated boy was well this morning. Now he has a temperature of 39.8 °C, looks very ill, sits leaning forward and drools because swallowing hurts. He has soft inspiratory stridor and no cough. What is the most likely diagnosis?",
    "correct": "Acute epiglottitis",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 5-year-old girl in the emergency room has sudden high fever, drooling and stridor, and leans forward to breathe. Epiglottitis is suspected. Oxygen saturation is 94% while she sits quietly with her mother. What is the best next step?",
    "correct": "Take her calmly to theatre for intubation",
    "wrong": [
@@ -66,6 +68,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 20-month-old boy had a runny nose for 2 days. Tonight he woke with a barking cough, hoarse voice and stridor when he cries. His temperature is 37.9 °C. He drinks well and has no drooling. A neck X-ray shows narrowing below the glottis like a steeple. What is the most likely cause?",
    "correct": "Parainfluenza virus",
    "wrong": [
@@ -96,6 +99,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 2-year-old girl with a barking cough and low fever has stridor at rest and mild chest retractions. She is alert, swallows her saliva and has a saturation of 95%. X-ray shows subglottic narrowing. What is the most appropriate treatment?",
    "correct": "Humidified oxygen, steroids and adrenaline",
    "wrong": [
@@ -125,6 +129,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 3-month-old boy has had noisy breathing in since the age of 5 weeks. It is louder when he lies on his back, sleeps or feeds, and softer when he lies prone. His cry is normal, he has no fever, and he is gaining weight well. What is the most likely diagnosis?",
    "correct": "Laryngomalacia",
    "wrong": [
@@ -153,6 +158,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 5-month-old girl has laryngomalacia confirmed by flexible laryngoscopy. In spite of reflux treatment, she has had two apnoeic episodes and her weight has fallen from the 40th to the 3rd percentile. What is the most appropriate management?",
    "correct": "Supraglottoplasty",
    "wrong": [
@@ -181,6 +187,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 4-month-old girl has had increasing stridor for 3 weeks, worse when she cries. Her cry is clear. She has a raised bright red lesion on her chin. Direct laryngoscopy shows a reddish-blue mass below the vocal cords. Which drug is a suitable treatment?",
    "correct": "Systemic propranolol",
    "wrong": [
@@ -207,6 +214,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 4-year-old boy was intubated for 3 weeks after a severe head injury. Two months after going home he has biphasic stridor and shortness of breath when running. He has no fever. Laryngoscopy shows normal moving vocal cords. Where is the narrowing most likely to be?",
    "correct": "At the level of the cricoid",
    "wrong": [
@@ -236,6 +244,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 58-year-old man who has smoked for 35 years has had a hoarse voice for 6 weeks. He has no fever, cold or cough. Neck examination is normal. What is the most appropriate next step?",
    "correct": "Laryngoscopy",
    "wrong": [
@@ -266,6 +275,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 66-year-old man who smokes and drinks alcohol has had hoarseness for 7 months, painful swallowing and 9 kg weight loss. Laryngoscopy shows an irregular white mass on the left vocal cord, and a biopsy is taken. Which histology is most likely?",
    "correct": "Squamous cell carcinoma",
    "wrong": [
@@ -295,6 +305,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 42-year-old woman has a weak, breathy voice since a total thyroidectomy last week. She coughs when she drinks water. She has no stridor. Laryngoscopy shows that the left vocal cord does not move. Which nerve was most likely injured?",
    "correct": "Recurrent laryngeal nerve",
    "wrong": [
@@ -323,6 +334,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "Two hours after total thyroidectomy, a 55-year-old woman has loud stridor and severe shortness of breath. The wound is soft with no swelling. Her voice is almost normal. Laryngoscopy shows both vocal cords fixed near the midline, and her saturation falls to 84% on oxygen. What is needed?",
    "correct": "Secure the airway by tracheostomy",
    "wrong": [
@@ -353,6 +365,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 31-year-old school teacher has had a rough voice for 4 months, worse at the end of the working day. She does not smoke. Laryngoscopy shows small, symmetrical, whitish swellings on both vocal cords. What is the best first treatment?",
    "correct": "Voice therapy and vocal hygiene",
    "wrong": [
@@ -382,6 +395,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 37-year-old man had toothache in a lower molar for a week. He now has fever, cannot open his mouth fully, and has a firm swelling under the whole chin on both sides. The floor of the mouth is raised, and the tongue is pushed up and back. Which threat to life must be managed first?",
    "correct": "Airway obstruction by the tongue",
    "wrong": [
@@ -411,6 +425,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 3-year-old boy had a throat infection last week. He now has spiking fever, drooling, a muffled voice and a stiff neck that he will not extend. The uvula is central and the tonsils are not enlarged. Lateral neck X-ray shows wide soft tissue in front of the vertebrae. What is the most likely diagnosis?",
    "correct": "Retropharyngeal abscess",
    "wrong": [
@@ -436,5 +451,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

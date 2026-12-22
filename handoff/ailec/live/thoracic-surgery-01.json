@@ -1,0 +1,533 @@
+{
+ "lecture_id": "thoracic-surgery-01",
+ "title": "Introduction to general thoracic surgery and surgical anatomy",
+ "slide_count": 88,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 23-year-old tall, thin man has sudden right chest pain. Chest X-ray shows a right pneumothorax, and CT shows apical bullae. He was treated with a chest tube for the same problem on the same side five months ago. After the lung is expanded, what is the best definitive treatment?",
+   "correct": "VATS bullectomy with pleurodesis",
+   "wrong": [
+    {
+     "t": "Repeat needle aspiration and rest",
+     "why": "It removes the air now but leaves the bullae, so the next episode is likely."
+    },
+    {
+     "t": "Long-term Heimlich valve drain",
+     "why": "This one-way valve is a drainage device; it does not remove the cause."
+    },
+    {
+     "t": "Open lobectomy with pleurodesis",
+     "why": "The disease is limited to small bullae, so removing a whole lobe is not needed."
+    }
+   ],
+   "why": "This is a second episode on the same side with bullae on CT. Drainage treats the episode but not the cause. The bullae are removed by VATS, and the pleural surfaces are made to stick (pleurodesis or pleurectomy) to prevent another collapse.",
+   "key": "Recurrent pneumothorax or bullae = VATS bullectomy + pleurodesis.",
+   "slides": [
+    30,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p018b",
+    "b12-p038c",
+    "sh-thoracic-surgery-07"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 44-year-old woman completed treatment for pulmonary tuberculosis two years ago. She now has sudden dyspnea without any injury or procedure. Chest X-ray shows a left pneumothorax and old fibrotic cavities in both upper lobes. How is this pneumothorax classified?",
+   "correct": "Secondary spontaneous",
+   "wrong": [
+    {
+     "t": "Primary spontaneous",
+     "why": "This needs lungs with no known disease, usually in a tall, thin young man."
+    },
+    {
+     "t": "Iatrogenic (procedural)",
+     "why": "There was no procedure such as a central line, lung biopsy or thoracentesis."
+    },
+    {
+     "t": "Catamenial type",
+     "why": "This is linked to menstruation and endometriosis; the case gives neither."
+    }
+   ],
+   "why": "No trauma or procedure means it is spontaneous. She has underlying lung disease from tuberculosis, so it is secondary. Other causes are COPD, emphysema, asthma and complicated pneumonia.",
+   "key": "Spontaneous + lung disease (COPD, TB, asthma, emphysema) = secondary. No lung disease = primary.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p016b",
+    "b12-p041a-42"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 20-year-old healthy smoker has sudden left pleuritic pain. He is stable with SpO2 97%. Chest X-ray shows a pleural line with a 3 cm rim of air and a central mediastinum. Which description is correct?",
+   "correct": "Large primary spontaneous",
+   "wrong": [
+    {
+     "t": "Small primary spontaneous",
+     "why": "Small means a rim of less than 2 cm; this one is 3 cm."
+    },
+    {
+     "t": "Large secondary spontaneous",
+     "why": "Secondary needs underlying lung disease, and he is healthy."
+    },
+    {
+     "t": "Left-sided tension type",
+     "why": "Tension gives instability and a mediastinum shifted to the other side."
+    }
+   ],
+   "why": "The size is decided by the width of the air rim: under 2 cm is small and above 2 cm is large. He has no lung disease, so it is primary. He is stable with a central mediastinum, so it is not under tension.",
+   "key": "Pneumothorax size: below 2 cm = small, above 2 cm = large.",
+   "slides": [
+    22,
+    24,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p018a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 70-year-old ICU patient has a right subclavian central line inserted. Thirty minutes later the patient becomes dyspneic, with reduced breath sounds and hyper-resonance on the right. The previous chest X-ray was normal. What type of pneumothorax is this?",
+   "correct": "Iatrogenic pneumothorax",
+   "wrong": [
+    {
+     "t": "Primary spontaneous pneumothorax",
+     "why": "This occurs without any trigger; here there was a needle procedure just before."
+    },
+    {
+     "t": "Secondary spontaneous pneumothorax",
+     "why": "No lung disease is described and the timing points to the procedure."
+    },
+    {
+     "t": "Open traumatic pneumothorax",
+     "why": "This needs a chest wall wound that lets outside air enter the pleura."
+    }
+   ],
+   "why": "The symptoms started soon after a needle was passed near the lung apex. A pneumothorax caused by medical care is iatrogenic. The common causes are central line insertion, thoracentesis, lung biopsy, thoracotomy and mechanical ventilation.",
+   "key": "New dyspnea after a central line, thoracentesis or ventilation = iatrogenic pneumothorax.",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p041a-43"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "Two patients have a left pneumothorax with pleuritic pain, hyper-resonance and reduced breath sounds. Only one of them has the tension type. Which finding identifies this patient?",
+   "correct": "Trachea shifted to the right side",
+   "wrong": [
+    {
+     "t": "Hyper-resonance on the left side",
+     "why": "Trapped air gives this in simple and in tension pneumothorax."
+    },
+    {
+     "t": "Reduced breath sounds on the left side",
+     "why": "The collapsed lung gives this sign in both types."
+    },
+    {
+     "t": "Pleuritic pain on the left side",
+     "why": "Pain is a common symptom of any pneumothorax and shows nothing about tension."
+    }
+   ],
+   "why": "In tension pneumothorax air enters but cannot leave, so pressure pushes the mediastinum away from the diseased side. The key signs are tracheal deviation to the opposite side, severe respiratory distress and hemodynamic instability.",
+   "key": "Tension = pneumothorax signs + trachea pushed AWAY + shock.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p023c",
+    "b12-p023b",
+    "sh-thoracic-surgery-01"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 68-year-old man has two weeks of dyspnea. The left base is dull with reduced breath sounds. Chest X-ray and ultrasound confirm a moderate left pleural effusion of unknown cause. He is stable. What is the most appropriate next step?",
+   "correct": "Thoracentesis with fluid analysis",
+   "wrong": [
+    {
+     "t": "Chest tube with underwater seal drain",
+     "why": "A tube is for pus, blood or a large symptomatic collection; the cause must be known first."
+    },
+    {
+     "t": "Pleural biopsy with cytology",
+     "why": "This is a later step when fluid tests suggest TB or malignancy but are not conclusive."
+    },
+    {
+     "t": "Antibiotics with repeat X-ray",
+     "why": "Nothing here points to infection, and treatment without a diagnosis delays finding a cancer."
+    }
+   ],
+   "why": "After an effusion has been seen on imaging, the next step is usually to sample it. Thoracentesis helps the diagnosis and also relieves dyspnea. The fluid goes for culture, cell count, cytology, protein, LDH, glucose and pH.",
+   "key": "New effusion: history and exam, imaging, then thoracentesis.",
+   "slides": [
+    42,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p110c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 50-year-old man has a right pleural effusion. Pleural fluid protein is 42 g/L and serum protein is 65 g/L. Pleural fluid LDH is 400 U/L and serum LDH is 300 U/L. Which condition is the most likely cause?",
+   "correct": "Tuberculous pleurisy",
+   "wrong": [
+    {
+     "t": "Left ventricular failure",
+     "why": "This is the commonest cause of a transudate, with a protein ratio below 0.5."
+    },
+    {
+     "t": "Decompensated liver cirrhosis",
+     "why": "This gives a transudate, usually on the right side with ascites."
+    },
+    {
+     "t": "Nephrotic syndrome",
+     "why": "Low albumin gives a transudate, usually on both sides."
+    }
+   ],
+   "why": "The protein ratio is 42/65 = 0.65 (above 0.5) and the LDH ratio is 1.3 (above 0.6). One criterion is enough to call it an exudate. Tuberculosis is an exudative cause; the other three give transudates.",
+   "key": "Light's criteria, any one = exudate: protein ratio > 0.5, LDH ratio > 0.6, fluid LDH > 2/3 of the upper normal serum LDH.",
+   "slides": [
+    47,
+    48,
+    49
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p182b",
+    "b12-p021a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 74-year-old woman has orthopnea, raised jugular venous pressure and leg edema. Chest X-ray shows bilateral pleural effusions. The fluid is clear with low protein, low LDH, normal glucose and pH 7.42. Which mechanism produced these effusions?",
+   "correct": "Increased capillary pressure",
+   "wrong": [
+    {
+     "t": "Increased pleural permeability",
+     "why": "This happens in infection and inflammation, and the fluid is rich in protein and LDH."
+    },
+    {
+     "t": "Blocked lymphatic drainage",
+     "why": "This is the mechanism in malignancy, and usually gives an exudate."
+    },
+    {
+     "t": "Reduced intrapleural pressure",
+     "why": "This happens with atelectasis, when the lung collapses and pulls fluid into the space."
+    }
+   ],
+   "why": "The clinical picture is heart failure and the fluid is a transudate. High pressure in the pulmonary capillaries pushes fluid out while the vessel wall stays normal. That is why protein and LDH are low.",
+   "key": "CHF = raised capillary pressure = transudate (low protein, low LDH, pH above 7.3).",
+   "slides": [
+    36,
+    48,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p026a-18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 52-year-old man had pneumonia 9 days ago and is still febrile. Ultrasound shows septations in a right effusion. The fluid is turbid with fibrin, pH 7.05, low glucose and LDH 1,800 IU/L. The pleura is not thick. Which stage is this parapneumonic effusion?",
+   "correct": "Stage II, fibrinopurulent",
+   "wrong": [
+    {
+     "t": "Stage I, exudative",
+     "why": "The fluid would be clear and sterile, with pH above 7.2 and LDH below 500."
+    },
+    {
+     "t": "Stage III, organized",
+     "why": "The pleura would be thick and the lung trapped, usually after 2-3 weeks."
+    },
+    {
+     "t": "Stage I, fibrinopurulent",
+     "why": "Stage I is the exudative stage; fibrin and pus belong to stage II."
+    }
+   ],
+   "why": "Stage II usually develops 5-14 days after pneumonia. Fibrin makes septations and loculations, bacteria enter, pH and glucose fall and LDH passes 1000. The thin pleura shows that organization has not started.",
+   "key": "Stage II = day 5-14, turbid, septations, pH < 7.2, LDH > 1000.",
+   "slides": [
+    61,
+    62,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p026a-19",
+    "b12-p040a-43"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A fit 45-year-old man has a stage II empyema on the right with many loculations. A chest tube drained only 50 mL and he is still febrile on antibiotics. CT shows no thick pleural peel. What is the best next treatment?",
+   "correct": "VATS debridement of the pleura",
+   "wrong": [
+    {
+     "t": "Open decortication by thoracotomy",
+     "why": "This peels off an organized thick pleura, which belongs to stage III."
+    },
+    {
+     "t": "Open-window thoracostomy",
+     "why": "This is for chronic stage III disease in patients who cannot have a larger operation."
+    },
+    {
+     "t": "Another two weeks of antibiotics",
+     "why": "Antibiotics alone can treat stage I; they do not break loculations."
+    }
+   ],
+   "why": "The chest tube failed because the pus is divided into pockets. VATS breaks the loculations and removes the infected fibrin. There is no organized peel yet, so the operation is called debridement and not decortication.",
+   "key": "Stage II, fit patient = VATS debridement. Stage III = decortication.",
+   "slides": [
+    64,
+    75,
+    78
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p017b",
+    "sh-thoracic-surgery-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 76-year-old man with severe heart failure and an ejection fraction of 20% has a loculated stage II empyema. The chest tube no longer drains. The anesthetist says that he will not tolerate surgery. What is the most suitable treatment?",
+   "correct": "Intrapleural fibrinolytic therapy",
+   "wrong": [
+    {
+     "t": "Intravenous fibrinolytic therapy",
+     "why": "The drug must be given into the pleural space; the IV route only adds systemic bleeding risk."
+    },
+    {
+     "t": "VATS pleural debridement",
+     "why": "It is the usual choice in a fit patient, but he cannot tolerate anesthesia."
+    },
+    {
+     "t": "Open pleural decortication",
+     "why": "It is a bigger operation for stage III and is even less safe for him."
+    }
+   ],
+   "why": "The aim in stage II is to break the loculations. When surgery is too risky, t-PA, urokinase or streptokinase can be put through the chest tube to dissolve the fibrin. The main side effect is bleeding.",
+   "key": "Stage II + high risk for surgery = INTRApleural fibrinolytics.",
+   "slides": [
+    74,
+    76,
+    77
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p039a",
+    "sh-thoracic-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 60-year-old man had pneumonia seven weeks ago. He now has low-grade fever and dyspnea. CT shows a thick pleural peel around a loculated collection, narrowed left intercostal spaces and a lung that cannot expand. He is fit for surgery. What is the best treatment?",
+   "correct": "Decortication of the lung",
+   "wrong": [
+    {
+     "t": "Intrapleural fibrinolytic drugs",
+     "why": "They dissolve fresh fibrin in stage II; they cannot remove an organized collagen peel."
+    },
+    {
+     "t": "Chest tube with antibiotics",
+     "why": "The tube may drain pus, but the lung stays trapped under the peel."
+    },
+    {
+     "t": "Lobectomy of the lung",
+     "why": "The lung itself is healthy; it is only held down by the thick pleura."
+    }
+   ],
+   "why": "After 2-3 weeks the fibrin becomes a collagen peel that traps the lung. This is stage III. Removing the peel is the only way to free the lung and to prevent repeated infection and permanent restriction.",
+   "key": "Thick pleura + trapped lung = stage III = decortication (mostly open, can be VATS).",
+   "slides": [
+    62,
+    65,
+    79,
+    80
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p016a",
+    "b12-p022b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 35-year-old woman is on day 3 of treatment for left lower lobe pneumonia and is improving. Ultrasound shows a small, free-flowing effusion. The fluid is clear, Gram stain is negative, pH is 7.36 and LDH is 250 IU/L. What is the most appropriate management?",
+   "correct": "Continue antibiotics and follow up",
+   "wrong": [
+    {
+     "t": "Insert a chest tube under suction now",
+     "why": "A tube is needed when the effusion is large or infected; this one is small and sterile."
+    },
+    {
+     "t": "Give intrapleural fibrinolytics",
+     "why": "These are for loculated stage II effusions, and there are no septations here."
+    },
+    {
+     "t": "Perform early VATS debridement",
+     "why": "This is for stage II with loculations when drainage is not enough."
+    }
+   ],
+   "why": "Clear sterile fluid with pH above 7.2 and LDH below 500 in the first 2-5 days is stage I. This stage can be treated successfully with antibiotics alone. She must be followed because it can progress to empyema.",
+   "key": "Stage I (clear, sterile, pH > 7.2, LDH < 500) = antibiotics.",
+   "slides": [
+    62,
+    63,
+    75
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p020a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 32-year-old man has a stab wound to the left chest. A chest tube drains 900 mL of blood at insertion. During the next 4 hours it drains 250 mL each hour. Blood pressure is 105/65 mmHg with transfusion. What is the next step?",
+   "correct": "Urgent thoracotomy",
+   "wrong": [
+    {
+     "t": "Second large chest tube",
+     "why": "More drainage does not stop the bleeding; a second tube is for poorly drained blood."
+    },
+    {
+     "t": "Chest CT scan",
+     "why": "It delays control of ongoing bleeding when the indication for surgery is already clear."
+    },
+    {
+     "t": "Clamping the tube",
+     "why": "This hides the bleeding and lets blood collect and compress the lung."
+    }
+   ],
+   "why": "Thoracotomy for hemothorax is indicated by instability, more than 1500 mL at insertion, or continued bleeding above 200 mL per hour for 4 hours. He did not reach 1500 mL at first, but he meets the ongoing loss criterion.",
+   "key": "Hemothorax to theater: unstable, > 1500 mL at once, or > 200 mL/h for 4 h.",
+   "slides": [
+    87
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p034c",
+    "b12-p031b",
+    "sh-thoracic-surgery-03"
+   ],
+   "note": "The slide writes '> 200 mL for 4 hrs'. The ATLS wording is about 200 mL per hour for 2 to 4 hours."
+  },
+  {
+   "n": 15,
+   "stem": "A 57-year-old diabetic man had an empyema that was not treated completely. Two months later he has a soft, tender swelling on the anterior chest wall. It becomes larger when he coughs and then opens and drains pus. What is this complication called?",
+   "correct": "Empyema necessitans",
+   "wrong": [
+    {
+     "t": "Bronchopleural fistula",
+     "why": "This connects the bronchus and the pleura; it gives an air leak and coughing of pleural fluid."
+    },
+    {
+     "t": "Rib osteomyelitis",
+     "why": "This gives bone pain and rib destruction; the pus here comes from the pleura and changes with cough."
+    },
+    {
+     "t": "Fibrothorax",
+     "why": "This is a scarred, tight chest with narrow intercostal spaces and no swelling."
+    }
+   ],
+   "why": "Untreated pus in the pleural space can track through the chest wall and appear under the skin. The cough impulse shows that the swelling communicates with the pleural cavity.",
+   "key": "Pus from the pleura pointing through the chest wall = empyema necessitans.",
+   "slides": [
+    67,
+    68
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 63-year-old woman with pneumonia has a right effusion on chest X-ray. The doctor wants to know at the bedside whether it is free or loculated, and to choose a safe point for the needle. Which test is best?",
+   "correct": "Chest ultrasound",
+   "wrong": [
+    {
+     "t": "Chest CT scan",
+     "why": "It is best for the underlying lung disease and pleural thickness, but not for bedside needle guidance."
+    },
+    {
+     "t": "Lateral chest X-ray",
+     "why": "It can suggest loculation but does not guide the needle in real time."
+    },
+    {
+     "t": "Chest MRI scan",
+     "why": "It is not used for routine effusions and cannot be done at the bedside."
+    }
+   ],
+   "why": "Ultrasound shows septations and the depth of the fluid, and guides thoracentesis at the bedside. CT remains the standard for full evaluation of empyema, especially for a lung abscess or tumor behind it.",
+   "key": "Ultrasound = loculation + needle guidance; CT = underlying lung and pleura.",
+   "slides": [
+    42,
+    71,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "CT in a 55-year-old smoker shows a nodule in the anterior half of the right chest, just below the horizontal fissure and in front of the oblique (major) fissure. In which lobe is the nodule?",
+   "correct": "Right middle lobe",
+   "wrong": [
+    {
+     "t": "Right upper lobe",
+     "why": "This lobe lies above the horizontal fissure."
+    },
+    {
+     "t": "Right lower lobe",
+     "why": "This lobe lies behind and below the major (oblique) fissure."
+    },
+    {
+     "t": "Lingular segment",
+     "why": "This is part of the left upper lobe; the left lung has no middle lobe."
+    }
+   ],
+   "why": "The right lung has three lobes and two fissures. The horizontal fissure forms the upper border of the middle lobe, and the major fissure separates it from the lower lobe. The middle lobe therefore lies only in the front half of the chest.",
+   "key": "Right lung: 3 lobes, 2 fissures. Left lung: 2 lobes, 1 fissure, with the lingula in the upper lobe.",
+   "slides": [
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p039b"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 17
+}

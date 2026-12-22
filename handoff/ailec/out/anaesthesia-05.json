@@ -4,6 +4,7 @@
  "slide_count": 26,
  "questions": [
   {
+   "n": 1,
    "stem": "A 50-year-old man is intubated for elective surgery. The view of the vocal cords was poor. The chest seems to move, and some sounds are heard on both sides. Which finding best confirms that the tube is in the trachea?",
    "correct": "Repeated EtCO2 waves on capnography",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "During a long operation, the breathing circuit becomes disconnected from the tracheal tube while the drapes cover it. The patient is paralysed and was given 60% oxygen. Which monitor will show the problem first?",
    "correct": "Capnography",
    "wrong": [
@@ -62,6 +64,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 62-year-old woman is sedated for colonoscopy and breathes oxygen at 6 L/min. She is hard to wake and takes 5 shallow breaths per minute. Her pulse oximeter shows SpO2 of 98%. What does this SpO2 value tell you?",
    "correct": "Hemoglobin saturation is adequate",
    "wrong": [
@@ -92,6 +95,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 35-year-old man is under general anesthesia. EtCO2 rises slowly from 38 to 57 mmHg over 20 minutes. The ventilator shows a low tidal volume and a rate of 8/min. His temperature is 36.4 °C, his muscles are relaxed and his heart rate is 82/min. What is the most likely cause?",
    "correct": "Inadequate minute ventilation",
    "wrong": [
@@ -120,6 +124,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 44-year-old woman has a stable spinal anesthetic for ankle surgery. All monitors are normal and their alarms are on. The only anesthesiologist wants to leave the room for ten minutes. What does Standard I of the ASA basic monitoring standards require?",
    "correct": "Qualified anesthesia staff stay present throughout",
    "wrong": [
@@ -148,6 +153,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 60-year-old man will have a four-hour open bowel resection under general anesthesia. The team has connected ECG, automatic blood pressure, pulse oximetry, an oxygen analyzer and capnography. Which part of ASA Standard II is still not monitored?",
    "correct": "Body temperature",
    "wrong": [
@@ -177,6 +183,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "After maintenance work in the hospital, nitrous oxide is wrongly supplied through the oxygen pipeline. A patient is connected to the anesthesia machine and ventilated. Which device can warn the team BEFORE the patient's blood oxygen falls?",
    "correct": "Oxygen analyzer",
    "wrong": [
@@ -205,6 +212,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "During surgery with heavy blood loss, the ECG shows sinus rhythm at 110/min. The pulse oximeter has lost its signal, no carotid pulse is felt and EtCO2 is 8 mmHg. A student says that the heart is working because the ECG is normal. What is the best explanation?",
    "correct": "ECG shows electrical activity, not cardiac output",
    "wrong": [
@@ -232,6 +240,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 57-year-old man with septic shock needs emergency laparotomy. He is on a noradrenaline infusion, his BP changes from minute to minute, and he will need blood gas samples every 30 minutes. Which monitor is most useful to add?",
    "correct": "Indwelling arterial catheter",
    "wrong": [
@@ -260,6 +269,7 @@
    "note": "The Shaikah point names the central line for CABG monitoring. That gives central venous pressure; beat-to-beat arterial pressure needs an arterial line."
   },
   {
+   "n": 10,
    "stem": "A 66-year-old man is cooled and then rewarmed quickly during major cardiac surgery. The anesthesiologist needs a temperature site that stays reliable during these rapid changes. Which site is the best?",
    "correct": "Distal esophagus",
    "wrong": [
@@ -287,6 +297,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 42-year-old woman remembers voices and pain from a previous operation. She now needs surgery with total intravenous anesthesia and a muscle relaxant. Which monitor is best to reduce the risk that this happens again?",
    "correct": "Bispectral index",
    "wrong": [
@@ -313,6 +324,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 70-year-old man received repeated doses of rocuronium. At the end of surgery he is awake, but his breathing is shallow and he cannot lift his head. Before removing the tube, which test best shows if his muscles have recovered?",
    "correct": "Train-of-four stimulation",
    "wrong": [
@@ -340,5 +352,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 12
 }

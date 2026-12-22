@@ -1,0 +1,709 @@
+{
+ "lecture_id": "radiology-b2-03",
+ "title": "Musculoskeletal imaging (parts 1 and 2)",
+ "slide_count": 150,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 24-year-old goalkeeper is hit on the tip of the middle finger, which is suddenly forced into flexion. He cannot straighten the end joint. The X-ray shows a small bone fragment separated from the dorsal base of the distal phalanx. What is the mechanism of this fracture?",
+   "correct": "Pull of a tendon on its bone attachment",
+   "wrong": [
+    {
+     "t": "Direct crush of the bone by the ball",
+     "why": "A crush injury gives a comminuted fracture, not one small fragment at a tendon insertion."
+    },
+    {
+     "t": "Repeated low force on a normal bone",
+     "why": "This is a stress fracture; it develops over weeks, not after one hit."
+    },
+    {
+     "t": "Minor force on a weak abnormal bone",
+     "why": "This is a pathological fracture; there is no bone disease here."
+    }
+   ],
+   "why": "The joint was forced beyond its normal range. The extensor tendon was stronger than the bone, so it pulled off a piece of bone. This is an avulsion fracture.",
+   "key": "Avulsion fracture = a tendon or ligament pulls off a piece of bone.",
+   "slides": [
+    46,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p003-q1"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 30-year-old man has a transverse fracture in the middle of the right femur. On the AP X-ray the upper part of the bone is in normal position. The lower part has moved towards the outer side of the thigh, without tilting. How should this fracture be described?",
+   "correct": "Lateral displacement of the distal fragment",
+   "wrong": [
+    {
+     "t": "Medial displacement of the proximal fragment",
+     "why": "The proximal bone is the reference point; the position of the distal fragment is described."
+    },
+    {
+     "t": "Valgus angulation of the distal fragment",
+     "why": "Angulation means that the distal bone is tilted; here it moved without tilting."
+    },
+    {
+     "t": "Distraction of the proximal fragment",
+     "why": "Distraction means that the bone ends are pulled apart and the bone becomes longer."
+    }
+   ],
+   "why": "Displacement is described by the abnormal position of the distal fragment in relation to the proximal bone. The distal part moved to the outer side, so the displacement is lateral.",
+   "key": "Always describe where the DISTAL fragment went in relation to the proximal one.",
+   "slides": [
+    41,
+    42,
+    43,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p003-q2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 21-year-old army recruit has pain in the forefoot after three weeks of long marches. There was no single injury. He has local tenderness over the second metatarsal, but the X-ray today is normal. The suspicion of a fracture remains high. Which imaging test is the best next step?",
+   "correct": "MRI of the foot",
+   "wrong": [
+    {
+     "t": "CT angiography",
+     "why": "This shows the arteries; the foot pulses and circulation are not the problem here."
+    },
+    {
+     "t": "Doppler ultrasound",
+     "why": "This is used to show active synovitis in inflammatory arthritis, not a bone stress injury."
+    },
+    {
+     "t": "Skyline X-ray view",
+     "why": "This view shows the patellofemoral joint of the knee."
+    }
+   ],
+   "why": "Repeated low-impact force on a normal bone gives a stress fracture, here a 'march' fracture. The first X-ray is often normal. Repeat X-ray later shows periosteal reaction, or MRI can show it now.",
+   "key": "Suspected stress fracture with a normal X-ray: repeat the X-ray later or do MRI.",
+   "slides": [
+    56
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p003-q1"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 4,
+   "stem": "A 28-year-old man dives into a shallow pool and hits the top of his head. He has neck pain but no weakness. The open-mouth X-ray shows that the lateral masses of C1 lie outside those of C2 on both sides, and the space on each side of the peg is wide. What is the diagnosis?",
+   "correct": "Jefferson fracture",
+   "wrong": [
+    {
+     "t": "Hangman fracture",
+     "why": "This breaks the pedicles of C2 after hyperextension and is seen on the lateral view."
+    },
+    {
+     "t": "Odontoid fracture",
+     "why": "A line would cross the peg of C2, and the C1 lateral masses would not spread on both sides."
+    },
+    {
+     "t": "Teardrop fracture",
+     "why": "This is a corner fragment of a vertebral body, seen on the lateral view."
+    }
+   ],
+   "why": "A force on the top of the head breaks the ring of C1. The ring opens, so its lateral masses move outwards and no longer line up with C2. The open-mouth view shows this best.",
+   "key": "Open-mouth view with C1 lateral masses overhanging C2 = Jefferson (C1 ring) fracture.",
+   "slides": [
+    55,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p004-q4",
+    "b12-p069c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 40-year-old woman hits her chin on the dashboard in a car accident, and her neck is thrown backwards. The lateral cervical X-ray shows a fracture through both pedicles of C2. The body and peg of C2 have moved forward on C3. What is this injury called?",
+   "correct": "Hangman fracture",
+   "wrong": [
+    {
+     "t": "Jefferson fracture",
+     "why": "This is a fracture of the C1 ring caused by force on the top of the head."
+    },
+    {
+     "t": "Chance fracture",
+     "why": "This is a flexion-distraction injury, usually at the thoracolumbar junction."
+    },
+    {
+     "t": "Odontoid fracture",
+     "why": "The break would be through the peg itself, not through the pedicles."
+    }
+   ],
+   "why": "A strong hyperextension force can break both pedicles of C2. The body and the peg of C2 then often slide forward. This is the hangman fracture.",
+   "key": "C2 pedicles + hyperextension = hangman fracture.",
+   "slides": [
+    57,
+    58
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p004-q4",
+    "b12-p069c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 35-year-old worker falls from a roof and lands on his feet. X-ray shows that the L1 vertebral body has lost height in front and at the back, and a fragment is pushed into the spinal canal. The posterior elements are intact. How should the stability of this fracture be judged?",
+   "correct": "Unstable, because two columns are injured",
+   "wrong": [
+    {
+     "t": "Unstable, because all three columns are injured",
+     "why": "The posterior elements are intact, so the posterior column is not injured."
+    },
+    {
+     "t": "Stable, because only the vertebral body is injured",
+     "why": "The vertebral body belongs to two columns, the anterior and the middle; both are broken here."
+    },
+    {
+     "t": "Stable, because the posterior column is intact",
+     "why": "An intact posterior column does not make it stable when the other two columns are broken."
+    }
+   ],
+   "why": "This is a burst fracture from vertical compression. The front half of the body is the anterior column and the back half is the middle column. Any injury of two columns is unstable. CT should follow.",
+   "key": "Three-column model: two or more columns injured = unstable. Burst = anterior + middle.",
+   "slides": [
+    64,
+    65,
+    66,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p012-q30",
+    "pr-rad2-p041-q32a",
+    "pr-rad2-p010-q23",
+    "b12-p069d"
+   ],
+   "note": "One past paper gives 'anterior and posterior columns' as the unstable answer. The rule is the same: any two columns."
+  },
+  {
+   "n": 7,
+   "stem": "A 26-year-old passenger wearing only a lap belt is in a head-on car crash. He has back and abdominal pain. X-ray shows a horizontal split through the L2 body, pedicles and spinous process. The gap between the spinous processes of L1 and L2 is wide. Which mechanism caused this fracture?",
+   "correct": "Flexion-distraction",
+   "wrong": [
+    {
+     "t": "Vertical compression",
+     "why": "This gives a burst fracture: the body loses height and fragments move into the canal."
+    },
+    {
+     "t": "Forced hyperextension",
+     "why": "This causes injuries such as the C2 hangman fracture and the anterior corner avulsion."
+    },
+    {
+     "t": "Repetitive loading",
+     "why": "Repeated small forces give stress fractures, not an acute split of a vertebra."
+    }
+   ],
+   "why": "In a sudden stop the spine bends over the belt and is pulled apart. The horizontal split passes through all three columns, and the wide interspinous gap shows torn ligaments. This is a Chance-type fracture.",
+   "key": "Chance fracture = flexion-distraction, three columns, unstable; look for abdominal organ injury.",
+   "slides": [
+    66,
+    70,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 45-year-old man with broad shoulders has neck pain after a road accident. On the lateral cervical X-ray, alignment looks normal, but only the vertebrae from C1 to C6 can be seen. What should be done next with regard to imaging?",
+   "correct": "Get a swimmer's view of the lower neck",
+   "wrong": [
+    {
+     "t": "Accept the film, because the lines are normal",
+     "why": "Normal lines from C1 to C6 say nothing about C7 and T1, where an injury may be missed."
+    },
+    {
+     "t": "Get an open-mouth view of the upper neck",
+     "why": "This view shows C1 and C2; the missing part is at the lower end."
+    },
+    {
+     "t": "Accept the film, because C6 is low enough",
+     "why": "The film must show the whole neck down to T1."
+    }
+   ],
+   "why": "An adequate lateral cervical film shows every vertebra from the skull base to T1. If T1 is hidden by the shoulders, repeat the film with the shoulders pulled down or do a swimmer's view.",
+   "key": "Lateral C-spine film must reach T1; if not: shoulders down or swimmer's view.",
+   "slides": [
+    52,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "For adults who need neck imaging after blunt trauma (NEXUS or Canadian rule), the ACR Appropriateness Criteria choose CT, not X-ray, as the first test."
+  },
+  {
+   "n": 9,
+   "stem": "A 6-year-old girl falls on her outstretched hand and has mild pain above the wrist. The X-ray shows a small bulge of the cortex of the distal radius on one side. No fracture line is seen, and the bone is not bent. What type of fracture is this?",
+   "correct": "Torus fracture",
+   "wrong": [
+    {
+     "t": "Greenstick fracture",
+     "why": "This also occurs in children, but there is a visible break in the cortex on one side."
+    },
+    {
+     "t": "Colles fracture",
+     "why": "This is a complete transverse fracture with dorsal displacement, typical of old women with osteoporosis."
+    },
+    {
+     "t": "Avulsion fracture",
+     "why": "A tendon or ligament would pull off a separate piece of bone."
+    }
+   ],
+   "why": "Soft bones of children can buckle without a clear break. A bulge of the cortex with no fracture line is a torus (buckle) fracture. It is an incomplete fracture seen in children.",
+   "key": "Child + cortical bulge without a line = torus (buckle) fracture.",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p010-q24",
+    "pr-rad2-p011-q26",
+    "pr-rad2-p034-q12"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 10,
+   "stem": "An 8-year-old boy falls from his bicycle. The forearm X-ray shows a clear break in the dorsal cortex of the distal radius. The cortex on the palmar side is only bent and is still continuous. Which term describes this fracture?",
+   "correct": "Greenstick",
+   "wrong": [
+    {
+     "t": "Torus",
+     "why": "In a torus fracture the cortex bulges, but no fracture line can be seen."
+    },
+    {
+     "t": "Smith",
+     "why": "This is a complete distal radius fracture with palmar displacement, mostly in adults."
+    },
+    {
+     "t": "Segmental",
+     "why": "This is a comminuted fracture with a separate piece of shaft between two fracture lines."
+    }
+   ],
+   "why": "The bone is broken on one side and bent on the other, like a young branch. This incomplete fracture is called greenstick and is most common under the age of 10.",
+   "key": "One cortex broken, the other bent, in a child = greenstick fracture.",
+   "slides": [
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p004-q6",
+    "pr-rad2-p045-q41"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 11,
+   "stem": "A 34-year-old woman falls on her outstretched hand and cannot fully extend her elbow. The lateral elbow X-ray shows a lifted anterior fat pad and a visible posterior fat pad. No fracture line is seen. Which hidden fracture is most likely?",
+   "correct": "Radial head",
+   "wrong": [
+    {
+     "t": "Olecranon",
+     "why": "This fracture is usually easy to see on the lateral view, with a gap at the back of the ulna."
+    },
+    {
+     "t": "Supracondylar",
+     "why": "This is the usual hidden fracture when the same sign is seen in a child."
+    },
+    {
+     "t": "Coronoid process",
+     "why": "This is uncommon and is usually seen together with an elbow dislocation."
+    }
+   ],
+   "why": "Blood in the joint pushes the fat pads away from the humerus. A posterior fat pad is not visible in a normal elbow. After trauma in an adult, an effusion without a visible fracture usually means a radial head fracture.",
+   "key": "Raised fat pads ('sail sign') after trauma: adult = radial head, child = supracondylar.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p021-q17"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 12,
+   "stem": "A 22-year-old basketball player has severe shoulder pain after his raised arm was forced backwards. The AP X-ray shows that the humeral head is not in line with the glenoid and lies below the coracoid process. He cannot lift his arm. Which second view is the most suitable to confirm the direction?",
+   "correct": "Y view",
+   "wrong": [
+    {
+     "t": "Axial view",
+     "why": "This is a good alternative, but the arm must be held in abduction, which he cannot do."
+    },
+    {
+     "t": "Skyline view",
+     "why": "This view shows the patellofemoral joint of the knee."
+    },
+    {
+     "t": "Mortise view",
+     "why": "This is the angled front view of the ankle joint."
+    }
+   ],
+   "why": "A humeral head below the coracoid suggests anterior dislocation. In trauma the shoulder needs two views: AP and the lateral or Y view. In the Y view the head is seen in front of the glenoid.",
+   "key": "Shoulder trauma: AP + Y view; axial view only if the arm can be abducted.",
+   "slides": [
+    8,
+    12,
+    13,
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p022-q18",
+    "pr-rad2-p022-q19",
+    "pr-rad2-p046-q44"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 13,
+   "stem": "A 38-year-old man with epilepsy has shoulder pain after a generalised seizure. The arm is fixed in internal rotation. The AP X-ray shows a widened glenohumeral joint, and the humeral head has a round, symmetrical shape like a light bulb. What is the diagnosis?",
+   "correct": "Posterior shoulder dislocation",
+   "wrong": [
+    {
+     "t": "Anterior shoulder dislocation",
+     "why": "This is much more common, but the head lies below the coracoid, and the cause is abduction with external rotation."
+    },
+    {
+     "t": "Acromioclavicular dislocation",
+     "why": "The lower edges of the clavicle and acromion would not be aligned; the humeral head is normal."
+    },
+    {
+     "t": "Surgical neck of humerus fracture",
+     "why": "There would be a fracture line below the humeral head."
+    }
+   ],
+   "why": "Seizures and electric shocks are the typical causes of posterior dislocation. The arm stays in internal rotation, so the humeral head looks like a light bulb on the AP view.",
+   "key": "Seizure or electric shock + light-bulb sign = posterior shoulder dislocation.",
+   "slides": [
+    12,
+    16,
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p022-q18"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 14,
+   "stem": "A 27-year-old cyclist falls directly on the point of his shoulder. The X-ray shows that the lower edge of the clavicle is higher than the lower edge of the acromion. The distance between the clavicle and the coracoid is also increased. The bones are not broken. What does this mean?",
+   "correct": "Tears of the AC and coracoclavicular ligaments",
+   "wrong": [
+    {
+     "t": "Tear of the acromioclavicular ligaments alone",
+     "why": "The step at the joint fits, but the coracoclavicular distance would be normal."
+    },
+    {
+     "t": "Tear of the coracoclavicular ligaments alone",
+     "why": "The step between the clavicle and acromion shows that the joint ligaments are torn too."
+    },
+    {
+     "t": "Tears of the joint capsule and the rotator cuff",
+     "why": "These tears do not change the position of the clavicle over the acromion."
+    }
+   ],
+   "why": "Normally the lower edges of the acromion and clavicle are level. A step means torn acromioclavicular ligaments. A wide gap between the clavicle and coracoid means that the coracoclavicular ligaments are torn as well.",
+   "key": "ACJ: step at the lower edges = AC ligaments; wide clavicle-coracoid gap = CC ligaments.",
+   "slides": [
+    6,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p022-q65",
+    "pr-rad2-p029-q18"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 15,
+   "stem": "A 25-year-old man falls on his outstretched hand while playing football. He has tenderness in the anatomical snuffbox. X-rays of the wrist, including special views, show no fracture. What is the most appropriate management?",
+   "correct": "Treat as a fracture and arrange follow-up",
+   "wrong": [
+    {
+     "t": "Reassure and discharge without follow-up",
+     "why": "A normal first film does not exclude this fracture, and a missed one may not heal."
+    },
+    {
+     "t": "Give painkillers and return to sport",
+     "why": "Movement at a hidden fracture may lead to non-union."
+    },
+    {
+     "t": "Fix the bone with a screw on the same day",
+     "why": "Surgery is not planned before a fracture has been proven."
+    }
+   ],
+   "why": "Snuffbox tenderness suggests a scaphoid fracture, the most common wrist bone fracture. About 30% are not visible on the first X-rays. The wrist is treated as broken and checked again.",
+   "key": "Snuffbox pain + normal X-ray: still treat as a scaphoid fracture and re-image (30% are missed at first).",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 16,
+   "stem": "An 80-year-old woman falls at home. Her leg is short and turned outwards. The AP pelvis X-ray shows a broken curve between the inner edge of the femoral neck and the superior pubic ramus. The fracture line lies just below the femoral head. How is this fracture classified?",
+   "correct": "Intracapsular, subcapital",
+   "wrong": [
+    {
+     "t": "Intracapsular, basicervical",
+     "why": "This is also inside the capsule, but the line is at the base of the neck, near the trochanters."
+    },
+    {
+     "t": "Extracapsular, intertrochanteric",
+     "why": "This line runs between the two trochanters and does not involve the neck."
+    },
+    {
+     "t": "Extracapsular, subtrochanteric",
+     "why": "This line lies below the trochanters, and the neck stays intact."
+    }
+   ],
+   "why": "The broken curve is Shenton's line, a sign of a femoral neck fracture. The capsule covers the head and the neck, so a line just below the head is intracapsular and is called subcapital.",
+   "key": "Head and neck = intracapsular (subcapital, transcervical, basicervical); trochanters and below = extracapsular.",
+   "slides": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p074b-380"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 17,
+   "stem": "A 42-year-old man is hit by a car on the outer side of the knee. The bones look intact on the AP view. On the horizontal-beam lateral X-ray there is a straight level above the patella, with a dark layer on top and a grey layer below. What does this finding indicate?",
+   "correct": "A fracture that enters the joint",
+   "wrong": [
+    {
+     "t": "A tear of one cruciate ligament",
+     "why": "This may cause blood in the joint, but no fat escapes, so there are no two layers."
+    },
+    {
+     "t": "A bacterial infection of the joint",
+     "why": "Pus gives a uniform effusion and does not appear at once after an injury."
+    },
+    {
+     "t": "A flare of knee osteoarthritis",
+     "why": "This may give a simple effusion of one density, without a level."
+    }
+   ],
+   "why": "The dark layer is fat and the grey layer is blood. Fat comes from the bone marrow, so the joint surface must be broken. In the knee this lipohaemarthrosis can be the only sign of a tibial plateau fracture.",
+   "key": "Fat-blood level in the knee = lipohaemarthrosis = intra-articular fracture, often tibial plateau.",
+   "slides": [
+    40,
+    42,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p077a"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 18,
+   "stem": "A 33-year-old woman twists her ankle while running. The X-ray report says: 'lateral malleolus fracture, Weber C, with a widened medial joint space'. Where is the fracture line in the fibula?",
+   "correct": "Above the level of the ankle joint",
+   "wrong": [
+    {
+     "t": "Below the level of the ankle joint",
+     "why": "This is Weber A, usually a transverse break of the fibular tip with a stable joint."
+    },
+    {
+     "t": "At the same level as the ankle joint",
+     "why": "This is Weber B, for example a spiral break at the level of the tibial plafond."
+    },
+    {
+     "t": "At the insertion of the peroneal tendon",
+     "why": "The peroneus brevis tendon inserts on the fifth metatarsal base, not on the fibula."
+    }
+   ],
+   "why": "The Weber classification uses the position of the fibular fracture in relation to the ankle joint and syndesmosis. A is below, B is at the level and C is above.",
+   "key": "Weber A = below, B = at, C = above the ankle joint.",
+   "slides": [
+    48,
+    49,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p004-q5",
+    "b12-p074b-382"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 19,
+   "stem": "A 67-year-old woman has painful, hard, bony swellings at the end joints of her fingers. The hand X-ray shows narrow distal interphalangeal joints, bone spurs, dense joint surfaces and small cysts under the cortex. There are no erosions. What is the diagnosis?",
+   "correct": "Osteoarthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This affects mainly the metacarpophalangeal joints and wrists, with erosions at the joint margins."
+    },
+    {
+     "t": "Gouty arthropathy",
+     "why": "This gives juxta-articular erosions and soft tissue tophi, usually not symmetrical."
+    },
+    {
+     "t": "Osteomyelitis",
+     "why": "This destroys bone, usually below a skin ulcer, with signs of infection."
+    }
+   ],
+   "why": "Joint space narrowing, osteophytes, sclerosis and sub-cortical cysts are the four X-ray signs of osteoarthritis. The hard swellings at the distal joints are Heberden's nodes. Erosions are not a feature.",
+   "key": "Osteoarthritis: narrowing, osteophytes, sclerosis, cysts, and no erosions.",
+   "slides": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p010-q22"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 20,
+   "stem": "A 45-year-old woman has had pain, swelling and morning stiffness in the knuckles and wrists of both hands for two years. The metacarpophalangeal joints are warm and thickened. Which finding on her hand X-ray would be most typical of this disease?",
+   "correct": "Marginal erosions",
+   "wrong": [
+    {
+     "t": "Marginal osteophytes",
+     "why": "These bone spurs are typical of osteoarthritis."
+    },
+    {
+     "t": "Sub-cortical cysts",
+     "why": "These lie deep to the joint surface and are typical of osteoarthritis."
+    },
+    {
+     "t": "Gouty tophi",
+     "why": "These are dense speckled soft tissue masses of urate crystals, usually not symmetrical."
+    }
+   ],
+   "why": "Symmetrical arthritis of the knuckles and wrists with morning stiffness is rheumatoid arthritis. The thick synovium (pannus) eats the bone at the edge of the joint, which gives marginal erosions.",
+   "key": "Rheumatoid arthritis = marginal erosions; osteoarthritis = osteophytes and sub-cortical cysts; gout = juxta-articular erosions.",
+   "slides": [
+    65,
+    66,
+    68,
+    69
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p011-q25",
+    "pr-rad2-p011-q27",
+    "pr-rad2-p035-q13"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 21,
+   "stem": "A 56-year-old man has had repeated attacks of severe pain in the right big toe for 8 years. The foot X-ray shows an erosion next to the first metatarsophalangeal joint and a soft tissue lump with speckled increased density. The left foot is normal. What is deposited in this lump?",
+   "correct": "Monosodium urate",
+   "wrong": [
+    {
+     "t": "Calcium pyrophosphate",
+     "why": "This is deposited in pseudogout, a different crystal arthropathy."
+    },
+    {
+     "t": "Calcium oxalate",
+     "why": "This is a common material of kidney stones, not of joint lumps."
+    },
+    {
+     "t": "Proliferating synovium",
+     "why": "This is the pannus of rheumatoid arthritis, which is usually symmetrical."
+    }
+   ],
+   "why": "One-sided disease of the first metatarsophalangeal joint with a juxta-articular erosion is chronic gout. The speckled soft tissue lump is a tophus made of monosodium urate crystals. In acute gout the X-ray may be normal.",
+   "key": "Chronic gout: first MTP joint, juxta-articular erosion, tophus of monosodium urate.",
+   "slides": [
+    71,
+    72,
+    73
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p011-q25"
+   ],
+   "note": "",
+   "file": 2
+  },
+  {
+   "n": 22,
+   "stem": "A 61-year-old man with long-standing diabetes has a deep ulcer on his heel. The lateral foot X-ray shows a defect in the soft tissue under the heel and erosion of the surface of the calcaneus beneath it. How did the infection most likely reach the bone?",
+   "correct": "Direct spread from the skin above it",
+   "wrong": [
+    {
+     "t": "Spread through the blood from a distant site",
+     "why": "This is only an occasional route; here the erosion lies directly under the ulcer."
+    },
+    {
+     "t": "Spread along the bone from the ankle joint",
+     "why": "The ankle joint is not affected, and the damage is at the lower surface of the heel."
+    },
+    {
+     "t": "Direct entry through an old open fracture",
+     "why": "There is no history of fracture, and the ulcer explains the infection."
+    }
+   ],
+   "why": "Osteomyelitis is usually due to a skin ulcer. The infection passes through the soft tissue down to the bone and erodes its surface. Diabetes and immunosuppression are the main risk factors.",
+   "key": "Osteomyelitis usually comes directly from a skin ulcer; tell the radiologist the exact ulcer site.",
+   "slides": [
+    74,
+    75
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "file": 2
+  }
+ ],
+ "max_n": 22
+}

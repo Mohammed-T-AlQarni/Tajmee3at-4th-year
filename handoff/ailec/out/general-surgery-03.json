@@ -4,6 +4,7 @@
  "slide_count": 18,
  "questions": [
   {
+   "n": 1,
    "stem": "A 24-year-old woman has had severe diarrhoea and vomiting for two days and has replaced her losses only with plain water. She is lethargic. BP is 88/58 mmHg, pulse 118/min, and skin turgor is poor. Which laboratory result do you expect?",
    "correct": "Low serum sodium with low plasma osmolality",
    "wrong": [
@@ -33,6 +34,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 9-month-old boy has had fever and poor drinking for three days. He is very thirsty and irritable. His skin feels doughy and is not slow to return after a pinch. Blood pressure is normal. Which type of dehydration is most likely?",
    "correct": "Hypernatremic dehydration",
    "wrong": [
@@ -62,6 +64,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 3-year-old girl with gastroenteritis has a serum sodium of 122 mmol/L. She looks much more ill than expected from the amount of fluid she lost, with a weak pulse and drowsiness. Which fluid movement explains this?",
    "correct": "Water moves from the ECF into the cells",
    "wrong": [
@@ -89,6 +92,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 78-year-old man with a serum sodium of 166 mmol/L gets a fast infusion of 5% dextrose. Six hours later the sodium is 146 mmol/L, and he has a seizure and becomes deeply drowsy. Which complication has occurred?",
    "correct": "Acute cerebral oedema",
    "wrong": [
@@ -115,6 +119,7 @@
    "note": "The slide writes \"less than 0.5 mEq/L\" without a time. It means per hour."
   },
   {
+   "n": 5,
    "stem": "A 40-year-old woman with a serum sodium of 108 mmol/L gets 3% saline. After 12 hours her sodium is 130 mmol/L and she is awake. Four days later she cannot move her limbs, speak or swallow. What caused this?",
    "correct": "Sodium was raised too fast",
    "wrong": [
@@ -143,6 +148,7 @@
    "note": "The slide gives only the hourly limit. Current guidance also limits the total rise in 24 hours (about 8 to 10 mmol/L)."
   },
   {
+   "n": 6,
    "stem": "A 30-year-old man has a stab wound to the thigh with heavy blood loss. BP is 80/50 mmHg and pulse 130/min. Bleeding is controlled by pressure and blood is being prepared. Which IV fluid should be started now?",
    "correct": "Lactated Ringer's",
    "wrong": [
@@ -171,6 +177,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 65-year-old man has septic shock with a BP of 82/46 mmHg. A junior doctor orders two litres of 5% dextrose in water for resuscitation, and the senior stops the order. Why is this fluid a poor choice here?",
    "correct": "It moves out of the vessels into the cells",
    "wrong": [
@@ -200,6 +207,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 35-year-old marathon runner drank many litres of water. She has a seizure in the emergency room and her serum sodium is 111 mmol/L. Which IV fluid is indicated?",
    "correct": "3% sodium chloride",
    "wrong": [
@@ -227,6 +235,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 7-month-old girl has had diarrhoea for two days. She is drowsy, with a weak and fast pulse, sunken eyes, no tears and a dry mouth. A skin pinch goes back slowly, capillary refill is 2 to 3 seconds, and urine is reduced. How do you grade her dehydration?",
    "correct": "Moderate dehydration",
    "wrong": [
@@ -254,6 +263,7 @@
    "note": "The WHO scale is different: a lethargic child with a weak pulse is already treated as severe dehydration (two severe signs). In real practice treat such an infant urgently. In the exam use the table of the lecture."
   },
   {
+   "n": 10,
    "stem": "A 58-year-old woman with sepsis received 2 litres of crystalloid but her BP is still 88/50 mmHg. You want to know at the bedside whether more fluid will improve her stroke volume. Which test is best?",
    "correct": "Passive leg raise to 45 degrees",
    "wrong": [
@@ -280,6 +290,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 27-year-old man has been resuscitated after a road accident. His BP is now 122/76 mmHg and pulse 88/min. Which blood test should be repeated to see if the oxygen debt of his tissues has been cleared?",
    "correct": "Serum lactate",
    "wrong": [
@@ -306,6 +317,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A surgeon asks for a \"plasma expander\": a fluid with large molecules that cannot easily cross membranes and so stays longer inside the blood vessels. Which of these fluids does he mean?",
    "correct": "Albumin solution",
    "wrong": [
@@ -333,6 +345,7 @@
    "note": "Starch solutions such as hetastarch are no longer advised for resuscitation in sepsis (Surviving Sepsis Campaign 2021) because of kidney injury and higher mortality."
   },
   {
+   "n": 13,
    "stem": "A 50-year-old man received six litres of one IV fluid after bowel surgery. His serum chloride is now 118 mmol/L (normal 100-110). Which fluid was most likely used?",
    "correct": "0.9% sodium chloride",
    "wrong": [
@@ -360,6 +373,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 35-year-old man weighs 70 kg. After three days without water his serum sodium is 160 mmol/L. Total body water in an adult man is 0.6 of the body weight. What is his estimated water deficit?",
    "correct": "6 litres",
    "wrong": [
@@ -386,5 +400,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

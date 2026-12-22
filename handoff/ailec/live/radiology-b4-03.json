@@ -1,0 +1,635 @@
+{
+ "lecture_id": "radiology-b4-03",
+ "title": "Endocrine imaging",
+ "slide_count": 105,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 42-year-old man has had to buy larger shoes twice in 3 years, and his rings no longer fit. His jaw is prominent. IGF-1 is high, and growth hormone stays high after a glucose drink. Which imaging should be done first?",
+   "correct": "MRI of the pituitary",
+   "wrong": [
+    {
+     "t": "CT of the pituitary",
+     "why": "Fine-cut CT is the second choice, used when MRI cannot be done."
+    },
+    {
+     "t": "X-ray of the skull",
+     "why": "It may show a large sella or thick skull, but it does not show the tumor itself."
+    },
+    {
+     "t": "PET-CT of the body",
+     "why": "PET-CT is for cancer staging. It is not a first test for a pituitary adenoma."
+    }
+   ],
+   "why": "Large hands, feet and jaw with growth hormone that does not fall after glucose means acromegaly. The cause is nearly always a pituitary adenoma. MRI is the main test for any pituitary lesion.",
+   "key": "Blood tests confirm acromegaly, then MRI of the pituitary finds the adenoma.",
+   "slides": [
+    3,
+    6,
+    7,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p004-q6",
+    "pr-rad4-p012-q24",
+    "pr-rad4-p023-q9"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 59-year-old woman has round face, purple skin lines and high ACTH. A pituitary source is suspected. She has an old cochlear implant, and the MRI department says that she cannot be scanned. Which study is the best alternative?",
+   "correct": "Fine-cut CT of the sella",
+   "wrong": [
+    {
+     "t": "Lateral X-ray of the sella",
+     "why": "X-ray shows only bone and is usually not appropriate for finding a small adenoma."
+    },
+    {
+     "t": "CT angiogram of the head",
+     "why": "This shows arteries. It does not answer the question of a pituitary adenoma."
+    },
+    {
+     "t": "Ultrasound through the skull",
+     "why": "Adult skull bone blocks sound, so the pituitary cannot be seen."
+    }
+   ],
+   "why": "Pituitary imaging starts with MRI. When MRI is not possible, thin-slice CT made for the pituitary region is the accepted replacement.",
+   "key": "Pituitary: MRI first; fine-cut pituitary CT if MRI is contraindicated.",
+   "slides": [
+    3,
+    7,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p004-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 16-year-old boy has headache and vomiting for a month. He cannot look upwards. CT shows a calcified mass just behind the third ventricle, with large lateral and third ventricles. In which structure did the mass most likely start?",
+   "correct": "Pineal gland",
+   "wrong": [
+    {
+     "t": "Pituitary gland",
+     "why": "A pituitary mass lies in the sella, below the optic chiasm, and causes loss of the outer visual fields."
+    },
+    {
+     "t": "Choroid plexus",
+     "why": "The choroid plexus lies inside the ventricles, not behind the third ventricle."
+    },
+    {
+     "t": "Thalamus",
+     "why": "The thalamus lies beside the third ventricle. A mass there gives sensory loss or weakness on one side."
+    }
+   ],
+   "why": "The pineal gland lies behind the third ventricle. A mass there presses on the tectal plate, so up-gaze is lost. It also closes the cerebral aqueduct, which causes obstructive hydrocephalus.",
+   "key": "Up-gaze palsy + obstructive hydrocephalus = pineal region mass.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 37-year-old woman notices a lump low in the front of her neck. It moves when she swallows. She has no symptoms, and her TSH is normal. Which imaging test should be done first?",
+   "correct": "Ultrasound of the neck",
+   "wrong": [
+    {
+     "t": "Contrast CT of the neck",
+     "why": "CT has no role in judging a nodule's structure. It is used for staging a known tumor."
+    },
+    {
+     "t": "Radionuclide thyroid scan",
+     "why": "A scan is useful when TSH is low, to look for a hot nodule. Her TSH is normal."
+    },
+    {
+     "t": "Contrast MRI of the neck",
+     "why": "MRI gives no better view of the nodule and is mainly for staging."
+    }
+   ],
+   "why": "A lump that moves with swallowing is in the thyroid. With normal or high TSH, ultrasound is the next step for every nodule. It shows the structure and decides whether a biopsy is needed.",
+   "key": "Thyroid nodule with normal TSH: ultrasound first.",
+   "slides": [
+    20,
+    21,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p011-q23",
+    "pr-rad4-p023-q7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 49-year-old woman has palpitations, weight loss and a 3 cm nodule in the right thyroid lobe. TSH is 0.02 mIU/L (normal 0.4-4.0) and free T4 is high. Which test should come next to assess the nodule?",
+   "correct": "Radionuclide thyroid scan",
+   "wrong": [
+    {
+     "t": "Fine needle aspiration",
+     "why": "A hot nodule is rarely cancer, so its function is checked first. FNA is for nodules that do not take up tracer."
+    },
+    {
+     "t": "CT scan of the neck",
+     "why": "CT gives no functional information, and its iodine can disturb thyroid tests and treatment."
+    },
+    {
+     "t": "MRI scan of the neck",
+     "why": "MRI shows anatomy for staging only. It cannot show whether the nodule makes hormone."
+    }
+   ],
+   "why": "Low TSH changes the path. An iodine-123 or technetium scan shows whether the nodule is hyperfunctioning. A hot nodule is treated for hyperthyroidism. A cold one goes to ultrasound and FNA.",
+   "key": "Nodule + low TSH = thyroid scan; nodule + normal or high TSH = ultrasound.",
+   "slides": [
+    20,
+    21,
+    46
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p011-q23"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 34-year-old man has a 1.6 cm solid, dark thyroid nodule on ultrasound. It measures more from front to back than from side to side, and it contains many tiny bright dots without shadows. TSH is normal. What is the most appropriate next step?",
+   "correct": "Ultrasound-guided FNA",
+   "wrong": [
+    {
+     "t": "Repeat ultrasound in 6 months",
+     "why": "Follow-up is for low-risk nodules below the size limit. This nodule has high-risk signs."
+    },
+    {
+     "t": "Radionuclide thyroid scan",
+     "why": "A scan is for patients with low TSH. His TSH is normal."
+    },
+    {
+     "t": "PET-CT of the neck and chest",
+     "why": "PET-CT does not replace tissue diagnosis. It has only a limited role in known cancer."
+    }
+   ],
+   "why": "The nodule is taller than wide and has microcalcifications. Each of these signs alone gives a high suspicion pattern, with a cancer risk above 70%. Such nodules need biopsy from 1 cm.",
+   "key": "Taller than wide or microcalcifications + size of 1 cm or more = FNA.",
+   "slides": [
+    27,
+    37,
+    38,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p003-q3",
+    "pr-rad4-p011-q22"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A radiologist reports four nodules, each 1.2 cm, in four different patients. All of them have normal TSH and no enlarged lymph nodes. Which ultrasound description carries the highest risk of cancer?",
+   "correct": "Solid dark nodule, microlobulated border",
+   "wrong": [
+    {
+     "t": "Solid nodule with equal echoes to thyroid",
+     "why": "An isoechoic nodule without bad signs is low suspicion (5-10%). Biopsy starts at 1.5 cm."
+    },
+    {
+     "t": "Solid dark nodule with a smooth border",
+     "why": "A smooth hypoechoic solid nodule is intermediate suspicion (10-20%)."
+    },
+    {
+     "t": "Nodule made mostly of tiny cystic spaces",
+     "why": "This is a spongiform nodule, with a risk below 3%."
+    }
+   ],
+   "why": "Irregular margins, meaning infiltrative or microlobulated, put a nodule in the high suspicion group (above 70-90%). The others are microcalcifications, taller than wide, extension outside the thyroid, and abnormal nodes. A dark nodule with these margins that is also taller than wide is TI-RADS 5.",
+   "key": "Irregular or microlobulated margin = high suspicion pattern; if also taller than wide = TI-RADS 5.",
+   "slides": [
+    27,
+    33,
+    35,
+    37,
+    39,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p017-q10",
+    "pr-rad4-p019-q14"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 55-year-old woman has a 1.3 cm thyroid nodule found by chance. TSH is normal. On ultrasound more than half of the nodule is made of tiny cystic spaces, like a sponge. It has a smooth border and no calcification. What is the best plan?",
+   "correct": "No biopsy at this size",
+   "wrong": [
+    {
+     "t": "Fine needle aspiration now",
+     "why": "FNA in this pattern is considered only from 2 cm. At 1 cm it is for intermediate or high suspicion nodules."
+    },
+    {
+     "t": "Core needle biopsy now",
+     "why": "Core biopsy is not a first test for the thyroid, and this nodule is very low risk."
+    },
+    {
+     "t": "Removal of the thyroid lobe",
+     "why": "Surgery is for proven or strongly suspected cancer, or for pressure symptoms."
+    }
+   ],
+   "why": "This is a spongiform nodule, a very low suspicion pattern with less than 3% cancer risk. Biopsy is considered from 2 cm, and even then observation is allowed.",
+   "key": "Spongiform nodule: risk <3%, biopsy only if 2 cm or more.",
+   "slides": [
+    27,
+    31,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 26-year-old woman has weight loss, a fine tremor and prominent eyes. The whole thyroid is enlarged and smooth, with a sound of blood flow heard over it. Which finding on ultrasound best supports the most likely diagnosis?",
+   "correct": "Greatly increased flow in both lobes",
+   "wrong": [
+    {
+     "t": "One solid nodule with no flow inside it",
+     "why": "A single nodule does not explain eye signs or a smooth, evenly enlarged gland."
+    },
+    {
+     "t": "Many cystic nodules of different sizes",
+     "why": "This suggests multinodular goiter, which is seen in older patients without eye signs."
+    },
+    {
+     "t": "A small gland with very little blood flow",
+     "why": "A small gland with low flow suggests late autoimmune hypothyroidism."
+    }
+   ],
+   "why": "Eye signs with an enlarged, vascular gland mean Graves disease, the cause of up to 85% of thyrotoxicosis. Color Doppler lights up the whole gland.",
+   "key": "Graves = diffusely enlarged gland with strongly increased color Doppler flow.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p029-q23",
+    "pr-rad4-p029-q24",
+    "pr-rad4-p047-q76"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 48-year-old man has bone pain and repeated kidney stones. CT of the head shows many tiny dark and bright spots through the whole skull vault, so the normal bone layers cannot be separated. Which blood test is most likely to explain this skull?",
+   "correct": "Parathyroid hormone",
+   "wrong": [
+    {
+     "t": "Hemoglobin electrophoresis",
+     "why": "This finds thalassemia, where the skull shows a hair-on-end pattern, not tiny spots."
+    },
+    {
+     "t": "Serum protein electrophoresis",
+     "why": "This finds myeloma, which gives larger, clear, punched-out holes."
+    },
+    {
+     "t": "Thyroid stimulating hormone",
+     "why": "Thyroid disease does not cause this skull pattern. This is a common trap in the exam."
+    }
+   ],
+   "why": "The tiny spots are the salt-and-pepper skull of hyperparathyroidism. High hormone levels activate osteoclasts, which remove small areas of bone. Kidney stones and bone pain fit.",
+   "key": "Salt-and-pepper skull = hyperparathyroidism.",
+   "slides": [
+    49,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p015-q1",
+    "pr-rad4-p019-q15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 44-year-old woman with stage 4 chronic kidney disease has pain in both hands. X-ray shows a rough, thin outer cortex on the radial side of the middle phalanges of the second and third fingers. Calcium is 7.9 mg/dL (normal 8.5-10.5) and PTH is high. What is the diagnosis?",
+   "correct": "Secondary hyperparathyroidism",
+   "wrong": [
+    {
+     "t": "Primary hyperparathyroidism",
+     "why": "Here the gland itself is overactive, so calcium would be high, not low."
+    },
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "why": "This follows years of secondary disease. The glands act on their own, and calcium becomes high."
+    },
+    {
+     "t": "Pseudohypoparathyroidism",
+     "why": "Calcium is low and PTH is high here too, but the kidneys are healthy and the hormone has no effect."
+    }
+   ],
+   "why": "The X-ray shows subperiosteal bone resorption, typical of high PTH. Failing kidneys lower the calcium, and the glands react normally by making more PTH. Low calcium with kidney disease makes it secondary.",
+   "key": "High PTH + low calcium + CKD (or vitamin D deficiency) = secondary.",
+   "slides": [
+    49,
+    52,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p021-q2",
+    "pr-rad4-p021-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 56-year-old man has been on dialysis for 14 years. For most of that time his calcium was low and his PTH was high. Now PTH is still very high, but calcium is 11.6 mg/dL (normal 8.5-10.5) without calcium tablets. What explains the change?",
+   "correct": "The parathyroid glands now work independently",
+   "wrong": [
+    {
+     "t": "The kidneys have started to make vitamin D again",
+     "why": "Failed kidneys do not recover this function after 14 years of dialysis."
+    },
+    {
+     "t": "The bones have become resistant to the hormone",
+     "why": "Resistance would keep calcium low, as in pseudohypoparathyroidism."
+    },
+    {
+     "t": "The glands are still reacting to a low calcium",
+     "why": "This was true earlier (secondary disease). High calcium should now switch them off."
+    }
+   ],
+   "why": "After years of stimulation the glands become hyperplastic and stop listening to calcium. PTH stays high even though calcium is high. This autonomous state is tertiary hyperparathyroidism.",
+   "key": "Long-standing CKD + high PTH + HIGH calcium = tertiary (autonomous) hyperparathyroidism.",
+   "slides": [
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p030-q26",
+    "pr-rad4-p048-q80"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 51-year-old woman has calcium of 11.9 mg/dL (normal 8.5-10.5) and high PTH. Kidney function is normal. The surgeon plans to remove a single adenoma and asks you to locate it. Which imaging is the best first test?",
+   "correct": "Ultrasound of the neck",
+   "wrong": [
+    {
+     "t": "MRI of the neck",
+     "why": "MRI is not a first test. It is kept for difficult cases or repeat surgery."
+    },
+    {
+     "t": "FDG PET-CT scan",
+     "why": "FDG PET is for cancers with high glucose use, not for a routine adenoma."
+    },
+    {
+     "t": "X-ray of the hands",
+     "why": "This can show the effect on bone, but it does not locate the gland."
+    }
+   ],
+   "why": "High calcium with high PTH and normal kidneys is primary hyperparathyroidism, usually from one adenoma. The diagnosis is already made by blood tests. Ultrasound is the best first examination to find the gland.",
+   "key": "Primary hyperparathyroidism confirmed: locate the adenoma with ultrasound first.",
+   "slides": [
+    51,
+    54,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p049-q81"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 63-year-old man has confirmed primary hyperparathyroidism. A careful neck ultrasound shows a normal thyroid and no enlarged parathyroid gland. An adenoma in an unusual position is suspected. Which study is the most useful next?",
+   "correct": "Tc-99m sestamibi scan",
+   "wrong": [
+    {
+     "t": "Iodine-123 thyroid scan",
+     "why": "Iodine is taken up by thyroid tissue, not by a parathyroid adenoma."
+    },
+    {
+     "t": "Iodine-123 MIBG scan",
+     "why": "MIBG is taken up by adrenal medulla tumors such as pheochromocytoma."
+    },
+    {
+     "t": "In-111 octreotide scan",
+     "why": "Octreotide binds somatostatin receptors and is used for pancreatic endocrine tumors."
+    }
+   ],
+   "why": "Ultrasound sees glands beside the thyroid well, but it can miss ectopic ones. Sestamibi collects in the adenoma wherever it lies. The most common ectopic site is below the lower pole of the thyroid.",
+   "key": "Ultrasound negative or ectopic adenoma suspected = sestamibi scan.",
+   "slides": [
+    54,
+    55
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p049-q81"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 14-year-old girl has muscle cramps and a seizure. Calcium is 6.4 mg/dL (normal 8.5-10.5), phosphate is high and PTH is three times normal. Creatinine is normal. CT of the brain shows calcification in both basal ganglia. What is the most likely cause?",
+   "correct": "Tissue resistance to PTH",
+   "wrong": [
+    {
+     "t": "Lack of PTH secretion",
+     "why": "True hypoparathyroidism looks the same on CT, but the PTH level is low."
+    },
+    {
+     "t": "Loss of kidney function",
+     "why": "Kidney failure gives low calcium, high phosphate and high PTH, but creatinine is high."
+    },
+    {
+     "t": "Severe lack of vitamin D",
+     "why": "Vitamin D deficiency gives low calcium and high PTH, but phosphate is low."
+    }
+   ],
+   "why": "Low calcium with high phosphate looks like missing PTH, but the PTH is high. The hormone is present and the tissues do not respond. This is pseudohypoparathyroidism, and brain calcification is typical.",
+   "key": "Low Ca + high PO4 + HIGH PTH + normal kidneys = pseudohypoparathyroidism.",
+   "slides": [
+    59,
+    61
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 60-year-old man has a 2.5 cm left adrenal mass found by chance. He has no cancer, and his hormone tests are normal. Adrenal CT gives 24 HU without contrast, 94 HU at 70 seconds and 42 HU at 15 minutes. What is the most likely diagnosis?",
+   "correct": "Lipid-poor adenoma",
+   "wrong": [
+    {
+     "t": "Adrenal metastasis",
+     "why": "Metastases also enhance quickly, but they lose contrast slowly. He also has no known cancer."
+    },
+    {
+     "t": "Pheochromocytoma",
+     "why": "Hormone tests would be abnormal, and the mass is usually large, uneven and very bright on T2."
+    },
+    {
+     "t": "Adrenal myelolipoma",
+     "why": "This benign tumor contains visible fat, with negative HU before contrast."
+    }
+   ],
+   "why": "Absolute washout = (94-42) / (94-24) = 74%. A value of 60% or more means adenoma. It measures above 10 HU before contrast, so it is poor in lipid, but both types of adenoma wash out quickly.",
+   "key": "Absolute washout of 60% or more (relative 40% or more) = adenoma.",
+   "slides": [
+    64,
+    65,
+    67,
+    68,
+    69
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 39-year-old man has attacks of headache, sweating and palpitations. Urine catecholamines are 6 times normal. CT shows a 5 cm right adrenal mass that enhances strongly. MRI is then done. Which MRI feature is most typical of this tumor?",
+   "correct": "Very high signal on T2 images",
+   "wrong": [
+    {
+     "t": "Very high signal on T1 images",
+     "why": "High T1 signal suggests fat or old blood, not this tumor."
+    },
+    {
+     "t": "Signal loss on out-of-phase images",
+     "why": "This shows microscopic fat and is typical of an adenoma."
+    },
+    {
+     "t": "Very low signal on T2 images",
+     "why": "Low T2 signal is not a feature. This tumor is among the brightest adrenal masses on T2."
+    }
+   ],
+   "why": "The attacks and high catecholamines mean pheochromocytoma. On T2 it is markedly bright, called the lightbulb sign, and it does not lose signal on out-of-phase images. MRI is the most sensitive test (98%).",
+   "key": "Pheochromocytoma = lightbulb bright on T2, no signal drop out of phase.",
+   "slides": [
+    70,
+    74,
+    76,
+    77
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p026-q17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 45-year-old woman has sudden attacks of pounding headache, pallor and sweating. Her blood pressure is 210/115 mmHg during an attack and normal between attacks. She has had no tests yet. What should be done first?",
+   "correct": "Measurement of urinary catecholamines",
+   "wrong": [
+    {
+     "t": "CT scan of the adrenal glands",
+     "why": "CT is the first imaging test, but it comes after the hormone test is positive."
+    },
+    {
+     "t": "MIBG scan of the whole body",
+     "why": "MIBG is very specific and helps when CT and MRI are negative. It is not a first step."
+    },
+    {
+     "t": "Needle biopsy of the adrenal glands",
+     "why": "Biopsy before hormone tests can cause a dangerous rise in blood pressure."
+    }
+   ],
+   "why": "The attacks suggest pheochromocytoma. The rule is to prove hormone excess first and then look for the tumor. Scanning first may find an adrenal mass that has nothing to do with the symptoms.",
+   "key": "Pheochromocytoma: biochemistry first, then CT, then MRI or MIBG if needed.",
+   "slides": [
+    73,
+    74,
+    82
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p026-q17"
+   ],
+   "note": "The Endocrine Society guideline (2014) prefers plasma free or urinary fractionated metanephrines as the first test. The principle is the same: biochemical test before imaging."
+  },
+  {
+   "n": 19,
+   "stem": "A 41-year-old woman has a deeper voice, new facial hair and weight gain over 4 months. CT shows a 10 cm right adrenal mass with an irregular outline, dark necrotic areas in the centre, patchy enhancement and some calcification. What is the most likely diagnosis?",
+   "correct": "Adrenocortical carcinoma",
+   "wrong": [
+    {
+     "t": "Functioning adrenal adenoma",
+     "why": "An adenoma is usually small, smooth and even, and it washes out contrast quickly."
+    },
+    {
+     "t": "Adrenal pheochromocytoma",
+     "why": "This can also be large and necrotic, but it causes attacks of hypertension, not virilisation."
+    },
+    {
+     "t": "Bilateral adrenal hyperplasia",
+     "why": "This enlarges both glands evenly and does not form one large necrotic mass."
+    }
+   ],
+   "why": "Fast virilisation means a tumor of the adrenal cortex. A size above 6 cm, an irregular shape, central necrosis and calcification point to cancer. CT is the first test, and FDG PET-CT helps in staging.",
+   "key": "Adrenal mass >6 cm, irregular, necrotic, hormone effects = adrenocortical carcinoma.",
+   "slides": [
+    78,
+    79,
+    80,
+    81
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 36-year-old man has attacks of confusion and sweating before breakfast. Glucose during an attack is 38 mg/dL (normal 70-100), and sugar relieves him at once. Insulin and C-peptide are both high. What would arterial phase CT of the pancreas most likely show?",
+   "correct": "A small bright nodule",
+   "wrong": [
+    {
+     "t": "A large mass in the tail",
+     "why": "Glucagonoma and VIPoma are usually large tail masses, with a rash or watery diarrhea."
+    },
+    {
+     "t": "A dark mass in the head",
+     "why": "A poorly enhancing head mass suggests adenocarcinoma, often with jaundice."
+    },
+    {
+     "t": "Calcium in the ducts",
+     "why": "This is chronic pancreatitis, with chronic pain and fatty stools."
+    }
+   ],
+   "why": "Symptoms of low glucose, a proven low value and relief with sugar form Whipple's triad. High C-peptide shows that the insulin is his own. An insulinoma is usually under 2 cm and very vascular, so it is bright in the arterial phase.",
+   "key": "Whipple's triad + high C-peptide = insulinoma, a small hypervascular nodule.",
+   "slides": [
+    90,
+    91,
+    92,
+    96,
+    97
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p025-q14"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

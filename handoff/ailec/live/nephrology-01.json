@@ -1,0 +1,452 @@
+{
+ "lecture_id": "nephrology-01",
+ "title": "Introduction to acid-base balance",
+ "slide_count": 41,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 68-year-old man with long-standing COPD comes for a routine clinic visit. He is alert and his breathlessness is unchanged. ABG: pH 7.34, PaCO2 60 mmHg, HCO3 31 mEq/L. What is the best interpretation?",
+   "correct": "Chronic respiratory acidosis with renal compensation",
+   "wrong": [
+    {
+     "t": "Acute respiratory acidosis with buffering only",
+     "why": "In an acute rise HCO3 goes up only about 1 per 10 mmHg of PaCO2, so it would be near 26, not 31."
+    },
+    {
+     "t": "Metabolic alkalosis with respiratory compensation",
+     "why": "HCO3 is high in both, but here the pH is low, so the high PaCO2 is the primary problem."
+    },
+    {
+     "t": "Metabolic acidosis with respiratory compensation",
+     "why": "The pH is low, but a primary metabolic acidosis has a low HCO3 and a low PaCO2."
+    }
+   ],
+   "why": "The pH is low and the PaCO2 is high, so the primary disorder is respiratory acidosis. PaCO2 is 20 above normal. In a chronic state HCO3 rises 3-4 for each 10, giving about 30-32. His HCO3 of 31 fits, and he is clinically stable.",
+   "key": "High PaCO2 with a clearly raised HCO3 = chronic: HCO3 rises 3-4 per 10 mmHg (acute only 1 per 10).",
+   "slides": [
+    31,
+    32,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p180a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 24-year-old man is found drowsy about 30 minutes after injecting heroin. His respiratory rate is 6/min, his pupils are pinpoint, and he was healthy before. Which arterial blood gas is most likely?",
+   "correct": "pH 7.22, PaCO2 65, HCO3 26",
+   "wrong": [
+    {
+     "t": "pH 7.34, PaCO2 65, HCO3 34",
+     "why": "This is a chronic respiratory acidosis. The kidneys need days to raise HCO3 this much."
+    },
+    {
+     "t": "pH 7.22, PaCO2 20, HCO3 8",
+     "why": "This is a metabolic acidosis with hyperventilation, as in DKA. He is hypoventilating."
+    },
+    {
+     "t": "pH 7.53, PaCO2 26, HCO3 21",
+     "why": "This is an acute respiratory alkalosis from hyperventilation, as in anxiety or pulmonary embolism."
+    }
+   ],
+   "why": "Opioids depress breathing, so CO2 is retained and pH falls. This happened within minutes, so the kidneys have had no time to compensate. PaCO2 is up by 25, so HCO3 should be up by only about 2-3.",
+   "key": "Opioid or sedative overdose = acute respiratory acidosis with an almost normal HCO3.",
+   "slides": [
+    11,
+    31,
+    32,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p180a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 70-year-old woman with septic shock has a serum lactate of 9 mmol/L. ABG: pH 7.31, PaCO2 29 mmHg, HCO3 14 mEq/L. Serum Na is 138 and Cl 102 mEq/L. What is the best interpretation?",
+   "correct": "High anion gap metabolic acidosis with adequate compensation",
+   "wrong": [
+    {
+     "t": "Normal anion gap metabolic acidosis with adequate compensation",
+     "why": "The gap is 138 - (102 + 14) = 22, which is clearly above the normal 8-12."
+    },
+    {
+     "t": "High anion gap metabolic acidosis with respiratory acidosis",
+     "why": "This needs a PaCO2 above the expected range. Hers is exactly as expected."
+    },
+    {
+     "t": "High anion gap metabolic acidosis with respiratory alkalosis",
+     "why": "Sepsis can add this, but then PaCO2 would be below 27, the lower limit of the expected range."
+    }
+   ],
+   "why": "Low pH with low HCO3 is a metabolic acidosis. The anion gap is 22, which is high and fits lactic acid. Winter's formula gives 1.5 x 14 + 8 = 29 ± 2, and her PaCO2 is 29, so compensation is adequate.",
+   "key": "In every metabolic acidosis do two sums: anion gap, then Winter's formula (1.5 x HCO3 + 8 ± 2).",
+   "slides": [
+    20,
+    22,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p099b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 30-year-old man has had profuse watery diarrhoea for 4 days. ABG: pH 7.31, PaCO2 31 mmHg, HCO3 15 mEq/L. Serum Na is 139, K 3.1 and Cl 114 mEq/L. What is the main mechanism of his acid-base disorder?",
+   "correct": "Intestinal loss of bicarbonate with chloride retention",
+   "wrong": [
+    {
+     "t": "Tissue production of lactate with bicarbonate use",
+     "why": "Lactic acidosis can follow severe dehydration, but it gives a high anion gap. His gap is 10."
+    },
+    {
+     "t": "Gastric loss of hydrogen ions with chloride depletion",
+     "why": "This is vomiting. It causes metabolic alkalosis with a low chloride."
+    },
+    {
+     "t": "Renal retention of unmeasured acids in kidney failure",
+     "why": "Kidney failure is a high anion gap cause. His gap is normal."
+    }
+   ],
+   "why": "The gap is 139 - (114 + 15) = 10, which is normal, so no unmeasured acid has built up. Diarrhoea loses HCO3 from the gut, and the kidney keeps Cl to maintain electroneutrality. This gives a hyperchloraemic (normal gap) metabolic acidosis.",
+   "key": "Diarrhoea = normal anion gap (hyperchloraemic) acidosis; vomiting = metabolic alkalosis.",
+   "slides": [
+    20,
+    23,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p099b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 20-year-old woman with diabetic ketoacidosis and pneumonia becomes exhausted and drowsy. ABG: pH 7.07, PaCO2 36 mmHg, HCO3 10 mEq/L. Serum Na is 134 and Cl 98 mEq/L. What is the best interpretation?",
+   "correct": "Metabolic acidosis with additional respiratory acidosis",
+   "wrong": [
+    {
+     "t": "Metabolic acidosis with appropriate compensation",
+     "why": "Appropriate compensation for an HCO3 of 10 is a PaCO2 of 21-25, not 36."
+    },
+    {
+     "t": "Metabolic acidosis with additional respiratory alkalosis",
+     "why": "This needs a PaCO2 lower than expected, that is, below 21."
+    },
+    {
+     "t": "Metabolic acidosis with additional metabolic alkalosis",
+     "why": "The rise in gap (26 - 12 = 14) equals the fall in HCO3 (24 - 10 = 14), so there is no hidden alkalosis."
+    }
+   ],
+   "why": "The expected PaCO2 is 1.5 x 10 + 8 = 23 ± 2. Her value of 36 looks normal on paper but is far too high for this acidosis. She is tiring and no longer blowing off CO2, so a respiratory acidosis has been added.",
+   "key": "A 'normal' PaCO2 in severe metabolic acidosis is a danger sign: the patient is tiring.",
+   "slides": [
+    25,
+    26,
+    36
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p093b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 26-year-old man with type 1 diabetes has vomited repeatedly for 2 days. Blood ketones are strongly positive. ABG: pH 7.39, PaCO2 38 mmHg, HCO3 22 mEq/L. Serum Na is 140 and Cl 88 mEq/L. What do these results show?",
+   "correct": "High-gap metabolic acidosis plus metabolic alkalosis",
+   "wrong": [
+    {
+     "t": "High-gap metabolic acidosis plus normal-gap acidosis",
+     "why": "Here HCO3 would have fallen more than the gap rose. His HCO3 has fallen by only 2."
+    },
+    {
+     "t": "High-gap metabolic acidosis plus respiratory acidosis",
+     "why": "His PaCO2 is 38, close to normal, and he is not hypoventilating."
+    },
+    {
+     "t": "Normal acid-base status with ketosis but no acidosis",
+     "why": "A normal pH does not exclude a disorder. An anion gap of 30 proves that acid has accumulated."
+    }
+   ],
+   "why": "The gap is 140 - (88 + 22) = 30, so there is a high-gap acidosis (ketones). The gap has risen by 18 but HCO3 has fallen by only 2. Something is adding HCO3: the vomiting has caused a metabolic alkalosis, and the two together give a normal pH.",
+   "key": "Rise in gap greater than fall in HCO3 = added metabolic alkalosis (DKA with vomiting).",
+   "slides": [
+    7,
+    20,
+    27,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 45-year-old man with gastric outlet obstruction has vomited for a week and is dehydrated. ABG: pH 7.50, PaCO2 48 mmHg, HCO3 36 mEq/L. He takes no drugs. Which urine chloride result and type of alkalosis do you expect?",
+   "correct": "Below 20 mEq/L, chloride-responsive alkalosis",
+   "wrong": [
+    {
+     "t": "Above 20 mEq/L, chloride-responsive alkalosis",
+     "why": "Chloride-responsive alkalosis has a low urine chloride because the kidney is saving chloride."
+    },
+    {
+     "t": "Below 20 mEq/L, chloride-resistant alkalosis",
+     "why": "The low value is right, but it marks the chloride-responsive group."
+    },
+    {
+     "t": "Above 20 mEq/L, chloride-resistant alkalosis",
+     "why": "This is the pattern of hyperaldosteronism, Bartter or Gitelman syndrome."
+    }
+   ],
+   "why": "High pH with high HCO3 is a metabolic alkalosis, and a PaCO2 of 48 is the expected compensation. Vomiting loses HCl and volume, so the kidney holds on to chloride and the urine chloride is low. This is the chloride-responsive type.",
+   "key": "Vomiting or NG suction: urine Cl below 20 = chloride-responsive.",
+   "slides": [
+    28,
+    29,
+    30,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 38-year-old woman has a blood pressure of 175/105 mmHg on repeated visits. She takes no drugs and does not vomit. Serum K is 2.8 and HCO3 34 mEq/L, and urine chloride is 48 mEq/L. Which cause is most likely?",
+   "correct": "Hyperaldosteronism",
+   "wrong": [
+    {
+     "t": "Gitelman syndrome",
+     "why": "It also gives hypokalaemic alkalosis with urine Cl above 20, but the blood pressure is not high."
+    },
+    {
+     "t": "Bartter syndrome",
+     "why": "It behaves like a loop diuretic effect, so patients are not hypertensive."
+    },
+    {
+     "t": "Self-induced vomiting",
+     "why": "Urine Cl would be below 20, and volume loss does not cause hypertension."
+    }
+   ],
+   "why": "The key triad is hypertension, hypokalaemia and metabolic alkalosis, which points to mineralocorticoid excess. A urine chloride above 20 puts her in the chloride-resistant group. High blood pressure separates hyperaldosteronism from Bartter and Gitelman.",
+   "key": "Hypertension + low K + metabolic alkalosis = think mineralocorticoid excess.",
+   "slides": [
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 22-year-old woman with 5 days of persistent vomiting has dry mucous membranes and a postural drop in blood pressure. Serum K is 2.7 mEq/L and HCO3 is 35 mEq/L. What is the main reason for her low potassium?",
+   "correct": "Urinary potassium loss driven by aldosterone",
+   "wrong": [
+    {
+     "t": "Direct potassium loss in the gastric juice",
+     "why": "Gastric juice contains little potassium. Its main losses are H+ and Cl-."
+    },
+    {
+     "t": "Potassium shift out of cells due to alkalaemia",
+     "why": "Alkalaemia shifts potassium into cells. Acidaemia shifts it out."
+    },
+    {
+     "t": "Potassium loss in the stool with bicarbonate",
+     "why": "This happens in diarrhoea, which would cause a low HCO3."
+    }
+   ],
+   "why": "Vomiting depletes volume, which activates the renin-angiotensin-aldosterone system. Aldosterone makes the kidney secrete K+ and H+. This causes the hypokalaemia and also keeps the alkalosis going.",
+   "key": "Vomiting: volume loss → RAAS → aldosterone → K+ and H+ lost in urine.",
+   "slides": [
+    29,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 19-year-old woman took an unknown number of tablets 6 hours ago. She has ringing in the ears, and her respiratory rate is 32/min. ABG: pH 7.44, PaCO2 20 mmHg, HCO3 13 mEq/L. Her anion gap is 23. Which substance is most likely?",
+   "correct": "Aspirin",
+   "wrong": [
+    {
+     "t": "Methanol",
+     "why": "It causes a high-gap acidosis, but not tinnitus or a primary respiratory alkalosis."
+    },
+    {
+     "t": "Morphine",
+     "why": "It depresses breathing, so PaCO2 would be high."
+    },
+    {
+     "t": "Ethylene glycol",
+     "why": "It causes a high-gap acidosis with a low pH. Tinnitus is not a feature."
+    }
+   ],
+   "why": "For an HCO3 of 13, the expected PaCO2 is 27.5 ± 2. Hers is 20, so a respiratory alkalosis is present together with the high-gap acidosis. This mixed picture with tinnitus and fast breathing is classic for salicylates.",
+   "key": "Tinnitus + tachypnoea + high gap = salicylate: respiratory alkalosis and high-gap acidosis together.",
+   "slides": [
+    22,
+    25,
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 64-year-old woman receiving morphine becomes suddenly breathless 5 days after hip fixation. Respiratory rate is 30/min and the chest is clear. ABG on room air: pH 7.49, PaCO2 30 mmHg, HCO3 22 mEq/L, PaO2 55 mmHg. What is the most likely cause?",
+   "correct": "Pulmonary embolism",
+   "wrong": [
+    {
+     "t": "Opioid respiratory depression",
+     "why": "This gives slow breathing and a high PaCO2. She is breathing fast with a low PaCO2."
+    },
+    {
+     "t": "Acute exacerbation of COPD",
+     "why": "COPD retains CO2 and causes respiratory acidosis. Her chest is also clear."
+    },
+    {
+     "t": "Neuromuscular weakness",
+     "why": "Weak muscles cause alveolar hypoventilation with a high PaCO2."
+    }
+   ],
+   "why": "High pH with low PaCO2 is a respiratory alkalosis, caused by hyperventilation. HCO3 has dropped by about 2 for a 10 mmHg fall in PaCO2, so it is acute. Sudden hypoxaemia after hip surgery makes pulmonary embolism the cause; the other three raise PaCO2.",
+   "key": "Sudden hypoxaemia + low PaCO2 after surgery = pulmonary embolism with acute respiratory alkalosis.",
+   "slides": [
+    33,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p120c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A healthy 29-year-old woman at 32 weeks of pregnancy has a blood gas taken before elective surgery. She has no symptoms. pH 7.45, PaCO2 30 mmHg, HCO3 20 mEq/L. Her anion gap is 9. What is the best interpretation?",
+   "correct": "Chronic respiratory alkalosis with renal compensation",
+   "wrong": [
+    {
+     "t": "Metabolic acidosis with respiratory compensation",
+     "why": "PaCO2 and HCO3 are low here too, but the pH would be below 7.40, not at the upper limit."
+    },
+    {
+     "t": "Acute respiratory alkalosis with buffering only",
+     "why": "In an acute change HCO3 falls only about 2 per 10 mmHg, to about 22, and the pH would be higher."
+    },
+    {
+     "t": "Metabolic alkalosis with respiratory compensation",
+     "why": "This needs a high HCO3 and a high PaCO2. Both are low."
+    }
+   ],
+   "why": "Pregnancy causes a chronic mild hyperventilation, so PaCO2 is low. Over time the kidneys lower HCO3 by 4-5 for each 10 mmHg fall in PaCO2, giving 19-20. Her HCO3 of 20 and a pH near 7.45 fit this normal finding.",
+   "key": "Pregnancy = chronic mild respiratory alkalosis (HCO3 falls 4-5 per 10 mmHg).",
+   "slides": [
+    33,
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 55-year-old man started a new medicine 3 weeks ago and now feels tired. He has no diarrhoea. Serum Na is 140, Cl 113 and HCO3 17 mEq/L, and arterial pH is 7.32. Which medicine is the most likely cause?",
+   "correct": "Acetazolamide",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "It is a common cause of the opposite disorder, hypokalaemic metabolic alkalosis."
+    },
+    {
+     "t": "Hydrochlorothiazide",
+     "why": "Thiazide diuretics cause metabolic alkalosis, with a high HCO3."
+    },
+    {
+     "t": "Aspirin overdose",
+     "why": "It gives a high anion gap acidosis. His gap is only 10."
+    }
+   ],
+   "why": "The gap is 140 - (113 + 17) = 10, so this is a normal-gap metabolic acidosis with a high chloride. Without diarrhoea, think of renal tubular acidosis, acetazolamide or large-volume normal saline. Other diuretics cause alkalosis.",
+   "key": "Normal-gap acidosis: diarrhoea, RTA, acetazolamide, large-volume normal saline.",
+   "slides": [
+    23,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 40-year-old man has had a mild metabolic acidosis from chronic diarrhoea for several weeks. His kidneys respond by removing more acid each day. Which change is mainly responsible for this?",
+   "correct": "More ammonium made from glutamine in the proximal tubule",
+   "wrong": [
+    {
+     "t": "More bicarbonate secreted by β-intercalated cells",
+     "why": "This removes base from the body and would worsen the acidosis. It is useful in alkalosis."
+    },
+    {
+     "t": "More carbon dioxide excreted by the collecting duct",
+     "why": "CO2 is removed by the lungs, not by the kidney."
+    },
+    {
+     "t": "More phosphate reabsorbed in the thick ascending limb",
+     "why": "The thick limb adds bicarbonate reabsorption. Keeping phosphate would remove a urinary buffer."
+    }
+   ],
+   "why": "The proximal tubule breaks down glutamine to ammonium and new bicarbonate. Ammonium leaves in the urine carrying acid, and the bicarbonate returns to the blood. This pathway increases in chronic metabolic acidosis.",
+   "key": "Glutamine → NH4+ (to urine) + new HCO3- (to blood); it rises in chronic acidosis.",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 17-year-old boy with diabetic ketoacidosis has a serum K of 4.3 mEq/L on arrival. Three hours after starting intravenous insulin he has muscle weakness, and his K is 2.6 mEq/L. What best explains this fall?",
+   "correct": "Insulin moved potassium into cells and unmasked a total-body deficit",
+   "wrong": [
+    {
+     "t": "Acidosis moved potassium into cells and unmasked a total-body deficit",
+     "why": "Acidaemia moves potassium out of cells, which made the first value look normal."
+    },
+    {
+     "t": "Insulin increased renal potassium loss despite a total-body excess",
+     "why": "DKA patients have a total-body deficit, and insulin acts by a shift into cells."
+    },
+    {
+     "t": "Ketones moved potassium into cells despite a normal total-body store",
+     "why": "Ketoacidosis shifts potassium out of cells, and the body store is depleted, not normal."
+    }
+   ],
+   "why": "In DKA, acid shifts potassium out of cells, so serum K can look normal while total-body potassium is low. Insulin drives potassium back into cells. The true deficit then appears, which is why K must be checked often.",
+   "key": "DKA: normal serum K hides a total-body deficit; insulin can unmask severe hypokalaemia.",
+   "slides": [
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

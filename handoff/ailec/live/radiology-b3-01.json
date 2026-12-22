@@ -1,0 +1,507 @@
+{
+ "lecture_id": "radiology-b3-01",
+ "title": "GI and hepatobiliary imaging (part 1)",
+ "slide_count": 29,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 38-year-old woman who had a caesarean section 6 years ago comes with colicky abdominal pain, repeated vomiting and distension. Erect abdominal X-ray shows several central gas-filled loops 4 cm wide, with folds crossing the full width, and many fluid levels lying at different heights. The rectum contains no gas. What is the diagnosis?",
+   "correct": "Small bowel obstruction",
+   "wrong": [
+    {
+     "t": "Large bowel obstruction",
+     "why": "The colon lies at the edges of the film, has folds that do not cross the full width, and usually shows few fluid levels."
+    },
+    {
+     "t": "Generalized adynamic ileus",
+     "why": "In ileus both small and large bowel are dilated and gas reaches the rectum; it also follows recent surgery, not surgery 6 years ago."
+    },
+    {
+     "t": "Caecal volvulus",
+     "why": "This gives one massively dilated caecum outside the right iliac fossa, not many central loops."
+    }
+   ],
+   "why": "Central loops wider than 3 cm with folds that cross the whole width (valvulae conniventes) are small bowel. Fluid levels at different heights give the step-ladder appearance of obstructed small bowel. Colicky pain, vomiting and an old abdominal operation fit.",
+   "key": "Central loops >3 cm + valvulae conniventes + step-ladder fluid levels = small bowel obstruction.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p010-q10",
+    "pr-rad3-p005-q12",
+    "pr-rad3-p020-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 17-year-old boy with a previous open appendectomy has vomiting and abdominal distension. Erect abdominal X-ray shows a row of tiny round gas bubbles lying in an oblique line, with few large gas-filled loops. The radiologist says this supports small bowel obstruction. How is this row of bubbles formed?",
+   "correct": "Gas trapped between the small bowel folds",
+   "wrong": [
+    {
+     "t": "Gas leaking into an ischemic bowel wall",
+     "why": "Gas inside the bowel wall is pneumatosis, a sign of ischemia; it is not a row of separate bubbles inside the lumen."
+    },
+    {
+     "t": "Gas outlining both sides of the bowel wall",
+     "why": "This is the Rigler sign and means free air in the peritoneal cavity."
+    },
+    {
+     "t": "Gas collected in pouches of the sigmoid colon",
+     "why": "These would be diverticula in the colon, not a sign of small bowel obstruction."
+    }
+   ],
+   "why": "This is the string-of-beads sign. The obstructed small bowel is almost full of fluid, so only small pockets of gas remain. They are trapped between the valvulae conniventes and look like beads in a line.",
+   "key": "String-of-beads = small gas pockets between valvulae conniventes in fluid-filled small bowel = SBO.",
+   "slides": [
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p025-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 59-year-old man has a supine abdominal X-ray for vague abdominal discomfort. The report gives the widest diameter of each bowel segment. Which measurement is abnormal?",
+   "correct": "Jejunum 4 cm",
+   "wrong": [
+    {
+     "t": "Caecum 8 cm",
+     "why": "The caecum is abnormal only when it is wider than 9 cm."
+    },
+    {
+     "t": "Transverse colon 5 cm",
+     "why": "The colon outside the caecum is abnormal above 6 cm."
+    },
+    {
+     "t": "Descending colon 4 cm",
+     "why": "This is well below the 6 cm limit for the colon."
+    }
+   ],
+   "why": "The 3-6-9 rule gives the upper limits of normal: small bowel 3 cm, colon 6 cm and caecum 9 cm. A 4 cm jejunum is over its limit. The other three segments are inside theirs.",
+   "key": "3-6-9 rule: small bowel 3 cm, colon 6 cm, caecum 9 cm.",
+   "slides": [
+    13,
+    14,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p013-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 72-year-old man in the ICU suddenly develops a rigid abdomen. A supine chest X-ray shows a dome-shaped lucency in the midline below the heart, over the lower thoracic vertebrae. Its upper border is sharp and its lower border is unclear. What is the name of this sign?",
+   "correct": "Cupola sign",
+   "wrong": [
+    {
+     "t": "Football sign",
+     "why": "This is one very large oval lucency that fills the whole abdomen, usually in a baby."
+    },
+    {
+     "t": "Rigler sign",
+     "why": "This means that both the inner and outer sides of the bowel wall are seen."
+    },
+    {
+     "t": "Falciform ligament sign",
+     "why": "This is a thin line in the right upper abdomen, made visible by free air around it."
+    }
+   ],
+   "why": "In a supine patient, free gas rises and collects under the central tendon of the diaphragm in the midline. It is seen as a dome-like lucency over the lower thoracic spine. The upper border is well defined and the lower border is not.",
+   "key": "Supine film, dome of air under the central tendon over the lower thoracic spine = cupola sign = pneumoperitoneum.",
+   "slides": [
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p006-q13",
+    "pr-rad3-p007-q19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 5-day-old preterm baby becomes very unwell with a tense, distended abdomen. Supine abdominal X-ray shows one huge oval lucency that fills the whole abdomen from the diaphragm to the pelvis, with the bowel loops lying inside it. What does this appearance mean?",
+   "correct": "Massive pneumoperitoneum",
+   "wrong": [
+    {
+     "t": "Sigmoid volvulus",
+     "why": "This is a single dilated loop bent on itself, with a visible wall and central line, usually in an older patient."
+    },
+    {
+     "t": "Small bowel obstruction",
+     "why": "This gives several dilated tubular loops, not one oval lucency around the bowel."
+    },
+    {
+     "t": "Generalized adynamic ileus",
+     "why": "This gives dilated large and small bowel with gas inside the lumen, not outside it."
+    }
+   ],
+   "why": "The lucency is outside the bowel and fills the whole peritoneal cavity, so it is free air. An abdomen massively filled with air takes the oval shape of an American football. This is called the football sign.",
+   "key": "Football sign = peritoneum massively filled with free air, classically in a baby.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p009-q7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 47-year-old man taking diclofenac has sudden severe epigastric pain and cannot sit up. On a supine abdominal X-ray, the inner and the outer surfaces of several bowel loops are both sharply outlined. What does this finding tell you?",
+   "correct": "There is free gas in the peritoneal cavity",
+   "wrong": [
+    {
+     "t": "There is gas leaking into the bowel wall",
+     "why": "Gas in the wall is pneumatosis and looks like thin lucent lines in the wall, not two sharp surfaces."
+    },
+    {
+     "t": "There is fluid between dilated bowel loops",
+     "why": "Fluid is grey like soft tissue, so it hides the outer surface of the bowel instead of showing it."
+    },
+    {
+     "t": "There is thickening of the small bowel wall",
+     "why": "A thick wall separates the loops, but the outer surface stays invisible without air next to it."
+    }
+   ],
+   "why": "Normally only the inner side of the bowel wall is seen, because gas is only in the lumen. When air also lies outside the bowel, both sides are outlined. This is the Rigler sign of pneumoperitoneum, here from a likely perforated ulcer.",
+   "key": "Both sides of the bowel wall seen = Rigler sign = pneumoperitoneum.",
+   "slides": [
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p007-q19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 66-year-old man is on a ventilator in the ICU with an unstable pelvic fracture. He can neither be sat up nor turned on his side. The team suspects a perforated bowel and wants a bedside film to look for free air. Which view should be requested?",
+   "correct": "Cross-table lateral abdomen, supine",
+   "wrong": [
+    {
+     "t": "Left lateral decubitus abdomen",
+     "why": "This is a good view for free air, but the patient must be able to lie on his side."
+    },
+    {
+     "t": "Frontal abdomen with vertical beam",
+     "why": "A supine film with a vertical beam does not show air-fluid levels and easily misses small amounts of free air."
+    },
+    {
+     "t": "Erect frontal abdominal film",
+     "why": "This needs a patient who can stand or sit upright."
+    }
+   ],
+   "why": "He must stay on his back, so the beam has to be horizontal instead. The supine cross-table lateral (dorsal decubitus) film shows free air under the anterior abdominal wall and also air-fluid levels. It can be taken in the ICU with a mobile unit.",
+   "key": "Cannot stand and cannot turn = supine cross-table lateral with horizontal beam.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p013-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 70-year-old woman with a hip fracture has sudden generalised abdominal pain. She cannot stand, but the nurses can turn her on either side. The doctor wants a plain film that shows even a small amount of free intraperitoneal gas. Which view is the best choice?",
+   "correct": "Left lateral decubitus, horizontal beam",
+   "wrong": [
+    {
+     "t": "Right lateral decubitus, horizontal beam",
+     "why": "With the right side down, free air rises to the left side, where stomach gas can hide it."
+    },
+    {
+     "t": "Supine frontal, vertical beam",
+     "why": "The vertical beam cannot show a gas-fluid interface, so small amounts of free air are missed."
+    },
+    {
+     "t": "Prone frontal, vertical beam",
+     "why": "This also uses a vertical beam and is not a view for free air."
+    }
+   ],
+   "why": "When a patient cannot stand, a lateral decubitus film with a horizontal beam shows small amounts of gas outside the bowel. The left side is placed down, so the free air rises to the right flank beside the liver. There it stands out against the solid liver.",
+   "key": "Cannot stand but can turn = left lateral decubitus film for free air.",
+   "slides": [
+    10,
+    12,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p013-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 78-year-old nursing home resident with chronic constipation has sudden abdominal pain and marked distension. Abdominal X-ray shows one huge loop without haustra that rises from the pelvis to the upper abdomen. Its two limbs lie side by side with a thick line between them. What is the diagnosis?",
+   "correct": "Sigmoid volvulus",
+   "wrong": [
+    {
+     "t": "Caecal volvulus",
+     "why": "The dilated caecum leaves the right iliac fossa and small bowel takes its place; the loop does not rise from the pelvis as two limbs."
+    },
+    {
+     "t": "Obstructing sigmoid cancer",
+     "why": "The colon is dilated down to the level of the tumour, without one closed loop bent on itself."
+    },
+    {
+     "t": "Generalized adynamic ileus",
+     "why": "The whole bowel is dilated, small and large, instead of a single loop."
+    }
+   ],
+   "why": "A single closed loop rising from the pelvis with two limbs and a dense line between them is the coffee-bean appearance. It is typical of sigmoid volvulus. An old, constipated patient with sudden distension fits well.",
+   "key": "Coffee-bean loop from the pelvis = sigmoid volvulus.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p009-q6",
+    "pr-rad3-p007-q20",
+    "b12-p310a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 44-year-old woman has sudden abdominal pain and distension. Abdominal X-ray shows one massively dilated bowel loop in the centre and left of the abdomen. The right iliac fossa is filled by loops with folds that cross the full width of the bowel. Which diagnosis best explains this film?",
+   "correct": "Caecal volvulus",
+   "wrong": [
+    {
+     "t": "Sigmoid volvulus",
+     "why": "The loop rises out of the pelvis with a coffee-bean shape, and the caecum stays in the right iliac fossa."
+    },
+    {
+     "t": "Inguinal hernia",
+     "why": "This causes small bowel obstruction with many central loops, not one massive loop."
+    },
+    {
+     "t": "Diverticular stricture",
+     "why": "This dilates the colon down to the stricture; the caecum becomes wide but stays in its normal place."
+    }
+   ],
+   "why": "The folds that cross the full width are valvulae conniventes, so small bowel is now lying in the right iliac fossa. The caecum has left its normal place and is the massively dilated loop. This is a twist of the caecum.",
+   "key": "Big displaced caecum + small bowel in the right iliac fossa = caecal volvulus.",
+   "slides": [
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p009-q6",
+    "b12-p310b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 68-year-old man has 5 days of constipation and distension after months of weight loss. Abdominal X-ray shows a dilated colon down to the distal descending colon, with a soft tissue density at that level and no gas in the sigmoid colon. What is the most likely cause?",
+   "correct": "Colorectal carcinoma",
+   "wrong": [
+    {
+     "t": "Postoperative adhesions",
+     "why": "Adhesions are a common cause of small bowel obstruction, but not of large bowel obstruction."
+    },
+    {
+     "t": "Sigmoid volvulus",
+     "why": "This is a less common cause and gives one closed loop from the pelvis, not dilatation that stops at a mass."
+    },
+    {
+     "t": "Inguinal hernia",
+     "why": "A hernia is a less common cause of large bowel obstruction and is outside the abdomen at the groin."
+    }
+   ],
+   "why": "The colon is dilated down to one point and stops at a soft tissue density, so there is large bowel obstruction from a mass. Colorectal carcinoma and diverticular strictures are the most common causes. Weight loss makes cancer the most likely.",
+   "key": "Large bowel obstruction: think colorectal cancer first, then diverticular stricture; adhesions are for small bowel.",
+   "slides": [
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p021-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 74-year-old woman with an obstructing tumour of the sigmoid colon is waiting for surgery. Her caecum is already wider than normal, and the X-ray is repeated every few hours to follow its diameter. Above about which diameter is there a danger of caecal rupture?",
+   "correct": "12 cm",
+   "wrong": [
+    {
+     "t": "3 cm",
+     "why": "This is the upper limit of normal for the small bowel."
+    },
+    {
+     "t": "6 cm",
+     "why": "This is the upper limit of normal for the colon outside the caecum."
+    },
+    {
+     "t": "9 cm",
+     "why": "This is the upper limit of normal for the caecum. Above it the caecum is dilated, but the danger of rupture starts at about 12 cm."
+    }
+   ],
+   "why": "In large bowel obstruction the caecum is often the widest segment, wherever the block is. More than 9 cm is already abnormal. When the diameter passes 12-15 cm there is danger of rupture, so she needs urgent decompression.",
+   "key": "Caecum: >9 cm abnormal, >12-15 cm danger of rupture.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 51-year-old woman is on day 2 after an open hysterectomy. She is distended and passes no gas, but has little pain. Bowel sounds are absent. Abdominal X-ray shows dilated loops of both small and large bowel, long fluid levels, and gas down to the rectum. What is the diagnosis?",
+   "correct": "Generalized adynamic ileus",
+   "wrong": [
+    {
+     "t": "Small bowel obstruction",
+     "why": "Only the small bowel proximal to the block would be dilated, and the rectum would have little gas."
+    },
+    {
+     "t": "Large bowel obstruction",
+     "why": "The colon would be dilated only down to the block, with few fluid levels and little or no rectal gas."
+    },
+    {
+     "t": "Pneumoperitoneum",
+     "why": "Free air lies outside the bowel; here the gas is inside dilated loops."
+    }
+   ],
+   "why": "The whole bowel is dilated and gas reaches the rectum, so there is no mechanical block. Without peristalsis the secretions collect and give many long fluid levels. Absent bowel sounds one or two days after pelvic surgery complete the picture.",
+   "key": "All bowel dilated + gas in the rectum + silent abdomen after surgery = adynamic ileus.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p005-q12",
+    "b12-p044a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 63-year-old woman who takes a high-dose diuretic comes to the emergency department with painless distension and muscle weakness. She has never had surgery. Abdominal X-ray shows dilated small and large bowel with gas in the rectum. Which blood test is most likely to show the cause?",
+   "correct": "Serum potassium",
+   "wrong": [
+    {
+     "t": "Serum amylase",
+     "why": "This tests for pancreatitis, which would give severe epigastric pain; it does not explain the muscle weakness."
+    },
+    {
+     "t": "Serum lactate",
+     "why": "This helps in suspected bowel ischemia, where severe pain is the main complaint."
+    },
+    {
+     "t": "Serum bilirubin",
+     "why": "This tests for biliary disease, which does not cause dilatation of the whole bowel."
+    }
+   ],
+   "why": "The film shows generalized adynamic ileus. This is unusual in the emergency department unless the patient had recent surgery or has a severe electrolyte disturbance. A diuretic and muscle weakness point to low potassium.",
+   "key": "Ileus without recent surgery: check for hypokalemia.",
+   "slides": [
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p083c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 70-year-old man has cancer blocking the descending colon. His abdominal X-ray shows a dilated colon, but many small bowel loops are also dilated. The surgeon says there is only one level of obstruction. Which fact best explains the dilated small bowel?",
+   "correct": "An incompetent ileocaecal valve",
+   "wrong": [
+    {
+     "t": "A closed and competent ileocaecal valve",
+     "why": "A competent valve keeps the pressure in the colon, so the small bowel stays normal and the caecum dilates more."
+    },
+    {
+     "t": "A second block at the pylorus",
+     "why": "This would dilate the stomach and leave the small bowel empty."
+    },
+    {
+     "t": "A caecal diameter below 9 cm",
+     "why": "This is the normal limit for the caecum and does not explain gas in the small bowel."
+    }
+   ],
+   "why": "In large bowel obstruction the small bowel is usually not dilated. If the ileocaecal valve cannot hold the pressure, gas passes back from the colon into the ileum. The film can then look like small bowel obstruction.",
+   "key": "Large bowel obstruction + dilated small bowel = incompetent ileocaecal valve.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 55-year-old man with previous laparotomies has complete small bowel obstruction confirmed on CT. His abdominal X-ray, taken after a nasogastric tube drained 2 litres, shows almost no bowel gas. What is the best interpretation of this X-ray?",
+   "correct": "High-grade obstruction can still look gasless",
+   "wrong": [
+    {
+     "t": "A gasless film rules out bowel obstruction",
+     "why": "Fluid-filled obstructed loops may contain no gas, so this film does not exclude obstruction."
+    },
+    {
+     "t": "The absence of gas proves bowel perforation",
+     "why": "Perforation adds gas outside the bowel; it does not make the abdomen gasless."
+    },
+    {
+     "t": "The obstruction must be in the sigmoid colon",
+     "why": "A block in the sigmoid colon gives a dilated, gas-filled colon."
+    }
+   ],
+   "why": "The gas seen in the small bowel depends on vomiting, nasogastric drainage and the level of obstruction. This man lost his gas and fluid through the tube. A gasless abdomen may therefore be a high-grade mechanical obstruction.",
+   "key": "A gasless abdomen does not exclude small bowel obstruction, mainly after vomiting or an NG tube.",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 7-month-old boy has bile-stained vomiting and a swollen abdomen. X-ray shows many dilated bowel loops across the abdomen and gas bubbles projected below the pelvis over the groin and scrotum. What is the most likely cause of his obstruction?",
+   "correct": "Inguinal hernia",
+   "wrong": [
+    {
+     "t": "Sigmoid volvulus",
+     "why": "This is seen mainly in old constipated patients and gives one large loop, without gas in the scrotum."
+    },
+    {
+     "t": "Colonic carcinoma",
+     "why": "This is a disease of older adults and does not put bowel gas in the groin."
+    },
+    {
+     "t": "Adhesive band",
+     "why": "Adhesions follow previous surgery and do not put bowel gas outside the abdomen."
+    }
+   ],
+   "why": "Bowel gas below the inguinal region means that a loop has passed out of the abdomen. The dilated loops above show that this bowel is obstructed. An inguinal hernia is therefore the cause, and the groin must be examined.",
+   "key": "Dilated loops + gas over the groin or scrotum = obstructed inguinal hernia.",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 17
+}

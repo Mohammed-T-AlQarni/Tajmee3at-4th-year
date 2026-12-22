@@ -1,0 +1,623 @@
+{
+ "lecture_id": "thoracic-surgery-03",
+ "title": "Lung cancer",
+ "slide_count": 68,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 61-year-old man with no symptoms has smoked one and a half packs a day for 30 years and still smokes. He asks for a test to find lung cancer early. Which screening test has been shown to improve survival?",
+   "correct": "Low-dose chest CT",
+   "wrong": [
+    {
+     "t": "Annual chest X-ray",
+     "why": "This was the comparison group in the large trial; it found fewer early cancers."
+    },
+    {
+     "t": "Sputum cytology",
+     "why": "It is listed as a screening method, but it misses many peripheral tumors."
+    },
+    {
+     "t": "Whole-body PET-CT",
+     "why": "This is for staging a known cancer and not for screening healthy people."
+    }
+   ],
+   "why": "He is at high risk: 61 years old, 45 pack-years and still smoking. The National Lung Screening Trial compared low-dose CT with chest X-ray each year for three years. More cancers were found and survival was better with low-dose CT.",
+   "key": "Lung cancer screening in high-risk smokers = low-dose CT.",
+   "slides": [
+    6,
+    7,
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p030a-27",
+    "b12-p108a-1"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A family doctor is choosing patients for lung cancer screening with low-dose CT. None of them has symptoms. Which patient meets the USPSTF high-risk criteria?",
+   "correct": "Age 62, 40 pack-years, quit 5 years ago",
+   "wrong": [
+    {
+     "t": "Age 44, 30 pack-years, smoking now",
+     "why": "The smoking history is enough, but the patient is too young (starting age is 50 or 55)."
+    },
+    {
+     "t": "Age 66, 35 pack-years, quit 25 years ago",
+     "why": "The patient stopped more than 15 years ago, so the usual criteria are not met."
+    },
+    {
+     "t": "Age 60, 8 pack-years, smoking now",
+     "why": "The age is right, but the smoking history is below 20-30 pack-years."
+    }
+   ],
+   "why": "All three conditions must be met: age, amount smoked, and current smoking or stopping within the past 15 years. At 62 years with 40 pack-years and only 5 years since quitting, this patient meets them all.",
+   "key": "Screen if: age 55-80 + 30 pack-years or more + smoking now or quit within 15 years.",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p030a-27"
+   ],
+   "note": "USPSTF 2021 widened the criteria to age 50-80 and 20 pack-years or more (table on slide 8). The answer is the same with both versions. The American Cancer Society (2023) no longer limits the years since quitting, but the slides keep the 15-year limit, so use it for the exam."
+  },
+  {
+   "n": 3,
+   "stem": "A 60-year-old smoker has two months of cough and fatigue. Chest X-ray shows a 4 cm opacity in the right upper zone. He is stable. Which imaging test should be done next?",
+   "correct": "Contrast CT of the chest",
+   "wrong": [
+    {
+     "t": "PET-CT of the whole body",
+     "why": "This comes later to stage a cancer, after the lesion is defined and tissue is planned."
+    },
+    {
+     "t": "MRI of the chest",
+     "why": "MRI is useful for nerve or brachial plexus invasion in an apical tumor."
+    },
+    {
+     "t": "Repeat X-ray in 3 months",
+     "why": "This delays the diagnosis in a smoker with a suspicious opacity."
+    }
+   ],
+   "why": "The chest X-ray is the first test and it has found an opacity. CT now shows the exact site, size, invasion and lymph nodes. It also helps to choose the way to take a biopsy.",
+   "key": "Order of imaging: chest X-ray, then CT chest, then PET-CT for staging.",
+   "slides": [
+    2,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p030c-43",
+    "b12-p029a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 64-year-old woman has a 3 cm left lower lobe mass. Biopsy confirms adenocarcinoma. CT shows no clear spread. Before deciding on surgery, what is the most appropriate next step?",
+   "correct": "PET-CT for staging",
+   "wrong": [
+    {
+     "t": "Lobectomy without delay",
+     "why": "Surgery is planned only after staging and assessment of fitness."
+    },
+    {
+     "t": "Pulmonary function tests",
+     "why": "These show if she is fit for surgery; this question comes after the stage is known."
+    },
+    {
+     "t": "Sputum cytology test",
+     "why": "The tissue diagnosis is already made, so cytology adds nothing."
+    }
+   ],
+   "why": "The order is diagnosis and staging, then fitness, then resectability. The tissue type is known, so the next step is the stage. PET-CT shows active lymph nodes and distant metastases that CT can miss.",
+   "key": "Biopsy proven cancer: stage first (PET-CT), then fitness, then resectability.",
+   "slides": [
+    11,
+    12,
+    19,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p028b",
+    "b12-p028d",
+    "b12-p038a-2",
+    "sh-thoracic-surgery-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 67-year-old smoker has hemoptysis. CT shows a 4 cm mass in the right main bronchus with partial collapse of the upper lobe. Which procedure is best to obtain tissue?",
+   "correct": "Bronchoscopy with biopsy",
+   "wrong": [
+    {
+     "t": "CT-guided needle biopsy",
+     "why": "This is best for a peripheral lesion near the chest wall that does not involve an airway."
+    },
+    {
+     "t": "Mediastinoscopy with biopsy",
+     "why": "This takes lymph nodes beside the trachea, not a tumor inside the bronchus."
+    },
+    {
+     "t": "Thoracentesis with cytology",
+     "why": "There is no pleural effusion to sample."
+    }
+   ],
+   "why": "The mass is central and inside a large airway, so the scope can see it directly and take a biopsy and washings. It also shows the exact location, which helps to decide between lobectomy, sleeve resection and pneumonectomy.",
+   "key": "Central / endobronchial mass = bronchoscopy. Peripheral mass = CT-guided biopsy.",
+   "slides": [
+    21,
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p030a-28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 59-year-old man has a 3 cm mass in the outer part of the left upper lobe near the chest wall. The bronchi are normal on CT, and bronchoscopy with washings gave no diagnosis. How should tissue be obtained now?",
+   "correct": "CT-guided needle biopsy",
+   "wrong": [
+    {
+     "t": "Repeat flexible bronchoscopy",
+     "why": "The lesion has no contact with the airway, so a second attempt is likely to fail."
+    },
+    {
+     "t": "Cervical mediastinoscopy",
+     "why": "It samples paratracheal and subcarinal nodes and does not reach the outer lung."
+    },
+    {
+     "t": "Repeat sputum cytology",
+     "why": "It has a low yield in peripheral tumors."
+    }
+   ],
+   "why": "The mass is peripheral and not connected to a bronchus. A needle guided by CT passes through the chest wall directly into it. The main risk is pneumothorax.",
+   "key": "Peripheral or apical mass, or negative bronchoscopy = CT-guided biopsy.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p034a",
+    "sh-thoracic-surgery-09"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 63-year-old man has squamous cell carcinoma of the right upper lobe. PET-CT shows active right paratracheal lymph nodes. The surgeon will take samples through a small incision above the sternal notch, with a scope passed along the trachea. What is this procedure?",
+   "correct": "Mediastinoscopy",
+   "wrong": [
+    {
+     "t": "Mediastinotomy",
+     "why": "This uses an incision beside the sternum and reaches nodes near the aortic arch on the left."
+    },
+    {
+     "t": "Thoracoscopy (VATS)",
+     "why": "This uses ports between the ribs with the patient lying on the side."
+    },
+    {
+     "t": "Rigid bronchoscopy",
+     "why": "The scope passes through the mouth inside the airway, without a neck incision."
+    }
+   ],
+   "why": "Active nodes on PET must be proven by tissue because they change the stage and the treatment. Mediastinoscopy goes through the neck and reaches the paratracheal and subcarinal nodes.",
+   "key": "Mediastinal lymph node biopsy = mediastinoscopy (paratracheal, subcarinal).",
+   "slides": [
+    27,
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p029c",
+    "b12-p038a-1",
+    "sh-thoracic-surgery-10"
+   ],
+   "note": "Current guidelines (e.g. ACCP) prefer EBUS needle sampling as the first test for these nodes, with mediastinoscopy if it is negative or not available."
+  },
+  {
+   "n": 8,
+   "stem": "A 57-year-old smoker has a 4.5 cm squamous cell carcinoma in the right lower lobe. CT also shows a separate 1 cm malignant nodule in the same lobe. The chest wall and mediastinum are not invaded. What is the T stage (8th edition)?",
+   "correct": "T3",
+   "wrong": [
+    {
+     "t": "T2b",
+     "why": "The size (more than 4 up to 5 cm) alone would be T2b, but the second nodule raises the stage."
+    },
+    {
+     "t": "T4",
+     "why": "This would be right if the nodule was in a different lobe of the same lung."
+    },
+    {
+     "t": "T1c",
+     "why": "This is a single tumor of more than 2 cm and up to 3 cm."
+    }
+   ],
+   "why": "The T stage depends on size, invasion and extra nodules, and the highest feature is used. A separate nodule in the same lobe makes it T3, even when the size suggests a lower stage.",
+   "key": "Extra nodule: same lobe = T3; other lobe, same side = T4; other lung = M1a.",
+   "slides": [
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p027a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 66-year-old man had a left lower lobectomy for adenocarcinoma. The pathologist reports cancer in one hilar node (station 10) and one interlobar node (station 11). All mediastinal nodes are clear. What is the N stage?",
+   "correct": "N1",
+   "wrong": [
+    {
+     "t": "N0",
+     "why": "This means that no regional lymph node contains cancer."
+    },
+    {
+     "t": "N2",
+     "why": "This means mediastinal nodes on the same side or subcarinal nodes (stations 2-9)."
+    },
+    {
+     "t": "N3",
+     "why": "This means opposite side mediastinal or hilar nodes, or any supraclavicular node."
+    }
+   ],
+   "why": "Hilar, interlobar, lobar and segmental nodes are stations 10 to 14, and they lie inside the pleural covering of the lung. Disease in these nodes on the same side is N1.",
+   "key": "N1 = stations 10-14 (hilar and inside the lung); N2 = same-side mediastinal or subcarinal; N3 = opposite side or supraclavicular.",
+   "slides": [
+    12,
+    29,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p030b-34"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 70-year-old woman with lung adenocarcinoma has weight loss. PET-CT shows three metastases in the liver and one in the right adrenal gland. What are the M category and the overall stage?",
+   "correct": "M1c, stage IV",
+   "wrong": [
+    {
+     "t": "M1a, stage IV",
+     "why": "This is for spread inside the chest, such as a malignant effusion or a nodule in the other lung."
+    },
+    {
+     "t": "M1b, stage IV",
+     "why": "This is a single metastasis outside the chest; she has several."
+    },
+    {
+     "t": "M1c, stage III",
+     "why": "Any M1 disease is stage IV, so this combination does not exist."
+    }
+   ],
+   "why": "The metastases are outside the thorax, and there are many of them in more than one organ. This is M1c. Any distant metastasis makes the cancer stage IV, so the treatment is systemic or palliative and not resection.",
+   "key": "Any metastasis = stage IV. Multiple extrathoracic metastases = M1c.",
+   "slides": [
+    15,
+    35,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p028a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 69-year-old man with COPD has a stage I lung cancer. A lobectomy is planned. His predicted postoperative FEV1 is 44% and the predicted postoperative DLCO is 41%. What should be done next to decide if he can have surgery?",
+   "correct": "Six-minute walk test",
+   "wrong": [
+    {
+     "t": "Proceed to lobectomy",
+     "why": "This is for predicted values of 60% or more, which means low risk."
+    },
+    {
+     "t": "Refuse any surgery",
+     "why": "This is considered when values are 30% or less, or when he fails the walk test."
+    },
+    {
+     "t": "Repeat simple spirometry",
+     "why": "Repeating the same test does not show how he performs on exercise."
+    }
+   ],
+   "why": "Values between 30% and 60% need an exercise test. If he passes the walk test, he is at intermediate risk and surgery is possible. If he fails, he is at high risk and other treatment is considered.",
+   "key": "ppoFEV1/DLCO: 60% or more = low risk; 30-60% = walk test; 30% or less = high risk.",
+   "slides": [
+    45,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p039c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 58-year-old man has a 4 cm adenocarcinoma in the left upper lobe. Staging shows T2N0M0. FEV1 is 90% of predicted, and he walks and works normally. What is the best operation?",
+   "correct": "Left upper lobectomy",
+   "wrong": [
+    {
+     "t": "Left upper wedge resection",
+     "why": "It leaves a higher risk of local recurrence; it is kept for small nodules with poor lung function."
+    },
+    {
+     "t": "Left upper segmentectomy",
+     "why": "It saves lung tissue, but for a 4 cm tumor in a fit patient it is not the standard."
+    },
+    {
+     "t": "Left pneumonectomy",
+     "why": "It is only for extensive or central tumors that cannot be removed by a smaller resection."
+    }
+   ],
+   "why": "The tumor is early, resectable and limited to one lobe, and the patient is fit. Lobectomy with removal or sampling of the mediastinal nodes is the gold standard because it is an anatomical resection.",
+   "key": "Early NSCLC in a fit patient = lobectomy + mediastinal node sampling or dissection.",
+   "slides": [
+    53,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p029b",
+    "b12-p028c",
+    "b12-p030b-35"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 77-year-old woman with severe emphysema has a 1.2 cm peripheral cancer in the right upper lobe. Her predicted postoperative FEV1 after lobectomy is 28%, but a small resection is considered safe. Which operation is most suitable?",
+   "correct": "Wedge resection",
+   "wrong": [
+    {
+     "t": "Upper lobectomy",
+     "why": "It is the gold standard in fit patients, but her lung function is too poor."
+    },
+    {
+     "t": "Bilobectomy",
+     "why": "It removes even more lung and is used when a tumor involves two lobes."
+    },
+    {
+     "t": "Pneumonectomy",
+     "why": "It removes the whole lung and is only for extensive tumors."
+    }
+   ],
+   "why": "The aim is to remove the tumor and keep as much lung as possible. A wedge takes the nodule with a small rim of lung. Local recurrence is higher than after lobectomy, but this is accepted when lung function is poor.",
+   "key": "Small nodule + poor lung function = wedge resection.",
+   "slides": [
+    50,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p026b",
+    "b12-p027b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 54-year-old fit man has a large squamous cell carcinoma at the left hilum. It involves the left main bronchus and both left lobes. There are no involved mediastinal nodes or metastases, and lung function is good. Which operation removes the tumor completely?",
+   "correct": "Left pneumonectomy",
+   "wrong": [
+    {
+     "t": "Left upper lobectomy",
+     "why": "It leaves tumor in the main bronchus and in the lower lobe."
+    },
+    {
+     "t": "Left lower lobectomy",
+     "why": "It leaves tumor in the main bronchus and in the upper lobe."
+    },
+    {
+     "t": "Left segmentectomy",
+     "why": "It is for small peripheral tumors inside one segment."
+    }
+   ],
+   "why": "A central tumor that involves the hilum and both lobes cannot be cleared by removing one lobe. Pneumonectomy is kept for such extensive tumors, and the patient needs good lung reserve.",
+   "key": "Hilar tumor involving both lobes = pneumonectomy (extensive tumors only).",
+   "slides": [
+    21,
+    59
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p027c",
+    "b12-p008c-62"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 60-year-old woman has a carcinoma in the right lower lobe that crosses the fissure into the middle lobe. The upper lobe is normal and lung function is good. Which resection is suitable?",
+   "correct": "Right middle and lower bilobectomy",
+   "wrong": [
+    {
+     "t": "Right upper and lower bilobectomy",
+     "why": "This pair is never removed together, because the middle lobe cannot be left alone."
+    },
+    {
+     "t": "Right upper and middle bilobectomy",
+     "why": "This is a possible operation, but it would leave the lower lobe tumor in place."
+    },
+    {
+     "t": "Right lower lobectomy only",
+     "why": "It leaves the part of the tumor that is in the middle lobe."
+    }
+   ],
+   "why": "The two lobes with tumor are next to each other, so they can be removed together. The middle lobe can be taken with the upper lobe or with the lower lobe. The upper and lower lobes are never removed as a pair.",
+   "key": "Right bilobectomy: RUL + RML or RML + RLL. Never RUL + RLL.",
+   "slides": [
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p026c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 65-year-old heavy smoker has a central lung mass and confusion. Serum sodium is 118 mmol/L (normal 135-145) with concentrated urine. Biopsy shows small cell carcinoma limited to one side of the chest. What is the main treatment?",
+   "correct": "Chemotherapy with radiotherapy",
+   "wrong": [
+    {
+     "t": "Lobectomy with node dissection",
+     "why": "This is for early non-small cell cancer; small cell cancer is treated as non-surgical."
+    },
+    {
+     "t": "Pneumonectomy with chemotherapy",
+     "why": "A central site does not make small cell cancer a surgical disease."
+    },
+    {
+     "t": "Targeted therapy against EGFR",
+     "why": "EGFR mutation is a feature of adenocarcinoma, often in non-smokers."
+    }
+   ],
+   "why": "Small cell carcinoma spreads early, so surgery is not the main treatment. It responds well to chemotherapy, with radiotherapy added when it is limited to one side. The low sodium is SIADH, a paraneoplastic syndrome of this tumor.",
+   "key": "Small cell lung cancer = chemo (with radiotherapy), not surgery. Think SIADH and Cushing.",
+   "slides": [
+    13,
+    64
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p025a-7"
+   ],
+   "note": "NCCN and other guidelines allow surgery in a small group with very early small cell cancer (T1-2 N0). For the exam, treat it as non-surgical."
+  },
+  {
+   "n": 17,
+   "stem": "A 71-year-old male smoker has hemoptysis and constipation. CT shows a mass in a first-order bronchus. Serum calcium is 3.1 mmol/L (normal 2.2-2.6) with a low PTH. Which type of lung cancer is most likely?",
+   "correct": "Squamous cell carcinoma",
+   "wrong": [
+    {
+     "t": "Small cell carcinoma",
+     "why": "It is also central in smokers, but its typical syndromes are SIADH and Cushing."
+    },
+    {
+     "t": "Adenocarcinoma",
+     "why": "It is usually peripheral, and its association is hypertrophic osteoarthropathy."
+    },
+    {
+     "t": "Large cell carcinoma",
+     "why": "It is usually a large peripheral mass and is not typical for high calcium."
+    }
+   ],
+   "why": "Central site, male sex and smoking fit squamous cell and small cell cancer. The high calcium separates them, because squamous tumors are associated with hypercalcemia.",
+   "key": "Central + smoker + high calcium = squamous cell. Central + low sodium = small cell.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p030c-41",
+    "pr-path1-p033-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 49-year-old woman who has never smoked has a well-defined peripheral nodule in the right lung. The biopsy shows gland formation. Molecular testing finds a mutation that can be treated with targeted drugs. Which gene and tumor type fit best?",
+   "correct": "EGFR in adenocarcinoma",
+   "wrong": [
+    {
+     "t": "RB1 in small cell carcinoma",
+     "why": "This tumor is central, linked to smoking, and shows small cells without glands."
+    },
+    {
+     "t": "EGFR in squamous carcinoma",
+     "why": "EGFR mutation is uncommon in squamous cancer, and there would be no glands."
+    },
+    {
+     "t": "RB1 in large cell carcinoma",
+     "why": "This tumor is poorly differentiated and has no gland pattern."
+    }
+   ],
+   "why": "Adenocarcinoma is the most common type of lung cancer. It is peripheral, forms glands and can occur in non-smokers. EGFR mutation is typical in this group, and EGFR drugs are used if the test is positive.",
+   "key": "Non-smoker + peripheral + glands = adenocarcinoma: test for EGFR.",
+   "slides": [
+    13,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p020-q64"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 62-year-old man had a right upper lobectomy for a cancer staged before surgery as T2N0M0. The margins are clear, but the pathologist finds cancer in two right paratracheal nodes. He has recovered well. What should be offered next?",
+   "correct": "Adjuvant chemotherapy",
+   "wrong": [
+    {
+     "t": "Completion pneumonectomy",
+     "why": "The margins are clear; taking more lung does not treat disease that has reached the nodes."
+    },
+    {
+     "t": "Neoadjuvant chemotherapy",
+     "why": "This is the treatment given before surgery to shrink or downstage the tumor."
+    },
+    {
+     "t": "Observation with yearly CT",
+     "why": "This is suitable for very early disease without node involvement."
+    }
+   ],
+   "why": "Paratracheal nodes on the same side are N2, which was not expected before surgery. Unexpected N2 disease or positive margins are reasons to give treatment after the operation, which is called adjuvant.",
+   "key": "Unexpected N2 or positive margin after surgery = adjuvant therapy.",
+   "slides": [
+    29,
+    64
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 73-year-old man with stage IV lung adenocarcinoma has a malignant pleural effusion. It has returned three times after drainage, and each time he feels better when it is removed. The lung expands fully. What is the best palliative treatment?",
+   "correct": "Drainage and talc pleurodesis",
+   "wrong": [
+    {
+     "t": "Lobectomy and node dissection",
+     "why": "He has stage IV disease, so removing the lobe does not help."
+    },
+    {
+     "t": "Repeated needle aspiration only",
+     "why": "The fluid returns quickly, and each visit adds discomfort and risk."
+    },
+    {
+     "t": "Diuretics and fluid restriction",
+     "why": "These treat effusions from heart failure, not malignant ones."
+    }
+   ],
+   "why": "The aim is to relieve dyspnea and stop the fluid from returning. After full drainage, talc makes the two pleural layers stick together. This works best when the lung can expand fully, as here.",
+   "key": "Recurrent malignant effusion = drainage + pleurodesis (talc).",
+   "slides": [
+    65,
+    66
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

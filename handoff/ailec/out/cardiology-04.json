@@ -4,6 +4,7 @@
  "slide_count": 36,
  "questions": [
   {
+   "n": 1,
    "stem": "A 63-year-old man could walk through the whole market without symptoms last year. Now he gets central chest tightness after about 80 metres on flat ground or after one flight of stairs. He has no pain at rest. What is his Canadian Cardiovascular Society angina class?",
    "correct": "Class III",
    "wrong": [
@@ -33,6 +34,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 58-year-old smoker had chest tightness only on climbing hills for 6 months. In the last 10 days it has come at rest and now lasts 15 minutes. ECG shows T-wave inversion in V4-V6. Two troponin tests are normal. What is the diagnosis?",
    "correct": "Unstable angina",
    "wrong": [
@@ -62,6 +64,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 66-year-old woman has 2 hours of heavy chest pain at rest. ECG shows ST depression in the lateral leads. Troponin is clearly raised. Which coronary and myocardial changes best explain her condition?",
    "correct": "Partial occlusion with subendocardial infarct",
    "wrong": [
@@ -92,6 +95,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 41-year-old woman is woken by chest pain in the early morning several times a month. She has no pain on exertion. During one attack the ECG shows ST elevation, which returns to normal when the pain goes after 10 minutes. Troponin is normal. What is the most likely diagnosis?",
    "correct": "Vasospastic angina",
    "wrong": [
@@ -120,6 +124,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 52-year-old woman has typical chest tightness each time she walks quickly, and the exercise ECG is positive. Coronary angiography shows normal arteries. She is still very troubled by the pain. Which type of angina does she most likely have?",
    "correct": "Microvascular angina",
    "wrong": [
@@ -146,6 +151,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 60-year-old man gets the same chest tightness each time he climbs two flights of stairs. It goes away within 3 minutes of rest. A stress test is positive. Which coronary change is the most likely cause of his symptoms?",
    "correct": "A fixed plaque that limits flow on effort",
    "wrong": [
@@ -177,6 +183,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 57-year-old man with effort angina has coronary angiography. The report describes a stenosis that reduces the luminal diameter of one artery by 50%. About how much of the cross-sectional area of the lumen has been lost at this point?",
    "correct": "About 70%",
    "wrong": [
@@ -205,6 +212,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 25-year-old man dies in a car accident. At autopsy, flat yellow lines are seen on the inner surface of his coronary arteries. Under the microscope they consist of lipid-laden foam cells. Which cells took up the oxidised lipoproteins to become foam cells?",
    "correct": "Macrophages",
    "wrong": [
@@ -232,6 +240,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 55-year-old man dies of an acute myocardial infarction. The pathologist finds thrombus inside a large lipid-rich plaque that continues into the lumen of the artery. Which event most likely started this thrombus?",
    "correct": "Tear of the fibrous cap of the plaque",
    "wrong": [
@@ -261,6 +270,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 48-year-old man wants to lower his risk of a heart attack. His BMI is 32 kg/m², LDL is high, he does not exercise, and his father had a myocardial infarction at the age of 45. Which of his risk factors cannot be modified?",
    "correct": "His family history",
    "wrong": [
@@ -290,6 +300,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 74-year-old man has chest tightness on effort. His carotid pulse rises slowly. There is an ejection systolic murmur at the right second intercostal space that is also heard in the neck. Which cause of his angina must be looked for with echocardiography?",
    "correct": "Aortic stenosis",
    "wrong": [
@@ -321,6 +332,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 45-year-old woman with very heavy periods has had chest tightness on walking for one month. She has pale conjunctivae and haemoglobin is 6.4 g/dL (normal 12-16). Coronary CT angiography is normal. What is the main mechanism of her myocardial ischaemia?",
    "correct": "Reduced oxygen content of the blood",
    "wrong": [
@@ -349,6 +361,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 50-year-old healthy man asks how much he should exercise to prevent cardiovascular disease. He prefers brisk walking, which is moderate activity. What is the minimum recommended amount per week?",
    "correct": "150 minutes",
    "wrong": [
@@ -377,6 +390,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 59-year-old man with stable effort angina is examined in the clinic when he has no pain. BP is 138/84 mmHg, and there are no murmurs and no signs of heart failure. Which added sound may occasionally be heard in such a patient?",
    "correct": "Fourth heart sound",
    "wrong": [
@@ -405,5 +419,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

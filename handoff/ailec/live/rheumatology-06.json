@@ -1,0 +1,450 @@
+{
+ "lecture_id": "rheumatology-06",
+ "title": "Crystal-induced arthritis",
+ "slide_count": 99,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 52-year-old man wakes at night with severe pain in the right big toe after a large meat meal. The first metatarsophalangeal joint is red, swollen and very tender. Serum uric acid is 6.4 mg/dL. Which test gives a definitive diagnosis?",
+   "correct": "Synovial fluid microscopy",
+   "wrong": [
+    {
+     "t": "Repeat serum uric acid",
+     "why": "The level can be normal in a flare, and most people with a high level never get gout."
+    },
+    {
+     "t": "Plain X-ray of the foot",
+     "why": "Early gout shows only soft tissue swelling. Erosions appear after years."
+    },
+    {
+     "t": "Dual-energy CT of the foot",
+     "why": "It can show urate deposits and is useful support, but it is not the gold standard."
+    }
+   ],
+   "why": "The picture is a first gout flare. The gold standard is finding monosodium urate crystals together with neutrophils in the joint fluid. Aspiration also excludes infection, which can look the same.",
+   "key": "Gout is confirmed by MSU crystals in joint fluid, not by the uric acid level.",
+   "slides": [
+    21,
+    30,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-42"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 49-year-old man has a hot swollen ankle. Fluid from the joint has 28,000 white cells/mm³ and no organisms. Which finding under compensated polarized light would confirm gout?",
+   "correct": "Needle-shaped, strongly negative birefringence",
+   "wrong": [
+    {
+     "t": "Needle-shaped, strongly positive birefringence",
+     "why": "The shape is right, but urate crystals have negative birefringence."
+    },
+    {
+     "t": "Rhomboid-shaped, weakly positive birefringence",
+     "why": "This describes calcium pyrophosphate crystals, seen in pseudogout."
+    },
+    {
+     "t": "Plate-like and notched, negative birefringence",
+     "why": "This describes cholesterol crystals, which can be seen in rheumatoid arthritis."
+    }
+   ],
+   "why": "Monosodium urate crystals are needle-shaped with strong negative birefringence, and they look yellow when parallel to the compensator ray. Calcium pyrophosphate crystals are rhomboid, weakly positive and blue when parallel.",
+   "key": "Gout: needles, negative, yellow when parallel. CPPD: rhomboid, weakly positive, blue when parallel.",
+   "slides": [
+    35,
+    53,
+    59,
+    92
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p196b-42"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 78-year-old woman has a painful swollen right knee two days after a hip operation. She has no fever. X-ray shows thin calcified lines in the knee cartilage. Joint fluid has 22,000 white cells/mm³, a negative Gram stain and rhomboid crystals. What is the most likely diagnosis?",
+   "correct": "Pseudogout (acute CPPD)",
+   "wrong": [
+    {
+     "t": "Acute gouty arthritis",
+     "why": "Gout has needle-shaped crystals and does not calcify the cartilage."
+    },
+    {
+     "t": "Septic arthritis",
+     "why": "Infection must be excluded, but the negative Gram stain, cell count and crystals point elsewhere."
+    },
+    {
+     "t": "Flare of osteoarthritis",
+     "why": "Osteoarthritis gives non-inflammatory fluid, with fewer than 2,000 cells/mm³."
+    }
+   ],
+   "why": "The knee is the joint most often affected by calcium pyrophosphate disease, and age is a main risk factor. Chondrocalcinosis on X-ray and rhomboid, weakly positive crystals make the diagnosis.",
+   "key": "Elderly + acute knee + chondrocalcinosis + rhomboid crystals = pseudogout.",
+   "slides": [
+    50,
+    52,
+    54,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-43"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 46-year-old man has chondrocalcinosis in both wrists and painful second and third MCP joints. He also has diabetes, a large liver and darkening of the skin. Which underlying disease should be tested for?",
+   "correct": "Hemochromatosis",
+   "wrong": [
+    {
+     "t": "Hyperthyroidism",
+     "why": "Hyperparathyroidism is the endocrine risk factor for CPPD, not hyperthyroidism."
+    },
+    {
+     "t": "Addison's disease",
+     "why": "It darkens the skin, but it does not cause diabetes, a large liver and CPPD."
+    },
+    {
+     "t": "Wilson's disease",
+     "why": "This is copper overload with liver and brain disease. It is not on the lecture's list."
+    }
+   ],
+   "why": "CPPD in a younger patient should start a search for a metabolic cause. Hemochromatosis explains the diabetes, liver disease and dark skin. Hyperparathyroidism and hypomagnesemia are other causes.",
+   "key": "Young patient with CPPD: check iron studies, calcium/PTH and magnesium.",
+   "slides": [
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 70-year-old woman with rheumatoid arthritis has a hot, very painful left knee and a temperature of 38.9 °C. Joint fluid is cloudy with 110,000 white cells/mm³ and 94% neutrophils. Blood and fluid cultures have been sent. What should be done now?",
+   "correct": "Start intravenous antibiotics",
+   "wrong": [
+    {
+     "t": "Inject steroid into the joint",
+     "why": "Steroid in an infected joint can make the infection worse."
+    },
+    {
+     "t": "Start high-dose colchicine",
+     "why": "This treats a gout flare. No crystals were found and the fluid suggests infection."
+    },
+    {
+     "t": "Increase her methotrexate dose",
+     "why": "A flare of RA in one joint with fever must be treated as infection first."
+    }
+   ],
+   "why": "More than 50,000 cells/mm³ with over 75% neutrophils is in the infectious range, and more than 100,000 is septic arthritis until proven otherwise. Treatment is antibiotics and urgent consultation, because the joint can be destroyed.",
+   "key": "Joint fluid >100,000 WBC/mm³ = septic arthritis: antibiotics and urgent referral.",
+   "slides": [
+    78,
+    90,
+    91,
+    95
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-44"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 74-year-old man with diabetes and a prosthetic knee has septic arthritis of the other knee after a skin infection. He is not sexually active. Which organism is the most common cause in this type of patient?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "It can cause septic arthritis but is much less common."
+    },
+    {
+     "t": "Neisseria gonorrhoeae",
+     "why": "This is the typical cause in sexually active young adults."
+    },
+    {
+     "t": "Escherichia coli",
+     "why": "Gram-negative bacteria are a less common cause, mainly when immunity is low."
+    }
+   ],
+   "why": "Septic arthritis is divided into gonococcal and non-gonococcal. In non-gonococcal disease Staphylococcus aureus is the most common organism. Diabetes, a skin infection, a prosthetic joint and old age are risk factors.",
+   "key": "Non-gonococcal septic arthritis: Staphylococcus aureus is number one.",
+   "slides": [
+    78,
+    79
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p196b-44"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 56-year-old man has taken allopurinol 300 mg daily for a year. He now has a typical gout flare in the left big toe. Kidney function is normal, and he has no history of ulcers. What is the best plan?",
+   "correct": "Continue allopurinol and add an NSAID",
+   "wrong": [
+    {
+     "t": "Stop allopurinol and add an NSAID",
+     "why": "Stopping changes the urate level again and may make the attack worse."
+    },
+    {
+     "t": "Double allopurinol and give no NSAID",
+     "why": "Allopurinol does not treat inflammation, and a sudden urate change can prolong the flare."
+    },
+    {
+     "t": "Stop allopurinol and start probenecid",
+     "why": "There is no reason to change the drug now. The flare needs anti-inflammatory treatment."
+    }
+   ],
+   "why": "A patient who already takes urate-lowering treatment should continue it during a flare. The resulting rise in urate after stopping may worsen the attack. The flare itself is treated with an NSAID, colchicine or steroid.",
+   "key": "Flare on allopurinol: do not stop it, just treat the inflammation.",
+   "slides": [
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 71-year-old man with stage 4 chronic kidney disease and a bleeding peptic ulcer last month has an acute gout flare in several joints of both feet. Infection has been excluded. Which treatment is the most suitable now?",
+   "correct": "Oral prednisolone",
+   "wrong": [
+    {
+     "t": "Oral indomethacin",
+     "why": "NSAIDs need caution in kidney disease and peptic ulcer. He has both."
+    },
+    {
+     "t": "High-dose colchicine",
+     "why": "It can cause diarrhea and bone marrow suppression, and the risk is higher in kidney failure."
+    },
+    {
+     "t": "Oral allopurinol",
+     "why": "It lowers urate over the long term and does not treat the acute inflammation."
+    }
+   ],
+   "why": "The three choices for a flare are NSAIDs, colchicine and steroids. Kidney disease and a recent ulcer make NSAIDs unsafe, and kidney disease also makes colchicine toxic. Steroids can be given by mouth, by vein or into the joint.",
+   "key": "Gout flare + kidney disease or ulcer: use steroids.",
+   "slides": [
+    38,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 50-year-old man has had four gout flares this year. He is now well, and you plan to start allopurinol. What should be given together with it during the first months?",
+   "correct": "Low-dose colchicine",
+   "wrong": [
+    {
+     "t": "Low-dose aspirin",
+     "why": "Low-dose aspirin reduces urate excretion and does not prevent flares."
+    },
+    {
+     "t": "Oral probenecid",
+     "why": "This is a uricosuric for when xanthine oxidase inhibitors cannot be used or are not enough."
+    },
+    {
+     "t": "Oral febuxostat",
+     "why": "This is another xanthine oxidase inhibitor and should not be combined with allopurinol."
+    }
+   ],
+   "why": "The risk of flares goes up when urate-lowering treatment starts. Anti-inflammatory prophylaxis, usually colchicine, is therefore started before or together with it.",
+   "key": "Starting allopurinol: cover with low-dose colchicine to prevent flares.",
+   "slides": [
+    39,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 58-year-old man with recurrent gout without tophi has taken allopurinol for 3 months. His serum uric acid is 7.1 mg/dL. The dose will be increased until the target is reached. What is the target?",
+   "correct": "Below 6.0 mg/dL",
+   "wrong": [
+    {
+     "t": "Below 9.0 mg/dL",
+     "why": "This is clearly a high level, at which crystals continue to form."
+    },
+    {
+     "t": "Below 8.0 mg/dL",
+     "why": "This is above the level at which urate stays dissolved, so flares would continue."
+    },
+    {
+     "t": "Below 7.0 mg/dL",
+     "why": "This is close to the normal limit in men but is not low enough to dissolve crystals."
+    }
+   ],
+   "why": "The treatment goal is a uric acid level below 6.0 mg/dL. At this level crystals slowly dissolve and flares become less common. His level of 7.1 means that the dose is not yet enough.",
+   "key": "Gout treat-to-target: uric acid <6.0 mg/dL.",
+   "slides": [
+    97
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 60-year-old man has gout with large tophi on the hands and elbows. He still has flares, and uric acid is 9 mg/dL after full doses of allopurinol, then febuxostat, each combined with probenecid. Which drug should be considered next?",
+   "correct": "Pegloticase",
+   "wrong": [
+    {
+     "t": "Fenofibrate",
+     "why": "It has a weak urate-lowering effect and is only an add-on."
+    },
+    {
+     "t": "Losartan",
+     "why": "It also has a weak effect and is useful mainly if he has hypertension."
+    },
+    {
+     "t": "Colchicine",
+     "why": "It prevents and treats flares but does not lower urate or remove tophi."
+    }
+   ],
+   "why": "Pegloticase is a uricase that converts urate into soluble allantoin. It is kept for refractory disease or a large tophus burden, when the usual drugs have failed.",
+   "key": "Refractory tophaceous gout: pegloticase (uricase).",
+   "slides": [
+    40,
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 55-year-old man with hypertension has had two gout flares since he started hydrochlorothiazide. His kidney function is normal. The thiazide is stopped. Which antihypertensive drug would also help to lower his uric acid?",
+   "correct": "Losartan",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "Loop diuretics also reduce urate excretion and raise uric acid."
+    },
+    {
+     "t": "Atenolol",
+     "why": "Beta blockers do not lower uric acid and can raise it slightly."
+    },
+    {
+     "t": "Indapamide",
+     "why": "This is a thiazide-like diuretic and has the same problem."
+    }
+   ],
+   "why": "Diuretics reduce the excretion of urate, so they are an acquired risk factor for gout. Losartan has a urate-lowering effect and is useful in patients who also have hypertension.",
+   "key": "Gout + hypertension: avoid diuretics, choose losartan.",
+   "slides": [
+    10,
+    41
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 65-year-old man has had untreated attacks of toe and ankle arthritis for 12 years. There are firm white lumps on the outer ear. Which finding would you expect on the X-ray of the big toe joint?",
+   "correct": "Punched-out erosions, overhanging edges",
+   "wrong": [
+    {
+     "t": "Thin calcified lines inside the cartilage",
+     "why": "This is chondrocalcinosis, the sign of calcium pyrophosphate disease."
+    },
+    {
+     "t": "Osteophytes with subchondral sclerosis",
+     "why": "These changes with narrow joint space suggest osteoarthritis."
+    },
+    {
+     "t": "Sharpened bone end in a widened cup",
+     "why": "This is the pencil-in-cup deformity of psoriatic arthritis."
+    }
+   ],
+   "why": "Repeated attacks and lumps on the ear mean chronic tophaceous gout. The X-ray shows punched-out lesions next to the joint with sclerotic margins and overhanging edges, while the joint space is preserved until late.",
+   "key": "Chronic gout X-ray: punched-out erosions with overhanging edges, joint space preserved.",
+   "slides": [
+    21,
+    24,
+    76
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p196b-42"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A healthy 43-year-old man has a uric acid of 8.2 mg/dL in a check-up. He has never had joint pain, kidney stones or tophi, and he takes no medicines. What should you tell him?",
+   "correct": "Most people with this level do not get gout",
+   "wrong": [
+    {
+     "t": "He already has gout and needs allopurinol",
+     "why": "Gout needs deposits of urate crystals with symptoms. A high level alone is not gout."
+    },
+    {
+     "t": "He should have a joint aspirated to be sure",
+     "why": "Aspiration is for a swollen joint. He has no arthritis."
+    },
+    {
+     "t": "He should take colchicine to prevent a flare",
+     "why": "Prophylaxis is used when urate-lowering treatment starts, not for a high level alone."
+    }
+   ],
+   "why": "High urate is the main risk factor for gout, but the majority of people with hyperuricemia do not develop gout, even over many years. Crystals must be deposited first. Lifestyle advice is reasonable.",
+   "key": "High uric acid without symptoms is not gout.",
+   "slides": [
+    7,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 23-year-old woman has had fever and pain that moved from the wrist to the knee and then to the ankle over 5 days. She has painful tendons on the back of the hand and a few pustules on the palms. She has a new sexual partner. What is the most likely diagnosis?",
+   "correct": "Gonococcal arthritis",
+   "wrong": [
+    {
+     "t": "Reactive arthritis",
+     "why": "It follows infection by 1-4 weeks, usually with conjunctivitis or urethritis, and gives fixed lower limb arthritis."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It is symmetrical and persistent, and does not move from joint to joint with pustules."
+    },
+    {
+     "t": "Acute gouty arthritis",
+     "why": "Gout is rare in young women before menopause and does not give pustules."
+    }
+   ],
+   "why": "A young adult with migratory joint pain, inflammation of the tendon sheaths of hands or feet, and dermatitis has disseminated gonococcal infection. Joint culture is often negative, so genital swabs should also be sent.",
+   "key": "Young adult + migratory pain + tenosynovitis + pustules = gonococcal arthritis.",
+   "slides": [
+    36,
+    67,
+    80,
+    81
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p210b"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

@@ -1,0 +1,621 @@
+{
+ "lecture_id": "pathology-b3-01",
+ "title": "Liver 1: Fatty liver, cirrhosis, hepatitis, metabolic disease and tumors",
+ "slide_count": 76,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 41-year-old man who injected drugs in the past has mildly raised ALT and AST for over a year. Liver biopsy shows portal tracts expanded by dense round aggregates of lymphocytes, with fat droplets in scattered hepatocytes. There are no cytoplasmic inclusions. What is the most likely cause?",
+   "correct": "Chronic hepatitis C infection",
+   "wrong": [
+    {
+     "t": "Chronic hepatitis B infection",
+     "why": "Hepatitis B typically gives ground-glass hepatocytes, which are absent here."
+    },
+    {
+     "t": "Autoimmune hepatitis",
+     "why": "Here plasma cells dominate the portal infiltrate, usually in a woman with ANA or anti-smooth muscle antibodies."
+    },
+    {
+     "t": "Alcoholic steatohepatitis",
+     "why": "This shows fat with ballooning, Mallory bodies and neutrophils, not portal lymphoid follicles."
+    }
+   ],
+   "why": "Two clues point to hepatitis C: a lymphoid follicle expanding the portal tract, and fatty change in scattered hepatocytes. The history of injecting drugs supports it.",
+   "key": "Portal lymphoid follicle + scattered fatty change = hepatitis C.",
+   "slides": [
+    52,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p006-q4",
+    "pr-path3-p046-q37",
+    "pr-path3-p080-q96",
+    "pr-path3-p076-q83"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 36-year-old man with chronic viral hepatitis has a liver biopsy. Many hepatocytes are large, with pale, finely granular, pink cytoplasm on H&E. Brown immunostaining confirms the stored substance in these cells. What has accumulated?",
+   "correct": "Hepatitis B surface antigen",
+   "wrong": [
+    {
+     "t": "Hepatitis B core antibody",
+     "why": "Antibodies circulate in serum; the ground-glass change comes from a viral antigen stored in the cell."
+    },
+    {
+     "t": "Hepatitis C virus antigen",
+     "why": "Hepatitis C is recognised by lymphoid follicles and fatty change, not by this granular pink cytoplasm."
+    },
+    {
+     "t": "Misfolded alpha-1 antitrypsin",
+     "why": "This forms round PAS-positive, diastase-resistant globules, not diffuse finely granular cytoplasm."
+    }
+   ],
+   "why": "Large hepatocytes with pale, finely granular pink cytoplasm are ground-glass hepatocytes. They mark chronic hepatitis B and are filled with surface antigen, which immunostaining shows.",
+   "key": "Ground-glass hepatocyte = HBsAg = chronic hepatitis B.",
+   "slides": [
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p080-q97"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 29-year-old woman with autoimmune thyroid disease has fatigue and jaundice. ALT is 480 U/L (normal <40) and viral serology is negative. Biopsy shows portal infiltrates rich in plasma cells, with inflammation breaking through the limiting plate. Which antibodies should be requested to support the diagnosis?",
+   "correct": "Anti-nuclear and anti-smooth muscle",
+   "wrong": [
+    {
+     "t": "Anti-mitochondrial and anti-gp210",
+     "why": "These support primary biliary cholangitis, in which the bile ducts are the target and ALP is mainly raised."
+    },
+    {
+     "t": "Anti-tissue transglutaminase and anti-endomysial",
+     "why": "These are tests for celiac disease."
+    },
+    {
+     "t": "Anti-parietal cell and anti-intrinsic factor",
+     "why": "These are found in autoimmune gastritis with pernicious anemia."
+    }
+   ],
+   "why": "A woman with another autoimmune disease, negative viral tests, plasma cells and extensive interface hepatitis has autoimmune hepatitis. The usual antibodies are ANA, anti-smooth muscle and liver-kidney microsomal (LKM).",
+   "key": "Plasma cells + interface hepatitis + ANA/ASMA/LKM = autoimmune hepatitis; it responds to immunosuppression.",
+   "slides": [
+    55,
+    56,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p049-q3",
+    "pr-path3-p080-q98",
+    "pr-path3-p084-q110"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 56-year-old man has hepatomegaly, joint pain, newly diagnosed diabetes and a bronze color of the skin. He has never had a blood transfusion. Liver biopsy shows brown granules in hepatocytes that turn blue with Prussian blue. What is the basic mechanism of his disease?",
+   "correct": "Low hepcidin causing excess iron absorption",
+   "wrong": [
+    {
+     "t": "High hepcidin causing excess iron absorption",
+     "why": "Hepcidin lowers plasma iron, so a high level would reduce absorption, not increase it."
+    },
+    {
+     "t": "Failure to excrete copper into the bile",
+     "why": "This is Wilson disease; copper is shown by rhodanine, not by Prussian blue."
+    },
+    {
+     "t": "Release of iron from repeated hemolysis",
+     "why": "Iron overload from an underlying disease is the secondary type; nothing here suggests hemolysis."
+    }
+   ],
+   "why": "Bronze skin, diabetes, arthritis and a large liver at 50-60 years suggest primary hemochromatosis, and Prussian blue proves the pigment is iron. The mutation leaves the patient deficient in hepcidin, the main brake on iron absorption.",
+   "key": "Hemochromatosis: HFE mutation, low hepcidin, too much iron absorbed, Prussian blue positive.",
+   "slides": [
+    59,
+    60,
+    61,
+    64,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p050-q4",
+    "pr-path3-p077-q86",
+    "pr-path3-p079-q93"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 24-year-old man with beta-thalassemia major has received blood transfusions every month since childhood. Liver biopsy shows heavy blue staining with Prussian blue. Genetic testing for hereditary iron disorders is normal. Which term best describes his liver condition?",
+   "correct": "Secondary hemosiderosis",
+   "wrong": [
+    {
+     "t": "Primary hemochromatosis",
+     "why": "This is the recessive inherited form; his genetic test is normal and he has an external source of iron."
+    },
+    {
+     "t": "Wilson disease",
+     "why": "This is copper storage, which is seen with rhodanine stain, not Prussian blue."
+    },
+    {
+     "t": "Hepatic steatosis",
+     "why": "This is storage of fat, which is shown by oil red O stain."
+    }
+   ],
+   "why": "The iron came from many transfusions, not from excess absorption caused by a gene mutation. Acquired iron overload from disease or transfusion is called secondary hemochromatosis or hemosiderosis.",
+   "key": "Inherited iron overload = primary hemochromatosis; transfusions = secondary (hemosiderosis).",
+   "slides": [
+    22,
+    59
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p050-q4"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 17-year-old girl has abnormal liver enzymes, tremor and slurred speech. Slit-lamp examination shows a green-brown ring at the edge of the cornea, and serum ceruloplasmin is low. Which cell function is defective in her hepatocytes?",
+   "correct": "Transport of copper into bile",
+   "wrong": [
+    {
+     "t": "Regulation of iron absorption",
+     "why": "This is the defect in hemochromatosis, which appears later in life with bronze skin and diabetes."
+    },
+    {
+     "t": "Folding of alpha-1 antitrypsin",
+     "why": "This causes PAS-positive globules in the liver and emphysema, not a corneal ring."
+    },
+    {
+     "t": "Conjugation of bilirubin",
+     "why": "This gives hereditary unconjugated jaundice without brain or eye deposits."
+    }
+   ],
+   "why": "The corneal (Kayser-Fleischer) ring, neurological signs and low ceruloplasmin indicate Wilson disease. The ATP7B mutation affects a copper-transporting ATPase on the canalicular membrane, so copper is not excreted into bile or built into ceruloplasmin.",
+   "key": "Wilson: ATP7B, recessive, copper in liver, brain (basal ganglia) and eye; low ceruloplasmin.",
+   "slides": [
+    65,
+    66,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p047-q40",
+    "pr-path3-p078-q90",
+    "pr-path3-p085-q111",
+    "pr-path3-p075-q81"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 38-year-old non-smoker has emphysema and raised liver enzymes. Liver biopsy shows round-to-oval globules in the hepatocyte cytoplasm. They are strongly PAS positive and stay positive after diastase digestion. What are these globules?",
+   "correct": "Misfolded protease inhibitor",
+   "wrong": [
+    {
+     "t": "Tangled cytokeratin filaments",
+     "why": "These are Mallory bodies: irregular eosinophilic lumps in steatohepatitis."
+    },
+    {
+     "t": "Accumulated viral surface antigen",
+     "why": "This gives diffuse ground-glass cytoplasm in hepatitis B, not PAS-positive globules."
+    },
+    {
+     "t": "Stored cytoplasmic glycogen",
+     "why": "Glycogen is PAS positive but is removed by diastase, so the staining would disappear."
+    }
+   ],
+   "why": "Emphysema at a young age with PAS-positive, diastase-resistant globules means alpha-1 antitrypsin deficiency. The misfolded protein is trapped in the liver, while the lungs lose protection against neutrophil elastase.",
+   "key": "Emphysema + PAS-positive diastase-resistant globules = alpha-1 antitrypsin deficiency.",
+   "slides": [
+    69,
+    70,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p079-q94"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 50-year-old man with heavy alcohol use has a liver biopsy. Trichrome stain shows collagen around the central vein and between individual hepatocytes along the sinusoids. Activation of which cell produced this collagen?",
+   "correct": "Ito (stellate) cells",
+   "wrong": [
+    {
+     "t": "Phagocytic Kupffer cells",
+     "why": "These are phagocytic cells on the luminal side of the sinusoid; they do not make the collagen."
+    },
+    {
+     "t": "Endothelial lining cells",
+     "why": "These fenestrated cells line the sinusoid and are not the collagen producers."
+    },
+    {
+     "t": "Bile duct lining cells",
+     "why": "These line the bile ducts in the portal tract, away from the perisinusoidal space."
+    }
+   ],
+   "why": "Fibrosis in steatohepatitis is mostly sinusoidal and perivenular. It is caused by activated Ito cells, the mesenchymal stellate cells that normally store vitamin A and can produce collagen.",
+   "key": "Ito (stellate) cell: stores vitamin A at rest, makes collagen when activated.",
+   "slides": [
+    16,
+    17,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p050-q5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 47-year-old man with long-term alcohol abuse has tender hepatomegaly. Biopsy shows fat vacuoles, ballooned hepatocytes, and irregular eosinophilic clumps in the cytoplasm surrounded by neutrophils. What are these eosinophilic clumps made of?",
+   "correct": "Cytokeratin intermediate filaments",
+   "wrong": [
+    {
+     "t": "Fragments of apoptotic hepatocytes",
+     "why": "These are Councilman bodies: whole shrunken, round, eosinophilic cells with broken nuclei."
+    },
+    {
+     "t": "Aggregates of misfolded antitrypsin",
+     "why": "These form round PAS-positive, diastase-resistant globules."
+    },
+    {
+     "t": "Hemosiderin granules in the lysosomes",
+     "why": "Iron is dark brown on H&E and blue with Prussian blue."
+    }
+   ],
+   "why": "Fat, ballooning, neutrophils and eosinophilic cytoplasmic lumps describe alcoholic steatohepatitis with Mallory bodies. These are tangles of cytokeratin filaments in degenerating hepatocytes. They are characteristic but not specific for alcohol.",
+   "key": "Mallory body = tangled cytokeratin; also seen in NAFLD, PBC, Wilson disease and chronic cholestasis.",
+   "slides": [
+    29,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p076-q82",
+    "pr-path3-p049-q1"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 44-year-old woman with obesity and type 2 diabetes drinks no alcohol. Ultrasound shows a fatty liver. Biopsy shows large fat vacuoles that push the nuclei aside, without inflammation, ballooning or fibrosis. What should she be told about her most likely outcome?",
+   "correct": "Very low risk of progression to cirrhosis",
+   "wrong": [
+    {
+     "t": "About 30% risk of decompensation in 8 years",
+     "why": "This figure is for patients who already have NASH cirrhosis."
+    },
+    {
+     "t": "About 11% risk of cirrhosis within 15 years",
+     "why": "This figure is for NASH, which needs inflammation and hepatocyte injury."
+    },
+    {
+     "t": "About 7% risk of liver cancer in 6.5 years",
+     "why": "This figure is also for patients who already have NASH cirrhosis, not for fat alone."
+    }
+   ],
+   "why": "Fat alone without inflammation or ballooning is isolated fatty liver, which is more than 80% of NAFLD. It has none to very minimal progression to cirrhosis.",
+   "key": "Isolated steatosis is benign; NASH is the form that goes on to cirrhosis and HCC.",
+   "slides": [
+    33,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p076-q84",
+    "pr-path3-p078-q88"
+   ],
+   "note": "NAFLD and NASH were renamed MASLD and MASH in 2023 (multisociety consensus with AASLD and EASL); the slides and past questions use the old names. The slide also says that isolated fatty liver does not raise the risk of death, but a large Swedish biopsy study (Gut 2021) found higher mortality even with simple steatosis (adjusted HR 1.71). The exam answer stays minimal risk of cirrhosis."
+  },
+  {
+   "n": 11,
+   "stem": "A 52-year-old man with type 2 diabetes, obesity and dyslipidemia has raised ALT and AST for one year. He does not drink alcohol, and viral, autoimmune and metabolic tests are negative. Which investigation is most reliable to confirm steatohepatitis and assess scarring?",
+   "correct": "Liver biopsy",
+   "wrong": [
+    {
+     "t": "Abdominal ultrasound",
+     "why": "It can show a bright fatty liver but cannot reliably separate steatosis from steatohepatitis."
+    },
+    {
+     "t": "Serial ALT and AST",
+     "why": "Enzymes are raised in about 90% of NASH but do not prove inflammation or grade fibrosis."
+    },
+    {
+     "t": "Serum alpha-fetoprotein",
+     "why": "This is a tumor marker for hepatocellular carcinoma, not a test for fatty liver disease."
+    }
+   ],
+   "why": "The metabolic syndrome with raised enzymes and negative other tests suggests NASH. Biopsy is the most reliable tool for NAFLD and NASH because it shows fat, inflammation, ballooning and scarring directly.",
+   "key": "NASH: exclude viral, autoimmune and metabolic causes; biopsy is the most reliable test.",
+   "slides": [
+    31,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 58-year-old man with chronic hepatitis B dies of liver failure. At autopsy the liver surface is irregular. The cut surface shows most nodules measuring 6-15 mm, separated by broad scars. Which other cause typically gives the same pattern of cirrhosis?",
+   "correct": "Drug-induced liver injury",
+   "wrong": [
+    {
+     "t": "Long-term alcohol abuse",
+     "why": "Alcohol typically gives small uniform nodules of 3 mm or less (micronodular)."
+    },
+    {
+     "t": "Hereditary hemochromatosis",
+     "why": "This is on the micronodular list, with nodules of 3 mm or less."
+    },
+    {
+     "t": "Primary biliary cirrhosis",
+     "why": "This is also a micronodular cirrhosis."
+    }
+   ],
+   "why": "Nodules larger than 3 mm define macronodular cirrhosis. Its two listed causes are chronic viral hepatitis and drugs. Alcohol, hemochromatosis, alpha-1 antitrypsin deficiency and primary biliary cirrhosis are micronodular.",
+   "key": "Micronodular up to 3 mm: alcohol, iron, A1AT, PBC. Macronodular over 3 mm: viral hepatitis, drugs.",
+   "slides": [
+    43,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 60-year-old man with known liver disease has ascites and small vessels on the skin of the chest. Biopsy shows loss of the normal lobules, which are replaced by rounded islands of proliferating hepatocytes surrounded by collagen bands. What is the best description of this change?",
+   "correct": "End-stage result of many chronic liver diseases",
+   "wrong": [
+    {
+     "t": "Reversible reaction to a single acute injury",
+     "why": "The change is chronic, diffuse and progressive, and is classed as irreversible."
+    },
+    {
+     "t": "Specific lesion caused by alcohol toxicity",
+     "why": "Alcohol is one cause, but viral, metabolic, biliary and drug injury end in the same picture."
+    },
+    {
+     "t": "Benign tumor growth of normal hepatocytes",
+     "why": "The islands are regenerative nodules inside scar, not a neoplasm such as an adenoma."
+    }
+   ],
+   "why": "Regenerative nodules, fibrous bands and loss of normal architecture in the whole liver define cirrhosis. It is not one disease; it is the common end point of many chronic injuries.",
+   "key": "Cirrhosis = diffuse loss of architecture + regenerative nodules + fibrous bands.",
+   "slides": [
+    41,
+    42,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p051-q7",
+    "pr-path3-p077-q85"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 63-year-old man with cirrhosis has weight loss and right upper quadrant pain. CT shows a well-defined 6 cm liver mass, and serum AFP is high. Biopsy shows thick, disorganised cords of atypical polygonal cells that resemble hepatocytes, with little stroma. What is the diagnosis?",
+   "correct": "Hepatocellular carcinoma",
+   "wrong": [
+    {
+     "t": "Cholangiocarcinoma",
+     "why": "This forms malignant glands in dense fibrous stroma and looks like a firm white scar."
+    },
+    {
+     "t": "Metastatic adenocarcinoma",
+     "why": "This would show glands, usually as multiple nodules in a patient with a known primary."
+    },
+    {
+     "t": "Hepatocellular adenoma",
+     "why": "This is a benign tumor; high AFP, atypia and a cirrhotic background are against it."
+    }
+   ],
+   "why": "The tumor cells still look like hepatocytes but are arranged in a disorganised way, and the mass has developed in a cirrhotic liver. This is the typical setting of hepatocellular carcinoma, which may be single or multiple.",
+   "key": "Mass in a cirrhotic liver with malignant hepatocyte-like cells = HCC.",
+   "slides": [
+    72,
+    73
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p006-q2",
+    "pr-path3-p047-q39"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 66-year-old woman has a 7 cm liver mass and no cirrhosis. On cut section the tumor is firm, white and scar-like. Microscopy shows irregular malignant glands scattered in abundant collagen. Endoscopy, breast imaging and pancreatic CT are normal. From which cell does this tumor arise?",
+   "correct": "Bile duct epithelium",
+   "wrong": [
+    {
+     "t": "Mature hepatocytes",
+     "why": "Hepatocellular carcinoma has hepatocyte-like cells, little stroma and usually a cirrhotic liver."
+    },
+    {
+     "t": "Vascular endothelium",
+     "why": "Angiosarcoma forms abnormal blood-filled vessels, not glands."
+    },
+    {
+     "t": "Hepatic stellate cells",
+     "why": "These make collagen in liver fibrosis but do not give gland-forming carcinoma."
+    }
+   ],
+   "why": "A white scar-like mass with malignant glands and a strong fibrotic reaction is cholangiocarcinoma, a carcinoma of bile duct epithelium. It can look the same as pancreatic or gallbladder carcinoma, so those sites had to be excluded.",
+   "key": "Glands + dense fibrous stroma in the liver = cholangiocarcinoma, after excluding a metastasis.",
+   "slides": [
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p018-q17",
+    "pr-path3-p046-q38",
+    "pr-path3-p080-q100"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 59-year-old man had a colon cancer resected two years ago. He now has weight loss and a large liver. Imaging shows many well-defined round nodules of different sizes in both lobes, and the liver between them is not cirrhotic. What is the most likely diagnosis?",
+   "correct": "Metastatic carcinoma",
+   "wrong": [
+    {
+     "t": "Hepatocellular carcinoma",
+     "why": "It can be multifocal but generally arises in a cirrhotic liver."
+    },
+    {
+     "t": "Macronodular cirrhosis",
+     "why": "Cirrhosis changes the whole liver, with no normal tissue between the nodules."
+    },
+    {
+     "t": "Hepatic angiosarcoma",
+     "why": "This is a rare primary malignant vessel tumor and is unlikely with a known colon primary."
+    }
+   ],
+   "why": "Metastases are extremely common in the liver, and most form multiple well-defined nodules. A previous carcinoma and a non-cirrhotic background make them far more likely than a primary liver tumor.",
+   "key": "Multiple well-defined nodules in a non-cirrhotic liver = metastases until proven otherwise.",
+   "slides": [
+    75
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p046-q36",
+    "pr-path3-p080-q99"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 70-year-old man dies two days after prolonged cardiogenic shock. Liver sections show pale, mummified, eosinophilic hepatocytes around the terminal hepatic veins, while the cells next to the portal tracts look normal. Which part of the acinus was most damaged?",
+   "correct": "Zone 3, the centrilobular area",
+   "wrong": [
+    {
+     "t": "Zone 1, the periportal area",
+     "why": "This zone lies closest to the incoming blood, so it is the best protected against ischemia."
+    },
+    {
+     "t": "Zone 2, the midzonal area",
+     "why": "This zone lies between the other two and is not the area around the hepatic vein."
+    },
+    {
+     "t": "Zone 1, the centrilobular area",
+     "why": "This name is wrong: zone 1 is periportal, not centrilobular."
+    }
+   ],
+   "why": "Acinar zones are numbered by distance from the blood supply. Zone 3 is around the central vein, farthest from the portal vessels, so it suffers first in ischemia. The mummified eosinophilic cells are coagulative necrosis.",
+   "key": "Zone 1 = periportal, zone 3 = centrilobular; ischemia hits zone 3.",
+   "slides": [
+    14,
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 45-year-old woman with chronic viral hepatitis has a liver biopsy. The report says: 'moderate interface hepatitis; portal fibrosis with rare bridges'. Her doctor wants to know the stage of the disease. Which part of the report gives this?",
+   "correct": "The extent of fibrosis",
+   "wrong": [
+    {
+     "t": "The amount of interface hepatitis",
+     "why": "This shows how active the inflammation is, which is the grade."
+    },
+    {
+     "t": "The type of inflammatory cells",
+     "why": "Cell type helps with the cause, such as plasma cells in autoimmune hepatitis, not with stage."
+    },
+    {
+     "t": "The number of apoptotic cells",
+     "why": "Cell death is part of the histologic activity, which is the grade."
+    }
+   ],
+   "why": "Biopsy in chronic hepatitis gives two results. Grading measures histologic activity, meaning inflammation and necrosis. Staging measures structural change, meaning fibrosis, which is the hallmark of progressive damage.",
+   "key": "Chronic hepatitis biopsy: grade = activity, stage = fibrosis.",
+   "slides": [
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 21-year-old man has nausea, jaundice and ALT of 2,100 U/L (normal <40) ten days after a trip abroad. Biopsy shows swollen hepatocytes and scattered shrunken, intensely eosinophilic round bodies containing nuclear fragments. Which process produced these round bodies?",
+   "correct": "Apoptosis of single hepatocytes",
+   "wrong": [
+    {
+     "t": "Coagulative necrosis of hepatocytes",
+     "why": "This affects groups of cells in ischemia and leaves pale 'mummified' cell outlines."
+    },
+    {
+     "t": "Ballooning of injured hepatocytes",
+     "why": "Ballooned cells are swollen and pale with wispy cytoplasm, the opposite of shrunken bodies."
+    },
+    {
+     "t": "Regeneration of nearby hepatocytes",
+     "why": "Regeneration shows mitoses, double nuclei and basophilia."
+    }
+   ],
+   "why": "Shrunken, bright pink round bodies with broken nuclei are Councilman bodies, which are apoptotic hepatocytes. They are typical of viral, toxic or immune injury and are seen in acute hepatitis.",
+   "key": "Councilman body = apoptotic hepatocyte.",
+   "slides": [
+    24,
+    48,
+    50
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 7-year-old boy develops vomiting and confusion after taking aspirin for a viral illness. Liver biopsy shows hepatocytes with foamy cytoplasm full of many tiny droplets that stain with oil red O. The nuclei stay in the center. Which change is this?",
+   "correct": "Microvesicular steatosis",
+   "wrong": [
+    {
+     "t": "Macrovesicular steatosis",
+     "why": "One large droplet pushes the nucleus to the edge; it is linked to alcohol, obesity and diabetes."
+    },
+    {
+     "t": "Feathery degeneration",
+     "why": "This is foamy swelling caused by bile, and oil red O would not be positive."
+    },
+    {
+     "t": "Ballooning degeneration",
+     "why": "This is swelling with clear spaces from water, not fat droplets."
+    }
+   ],
+   "why": "Tiny fat droplets that leave the nucleus in the center are microvesicular steatosis. A child with encephalopathy after aspirin has Reye syndrome, one of its classic causes. The others are alcohol and fatty liver of pregnancy.",
+   "key": "Tiny droplets, central nucleus = microvesicular (Reye, pregnancy, alcohol); big droplet, displaced nucleus = macrovesicular.",
+   "slides": [
+    22,
+    23,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

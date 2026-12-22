@@ -1,0 +1,526 @@
+{
+ "lecture_id": "colorectal-and-hepatobiliary-surgery-05",
+ "title": "Colorectal cancer",
+ "slide_count": 39,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 69-year-old man has been increasingly tired for five months and has lost 7 kg. He has a dull ache in the right lower abdomen, and his bowel habit has not changed. A firm mass is felt in the right iliac fossa. Hb is 8.3 g/dL with low MCV, and faecal occult blood is positive. What is the most likely diagnosis?",
+   "correct": "Carcinoma of the caecum",
+   "wrong": [
+    {
+     "t": "Carcinoma of the sigmoid",
+     "why": "Left-sided tumours usually give change in bowel habit, thin stools or obstruction."
+    },
+    {
+     "t": "Crohn's terminal ileitis",
+     "why": "It can give a right-sided mass, but usually in young patients with chronic diarrhoea."
+    },
+    {
+     "t": "Appendicular abscess",
+     "why": "This gives an acute history with fever and high WBC, not months of anaemia."
+    }
+   ],
+   "why": "Right-sided tumours present with abdominal pain, weight loss and anaemia. The right colon is wide and its content is liquid, so obstruction is late and slow blood loss is the main clue. Age, iron deficiency and a mass complete the picture.",
+   "key": "Right-sided colon cancer = anaemia, weight loss, mass; left-sided = change in bowel habit and obstruction.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p070c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 63-year-old woman has had alternating constipation and diarrhoea for three months. Her stools have become pencil-thin, and for the last week she has had cramps with bloating. Haemoglobin is 12.6 g/dL. Where is a colorectal tumour most likely to be found?",
+   "correct": "Sigmoid colon",
+   "wrong": [
+    {
+     "t": "Caecum",
+     "why": "Caecal tumours grow large without obstruction and present with anaemia."
+    },
+    {
+     "t": "Ascending colon",
+     "why": "Right-sided content is liquid, so stool calibre does not change."
+    },
+    {
+     "t": "Hepatic flexure",
+     "why": "This also belongs to the right colon, with weight loss and anaemia as the usual signs."
+    }
+   ],
+   "why": "Change in bowel habit, narrow stools and obstructive symptoms are the typical presentation of left-sided tumours. The lumen of the sigmoid is narrow and stool is solid there, so a tumour obstructs early.",
+   "key": "Thin stools, alternating bowel habit, obstruction = left-sided tumour.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p086a-100",
+    "b3-p070c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 56-year-old man has four months of constipation, occasional blood mixed with stool and mild anaemia. Abdominal and rectal examinations are normal. Which investigation should be done next to establish the diagnosis?",
+   "correct": "Colonoscopy with biopsy",
+   "wrong": [
+    {
+     "t": "CT of chest and abdomen",
+     "why": "CT stages a proven cancer; it can miss small lesions and gives no tissue."
+    },
+    {
+     "t": "Serum CEA measurement",
+     "why": "CEA is a baseline marker in a known cancer and is not a diagnostic test."
+    },
+    {
+     "t": "Faecal occult blood test",
+     "why": "This is a screening test for people without symptoms; he already has visible bleeding."
+    }
+   ],
+   "why": "His symptoms and age raise the suspicion of colorectal cancer. Colonoscopy shows the whole colon, allows biopsy of a tumour and finds or removes other polyps. Imaging and markers come after the diagnosis.",
+   "key": "Suspected colorectal cancer: colonoscopy and biopsy first, then staging.",
+   "slides": [
+    13,
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p043d",
+    "sh-colorectal-and-hepatobiliary-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 58-year-old woman has a biopsy-proven adenocarcinoma 6 cm above the anal verge. CT of the chest, abdomen and pelvis shows no distant spread. The team needs to know the depth of invasion and the state of the mesorectal nodes before choosing treatment. Which investigation is best?",
+   "correct": "High-resolution pelvic MRI",
+   "wrong": [
+    {
+     "t": "Repeat contrast pelvic CT",
+     "why": "CT shows distant disease well but does not separate the layers of the rectal wall."
+    },
+    {
+     "t": "Double-contrast barium enema",
+     "why": "It outlines the lumen and may show an apple-core narrowing, not depth or nodes."
+    },
+    {
+     "t": "Repeat rigid sigmoidoscopy",
+     "why": "It measures the height of the tumour, and the tissue diagnosis is already made."
+    }
+   ],
+   "why": "Rectal cancer needs accurate local staging because T3, T4 or node-positive tumours are treated before surgery. Pelvic MRI shows the depth, the mesorectal fascia and the nodes. Endorectal ultrasound is the other local test, most useful for early tumours.",
+   "key": "Local staging of rectal cancer = pelvic MRI (or ERUS); distant staging = CT chest, abdomen, pelvis.",
+   "slides": [
+    18,
+    21,
+    22,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-colorectal-and-hepatobiliary-surgery-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "Colonoscopy in a 61-year-old man shows an ulcerated mass in the descending colon, and biopsy confirms adenocarcinoma. The rest of the colon is normal. Liver enzymes are normal. Which investigation should be requested next for staging?",
+   "correct": "CT of chest, abdomen and pelvis",
+   "wrong": [
+    {
+     "t": "MRI of the pelvis and perineum",
+     "why": "Pelvic MRI is for local staging of rectal, not descending colon, cancer."
+    },
+    {
+     "t": "Endorectal ultrasound scanning",
+     "why": "The probe reaches only the rectum and shows the depth of a rectal tumour."
+    },
+    {
+     "t": "Barium enema of the whole colon",
+     "why": "The colon has already been seen fully, and an enema does not show metastases."
+    }
+   ],
+   "why": "After tissue diagnosis, the question is whether the cancer has spread. CT of the chest, abdomen and pelvis shows liver and lung metastases, enlarged nodes and invasion of nearby organs. Normal liver enzymes do not exclude liver metastases.",
+   "key": "Every proven colorectal cancer needs CT chest-abdomen-pelvis before treatment is planned.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p065a-8",
+    "sh-colorectal-and-hepatobiliary-surgery-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 24-year-old man whose father died of colon cancer at 38 has hundreds of small polyps in the colon and rectum. In the classical adenoma-carcinoma sequence, loss of which gene is the first step from normal epithelium to early adenoma?",
+   "correct": "APC",
+   "wrong": [
+    {
+     "t": "KRAS",
+     "why": "This oncogene acts later, when an early adenoma becomes a late adenoma."
+    },
+    {
+     "t": "TP53",
+     "why": "Its inactivation is a late event, when an adenoma becomes a carcinoma."
+    },
+    {
+     "t": "BRAF",
+     "why": "This mutation starts the serrated pathway, not the classical one."
+    }
+   ],
+   "why": "Hundreds of polyps at a young age with an affected father mean familial adenomatous polyposis, caused by an inherited APC mutation. In the chromosomal instability pathway APC is lost first, followed by K-ras and 18q changes, and finally TP53.",
+   "key": "Order: APC (early adenoma), KRAS and 18q (late adenoma), TP53 (cancer). FAP = APC.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p028-q93",
+    "pr-path3-p019-q23",
+    "pr-path2-p043-q138"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 43-year-old woman has a carcinoma of the ascending colon and only two other polyps. Her brother had colon cancer at 45 and her mother had endometrial cancer at 49. The tumour shows microsatellite instability. Which defect is most likely inherited in this family?",
+   "correct": "DNA mismatch repair gene failure",
+   "wrong": [
+    {
+     "t": "Adenomatous polyposis coli gene loss",
+     "why": "Inherited APC loss gives FAP, with hundreds of polyps rather than a few."
+    },
+    {
+     "t": "BRAF mutation with DNA methylation",
+     "why": "This is an acquired change of the serrated pathway, not a family disorder."
+    },
+    {
+     "t": "TP53 tumour suppressor inactivation",
+     "why": "This is a late step in sporadic cancers; it does not cause microsatellite instability."
+    }
+   ],
+   "why": "Few polyps, several young relatives affected and an endometrial cancer in the family suggest Lynch syndrome (hereditary nonpolyposis colorectal cancer). The mismatch repair genes fail, errors collect in short DNA repeats, and microsatellite instability develops.",
+   "key": "Lynch syndrome (HNPCC) = mismatch repair defect, microsatellite instability, few polyps, endometrial cancer.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p050-q6",
+    "pr-path3-p051-q9",
+    "pr-path2-p017-q57"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "Four patients are seen in the outpatient clinic and ask about their risk of colorectal cancer. None has a family history of cancer. Which patient has the highest risk and needs regular colonoscopic surveillance?",
+   "correct": "A man with ulcerative colitis of the whole colon for 14 years",
+   "wrong": [
+    {
+     "t": "A woman with irritable bowel syndrome and pain for 15 years",
+     "why": "This is a functional disorder without inflammation or increased cancer risk."
+    },
+    {
+     "t": "A man with internal haemorrhoids and bleeding for 12 years",
+     "why": "Haemorrhoids do not become malignant, although bleeding must be investigated."
+    },
+    {
+     "t": "A woman with one 4 mm hyperplastic polyp removed last year",
+     "why": "A small hyperplastic polyp has very low risk; screening goes on as for average risk."
+    }
+   ],
+   "why": "Longstanding ulcerative colitis and Crohn's colitis increase the rate of colorectal cancer. The risk grows with duration and extent of inflammation, so disease of the whole colon for 14 years needs surveillance.",
+   "key": "Longstanding ulcerative colitis or Crohn's colitis = high risk of colorectal cancer.",
+   "slides": [
+    10,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p073a",
+    "pr-path3-p070-q67",
+    "pr-path3-p072-q73"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 50-year-old man at average risk has his first screening colonoscopy. A 3 cm pedunculated polyp is found in the transverse colon, with a thin stalk and a smooth surface. The rest of the colon is normal. What is the best management?",
+   "correct": "Complete endoscopic polypectomy",
+   "wrong": [
+    {
+     "t": "Segmental transverse colectomy",
+     "why": "Surgery is for proven cancer with unfavourable features or polyps that cannot be removed by endoscopy."
+    },
+    {
+     "t": "Repeat colonoscopy in one year",
+     "why": "Leaving an adenoma allows it to progress to carcinoma."
+    },
+    {
+     "t": "Superficial biopsy and observation",
+     "why": "A small biopsy may miss a cancer focus; the whole polyp is needed for histology."
+    }
+   ],
+   "why": "Colorectal cancer grows from adenomatous polyps, so removal interrupts the sequence. In the screening algorithm a polyp found at colonoscopy is removed by polypectomy. The histology then decides follow-up: small hyperplastic polyps return to 10-year screening, adenomas need closer surveillance.",
+   "key": "Polyp at colonoscopy = remove it; histology decides the follow-up interval.",
+   "slides": [
+    10,
+    12,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p089c-112"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A healthy 52-year-old woman without family history has a faecal immunochemical test in a screening programme. The result is positive. She has no symptoms and her haemoglobin is normal. What is the most appropriate next step?",
+   "correct": "Refer her for colonoscopy",
+   "wrong": [
+    {
+     "t": "Repeat the stool test in one year",
+     "why": "Yearly repetition is the schedule after a negative, not a positive, test."
+    },
+    {
+     "t": "Arrange CT colonography in five years",
+     "why": "Five years is the rescreening interval after a negative CT colonography."
+    },
+    {
+     "t": "Reassure, as she has no symptoms",
+     "why": "Early cancers and adenomas are often silent; this is the reason for screening."
+    }
+   ],
+   "why": "A positive stool-based test must be followed by colonoscopy to look for an adenoma or cancer. Many colorectal cancers are asymptomatic when screening finds them. A normal haemoglobin does not exclude a lesion.",
+   "key": "Any positive stool screening test (FOBT, FIT, stool DNA) = colonoscopy.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p043d",
+    "sh-colorectal-and-hepatobiliary-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "After right hemicolectomy for colon cancer, histology shows a tumour that passes through the muscularis propria into the pericolic fat. Two of 18 lymph nodes contain tumour. CT shows no distant metastases. What is the stage?",
+   "correct": "Stage III",
+   "wrong": [
+    {
+     "t": "Stage I",
+     "why": "Stage I is T1 or T2 without positive nodes."
+    },
+    {
+     "t": "Stage II",
+     "why": "Stage II is T3 or T4 without positive nodes; two positive nodes exclude it."
+    },
+    {
+     "t": "Stage IV",
+     "why": "Stage IV needs distant metastasis, which CT did not show."
+    }
+   ],
+   "why": "Growth through the muscularis propria into pericolic tissue is T3. One to three positive nodes is N1. Any positive regional node without distant spread makes the disease stage III, here IIIB.",
+   "key": "I = T1-2 N0; II = T3-4 N0; III = any N+; IV = any M1.",
+   "slides": [
+    23,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p063-q48"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 67-year-old man has a sigmoid cancer that invades only the submucosa. No regional nodes are enlarged. CT shows one 3 cm lesion in the liver, and biopsy of it confirms metastatic adenocarcinoma. Which stage is his disease?",
+   "correct": "Stage IV",
+   "wrong": [
+    {
+     "t": "Stage I",
+     "why": "T1 N0 would be stage I only without distant metastasis."
+    },
+    {
+     "t": "Stage II",
+     "why": "This needs a T3 or T4 tumour with negative nodes and no metastasis."
+    },
+    {
+     "t": "Stage III",
+     "why": "This is defined by positive regional nodes without distant metastasis."
+    }
+   ],
+   "why": "The liver lesion is a distant metastasis, so he has M1a disease. Any M1 is stage IV, regardless of how small the primary tumour is or whether nodes are involved. Blood from the sigmoid drains by the portal vein, so the liver is the usual first site.",
+   "key": "Distant metastasis = stage IV, whatever T and N are.",
+   "slides": [
+    7,
+    19,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p063-q48",
+    "b3-p065a-8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 60-year-old man has an adenocarcinoma in the middle rectum. MRI shows growth through the muscularis propria into the mesorectal fat and three suspicious nodes. CT shows no distant metastases. What is the most appropriate first treatment?",
+   "correct": "Preoperative chemoradiotherapy",
+   "wrong": [
+    {
+     "t": "Immediate low anterior resection",
+     "why": "Surgery alone first gives more local recurrence in T3 or node-positive rectal cancer."
+    },
+    {
+     "t": "Endoscopic mucosal resection",
+     "why": "This is only for very superficial lesions, not for growth into the mesorectum."
+    },
+    {
+     "t": "Postoperative radiotherapy only",
+     "why": "Radiation before surgery shrinks the tumour and helps to save the sphincter."
+    }
+   ],
+   "why": "T3, T4 or node-positive rectal cancer is locally advanced and needs neoadjuvant radio-chemotherapy. It lowers the recurrence rate, downstages the tumour and gives a better chance of a sphincter-sparing operation. Surgery follows.",
+   "key": "Rectal cancer T3, T4 or N+ = neoadjuvant chemoradiotherapy, then surgery.",
+   "slides": [
+    23,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Current guidelines (e.g. NCCN) now often give the chemotherapy before surgery too, as total neoadjuvant therapy; the principle of treating before surgery is the same."
+  },
+  {
+   "n": 14,
+   "stem": "A 62-year-old woman has completed neoadjuvant treatment for a cancer 9 cm from the anal verge. The tumour has shrunk, and the anal sphincters are free. Which operation offers the best cancer clearance while keeping the anal canal?",
+   "correct": "Low anterior resection with total mesorectal excision",
+   "wrong": [
+    {
+     "t": "Sigmoid colectomy with high ligation of the vessels",
+     "why": "This removes bowel above the tumour and leaves the rectum with the cancer in place."
+    },
+    {
+     "t": "Abdominoperineal resection with a permanent stoma",
+     "why": "It removes the anus and is for tumours that involve or lie very close to the sphincters."
+    },
+    {
+     "t": "Transanal local excision of the residual tumour",
+     "why": "It leaves the mesorectal nodes behind and suits only selected early tumours."
+    }
+   ],
+   "why": "The standard for rectal cancer above the sphincters is low anterior resection with total mesorectal excision. The rectum is removed in one piece with its intact fascial envelope, which contains the draining nodes. The bowel can then be joined again, often with a circular stapler.",
+   "key": "Rectal cancer with free sphincters = LAR + TME.",
+   "slides": [
+    34,
+    35,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 66-year-old man has a biopsy-proven cancer of the caecum without distant metastases. He is fit for surgery. Which operation removes the tumour with a safe margin and its draining lymph nodes?",
+   "correct": "Right hemicolectomy",
+   "wrong": [
+    {
+     "t": "Ileocaecal wedge excision",
+     "why": "This removes the tumour but not the nodes along the feeding vessels."
+    },
+    {
+     "t": "Left hemicolectomy",
+     "why": "This is for tumours of the descending colon."
+    },
+    {
+     "t": "Subtotal colectomy",
+     "why": "Resection of nearly the whole colon is not needed for one caecal cancer."
+    }
+   ],
+   "why": "Cancer surgery removes the primary tumour with a safe margin and its locoregional nodes. For the caecum this means the terminal ileum, caecum, ascending colon and hepatic flexure with the ileocolic and right colic vessels.",
+   "key": "Resection follows the blood supply: caecum and ascending colon = right hemicolectomy.",
+   "slides": [
+    27,
+    28,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "During surgery for a cancer of the sigmoid colon, the surgeon ligates the main artery near its origin from the aorta to remove the draining lymph nodes. Which artery is ligated?",
+   "correct": "Inferior mesenteric artery",
+   "wrong": [
+    {
+     "t": "Superior mesenteric artery",
+     "why": "It supplies the small bowel, right colon and most of the transverse colon through the ileocolic, right and middle colic arteries."
+    },
+    {
+     "t": "Internal iliac artery",
+     "why": "It gives the middle rectal artery and supplies the pelvis, not the sigmoid."
+    },
+    {
+     "t": "Middle colic artery",
+     "why": "This branch of the superior mesenteric artery supplies the transverse colon."
+    }
+   ],
+   "why": "The left colic, sigmoid and superior rectal arteries come from the inferior mesenteric artery. Lymph nodes lie along these vessels, so ligation near the origin clears them. The right colon depends on the superior mesenteric artery.",
+   "key": "SMA = right and transverse colon; IMA = left colon, sigmoid and upper rectum.",
+   "slides": [
+    5,
+    8,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p087b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 70-year-old obese woman will have an elective anterior resection for rectal cancer. She has no history of thrombosis and takes no regular medicines. In addition to compression boots, what should she receive around the operation to prevent venous thromboembolism?",
+   "correct": "Subcutaneous low molecular weight heparin",
+   "wrong": [
+    {
+     "t": "Oral low-dose acetylsalicylic acid daily",
+     "why": "Aspirin prevents arterial events and is not the lecture's prophylaxis for cancer surgery."
+    },
+    {
+     "t": "Therapeutic intravenous heparin infusion",
+     "why": "Full-dose treatment is for proven thrombosis and would raise the bleeding risk in surgery."
+    },
+    {
+     "t": "Preoperative inferior vena cava filter",
+     "why": "A filter is for patients with thrombosis who cannot receive anticoagulants."
+    }
+   ],
+   "why": "Malignant disease increases thromboembolism, and pelvic surgery and obesity add to it. The lecture recommends prophylactic subcutaneous low molecular weight heparin with compression boots perioperatively. Bowel preparation, prophylactic antibiotics and stoma marking complete the preparation.",
+   "key": "Before colorectal cancer surgery: bowel preparation, antibiotics, LMWH with compression, stoma marking.",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 17
+}

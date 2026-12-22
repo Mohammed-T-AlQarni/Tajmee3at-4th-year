@@ -1,0 +1,452 @@
+{
+ "lecture_id": "gastroenterology-01",
+ "title": "GI history taking and physical examination",
+ "slide_count": 101,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 63-year-old smoker has had increasing difficulty swallowing for 3 months, first with bread and meat and now with soft food. He starts a swallow normally, then points to the middle of his chest where the food stops. He has lost 9 kg. What is the most likely cause?",
+   "correct": "Esophageal cancer",
+   "wrong": [
+    {
+     "t": "Myasthenia gravis",
+     "why": "This is a neuromuscular cause. It gives trouble starting a swallow and muscle fatigue, not a steady progression from solids to soft food."
+    },
+    {
+     "t": "Pseudobulbar palsy",
+     "why": "This causes oropharyngeal dysphagia: the patient cannot start the swallow, and may choke or have nasal regurgitation."
+    },
+    {
+     "t": "Diffuse esophageal spasm",
+     "why": "This is a motility disorder. It is usually intermittent, for both solids and liquids, and does not explain the weight loss."
+    }
+   ],
+   "why": "A normal start to the swallow with food stopping in the chest points to the esophagus, not the pharynx. Dysphagia that begins with solids and gets steadily worse suggests a mechanical narrowing. In an older smoker with weight loss, cancer is the main concern among the intrinsic causes.",
+   "key": "Pointing to the chest = esophageal; solids first and progressive = mechanical obstruction, so think of cancer.",
+   "slides": [
+    12,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p074a",
+    "sh-gastroenterology-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 19-year-old man had vague pain around the umbilicus last night. This morning it is severe, steady and sharply localized to the right iliac fossa. He lies very still, and coughing makes it worse. What explains the pain he has now?",
+   "correct": "Inflammation of the parietal peritoneum",
+   "wrong": [
+    {
+     "t": "Distension of a hollow abdominal viscus",
+     "why": "This is visceral pain. It is hard to localize and explains his first, vague umbilical pain."
+    },
+    {
+     "t": "Referral from an inflamed distant organ",
+     "why": "Referred pain is felt away from the source, such as right shoulder pain in biliary disease. Here the pain lies over the organ."
+    },
+    {
+     "t": "Strong contraction of the intestinal wall",
+     "why": "This gives colic: the pain comes in waves and the patient is restless and rolls in bed."
+    }
+   ],
+   "why": "Steady, well-localized pain that is worse with movement and coughing is parietal pain. The patient prefers to lie still. In appendicitis the early pain is visceral, and it becomes parietal when the inflammation reaches the peritoneum.",
+   "key": "Visceral pain = vague and restless; parietal pain = localized, steady, worse with cough, lies still.",
+   "slides": [
+    3,
+    5,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p066a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 46-year-old woman has had constant right upper quadrant pain going to the right shoulder for 14 hours, with a temperature of 38.2 °C. She is not jaundiced. While you press under the right costal margin she takes a deep breath and suddenly stops because of pain. What is this sign called?",
+   "correct": "Murphy's sign",
+   "wrong": [
+    {
+     "t": "Rovsing's sign",
+     "why": "This is a sign of appendicitis: pressing on the left side causes pain in the right lower quadrant."
+    },
+    {
+     "t": "Troisier's sign",
+     "why": "This is an enlarged left supraclavicular lymph node in gastric cancer."
+    },
+    {
+     "t": "Courvoisier's sign",
+     "why": "This is a palpable gallbladder with obstructive jaundice. It suggests cancer of the head of the pancreas, and she is not jaundiced."
+    }
+   ],
+   "why": "A sudden arrest of inspiration due to pain when the examiner presses over the gallbladder is Murphy's sign. It indicates acute cholecystitis, which also fits her fever and long-lasting pain. Pain in the right shoulder is referred from the biliary tree.",
+   "key": "Inspiration stops with RUQ pressure = Murphy's sign = acute cholecystitis.",
+   "slides": [
+    6,
+    75,
+    93
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p055b-7",
+    "b12-p053b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 71-year-old man has had dark urine, pale stools and itching for 3 weeks, without pain. He is deeply jaundiced. A smooth, non-tender swelling is felt below the right costal margin and moves with breathing. What is the most likely diagnosis?",
+   "correct": "Carcinoma of the head of the pancreas",
+   "wrong": [
+    {
+     "t": "Gallstone in the common bile duct",
+     "why": "A stone usually causes pain, and the gallbladder is typically scarred by old stones, so it is not palpable."
+    },
+    {
+     "t": "Primary carcinoma of the gallbladder",
+     "why": "This can give a palpable gallbladder, but the lecture lists it among the causes without jaundice."
+    },
+    {
+     "t": "Mucocele of an obstructed gallbladder",
+     "why": "A mucocele gives a palpable gallbladder without jaundice, because the cystic duct is blocked and not the bile duct."
+    }
+   ],
+   "why": "The swelling is a distended gallbladder in a patient with obstructive jaundice. By Courvoisier's law this is due to carcinoma of the head of the pancreas until proven otherwise. Cancer of the ampulla of Vater is the other cause with jaundice.",
+   "key": "Jaundice + palpable gallbladder = cancer of the head of the pancreas until proven otherwise.",
+   "slides": [
+    75
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p069e",
+    "b3-p039a-8",
+    "b3-p039a-9"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 40-year-old woman has a mass in the left upper quadrant. You are not sure whether it is the spleen or the left kidney. Which finding would support an enlarged spleen?",
+   "correct": "It moves toward the right iliac fossa on inspiration",
+   "wrong": [
+    {
+     "t": "Its upper border can be felt below the costal margin",
+     "why": "You can get above a kidney. You cannot get above the spleen, because its upper border is under the ribs."
+    },
+    {
+     "t": "It can be balloted between the two examining hands",
+     "why": "Ballottement is a feature of the kidney, which lies far back in the abdomen."
+    },
+    {
+     "t": "Its percussion note is resonant over the whole mass",
+     "why": "The kidney is resonant because bowel lies in front of it. The spleen is dull."
+    }
+   ],
+   "why": "An enlarged spleen moves down and medially (inferomedially) with inspiration, while a kidney moves straight down. The spleen also has a notch, is dull to percussion, is not ballotable and has no palpable upper border.",
+   "key": "Spleen: moves inferomedially, notch, dull, cannot get above it. Kidney: ballotable, resonant, can get above it.",
+   "slides": [
+    82
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p071a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 27-year-old man has had fever for 10 days after a trip to an area with malaria. You suspect splenomegaly, but you cannot feel the spleen while he is lying on his back. What is the best next step in the examination?",
+   "correct": "Turn him onto his right side and palpate again",
+   "wrong": [
+    {
+     "t": "Turn him onto his left side and palpate again",
+     "why": "The spleen falls away from the examining hand in this position."
+    },
+    {
+     "t": "Sit him up leaning forward and palpate again",
+     "why": "This position is used in cardiac examination. It tightens the abdominal wall and hides the spleen."
+    },
+    {
+     "t": "Lay him in the prone position and palpate again",
+     "why": "The abdomen cannot be palpated properly when the patient lies on his front."
+    }
+   ],
+   "why": "If the spleen is not felt in the supine position, the patient is turned to the right lateral position. The spleen then falls forward and down toward the hand. It must be about twice its normal size before it appears below the costal margin, so a mild enlargement is easily missed.",
+   "key": "Spleen not felt when supine: turn to the right lateral position. Palpable spleen = already about 2 times normal size.",
+   "slides": [
+    77
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p071a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 55-year-old man has tiredness, abdominal fullness and weight loss for 6 months. The spleen crosses the midline and its tip is felt in the right iliac fossa. Which condition best explains a spleen of this size?",
+   "correct": "Chronic myeloid leukemia",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "Connective tissue diseases cause only small splenomegaly."
+    },
+    {
+     "t": "Infective endocarditis",
+     "why": "Subacute bacterial endocarditis causes small splenomegaly, with fever and a murmur."
+    },
+    {
+     "t": "Hemolytic anemia",
+     "why": "Hemolytic anemia is in the group with small splenomegaly."
+    }
+   ],
+   "why": "A spleen that reaches the right iliac fossa is massive. The short list of causes is CML, myelofibrosis, malaria, kala azar and primary splenic lymphoma. The other three conditions do enlarge the spleen, but only slightly.",
+   "key": "Massive spleen = CML, myelofibrosis, malaria, kala azar. Portal hypertension is only moderate.",
+   "slides": [
+    78
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 59-year-old woman has fatigue, ankle swelling and a high jugular venous pressure. Her liver is 5 cm below the costal margin, tender, and expands with every heartbeat. What is the most likely cause of this liver finding?",
+   "correct": "Tricuspid regurgitation",
+   "wrong": [
+    {
+     "t": "Hepatic hydatid disease",
+     "why": "A hydatid liver is enlarged, firm and irregular, but it does not pulsate."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "why": "This gives a tender, mildly enlarged liver with no pulsation and no raised JVP."
+    },
+    {
+     "t": "Fatty liver of diabetes",
+     "why": "This gives an enlarged, smooth, non-tender liver without pulsation."
+    }
+   ],
+   "why": "A pulsatile liver with a raised JVP and edema means that blood goes back from the right ventricle into the hepatic veins at each beat. The lecture lists tricuspid regurgitation first among the causes of a pulsatile liver. HCC and vascular abnormalities are the rarer ones.",
+   "key": "Pulsatile liver + raised JVP = tricuspid regurgitation.",
+   "slides": [
+    74
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 66-year-old man has had epigastric discomfort, early fullness after small meals and an 11 kg weight loss. There is a hard, 2 cm lymph node just above the left clavicle. Which primary cancer is most likely?",
+   "correct": "Carcinoma of the stomach",
+   "wrong": [
+    {
+     "t": "Carcinoma of the cecum",
+     "why": "This usually shows as iron deficiency anemia with a right lower quadrant mass."
+    },
+    {
+     "t": "Carcinoma of the sigmoid colon",
+     "why": "This causes a change in bowel habit, pencil-like stool and rectal bleeding."
+    },
+    {
+     "t": "Carcinoma of the thyroid gland",
+     "why": "This spreads to nodes along the neck and does not explain the epigastric symptoms."
+    }
+   ],
+   "why": "A left supraclavicular node with an upper abdominal cancer is Troisier's sign, and the lecture links it to gastric cancer. The node itself is called Virchow's node. Early fullness and weight loss also point to the stomach.",
+   "key": "Left supraclavicular node (Virchow / Troisier) = look for gastric cancer.",
+   "slides": [
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p070g",
+    "b3-p046a-73",
+    "b12-p045b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 48-year-old man who takes diclofenac daily has had sudden severe pain over the whole abdomen for 8 hours. He lies still, the abdomen does not move with breathing, and it is rigid. What do you expect to hear on auscultation?",
+   "correct": "An absence of all bowel sounds",
+   "wrong": [
+    {
+     "t": "Loud, frequent bowel sounds",
+     "why": "This is borborygmi of early mechanical obstruction, where peristalsis is increased."
+    },
+    {
+     "t": "A venous hum at the umbilicus",
+     "why": "This is a rare sign of portal hypertension with venous collaterals."
+    },
+    {
+     "t": "A systolic epigastric bruit",
+     "why": "This means a narrowed artery under the stethoscope, not peritoneal inflammation."
+    }
+   ],
+   "why": "Lying still, absent respiratory movement and involuntary rigidity all point to generalized peritonitis, here probably from a perforated ulcer. Peristalsis stops (paralytic ileus), so the abdomen is silent.",
+   "key": "Peritonitis = silent abdomen; acute bowel obstruction = exaggerated sounds.",
+   "slides": [
+    29,
+    61,
+    65,
+    98
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p053c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 57-year-old man with a long history of duodenal ulcer has repeated large vomits of old food without bile. On inspection, slow waves pass across the upper abdomen from left to right. What is the most likely diagnosis?",
+   "correct": "Gastric outlet obstruction",
+   "wrong": [
+    {
+     "t": "Small bowel obstruction",
+     "why": "Peristalsis is then seen in the center of the abdomen, and the vomit usually contains bile."
+    },
+    {
+     "t": "Generalized peritonitis",
+     "why": "The abdomen moves little or not at all, and peristalsis stops."
+    },
+    {
+     "t": "Paralytic ileus of the bowel",
+     "why": "The bowel does not contract, so no waves are seen and the abdomen is silent."
+    }
+   ],
+   "why": "The stomach empties from left to right, so visible waves in that direction across the upper abdomen are gastric peristalsis against a blocked outlet. Scarring from a chronic duodenal ulcer is a classic reason. Vomit without bile means that the block is before the point where bile enters.",
+   "key": "Visible peristalsis: left to right in the upper abdomen = gastric outlet; central = small bowel obstruction.",
+   "slides": [
+    61
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 57-year-old man who drinks heavily has slow swelling of the abdomen. The umbilicus is flat and the flanks bulge. Which examination finding best supports free fluid as the cause?",
+   "correct": "Flank dullness that becomes resonant on turning",
+   "wrong": [
+    {
+     "t": "A resonant note over the center and both flanks",
+     "why": "Resonance everywhere means gas-filled bowel."
+    },
+    {
+     "t": "Dullness rising out of the pelvis in the midline",
+     "why": "This is a full bladder or an enlarged uterus."
+    },
+    {
+     "t": "Dullness under the left costal margin on inspiration",
+     "why": "This is the splenic percussion sign and suggests splenomegaly, not free fluid."
+    }
+   ],
+   "why": "Free fluid falls to the lowest part of the abdomen, so the flanks are dull when he lies on his back. When he turns, the fluid moves and the upper flank becomes resonant. This is shifting dullness; a fluid thrill is the other sign of ascites.",
+   "key": "Ascites = shifting dullness and fluid thrill. Gas = resonant all over.",
+   "slides": [
+    60,
+    87,
+    91,
+    92
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p048g"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 28-year-old woman has had loose stools and lower abdominal cramps for 5 months. You want to know whether this is irritable bowel syndrome or an organic bowel disease. Which symptom would most suggest an organic cause?",
+   "correct": "Waking at night to pass loose stool",
+   "wrong": [
+    {
+     "t": "Cramps that ease after passing stool",
+     "why": "This is typical of irritable bowel syndrome."
+    },
+    {
+     "t": "Loose stool mostly after breakfast",
+     "why": "Stool in the morning or after meals is common in irritable bowel syndrome."
+    },
+    {
+     "t": "Bloating that gets worse with stress",
+     "why": "A link with stress supports a functional disorder."
+    }
+   ],
+   "why": "A functional bowel is quiet during sleep. Diarrhea that wakes the patient at night suggests an organic cause, such as inflammatory bowel disease. Blood, pus, greasy stool and weight loss are other points to ask about.",
+   "key": "Nocturnal diarrhea = organic disease until proven otherwise.",
+   "slides": [
+    15,
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p045a-62"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 35-year-old man has a firm, 3 cm, painless lump beside the umbilicus. When he lifts his head off the pillow and looks at his toes, the lump is still easy to feel. Where is the lump?",
+   "correct": "In the abdominal wall",
+   "wrong": [
+    {
+     "t": "In the peritoneal cavity",
+     "why": "The tight abdominal muscles would cover an intra-abdominal lump, and it could no longer be felt."
+    },
+    {
+     "t": "In the retroperitoneum",
+     "why": "A retroperitoneal lump is even deeper and would be hidden by the tight muscles."
+    },
+    {
+     "t": "In the loops of small bowel",
+     "why": "This is intra-abdominal, so it would disappear when the muscles tighten."
+    }
+   ],
+   "why": "Lifting the head tightens the abdominal muscles. A lump in the abdominal wall stays palpable, while a lump inside the abdomen is hidden behind the tense muscles. This simple test should be done for every abdominal mass.",
+   "key": "Head lift test: still palpable = abdominal wall; disappears = inside the abdomen.",
+   "slides": [
+    68
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A thin 64-year-old man has a hard epigastric mass. With one finger on each side of the mass, your fingers are lifted up with each heartbeat but are not pushed apart. What does this finding suggest?",
+   "correct": "A solid mass lying in front of the aorta",
+   "wrong": [
+    {
+     "t": "An aneurysm of the abdominal aorta",
+     "why": "An aneurysm is expansile: it pushes the two fingers apart."
+    },
+    {
+     "t": "A fluid-filled cyst on top of the aorta",
+     "why": "The lecture lists this, together with aneurysm, as a cause of an expansile pulsation."
+    },
+    {
+     "t": "A normal aorta of increased diameter",
+     "why": "A normal aorta is not more than 3 cm wide and does not feel like a hard mass."
+    }
+   ],
+   "why": "The pulsation is transmitted, not expansile. This means that the mass lies on top of the aorta and is moved by it. If the fingers were pushed apart, an aortic aneurysm or a fluid-filled cyst over the aorta would be the likely cause.",
+   "key": "Pulsatile mass: fingers pushed apart = aneurysm (expansile); only lifted = mass over the aorta.",
+   "slides": [
+    70,
+    83
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

@@ -4,6 +4,7 @@
  "slide_count": 38,
  "questions": [
   {
+   "n": 1,
    "stem": "A 24-year-old man who weighs 72 kg is newly diagnosed with type 1 diabetes. He is stable and will start basal-bolus insulin at the usual total dose of 0.5 units/kg/day. What is his starting daily dose of insulin glargine?",
    "correct": "18 units",
    "wrong": [
@@ -35,6 +36,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 19-year-old woman who weighs 60 kg has new type 1 diabetes. Her total insulin dose is 0.5 units/kg/day, and she eats three meals a day. Which prescription covers the glucose rise after her meals?",
    "correct": "Bolus aspart, 5 units before each meal",
    "wrong": [
@@ -66,6 +68,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 58-year-old man with type 2 diabetes weighs 90 kg. He takes metformin, empagliflozin and semaglutide at full doses, but his A1C is 8.7%. Basal insulin glargine will be added. Which starting daily dose fits the AACE weight-based range for his A1C?",
    "correct": "18 units",
    "wrong": [
@@ -95,6 +98,7 @@
    "note": "The ADA standards use a simpler start: 10 units a day or 0.1-0.2 units/kg. A past question used that rule, so read which rule the stem gives."
   },
   {
+   "n": 4,
    "stem": "A 45-year-old man uses an insulin that is clear and has an onset of 30-60 minutes. He was told to inject it 30 minutes before meals, and its effect lasts about 4-6 hours. Which insulin does he use?",
    "correct": "Regular",
    "wrong": [
@@ -124,6 +128,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 52-year-old nurse with changing work shifts often injects her basal insulin many hours late. Her doctor wants a basal insulin without a peak whose effect can last longer than one full day. Which insulin is the best choice?",
    "correct": "Degludec",
    "wrong": [
@@ -153,6 +158,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 27-year-old woman with type 1 diabetes uses glargine at night and lispro before each meal. For one week her fasting and pre-lunch glucose values have been 95-125 mg/dL, but her pre-dinner values are 210-240 mg/dL. Which dose should be increased?",
    "correct": "Lispro before lunch",
    "wrong": [
@@ -179,6 +185,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 33-year-old man with type 1 diabetes takes 50 units of insulin a day in total. His glucose before lunch is 208 mg/dL and his target is 100 mg/dL. He will eat 60 g of carbohydrate. How much rapid-acting insulin should he inject?",
    "correct": "9 units",
    "wrong": [
@@ -208,6 +215,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 61-year-old man with type 2 diabetes and heart failure with an ejection fraction of 30% takes metformin. His A1C is 7.4% and eGFR is 66 mL/min. Which drug should be added, whatever his A1C is, because of the heart failure?",
    "correct": "Empagliflozin",
    "wrong": [
@@ -240,6 +248,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 74-year-old woman with type 2 diabetes also takes furosemide. Ten days after a new diabetes tablet was added, she passes more urine, is thirsty and feels dizzy on standing. Blood pressure is 94/58 mm Hg and glucose is 132 mg/dL. Which new drug is the most likely cause?",
    "correct": "Dapagliflozin",
    "wrong": [
@@ -269,6 +278,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 49-year-old woman with type 2 diabetes takes canagliflozin and metformin. After two days of poor intake she has vomiting and deep breathing. Glucose is 172 mg/dL, pH 7.12, bicarbonate 9 mmol/L, ketones strongly positive and lactate normal. What is the most likely diagnosis?",
    "correct": "Euglycemic diabetic ketoacidosis",
    "wrong": [
@@ -297,6 +307,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 44-year-old woman with type 2 diabetes and a BMI of 38 kg/m² takes metformin at full dose. Her A1C is 9.4%. She accepts a weekly injection and wants the drug with the largest expected fall in A1C. Which one should be chosen?",
    "correct": "Tirzepatide",
    "wrong": [
@@ -328,6 +339,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 67-year-old man with type 2 diabetes has heart failure and becomes breathless on walking a few steps (NYHA class III). He takes metformin, and his A1C is 8.1%. Which drug is contraindicated as the next treatment?",
    "correct": "Pioglitazone",
    "wrong": [
@@ -358,6 +370,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 70-year-old man has had type 2 diabetes for 15 years and takes metformin. His eGFR has fallen slowly and is 26 mL/min on two tests. He feels well, and his A1C is 7.3%. What should be done with the metformin?",
    "correct": "Stop it, as eGFR is below 30 mL/min",
    "wrong": [
@@ -384,6 +397,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 48-year-old man is found to have type 2 diabetes with an A1C of 7.1%. He has no cardiovascular, kidney or cerebrovascular disease, and his kidney function is normal. Together with lifestyle changes, which drug should be started first?",
    "correct": "Metformin",
    "wrong": [
@@ -414,6 +428,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 76-year-old woman with type 2 diabetes takes one oral drug. She skipped lunch and was found confused with a glucose of 41 mg/dL. She has also gained 4 kg since she started this drug. How does the drug lower blood glucose?",
    "correct": "It stimulates insulin release from beta cells",
    "wrong": [
@@ -444,6 +459,7 @@
    "note": ""
   },
   {
+   "n": 16,
    "stem": "A 63-year-old man with type 2 diabetes had an ischemic stroke 3 months ago. His BMI is 33 kg/m², eGFR is 80 mL/min, and he has no heart failure. He takes metformin. Which drug should be added to lower his risk after the stroke?",
    "correct": "Semaglutide",
    "wrong": [
@@ -472,6 +488,7 @@
    "note": ""
   },
   {
+   "n": 17,
    "stem": "A 51-year-old man has new type 2 diabetes with 6 weeks of thirst, frequent urination and weight loss. Glucose is 368 mg/dL and A1C is 11.9%. There is no ketosis and his pH is normal. Which treatment should be part of his first regimen?",
    "correct": "Basal insulin",
    "wrong": [
@@ -500,6 +517,7 @@
    "note": ""
   },
   {
+   "n": 18,
    "stem": "A 66-year-old woman has taken the same diabetes tablet for 9 years. She now has numbness of both feet, a hemoglobin of 10.1 g/dL and an MCV of 112 fL (80-100). Her A1C has always been near 6.5%. Which drug is the most likely cause?",
    "correct": "Metformin",
    "wrong": [
@@ -525,5 +543,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 18
 }

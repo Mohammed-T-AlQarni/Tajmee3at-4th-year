@@ -1,0 +1,341 @@
+{
+ "lecture_id": "anaesthesia-03",
+ "title": "Introduction to pain",
+ "slide_count": 22,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 39-year-old woman has had widespread body pain for two years. Her examination, blood tests and imaging are all normal. A colleague says that she cannot have real pain because there is no tissue damage. Which reply is the most accurate?",
+   "correct": "Pain is a personal experience and her report is valid",
+   "wrong": [
+    {
+     "t": "Pain needs proven tissue damage before it is accepted",
+     "why": "The definition includes pain that only resembles the pain of tissue damage."
+    },
+    {
+     "t": "Pain is purely sensory and tests should be repeated",
+     "why": "Pain is both sensory and emotional; more tests cannot measure it."
+    },
+    {
+     "t": "Pain without a cause is psychological and not treated",
+     "why": "Psychological factors influence pain, but the pain is real and needs treatment."
+    }
+   ],
+   "why": "Pain is defined as an unpleasant sensory AND emotional experience, linked to, or resembling that linked to, actual or potential tissue damage. Damage does not need to be found. Pain is subjective, so the patient's own report must be respected.",
+   "key": "Pain is subjective: sensory + emotional, actual OR potential damage; respect the report.",
+   "slides": [
+    2,
+    3
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 58-year-old man with diabetes for 18 years has burning pain and tingling in both feet, worse at night. Touch and vibration sense are reduced up to the ankles. There is no wound or swelling. How is his pain classified by etiology?",
+   "correct": "Peripheral neuropathic pain",
+   "wrong": [
+    {
+     "t": "Central neuropathic pain",
+     "why": "Central pain comes from damage in the brain or spinal cord, for example after a stroke."
+    },
+    {
+     "t": "Somatic nociceptive pain",
+     "why": "Somatic pain comes from injured skin, muscle, bone or joint with a normal nervous system."
+    },
+    {
+     "t": "Visceral nociceptive pain",
+     "why": "Visceral pain comes from internal organs such as the bowel or heart."
+    }
+   ],
+   "why": "Burning and tingling with sensory loss mean that the nerves themselves are damaged, so the pain is neuropathic. The damage is in the long nerves of the feet from diabetes. This makes it peripheral and not central.",
+   "key": "Etiology: nociceptive (somatic, visceral) or neuropathic (peripheral, central).",
+   "slides": [
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 50-year-old woman had a right thalamic stroke five months ago. She now has constant burning pain in her left arm and leg. Nerve conduction studies are normal, and the joints and skin are healthy. Which type of pain is this?",
+   "correct": "Central neuropathic pain",
+   "wrong": [
+    {
+     "t": "Peripheral neuropathic pain",
+     "why": "This needs a lesion of a nerve or root, but the nerve studies are normal."
+    },
+    {
+     "t": "Somatic nociceptive pain",
+     "why": "There is no injury in the skin, muscles or joints of the painful side."
+    },
+    {
+     "t": "Visceral nociceptive pain",
+     "why": "Visceral pain comes from organs in the chest, abdomen or pelvis."
+    }
+   ],
+   "why": "The lesion is in the brain, in the thalamus, which is part of the pain pathway. Pain caused by damage to the central nervous system is central neuropathic pain. The normal nerve studies and healthy tissues exclude the other types.",
+   "key": "Burning pain after stroke or spinal cord injury = central neuropathic.",
+   "slides": [
+    10
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 44-year-old man had an inguinal hernia repair. The wound healed well, but eight months later he still has daily pain in the groin that is difficult to relieve. No recurrence is found. How should his pain be classified by duration?",
+   "correct": "Chronic, because it has lasted over 6 months",
+   "wrong": [
+    {
+     "t": "Acute, because it was started by an operation",
+     "why": "Surgery is a typical start for acute pain, but the class depends on duration, now eight months."
+    },
+    {
+     "t": "Acute, because the original cause is known",
+     "why": "A known cause does not make pain acute; acute pain ends when the cause is treated."
+    },
+    {
+     "t": "Chronic, because the pain is of severe intensity",
+     "why": "Intensity is a separate classification (mild, moderate, severe)."
+    }
+   ],
+   "why": "Acute pain starts suddenly, lasts 6 months or less and goes away when the cause is treated. His pain has continued for eight months after healing and is hard to relieve. This fits chronic pain, and poorly treated acute pain is one way it develops.",
+   "key": "Acute: 6 months or less, stops when cause is treated. Chronic: more than 6 months.",
+   "slides": [
+    8,
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide uses 6 months. The IASP and ICD-11 definition of chronic pain is pain lasting more than 3 months."
+  },
+  {
+   "n": 5,
+   "stem": "A 22-year-old football player sprains his ankle. It is swollen and painful, and he is given ibuprofen. The drug works at the injured tissue, where the painful stimulus is changed into a nerve signal. Which step of the pain pathway does it mainly block?",
+   "correct": "Transduction",
+   "wrong": [
+    {
+     "t": "Transmission",
+     "why": "This is the travel of the signal along the nerve to the spinal cord; local anesthetics block it."
+    },
+    {
+     "t": "Modulation",
+     "why": "This is the change of the signal in the spinal cord by opioids, alpha-2 agonists or ketamine."
+    },
+    {
+     "t": "Perception",
+     "why": "This is the awareness of pain in the brain; opioids and general anesthetics act here."
+    }
+   ],
+   "why": "Transduction is the change of a noxious stimulus into an electrical signal at the peripheral nociceptors. NSAIDs reduce the inflammatory chemicals that activate these nociceptors. They therefore act at the first step of the pathway.",
+   "key": "Pathway: transduction (NSAIDs) -> transmission (local anesthetics) -> modulation -> perception.",
+   "slides": [
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "After major spine surgery, a 47-year-old woman receives low-dose ketamine. The aim is to block NMDA receptors in the dorsal horn so that pain signals are weakened before they go up to the brain. Which step of the pain pathway is the target?",
+   "correct": "Modulation",
+   "wrong": [
+    {
+     "t": "Transduction",
+     "why": "This happens at the peripheral nociceptors, where NSAIDs work."
+    },
+    {
+     "t": "Transmission",
+     "why": "This is conduction along the nerve fibres, blocked by local anesthetics."
+    },
+    {
+     "t": "Perception",
+     "why": "This happens in the brain, after the signal has already passed the spinal cord."
+    }
+   ],
+   "why": "Modulation is the step where pain signals are made weaker or stronger in the spinal cord. NMDA receptor antagonists, opioids and alpha-2 agonists act here. Descending inhibitory pathways from the brainstem act at the same place.",
+   "key": "Dorsal horn = modulation: opioids, alpha-2 agonists, NMDA antagonists.",
+   "slides": [
+    4,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 61-year-old man has pain from bone metastases. He takes regular paracetamol and ibuprofen at full doses, but his pain is still 5 out of 10. He has never taken an opioid. According to the analgesic ladder, what should be added next?",
+   "correct": "A weak opioid such as codeine",
+   "wrong": [
+    {
+     "t": "A strong opioid such as morphine",
+     "why": "Strong opioids are step 3, when weak opioids are not enough or pain is severe."
+    },
+    {
+     "t": "An intrathecal morphine pump",
+     "why": "Pumps are for step 4, after strong opioids by simple routes have failed."
+    },
+    {
+     "t": "A second NSAID such as naproxen",
+     "why": "Two NSAIDs together increase side effects without extra pain relief."
+    }
+   ],
+   "why": "Non-opioids and NSAIDs are step 1 of the ladder. When pain continues, step 2 is to add a weak opioid and keep the step 1 drug. His pain is moderate, so this is the right next step.",
+   "key": "Ladder: 1 non-opioid/NSAID, 2 weak opioid, 3 strong opioid, 4 interventional (block, epidural, pump).",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "For cancer pain, the WHO 2018 guideline no longer uses strict steps, and many experts go directly to low-dose morphine. The slide follows the stepladder."
+  },
+  {
+   "n": 8,
+   "stem": "A 66-year-old woman with pancreatic cancer has severe upper abdominal pain. She takes high-dose oral morphine, uses a fentanyl patch and also takes paracetamol. Her pain stays 8 out of 10 and she is very drowsy. What is the best next step?",
+   "correct": "Refer for a neurolytic nerve block",
+   "wrong": [
+    {
+     "t": "Change to regular oral codeine",
+     "why": "This moves her down to a weak opioid (step 2) when the strong ones have failed."
+    },
+    {
+     "t": "Add a second fentanyl skin patch",
+     "why": "More opioid will make the drowsiness worse with little extra benefit."
+    },
+    {
+     "t": "Stop opioids and give ibuprofen",
+     "why": "This returns to step 1 and would leave severe cancer pain untreated."
+    }
+   ],
+   "why": "Strong opioids have failed and are causing side effects, so she needs step 4 of the ladder. Step 4 is interventional: nerve blocks, neurolytic blocks, epidurals, pumps and spinal stimulators. A block can reduce the pain and allow lower opioid doses.",
+   "key": "Strong opioid fails or causes side effects -> step 4, interventional techniques.",
+   "slides": [
+    17,
+    19
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 4-year-old girl is in the ward after appendectomy. She is awake and calm but cannot count and does not understand the words mild or moderate. The nurse wants the child to rate her own pain. Which tool is most suitable?",
+   "correct": "Wong-Baker FACES scale",
+   "wrong": [
+    {
+     "t": "0-10 numeric rating scale",
+     "why": "This needs understanding of numbers, which she does not have yet."
+    },
+    {
+     "t": "Visual analogue scale line",
+     "why": "Marking a point on a line is too abstract for a young child."
+    },
+    {
+     "t": "Verbal pain intensity scale",
+     "why": "This needs understanding of words such as mild, moderate and severe."
+    }
+   ],
+   "why": "The best tool depends on the patient. The FACES scale shows six faces from no hurt to hurts worst, and the child only points to one. Numeric, visual analogue and verbal scales suit older children and adults who can communicate.",
+   "key": "Young child or language problem = FACES; able adult = numeric 0-10 scale.",
+   "slides": [
+    3,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 35-year-old man has severe pain after femur surgery. The ward has a clear pain protocol, morphine is available, and he asks for it. The nurse has time but gives only half of the dose because she is afraid he will become addicted. Which barrier to pain control is this?",
+   "correct": "A staff-related barrier",
+   "wrong": [
+    {
+     "t": "A patient-related barrier",
+     "why": "This would be the patient refusing analgesia from fear of addiction, side effects or stigma."
+    },
+    {
+     "t": "A system-related barrier",
+     "why": "This would be a missing protocol or limited access to analgesics or service."
+    },
+    {
+     "t": "A disease-related barrier",
+     "why": "The type of injury is not the reason that the treatment is limited here."
+    }
+   ],
+   "why": "The wrong fear of addiction comes from the nurse, not from the patient. False concerns about addiction and overdose, lack of knowledge and heavy workload are staff-related barriers. Education of the staff is the solution.",
+   "key": "Fear of addiction: in the nurse or doctor = staff barrier; in the patient = patient barrier.",
+   "slides": [
+    6,
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A healthy 64-year-old woman has just had a total knee replacement. The team wants good pain control with as little opioid as possible, so that she can walk early. Which plan is the best example of multimodal analgesia?",
+   "correct": "Paracetamol, celecoxib and a nerve block",
+   "wrong": [
+    {
+     "t": "Morphine, fentanyl and a pethidine dose",
+     "why": "These are three opioids with the same action, so side effects add up."
+    },
+    {
+     "t": "Ibuprofen, celecoxib and ketorolac tablets",
+     "why": "These are all NSAIDs; together they harm the stomach and kidneys without extra benefit."
+    },
+    {
+     "t": "Morphine infusion with higher daily doses",
+     "why": "One opioid at rising doses is single-drug treatment and causes sedation and nausea."
+    }
+   ],
+   "why": "Multimodal analgesia combines drugs and techniques that act at DIFFERENT points of the pain pathway. Paracetamol, an anti-inflammatory drug and a nerve block work together, so each dose can be lower. No single therapy is better than a good combination.",
+   "key": "Multimodal = different mechanisms together, less opioid, fewer side effects.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 48-year-old teacher has had low back pain for three years without a surgical cause. He avoids all activity because he is afraid of making it worse, and he feels hopeless. He asks for a psychological treatment without drugs. Which option fits best?",
+   "correct": "Cognitive-behavioral therapy",
+   "wrong": [
+    {
+     "t": "Transcutaneous nerve stimulation",
+     "why": "TENS is a physical therapy: it treats with skin electrodes, not with thoughts and behaviour."
+    },
+    {
+     "t": "Trigger point injection therapy",
+     "why": "This is an interventional technique and uses a needle with a drug."
+    },
+    {
+     "t": "Radiofrequency nerve ablation",
+     "why": "This is an interventional technique that destroys a small nerve with heat."
+    }
+   ],
+   "why": "His fear, avoidance and hopelessness are making the pain worse. Cognitive-behavioral therapy is a psychotherapy that changes these thoughts and behaviours. Other psychotherapies are hypnosis, biofeedback, relaxation and family or group therapy.",
+   "key": "Non-drug options: psychotherapy (CBT), physical therapy (exercise, TENS), occupational therapy, acupuncture.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 12
+}

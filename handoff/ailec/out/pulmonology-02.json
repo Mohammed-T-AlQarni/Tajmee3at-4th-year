@@ -4,6 +4,7 @@
  "slide_count": 30,
  "questions": [
   {
+   "n": 1,
    "stem": "A 59-year-old taxi driver dozes at red lights and had a minor crash last month. He wakes at night choking, and his wife hears loud snoring that stops and then restarts with a gasp. What is the underlying mechanism of his disorder?",
    "correct": "Repeated collapse of the upper airway in sleep",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 47-year-old woman has daytime naps, loud snoring and poor concentration. BMI is 38 kg/m², waist 112 cm, neck 43 cm (17 inches) and blood pressure 146/92 mmHg. Which of these measurements is the strongest predictor of OSA?",
    "correct": "Neck circumference",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 50-year-old man with proven OSA asks why he developed it. He weighs 124 kg (BMI 40), smokes five cigarettes a day, has seasonal nasal congestion, and his father snores. Which is the most important risk factor to treat?",
    "correct": "Obesity",
    "wrong": [
@@ -94,6 +97,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 55-year-old man snores loudly, feels tired and is treated for hypertension. His wife has seen him stop breathing. His STOP-Bang score is 6. Which investigation is the gold standard to confirm the diagnosis?",
    "correct": "Overnight polysomnography",
    "wrong": [
@@ -124,6 +128,7 @@
    "note": "Guidelines (AASM) also accept home sleep apnea testing in uncomplicated adults with a high chance of moderate to severe OSA. Polysomnography is still the gold standard."
   },
   {
+   "n": 5,
    "stem": "A 48-year-old man has a sleep study. He spent 8 hours in bed and slept for 6 hours. The report lists 45 apneas, 75 hypopneas and 60 respiratory effort-related arousals. What are his apnea-hypopnea index (AHI) and severity?",
    "correct": "AHI 20/h, moderate",
    "wrong": [
@@ -151,6 +156,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "During a sleep study, a 44-year-old woman has an event lasting 14 seconds. Airflow falls by 45% but does not stop, and oxygen saturation drops from 95% to 91%. How should this event be scored?",
    "correct": "Hypopnea",
    "wrong": [
@@ -177,6 +183,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 60-year-old man has polysomnography. For 25 seconds the airflow trace is flat, while the chest and abdominal belts keep moving with growing effort. Saturation falls to 84%, then he snorts and airflow returns. Which event is shown?",
    "correct": "Obstructive apnea",
    "wrong": [
@@ -209,6 +216,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 52-year-old man with BMI 36 and marked daytime sleepiness has an AHI of 46/h on polysomnography. His awake PaCO2 is 39 mmHg. He has already been advised to lose weight. What is the most appropriate treatment now?",
    "correct": "Continuous positive airway pressure",
    "wrong": [
@@ -236,6 +244,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 46-year-old woman with BMI 44 snores, gasps at night and is breathless after walking one block. Lungs are clear and spirometry shows no obstruction. Awake blood gas on air: pH 7.36, PaCO2 54 mmHg, bicarbonate 31 mEq/L, PaO2 63 mmHg. What is the diagnosis?",
    "correct": "Obesity hypoventilation syndrome",
    "wrong": [
@@ -267,6 +276,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 39-year-old man with BMI 37 has nocturnal choking, snoring and an AHI of 24/h. The clinic wants a simple blood test to decide whether obesity hypoventilation is also likely. Which result makes it unlikely?",
    "correct": "Serum bicarbonate of 24 mEq/L",
    "wrong": [
@@ -296,6 +306,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 42-year-old woman with BMI 48 has exertional breathlessness. TLC and FVC are mildly low, FEV1/FVC is 0.84, DLCO is 102% of predicted, and expiratory reserve volume is very low. HRCT shows normal lung tissue. What best explains these results?",
    "correct": "Restriction due to her obesity",
    "wrong": [
@@ -324,6 +335,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 49-year-old man takes three antihypertensive drugs, but his blood pressure is still 158/98 mmHg. He is obese, wakes with headaches, passes urine three times a night and falls asleep in meetings. Potassium and creatinine are normal. What is the most likely secondary cause?",
    "correct": "Obstructive sleep apnea",
    "wrong": [
@@ -355,6 +367,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 45-year-old man with OSA has had bigger shoe and ring sizes over 5 years. He also has a large tongue, a prominent jaw, widely spaced teeth and new diabetes. Which condition is most likely behind his sleep apnea?",
    "correct": "Acromegaly",
    "wrong": [
@@ -386,6 +399,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 57-year-old woman with newly diagnosed severe OSA lists several complaints from the last year. Which one is NOT explained by her sleep disorder and needs a separate assessment?",
    "correct": "Ringing in both ears",
    "wrong": [
@@ -414,6 +428,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "In a sleep laboratory, a volunteer is in the last third of the night. The EEG shows sawtooth waves, the chin EMG is almost flat, and there are quick eye movements. When woken, he reports a vivid dream. Which sleep stage was recorded?",
    "correct": "REM sleep",
    "wrong": [
@@ -440,5 +455,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

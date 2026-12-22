@@ -1,0 +1,332 @@
+{
+ "lecture_id": "clinical-pharmacology-04",
+ "title": "Drug information safety guards",
+ "slide_count": 38,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A new antibiotic has just been registered. The infectious disease department asks for it to be added to the hospital's list of approved drugs. The evidence, safety and cost have been summarized. Which body takes the final decision?",
+   "correct": "Pharmacy and therapeutics committee",
+   "wrong": [
+    {
+     "t": "Drug information and poison center",
+     "why": "Its pharmacist evaluates the drug and prepares the data, but does not take the final decision."
+    },
+    {
+     "t": "Infectious disease department",
+     "why": "The department can request the drug, but it cannot add it to the list by itself."
+    },
+    {
+     "t": "Medication use evaluation team",
+     "why": "This team studies how a drug is used; it does not decide what is on the list."
+    }
+   ],
+   "why": "Adding a drug to the hospital list means a change in the formulary. The drug information pharmacist evaluates safety, efficacy, registration status and cost. The P&T committee then decides, because it develops, manages, updates and administers the formulary.",
+   "key": "Adding a drug to the formulary: P&T committee decides.",
+   "slides": [
+    8,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252c-37",
+    "f4-p078a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A pulmonologist wants to give tranexamic acid by nebulizer to a man with hemoptysis. The drug is on the hospital formulary, but it is approved by the FDA only for oral and intravenous use. Which process must the doctor follow?",
+   "correct": "Unlicensed use request",
+   "wrong": [
+    {
+     "t": "Non-formulary drug request",
+     "why": "This is for a drug that is not on the hospital list; tranexamic acid is on it."
+    },
+    {
+     "t": "Medication use evaluation",
+     "why": "This reviews how a drug is used over time; it is not a request for one patient."
+    },
+    {
+     "t": "Adverse reaction report",
+     "why": "No harmful reaction has happened."
+    }
+   ],
+   "why": "The drug is available in the hospital, but the route is not approved. Use for another indication, route or dosage form than the FDA approved is unlicensed, or off-label, use. The consultant requests it, the drug information pharmacist reviews the data, and the pharmacy director approves it.",
+   "key": "On the formulary but new route, dose form or indication: unlicensed use request.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252c-38"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A nephrologist wants to treat one patient with a new potassium binder. The drug is FDA-approved for his condition, but it is not on the hospital's list of approved drugs. The listed alternative caused severe vomiting. Which process fits this situation?",
+   "correct": "Non-formulary drug request",
+   "wrong": [
+    {
+     "t": "Unlicensed use request",
+     "why": "The indication and route are FDA-approved, so this is not off-label use."
+    },
+    {
+     "t": "Medication use evaluation",
+     "why": "This examines the use of a drug in many patients, not one patient's need."
+    },
+    {
+     "t": "Medication restriction policy",
+     "why": "This limits who may use a drug that is already on the list."
+    }
+   ],
+   "why": "The key point is that the drug is not on the list, although its use is approved. This is a non-formulary request. It can be accepted here because the patient had an adverse reaction to the formulary alternative.",
+   "key": "Approved use, but not on the hospital list: non-formulary request.",
+   "slides": [
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252c-40"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "The use of an expensive intravenous immunoglobulin has tripled in one year. Several wrong doses were also reported. The hospital starts a systematic, criteria-based review of how the drug is prescribed in order to improve its use. What is this process called?",
+   "correct": "Medication use evaluation",
+   "wrong": [
+    {
+     "t": "Formulary review process",
+     "why": "This decides which drugs are on the list; it does not audit how one drug is prescribed."
+    },
+    {
+     "t": "Adverse reaction reporting",
+     "why": "This records harmful reactions; here the problem is consumption and wrong doses."
+    },
+    {
+     "t": "Prior authorization review",
+     "why": "This is an approval step before a drug is given to a patient, not an audit."
+    }
+   ],
+   "why": "The review is systematic, criteria-based and about one drug, which defines a medication use evaluation. Rising use of an expensive drug and repeated wrong doses are two of its red flags. Others are more safety reports and lack of efficacy.",
+   "key": "MUE red flags: rising use of an expensive drug, safety reports, wrong doses, lack of efficacy.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252c-39"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "Ten minutes after the first normal dose of ceftriaxone, a 34-year-old woman develops a generalized itchy rash. She needs intravenous chlorpheniramine and hydrocortisone, and she recovers. What should the ward team do next for the safety system?",
+   "correct": "Report it as an adverse drug reaction",
+   "wrong": [
+    {
+     "t": "Request it as a non-formulary drug",
+     "why": "This is for obtaining a drug that is not on the list, not for reporting harm."
+    },
+    {
+     "t": "Record it as a medication dosing error",
+     "why": "The dose was normal, so this is not a dosing error."
+    },
+    {
+     "t": "Wait for another case before reporting",
+     "why": "Every suspected reaction is reported; waiting puts other patients at risk."
+    }
+   ],
+   "why": "A harmful, unintended response at a normal dose is an adverse drug reaction. The need for an antihistamine or a steroid to treat it is a red flag that should trigger a report. Reporting is the duty of all healthcare professionals, not only the pharmacist.",
+   "key": "Antidote, antihistamine or steroid needed after a drug: report an ADR.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A pharmacist reviews four incidents from the last month. Which one meets the definition of an adverse drug reaction?",
+   "correct": "Lip swelling after a usual lisinopril dose",
+   "wrong": [
+    {
+     "t": "Liver failure after 20 g of paracetamol",
+     "why": "This is an overdose; an ADR occurs at doses normally used in humans."
+    },
+    {
+     "t": "Low glucose after a tenfold insulin error",
+     "why": "This is a medication error, because the dose was not a normal one."
+    },
+    {
+     "t": "High glucose after missed insulin doses",
+     "why": "This comes from not taking the drug, not from a response to it."
+    }
+   ],
+   "why": "An adverse drug reaction is noxious and unintended, and it occurs at doses normally used for prevention, diagnosis or treatment. Lip swelling after a usual dose of lisinopril fits all of these points. The other events come from an overdose, an error or missed doses.",
+   "key": "ADR = harmful + unintended + normal dose.",
+   "slides": [
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "To protect meropenem from overuse, a hospital policy says that it can be prescribed only by infectious disease consultants. Other doctors must call them first. The policy was approved by the pharmacy and therapeutics committee. Which type of medication restriction is this?",
+   "correct": "Specialty restriction",
+   "wrong": [
+    {
+     "t": "Indication restriction",
+     "why": "This limits the diseases for which a drug can be used, not who prescribes it."
+    },
+    {
+     "t": "Dosage form restriction",
+     "why": "This limits the form of the drug, such as tablet or injection."
+    },
+    {
+     "t": "Route restriction",
+     "why": "This limits how the drug is given, not who prescribes it."
+    }
+   ],
+   "why": "The policy limits who may prescribe, so it is a restriction by specialty. The other types limit the indication, or the dose, route and dosage form. All of them are approved by the P&T committee to make drug use efficient and effective.",
+   "key": "Restriction types: specialty (who), indication (why), dose/route/form (how).",
+   "slides": [
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p252c-39"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "An ENT consultant wants to use mitomycin C on the surgical site of a child with choanal atresia, which is not an approved use. The drug information pharmacist has reviewed the evidence, dose and route. Whose approval is needed before the drug is given?",
+   "correct": "The pharmacy director",
+   "wrong": [
+    {
+     "t": "The hospital director",
+     "why": "General administration does not approve each unlicensed request."
+    },
+    {
+     "t": "The nursing director",
+     "why": "Nurses give the drug after approval, but nursing does not approve the request."
+    },
+    {
+     "t": "The surgery director",
+     "why": "A clinical department may start the request, but it cannot approve it."
+    }
+   ],
+   "why": "Unlicensed use follows a fixed path. The treating consultant makes the request, the drug information pharmacist reviews it extensively, and the pharmacy director approves it. The P&T committee sees such requests later, in an annual report.",
+   "key": "Unlicensed use: consultant requests, drug information pharmacist reviews, pharmacy director approves.",
+   "slides": [
+    16,
+    17,
+    29,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p252c-38"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 50-year-old man is diagnosed with type 2 diabetes in the outpatient clinic and has not taken any drug yet. The consultant requests semaglutide, which is not on the hospital formulary. What is the most appropriate response to this request?",
+   "correct": "Advise first-line formulary drugs first",
+   "wrong": [
+    {
+     "t": "Approve it since a consultant asked",
+     "why": "The rank of the doctor is not a criterion; each request is evaluated."
+    },
+    {
+     "t": "Approve it as an unlicensed medicine",
+     "why": "Type 2 diabetes is an approved indication, so this is not unlicensed use."
+    },
+    {
+     "t": "Refuse all non-formulary requests",
+     "why": "The system allows exceptions when the listed drugs fail or do not suit the patient."
+    }
+   ],
+   "why": "The patient has not tried the recommended first-line drugs on the formulary. A chronic outpatient drug also means a lifelong supply at a high cost. The pharmacist evaluates the request and recommends a suitable formulary alternative to the doctor.",
+   "key": "Non-formulary drugs come after formulary alternatives have failed, caused harm or are not suitable.",
+   "slides": [
+    15,
+    31,
+    32,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p252c-40"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A hospital has both a printed drug formulary and an electronic one. A doctor finds two different dose restrictions for the same drug in them. Why should the electronic version be preferred?",
+   "correct": "It gives the most timely updates",
+   "wrong": [
+    {
+     "t": "It is written by the drug companies",
+     "why": "The formulary is managed by the P&T committee, not by companies."
+    },
+    {
+     "t": "It lists all registered medicines",
+     "why": "A formulary lists only the drugs selected for the hospital."
+    },
+    {
+     "t": "It needs no committee approval",
+     "why": "Both versions follow the decisions of the P&T committee."
+    }
+   ],
+   "why": "A formulary is a continuously updated list, and restrictions can change at any time. An electronic formulary can be changed at once, while a printed copy becomes old. For this reason the electronic one is the most up to date.",
+   "key": "Electronic formulary = most up to date.",
+   "slides": [
+    8,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A medication use evaluation of vancomycin shows that many patients had no drug level measured. The team wants a structured method to find the area for improvement, make a plan and test it. Which tool is commonly used to present and act on these findings?",
+   "correct": "FOCUS-PDCA cycle",
+   "wrong": [
+    {
+     "t": "Prior authorization rule",
+     "why": "This is a utilization rule: approval is needed before the drug is supplied."
+    },
+    {
+     "t": "Step therapy protocol",
+     "why": "This is a utilization rule: try the first drug before the next one."
+    },
+    {
+     "t": "Quantity limit policy",
+     "why": "This is a utilization rule that limits how much of a drug is supplied."
+    }
+   ],
+   "why": "A medication use evaluation is a performance improvement tool. Its findings are often placed in the FOCUS-PDCA form: find, organize, clarify, understand and select, then plan, do, check and act. This turns a finding into a tested change.",
+   "key": "MUE findings: FOCUS-PDCA (Plan, Do, Check, Act).",
+   "slides": [
+    13,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 11
+}

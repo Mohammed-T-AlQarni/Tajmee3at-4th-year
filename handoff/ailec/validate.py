@@ -12,10 +12,23 @@ for i in ids:
     except Exception as e: print(i,'CANNOT LOAD',e); bad+=1; continue
     if i not in LEC: E.append('unknown lecture id')
     q=d.get('questions',[])
-    if not 8<=len(q)<=22: E.append(f'{len(q)} questions (want 10-20)')
+    if not 8<=len(q)<=26: E.append(f'{len(q)} questions (want 10-20, max 26 with pictures)')
+    ns=[x.get('n') for x in q]
+    if None in ns or len(set(ns))!=len(ns): E.append('every question needs its own number n')
+    elif max(ns)>d.get('max_n',0): E.append('update max_n')
     longest=0; seen=set()
     for n,x in enumerate(q,1):
         t=f'Q{n}'
+        P=x.get('pics') or []; PA=x.get('pics_after') or []
+        if len(P)>3: E.append(f'{t}: more than 3 pictures')
+        for p in P+PA:
+            fp=f"{R}/pics/{i}/{p.get('f')}.jpg"
+            if not os.path.exists(fp): E.append(f'{t}: picture file missing {fp}')
+            if not p.get('cap'): E.append(f'{t}: picture needs a neutral caption')
+        for p in P:
+            c=tok(p.get('cap','')) & tok(x.get('correct',''))
+            if c: W.append(f'{t}: caption shares words with the answer {sorted(c)}')
+        if not P and re.search(r'\b(is|are|as) shown\b|(image|picture|photo\w*|film) (below|above)',x.get('stem','')): W.append(f'{t}: stem says "shown" but has no picture')
         for k in ('stem','correct','wrong','why','slides','key','tag'):
             if not x.get(k): E.append(f'{t}: missing {k}')
         if any(not x.get(k) for k in ('stem','correct','wrong')): continue
@@ -37,12 +50,12 @@ for i in ids:
             if f'[{p}]' not in PAST: E.append(f'{t}: unknown past id {p}')
         if not all(isinstance(s,int) for s in x['slides']): E.append(f'{t}: slides must be numbers')
         if re.search(r'according to the (lecture|slide)|in the lecture',x['stem'],re.I): E.append(f'{t}: stem mentions the lecture')
-        if len(x['stem'].split())<12: W.append(f'{t}: stem very short')
+        if len(x['stem'].split())<(7 if x.get('pics') else 12): W.append(f'{t}: stem very short')
         if x['stem'] in seen: E.append(f'{t}: repeated stem')
         seen.add(x['stem'])
         if re.search(r'\b[Oo]ption [A-D]\b|\b\([A-D]\)',x['why']): E.append(f'{t}: why refers to letters')
     if q and longest/len(q)>0.35: E.append(f'correct option is the longest in {longest}/{len(q)} questions (max 35%)')
-    c=sum(1 for x in q if len(x.get('stem','').split())>=22)
+    c=sum(1 for x in q if len(x.get('stem','').split())>=(13 if x.get('pics') else 22))
     if q and c/len(q)<0.6: E.append(f'only {c}/{len(q)} stems are case-like length (>=22 words); want 60%+')
     print(i,len(q),'OK' if not E else 'FAIL',*['\n   E '+e for e in E],*['\n   w '+e for e in W]); bad+=bool(E)
 sys.exit(1 if bad else 0)

@@ -4,6 +4,7 @@
  "slide_count": 38,
  "questions": [
   {
+   "n": 1,
    "stem": "A new antibiotic has just been registered. The infectious disease department asks for it to be added to the hospital's list of approved drugs. The evidence, safety and cost have been summarized. Which body takes the final decision?",
    "correct": "Pharmacy and therapeutics committee",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A pulmonologist wants to give tranexamic acid by nebulizer to a man with hemoptysis. The drug is on the hospital formulary, but it is approved by the FDA only for oral and intravenous use. Which process must the doctor follow?",
    "correct": "Unlicensed use request",
    "wrong": [
@@ -63,6 +65,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A nephrologist wants to treat one patient with a new potassium binder. The drug is FDA-approved for his condition, but it is not on the hospital's list of approved drugs. The listed alternative caused severe vomiting. Which process fits this situation?",
    "correct": "Non-formulary drug request",
    "wrong": [
@@ -91,6 +94,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "The use of an expensive intravenous immunoglobulin has tripled in one year. Several wrong doses were also reported. The hospital starts a systematic, criteria-based review of how the drug is prescribed in order to improve its use. What is this process called?",
    "correct": "Medication use evaluation",
    "wrong": [
@@ -120,6 +124,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "Ten minutes after the first normal dose of ceftriaxone, a 34-year-old woman develops a generalized itchy rash. She needs intravenous chlorpheniramine and hydrocortisone, and she recovers. What should the ward team do next for the safety system?",
    "correct": "Report it as an adverse drug reaction",
    "wrong": [
@@ -147,6 +152,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A pharmacist reviews four incidents from the last month. Which one meets the definition of an adverse drug reaction?",
    "correct": "Lip swelling after a usual lisinopril dose",
    "wrong": [
@@ -173,6 +179,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "To protect meropenem from overuse, a hospital policy says that it can be prescribed only by infectious disease consultants. Other doctors must call them first. The policy was approved by the pharmacy and therapeutics committee. Which type of medication restriction is this?",
    "correct": "Specialty restriction",
    "wrong": [
@@ -201,6 +208,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "An ENT consultant wants to use mitomycin C on the surgical site of a child with choanal atresia, which is not an approved use. The drug information pharmacist has reviewed the evidence, dose and route. Whose approval is needed before the drug is given?",
    "correct": "The pharmacy director",
    "wrong": [
@@ -232,6 +240,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 50-year-old man is diagnosed with type 2 diabetes in the outpatient clinic and has not taken any drug yet. The consultant requests semaglutide, which is not on the hospital formulary. What is the most appropriate response to this request?",
    "correct": "Advise first-line formulary drugs first",
    "wrong": [
@@ -263,6 +272,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A hospital has both a printed drug formulary and an electronic one. A doctor finds two different dose restrictions for the same drug in them. Why should the electronic version be preferred?",
    "correct": "It gives the most timely updates",
    "wrong": [
@@ -290,6 +300,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A medication use evaluation of vancomycin shows that many patients had no drug level measured. The team wants a structured method to find the area for improvement, make a plan and test it. Which tool is commonly used to present and act on these findings?",
    "correct": "FOCUS-PDCA cycle",
    "wrong": [
@@ -316,5 +327,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 11
 }

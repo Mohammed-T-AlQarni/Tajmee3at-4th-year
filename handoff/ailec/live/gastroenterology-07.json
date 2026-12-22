@@ -1,0 +1,427 @@
+{
+ "lecture_id": "gastroenterology-07",
+ "title": "Acute pancreatitis",
+ "slide_count": 34,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 52-year-old man has had severe constant epigastric pain through to his back since last night, with vomiting. He is stable with epigastric tenderness. Serum lipase is 110 U/L (normal up to 60). ECG, troponin and erect chest X-ray are normal. Which test is best to confirm acute pancreatitis now?",
+   "correct": "Contrast-enhanced abdominal CT",
+   "wrong": [
+    {
+     "t": "Upper gastrointestinal endoscopy",
+     "why": "Endoscopy looks for ulcers. It has no role in the diagnosis or first treatment of acute pancreatitis."
+    },
+    {
+     "t": "Endoscopic retrograde study (ERCP)",
+     "why": "ERCP treats stones in the bile duct. It is invasive and can itself cause pancreatitis."
+    },
+    {
+     "t": "Serum C-reactive protein level",
+     "why": "CRP helps to predict severity. It is not one of the diagnostic criteria."
+    }
+   ],
+   "why": "Two of three criteria are needed: typical pain, lipase or amylase at least 3 times the upper limit, and typical imaging. His pain is typical, but his lipase is less than 3 times normal. Imaging can supply the second criterion, and CT is indicated when the diagnosis is uncertain.",
+   "key": "Diagnosis = 2 of 3: typical pain, enzymes ≥3 times normal, imaging. CT only if there is doubt.",
+   "slides": [
+    13,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p082b-88",
+    "b12-p054a",
+    "pr-rad3-p011-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 47-year-old man who drinks heavily comes to the clinic after 5 days of epigastric pain that goes to his back. The pain is now less, but he still vomits. Serum amylase is 95 U/L (normal up to 110). Which blood test is most useful to support acute pancreatitis at this stage?",
+   "correct": "Serum lipase",
+   "wrong": [
+    {
+     "t": "Repeat amylase",
+     "why": "Amylase has already returned to normal, so a second sample will not help."
+    },
+    {
+     "t": "Serum calcium",
+     "why": "Low calcium can occur in severe disease, but it does not make the diagnosis."
+    },
+    {
+     "t": "Serum glucose",
+     "why": "High glucose reflects beta-cell damage and severity. It is not specific."
+    }
+   ],
+   "why": "Lipase rises earlier and stays raised for longer than amylase, so it is the better test in patients who come late. It is also more sensitive in pancreatitis due to alcohol. A normal amylase does not exclude the diagnosis here.",
+   "key": "Late presentation or alcohol: use lipase, not amylase.",
+   "slides": [
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p081a-20",
+    "b3-p081a-22",
+    "b3-p057a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 50-year-old woman is admitted with acute pancreatitis. Her admission blood results are all abnormal. Which of these results adds a point when you assess the severity of her attack on admission?",
+   "correct": "White cell count of 18,500/mm³",
+   "wrong": [
+    {
+     "t": "Serum lipase level of 2,900 U/L",
+     "why": "The height of lipase confirms the diagnosis but does not reflect severity."
+    },
+    {
+     "t": "Serum amylase level of 1,800 U/L",
+     "why": "Amylase does not measure severity. It can be very high in a mild attack."
+    },
+    {
+     "t": "Alkaline phosphatase of 310 U/L",
+     "why": "This suggests bile duct obstruction, so it helps with the cause and not the severity."
+    }
+   ],
+   "why": "Ranson's admission criteria are age over 55 years, WBC over 16,000/mm³, glucose over 200 mg/dL, LDH over 350 IU/L and a raised AST. Pancreatic enzymes are not part of the score.",
+   "key": "Lipase and amylase diagnose pancreatitis; they do not grade it. WBC does.",
+   "slides": [
+    16,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p056b",
+    "g2-p064a",
+    "b3-p057a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 58-year-old man with alcoholic pancreatitis is reassessed 48 hours after admission with Ranson's criteria. Which new result adds a point to the 48-hour part of the score?",
+   "correct": "Serum calcium of 7.2 mg/dL",
+   "wrong": [
+    {
+     "t": "Blood glucose of 240 mg/dL",
+     "why": "Glucose over 200 mg/dL is counted on admission, not at 48 hours."
+    },
+    {
+     "t": "White cells of 17,500/mm³",
+     "why": "WBC over 16,000/mm³ belongs to the admission criteria."
+    },
+    {
+     "t": "Serum LDH level of 410 IU/L",
+     "why": "LDH over 350 IU/L is also an admission criterion."
+    }
+   ],
+   "why": "At 48 hours Ranson's score looks at the effects of fluid loss and organ damage. The items are a haematocrit fall over 10%, BUN rise over 5 mg/dL, calcium under 8 mg/dL, PaO2 under 60 mmHg, base deficit over 4 mEq/L and fluid deficit over 6 L.",
+   "key": "Ranson at 48 h: Hct, BUN, Ca, PaO2, base deficit, fluid. On admission: age, WBC, glucose, LDH, AST.",
+   "slides": [
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p056a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 44-year-old woman with gallstone pancreatitis has a creatinine of 2.3 mg/dL and low urine output 12 hours after admission. With IV fluids, her creatinine is 0.9 mg/dL after another 24 hours. CT shows no necrosis or fluid collection. How is her attack classified?",
+   "correct": "Moderately severe acute pancreatitis",
+   "wrong": [
+    {
+     "t": "Mild acute interstitial pancreatitis",
+     "why": "Mild disease has no organ failure at all, and she had acute kidney failure."
+    },
+    {
+     "t": "Severe acute pancreatitis",
+     "why": "This needs organ failure that lasts more than 48 hours."
+    },
+    {
+     "t": "Acute necrotizing pancreatitis",
+     "why": "CT shows no necrosis. This term describes the morphology and not the severity."
+    }
+   ],
+   "why": "Her organ failure was transient, because it resolved within 48 hours. Transient organ failure, or a local or systemic complication without persistent organ failure, is moderately severe pancreatitis. Persistent failure over 48 hours is severe.",
+   "key": "Organ failure: none = mild, under 48 h = moderately severe, over 48 h = severe.",
+   "slides": [
+    7,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 39-year-old woman with known gallstones has severe epigastric pain radiating to her back for 1 day. BP is 88/60 mmHg and pulse 118/min. There is guarding and a new bluish discoloration of the skin around the umbilicus. What does this skin change indicate?",
+   "correct": "Blood in the peritoneal cavity",
+   "wrong": [
+    {
+     "t": "Blood tracking along the flanks",
+     "why": "Retroperitoneal blood that reaches the flanks gives Grey-Turner sign, not umbilical bruising."
+    },
+    {
+     "t": "Bile leaking into the peritoneum",
+     "why": "A bile leak gives peritonitis and possibly jaundice, not a blue umbilicus."
+    },
+    {
+     "t": "Dilated veins of portal blockage",
+     "why": "Portal hypertension gives visible dilated veins around the umbilicus, not a bruise."
+    }
+   ],
+   "why": "Bluish discoloration around the umbilicus is Cullen sign, which results from haemoperitoneum. Grey-Turner sign is the colour change in the flanks from retroperitoneal blood. Both are uncommon and point to severe necrotizing pancreatitis.",
+   "key": "Cullen = umbilicus (haemoperitoneum). Grey-Turner = flanks (retroperitoneal blood). Both mean severe disease.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p046a-72",
+    "b12-p053a",
+    "pr-path3-p059-q32"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 41-year-old Saudi woman is admitted with a first attack of mild acute pancreatitis. The diagnosis is clear from her pain and a lipase of 1,400 U/L. She does not drink alcohol and takes no drugs. Which imaging test should she have in the first 24 hours?",
+   "correct": "Transabdominal ultrasound",
+   "wrong": [
+    {
+     "t": "Contrast-enhanced CT scan",
+     "why": "CT is not needed in all patients. It is for doubt, severe disease or a suspected local complication."
+    },
+    {
+     "t": "Magnetic resonance imaging",
+     "why": "MRI can show duct stones, but it is expensive and slow, so it is not the first test."
+    },
+    {
+     "t": "Erect abdominal radiograph",
+     "why": "A plain film may show a sentinel loop, but it misses most gallstones."
+    }
+   ],
+   "why": "Every patient with acute pancreatitis needs an abdominal ultrasound within 24 hours. The aim is to find the cause, not to make the diagnosis. It looks for gallstones, which are the commonest cause, for cholecystitis and for a dilated bile duct.",
+   "key": "All patients: ultrasound within 24 h, to look for gallstones and a dilated bile duct.",
+   "slides": [
+    20,
+    21,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p057b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 63-year-old woman with gallstone pancreatitis has a temperature of 39.2 °C, rigors and jaundice. Bilirubin is 7.8 mg/dL, WBC 19,000/mm³, and ultrasound shows a common bile duct of 12 mm. Fluids and antibiotics have been started. What is the best next step?",
+   "correct": "ERCP with sphincterotomy within 24 hours",
+   "wrong": [
+    {
+     "t": "MRCP to map the ducts within 72 hours",
+     "why": "MRCP shows stones but cannot remove them. Cholangitis needs drainage now."
+    },
+    {
+     "t": "Early laparoscopic cholecystectomy today",
+     "why": "The gallbladder is removed after recovery. Surgery today does not drain an infected duct safely."
+    },
+    {
+     "t": "Contrast CT to stage necrosis within 24 hours",
+     "why": "CT for necrosis is best at 48-72 hours, and it does not treat the infected duct."
+    }
+   ],
+   "why": "Fever with rigors, jaundice and a dilated bile duct mean ascending cholangitis on top of gallstone pancreatitis. This is the indication for urgent ERCP and sphincterotomy, in less than 24 hours. Cholecystectomy comes later.",
+   "key": "Gallstone pancreatitis + cholangitis = urgent ERCP within 24 h.",
+   "slides": [
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p058d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 36-year-old man has mild acute pancreatitis after heavy drinking. He is afebrile, with a pulse of 92/min and no organ failure. Which item on his admission plan is NOT indicated?",
+   "correct": "Prophylactic IV antibiotics",
+   "wrong": [
+    {
+     "t": "Goal-directed IV fluids",
+     "why": "Fluid resuscitation is the most important early treatment."
+    },
+    {
+     "t": "Parenteral opiate analgesia",
+     "why": "Pain is severe, and the lecture recommends a parenteral opiate."
+    },
+    {
+     "t": "Nil by mouth at the start",
+     "why": "Bowel rest is part of the initial plan until pain and vomiting settle."
+    }
+   ],
+   "why": "Mild pancreatitis is treated with nil by mouth, goal-directed fluids, analgesia and treatment of the cause. It is a sterile inflammation, so antibiotics have no role. They are used if there is infection, such as cholangitis or infected necrosis.",
+   "key": "Mild pancreatitis: NPO, fluids, analgesia, treat the cause. No antibiotics.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p058c"
+   ],
+   "note": "Current guidelines (ACG 2024, AGA 2018) advise early oral feeding, within 24-48 hours if tolerated, instead of long fasting."
+  },
+  {
+   "n": 10,
+   "stem": "A 49-year-old woman was admitted with mild gallstone pancreatitis. On day 4 she has no pain, eats normally and her liver tests are normal. Ultrasound shows several gallbladder stones and a normal bile duct. She is fit for surgery. What is the best plan to prevent another attack?",
+   "correct": "Cholecystectomy now that she has recovered",
+   "wrong": [
+    {
+     "t": "Sphincterotomy by ERCP before she goes home",
+     "why": "ERCP is for cholangitis or a duct stone. Her duct and liver tests are normal, and the gallbladder stones would remain."
+    },
+    {
+     "t": "A low-fat diet, with surgery if it happens again",
+     "why": "Waiting leaves a high risk of a second and possibly severe attack."
+    },
+    {
+     "t": "Ursodeoxycholic acid to dissolve the stones",
+     "why": "It is slow and often fails. It is not the treatment after biliary pancreatitis."
+    }
+   ],
+   "why": "The source of small stones is the gallbladder. All operable patients with gallstone pancreatitis or biliary sludge should have a cholecystectomy after recovery from the attack.",
+   "key": "Gallstone pancreatitis: remove the gallbladder after recovery in every operable patient.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p058d"
+   ],
+   "note": "Guidelines (AGA, IAP/APA) advise doing it in the same admission for mild disease."
+  },
+  {
+   "n": 11,
+   "stem": "A 54-year-old woman has her second attack of acute pancreatitis. She has a history of kidney stones and constipation. She does not drink alcohol, and ultrasound shows no gallstones. Calcium is 12.9 mg/dL (normal 8.5-10.5) and triglycerides are 140 mg/dL. What is the most likely cause?",
+   "correct": "Hypercalcaemia",
+   "wrong": [
+    {
+     "t": "Biliary sludge",
+     "why": "Gallstones and sludge are the commonest cause, but her ultrasound is clear and another cause is evident."
+    },
+    {
+     "t": "Hyperlipidaemia",
+     "why": "Her triglycerides are normal. Very high levels are needed to cause pancreatitis."
+    },
+    {
+     "t": "Autoimmune disease",
+     "why": "This is a rare cause. Nothing here suggests it, and it does not raise calcium."
+    }
+   ],
+   "why": "Kidney stones, constipation and a high calcium suggest primary hyperparathyroidism. Hypercalcaemia is one H in I GET SMASHED, and hypertriglyceridaemia is the other. Calcium usually falls during pancreatitis, so a high value is an important clue.",
+   "key": "No stones, no alcohol: check calcium and triglycerides (the two H's in I GET SMASHED).",
+   "slides": [
+    5,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 57-year-old man with severe acute pancreatitis develops painful muscle spasms in his hands on day 2. Calcium is 6.4 mg/dL with a normal magnesium. Which process in his abdomen explains these spasms?",
+   "correct": "Saponification of necrotic fat",
+   "wrong": [
+    {
+     "t": "Destruction of the beta cells",
+     "why": "Beta-cell damage lowers insulin and causes hyperglycaemia, not spasms."
+    },
+    {
+     "t": "Bleeding into the peritoneum",
+     "why": "This causes Cullen sign and shock. It is not the reason for low calcium."
+    },
+    {
+     "t": "Malabsorption of vitamin D",
+     "why": "This can occur in chronic pancreatitis over years, not on day 2."
+    }
+   ],
+   "why": "Muscle spasm with a low calcium is tetany. Enzymes released from the pancreas digest fat, and the free fatty acids bind calcium to form soaps. This saponification lowers serum calcium. A value under 8 mg/dL also counts in Ranson's score at 48 hours.",
+   "key": "Pancreatitis + tetany = hypocalcaemia from saponification of fat, a sign of severe disease.",
+   "slides": [
+    9,
+    16,
+    27,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 48-year-old man with severe acute pancreatitis becomes breathless on day 3. SpO2 is 82% on 10 L of oxygen and he breathes 36 times a minute. Chest X-ray shows diffuse bilateral alveolar shadowing with a normal heart size. JVP is not raised. Which complication has developed?",
+   "correct": "Acute respiratory distress syndrome",
+   "wrong": [
+    {
+     "t": "Left-sided pleural effusion",
+     "why": "An effusion is common in pancreatitis, but it gives dullness and basal opacity on one side."
+    },
+    {
+     "t": "Acute cardiogenic pulmonary oedema",
+     "why": "The normal heart size and JVP make heart failure unlikely."
+    },
+    {
+     "t": "Diaphragm splinting with atelectasis",
+     "why": "Pain and distension can cause basal collapse, but not diffuse alveolar shadowing."
+    }
+   ],
+   "why": "Inflammatory mediators enter the circulation and injure the lung capillaries. The result is severe hypoxaemia with diffuse alveolar shadowing, which is ARDS. It is the main pulmonary systemic complication and it needs intensive care.",
+   "key": "Severe pancreatitis + severe hypoxia + diffuse bilateral shadowing = ARDS.",
+   "slides": [
+    6,
+    18,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 45-year-old woman is recovering from gallstone pancreatitis. She has no fever or pain, but bilirubin remains 3.4 mg/dL on day 3. Ultrasound shows a 9 mm bile duct, and gas hides its lower end. Which test can best show a duct stone without the risk of causing pancreatitis?",
+   "correct": "Magnetic resonance cholangiography",
+   "wrong": [
+    {
+     "t": "Endoscopic retrograde cholangiography",
+     "why": "ERCP shows and removes stones, but it can cause pancreatitis. She has no cholangitis that needs it urgently."
+    },
+    {
+     "t": "Contrast-enhanced abdominal CT scan",
+     "why": "CT shows necrosis and collections well, but it can miss bile duct stones."
+    },
+    {
+     "t": "Repeat transabdominal ultrasonography",
+     "why": "Bowel gas already hid the lower duct, so a repeat scan is likely to fail again."
+    }
+   ],
+   "why": "MRI identifies stones in the bile duct and shows the pancreatic duct without entering it. ERCP is one of the causes of pancreatitis, so it is kept for patients who need treatment. The limits of MRI are its cost and long examination time.",
+   "key": "Duct stone suspected, no cholangitis: MRCP to diagnose. ERCP is to treat.",
+   "slides": [
+    5,
+    24,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

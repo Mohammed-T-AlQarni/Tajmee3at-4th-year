@@ -1,0 +1,503 @@
+{
+ "lecture_id": "urology-04",
+ "title": "Urolithiasis",
+ "slide_count": 45,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 44-year-old man with lymphoma started chemotherapy two weeks ago. He now has severe right loin-to-groin pain and microscopic haematuria. Plain KUB is normal, but non-contrast CT shows a 6 mm stone in the right ureter. Which urinary finding most likely led to this stone?",
+   "correct": "Persistently acidic urine",
+   "wrong": [
+    {
+     "t": "Persistently alkaline urine",
+     "why": "Alkaline urine favours struvite stones, made by urease-producing bacteria."
+    },
+    {
+     "t": "High urinary calcium level",
+     "why": "Hypercalciuria favours calcium oxalate stones, which are usually visible on KUB."
+    },
+    {
+     "t": "High urinary cystine level",
+     "why": "Cystine stones come from an inherited transport defect, not from chemotherapy."
+    }
+   ],
+   "why": "A stone seen on CT but not on KUB is radiolucent, so it is most likely uric acid. Chemotherapy for lymphoma or leukaemia breaks down many cells and raises urinary uric acid. Uric acid crystals form when the urine is persistently acidic.",
+   "key": "Not seen on KUB but seen on CT = uric acid stone = acidic urine (gout, chemotherapy).",
+   "slides": [
+    14,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p148b",
+    "sh-urology-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 57-year-old man with gout has a 9 mm stone in the left kidney. It is invisible on KUB but clear on CT. Urine pH is 5.1 and urine culture is negative. He has no pain, fever or hydronephrosis, and wishes to avoid a procedure. Which treatment can dissolve his stone?",
+   "correct": "Oral potassium citrate",
+   "wrong": [
+    {
+     "t": "Oral ascorbic acid",
+     "why": "Vitamin C in megadoses is a risk factor for stones and does not raise urine pH."
+    },
+    {
+     "t": "Oral acetazolamide",
+     "why": "Acetazolamide is listed among the drugs that promote stone formation."
+    },
+    {
+     "t": "Oral alpha-blockers",
+     "why": "These help a ureteral stone to pass; they do not dissolve a stone."
+    }
+   ],
+   "why": "Gout, acidic urine and a radiolucent stone indicate uric acid. Uric acid stones are the type that can be dissolved by mouth treatment. Potassium citrate makes the urine alkaline, so the uric acid becomes soluble.",
+   "key": "Uric acid stone, stable patient = dissolve it by alkalinising the urine with potassium citrate.",
+   "slides": [
+    11,
+    14,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p148b",
+    "sh-urology-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 39-year-old woman has had six urinary infections in two years and dull left loin pain. Urine pH is 8.2 with many white cells. KUB shows a large branching stone that fills the left renal pelvis and calyces. Which organism is most likely to grow in her urine culture?",
+   "correct": "Proteus mirabilis",
+   "wrong": [
+    {
+     "t": "Escherichia coli",
+     "why": "It is the commonest cause of UTI, but it does not produce urease."
+    },
+    {
+     "t": "Enterococcus faecalis",
+     "why": "It can cause UTI, but it is not the typical urease-producing organism behind struvite stones."
+    },
+    {
+     "t": "Streptococcus agalactiae",
+     "why": "It can be found in urine, but it does not split urea or form struvite stones."
+    }
+   ],
+   "why": "A staghorn stone with recurrent UTI and alkaline urine is a struvite (magnesium ammonium phosphate) stone. It is caused by urease-producing bacteria, commonly Proteus. Urease splits urea into ammonium and hydroxide, which raises the urine pH.",
+   "key": "Staghorn + alkaline urine + recurrent UTI = struvite stone from urease producers (Proteus, not E. coli).",
+   "slides": [
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p148b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 16-year-old boy has his third renal stone. His older sister also has repeated stones, but their parents are healthy. Urine is acidic, and microscopy shows flat hexagonal crystals. What is the underlying cause of his stones?",
+   "correct": "Inherited defect of amino acid transport",
+   "wrong": [
+    {
+     "t": "Chronic infection with urea-splitting bacteria",
+     "why": "This gives struvite stones in alkaline urine, not hexagonal crystals in acidic urine."
+    },
+    {
+     "t": "Increased uric acid production due to gout",
+     "why": "Uric acid stones also form in acidic urine, but gout is unusual at 16 and the crystals are not hexagonal."
+    },
+    {
+     "t": "Excess calcium release by the parathyroids",
+     "why": "Hyperparathyroidism causes calcium stones, and its crystals are not hexagonal."
+    }
+   ],
+   "why": "Hexagonal crystals mean cystine. Cystine stones appear in people who are homozygous for a recessive cystine transport gene, so brothers and sisters can be affected while the parents are well. They form in acidic urine.",
+   "key": "Young patient + family history + hexagonal crystals = cystine stones (autosomal recessive).",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 42-year-old man has had three calcium oxalate stones. A 24-hour urine collection shows normal calcium and oxalate but low citrate, and he is advised to eat more lemons and oranges. How does low urinary citrate lead to his stones?",
+   "correct": "Loss of an inhibitor of crystal formation",
+   "wrong": [
+    {
+     "t": "Loss of the acid needed to dissolve oxalate",
+     "why": "Citrate is a buffer that makes urine less acidic; it does not act by adding acid."
+    },
+    {
+     "t": "Increase of oxalate absorption from the gut",
+     "why": "This happens when dietary calcium is too low, or in bowel disease."
+    },
+    {
+     "t": "Increase of urease activity in the bladder",
+     "why": "Urease comes from bacteria and causes struvite stones, not oxalate stones."
+    }
+   ],
+   "why": "Urine contains natural inhibitors of stone formation: citrate, magnesium and glycosaminoglycans. Citrate is an important inhibitor of calcium oxalate deposition. It binds urinary calcium, so less calcium is free to join with oxalate. Lemons and oranges raise dietary citrate.",
+   "key": "Citrate inhibits calcium oxalate stones by binding calcium; low citrate = more stones.",
+   "slides": [
+    3,
+    13,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p169b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 40-year-old man with recurrent calcium oxalate stones drinks little water, eats a lot of salty food and meat, and has stopped all dairy products to 'remove calcium'. Which dietary advice is correct for preventing more stones?",
+   "correct": "Return to a moderate calcium intake",
+   "wrong": [
+    {
+     "t": "Continue to avoid calcium in the diet",
+     "why": "Too little calcium leaves oxalate free in the gut, so more is absorbed and passed in the urine."
+    },
+    {
+     "t": "Take high-dose vitamin C every day",
+     "why": "Megadoses of ascorbic acid (more than 4 g/day) are a risk factor for stones."
+    },
+    {
+     "t": "Increase animal protein in the meals",
+     "why": "Animal protein should be moderate, because it increases uric acid."
+    }
+   ],
+   "why": "Dietary calcium binds oxalate in the bowel. If calcium intake is very low, more oxalate is absorbed and hyperoxaluria follows. The general advice is more fluid, less salt, moderate animal protein, moderate calcium and more citrate.",
+   "key": "Stone prevention: more water, low salt, moderate protein, MODERATE calcium, more citrate.",
+   "slides": [
+    11,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p169b",
+    "b12-p158a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 53-year-old man has sudden severe right flank pain radiating to the groin, with vomiting. He is afebrile, and urinalysis shows red blood cells. Creatinine is 210 µmol/L (normal 60-110), and eGFR is 31 mL/min. Which imaging test is best to confirm the diagnosis?",
+   "correct": "Non-contrast CT KUB",
+   "wrong": [
+    {
+     "t": "Contrast CT urogram",
+     "why": "Contrast is not needed to see a stone and may harm his impaired kidneys."
+    },
+    {
+     "t": "Intravenous urogram",
+     "why": "IVU also needs contrast and is less accurate than plain CT."
+    },
+    {
+     "t": "Plain abdominal X-ray",
+     "why": "KUB misses uric acid stones and some others; it detects about 75-90% of stones."
+    }
+   ],
+   "why": "Colicky loin-to-groin pain with haematuria is renal colic. CT of the abdomen and pelvis without IV contrast is the gold standard. It shows almost all stones, including those that KUB misses, and avoids contrast in a patient with poor renal function.",
+   "key": "Suspected ureteral stone = CT KUB WITHOUT contrast.",
+   "slides": [
+    22,
+    23,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p158c",
+    "sh-urology-05",
+    "b12-p159c-88"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 28-year-old woman at 24 weeks of pregnancy has colicky left flank pain radiating to the labia, with nausea. Temperature is 36.9 °C, and urinalysis shows red blood cells. Which imaging test should be done first?",
+   "correct": "Ultrasound of the urinary tract",
+   "wrong": [
+    {
+     "t": "Non-contrast CT of the abdomen",
+     "why": "This is the gold standard in other adults, but it exposes the fetus to radiation."
+    },
+    {
+     "t": "Plain X-ray of the abdomen (KUB)",
+     "why": "It also uses radiation, and the fetus can hide the stone."
+    },
+    {
+     "t": "Intravenous urogram with contrast",
+     "why": "It needs both radiation and contrast, so it is avoided in pregnancy."
+    }
+   ],
+   "why": "The symptoms are typical of renal colic. Ultrasound is not very sensitive for ureteral stones, but it is the test of choice in pregnancy because there is no radiation. It can show hydronephrosis and kidney stones.",
+   "key": "Renal colic in pregnancy = ultrasound first.",
+   "slides": [
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p158c",
+    "sh-urology-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 50-year-old man, who had his right kidney removed years ago, has left flank pain and very little urine since yesterday. He is afebrile. Creatinine has risen from 95 to 390 µmol/L. CT shows a 6 mm stone in the upper left ureter with hydronephrosis. What is the most appropriate immediate treatment?",
+   "correct": "Placement of a ureteral stent",
+   "wrong": [
+    {
+     "t": "Alpha-blocker with 2 L of fluids",
+     "why": "Expulsive therapy is for uncomplicated small stones; his only kidney is failing."
+    },
+    {
+     "t": "Shock wave lithotripsy (ESWL)",
+     "why": "ESWL is for non-emergency stones; drainage must come first."
+    },
+    {
+     "t": "Percutaneous nephrolithotomy",
+     "why": "PCNL removes large kidney stones; this is a small ureteral stone in an emergency."
+    }
+   ],
+   "why": "Obstruction of a solitary kidney with rising creatinine means impending renal failure. This is an indication for urgent intervention, like infection, uncontrolled pain or continuous vomiting. The aim is to drain the kidney with a stent or nephrostomy, not to break the stone now.",
+   "key": "Urgent drainage: infected obstruction, solitary or failing kidney, refractory pain, intractable vomiting.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p158b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 31-year-old man has right renal colic controlled by one dose of an NSAID. He is afebrile, not vomiting, and his renal function is normal. CT shows a 5 mm stone in the distal right ureter with mild hydronephrosis. What is the most appropriate management?",
+   "correct": "Tamsulosin, an NSAID and oral fluids",
+   "wrong": [
+    {
+     "t": "Double-J stent under anaesthesia",
+     "why": "Drainage is for infection, a kidney at risk, refractory pain or vomiting; he has none."
+    },
+    {
+     "t": "Percutaneous stone removal",
+     "why": "PCNL is for large renal or staghorn stones."
+    },
+    {
+     "t": "Open surgical ureterolithotomy",
+     "why": "Open surgery is rarely needed and never for a small stone likely to pass."
+    }
+   ],
+   "why": "A small distal stone with controlled pain and no complication can pass by itself. Medical expulsive therapy combines an alpha-blocker or calcium channel blocker with an NSAID. He should drink up to 2 L a day and strain his urine to catch the stone for analysis.",
+   "key": "Small uncomplicated ureteral stone = medical expulsive therapy + fluids + strain the urine.",
+   "slides": [
+    25,
+    26,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p170a",
+    "b12-p158b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 45-year-old man has dull right loin pain. CT shows a dense 2.6 cm stone in the lower pole of the right kidney, reaching the renal pelvis, with mild hydronephrosis. Urine culture is negative and renal function is normal. What is the treatment of choice?",
+   "correct": "Percutaneous nephrolithotomy (PCNL)",
+   "wrong": [
+    {
+     "t": "Extracorporeal lithotripsy (ESWL)",
+     "why": "ESWL works poorly for a large stone and for stones in the lower pole."
+    },
+    {
+     "t": "Medical expulsive therapy (MET)",
+     "why": "MET helps small ureteral stones to pass; a 2.6 cm stone cannot pass."
+    },
+    {
+     "t": "Open surgery (pyelolithotomy)",
+     "why": "Open surgery is now used only when less invasive methods fail or are unsuitable."
+    }
+   ],
+   "why": "The choice depends on size, site, type and complications. A stone larger than 2 cm is in the large group, and PCNL is the minimally invasive way to remove large or staghorn stones. The lower pole position is another point against ESWL.",
+   "key": "Renal stone >2 cm or staghorn = PCNL.",
+   "slides": [
+    25,
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p003a",
+    "sh-urology-01"
+   ],
+   "note": "The slide says ESWL is ideal for stones <3 cm outside the lower pole. EAU and AUA guidelines use 2 cm as the limit: PCNL is first choice above 2 cm, and past exams follow this."
+  },
+  {
+   "n": 12,
+   "stem": "A 33-year-old man has mild right loin pain. CT shows a single 1.1 cm stone in the right renal pelvis with moderate hydronephrosis. He has no fever, urine culture is negative and renal function is normal. He asks for a treatment without any instrument entering his body. Which is most suitable?",
+   "correct": "Shock wave lithotripsy",
+   "wrong": [
+    {
+     "t": "Flexible ureteroscopy",
+     "why": "It is effective, but a scope is passed up the urinary tract, so it is minimally invasive."
+    },
+    {
+     "t": "Percutaneous lithotomy",
+     "why": "PCNL needs a track through the skin and is for large stones."
+    },
+    {
+     "t": "Open pyelolithotomy",
+     "why": "This is open surgery and is not needed for a stone of this size."
+    }
+   ],
+   "why": "ESWL is the only non-invasive method of breaking a stone: shock waves are focused on it from outside the body. It suits a stone of this size when it is not in the lower pole. There is no infection or emergency, so drainage is not needed first.",
+   "key": "Non-invasive + 1-2 cm renal pelvis stone = ESWL.",
+   "slides": [
+    25,
+    26,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p157a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 36-year-old woman has had left colic for two weeks. CT shows a 9 mm stone in the proximal left ureter that has not moved despite tamsulosin. She is afebrile with normal renal function. What is the most appropriate next step?",
+   "correct": "Ureteroscopic lithotripsy",
+   "wrong": [
+    {
+     "t": "Continued expulsive therapy",
+     "why": "Two weeks of tamsulosin have failed, and a stone of 9 mm is unlikely to pass."
+    },
+    {
+     "t": "Open ureterolithotomy",
+     "why": "This open operation cuts the ureter; it is not first choice for a 9 mm stone."
+    },
+    {
+     "t": "Percutaneous nephrostomy",
+     "why": "A nephrostomy only drains the kidney and does not remove the stone."
+    }
+   ],
+   "why": "A 9 mm stone that has not moved after two weeks of medical therapy is unlikely to pass. Ureteroscopy gives a direct view and allows laser fragmentation of the stone. It is the expected answer for a 9 mm proximal ureteral stone.",
+   "key": "9 mm proximal ureteral stone = ureteroscopy with laser lithotripsy.",
+   "slides": [
+    26,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p170a",
+    "sh-urology-02"
+   ],
+   "note": "EAU guidelines also accept ESWL for proximal ureteral stones under 10 mm. The past exam answer is ureteroscopy."
+  },
+  {
+   "n": 14,
+   "stem": "A 38-year-old man with known right ureteral stone says the loin pain is now less, but he feels pain in the scrotum and has marked urgency and frequency. He is afebrile, and urine culture is negative. Where is the stone most likely to be now?",
+   "correct": "Near the ureterovesical junction",
+   "wrong": [
+    {
+     "t": "At the pelviureteric junction",
+     "why": "Obstruction here gives severe flank pain that may radiate to the groin, without bladder irritation."
+    },
+    {
+     "t": "In the middle part of the ureter",
+     "why": "Mid-ureteral stones give pain in the lateral flank and abdomen."
+    },
+    {
+     "t": "In the lower pole of the kidney",
+     "why": "Stones here are often silent or give a dull loin ache."
+    }
+   ],
+   "why": "As a stone moves down, the pain changes. In the distal ureter, close to the bladder, it causes urgency, frequency and genital pain. These symptoms can look like cystitis, but his culture is negative.",
+   "key": "Distal ureteral stone = urgency, frequency and genital pain.",
+   "slides": [
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p159a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 70-year-old man has long-standing hesitancy and a weak stream due to an enlarged prostate. For two months he has had burning micturition and frequency. Imaging shows three bladder stones, the largest 4 cm. What is the most appropriate definitive management?",
+   "correct": "Surgery for the stones and the prostate",
+   "wrong": [
+    {
+     "t": "Alpha-blocker with an antimuscarinic drug",
+     "why": "Drugs may ease symptoms but do not remove large stones or the obstruction."
+    },
+    {
+     "t": "Shock waves followed by free drainage",
+     "why": "Fragments cannot pass an obstructed outlet, and new stones would form."
+    },
+    {
+     "t": "Long-term indwelling urethral catheter",
+     "why": "A catheter drains urine but leaves both the stones and the cause."
+    }
+   ],
+   "why": "Bladder stones cause irritative symptoms such as frequency and burning. They usually form because of poor emptying, here from the enlarged prostate. Big stones and associated pathology are the two indications for surgery, which should also correct the obstruction.",
+   "key": "Bladder stones + BPH = surgery that treats both the stones and the obstruction.",
+   "slides": [
+    35,
+    36,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p003b",
+    "sh-urology-14"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 30-year-old man has sudden acute retention of urine a few days after an attack of renal colic. A hard lump is felt in the penile urethra. X-ray shows a radiopaque shadow below the symphysis pubis. At urethroscopy the stone is firmly impacted. What is the best treatment?",
+   "correct": "Endoscopic laser fragmentation in place",
+   "wrong": [
+    {
+     "t": "Open urethrotomy to extract the stone",
+     "why": "Opening the urethra over a stone should be avoided."
+    },
+    {
+     "t": "Endoscopic removal by grasping forceps",
+     "why": "Forceps are for small, freely mobile stones in the bulbous or penile urethra."
+    },
+    {
+     "t": "Alpha-blocker tablets until it passes",
+     "why": "The stone is impacted and he is in retention, so waiting is unsafe."
+    }
+   ],
+   "why": "A stone that has passed the bladder neck can block the urethra and cause acute retention. The treatment depends on mobility: a small mobile stone is grasped and removed, while an impacted stone anywhere in the urethra is broken endoscopically by laser. The urethra is never opened for a stone.",
+   "key": "Urethral stone: mobile = forceps; prostatic = push back and crush; impacted = laser in situ; never open.",
+   "slides": [
+    34,
+    35,
+    37,
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p155b-73",
+    "b12-p154c-56"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

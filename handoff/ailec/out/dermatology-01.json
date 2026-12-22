@@ -4,6 +4,7 @@
  "slide_count": 50,
  "questions": [
   {
+   "n": 1,
    "stem": "A 38-year-old woman has a deep skin biopsy. The pathologist describes the largest part of the dermis, just above the fat, made of dense irregular connective tissue with thick type I collagen bundles and elastic fibres. Which layer gives the skin its tensile strength in this way?",
    "correct": "Reticular dermis",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 76-year-old man has tense itchy blisters on the trunk and thighs. Immunofluorescence shows autoantibodies against the junctions that fix basal keratinocytes to the basement membrane. At which level does his skin split?",
    "correct": "Subepidermal, below the basal layer",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 48-year-old woman has painful mouth erosions and flaccid skin blisters. Biopsy shows keratinocytes that have lost adhesion to each other (acantholysis), with an intraepidermal blister. Which structure is the target of her autoantibodies?",
    "correct": "Desmosomes",
    "wrong": [
@@ -92,6 +95,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 3-year-old boy has very dry skin and itchy eczema in the elbow and knee folds. His father has asthma. An inherited defect of a protein in the keratohyalin granules allows water loss and entry of allergens. Which protein is most likely abnormal?",
    "correct": "Filaggrin",
    "wrong": [
@@ -120,6 +124,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 30-year-old man has well-demarcated pink plaques with thick silvery scale on his back. Which change in the epidermis best explains the scaling?",
    "correct": "Accelerated epidermal turnover time",
    "wrong": [
@@ -150,6 +155,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 42-year-old accountant has rubbed an itchy area on the lower leg for two years. The skin there is now thick and leathery, and the normal skin lines are more obvious. What is the correct term for this secondary lesion?",
    "correct": "Lichenification",
    "wrong": [
@@ -179,6 +185,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A biopsy is taken from a chronically rubbed, lichenified plaque on the neck of a 50-year-old woman. The report says that the epidermis itself is thickened. Which histological term describes this thickening?",
    "correct": "Acanthosis",
    "wrong": [
@@ -209,6 +216,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 7-year-old boy with atopic dermatitis has a pale area on his left cheek. It is 3 cm wide, well circumscribed and cannot be felt when a finger passes over it. Which term best describes this primary lesion?",
    "correct": "Hypopigmented patch",
    "wrong": [
@@ -237,6 +245,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 70-year-old woman has several raised, circumscribed lesions on the forearm. Each is about 3 cm wide and filled with clear fluid. Which primary lesion is this?",
    "correct": "Bulla",
    "wrong": [
@@ -266,6 +275,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 24-year-old woman develops itchy raised lesions 15 minutes after eating shrimp. They are pale in the centre with a red rim and disappear within hours. Which dermal cell releases the mediators responsible?",
    "correct": "Mast cells",
    "wrong": [
@@ -293,6 +303,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 45-year-old man has a painful leg lesion for two months. There is full-thickness loss of the epidermis that extends into the dermis. He asks if it will leave a mark. Which lesion does he have, and how does it usually heal?",
    "correct": "Ulcer that heals with a scar",
    "wrong": [
@@ -320,6 +331,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 29-year-old woman gets an itchy rash where a new nickel watch touches her wrist. The allergen first meets an antigen-presenting cell that lives mainly in the stratum spinosum. Which cell is this?",
    "correct": "Langerhans cell",
    "wrong": [
@@ -347,6 +359,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 62-year-old farmer has loose, lax skin on the neck that does not return to its shape after it is stretched. Loss of which dermal component best explains the poor recoil?",
    "correct": "Elastic fibres",
    "wrong": [
@@ -378,6 +391,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 15-year-old boy complains of a new unpleasant body odour from his armpits, worse after sport. Bacteria are feeding on the fat and protein in a skin secretion. Which structure produces it?",
    "correct": "Apocrine glands",
    "wrong": [
@@ -405,6 +419,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A pathologist receives an unlabelled skin sample. Between the stratum granulosum and the stratum corneum there is an extra epidermal layer. The sample most likely came from which site?",
    "correct": "Sole of the foot",
    "wrong": [
@@ -430,5 +445,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

@@ -1,0 +1,499 @@
+{
+ "lecture_id": "urology-03",
+ "title": "Genitourinary tumors",
+ "slide_count": 51,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 46-year-old woman has an abdominal ultrasound for gallstones. It shows a 2.5 cm solid lesion in the upper pole of the right kidney. She has no urinary symptoms and her blood tests are normal. CT confirms a localised enhancing tumour and no metastases. What is the most appropriate treatment?",
+   "correct": "Partial nephrectomy",
+   "wrong": [
+    {
+     "t": "Radical nephrectomy",
+     "why": "This is for a large tumour, more than 4 cm; here most of the kidney can be saved."
+    },
+    {
+     "t": "Nephroureterectomy",
+     "why": "This is for a multiple or invasive urothelial tumour of the renal pelvis or ureter."
+    },
+    {
+     "t": "Androgen deprivation",
+     "why": "This hormonal treatment is for advanced prostate cancer."
+    }
+   ],
+   "why": "A small solid renal mass found by chance is typical of early renal cell carcinoma, which gives no symptoms. For a small tumour, only the part of the kidney carrying the tumour is removed. Radical nephrectomy is kept for larger tumours.",
+   "key": "RCC: small tumour (up to 4 cm) = partial nephrectomy; larger than 4 cm = radical nephrectomy.",
+   "slides": [
+    5,
+    9,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p159b-83"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 68-year-old man has had blood throughout the urinary stream on and off for four months. He now has a dull ache and a palpable mass in the left loin. Urine cytology is negative. CT shows a 9 cm solid mass replacing the lower part of the left kidney and pushing the renal pelvis aside. What is the most likely diagnosis?",
+   "correct": "Renal cell carcinoma",
+   "wrong": [
+    {
+     "t": "Urothelial carcinoma",
+     "why": "This grows inside the collecting system as a filling defect, not as a mass in the renal tissue."
+    },
+    {
+     "t": "Obstructing renal stone",
+     "why": "A stone gives colicky pain, and CT shows calcification with a dilated system, not a solid mass."
+    },
+    {
+     "t": "Simple renal cyst",
+     "why": "A simple cyst contains fluid; this mass is solid."
+    }
+   ],
+   "why": "Total painless haematuria, dull renal pain and a loin swelling occur in large renal cell carcinoma. Here the mass arises from the kidney tissue and displaces the pelvis and calyces. Small tumours have no symptoms and are found by chance on ultrasound or CT.",
+   "key": "RCC: small = silent; large = painless total haematuria, dull loin pain and a mass that pushes the calyces.",
+   "slides": [
+    5,
+    8,
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p154c-55",
+    "b12-p159c-89"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 64-year-old heavy smoker has painless total haematuria. Abdominal ultrasound shows mild right hydronephrosis and no renal mass. Contrast imaging shows several small irregular filling defects in the right renal pelvis and upper ureter. No stones are seen on plain CT. What is the most likely diagnosis?",
+   "correct": "Transitional cell carcinoma",
+   "wrong": [
+    {
+     "t": "Renal cell carcinoma",
+     "why": "RCC is a solid mass in the renal tissue that pushes the pelvis and calyces aside."
+    },
+    {
+     "t": "Uric acid ureteral stones",
+     "why": "They also give filling defects, but they are visible on plain CT and usually cause colic."
+    },
+    {
+     "t": "Metastatic adenocarcinoma",
+     "why": "Prostate cancer reaches the lower ureters behind the bladder, not the renal pelvis."
+    }
+   ],
+   "why": "Smoking, age over 60 and painless total haematuria suggest a urothelial tumour. Such tumours grow inside the collecting system, so they appear as filling defects, and they are commonly multiple. Hydronephrosis develops when the tumour blocks the ureter.",
+   "key": "Smoker + painless haematuria + irregular filling defects in the upper tract = urothelial (transitional cell) carcinoma.",
+   "slides": [
+    15,
+    16,
+    17,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p155b-74"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 67-year-old man has painless haematuria. CT shows a 4 cm sessile mass in the left renal pelvis with a second tumour in the mid ureter. Ureteroscopic biopsy confirms invasive transitional cell carcinoma. There are no metastases, and the right kidney is normal. Which operation is most appropriate?",
+   "correct": "Nephroureterectomy with a cuff of bladder",
+   "wrong": [
+    {
+     "t": "Radical nephrectomy leaving the ureter",
+     "why": "This treats a large renal cell carcinoma; it would leave urothelial tumour in the ureter."
+    },
+    {
+     "t": "Partial nephrectomy of the involved pole",
+     "why": "This is for a small renal cell carcinoma, not a tumour lining the collecting system."
+    },
+    {
+     "t": "Endoscopic resection with a ureteral stent",
+     "why": "Endoscopic resection is only for an early, small, superficial tumour."
+    }
+   ],
+   "why": "Transitional cell carcinoma can involve any part of the urothelium and is often multiple. For multiple or invasive upper tract tumours, the kidney and the whole ureter are removed, with a cuff of bladder around the ureteral orifice.",
+   "key": "Invasive or multiple upper tract TCC = nephroureterectomy + bladder cuff.",
+   "slides": [
+    16,
+    20,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p155b-74"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 62-year-old man who has smoked for 40 years has passed red urine with small clots for three weeks. He has no pain, fever or voiding symptoms. Urinalysis is full of red blood cells, and renal ultrasound is normal. Which investigation is best to confirm the diagnosis?",
+   "correct": "Cystoscopy with biopsy",
+   "wrong": [
+    {
+     "t": "Transrectal prostate biopsy",
+     "why": "This is for suspected prostate cancer, with a hard prostate or a raised PSA."
+    },
+    {
+     "t": "Repeat urine cytology",
+     "why": "Cytology is positive mainly in poorly differentiated tumours, so a negative result does not exclude cancer."
+    },
+    {
+     "t": "Ascending cystogram",
+     "why": "It may show a filling defect, but it gives no tissue diagnosis."
+    }
+   ],
+   "why": "An older smoker with total painless haematuria has bladder transitional cell carcinoma until proved otherwise. It is the commonest tumour of the urinary tract. Cystoscopy shows the site, size and appearance of the tumour and allows a biopsy.",
+   "key": "Smoker + painless haematuria with clots → bladder cancer → cystoscopy and biopsy.",
+   "slides": [
+    24,
+    26,
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p154b-53",
+    "b12-p154c-59",
+    "sh-urology-19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 65-year-old man is newly diagnosed with transitional cell carcinoma of the bladder. He has never smoked. He worked for 30 years in an aniline dye factory, has mild prostate enlargement, had a renal stone at the age of 40, and takes a thiazide for hypertension. Which part of his history is the most important risk factor?",
+   "correct": "Work in the aniline industry",
+   "wrong": [
+    {
+     "t": "Benign prostate enlargement",
+     "why": "This causes obstructive urinary symptoms; it is not a listed cause of bladder cancer."
+    },
+    {
+     "t": "Previous single renal stone",
+     "why": "A single past stone is not a recognised cause here; chronic bilharzial cystitis is."
+    },
+    {
+     "t": "Long-term thiazide treatment",
+     "why": "Thiazide use is not a listed risk factor for urothelial tumours."
+    }
+   ],
+   "why": "The main risk factors for bladder cancer are smoking, industrial chemicals such as aniline, and chronic bilharzial cystitis. It is about three times more common in men and usually appears after the age of 60. He has never smoked, so his work is the key point.",
+   "key": "Bladder TCC risks: smoking, aniline industry, bilharzial cystitis, male sex, age over 60.",
+   "slides": [
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p161a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 66-year-old man has a papillary bladder tumour removed at cystoscopy. Histology shows high-grade transitional cell carcinoma invading the submucosa (lamina propria), with normal detrusor muscle in the specimen. There are no metastases. After complete transurethral resection, what is the most appropriate next treatment?",
+   "correct": "Intravesical BCG instillation",
+   "wrong": [
+    {
+     "t": "Radical cystectomy with diversion",
+     "why": "This is the usual treatment once the tumour has invaded the muscle layer."
+    },
+    {
+     "t": "Androgen deprivation therapy",
+     "why": "This is palliative treatment for prostate cancer, not for urothelial cancer."
+    },
+    {
+     "t": "Nephroureterectomy with a cuff",
+     "why": "This is for upper tract tumours; his tumour is in the bladder."
+    }
+   ],
+   "why": "Tumours limited to the urothelium or submucosa are superficial, meaning non-muscle invasive. They are treated by transurethral resection followed by instillation into the bladder of BCG immunotherapy or chemotherapy such as thiotepa.",
+   "key": "Non-muscle invasive bladder cancer = TURBT + intravesical BCG or chemotherapy.",
+   "slides": [
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p152e"
+   ],
+   "note": "Thiotepa on the slide is an older drug; mitomycin C or gemcitabine is commonly used now. BCG is still the guideline choice for high-risk non-muscle invasive disease."
+  },
+  {
+   "n": 8,
+   "stem": "A 63-year-old man in good general health has a sessile nodular bladder tumour. Transurethral biopsy shows transitional cell carcinoma growing into the detrusor muscle. CT shows no lymph node or distant spread. Which surgical treatment is most appropriate?",
+   "correct": "Cystectomy with urinary diversion",
+   "wrong": [
+    {
+     "t": "Repeated transurethral resection",
+     "why": "Resection from inside is adequate only while the tumour has not reached the muscle."
+    },
+    {
+     "t": "Partial resection plus BCG courses",
+     "why": "BCG acts on superficial disease and does not control muscle-invasive tumour."
+    },
+    {
+     "t": "Nephroureterectomy with bladder cuff",
+     "why": "This removes the kidney and ureter for upper tract tumours."
+    }
+   ],
+   "why": "Muscle invasion is the point that changes treatment. The bladder is removed and urine is diverted, for example by joining the ureters to a bowel conduit that opens at a stoma. A nodular, sessile appearance also fits with late invasive tumour.",
+   "key": "Muscle invaded? No = TURBT + intravesical therapy. Yes = radical cystectomy + urinary diversion.",
+   "slides": [
+    25,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p152e"
+   ],
+   "note": "Current guidelines also add cisplatin-based chemotherapy before cystectomy in fit patients; this is not on the slide."
+  },
+  {
+   "n": 9,
+   "stem": "A 61-year-old smoker has painless haematuria. Cystoscopy shows a small papillary tumour on a thin pedicle, and biopsy confirms transitional cell carcinoma. However, his urine cytology, repeated twice, showed no malignant cells. What best explains the negative cytology?",
+   "correct": "The tumour is well differentiated",
+   "wrong": [
+    {
+     "t": "The tumour has invaded the muscle",
+     "why": "A papillary tumour with a pedicle is usually superficial, and invasion does not make cytology negative."
+    },
+    {
+     "t": "The tumour lies outside the bladder",
+     "why": "Cystoscopy has already shown the tumour inside the bladder."
+    },
+    {
+     "t": "The tumour is an adenocarcinoma",
+     "why": "The biopsy has already proved transitional cell carcinoma."
+    }
+   ],
+   "why": "Urine cytology is positive for malignant cells mainly when the tumour is poorly differentiated. Cells from a well differentiated tumour look almost normal under the microscope. A negative cytology therefore never excludes urothelial cancer, and cystoscopy is still needed.",
+   "key": "Cytology detects poorly differentiated TCC; negative cytology does not exclude bladder cancer.",
+   "slides": [
+    18,
+    25,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p159b-85"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 66-year-old man has no urinary symptoms. At a yearly check, rectal examination finds a hard nodule in the prostate, and PSA is 14 ng/mL (normal <4). Which investigation gives the definitive diagnosis?",
+   "correct": "Transrectal ultrasound-guided biopsy",
+   "wrong": [
+    {
+     "t": "Repeat serum PSA after three months",
+     "why": "PSA is not specific; it can also rise in BPH, prostatitis or after catheterisation."
+    },
+    {
+     "t": "Cystoscopy with a bladder biopsy",
+     "why": "This is the test for suspected bladder cancer, with painless haematuria."
+    },
+    {
+     "t": "Radionuclide whole body bone scan",
+     "why": "This looks for metastases after cancer has been proved."
+    }
+   ],
+   "why": "A hard nodule with a raised PSA is suspicious for prostate cancer, but neither proves it. A definitive diagnosis needs tissue, taken by transrectal ultrasound-guided biopsy. A suspicious hypoechoic lesion is targeted; if none is seen, about 12 mapped biopsies are taken.",
+   "key": "Hard nodule or high PSA = suspicion; TRUS-guided biopsy = definitive diagnosis.",
+   "slides": [
+    36,
+    38,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-urology-17",
+    "b12-p159b-87"
+   ],
+   "note": "Current EAU guidance recommends MRI before biopsy and prefers the transperineal route. Biopsy is still the test that proves the diagnosis."
+  },
+  {
+   "n": 11,
+   "stem": "A 71-year-old man has a PSA of 9 ng/mL (normal <4), taken in the emergency department two days after a urethral catheter was placed for acute retention. His prostate is smooth, enlarged and not hard. Which statement about this PSA result is correct?",
+   "correct": "It can be raised by BPH and catheterisation",
+   "wrong": [
+    {
+     "t": "It confirms cancer because it is above 4",
+     "why": "PSA is not specific; only a biopsy confirms cancer."
+    },
+    {
+     "t": "It is not affected by rectal examination",
+     "why": "PSA can also rise after digital rectal examination."
+    },
+    {
+     "t": "It excludes cancer because it is below 10",
+     "why": "No PSA level alone excludes cancer; the examination and biopsy also matter."
+    }
+   ],
+   "why": "PSA is specific to the prostate but not to cancer. It rises in BPH, prostatitis, after urethral catheterisation and after rectal examination. He has two of these reasons, and his prostate feels smooth, so the result must be interpreted with care.",
+   "key": "PSA also rises with BPH, prostatitis, catheterisation and DRE.",
+   "slides": [
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p171a-29",
+    "sh-urology-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 63-year-old man is found to have a small prostate cancer during screening. He is surprised, because he has a normal urinary stream. Which feature best explains why early prostate cancer usually causes no urinary symptoms?",
+   "correct": "It arises in the peripheral zone",
+   "wrong": [
+    {
+     "t": "It arises in the transition zone",
+     "why": "This zone surrounds the urethra and is where BPH grows, so symptoms appear early."
+    },
+    {
+     "t": "It grows first within the urethra",
+     "why": "It reaches and blocks the prostatic urethra only when it is advanced."
+    },
+    {
+     "t": "It grows first behind the bladder",
+     "why": "Spread behind the bladder to the ureters is a late event and causes hydronephrosis."
+    }
+   ],
+   "why": "Prostate cancer commonly begins in the peripheral zone, far from the urethra. A small tumour therefore does not narrow the urine passage. The same position allows the examining finger to feel a hard nodule through the rectum.",
+   "key": "Prostate cancer: peripheral zone → silent early, but felt as a hard nodule on DRE.",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 72-year-old man has weak stream and severe low back pain. PSA is 95 ng/mL (normal <4), and prostate biopsy shows high-grade adenocarcinoma. X-ray of the spine shows several dense, sclerotic areas in the lumbar vertebrae. What is the most appropriate main treatment?",
+   "correct": "LHRH agonist therapy",
+   "wrong": [
+    {
+     "t": "Radical prostatectomy",
+     "why": "This is curative treatment for localised disease; his cancer has spread to bone."
+    },
+    {
+     "t": "Watchful waiting",
+     "why": "This is for small, asymptomatic, low-grade tumours."
+    },
+    {
+     "t": "Intravesical BCG therapy",
+     "why": "This treats superficial bladder cancer."
+    }
+   ],
+   "why": "Dense sclerotic lesions are osteoblastic metastases, which are typical of prostate cancer. Metastatic disease is treated with palliative intent. The mainstay is androgen deprivation with LHRH agonists or antiandrogens.",
+   "key": "Metastatic prostate cancer (osteoblastic bone lesions) = androgen deprivation therapy.",
+   "slides": [
+    37,
+    40,
+    41,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p159b-87"
+   ],
+   "note": "Current guidelines add another systemic drug (for example abiraterone or enzalutamide) to androgen deprivation from the start in most fit patients. An LHRH agonist can cause a short testosterone rise (flare), which is risky with spinal metastases, so a short antiandrogen cover is given first, or an LHRH antagonist is used."
+  },
+  {
+   "n": 14,
+   "stem": "A 78-year-old man has a small prostate cancer found after a routine PSA test. He has no symptoms. Biopsy shows a low-grade tumour in one core, and there is no spread. What is the most appropriate management?",
+   "correct": "No treatment now, with strict yearly follow-up",
+   "wrong": [
+    {
+     "t": "Radical prostatectomy with pelvic node removal",
+     "why": "Curative surgery is for expanding or high-grade localised tumours in suitable patients."
+    },
+    {
+     "t": "External radiotherapy to prostate and pelvis",
+     "why": "Radiotherapy is the other curative option, for expanding or high-grade localised tumours."
+    },
+    {
+     "t": "Antiandrogen tablets for the rest of his life",
+     "why": "Hormonal treatment is palliative, for large symptomatic or metastatic disease."
+    }
+   ],
+   "why": "Small, asymptomatic, low-grade tumours can stay dormant, especially when found after the age of 70. Watchful waiting with strict annual follow-up avoids unnecessary harm. Treatment starts if the tumour increases in size or grade.",
+   "key": "Elderly + small + low-grade + no symptoms = watchful waiting.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 61-year-old healthy man has a small prostate cancer confined to the gland. Over one year it has grown, and repeat biopsy now shows high-grade adenocarcinoma. He has no symptoms, and staging shows no metastases. Which treatment is most appropriate?",
+   "correct": "Radical prostatectomy",
+   "wrong": [
+    {
+     "t": "LHRH agonist alone",
+     "why": "Hormonal therapy alone is palliative, for metastatic or large symptomatic tumours."
+    },
+    {
+     "t": "Further watchful waiting",
+     "why": "Progress in size or grade means that waiting must end and treatment is needed."
+    },
+    {
+     "t": "Transurethral resection",
+     "why": "This only opens a blocked urethra in advanced disease; it does not cure the cancer."
+    }
+   ],
+   "why": "The tumour is still localised but is expanding and high-grade, so it should be treated with intent to cure. The two curative options, radical prostatectomy and radiotherapy, are both effective with a good prognosis.",
+   "key": "Localised high-grade or progressing prostate cancer = radical prostatectomy or radiotherapy.",
+   "slides": [
+    42,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-urology-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 26-year-old man had surgery for an undescended right testis at the age of 4. He now feels a firm painless lump in that testis. It is not separable from the testis and does not transilluminate. Which investigation should be done first?",
+   "correct": "Scrotal ultrasound",
+   "wrong": [
+    {
+     "t": "CT of the abdomen",
+     "why": "CT is done for staging after ultrasound and examination confirm the mass."
+    },
+    {
+     "t": "Trans-scrotal biopsy",
+     "why": "A suspicious testis is not biopsied through the scrotum; it is removed through the groin."
+    },
+    {
+     "t": "Plain chest X-ray",
+     "why": "This is also part of staging, after the mass has been confirmed."
+    }
+   ],
+   "why": "A firm area in the testis is suspicious until proved otherwise, and a history of cryptorchidism raises the risk even after orchidopexy. Ultrasound is the first test. Once the mass is confirmed, CT and chest X-ray are done, followed by radical inguinal orchiectomy.",
+   "key": "Testicular lump: ultrasound first, then CT + chest X-ray, then radical inguinal orchiectomy.",
+   "slides": [
+    46,
+    48,
+    49,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p171a-28",
+    "sh-urology-18"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

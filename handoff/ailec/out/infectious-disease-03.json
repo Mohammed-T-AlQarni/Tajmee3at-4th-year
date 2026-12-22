@@ -4,6 +4,7 @@
  "slide_count": 37,
  "questions": [
   {
+   "n": 1,
    "stem": "A 68-year-old man with diabetes and heart failure comes for a routine visit in October. He was in hospital with influenza last winter. He asks what is the best way to avoid influenza this season. What do you recommend?",
    "correct": "Influenza vaccine this season and every year",
    "wrong": [
@@ -35,6 +36,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "In January, an 82-year-old woman in a care home suddenly develops fever, shivering, severe headache, aching limbs and a dry cough. Three other residents became ill in the same way over the last 2 days. What is the most likely diagnosis?",
    "correct": "Seasonal influenza",
    "wrong": [
@@ -65,6 +67,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 70-year-old man was recovering from influenza. On day 7 his fever returns with yellow sputum and right-sided chest pain. Chest X-ray shows right lower lobe consolidation. Which bacterium is the most common cause of this complication?",
    "correct": "Streptococcus pneumoniae",
    "wrong": [
@@ -93,6 +96,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 48-year-old man has severe muscle pain and weakness 5 days after the start of influenza A. His urine is dark. Creatinine is 4.8 mg/dL (normal 0.7-1.3). Urine dipstick shows large blood, but microscopy shows no red cells. Which complication of influenza explains this?",
    "correct": "Rhabdomyolysis",
    "wrong": [
@@ -121,6 +125,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 29-year-old woman, 30 weeks pregnant, has had fever, dry cough and body aches since yesterday during the influenza season. She was vaccinated 2 months ago. Oxygen saturation is 98% and her chest is clear. What is the best management?",
    "correct": "Start oseltamivir now",
    "wrong": [
@@ -148,6 +153,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 59-year-old man is admitted with 5 days of fever, cough and worsening breathlessness during an influenza outbreak. He is hypoxic, with bilateral infiltrates on chest X-ray. An influenza PCR has been sent. When should an antiviral be started?",
    "correct": "Immediately, before the PCR result",
    "wrong": [
@@ -175,6 +181,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 23-year-old healthy student has had 4 days of fever, sore throat, body aches and dry cough during the influenza season. She is improving. Her oxygen saturation is 99% and her chest is clear. She has no chronic disease and is not pregnant. What is the best next step?",
    "correct": "Clinical diagnosis and symptomatic care at home",
    "wrong": [
@@ -203,6 +210,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 45-year-old woman with severe asthma has confirmed influenza A. A colleague suggests an inhaled neuraminidase inhibitor. Which drug should she avoid because it can cause bronchospasm?",
    "correct": "Zanamivir",
    "wrong": [
@@ -230,6 +238,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 64-year-old man is intubated for severe respiratory failure during the influenza season. His nasopharyngeal influenza PCR is negative, but influenza is still strongly suspected. Which sample should be tested next?",
    "correct": "Endotracheal aspirate",
    "wrong": [
@@ -256,6 +265,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 66-year-old man with COPD has fever, myalgia and cough for 1 day. A rapid influenza antigen test is negative, but several people at his home have influenza. Which test on a nasopharyngeal swab is the best to confirm or exclude influenza quickly?",
    "correct": "RT-PCR assay",
    "wrong": [
@@ -283,6 +293,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "Public health doctors study a new respiratory virus that is spreading between continents. They compare it with past influenza pandemics, which came from new combinations of haemagglutinin and neuraminidase. Which influenza virus is the only type known to have caused pandemics?",
    "correct": "Influenza A virus",
    "wrong": [
@@ -309,6 +320,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 35-year-old nurse needs the yearly influenza vaccine. As a teenager she had facial swelling and breathing difficulty after eating eggs and needed epinephrine. She has had no reaction to any vaccine. What is the best advice?",
    "correct": "Give any suitable flu vaccine in a supervised medical setting",
    "wrong": [
@@ -336,6 +348,7 @@
    "note": "The slide shows the 2016-2018 CDC advice. Since the 2023-24 season, CDC no longer asks for extra supervision, even after a severe egg reaction."
   },
   {
+   "n": 13,
    "stem": "A 40-year-old farm worker has high fever, cough, breathlessness and watery diarrhoea. Many chickens on his farm died last week. Chest X-ray shows rapidly progressing bilateral pneumonia. Which infection is most likely?",
    "correct": "Avian influenza A (H5N1)",
    "wrong": [
@@ -365,6 +378,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 72-year-old woman on chemotherapy could not be vaccinated this year. Her husband was diagnosed with influenza yesterday. She has no symptoms. The team decides to give her oseltamivir to prevent infection. Which adult dose is correct for prophylaxis?",
    "correct": "75 mg once daily for 7 days",
    "wrong": [
@@ -391,5 +405,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

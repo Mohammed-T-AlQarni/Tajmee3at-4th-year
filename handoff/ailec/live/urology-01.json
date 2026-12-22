@@ -1,0 +1,470 @@
+{
+ "lecture_id": "urology-01",
+ "title": "Urological emergencies",
+ "slide_count": 65,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 38-year-old woman has had left loin-to-groin pain for two days. Temperature is 38.9 °C and creatinine is 185 µmol/L (normal 45-90). Plain CT shows a 7 mm stone in the upper left ureter with hydronephrosis. Fluids, antibiotics and analgesia are started. What is the best next step?",
+   "correct": "Drain the kidney with a ureteric stent",
+   "wrong": [
+    {
+     "t": "Break the stone with shock waves (ESWL)",
+     "why": "ESWL is a definitive treatment, used after the patient's condition has improved, not in an infected obstructed kidney."
+    },
+    {
+     "t": "Remove the stone by laser ureteroscopy",
+     "why": "Endoscopy is also definitive treatment and is done later; working on the stone during active infection can spread sepsis."
+    },
+    {
+     "t": "Continue analgesia and wait for passage",
+     "why": "Conservative care suits simple colic; fever and impaired renal function are reasons to intervene."
+    }
+   ],
+   "why": "She has two of the danger signs in renal colic: fever and impaired renal function. These, together with continuous pain, are the indications for emergency intervention. The aim now is only to drain the kidney, by a stent or a nephrostomy. The stone itself is treated later by ESWL or endoscopy.",
+   "key": "Renal colic + fever, impaired RFT or continuous pain = drain first (stent or nephrostomy), treat the stone later.",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p158b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 70-year-old man with a weak stream for a year cannot pass urine and has a tender suprapubic bulge. A Nelaton catheter is passed, 900 mL is drained and it is removed. Eight hours later the same picture returns. What is the most appropriate management now?",
+   "correct": "Leave an indwelling catheter and look for the cause",
+   "wrong": [
+    {
+     "t": "Repeat in-and-out catheters whenever pain returns",
+     "why": "In-and-out catheterisation is the first step; once retention recurs, continuous drainage is needed."
+    },
+    {
+     "t": "Place bilateral nephrostomy tubes and check function",
+     "why": "Nephrostomies treat blocked ureters with an empty bladder; here the obstruction is below a full bladder."
+    },
+    {
+     "t": "Perform a suprapubic cystostomy and plan urethroplasty",
+     "why": "This is for a urethral injury, where a urethral catheter must be avoided; his catheter passed easily."
+    }
+   ],
+   "why": "Suprapubic pain with a tender bulge is acute retention. The first treatment is immediate emptying with an in-and-out Nelaton catheter. Because it came back, he needs continuous drainage with an indwelling catheter while the cause is found and treated.",
+   "key": "Acute retention: in-and-out catheter first; if it recurs, indwelling catheter and treat the cause.",
+   "slides": [
+    12,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 52-year-old man with known kidney stones has passed no urine for 24 hours. The suprapubic area is flat, and a urethral catheter drains nothing. Creatinine is 640 µmol/L (normal 60-110). KUB shows a radiopaque shadow on each side, and ultrasound shows bilateral hydronephrosis. What is the immediate treatment?",
+   "correct": "Stenting or nephrostomy to both kidneys",
+   "wrong": [
+    {
+     "t": "Large IV fluid bolus followed by furosemide",
+     "why": "This is a plan for a pre-renal problem; fluid cannot overcome two blocked ureters."
+    },
+    {
+     "t": "Suprapubic cystostomy for bladder drainage",
+     "why": "The bladder is empty, so draining it does nothing; the block is above it."
+    },
+    {
+     "t": "Shock wave lithotripsy to stones on both sides",
+     "why": "Treating the stones is elective, after both kidneys have been drained."
+    }
+   ],
+   "why": "No urine with an empty bladder means anuria, not retention. Stone history, bilateral shadows and bilateral hydronephrosis show a post-renal cause. The emergency aim is immediate drainage of both kidneys by stents or nephrostomy; the stones are treated electively later.",
+   "key": "Empty bladder + bilateral hydronephrosis = post-renal anuria: drain both kidneys now, treat the cause later.",
+   "slides": [
+    24,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "Two days after a hysterectomy, a 47-year-old woman has constant left loin pain. She still passes urine. Ultrasound shows a dilated left collecting system, and a retrograde ureterogram shows complete obstruction of the lower left ureter at the level of the uterine artery. What is the most appropriate immediate management?",
+   "correct": "Left nephrostomy now, with ureteral repair after 3-6 months",
+   "wrong": [
+    {
+     "t": "Left double-J stent across the ligated segment for 6 weeks",
+     "why": "Immediate double-J stenting is for a perforation found during surgery; the ureter here is completely blocked."
+    },
+    {
+     "t": "Return to theatre now for end-to-end ureteral anastomosis",
+     "why": "Immediate anastomosis is the choice when ligation or avulsion is discovered during the operation itself."
+    },
+    {
+     "t": "Left nephrectomy now, because the obstructed kidney is lost",
+     "why": "A recently blocked kidney can be saved by drainage; nephrectomy is not part of this plan."
+    }
+   ],
+   "why": "The ureter can be clamped or tied with the uterine artery during hysterectomy, giving renal pain after surgery. When ligation is found post-operatively, the kidney is drained at once by nephrostomy. The damaged segment is resected and joined end to end after 3-6 months.",
+   "key": "Ureter ligation: found during surgery = immediate anastomosis; found after surgery = nephrostomy, then repair at 3-6 months.",
+   "slides": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p154c-58"
+   ],
+   "note": "EAU guidelines: when a ureteral injury is found late, first divert the urine with a nephrostomy or a JJ stent, and repair it later if this fails. The slide teaches nephrostomy, then repair at 3-6 months."
+  },
+  {
+   "n": 5,
+   "stem": "A 24-year-old man falls from a motorcycle onto his right side. He has right loin pain and red urine. BP is 124/78 mmHg and pulse 82/min, unchanged over four hours. CT shows a tear limited to the renal cortex and medulla with a small, non-expanding retroperitoneal haematoma. What is the best management?",
+   "correct": "Observation with conservative care",
+   "wrong": [
+    {
+     "t": "Surgical repair of the laceration now",
+     "why": "Surgical control and repair are for patients whose vital signs are not stable."
+    },
+    {
+     "t": "Immediate radical nephrectomy",
+     "why": "Nephrectomy is kept for uncontrolled bleeding or massive lacerations."
+    },
+    {
+     "t": "Surgical drainage of haematoma",
+     "why": "A non-expanding haematoma is left alone; opening it can restart bleeding."
+    }
+   ],
+   "why": "Two facts decide the treatment of renal trauma: vital signs and whether the haematoma is expanding. He is stable and the haematoma is not growing, so he is managed conservatively. The presence of a parenchymal tear on CT is not itself a reason to operate.",
+   "key": "Stable vital signs + non-expanding haematoma = conservative management of renal trauma.",
+   "slides": [
+    31,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p154a",
+    "sh-urology-22"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 30-year-old man is kicked in the left flank by a horse. He has loin tenderness and a bruise, but his urine is only slightly pink. BP is 128/80 mmHg and pulse 80/min. Which investigation is the most reliable to show the extent of his kidney injury?",
+   "correct": "CT scan of the abdomen",
+   "wrong": [
+    {
+     "t": "Plain KUB radiograph",
+     "why": "KUB may show stones or fractures but does not show renal tears or haematoma reliably."
+    },
+    {
+     "t": "Ultrasound of kidneys",
+     "why": "Ultrasound is quick, useful in an unstable patient, but less reliable for grading the tear."
+    },
+    {
+     "t": "Retrograde cystogram",
+     "why": "This test looks for bladder rupture; his injury is in the loin."
+    }
+   ],
+   "why": "Loin pain after blunt trauma suggests renal injury. CT is the most reliable diagnostic tool, and he is stable enough to have it. The pale colour of the urine must not reassure you, because the degree of haematuria does not reflect the severity of kidney injury.",
+   "key": "Renal trauma in a stable patient: CT. The amount of haematuria does not match the severity.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p159c-90",
+    "b12-p153a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 27-year-old man is brought in after a high-speed crash. Despite rapid fluids and blood, BP stays 78/45 mmHg and pulse 138/min. The left flank is becoming more swollen, and scanning shows an enlarging haematoma around a deeply lacerated left kidney. No other bleeding source is found. What is the most appropriate management?",
+   "correct": "Surgical exploration to control bleeding",
+   "wrong": [
+    {
+     "t": "Bed rest with serial haemoglobin tests",
+     "why": "This is conservative care, suitable only with stable vital signs and a non-expanding haematoma."
+    },
+    {
+     "t": "Double-J stent to divert leaking urine",
+     "why": "A stent can help a urine leak, but it does not stop life-threatening bleeding."
+    },
+    {
+     "t": "Percutaneous nephrostomy for drainage",
+     "why": "Nephrostomy relieves obstruction; it does not treat a bleeding renal laceration."
+    }
+   ],
+   "why": "He remains unstable after resuscitation and his haematoma is expanding. Both are indications for exploration. The surgeon controls the bleeding and repairs the kidney, and removes it only if bleeding cannot be controlled or the lacerations are massive.",
+   "key": "Unstable patient or expanding haematoma = explore; nephrectomy only if bleeding is uncontrolled or lacerations are massive.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p154a",
+    "b12-p154b-52"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 41-year-old man is hit by a car and has a fractured pelvic bone, lower pelvic pain and total haematuria. A retrograde cystogram shows contrast leaking into the tissues around the bladder and staying within the pelvis; no bowel loops are outlined. What is the diagnosis?",
+   "correct": "Extraperitoneal bladder rupture",
+   "wrong": [
+    {
+     "t": "Intraperitoneal bladder rupture",
+     "why": "Contrast would spread into the peritoneal cavity, typically after a blow to a full bladder."
+    },
+    {
+     "t": "Complete ureteral avulsion",
+     "why": "This is usually iatrogenic and is shown on a retrograde ureterogram, not as a leak around the bladder."
+    },
+    {
+     "t": "Posterior urethral rupture",
+     "why": "This also follows pelvic fracture but gives urethral bleeding with retention, and is seen on a urethrogram."
+    }
+   ],
+   "why": "A sharp piece of broken pelvic bone can perforate the bladder close to its neck, where there is no peritoneal cover. Urine and contrast then collect in the perivesical and pelvic spaces. This is the cystogram picture of extraperitoneal rupture.",
+   "key": "Pelvic fracture + contrast around the bladder = extraperitoneal rupture; contrast in the peritoneal cavity = intraperitoneal.",
+   "slides": [
+    42,
+    44,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p154b-54",
+    "sh-urology-21"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 35-year-old woman has a stable pelvic fracture after a fall and visible haematuria. A retrograde cystogram shows a tiny perforation low in the front wall, away from the bladder neck, with a mild leak into the perivesical space only. She is stable and has no other injury needing surgery. How should the bladder injury be managed?",
+   "correct": "Conservative care with catheter drainage",
+   "wrong": [
+    {
+     "t": "Laparotomy with repair of the peritoneum",
+     "why": "This is the treatment for intraperitoneal rupture, where urine enters the peritoneal cavity."
+    },
+    {
+     "t": "Open drainage and suturing of the bladder",
+     "why": "Open repair is for larger extraperitoneal tears with more leakage, not a tiny one."
+    },
+    {
+     "t": "Bilateral nephrostomy with delayed repair",
+     "why": "Nephrostomies treat ureteral obstruction; both of her ureters are normal."
+    }
+   ],
+   "why": "The leak stays outside the peritoneum, and it is small with mild extravasation. Such extraperitoneal ruptures are managed conservatively, which means keeping the bladder empty with a catheter while it heals. Larger tears need drainage of the urine and suturing of the wall.",
+   "key": "Small extraperitoneal bladder tear = conservative; large one, or any intraperitoneal tear = surgery.",
+   "slides": [
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p169c",
+    "b12-p154b-54"
+   ],
+   "note": "EAU guidelines: an extraperitoneal tear still needs surgery if it involves the bladder neck, if bone fragments are in the bladder wall, or if the rectum or vagina is also injured."
+  },
+  {
+   "n": 10,
+   "stem": "A 22-year-old man with a full bladder is punched hard in the lower abdomen. He develops lower abdominal pain, guarding and total haematuria. The pelvis is not fractured. A retrograde cystogram shows contrast between loops of bowel. What is the definitive treatment?",
+   "correct": "Surgical repair of the bladder and peritoneum",
+   "wrong": [
+    {
+     "t": "Urethral catheter drainage alone for 2-3 weeks",
+     "why": "This suits a small extraperitoneal leak; here urine would go on irritating the peritoneum."
+    },
+    {
+     "t": "Suprapubic cystostomy with delayed closure",
+     "why": "This is the emergency step for urethral injury and would leave the bladder dome open."
+    },
+    {
+     "t": "Percutaneous drainage of the pelvic urine",
+     "why": "Drainage without closing the hole does not stop urine entering the peritoneal cavity."
+    }
+   ],
+   "why": "A strong blow on a full bladder bursts the dome, which is the part covered by peritoneum. Contrast between bowel loops proves that urine is in the peritoneal cavity. Treatment is surgical drainage of this urine and suturing of the bladder wall and peritoneum; delay leads to acute peritonitis.",
+   "key": "Blow to a full bladder → dome tear → intraperitoneal rupture → surgical repair.",
+   "slides": [
+    42,
+    48,
+    49,
+    50,
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p169c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 29-year-old construction worker falls from a height and fractures his pelvis. He has blood at the tip of the penis, cannot pass urine, and has a tender suprapubic swelling. BP is 118/74 mmHg. Which investigation should be done first to assess the lower urinary tract injury?",
+   "correct": "Retrograde urethrogram",
+   "wrong": [
+    {
+     "t": "Retrograde cystogram",
+     "why": "This shows bladder rupture but needs a catheter through a urethra that may be torn."
+    },
+    {
+     "t": "Diagnostic cystoscopy",
+     "why": "Passing an instrument blindly before imaging can turn a partial tear into a complete one."
+    },
+    {
+     "t": "Retrograde ureterogram",
+     "why": "This images the ureter, which is usually injured during surgery, not by pelvic fracture."
+    }
+   ],
+   "why": "Pelvic fracture, bleeding per urethra and acute retention together mean urethral injury until proved otherwise. Contrast injected from the meatus shows whether the urethra is intact or leaking. This must come before any catheter is passed.",
+   "key": "Pelvic fracture + blood at the meatus = retrograde urethrogram before any catheter.",
+   "slides": [
+    54,
+    55,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-urology-20"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 33-year-old man with a pelvic fracture has bleeding per urethra and painful acute retention. Contrast imaging shows partial disruption of the posterior urethra. What is the most appropriate way to relieve his retention?",
+   "correct": "Suprapubic cystostomy",
+   "wrong": [
+    {
+     "t": "Urethral catheterisation",
+     "why": "A catheter can turn the partial injury into a complete one."
+    },
+    {
+     "t": "Immediate urethroplasty",
+     "why": "Urethroplasty is done 3-6 months after injury, if endoscopic realignment fails."
+    },
+    {
+     "t": "Ureteric double-J stent",
+     "why": "A stent drains the kidney to the bladder; it does not empty a blocked bladder."
+    }
+   ],
+   "why": "The bladder must be emptied without touching the torn urethra, so it is drained from above by suprapubic cystostomy. Endoscopic realignment follows 2-10 days after the injury. Urethroplasty at 3-6 months is for cases where realignment fails.",
+   "key": "Urethral injury: no urethral catheter; suprapubic cystostomy → realignment (2-10 days) → urethroplasty (3-6 months) if it fails.",
+   "slides": [
+    57
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-urology-20"
+   ],
+   "note": "EAU guidelines allow a gentle catheter attempt by experienced staff in selected cases, such as an unstable patient. For the exam, follow the slide: no urethral catheterisation."
+  },
+  {
+   "n": 13,
+   "stem": "A 16-year-old boy wakes at 3 a.m. with severe left testicular pain and vomiting. Two hours later the testis is swollen and very tender, and the epididymis is felt in front of it. Doppler ultrasound shows no blood flow in the left testis. What is the best next step?",
+   "correct": "Emergency scrotal exploration",
+   "wrong": [
+    {
+     "t": "Antibiotics and scrotal support",
+     "why": "This treats epididymo-orchitis, where Doppler shows increased blood flow."
+    },
+    {
+     "t": "Repeat Doppler after two hours",
+     "why": "The diagnosis is already clear; waiting moves the testis from ischaemia to gangrene."
+    },
+    {
+     "t": "Elective orchiopexy next week",
+     "why": "Fixation is needed, but only as part of the emergency operation after detorsion."
+    }
+   ],
+   "why": "Sudden pain, an epididymis lying anterior to the testis and absent flow on Doppler indicate testicular torsion. The twisted artery causes ischaemia, then gangrene if treatment is delayed. The scrotum must be explored immediately.",
+   "key": "Torsion: Doppler shows loss of flow; epididymo-orchitis: increased flow. Torsion = immediate exploration.",
+   "slides": [
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p152b",
+    "b12-p151c",
+    "sh-urology-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 19-year-old man presents 30 hours after sudden right scrotal pain. At emergency exploration the right testis is twisted, black and gangrenous, and it does not recover after the cord is untwisted. What is the most appropriate operation?",
+   "correct": "Right orchiectomy with left orchiopexy",
+   "wrong": [
+    {
+     "t": "Right orchiopexy with left orchiopexy",
+     "why": "Fixing both testes is right when the untwisted testis is still viable."
+    },
+    {
+     "t": "Right orchiectomy, left side untouched",
+     "why": "The remaining left testis is also at high risk of torsion and must be fixed."
+    },
+    {
+     "t": "Right detorsion with IV antibiotics",
+     "why": "Untwisting cannot save a gangrenous testis; antibiotics are for epididymo-orchitis."
+    }
+   ],
+   "why": "A black gangrenous testis is dead and is removed. The normal testis on the other side should be fixed to the scrotal wall at the same operation, because losing it as well would be a disaster. If the testis is only cyanosed, it is untwisted and both sides are fixed.",
+   "key": "Gangrenous testis: remove it and fix the other side. Viable testis: untwist and fix both sides.",
+   "slides": [
+    63,
+    64
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-urology-12",
+    "b12-p150e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 26-year-old woman being treated for tuberculosis is worried because her urine has turned red-orange. She has no pain, is not menstruating, and has had no trauma. Microscopy of a fresh urine sample shows no red blood cells. What is the best explanation?",
+   "correct": "False haematuria from drug metabolites",
+   "wrong": [
+    {
+     "t": "Total haematuria from renal infection",
+     "why": "Infection can cause haematuria, but red blood cells would be seen on microscopy."
+    },
+    {
+     "t": "Painless haematuria from a neoplasm",
+     "why": "A tumour causes true bleeding, so red blood cells would be present."
+    },
+    {
+     "t": "Glomerular haematuria from nephritis",
+     "why": "Glomerulonephritis also gives red blood cells in the urine; there are none here."
+    }
+   ],
+   "why": "Red urine without red blood cells is not true haematuria. False haematuria comes from drug metabolites or food pigments, and her tuberculosis drugs explain the colour. True haematuria is considered a symptom of serious disease until proved otherwise and needs full investigation.",
+   "key": "Red urine: confirm red cells first. No RBCs = false haematuria (drugs, food); RBCs = serious until proved otherwise.",
+   "slides": [
+    15,
+    16,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

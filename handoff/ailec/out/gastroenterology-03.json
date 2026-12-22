@@ -4,6 +4,7 @@
  "slide_count": 73,
  "questions": [
   {
+   "n": 1,
    "stem": "A 34-year-old man has a 1 cm ulcer in the anterior wall of the duodenal cap on endoscopy. He has never used aspirin or other painkillers, and he does not smoke. What is the most likely underlying cause?",
    "correct": "Helicobacter pylori infection",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 38-year-old man has had burning epigastric pain on and off for 6 months. It comes when he is hungry, wakes him at 2 a.m. and goes away when he eats or takes an antacid. His weight is stable. What is the most likely diagnosis?",
    "correct": "Duodenal ulcer",
    "wrong": [
@@ -67,6 +69,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 67-year-old woman who takes ibuprofen every day has epigastric pain soon after eating, poor appetite and a 4 kg weight loss. A benign gastric ulcer is suspected. In which part of the stomach is it most likely to be found?",
    "correct": "The antrum",
    "wrong": [
@@ -95,6 +98,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 59-year-old man on daily diclofenac for back pain has had epigastric pain and nausea for 4 weeks. He has epigastric tenderness, and his hemoglobin is 11.2 g/dL. Which test is best to confirm peptic ulcer disease?",
    "correct": "Upper GI endoscopy",
    "wrong": [
@@ -125,6 +129,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 45-year-old woman has a duodenal ulcer, and the rapid urease test is positive. She has no drug allergies and has never been treated for this infection. Which treatment is most appropriate?",
    "correct": "Omeprazole, amoxicillin and clarithromycin",
    "wrong": [
@@ -156,6 +161,7 @@
    "note": "The slide gives 1 week of triple therapy and warns about rising resistance. The ACG 2024 guideline prefers 14 days of optimized bismuth quadruple therapy as the first choice. Clarithromycin triple therapy is still the exam answer here."
   },
   {
+   "n": 6,
    "stem": "A 41-year-old man has a gastric ulcer with a positive H. pylori test. Five years ago he had anaphylaxis after taking amoxicillin. Which of these regimens is the most suitable for him?",
    "correct": "PPI, clarithromycin and metronidazole",
    "wrong": [
@@ -184,6 +190,7 @@
    "note": "The ACG 2024 guideline prefers bismuth quadruple therapy, which also contains no penicillin."
   },
   {
+   "n": 7,
    "stem": "A 29-year-old woman with rheumatoid arthritis takes naproxen and has had a gastric ulcer. She tells you that she is trying to become pregnant. Which ulcer drug must be avoided?",
    "correct": "Misoprostol",
    "wrong": [
@@ -213,6 +220,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 63-year-old woman has taken high-dose ibuprofen for 3 months for knee pain. Endoscopy shows a gastric ulcer, and tests for H. pylori are negative. Which mechanism best explains her ulcer?",
    "correct": "Loss of prostaglandins that maintain mucus and bicarbonate",
    "wrong": [
@@ -243,6 +251,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 26-year-old man is in the ICU after a road accident with severe head trauma. On day 3 there is blood in the nasogastric tube. Endoscopy shows acute ulcers in the stomach. What are these ulcers called?",
    "correct": "Cushing's ulcers",
    "wrong": [
@@ -272,6 +281,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 50-year-old man has taken ketoprofen for 2 weeks for a toothache. He suddenly develops severe epigastric pain that spreads over the whole abdomen within 2 hours. He lies still with a rigid, tender abdomen. Pulse is 118/min. What is the most likely diagnosis?",
    "correct": "Perforated duodenal ulcer",
    "wrong": [
@@ -301,6 +311,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 61-year-old man has endoscopy for melena. A gastric ulcer is seen that is not actively bleeding. Which appearance of the ulcer carries the highest risk of rebleeding?",
    "correct": "A visible vessel in the ulcer base",
    "wrong": [
@@ -329,6 +340,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 57-year-old woman with a bleeding duodenal ulcer receives a high-dose IV proton pump inhibitor. What is the main reason for keeping her gastric pH above 6 during the first days?",
    "correct": "To keep platelet plugs from breaking down",
    "wrong": [
@@ -359,6 +371,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 27-year-old woman has mild dyspepsia without weight loss, anemia or vomiting. You want to test her for H. pylori without endoscopy. Which test is suitable to detect an active infection?",
    "correct": "Stool antigen test",
    "wrong": [
@@ -388,6 +401,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 72-year-old man takes warfarin and had a bleeding ulcer 2 years ago. He now needs daily naproxen for severe arthritis, because other treatments failed. He has no abdominal symptoms. What is the best plan for his stomach?",
    "correct": "Start a proton pump inhibitor on the first day",
    "wrong": [
@@ -416,6 +430,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 44-year-old man with chronic dyspepsia has H. pylori infection. He asks why he should be treated when his symptoms are mild. Untreated infection increases the risk of which malignancy?",
    "correct": "Gastric MALT lymphoma",
    "wrong": [
@@ -444,5 +459,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

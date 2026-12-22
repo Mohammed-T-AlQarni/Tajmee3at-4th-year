@@ -4,6 +4,7 @@
  "slide_count": 39,
  "questions": [
   {
+   "n": 1,
    "stem": "A 27-year-old woman had diarrhoea 2 weeks ago. For 4 days she has had tingling in her feet and weakness that began in both legs and now affects her arms. Tone is low, knee and ankle reflexes are absent, and she has no sensory level. Bladder function is normal. What is the most likely diagnosis?",
    "correct": "Guillain-Barré syndrome",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 40-year-old man with Guillain-Barré syndrome is admitted to the ward. He can lift his legs only slightly and says his cough feels weak. His oxygen saturation is 97% on room air. Which test should be repeated most often to guide his care?",
    "correct": "Vital capacity and inspiratory force",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 19-year-old man has rapidly ascending weakness for 3 days with absent reflexes. He is breathless when lying flat, and saliva is pooling in his mouth. His vital capacity has fallen from 30 to 16 mL/kg since this morning. What is the most important next step?",
    "correct": "Transfer him to intensive care",
    "wrong": [
@@ -93,6 +96,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 35-year-old woman has had progressive leg and arm weakness with areflexia for 6 days. Nerve studies show conduction block. She can no longer walk alone, and her vital capacity is stable. What is the best specific treatment?",
    "correct": "Plasma exchange or IVIg, one of the two",
    "wrong": [
@@ -121,6 +125,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 45-year-old man with Guillain-Barré syndrome is about to receive intravenous immunoglobulin. Which blood test should be checked before the first dose to avoid a severe allergic reaction?",
    "correct": "IgA level",
    "wrong": [
@@ -147,6 +152,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 50-year-old man has had ascending weakness and areflexia for 10 days. He is afebrile. A lumbar puncture is done. Which CSF result is most typical of his disease?",
    "correct": "High protein with 3 white cells/mm³",
    "wrong": [
@@ -175,6 +181,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 33-year-old woman develops double vision and an unsteady gait one week after a chest infection. She cannot move her eyes fully in any direction. Finger-nose testing is clumsy, and all tendon reflexes are absent. Limb power is normal. Which antibody is most likely to be positive?",
    "correct": "Anti-GQ1b",
    "wrong": [
@@ -202,6 +209,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 66-year-old man with poorly controlled type 2 diabetes has 6 weeks of severe pain in the front of his right thigh. The right quadriceps is wasted and very tender, and the right knee reflex is absent. The ankle reflexes and foot sensation are normal. What is the most likely diagnosis?",
    "correct": "Diabetic amyotrophy",
    "wrong": [
@@ -230,6 +238,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 61-year-old woman with long-standing diabetes wakes with double vision and mild pain behind the right eye. The right eyelid droops, and the eye is turned down and out. Which additional finding best supports a microvascular diabetic cause?",
    "correct": "A normal-sized right pupil that reacts to light",
    "wrong": [
@@ -257,6 +266,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 58-year-old man with type 2 diabetes for 15 years has numb feet and feels as if he is walking on cotton wool. He falls when he closes his eyes to wash his face. Vibration sense is lost to the ankles on both sides, and ankle reflexes are absent. What will nerve conduction studies mainly show?",
    "correct": "Reduced amplitudes with mild slowing",
    "wrong": [
@@ -287,6 +297,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 42-year-old man with newly diagnosed diabetes started insulin 5 weeks ago, and his HbA1c fell quickly. He now has severe burning in both feet and shins, worse at night, and cannot bear the bed sheet on his legs. Power and muscle bulk are normal. What should he be told about this condition?",
    "correct": "It usually settles in 3-12 months with good control",
    "wrong": [
@@ -316,6 +327,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 64-year-old woman with diabetes for 20 years feels dizzy each time she stands up. Her blood pressure is 142/84 mmHg lying and 104/66 mmHg standing. She already rises slowly and wears compression stockings. She takes no antihypertensive drugs. Which drug is the most suitable?",
    "correct": "Fludrocortisone",
    "wrong": [
@@ -345,6 +357,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 68-year-old man with diabetes for 25 years has early fullness, repeated vomiting of undigested food, and watery diarrhoea at night. Upper endoscopy shows no ulcer or obstruction. His resting pulse is 104/min and does not change with breathing. What best explains his symptoms?",
    "correct": "Autonomic neuropathy",
    "wrong": [
@@ -373,6 +386,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 48-year-old woman with vasculitis suddenly developed a right wrist drop 3 weeks ago. Last week she developed a painful left foot drop, and today the little finger of her left hand is numb. The other limb areas are normal. Which pattern of neuropathy is this?",
    "correct": "Mononeuritis multiplex",
    "wrong": [
@@ -404,6 +418,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 55-year-old man has been ventilated in intensive care for 3 weeks because of septic shock. Sedation was stopped, and he is awake, but he cannot move his limbs well or come off the ventilator. Reflexes are absent, and nerve studies show low amplitudes with normal velocity. What is the most likely diagnosis?",
    "correct": "Critical-illness neuropathy",
    "wrong": [
@@ -432,5 +447,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

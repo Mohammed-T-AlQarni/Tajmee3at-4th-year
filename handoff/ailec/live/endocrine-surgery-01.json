@@ -1,0 +1,543 @@
+{
+ "lecture_id": "endocrine-surgery-01",
+ "title": "Primary hyperparathyroidism",
+ "slide_count": 16,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 57-year-old woman has constipation, low mood and two previous kidney stones. Calcium is 11.6 mg/dL (8.5-10.2), phosphate 2.1 mg/dL (2.5-4.5) and PTH 142 pg/mL (15-65). Creatinine is normal and 24-hour urine calcium is high. What is the most likely diagnosis?",
+   "correct": "Primary hyperparathyroidism",
+   "wrong": [
+    {
+     "t": "Secondary hyperparathyroidism",
+     "why": "Here PTH rises as a normal response to low calcium, so calcium is low or normal, not high."
+    },
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "why": "The blood results can look the same, but it follows long renal failure, typically after a kidney transplant. Her kidneys are normal."
+    },
+    {
+     "t": "Familial hypocalciuric hypercalcemia",
+     "why": "This also gives high calcium without suppressed PTH, but urine calcium is low. Hers is high."
+    }
+   ],
+   "why": "High calcium together with high PTH means the parathyroid itself is the problem. Phosphate is low because PTH makes the kidney lose it. Stones, constipation and low mood are the classic 'stones, thrones and psychic moans'. High urine calcium excludes the familial hypocalciuric type.",
+   "key": "High Ca + high PTH + low PO4, normal kidneys = primary hyperparathyroidism.",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p005e",
+    "b4-p034c-15",
+    "b4-p009a-196"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 66-year-old man has routine blood tests before cataract surgery. Calcium is 11.3 mg/dL (8.5-10.2) and is still high when repeated. He feels well, takes no medicines and his kidney function is normal. Which test should be done next to find the cause?",
+   "correct": "Serum parathyroid hormone",
+   "wrong": [
+    {
+     "t": "Serum 25-hydroxyvitamin D",
+     "why": "It is part of the full work-up, but it does not separate parathyroid from non-parathyroid causes as PTH does."
+    },
+    {
+     "t": "Neck ultrasound examination",
+     "why": "Imaging only localizes a gland after the diagnosis is made by blood tests."
+    },
+    {
+     "t": "Technetium-99m bone scan",
+     "why": "It looks for bone metastases; it is considered only if PTH is low and malignancy is suspected."
+    }
+   ],
+   "why": "The first question in any hypercalcemia is whether the parathyroid is causing it. A high PTH points to primary hyperparathyroidism. A low PTH points to the non-parathyroid list: malignancy, granulomatous disease, drugs and others. Many patients with primary disease are asymptomatic, like this man.",
+   "key": "Confirmed high calcium: measure PTH first, image later.",
+   "slides": [
+    9,
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p003a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 29-year-old man is found to have calcium 10.7 mg/dL (8.5-10.2) with PTH at the upper limit of normal. He has no symptoms. His father had lifelong high calcium that did not improve after parathyroid surgery. Which test should be done before any operation is planned?",
+   "correct": "24-hour urine calcium",
+   "wrong": [
+    {
+     "t": "Sestamibi scan of neck",
+     "why": "It localizes an adenoma, but the diagnosis is not proven yet and scanning may lead to a useless operation."
+    },
+    {
+     "t": "Bone density (DEXA) scan",
+     "why": "It helps to decide on surgery in proven primary hyperparathyroidism; it does not separate the two diseases."
+    },
+    {
+     "t": "Serum ionized calcium",
+     "why": "It confirms that calcium is truly high but does not tell the two diseases apart."
+    }
+   ],
+   "why": "High calcium with a PTH that is not suppressed, a family history, and failed surgery in the father suggest familial hypocalciuric hypercalcemia. In this condition the kidney keeps calcium, so urine calcium is low. A 24-hour urine calcium or the calcium to creatinine clearance ratio excludes it. Parathyroidectomy does not cure it.",
+   "key": "Before parathyroid surgery, exclude FHH with 24-hour urine calcium or CCCR.",
+   "slides": [
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p009a-190"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 44-year-old woman has primary hyperparathyroidism found on a check-up. She has no symptoms. Calcium is 10.8 mg/dL (8.5-10.2), T-score -1.4, eGFR 92 mL/min and 24-hour urine calcium 210 mg/day. Kidney ultrasound shows no stones. Which finding makes her a candidate for surgery?",
+   "correct": "Her age of 44 years",
+   "wrong": [
+    {
+     "t": "Her calcium of 10.8 mg/dL",
+     "why": "The limit is more than 1 mg/dL above the upper normal value; hers is only 0.6 mg/dL above."
+    },
+    {
+     "t": "Her T-score of -1.4",
+     "why": "This is osteopenia. The criterion is a T-score below -2.5 or a pathological fracture."
+    },
+    {
+     "t": "Her urine calcium result",
+     "why": "The criterion is more than 400 mg/day; 210 mg/day does not reach it."
+    }
+   ],
+   "why": "In asymptomatic primary hyperparathyroidism, any one NIH criterion is enough for surgery. Her calcium, bones and kidneys do not reach the limits. She is under 50 years, and this alone is an indication.",
+   "key": "Asymptomatic PHPT and age under 50 = operate.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p027b",
+    "sh-endocrine-surgery-09"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 69-year-old woman breaks her wrist after a simple fall. Calcium is 11.0 mg/dL (8.5-10.2), PTH is twice normal and phosphate is low. DEXA shows a T-score of -3.4 at the spine. She has no stones and feels well. What is the best definitive management?",
+   "correct": "Localize the gland and remove it surgically",
+   "wrong": [
+    {
+     "t": "Start a bisphosphonate and repeat the DEXA",
+     "why": "It may support bone density, but it leaves the source of PTH in place when surgery is indicated."
+    },
+    {
+     "t": "Give calcium and vitamin D with yearly review",
+     "why": "This treats secondary hyperparathyroidism; here calcium is already high."
+    },
+    {
+     "t": "Observe with calcium and creatinine every year",
+     "why": "Observation is only for asymptomatic patients who meet none of the criteria."
+    }
+   ],
+   "why": "She has primary hyperparathyroidism with bone complications: a fragility fracture and a T-score below -2.5. Each of these is an indication for parathyroidectomy, even without other symptoms. Removing the abnormal gland treats the cause of the bone loss.",
+   "key": "PHPT + T-score below -2.5 or pathological fracture = parathyroidectomy.",
+   "slides": [
+    12,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p006b",
+    "sh-endocrine-surgery-08"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "Four patients have proven primary hyperparathyroidism. All are asymptomatic, with calcium only 0.5 mg/dL above normal, no stones and urine calcium of 200 mg/day. Which patient does not meet a criterion for surgery and can be followed up?",
+   "correct": "Age 63, T-score -1.8, eGFR 88 mL/min",
+   "wrong": [
+    {
+     "t": "Age 66, T-score -2.9, eGFR 84 mL/min",
+     "why": "A T-score below -2.5 is osteoporosis, which is a skeletal indication for surgery."
+    },
+    {
+     "t": "Age 61, T-score -1.2, eGFR 48 mL/min",
+     "why": "An eGFR below 60 mL/min is a renal indication for surgery."
+    },
+    {
+     "t": "Age 43, T-score -0.9, eGFR 97 mL/min",
+     "why": "Bones and kidneys are fine, but age below 50 years is an indication by itself."
+    }
+   ],
+   "why": "Check each patient against the same list: calcium more than 1 mg/dL above normal, T-score below -2.5 or fracture, eGFR below 60, urine calcium above 400 mg/day, stones, age below 50. Only the 63-year-old has none of these, so follow-up is acceptable.",
+   "key": "NIH limits: Ca +1 mg/dL, T -2.5, GFR 60, urine Ca 400, age 50, or stones.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p027b",
+    "b4-p006b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 58-year-old man has asymptomatic primary hyperparathyroidism. Calcium is 10.9 mg/dL (8.5-10.2). His other results are reviewed in clinic to decide whether to operate. Which result is itself an accepted indication for parathyroidectomy?",
+   "correct": "24-hour urine calcium of 460 mg",
+   "wrong": [
+    {
+     "t": "Serum PTH three times normal",
+     "why": "A high PTH makes the diagnosis, but its level is not one of the criteria for surgery."
+    },
+    {
+     "t": "Serum phosphate of 2.0 mg/dL",
+     "why": "Low phosphate is an expected effect of PTH, not a reason to operate."
+    },
+    {
+     "t": "Lumbar spine T-score of -2.1",
+     "why": "This is osteopenia; the cut-off for surgery is below -2.5."
+    }
+   ],
+   "why": "A urine calcium above 400 mg/day shows a heavy calcium load on the kidney and is a renal criterion, together with stones and GFR below 60 mL/min. The PTH level and phosphate support the diagnosis but do not decide surgery.",
+   "key": "PTH level diagnoses; it does not decide surgery. Urine Ca above 400 mg/day does.",
+   "slides": [
+    10,
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p006b"
+   ],
+   "note": "The slide uses more than 400 mg/day. The Fifth International Workshop guideline (2022) uses lower limits: more than 250 mg/day in women and 300 mg/day in men. This patient passes both."
+  },
+  {
+   "n": 8,
+   "stem": "A 52-year-old woman with recurrent kidney stones has biochemically proven primary hyperparathyroidism and agrees to surgery. Neck ultrasound shows a normal thyroid and no clear parathyroid lesion. Which test should be requested next to find the abnormal gland?",
+   "correct": "Sestamibi scan",
+   "wrong": [
+    {
+     "t": "Radioiodine scan",
+     "why": "It shows thyroid function, for example a hot nodule, and does not show parathyroid tissue."
+    },
+    {
+     "t": "PET-CT scan",
+     "why": "It is not the routine next study for a parathyroid adenoma."
+    },
+    {
+     "t": "Bone scan",
+     "why": "It shows skeletal turnover, not the site of the gland making PTH."
+    }
+   ],
+   "why": "The two localization studies for an abnormal parathyroid are neck ultrasound and the sestamibi scan. When ultrasound does not show the gland, sestamibi is the next step because the tracer stays in overactive parathyroid tissue. Good localization allows a small focused operation.",
+   "key": "Parathyroid localization: ultrasound first, then sestamibi.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-endocrine-surgery-11",
+    "b4-p008c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 60-year-old man has symptomatic primary hyperparathyroidism. Ultrasound shows a 1.5 cm nodule behind the lower right thyroid lobe, and the sestamibi scan shows a single focus at the same place. There is no family history of endocrine tumors. Which operation is most suitable?",
+   "correct": "Focused removal of the one abnormal gland",
+   "wrong": [
+    {
+     "t": "Bilateral exploration with subtotal resection",
+     "why": "This is for multi-gland disease or when the gland is not localized."
+    },
+    {
+     "t": "Total parathyroidectomy with autotransplant",
+     "why": "This is for four-gland hyperplasia, as in MEN 1, not for a single adenoma."
+    },
+    {
+     "t": "Right thyroid lobectomy with the lower gland",
+     "why": "The thyroid is normal, so there is no reason to remove a lobe."
+    }
+   ],
+   "why": "Two studies agree on one enlarged gland, which fits a single adenoma. A focused, minimally invasive parathyroidectomy is suitable, with success above 95% when the gland is localized. Exploring both sides is kept for multi-gland or non-localized disease.",
+   "key": "One localized adenoma = focused parathyroidectomy, success above 95%.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 34-year-old man has recurrent peptic ulcers caused by a gastrinoma. He also has a high prolactin with a small pituitary adenoma, and high calcium with high PTH. His sister has the same syndrome. Which of his problems should be corrected first?",
+   "correct": "The parathyroid hyperplasia",
+   "wrong": [
+    {
+     "t": "The pancreatic gastrinoma",
+     "why": "It is part of the syndrome, but it is treated after the hyperparathyroidism is corrected."
+    },
+    {
+     "t": "The pituitary prolactinoma",
+     "why": "It is the commonest pituitary tumor in this syndrome but does not take priority."
+    },
+    {
+     "t": "The recurrent peptic ulcers",
+     "why": "These are a result of the gastrinoma; treating them alone does not deal with the syndrome."
+    }
+   ],
+   "why": "Parathyroid, pancreatic islet and pituitary tumors together make MEN 1 (MENIN gene). When tumors are present at the same time, the hyperparathyroidism is corrected first. The usual operation is four-gland resection with autotransplantation, because all glands are hyperplastic.",
+   "key": "MEN 1 = 3 Ps (parathyroid, pancreas, pituitary); fix the parathyroid first.",
+   "slides": [
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path4-p028-q96"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 24-year-old woman had an adrenal pheochromocytoma removed last year. She now has high calcium with high PTH, and a firm 2 cm nodule is felt in her right thyroid lobe. Her uncle had a similar history. What is the most likely nature of the thyroid nodule?",
+   "correct": "Medullary carcinoma",
+   "wrong": [
+    {
+     "t": "Papillary carcinoma",
+     "why": "It is the commonest thyroid cancer in general, but it is not part of this syndrome."
+    },
+    {
+     "t": "Follicular carcinoma",
+     "why": "It is linked to iodine deficiency, not to pheochromocytoma and parathyroid disease."
+    },
+    {
+     "t": "Anaplastic carcinoma",
+     "why": "It is a rapidly growing cancer of elderly patients, not part of a familial syndrome at 24 years."
+    }
+   ],
+   "why": "Pheochromocytoma plus parathyroid hyperplasia plus a thyroid mass is MEN 2A, caused by the RET proto-oncogene. The thyroid tumor in this syndrome is medullary carcinoma. Medullary carcinoma is found in both MEN 2A and MEN 2B.",
+   "key": "Pheochromocytoma + hyperparathyroidism + thyroid mass = medullary carcinoma (MEN 2A, RET).",
+   "slides": [
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p033a-8",
+    "sh-endocrine-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 19-year-old man has small lumps on his lips and tongue shown to be mucosal neuromas. A thyroid nodule is medullary carcinoma on needle aspiration. He has attacks of headache and sweating, and CT shows a 4 cm right adrenal mass. Calcium is normal. What should be treated first?",
+   "correct": "The adrenal tumor",
+   "wrong": [
+    {
+     "t": "The thyroid cancer",
+     "why": "It needs surgery, but anesthesia with an untreated pheochromocytoma can cause a dangerous hypertensive crisis."
+    },
+    {
+     "t": "The parathyroid glands",
+     "why": "Parathyroid disease belongs to MEN 1 and MEN 2A; his calcium is normal."
+    },
+    {
+     "t": "The mucosal neuromas",
+     "why": "They are a clue to the syndrome and do not need urgent treatment."
+    }
+   ],
+   "why": "Mucosal neuromas, medullary carcinoma and pheochromocytoma make MEN 2B. When tumors are present together in MEN 2, the pheochromocytoma is corrected first. Only then is it safe to operate on the thyroid.",
+   "key": "MEN 2: pheochromocytoma first. MEN 1: hyperparathyroidism first.",
+   "slides": [
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-endocrine-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 50-year-old man has been on hemodialysis for 4 years. Calcium is 7.9 mg/dL (8.5-10.2), phosphate 6.8 mg/dL (2.5-4.5) and PTH 420 pg/mL (15-65). He has no fractures or bone pain. What is the most appropriate management of his raised PTH?",
+   "correct": "Calcium, vitamin D and a phosphate binder",
+   "wrong": [
+    {
+     "t": "Subtotal removal of three and a half glands",
+     "why": "This is for tertiary disease; most patients with secondary hyperparathyroidism do not need surgery."
+    },
+    {
+     "t": "Focused removal of the most enlarged gland",
+     "why": "This is for a single adenoma in primary hyperparathyroidism, where calcium is high."
+    },
+    {
+     "t": "Low-calcium diet with a sestamibi scan",
+     "why": "Restricting calcium would push PTH higher, and scanning is for planning surgery he does not need."
+    }
+   ],
+   "why": "Low calcium with high PTH in renal failure is secondary hyperparathyroidism. The glands are reacting normally to low calcium. Treatment is medical: calcium supplement, vitamin D, dietary phosphate control and a binder such as sevelamer.",
+   "key": "Secondary HPT (renal failure, low Ca, high PTH): treat medically, most need no surgery.",
+   "slides": [
+    5,
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p005f"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 47-year-old woman had a successful kidney transplant 2 years ago after 9 years of dialysis. Creatinine is normal, but calcium is 11.4 mg/dL (8.5-10.2) and PTH is 260 pg/mL (15-65). Which treatment is most appropriate?",
+   "correct": "Subtotal parathyroidectomy (3½ glands)",
+   "wrong": [
+    {
+     "t": "Calcium, vitamin D and sevelamer daily",
+     "why": "This is for secondary hyperparathyroidism with low calcium; it would raise her calcium more."
+    },
+    {
+     "t": "Focused parathyroidectomy (one gland)",
+     "why": "This suits a single adenoma; after long renal failure all four glands are hyperplastic."
+    },
+    {
+     "t": "Repeat dialysis with low calcium bath",
+     "why": "The transplant is working, so there is no renal reason for dialysis."
+    }
+   ],
+   "why": "The renal disease has been corrected, but the glands still make PTH by themselves. This is tertiary hyperparathyroidism, and the blood results look like primary disease. Because all glands are hyperplastic, treatment is subtotal (3½ glands) or total parathyroidectomy with auto-implantation.",
+   "key": "High Ca + high PTH after renal transplant = tertiary HPT: subtotal, or total with auto-implant.",
+   "slides": [
+    5,
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p177a",
+    "b4-p008f-184"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 36-year-old woman has general aches and avoids the sun. Calcium is 8.9 mg/dL (8.5-10.2), phosphate is low normal, creatinine is normal and PTH is 128 pg/mL (15-65). What is the most useful next test?",
+   "correct": "25-hydroxyvitamin D level",
+   "wrong": [
+    {
+     "t": "Sestamibi parathyroid scan",
+     "why": "Scanning is for localization after primary hyperparathyroidism is proven; her calcium is not high."
+    },
+    {
+     "t": "Ultrasound of the neck",
+     "why": "This only localizes a gland, and it is too early when a reversible cause of high PTH is likely."
+    },
+    {
+     "t": "PTH-related peptide level",
+     "why": "It is used when calcium is high and PTH is low, to look for malignancy."
+    }
+   ],
+   "why": "A high PTH with a calcium that is not high suggests the glands are being stimulated, which is secondary hyperparathyroidism. With normal kidneys, vitamin D deficiency is the likely reason, and little sun exposure supports it. So 25-hydroxyvitamin D is measured before thinking about a parathyroid tumor.",
+   "key": "High PTH + normal calcium: check vitamin D before blaming the gland.",
+   "slides": [
+    5,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-endocrine-surgery-10",
+    "b4-p008e-181"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 55-year-old woman with a parathyroid adenoma has calcium 11.8 mg/dL (8.5-10.2) and phosphate 1.9 mg/dL (2.5-4.5). Bone resorption releases both calcium and phosphate into her blood. Which action of PTH best explains why her phosphate is low?",
+   "correct": "Increased phosphate loss by the kidney",
+   "wrong": [
+    {
+     "t": "Reduced phosphate uptake by the intestine",
+     "why": "PTH activates vitamin D, which increases absorption from the gut rather than reducing it."
+    },
+    {
+     "t": "Increased phosphate deposit in the bone",
+     "why": "PTH causes bone resorption, so phosphate leaves the bone."
+    },
+    {
+     "t": "Reduced vitamin D activation in the kidney",
+     "why": "PTH increases activation of vitamin D in the kidney."
+    }
+   ],
+   "why": "PTH acts on bone (resorption), on the kidney (keeps calcium, loses phosphate, activates vitamin D) and through vitamin D on the intestine. The renal loss of phosphate is stronger than the phosphate released from bone. The final result is high calcium with low phosphate.",
+   "key": "PTH on the kidney: keep calcium, waste phosphate, activate vitamin D.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 64-year-old heavy smoker has weight loss, thirst and confusion. Calcium is 13.4 mg/dL (8.5-10.2) and PTH is 4 pg/mL (15-65). Chest X-ray shows a 5 cm mass in the right upper lobe. What is the most likely cause of the high calcium?",
+   "correct": "PTH-related peptide made by the tumor",
+   "wrong": [
+    {
+     "t": "A single adenoma of a parathyroid gland",
+     "why": "An adenoma gives high PTH; his PTH is suppressed."
+    },
+    {
+     "t": "Extra vitamin D made by granulomas",
+     "why": "This happens in sarcoidosis and tuberculosis, but a large mass in a smoker points to cancer."
+    },
+    {
+     "t": "Low calcium excretion by the kidney",
+     "why": "This is the familial hypocalciuric type: mild, lifelong, and PTH is not suppressed."
+    }
+   ],
+   "why": "A suppressed PTH means the hypercalcemia is not from the parathyroid. The smoking history and lung mass point to malignancy, which can raise calcium by PTH-related peptide or bone metastases. Of the choices, the peptide from the tumor fits best.",
+   "key": "High Ca + low PTH = non-parathyroid; with a lung mass think PTHrP.",
+   "slides": [
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p005d",
+    "b4-p008e-182"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "During surgery for primary hyperparathyroidism, the surgeon looks for a missing left inferior parathyroid gland. Which embryological origin and usual relation to the recurrent laryngeal nerve (RLN) should guide the search?",
+   "correct": "Third pharyngeal pouch, anterior to the RLN",
+   "wrong": [
+    {
+     "t": "Third pharyngeal pouch, posterior to the RLN",
+     "why": "The origin is right, but the inferior gland lies in front of the nerve."
+    },
+    {
+     "t": "Fourth pharyngeal pouch, anterior to the RLN",
+     "why": "The position is right, but the fourth pouch gives the superior gland."
+    },
+    {
+     "t": "Fourth pharyngeal pouch, posterior to the RLN",
+     "why": "This describes the superior gland, close to where the nerve enters the larynx."
+    }
+   ],
+   "why": "The inferior gland comes from pouch III and the superior gland from pouch IV, so the numbers are the reverse of what students expect. The inferior gland lies posterolateral to the lower thyroid and anterior to the RLN. The superior gland lies posteromedial, near a point 1 cm above the insertion of the nerve.",
+   "key": "Inferior gland = pouch III, anterior to RLN. Superior gland = pouch IV.",
+   "slides": [
+    3
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 18
+}

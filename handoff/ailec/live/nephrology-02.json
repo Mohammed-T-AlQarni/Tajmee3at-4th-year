@@ -1,0 +1,487 @@
+{
+ "lecture_id": "nephrology-02",
+ "title": "Acute kidney injury",
+ "slide_count": 60,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 48-year-old woman has had vomiting and diarrhoea for 3 days. Her blood pressure falls when she stands. Creatinine is 2.1 mg/dL (it was 0.8 last month). Urine sodium is 8 mEq/L, urine osmolality 620 mOsm/kg and the sediment is bland. What is the most likely cause of her kidney injury?",
+   "correct": "Prerenal azotaemia",
+   "wrong": [
+    {
+     "t": "Acute tubular necrosis",
+     "why": "Damaged tubules cannot save sodium or concentrate urine: urine Na would be above 20 and osmolality near 350."
+    },
+    {
+     "t": "Acute interstitial nephritis",
+     "why": "It usually follows a drug or an infection and gives white cells or white cell casts in the urine."
+    },
+    {
+     "t": "Urinary tract obstruction",
+     "why": "There are no voiding symptoms, stones or hydronephrosis, and her volume loss explains everything."
+    }
+   ],
+   "why": "Fluid loss has reduced blood flow to the kidneys. The tubules still work, so they hold sodium (urine Na below 20) and concentrate the urine (about 500 or more). A bland sediment also supports a prerenal cause.",
+   "key": "Prerenal: urine Na <20, FeNa <1%, concentrated urine, bland sediment.",
+   "slides": [
+    17,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p178d",
+    "f4-p010a-22"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 70-year-old man with pneumonia and septic shock has needed noradrenaline for 3 days. His volume has been restored, but his creatinine keeps rising from 1.0 to 4.6 mg/dL. Which urine results do you expect?",
+   "correct": "Urine Na 52 mEq/L, osmolality 320, FeNa 3%",
+   "wrong": [
+    {
+     "t": "Urine Na 9 mEq/L, osmolality 610, FeNa 0.3%",
+     "why": "This is the prerenal pattern. It should improve once volume and pressure are restored."
+    },
+    {
+     "t": "Urine Na 52 mEq/L, osmolality 610, FeNa 0.3%",
+     "why": "Injured tubules cannot concentrate urine to 610, and FeNa would be above 1%."
+    },
+    {
+     "t": "Urine Na 9 mEq/L, osmolality 320, FeNa 3%",
+     "why": "A FeNa of 3% means sodium is being wasted, so urine Na would be above 20."
+    }
+   ],
+   "why": "Prolonged shock has damaged the tubules: this is acute tubular necrosis, the most common AKI in the ICU. Injured tubules lose sodium and cannot concentrate, so urine Na is above 20, osmolality is about 350 and FeNa is above 1%.",
+   "key": "ATN: urine Na >20, FeNa >1%, dilute urine; most common AKI in hospital and ICU.",
+   "slides": [
+    20,
+    22,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p007a",
+    "f4-p015a",
+    "b12-p173d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 34-year-old man is found on the floor 2 days after a drug overdose. His thighs are swollen. Creatinine is 5.8 mg/dL and creatine kinase is 62,000 U/L. The dipstick shows 3+ blood, but no red cells are seen. What will urine microscopy most likely show?",
+   "correct": "Muddy brown granular casts",
+   "wrong": [
+    {
+     "t": "Tightly packed red cell casts",
+     "why": "These mean glomerulonephritis. No red cells were seen; the dipstick is reacting to myoglobin."
+    },
+    {
+     "t": "White blood cell casts",
+     "why": "These point to interstitial nephritis or pyelonephritis, not muscle breakdown."
+    },
+    {
+     "t": "Fatty casts with oval bodies",
+     "why": "These are seen in nephrotic syndrome with heavy proteinuria."
+    }
+   ],
+   "why": "This is rhabdomyolysis: very high creatine kinase, and a dipstick positive for blood without red cells because of myoglobin. The slides list it as a cause of acute tubular necrosis. The typical sediment of ATN is muddy brown granular casts.",
+   "key": "Muddy brown granular casts = ATN (septic shock, rhabdomyolysis, severe haemolysis).",
+   "slides": [
+    20,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p189b",
+    "f4-p006a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 29-year-old man took amoxicillin for a throat infection. Ten days later he has fever and a skin rash. Creatinine has risen from 0.9 to 2.7 mg/dL. BP is 122/76 mmHg with no postural drop. Urine shows white cells and white cell casts, and culture is negative. What is the most likely diagnosis?",
+   "correct": "Acute interstitial nephritis",
+   "wrong": [
+    {
+     "t": "Post-streptococcal glomerulonephritis",
+     "why": "It can follow a throat infection, but it gives red cell casts, hypertension and oedema."
+    },
+    {
+     "t": "Acute tubular necrosis",
+     "why": "It follows shock, rhabdomyolysis or haemolysis and shows muddy brown casts."
+    },
+    {
+     "t": "Acute bacterial pyelonephritis",
+     "why": "It also gives white cell casts, but with flank pain and a positive culture, and no rash."
+    }
+   ],
+   "why": "A new drug followed by fever, rash and rising creatinine suggests a drug reaction in the kidney interstitium. White cell casts with a negative culture support this. Medications and infections are the main causes of interstitial nephritis.",
+   "key": "AKI + rash + fever after a new drug, with WBC casts = acute interstitial nephritis.",
+   "slides": [
+    20,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p006b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 26-year-old man has dark urine, a blood pressure of 158/98 mmHg and mild ankle swelling. The dipstick shows 3+ blood. Which urine microscopy finding would prove that the blood is coming from the glomeruli?",
+   "correct": "Red blood cell casts",
+   "wrong": [
+    {
+     "t": "Uniform, round red cells",
+     "why": "Red cells of the same size and shape (monomorphic) suggest a non-glomerular source such as a stone or tumour."
+    },
+    {
+     "t": "White blood cell casts",
+     "why": "These show inflammation in the tubules or interstitium, as in pyelonephritis."
+    },
+    {
+     "t": "Free red cells with clots",
+     "why": "Clots suggest bleeding from the lower urinary tract, not the glomeruli."
+    }
+   ],
+   "why": "Red cells that leak through damaged glomeruli are trapped in the tubules and form casts. Red cell casts are virtually diagnostic of glomerulonephritis or vasculitis. Monomorphic red cells point to a urological source instead.",
+   "key": "RBC casts = glomerulonephritis; monomorphic RBCs = non-glomerular bleeding.",
+   "slides": [
+    32,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p189d",
+    "b12-p194a-68",
+    "b12-p185b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A junior doctor reviews four ward patients. Each of them had a baseline creatinine of 1.0 mg/dL. Which patient meets the KDIGO definition of acute kidney injury?",
+   "correct": "Creatinine is 1.4 mg/dL after 40 hours",
+   "wrong": [
+    {
+     "t": "Creatinine is 1.2 mg/dL after 40 hours",
+     "why": "The rise is only 0.2 mg/dL. At least 0.3 mg/dL within 48 hours is needed."
+    },
+    {
+     "t": "Creatinine is 1.4 mg/dL after 7 days",
+     "why": "A slow rise over 7 days must reach 1.5 times baseline. This is only 1.4 times."
+    },
+    {
+     "t": "Urine output is 0.4 mL/kg/h for 4 hours",
+     "why": "The rate is low enough, but it must last at least 6 hours."
+    }
+   ],
+   "why": "KDIGO needs one of three: a rise of 0.3 mg/dL or more within 48 hours, a rise to 1.5 times baseline or more within 7 days, or urine below 0.5 mL/kg/h for 6 hours. A rise of 0.4 mg/dL in 40 hours meets the first.",
+   "key": "AKI: +0.3 mg/dL in 48 h, or ×1.5 in 7 days, or urine <0.5 mL/kg/h for 6 h.",
+   "slides": [
+    3,
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p192a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 60-year-old woman weighing 70 kg has sepsis. Her creatinine was 0.9 mg/dL last week and is now 2.2 mg/dL. Her urine output has been about 30 mL/h for the last 14 hours. Which KDIGO stage is this?",
+   "correct": "AKI stage 2",
+   "wrong": [
+    {
+     "t": "AKI stage 1",
+     "why": "This needs a creatinine of 1.5-1.9 times baseline, or low urine output for only 6-12 hours."
+    },
+    {
+     "t": "AKI stage 3",
+     "why": "This needs 3 times baseline, creatinine 4.0 or more, urine <0.3 mL/kg/h for 24 h, or dialysis."
+    },
+    {
+     "t": "AKI not met",
+     "why": "She has more than doubled her creatinine within 7 days, so AKI is clearly present."
+    }
+   ],
+   "why": "Her creatinine is 2.2 / 0.9 = 2.4 times baseline, which is in the 2.0-2.9 range. Her urine output is 30 / 70 = 0.43 mL/kg/h for more than 12 hours. Both criteria give stage 2.",
+   "key": "AKI stages by creatinine: ×1.5-1.9 = 1, ×2.0-2.9 = 2, ×3 or ≥4.0 mg/dL = 3.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 74-year-old man has had a weak stream and hesitancy for a year. He has passed no urine for 14 hours. The suprapubic area is dull to percussion, and creatinine is 4.1 mg/dL. Which test best confirms the cause of his kidney injury?",
+   "correct": "Renal tract ultrasound",
+   "wrong": [
+    {
+     "t": "Percutaneous renal biopsy",
+     "why": "Hydronephrosis is a contraindication to biopsy, and no glomerular disease is suspected."
+    },
+    {
+     "t": "Renal artery angiography",
+     "why": "This shows renal artery stenosis. It does not explain prostate symptoms with a full bladder."
+    },
+    {
+     "t": "Urinary NGAL measurement",
+     "why": "It shows tubular damage but cannot show an obstruction."
+    }
+   ],
+   "why": "Weak stream, hesitancy, anuria and suprapubic dullness point to bladder outlet obstruction from the prostate, a post-renal cause. Ultrasound shows the full bladder and the hydronephrosis. Anuria should always make you think of obstruction.",
+   "key": "Sudden anuria = suspect obstruction; ultrasound shows hydronephrosis.",
+   "slides": [
+    21,
+    27,
+    32,
+    35,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p179a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 57-year-old man has dull back pain for 2 months, and his creatinine is 5.2 mg/dL. Ultrasound shows bilateral hydronephrosis with an empty bladder. CT shows a sheet of soft tissue around the aorta that surrounds both ureters. What is the cause of his post-renal kidney injury?",
+   "correct": "Retroperitoneal fibrosis",
+   "wrong": [
+    {
+     "t": "Benign prostatic hyperplasia",
+     "why": "The block would be below the bladder, so the bladder would be full."
+    },
+    {
+     "t": "Transitional bladder tumour",
+     "why": "It can block both ureters, but at their openings inside the bladder, where a mass would be seen."
+    },
+    {
+     "t": "Bilateral ureteric stones",
+     "why": "Stones lie inside the ureter and cause severe colic. They do not surround it from outside."
+    }
+   ],
+   "why": "Hydronephrosis on both sides with an empty bladder means that both ureters are blocked above the bladder. Fibrous tissue around the aorta that traps the ureters is retroperitoneal fibrosis, which the slides list with stones, tumours and BPH as a post-renal cause.",
+   "key": "Post-renal AKI: stones, renal or bladder tumour, BPH, retroperitoneal fibrosis.",
+   "slides": [
+    21,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p179a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 59-year-old man with acute kidney injury has sharp chest pain that eases when he leans forward. A pericardial rub is heard. BP is 135/80 mmHg and the heart sounds are clear. Creatinine is 9.1 mg/dL and BUN is 140 mg/dL. What is the best treatment?",
+   "correct": "Start urgent haemodialysis",
+   "wrong": [
+    {
+     "t": "Start high-dose ibuprofen",
+     "why": "It is used for viral pericarditis. Here it does not treat the cause and can harm the kidney further."
+    },
+    {
+     "t": "Perform pericardiocentesis",
+     "why": "This is for tamponade. His blood pressure is normal and his heart sounds are clear."
+    },
+    {
+     "t": "Give intravenous furosemide",
+     "why": "It treats fluid overload and does not remove uraemic toxins."
+    }
+   ],
+   "why": "A pericardial rub with very high urea is uraemic pericarditis. This is an indication for dialysis whatever the creatinine value. The other indications are uraemic symptoms or encephalopathy, fluid overload, and acidosis or hyperkalaemia that resist treatment.",
+   "key": "Dialysis is started for complications (pericarditis, encephalopathy, overload, refractory K+ or acidosis), not for a creatinine number.",
+   "slides": [
+    28,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p008a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "Four adults are referred to a nephrologist with kidney disease. Which one should have a percutaneous renal biopsy?",
+   "correct": "One with unexplained AKI and normal-sized kidneys",
+   "wrong": [
+    {
+     "t": "One with long-standing CKD and small kidneys",
+     "why": "Small kidneys are a contraindication: bleeding risk is higher and scarred tissue gives little information."
+    },
+    {
+     "t": "One with acute pyelonephritis and flank pain",
+     "why": "Active kidney infection is a contraindication, because the needle can spread it."
+    },
+    {
+     "t": "One with post-renal AKI and hydronephrosis",
+     "why": "The cause is already known and hydronephrosis is a contraindication."
+    }
+   ],
+   "why": "Biopsy is useful when the result will change management: unexplained acute or subacute renal failure, nephrotic syndrome, acute nephritic syndrome and isolated glomerular haematuria. Small kidneys, infection, hydronephrosis, bleeding tendency and severe uncontrolled hypertension are contraindications.",
+   "key": "Biopsy: unexplained AKI, nephrotic, nephritic. Avoid: small kidneys, hydronephrosis, infection, bleeding, severe HTN.",
+   "slides": [
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p185a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 41-year-old man has hypertension and a creatinine of 2.0 mg/dL. A large mass that moves down on inspiration is felt in each flank. His mother needed dialysis at the age of 55. What is the most likely diagnosis?",
+   "correct": "Polycystic kidney disease",
+   "wrong": [
+    {
+     "t": "Bilateral hydronephrosis",
+     "why": "It also enlarges both kidneys, but it comes from obstruction and is not inherited."
+    },
+    {
+     "t": "Renal cell carcinoma",
+     "why": "It usually gives a swelling on one side, with haematuria."
+    },
+    {
+     "t": "Renal artery stenosis",
+     "why": "It causes hypertension and a bruit, and the affected kidney becomes small."
+    }
+   ],
+   "why": "Masses in both flanks that move with breathing are enlarged kidneys. The two causes of bilateral swelling are polycystic disease and hydronephrosis. The family history of kidney failure makes polycystic kidney disease the answer; CT shows cysts replacing both kidneys.",
+   "key": "Two palpable kidneys + hypertension + family history = polycystic kidney disease.",
+   "slides": [
+    30,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p007c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 72-year-old woman with severe heart failure has a raised jugular venous pressure, lung crackles and leg oedema. Creatinine has risen from 1.1 to 2.0 mg/dL. Urine sodium is 7 mEq/L and the sediment is bland. What best explains her kidney injury?",
+   "correct": "Low effective circulating volume reaching the kidneys",
+   "wrong": [
+    {
+     "t": "Low total body water after loss of fluid by the gut",
+     "why": "She is overloaded, with raised venous pressure and oedema, and has no gut losses."
+    },
+    {
+     "t": "Ischaemic necrosis of the tubular epithelial cells",
+     "why": "In ATN the urine Na is above 20 with muddy brown casts."
+    },
+    {
+     "t": "Back pressure from obstruction of the urinary tract",
+     "why": "Nothing suggests obstruction, and heart failure explains the picture."
+    }
+   ],
+   "why": "Total body fluid is high, but the weak heart cannot deliver enough blood to the kidneys. The kidneys respond as if she were dry and hold on to sodium (urine Na 7). This is prerenal AKI with fluid overload, also seen in chronic liver disease.",
+   "key": "Prerenal AKI can occur in an oedematous patient: heart failure or liver cirrhosis.",
+   "slides": [
+    19,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p179b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 68-year-old man with stable hypertension and diabetes takes regular medicines. He buys a new painkiller for knee pain. One week later his creatinine has risen from 1.1 to 1.9 mg/dL. He is not dehydrated, and his urine sediment is bland. Which medicine is the most likely cause?",
+   "correct": "Ibuprofen",
+   "wrong": [
+    {
+     "t": "Paracetamol",
+     "why": "At normal doses it does not reduce kidney blood flow. It is the safer painkiller here."
+    },
+    {
+     "t": "Amlodipine",
+     "why": "A calcium channel blocker does not usually cause AKI. ACE inhibitors and ARBs can."
+    },
+    {
+     "t": "Metformin",
+     "why": "Its dose must be reduced when GFR is low, but it does not cause kidney injury."
+    }
+   ],
+   "why": "NSAIDs block prostaglandins, which keep the afferent arteriole open. Filtration falls although total body volume is normal. The slides list NSAIDs, ACE inhibitors, contrast and SGLT2 inhibitors as drugs that cause AKI in a euvolaemic patient.",
+   "key": "Drugs behind euvolaemic prerenal AKI: NSAIDs, ACEi/ARB, contrast, SGLT2 inhibitors.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 66-year-old man had open heart surgery 4 hours ago with a long time on bypass. His serum creatinine is still normal, but the team wants to detect early tubular injury. Which marker is the most useful?",
+   "correct": "Urinary NGAL",
+   "wrong": [
+    {
+     "t": "Serum creatinine",
+     "why": "It rises only after filtration has already fallen, often 1-2 days later."
+    },
+    {
+     "t": "Blood urea nitrogen",
+     "why": "It rises late and also changes with diet, bleeding and hydration."
+    },
+    {
+     "t": "Urine specific gravity",
+     "why": "It shows concentrating ability but is not a specific marker of tubular injury."
+    }
+   ],
+   "why": "NGAL is a protein released by injured tubular cells, so it rises within hours, before creatinine. The other early markers are KIM-1, urinary IL-18 and L-FABP. Creatinine is a marker of function, so it changes late.",
+   "key": "Early AKI biomarkers: NGAL, KIM-1, urinary IL-18, L-FABP.",
+   "slides": [
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 17-year-old boy has had microscopic haematuria since childhood and now has proteinuria and a creatinine of 1.8 mg/dL. He cannot hear high-pitched sounds, and an eye doctor found an abnormal lens. His maternal uncle is on dialysis. What is the most likely diagnosis?",
+   "correct": "Alport syndrome",
+   "wrong": [
+    {
+     "t": "IgA nephropathy",
+     "why": "It causes haematuria with a sore throat in young men, without deafness or eye changes."
+    },
+    {
+     "t": "Polycystic kidney disease",
+     "why": "It is also inherited, but it gives large cystic kidneys and not deafness."
+    },
+    {
+     "t": "Renal tuberculosis",
+     "why": "It causes haematuria, but not a lifelong family disease with deafness."
+    }
+   ],
+   "why": "Haematuria, proteinuria, kidney failure, eye changes and sensorineural deafness for high-frequency sounds together form Alport syndrome. It is hereditary, which fits the uncle on dialysis.",
+   "key": "Hereditary haematuria + high-frequency deafness + eye changes = Alport syndrome.",
+   "slides": [
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

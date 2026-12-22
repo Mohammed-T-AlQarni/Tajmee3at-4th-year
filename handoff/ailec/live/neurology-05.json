@@ -1,0 +1,457 @@
+{
+ "lecture_id": "neurology-05",
+ "title": "Multiple sclerosis",
+ "slide_count": 48,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 26-year-old woman has had numbness from the waist down and urinary urgency for 6 days. Two years ago she lost vision in the right eye with pain on eye movement, and it recovered in a month. Examination shows brisk knee reflexes and upgoing plantars. She has no fever. Which investigation is the most useful next step?",
+   "correct": "MRI of brain and spine with gadolinium",
+   "wrong": [
+    {
+     "t": "CT of brain and spine with IV contrast",
+     "why": "CT is poor at showing small demyelinating plaques and the spinal cord."
+    },
+    {
+     "t": "Nerve conduction studies of both legs",
+     "why": "The signs are central (brisk reflexes, upgoing plantars), so peripheral tests do not help."
+    },
+    {
+     "t": "Visual evoked potentials of both eyes",
+     "why": "They can support an old optic nerve lesion, but they are not specific and do not show the plaques."
+    }
+   ],
+   "why": "She has two attacks in different places at different times: optic nerve before and spinal cord now. This suggests MS, with lesions disseminated in time and space. MRI of the brain and whole spine with gadolinium shows the plaques and separates new from old lesions.",
+   "key": "Two CNS attacks in a young woman = think MS; the key test is MRI brain + whole spine with gadolinium.",
+   "slides": [
+    8,
+    21,
+    36,
+    38,
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-neurology-21",
+    "b3-p022a-58"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 31-year-old woman with relapsing neurological symptoms says that when she bends her neck to look at her phone, a sudden electric shock runs down her back into her legs. It disappears when she lifts her head. What is this sign called?",
+   "correct": "Lhermitte sign",
+   "wrong": [
+    {
+     "t": "Kernig sign",
+     "why": "This is pain on straightening the knee with the hip flexed, seen in meningitis."
+    },
+    {
+     "t": "Romberg sign",
+     "why": "This is loss of balance with closed eyes, due to loss of proprioception."
+    },
+    {
+     "t": "Babinski sign",
+     "why": "This is an upgoing big toe, showing an upper motor neuron lesion."
+    }
+   ],
+   "why": "An electric feeling down the spine on neck flexion is Lhermitte sign. It comes from a lesion of the cervical cord, often an MS plaque. It is listed among the features that suggest MS, with fatigue, heat sensitivity and visual symptoms.",
+   "key": "Electric shock down the spine on neck flexion = Lhermitte sign = cervical cord lesion, think MS.",
+   "slides": [
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p015a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 23-year-old woman is told that she has multiple sclerosis after her first symptom. In a large group of patients like her, which type of symptom is the most common at the start of the disease?",
+   "correct": "Sensory symptoms such as tingling",
+   "wrong": [
+    {
+     "t": "Painful loss of vision in one eye",
+     "why": "Optic neuritis is a classic onset, but it is less frequent (about 17%)."
+    },
+    {
+     "t": "Slowly progressive leg weakness",
+     "why": "This is seen more in patients whose disease starts after the age of 30."
+    },
+    {
+     "t": "Unsteady walking with clumsy limbs",
+     "why": "Cerebellar onset occurs in only about 13% of patients."
+    }
+   ],
+   "why": "Sensory symptoms are the first complaint in about 45% of all patients and in about half of those under 30. Optic neuritis, diplopia, weakness and ataxia are each less common as the first symptom.",
+   "key": "Most common first presentation of MS = sensory symptoms (paraesthesia, numbness).",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p015c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 47-year-old man has had stiffness and weakness of both legs that has slowly become worse over 4 years. He has never had a sudden attack or a period of improvement. MRI shows periventricular and spinal cord plaques, and CSF shows oligoclonal bands. Which type of MS does he have?",
+   "correct": "Primary progressive MS",
+   "wrong": [
+    {
+     "t": "Relapsing-remitting MS",
+     "why": "This is the most common type at onset (85%), with attacks followed by recovery."
+    },
+    {
+     "t": "Secondary progressive MS",
+     "why": "This needs an earlier relapsing-remitting phase, which he never had."
+    },
+    {
+     "t": "Clinically isolated syndrome",
+     "why": "This is a single first attack, such as one episode of optic neuritis."
+    }
+   ],
+   "why": "His disability has increased slowly from the beginning, with no relapses or remissions. This is primary progressive MS, which is about 10% of cases.",
+   "key": "Worsening from day one with no relapses or remissions = primary progressive MS (10%).",
+   "slides": [
+    28,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p015b-2",
+    "b3-p015d-67"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 44-year-old woman was diagnosed with MS at the age of 27. For 12 years she had attacks of numbness or visual loss with good recovery. For the last 5 years she has had no clear attacks, but her walking has become steadily worse and she now uses a stick. How is her present disease classified?",
+   "correct": "Secondary progressive MS",
+   "wrong": [
+    {
+     "t": "Primary progressive MS",
+     "why": "Here the disease worsens from the start, without any earlier relapses."
+    },
+    {
+     "t": "Relapsing-remitting MS",
+     "why": "This was her earlier phase; now she declines steadily between and without attacks."
+    },
+    {
+     "t": "Marburg variant of MS",
+     "why": "This is a rare fulminant form that progresses over weeks to months."
+    }
+   ],
+   "why": "She began with relapses and recovery, and then the disease became steadily progressive. This is secondary progressive MS. At this stage there is less inflammation and more axonal loss.",
+   "key": "Relapses first, then steady decline = secondary progressive MS.",
+   "slides": [
+    28,
+    30,
+    31,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p015b-2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 29-year-old man with newly diagnosed MS asks why he became ill. He works night shifts indoors and almost never goes out in the sun. His diet is balanced. Which environmental factor in his history is linked to a higher risk of MS?",
+   "correct": "Low vitamin D level",
+   "wrong": [
+    {
+     "t": "Low vitamin B12 level",
+     "why": "This causes subacute combined degeneration, which can look like MS but is not a risk factor for it."
+    },
+    {
+     "t": "Low vitamin B1 level",
+     "why": "This causes neuropathy or Wernicke encephalopathy, usually with alcohol or vomiting."
+    },
+    {
+     "t": "Low folic acid level",
+     "why": "This causes megaloblastic anaemia and has no established link with MS."
+    }
+   ],
+   "why": "More sunlight is linked with a lower risk of MS, and sunlight is the main source of vitamin D. Low long-term vitamin D may therefore raise the risk. Smoking is the other environmental factor, and EBV is the main infectious one.",
+   "key": "Environmental risks for MS: low sunlight/vitamin D and smoking; infection: EBV.",
+   "slides": [
+    9,
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p015e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 34-year-old woman with relapsing-remitting MS has had new weakness of the left leg for 3 days, and now she cannot walk without help. She has no fever, and urine analysis is normal. What is the best initial treatment?",
+   "correct": "High-dose IV methylprednisolone",
+   "wrong": [
+    {
+     "t": "Weekly interferon beta injections",
+     "why": "This is a disease-modifying drug that lowers the number of future relapses."
+    },
+    {
+     "t": "Six-monthly IV ocrelizumab",
+     "why": "This is long-term treatment and does not speed recovery from the present attack."
+    },
+    {
+     "t": "Urgent IV plasma exchange",
+     "why": "This is kept for severe relapses that do not improve with steroids."
+    }
+   ],
+   "why": "New neurological symptoms for more than 24 hours without fever or infection are a true relapse. Relapses are treated with pulse steroids. This speeds recovery, but it does not change the long-term course.",
+   "key": "Acute MS relapse = high-dose IV methylprednisolone.",
+   "slides": [
+    25,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p111a",
+    "sh-neurology-20"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 38-year-old woman with MS has had old right leg weakness return since yesterday. She also has burning urine and a temperature of 38.7 °C. She has no new neurological symptoms. Urine analysis shows many white cells and nitrites. What is the best next step?",
+   "correct": "Treat the urinary infection and the fever",
+   "wrong": [
+    {
+     "t": "Start IV methylprednisolone for 5 days",
+     "why": "This is for a true relapse; steroids may make the infection worse."
+    },
+    {
+     "t": "Change her disease-modifying therapy",
+     "why": "This is considered after true relapses or new MRI lesions."
+    },
+    {
+     "t": "Arrange urgent plasma exchange therapy",
+     "why": "This is for a severe true relapse that has not improved with steroids."
+    }
+   ],
+   "why": "Old symptoms that return with fever or infection are a pseudoexacerbation. Heat slows conduction in nerves that are already demyelinated. The symptoms improve when the infection and temperature are treated.",
+   "key": "Old symptoms + fever/infection = pseudorelapse: treat the infection, not with steroids.",
+   "slides": [
+    22,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p111a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 30-year-old man with MS has a severe relapse with weakness of all four limbs. He received IV methylprednisolone 1 g daily for 5 days, but he is still unable to stand one week later. There is no infection. What is the best next treatment for this attack?",
+   "correct": "Plasma exchange",
+   "wrong": [
+    {
+     "t": "Glatiramer",
+     "why": "This injection reduces future relapses and does not treat the present attack."
+    },
+    {
+     "t": "Teriflunomide",
+     "why": "This is an oral long-term drug that works slowly over months."
+    },
+    {
+     "t": "Interferon beta",
+     "why": "This is a long-term injectable drug that has no effect on an acute attack."
+    }
+   ],
+   "why": "First-line treatment for a relapse is pulse steroids. When a severe attack does not respond, plasma exchange (PLEX) is used, and IVIG is another option. The other drugs are disease-modifying therapies.",
+   "key": "Relapse treatment ladder: IV steroids, then plasma exchange (or IVIG).",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 28-year-old woman has had two episodes of optic neuritis, and her MRI shows a few white matter lesions that are not typical. A lumbar puncture is done to support the diagnosis of MS. Which CSF finding would be most helpful?",
+   "correct": "IgG oligoclonal bands not found in serum",
+   "wrong": [
+    {
+     "t": "High protein with a completely normal cell count",
+     "why": "This is cytoalbuminologic dissociation, typical of Guillain-Barré syndrome."
+    },
+    {
+     "t": "High neutrophil count with a low glucose",
+     "why": "This is the pattern of acute bacterial meningitis."
+    },
+    {
+     "t": "Over 100 white cells/mm³ with no IgG bands",
+     "why": "This is more typical of neuromyelitis optica, where oligoclonal bands are rare."
+    }
+   ],
+   "why": "In MS, plasma cells inside the CNS make IgG. This appears as oligoclonal bands in the CSF and shows intrathecal IgG production. The cell count is usually normal or only slightly raised.",
+   "key": "CSF in MS = oligoclonal IgG bands (intrathecal IgG production).",
+   "slides": [
+    36,
+    40,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurology-21"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 36-year-old woman has severe loss of vision in both eyes and, 3 weeks later, paralysis of both legs. MRI shows signal change in the optic chiasm and a long cervical cord lesion, but the brain is normal. CSF has 140 white cells/mm³ and no oligoclonal bands. What is the most likely diagnosis?",
+   "correct": "Neuromyelitis optica",
+   "wrong": [
+    {
+     "t": "Multiple sclerosis",
+     "why": "MS usually has brain plaques, short cord lesions, oligoclonal bands and few CSF cells."
+    },
+    {
+     "t": "Balo concentric sclerosis",
+     "why": "This is an MS variant with ring-like lesions in the brain."
+    },
+    {
+     "t": "Postinfectious ADEM",
+     "why": "This is usually in children, with altered consciousness and bilateral symmetric brain lesions."
+    }
+   ],
+   "why": "Optic neuritis and myelitis with cord and chiasm lesions, more than 100 white cells and no oligoclonal bands are typical of neuromyelitis optica. It is important to separate it from MS because the treatment is different.",
+   "key": "NMO = optic neuritis + myelitis, >100 CSF cells, chiasm/cord lesions, OCB rare.",
+   "slides": [
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 7-year-old boy had a viral illness 10 days ago. He is now drowsy, had a seizure this morning, and is weak in all limbs. MRI of the brain shows large, symmetric white matter lesions on both sides. He was completely well before. What is the most likely diagnosis?",
+   "correct": "Acute disseminated encephalomyelitis",
+   "wrong": [
+    {
+     "t": "Relapsing-remitting multiple sclerosis",
+     "why": "This starts in young adults, and seizures and drowsiness are unusual at onset."
+    },
+    {
+     "t": "Primary progressive multiple sclerosis",
+     "why": "This worsens slowly over years in middle-aged adults."
+    },
+    {
+     "t": "Neuromyelitis optica spectrum disorder",
+     "why": "This affects mainly the optic nerves and spinal cord."
+    }
+   ],
+   "why": "ADEM is a single attack after an infection or another event in about 70% of cases, and it is most common in children. Altered consciousness and seizures are common, and MRI shows bilateral symmetric lesions. These features separate it from a first attack of MS.",
+   "key": "Child + recent infection + drowsiness/seizures + bilateral symmetric lesions = ADEM (monophasic).",
+   "slides": [
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 33-year-old woman has had one episode of incomplete transverse myelitis. She reports no visual symptoms, and visual acuity and fundoscopy are normal. The doctor wants to find out if there is a silent lesion of the optic nerve. Which test is designed for this?",
+   "correct": "Visual evoked potentials",
+   "wrong": [
+    {
+     "t": "Electroretinography",
+     "why": "This records the function of the retina and not of the optic nerve."
+    },
+    {
+     "t": "Electroencephalography",
+     "why": "This records cortical electrical activity and is used for seizures."
+    },
+    {
+     "t": "Formal nerve conduction",
+     "why": "This tests peripheral nerves; the optic nerve is part of the CNS."
+    }
+   ],
+   "why": "Evoked potentials measure how fast signals travel through a CNS pathway. A delayed visual response shows old demyelination of the optic nerve even if the patient noticed nothing. The test finds subclinical lesions but is not specific for MS.",
+   "key": "Evoked potentials (VEP, BAEP, SSEP) find SILENT lesions; useful but not specific for MS.",
+   "slides": [
+    36,
+    38,
+    41
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 25-year-old woman has her first attack of unilateral optic neuritis, and she is recovering well. She has no other symptoms. Which additional finding most strongly suggests that she will develop multiple sclerosis?",
+   "correct": "Demyelinating lesions on brain MRI",
+   "wrong": [
+    {
+     "t": "Swelling of the optic disc on fundoscopy",
+     "why": "This only shows inflammation at the nerve head and does not predict MS."
+    },
+    {
+     "t": "Pain when she moves the affected eye",
+     "why": "This is present in most patients with optic neuritis of any cause."
+    },
+    {
+     "t": "Marked fall in visual acuity at onset",
+     "why": "The first vision level does not predict MS; very severe loss should suggest NMO."
+    }
+   ],
+   "why": "Optic neuritis is a clinically isolated syndrome. The risk of MS is higher with unilateral disease, earlier minor neurological symptoms, brain MRI lesions, abnormal CSF and abnormal evoked potentials. Lesions on MRI mean that the disease is already in more than one place.",
+   "key": "Clinically isolated syndrome + brain MRI lesions or abnormal CSF = high risk of MS.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 29-year-old woman with relapsing-remitting MS has recovered from her second relapse in one year. She takes no regular treatment. MRI shows two new lesions. Which of the following is suitable as long-term therapy to reduce further relapses?",
+   "correct": "Ocrelizumab infusions",
+   "wrong": [
+    {
+     "t": "Methylprednisolone pulses",
+     "why": "Steroids shorten an acute attack but do not prevent the next one."
+    },
+    {
+     "t": "Plasma exchange sessions",
+     "why": "This is rescue treatment for a severe attack that does not respond to steroids."
+    },
+    {
+     "t": "Baclofen tablets daily",
+     "why": "Baclofen helps spasticity only and does not change the disease."
+    }
+   ],
+   "why": "She has active relapsing disease and needs a disease-modifying therapy. Options include injectables (interferon beta, glatiramer, ofatumumab), oral drugs (fingolimod, teriflunomide, cladribine) and infusions (ocrelizumab, natalizumab, alemtuzumab).",
+   "key": "Steroids/PLEX treat the ATTACK; disease-modifying therapy (interferon, fingolimod, ocrelizumab...) prevents the NEXT one.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p111a"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

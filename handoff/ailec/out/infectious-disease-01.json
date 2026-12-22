@@ -4,6 +4,7 @@
  "slide_count": 24,
  "questions": [
   {
+   "n": 1,
    "stem": "A 24-year-old man has 4 days of fever, sore throat, a generalised rash and enlarged neck nodes. He had unprotected sex with a new partner 2 weeks ago. The combined HIV p24 antigen and antibody screening test is negative. Which test is best now?",
    "correct": "HIV RNA (viral load)",
    "wrong": [
@@ -34,6 +35,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 27-year-old man has fever, joint pain, headache, sore throat and a rash. HIV RNA is strongly positive and HIV antibodies are still negative. He had one unprotected contact and wants to know when it most likely happened. When was he probably infected?",
    "correct": "2-4 weeks ago",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 33-year-old woman asks how HIV gets into her immune cells. You explain that the gp120 glycoprotein on the surface of the virus must first attach to a molecule on the T-helper cell. Which molecule does gp120 bind first?",
    "correct": "CD4 receptor",
    "wrong": [
@@ -92,6 +95,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 30-year-old woman has just been diagnosed with HIV and has not started treatment. She lives with her husband and her 3-month-old baby, and she is worried about infecting her family. Which activity does NOT transmit the virus?",
    "correct": "Drinking from the same cup",
    "wrong": [
@@ -120,6 +124,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 26-year-old man attends a sexual health clinic. In the last month he had several types of sexual contact without condoms with a partner who has untreated HIV. Which type of contact gave him the highest risk of infection?",
    "correct": "Receptive anal sex",
    "wrong": [
@@ -146,6 +151,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 41-year-old man with untreated HIV had shingles last year and now has oral thrush without pain on swallowing. His CD4 count is 240 cells/mm3, CD4 percentage 11% and viral load 90,000 copies/mL. Which of these findings puts him in the AIDS stage?",
    "correct": "CD4 percentage of 11%",
    "wrong": [
@@ -173,6 +179,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 35-year-old man with HIV who stopped his treatment has 3 weeks of pain behind the breastbone when he swallows. There are white plaques on his pharynx. His CD4 count is 130 cells/mm3. What is the most likely cause of his symptoms?",
    "correct": "Oesophageal candidiasis",
    "wrong": [
@@ -203,6 +210,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 56-year-old homeless man who injects drugs has 6 months of weight loss, then 2 weeks of dry cough and breathlessness. His oxygen level drops when he walks. Chest X-ray shows diffuse bilateral interstitial shadowing. HIV test is positive with a CD4 count of 90 cells/mm3. What is the most likely lung infection?",
    "correct": "Pneumocystis jirovecii pneumonia",
    "wrong": [
@@ -233,6 +241,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 39-year-old woman with HIV has 2 weeks of headache, fever and increasing confusion. Her last CD4 count was 45 cells/mm3. She has mild neck stiffness and no focal weakness. MRI brain shows no mass, and CSF shows round yeast cells with thick capsules. What is the diagnosis?",
    "correct": "Cryptococcal meningitis",
    "wrong": [
@@ -262,6 +271,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 44-year-old man with untreated HIV has fever, a first seizure and right arm weakness. MRI brain shows several ring-enhancing lesions, and Toxoplasma gondii is confirmed. Which CD4 count (cells/mm3) best fits this infection?",
    "correct": "60",
    "wrong": [
@@ -290,6 +300,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 31-year-old woman with HIV feels well at her clinic visit. Her CD4 count is 310 cells/mm3 and she has not started treatment. She asks which infections she could get at her present level of immunity. Which one is already expected at this CD4 count?",
    "correct": "Pulmonary tuberculosis",
    "wrong": [
@@ -319,6 +330,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 36-year-old man was infected with HIV 5 years ago and has never taken treatment. He has no symptoms and his examination is normal. Which laboratory pattern is expected in this phase?",
    "correct": "CD4 slowly falling, antibodies positive",
    "wrong": [
@@ -348,6 +360,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 28-year-old man is newly diagnosed with HIV. He has no symptoms and his CD4 count is 610 cells/mm3. He asks about treatment. What is the best advice?",
    "correct": "Start combined drugs now; they control HIV without curing it",
    "wrong": [
@@ -380,6 +393,7 @@
    "note": "The slides do not state the start time. WHO guidelines recommend antiretroviral therapy for all people with HIV as soon as possible after diagnosis, whatever the CD4 count, and past exams ask this."
   },
   {
+   "n": 14,
    "stem": "A 29-year-old man has several new partners each month and does not use condoms regularly. His HIV RNA and antibody tests are negative, and his last contact was 6 weeks ago. Besides safe-sex education, what should be offered to prevent HIV?",
    "correct": "Pre-exposure prophylaxis",
    "wrong": [
@@ -406,6 +420,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A new antiretroviral drug is tested in HIV-infected cells. In treated cells the virus attaches and enters normally, but its RNA is never copied into double-stranded DNA. Which viral enzyme does the drug block?",
    "correct": "Reverse transcriptase",
    "wrong": [
@@ -433,5 +448,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

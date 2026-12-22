@@ -4,6 +4,7 @@
  "slide_count": 20,
  "questions": [
   {
+   "n": 1,
    "stem": "A 45-year-old man comes to the surgical clinic. He says: \"I have had a burning feeling in my upper belly for two weeks.\" How should the student write the chief complaint?",
    "correct": "Burning in the upper belly for two weeks",
    "wrong": [
@@ -31,6 +32,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 62-year-old woman presents with rectal bleeding for 1 month, tiredness for 3 months and mild knee pain for 5 years. How should the student arrange these in the problem list of the chief complaint?",
    "correct": "By the severity or the duration of each problem",
    "wrong": [
@@ -58,6 +60,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 45-year-old obese woman has right upper abdominal pain after fatty meals. The student asks where the pain is, when it started and what it feels like. He misses that she also feels it in her right shoulder. Which part of SOCRATES did he forget?",
    "correct": "Radiation",
    "wrong": [
@@ -87,6 +90,7 @@
    "note": "The slide words radiation as \"Does the pain stem from a different source?\". With a patient, ask: \"Does the pain move anywhere else?\""
   },
   {
+   "n": 4,
    "stem": "A 38-year-old man with upper abdominal pain says: \"It comes mostly at night, stays about one hour, then goes away until the next night.\" Which part of the pain history (SOCRATES) is he describing?",
    "correct": "Time course",
    "wrong": [
@@ -113,6 +117,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A student presents: \"A 20-year-old man has right lower abdominal pain since yesterday. It is sharp, does not go anywhere else, comes with nausea and loss of appetite, is constant, and is worse on coughing.\" Which part of SOCRATES is missing?",
    "correct": "Severity",
    "wrong": [
@@ -141,6 +146,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 40-year-old woman comes with right upper abdominal pain for 6 hours. She had three attacks like this one in the last 6 months, and each settled at home. Where should the earlier attacks be written?",
    "correct": "History of presenting illness",
    "wrong": [
@@ -167,6 +173,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 59-year-old smoker has left calf pain on walking that goes away with rest. The student now asks about walking distance and colour changes in the feet. These direct questions belong to the review of which system?",
    "correct": "Cardiovascular system",
    "wrong": [
@@ -195,6 +202,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 50-year-old man has a perforated duodenal ulcer. He told the student: \"No doctor gave me any medicine.\" Later his wife says he buys ibuprofen from the pharmacy for toothache every day. Which question was missed in the drug history?",
    "correct": "Over-the-counter medicines",
    "wrong": [
@@ -223,6 +231,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 30-year-old man has cellulitis of the leg. The nurse is ready to give the first dose of an intravenous antibiotic, but the history is not complete. Which point must be asked before the drug is given?",
    "correct": "Allergy to any medicines",
    "wrong": [
@@ -249,6 +258,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A healthy 35-year-old man has no symptoms and no past illness. His father had colon cancer at the age of 50. Which part of the history shows that he needs to start screening earlier than other people?",
    "correct": "Family history",
    "wrong": [
@@ -277,6 +287,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 60-year-old woman has jaundice and signs of chronic liver disease. She was in a car accident in 1988 and received four units of blood. Under which heading should the blood transfusion be recorded?",
    "correct": "Past medical and surgical history",
    "wrong": [
@@ -303,6 +314,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 28-year-old man has fever, right upper abdominal pain and diarrhoea. He came back ten days ago from two months in a rural area abroad. Which part of the history would bring out this clue?",
    "correct": "Social history",
    "wrong": [
@@ -329,5 +341,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 12
 }

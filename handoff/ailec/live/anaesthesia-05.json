@@ -1,0 +1,357 @@
+{
+ "lecture_id": "anaesthesia-05",
+ "title": "Anesthesia monitoring",
+ "slide_count": 26,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 50-year-old man is intubated for elective surgery. The view of the vocal cords was poor. The chest seems to move, and some sounds are heard on both sides. Which finding best confirms that the tube is in the trachea?",
+   "correct": "Repeated EtCO2 waves on capnography",
+   "wrong": [
+    {
+     "t": "Good SpO2 value on the pulse oximeter",
+     "why": "SpO2 can stay normal for minutes after esophageal intubation because of pre-oxygenation."
+    },
+    {
+     "t": "Normal sinus rhythm on the ECG screen",
+     "why": "The ECG shows only electrical activity of the heart."
+    },
+    {
+     "t": "Movement of the reservoir breathing bag",
+     "why": "This is a qualitative sign and can mislead, because the stomach can also fill with gas."
+    }
+   ],
+   "why": "Only the lungs give a steady supply of CO2, so a repeated CO2 waveform proves that the tube is in the airway. Chest movement and breath sounds can be misleading, especially after a difficult view. Capnography is the quantitative monitor of ventilation.",
+   "key": "Tube in the trachea? Look for a sustained EtCO2 waveform on capnography.",
+   "slides": [
+    12,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p088a",
+    "sh-anaesthesia-01"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "During a long operation, the breathing circuit becomes disconnected from the tracheal tube while the drapes cover it. The patient is paralysed and was given 60% oxygen. Which monitor will show the problem first?",
+   "correct": "Capnography",
+   "wrong": [
+    {
+     "t": "Pulse oximetry",
+     "why": "SpO2 falls late, because the lungs still hold extra oxygen."
+    },
+    {
+     "t": "Electrocardiogram",
+     "why": "ECG changes such as bradycardia come only after severe hypoxia."
+    },
+    {
+     "t": "Oxygen analyzer",
+     "why": "It measures oxygen in the inspired gas and can stay normal after disconnection."
+    }
+   ],
+   "why": "When ventilation stops reaching the monitor, the CO2 waveform disappears within one breath. This is why capnography is the best continuous monitor of ventilation and detects disconnection or obstruction early. The other monitors change late or not at all.",
+   "key": "Disconnection or airway obstruction: capnography changes within one breath, SpO2 changes late.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p101a-5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 62-year-old woman is sedated for colonoscopy and breathes oxygen at 6 L/min. She is hard to wake and takes 5 shallow breaths per minute. Her pulse oximeter shows SpO2 of 98%. What does this SpO2 value tell you?",
+   "correct": "Hemoglobin saturation is adequate",
+   "wrong": [
+    {
+     "t": "Alveolar ventilation is adequate",
+     "why": "SpO2 does not measure ventilation; with extra oxygen it can be normal while CO2 rises."
+    },
+    {
+     "t": "Arterial oxygen tension is 98 mmHg",
+     "why": "The oximeter estimates saturation in percent, not PaO2 in mmHg."
+    },
+    {
+     "t": "Cardiac output is within normal",
+     "why": "A pulse signal is needed, but the device does not measure cardiac output."
+    }
+   ],
+   "why": "Pulse oximetry estimates how much of the arterial hemoglobin carries oxygen. She is clearly hypoventilating, and the added oxygen hides it. She needs capnography and support of her breathing.",
+   "key": "Pulse oximeter = oxygen saturation only: not PaO2, not ventilation.",
+   "slides": [
+    10,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p094a",
+    "b12-p088b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 35-year-old man is under general anesthesia. EtCO2 rises slowly from 38 to 57 mmHg over 20 minutes. The ventilator shows a low tidal volume and a rate of 8/min. His temperature is 36.4 °C, his muscles are relaxed and his heart rate is 82/min. What is the most likely cause?",
+   "correct": "Inadequate minute ventilation",
+   "wrong": [
+    {
+     "t": "Excessive minute ventilation",
+     "why": "Hyperventilation washes out CO2, so EtCO2 falls."
+    },
+    {
+     "t": "Developing malignant hyperthermia",
+     "why": "This also raises EtCO2, but tachycardia and rigidity are expected and ventilation is normal."
+    },
+    {
+     "t": "Massive pulmonary embolism",
+     "why": "Less blood reaches the lungs, so EtCO2 falls suddenly."
+    }
+   ],
+   "why": "EtCO2 reflects how well CO2 is removed by ventilation. The low tidal volume and slow rate mean that he is not ventilated enough, so CO2 builds up. The normal temperature, heart rate and muscle tone are against malignant hyperthermia.",
+   "key": "EtCO2 up = hypoventilation (or MH); EtCO2 down = hyperventilation, embolism, disconnection.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p094b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 44-year-old woman has a stable spinal anesthetic for ankle surgery. All monitors are normal and their alarms are on. The only anesthesiologist wants to leave the room for ten minutes. What does Standard I of the ASA basic monitoring standards require?",
+   "correct": "Qualified anesthesia staff stay present throughout",
+   "wrong": [
+    {
+     "t": "Alarms stay active while the staff are outside",
+     "why": "Alarms support the staff but can never replace them."
+    },
+    {
+     "t": "A circulating nurse watches the monitors instead",
+     "why": "The person must be qualified in anesthesia."
+    },
+    {
+     "t": "Presence is required only for general anesthesia",
+     "why": "The standard also covers regional anesthesia and monitored anesthesia care."
+    }
+   ],
+   "why": "Standard I is about people, not machines. Qualified anesthesia personnel must be in the room during all general anesthetics, regional anesthetics and monitored anesthesia care. Spinal anesthesia is regional, so the rule applies.",
+   "key": "ASA Standard I = qualified anesthesia person present all the time; Standard II = the monitors.",
+   "slides": [
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p046a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 60-year-old man will have a four-hour open bowel resection under general anesthesia. The team has connected ECG, automatic blood pressure, pulse oximetry, an oxygen analyzer and capnography. Which part of ASA Standard II is still not monitored?",
+   "correct": "Body temperature",
+   "wrong": [
+    {
+     "t": "Lung ventilation",
+     "why": "Capnography already monitors ventilation."
+    },
+    {
+     "t": "Blood circulation",
+     "why": "ECG and blood pressure already monitor circulation."
+    },
+    {
+     "t": "Blood oxygenation",
+     "why": "Pulse oximetry and the oxygen analyzer already monitor oxygenation."
+    }
+   ],
+   "why": "Standard II has four parts: oxygenation, ventilation, circulation and temperature. The devices listed cover the first three. A long operation with an open abdomen causes heat loss, so temperature must be monitored too.",
+   "key": "ASA Standard II = oxygenation, ventilation, circulation, temperature.",
+   "slides": [
+    5,
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "f4-p046a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "After maintenance work in the hospital, nitrous oxide is wrongly supplied through the oxygen pipeline. A patient is connected to the anesthesia machine and ventilated. Which device can warn the team BEFORE the patient's blood oxygen falls?",
+   "correct": "Oxygen analyzer",
+   "wrong": [
+    {
+     "t": "Pulse oximeter",
+     "why": "It alarms only after the arterial saturation has already fallen."
+    },
+    {
+     "t": "Capnograph",
+     "why": "It measures CO2; the waveform stays normal while a hypoxic gas is given."
+    },
+    {
+     "t": "Circuit spirometer",
+     "why": "It measures the volume and rate of breaths, not the type of gas."
+    }
+   ],
+   "why": "Oxygenation is monitored at two places: in the inspired gas and in the blood. The oxygen analyzer measures the oxygen concentration in the gas and has a low-limit alarm. It therefore warns before the hypoxic mixture affects the patient.",
+   "key": "Inspired gas -> oxygen analyzer with low-limit alarm; blood -> pulse oximetry.",
+   "slides": [
+    7,
+    9,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "During surgery with heavy blood loss, the ECG shows sinus rhythm at 110/min. The pulse oximeter has lost its signal, no carotid pulse is felt and EtCO2 is 8 mmHg. A student says that the heart is working because the ECG is normal. What is the best explanation?",
+   "correct": "ECG shows electrical activity, not cardiac output",
+   "wrong": [
+    {
+     "t": "ECG shows cardiac output, so the leads are wrong",
+     "why": "The leads are probably fine; the ECG never measures cardiac output."
+    },
+    {
+     "t": "ECG shows tissue perfusion, so shock is excluded",
+     "why": "Perfusion cannot be judged from the ECG, and this patient has no pulse."
+    },
+    {
+     "t": "ECG shows valve function, not the rhythm changes",
+     "why": "The ECG shows rhythm very well but not valve function."
+    }
+   ],
+   "why": "The ECG displays the electrical activity of the heart: rate, rhythm, ischemia, pacemaker function, electrolyte and drug effects. It does not show mechanical performance. No pulse with an organised rhythm is pulseless electrical activity, so resuscitation must start.",
+   "key": "ECG = electrical only; it says nothing about cardiac output or tissue perfusion.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 57-year-old man with septic shock needs emergency laparotomy. He is on a noradrenaline infusion, his BP changes from minute to minute, and he will need blood gas samples every 30 minutes. Which monitor is most useful to add?",
+   "correct": "Indwelling arterial catheter",
+   "wrong": [
+    {
+     "t": "Cuff blood pressure each minute",
+     "why": "A cuff gives separate readings, may fail in shock and gives no blood samples."
+    },
+    {
+     "t": "Central venous pressure line",
+     "why": "It gives drugs and measures right-sided filling pressure, not arterial pressure."
+    },
+    {
+     "t": "Continuous five-lead ECG",
+     "why": "It shows rhythm and ischemia, but not blood pressure."
+    }
+   ],
+   "why": "An arterial catheter shows the blood pressure with every heartbeat and allows repeated arterial blood sampling. He has three indications: unstable circulation, need for tight pressure control and frequent samples. Another indication is when a cuff cannot be used.",
+   "key": "Arterial line: unstable, tight BP control, frequent ABGs, or cuff not possible.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [
+    "sh-anaesthesia-13"
+   ],
+   "note": "The Shaikah point names the central line for CABG monitoring. That gives central venous pressure; beat-to-beat arterial pressure needs an arterial line."
+  },
+  {
+   "n": 10,
+   "stem": "A 66-year-old man is cooled and then rewarmed quickly during major cardiac surgery. The anesthesiologist needs a temperature site that stays reliable during these rapid changes. Which site is the best?",
+   "correct": "Distal esophagus",
+   "wrong": [
+    {
+     "t": "Urinary bladder",
+     "why": "It is an intermediate site and changes too slowly during rapid cooling or warming."
+    },
+    {
+     "t": "Lower rectal wall",
+     "why": "It is an intermediate site and is unreliable during rapid temperature changes."
+    },
+    {
+     "t": "Forehead skin",
+     "why": "Skin is much cooler than the core and changes with blood flow."
+    }
+   ],
+   "why": "Core sites are reliable even during extreme temperature changes. They are the pulmonary artery, distal esophagus, tympanic membrane and nasopharynx. The mouth, rectum and bladder are intermediate sites and follow rapid changes too late.",
+   "key": "Core temperature: pulmonary artery, distal esophagus, tympanic membrane, nasopharynx.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 42-year-old woman remembers voices and pain from a previous operation. She now needs surgery with total intravenous anesthesia and a muscle relaxant. Which monitor is best to reduce the risk that this happens again?",
+   "correct": "Bispectral index",
+   "wrong": [
+    {
+     "t": "Train-of-four count",
+     "why": "It measures muscle relaxation; a paralysed patient can still be awake."
+    },
+    {
+     "t": "Capnography trace",
+     "why": "It measures ventilation, not the depth of anesthesia."
+    },
+    {
+     "t": "Pulse oximetry",
+     "why": "It measures oxygen saturation and does not show awareness."
+    }
+   ],
+   "why": "She had awareness during anesthesia. The bispectral index (BIS) uses processed EEG from the forehead to show the depth of anesthesia on a scale from 0 to 100. It is useful here because the muscle relaxant hides movement, which is one of the clinical signs of light anesthesia.",
+   "key": "Depth of anesthesia: BIS or entropy; clinical signs are movement and hemodynamic changes.",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 70-year-old man received repeated doses of rocuronium. At the end of surgery he is awake, but his breathing is shallow and he cannot lift his head. Before removing the tube, which test best shows if his muscles have recovered?",
+   "correct": "Train-of-four stimulation",
+   "wrong": [
+    {
+     "t": "Bispectral index reading",
+     "why": "It shows the depth of anesthesia; he is already awake."
+    },
+    {
+     "t": "End-tidal CO2 concentration",
+     "why": "It shows the effect of weak breathing but not the cause or the recovery of the muscles."
+    },
+    {
+     "t": "Pulse oximetry on air",
+     "why": "Saturation can be normal in spite of important muscle weakness."
+    }
+   ],
+   "why": "Weakness in an awake patient after rocuronium suggests residual neuromuscular block. Train-of-four gives four electrical stimuli to a nerve and compares the muscle twitches. With a non-depolarising drug the twitches fade from the first to the fourth.",
+   "key": "Residual muscle relaxant: train-of-four; fade = non-depolarising block still present.",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p088b"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 12
+}

@@ -4,6 +4,7 @@
  "slide_count": 72,
  "questions": [
   {
+   "n": 1,
    "stem": "A 55-year-old woman scratched her left leg four days ago. The leg is now warm, swollen and painful, with stretched shiny skin and redness that fades gradually into normal skin. Temperature is 38.4 C and the groin nodes are tender. There is no pus. What is the diagnosis?",
    "correct": "Cellulitis",
    "wrong": [
@@ -37,6 +38,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 34-year-old man has cellulitis of the forearm and needs an intravenous antibiotic. Two years ago he had anaphylaxis after an injection of penicillin. Which drug is the best choice?",
    "correct": "Clindamycin",
    "wrong": [
@@ -64,6 +66,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 66-year-old diabetic woman had cellulitis of the leg for a week and did not take treatment. She is now confused, with temperature 39.3 C, BP 80/42 mmHg, pulse 128/min and warm skin. The leg is red without blisters, crepitus or severe pain. Which type of shock has developed?",
    "correct": "Septic shock",
    "wrong": [
@@ -92,6 +95,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 47-year-old man is admitted with cellulitis of the calf and starts intravenous cefazolin. Which simple step at the bedside is best to show tomorrow if the treatment is working?",
    "correct": "Mark the edge of the redness on the skin",
    "wrong": [
@@ -118,6 +122,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 52-year-old diabetic man cut his leg six days ago. The skin is only slightly red, but he screams with pain when it is touched lightly. Temperature is 39.1 C and pulse 126/min, and the redness has doubled in three hours. What is the most likely diagnosis?",
    "correct": "Necrotizing fasciitis",
    "wrong": [
@@ -149,6 +154,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 60-year-old man has a painful swollen thigh with purple bullae and crepitus. Temperature is 39.4 C and BP 92/55 mmHg. IV fluids and oxygen have been started. What is the best next step?",
    "correct": "Broad-spectrum antibiotics and urgent debridement",
    "wrong": [
@@ -180,6 +186,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 58-year-old man with poorly controlled diabetes has severe pain, swelling and black patches on the scrotum and perineum. The discharge has a very foul smell. What will the tissue culture most likely grow?",
    "correct": "Mixed aerobes and anaerobes",
    "wrong": [
@@ -212,6 +219,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 6-year-old boy has had chickenpox for five days. He now has rapidly spreading necrosis of the thigh. There is no gas on X-ray, and blood culture grows group A streptococcus. Which medicine used for his fever may have predisposed him to this infection?",
    "correct": "Ibuprofen",
    "wrong": [
@@ -239,6 +247,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 29-year-old farmer had a deep crush injury of the leg two days ago. The leg is tense and very painful, with brown discharge and crepitus. X-ray shows gas between the muscle fibres. Which organism is the usual cause?",
    "correct": "Clostridium perfringens",
    "wrong": [
@@ -268,6 +277,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 70-year-old man develops gas gangrene of the thigh with no wound, injection or recent surgery. He survives after debridement. Which hidden disease should be looked for now?",
    "correct": "Colon cancer",
    "wrong": [
@@ -296,6 +306,7 @@
    "note": "The slide names Clostridium perfringens for gas gangrene in general. The spontaneous form linked to colon cancer is classically caused by Clostridium septicum."
   },
   {
+   "n": 11,
    "stem": "A 50-year-old fisherman cut his hand on a shell in the sea. Twelve hours later the hand and forearm are very painful and swollen, with bullae and signs of sepsis. Which organism should the antibiotics cover in particular?",
    "correct": "Vibrio species",
    "wrong": [
@@ -323,6 +334,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 63-year-old man had very severe leg pain yesterday from a spreading infection. Today he says the pain is gone. The skin is dusky and numb, with blood-filled bullae and crepitus. What best explains the loss of pain?",
    "correct": "Progress to late-stage tissue necrosis",
    "wrong": [
@@ -349,6 +361,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 45-year-old woman may have necrotizing fasciitis of the arm. WBC is 24 x10^9/L, sodium is 129 mmol/L, and X-ray shows no gas. Her condition is getting worse. What gives the definitive diagnosis?",
    "correct": "Surgical exploration showing dead tissue",
    "wrong": [
@@ -376,6 +389,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 56-year-old man has had his first debridement for necrotizing fasciitis of the leg. All tissue that looked dead was removed down to bleeding tissue. How should the wound be managed now?",
    "correct": "Leave it open and repeat the debridement as needed",
    "wrong": [
@@ -403,5 +417,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

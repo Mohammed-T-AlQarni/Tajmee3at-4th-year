@@ -4,6 +4,7 @@
  "slide_count": 35,
  "questions": [
   {
+   "n": 1,
    "stem": "A 35-year-old man has burns after a gas explosion. The whole front of the trunk, the whole left arm and the perineum have blisters or white skin. His face is red without blisters. What is the burned total body surface area (TBSA) to use for fluids?",
    "correct": "About 28%",
    "wrong": [
@@ -33,6 +34,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 4-year-old boy falls into hot water. The whole of his right leg and the whole back of his trunk have blisters. Using the rule of nines adjusted for children, what is the burned surface area?",
    "correct": "About 33%",
    "wrong": [
@@ -61,6 +63,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 70 kg man arrives 2 hours after a flame burn of 30% TBSA (partial and full thickness). He has received no fluid. Use the Parkland formula with 4 ml/kg/%TBSA. At what rate should Ringer lactate run for the rest of the first 8 hours?",
    "correct": "700 ml per hour",
    "wrong": [
@@ -88,6 +91,7 @@
    "note": "The slide gives a range of 2-4 ml/kg/%TBSA. The American Burn Association guideline now prefers to start adults at 2 ml and adjust to urine output."
   },
   {
+   "n": 4,
    "stem": "A 3-year-old girl who weighs 15 kg has a 20% TBSA scald. The doctor calculates her Ringer lactate with the Parkland formula. How does fluid treatment in a child differ from that in an adult?",
    "correct": "Daily maintenance fluid with glucose is added",
    "wrong": [
@@ -114,6 +118,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 42-year-old woman with a 40% TBSA burn is receiving Ringer lactate. Her pulse is 112/min and her blood pressure is 118/70 mmHg. Which measurement is the best single guide to the infusion rate?",
    "correct": "Hourly urine output",
    "wrong": [
@@ -140,6 +145,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 28-year-old man is rescued from a burning room. He has facial burns, burnt nasal hairs and black sputum, and his voice is becoming hoarse. There are blisters in the oropharynx. Oxygen saturation is 97% on a mask. What is the best next step?",
    "correct": "Early endotracheal intubation",
    "wrong": [
@@ -169,6 +175,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 45-year-old woman was in a smoke-filled kitchen for 10 minutes. She coughs up black sputum. Her voice is normal, the throat shows no edema or blisters, and the chest is clear. Oxygen saturation is 96%. What is the most appropriate management now?",
    "correct": "100% oxygen and continuous observation",
    "wrong": [
@@ -198,6 +205,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 30-year-old man has a full-thickness burn around the whole circumference of his right forearm. Three hours later the hand is cold and pale, the fingers are numb, and capillary refill is slow. What is the most appropriate treatment?",
    "correct": "Escharotomy of the forearm",
    "wrong": [
@@ -227,6 +235,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "Six hours after a 35% TBSA flame burn, a 26-year-old man has marked swelling, also in areas that were not burned. His hematocrit has increased. What is the main mechanism of the swelling?",
    "correct": "Increased capillary permeability",
    "wrong": [
@@ -255,6 +264,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 24-year-old woman spills hot tea on her upper chest. There is a 3% TBSA area that is red, moist and very painful, with blisters. It blanches on pressure. Her airway is clear and she is stable. What is the most appropriate treatment?",
    "correct": "Topical antimicrobial and dressing",
    "wrong": [
@@ -287,6 +297,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 38-year-old man has a 4% TBSA burn on his thigh from burning oil. The skin is white and leathery, does not blanch, and he feels almost no pain there. He is stable. What is the best plan for the wound?",
    "correct": "Early excision and skin grafting",
    "wrong": [
@@ -318,6 +329,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "Two days after a burn, part of a wound on the back is pale yellow, dry and does not blanch. Sensation is reduced but not absent. The surgeon says the lower dermis is involved but the subcutaneous fat is not. How is this burn classified?",
    "correct": "Deep second-degree",
    "wrong": [
@@ -346,6 +358,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 50-year-old woman with a large burn receives good fluid resuscitation from the first hour. The doctor explains that this can save one part of the burn that has poor blood flow but is still alive. Which part is this?",
    "correct": "Zone of stasis",
    "wrong": [
@@ -372,6 +385,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "Four adults come to a small hospital with burns. All are healthy and stable. Which one should be referred to a burn center?",
    "correct": "2% second-degree burn over the palm and fingers",
    "wrong": [
@@ -398,6 +412,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 33-year-old man has a 30% TBSA burn and severe pain one hour after the injury. His hands and feet are cool, and fluids have just been started. How should his pain be treated?",
    "correct": "Small repeated doses of IV morphine",
    "wrong": [
@@ -423,5 +438,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

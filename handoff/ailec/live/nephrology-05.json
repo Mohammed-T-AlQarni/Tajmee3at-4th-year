@@ -1,0 +1,473 @@
+{
+ "lecture_id": "nephrology-05",
+ "title": "Glomerulonephritis",
+ "slide_count": 21,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 5-year-old boy has had swelling around his eyes and legs for a week. Urine protein is 4+ with no red cells. Serum albumin is 1.8 g/dL, cholesterol is high, and creatinine and blood pressure are normal. What is the best initial treatment?",
+   "correct": "Oral prednisolone",
+   "wrong": [
+    {
+     "t": "Oral cyclophosphamide",
+     "why": "It is used for severe lupus or vasculitis, or for children who relapse often on steroids."
+    },
+    {
+     "t": "Oral amoxicillin",
+     "why": "It treats the infection in post-infectious GN, which would show blood in the urine."
+    },
+    {
+     "t": "Intravenous rituximab",
+     "why": "It is a later choice for difficult cases, not the first treatment."
+    }
+   ],
+   "why": "This is nephrotic syndrome. In a child with no haematuria, no hypertension and normal creatinine, the cause is almost certainly minimal change disease. It responds well to steroids, so a biopsy is not usually needed first.",
+   "key": "Child + pure nephrotic syndrome = minimal change disease → steroids.",
+   "slides": [
+    12,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p181f",
+    "pr-path2-p014-q34"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "An 8-year-old boy has cola-coloured urine, a puffy face and a blood pressure of 142/94 mmHg. He had a sore throat 3 weeks ago. The ASO titre is high. Which complement result is expected?",
+   "correct": "Low C3 with normal C4",
+   "wrong": [
+    {
+     "t": "Low C3 with low C4",
+     "why": "This is the pattern of active lupus nephritis."
+    },
+    {
+     "t": "Normal C3 with normal C4",
+     "why": "This is the pattern of IgA nephropathy, which starts within days of the sore throat."
+    },
+    {
+     "t": "Normal C3 with low C4",
+     "why": "This is not a pattern of post-streptococcal GN. Here it is C3 that is used up."
+    }
+   ],
+   "why": "Nephritic features weeks after a throat infection with a high ASO titre mean post-streptococcal glomerulonephritis. Immune complexes in the glomerulus use up C3, while C4 stays normal.",
+   "key": "Post-strep GN: low C3, normal C4. Lupus: both low. IgA: both normal.",
+   "slides": [
+    13,
+    18,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p013a-3",
+    "f4-p012a-32",
+    "f4-p010a-23"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 23-year-old man passes red-brown urine 2 days after the start of a sore throat. The same thing happened last year. Blood pressure is 134/84 mmHg, creatinine is normal, and C3 and C4 are normal. What is the most likely diagnosis?",
+   "correct": "IgA nephropathy",
+   "wrong": [
+    {
+     "t": "Post-streptococcal GN",
+     "why": "It starts weeks after the infection, not 2 days, and C3 is low."
+    },
+    {
+     "t": "Lupus nephritis",
+     "why": "It is more common in young women, and C3 and C4 are low."
+    },
+    {
+     "t": "Minimal change disease",
+     "why": "It causes heavy proteinuria and oedema without visible blood."
+    }
+   ],
+   "why": "The key is the timing. Haematuria at the same time as the throat infection (syn-pharyngitic) means IgA nephropathy. Repeated attacks and normal complement support it.",
+   "key": "Haematuria within days of a sore throat = IgA; after weeks = post-infectious GN.",
+   "slides": [
+    18,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f2-p108b",
+    "pr-path2-p065-q30"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 32-year-old man who injects heroin has leg oedema. Blood pressure is 152/94 mmHg, urine protein is 6 g/day and serum albumin is 2.3 g/dL. His HIV test is positive. What will his kidney biopsy most likely show?",
+   "correct": "Sclerosis of parts of some glomeruli",
+   "wrong": [
+    {
+     "t": "Diffuse thickening of all capillary walls",
+     "why": "This is membranous nephropathy, which is linked to hepatitis B, cancer, lupus and NSAIDs."
+    },
+    {
+     "t": "Normal glomeruli on light microscopy",
+     "why": "This is minimal change disease, which is linked to allergy, drugs and Hodgkin lymphoma."
+    },
+    {
+     "t": "Mesangial deposits of immunoglobulin A",
+     "why": "This is IgA nephropathy, which gives haematuria and not heavy proteinuria."
+    }
+   ],
+   "why": "Heroin use and HIV are classic causes of focal segmental glomerulosclerosis. Focal means some glomeruli, and segmental means part of each one. FSGS is also the most common cause of nephrotic syndrome in adults, and it can cause hypertension.",
+   "key": "HIV, heroin, obesity, sickle cell disease, single kidney → FSGS.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p182c",
+    "f4-p017a",
+    "f4-p013a-1",
+    "b12-p190a-52"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 64-year-old man has lost weight and has a mass in his left lung. He now has leg swelling and frothy urine. Urine protein is 8 g/day and serum albumin is 2.0 g/dL. The urine contains no red cells. Which kidney disease is most likely?",
+   "correct": "Membranous nephropathy",
+   "wrong": [
+    {
+     "t": "Minimal change disease",
+     "why": "Its cancer link is Hodgkin lymphoma, and it is mainly a disease of children."
+    },
+    {
+     "t": "IgA nephropathy",
+     "why": "It causes haematuria with throat infections in young adults."
+    },
+    {
+     "t": "Post-infectious GN",
+     "why": "It causes haematuria and hypertension with less than 3.5 g of protein per day."
+    }
+   ],
+   "why": "He has nephrotic syndrome with a probable lung cancer. Solid tumours are a well-known secondary cause of membranous nephropathy. The others are hepatitis B, SLE, NSAIDs and gold. The biopsy shows a thickened glomerular basement membrane.",
+   "key": "Older adult + nephrotic syndrome + cancer (or hepatitis B, SLE, NSAIDs) = membranous nephropathy.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p184a",
+    "pr-path2-p011-q26"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 38-year-old woman with nephrotic syndrome has sudden left flank pain and visible blood in the urine. The left kidney is swollen, and Doppler shows a clot in the renal vein. Which change of nephrotic syndrome explains the clot?",
+   "correct": "Loss of antithrombin in the urine",
+   "wrong": [
+    {
+     "t": "Loss of platelets in the urine",
+     "why": "Platelets are cells and are not lost through the filter. Platelet counts are normal or high."
+    },
+    {
+     "t": "Loss of fibrinogen in the urine",
+     "why": "Fibrinogen is a large protein that rises, because the liver makes more of it."
+    },
+    {
+     "t": "Loss of vitamin K in the urine",
+     "why": "Lack of vitamin K would cause bleeding, not clotting."
+    }
+   ],
+   "why": "The leaking glomeruli lose albumin and also antithrombin III, a natural anticoagulant. The blood then clots easily. The results are deep vein thrombosis, pulmonary embolism and renal vein thrombosis.",
+   "key": "Nephrotic syndrome = hypercoagulable (urinary loss of antithrombin III): DVT, PE, RVT.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p182a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 27-year-old woman with a butterfly rash and joint pain has new leg oedema. Urine protein is 2.5 g/day with red cell casts. ANA and anti-dsDNA are positive, and C3 and C4 are low. Creatinine is 1.6 mg/dL. What should be done to choose the right treatment?",
+   "correct": "Renal biopsy to find the disease class",
+   "wrong": [
+    {
+     "t": "Renal ultrasound to measure kidney size",
+     "why": "It is useful before a biopsy, but it cannot show the type of nephritis."
+    },
+    {
+     "t": "Repeat anti-dsDNA titre to grade activity",
+     "why": "The titre follows activity, but it does not show which lesion is present."
+    },
+    {
+     "t": "CT of the abdomen to look for a tumour",
+     "why": "Tumours cause membranous disease. Here lupus already explains the picture."
+    }
+   ],
+   "why": "Lupus with proteinuria, red cell casts and low complement means lupus nephritis. Treatment depends on the class, and only a biopsy shows it. Diffuse proliferative (class IV) disease has the worst outlook and needs strong immunosuppression.",
+   "key": "Suspected lupus nephritis: low C3 and C4, and biopsy for the class.",
+   "slides": [
+    16,
+    18,
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p182d",
+    "b12-p184b",
+    "f4-p013a-4",
+    "f4-p008b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 29-year-old male smoker coughs up blood and has dark urine. Creatinine has risen from 1.1 to 5.4 mg/dL in 2 weeks. He has no sinus disease, rash or joint pain. Biopsy shows crescents with a smooth, linear line of IgG along the capillaries. Which blood test is most likely to be positive?",
+   "correct": "Anti-GBM antibody",
+   "wrong": [
+    {
+     "t": "Cytoplasmic ANCA",
+     "why": "It suggests GPA, which has sinus and lung disease and almost no immune deposits on biopsy."
+    },
+    {
+     "t": "Anti-dsDNA antibody",
+     "why": "It suggests lupus nephritis, which has granular deposits and other lupus features."
+    },
+    {
+     "t": "Antistreptolysin O",
+     "why": "It suggests post-streptococcal GN, which has granular deposits and no lung bleeding."
+    }
+   ],
+   "why": "Lung haemorrhage with rapidly progressive glomerulonephritis and linear IgG is Goodpasture disease. The antibody attacks the basement membrane of the lung and the kidney.",
+   "key": "Goodpasture: haemoptysis + haematuria + linear IgG + anti-GBM antibody.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p013a-2",
+    "sh-nephrology-13",
+    "pr-path2-p063-q24"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 48-year-old man has had blood-stained nasal discharge and sinusitis for 4 months. He now has haemoptysis, a purpuric rash on his legs and red cell casts. Creatinine is 3.1 mg/dL. Which antibody pattern supports the most likely diagnosis?",
+   "correct": "Cytoplasmic ANCA",
+   "wrong": [
+    {
+     "t": "Perinuclear ANCA",
+     "why": "It is typical of microscopic polyangiitis and eosinophilic GPA. Destructive sinus disease favours GPA."
+    },
+    {
+     "t": "Anti-GBM antibody",
+     "why": "It causes lung and kidney disease, but not sinusitis or a purpuric rash."
+    },
+    {
+     "t": "Antinuclear antibody",
+     "why": "It is a test for lupus, which does not cause chronic bloody sinusitis."
+    }
+   ],
+   "why": "Disease of the upper airway, the lungs and the kidneys together is granulomatosis with polyangiitis (Wegener). A vasculitic rash can also occur. It is linked to cytoplasmic ANCA.",
+   "key": "Sinus + lung + kidney = GPA → c-ANCA.",
+   "slides": [
+    18,
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p200b-58",
+    "b12-p199a-129",
+    "b12-p197a-125"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 44-year-old woman has had asthma for 10 years that is difficult to control. She now has a purpuric rash, numbness of one foot and blood in the urine. Eosinophils are 28% of white cells, and perinuclear ANCA is positive. What is the most likely diagnosis?",
+   "correct": "Eosinophilic granulomatosis with polyangiitis",
+   "wrong": [
+    {
+     "t": "Granulomatosis with polyangiitis (Wegener)",
+     "why": "It affects the sinuses and lungs with c-ANCA, and has no asthma or eosinophilia."
+    },
+    {
+     "t": "Microscopic polyangiitis with renal disease",
+     "why": "It is also p-ANCA positive, but asthma and eosinophilia are absent."
+    },
+    {
+     "t": "Goodpasture syndrome with lung haemorrhage",
+     "why": "It has anti-GBM antibodies and affects only the lungs and kidneys."
+    }
+   ],
+   "why": "Asthma, high eosinophils and signs of vasculitis in the skin, nerves and kidney give the diagnosis. The old name is Churg-Strauss syndrome. p-ANCA is often positive.",
+   "key": "Asthma + eosinophilia + vasculitis = eGPA (Churg-Strauss), p-ANCA.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p199a-130",
+    "b12-p200b-57",
+    "b12-p202d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 60-year-old man has had malaise and dark urine for 3 weeks. Creatinine was 1.0 mg/dL last month and is now 6.2 mg/dL. Urine shows red cell casts and 2 g/day of protein. Kidney size is normal on ultrasound. What is the most likely finding on biopsy?",
+   "correct": "Crescents in most of the glomeruli",
+   "wrong": [
+    {
+     "t": "Nodules in the mesangium of the glomeruli",
+     "why": "Kimmelstiel-Wilson nodules belong to diabetic nephropathy, which progresses over years."
+    },
+    {
+     "t": "Fused foot processes with normal glomeruli",
+     "why": "This is minimal change disease, with heavy proteinuria and no red cell casts."
+    },
+    {
+     "t": "Thick basement membranes without extra cells",
+     "why": "This is membranous nephropathy, a slow nephrotic disease."
+    }
+   ],
+   "why": "Kidney function lost within weeks together with a nephritic urine is rapidly progressive glomerulonephritis. It is also called crescentic glomerulonephritis, because cells fill Bowman space in the shape of a crescent. It needs urgent treatment.",
+   "key": "RPGN = creatinine rising over days to weeks + nephritic urine + crescents.",
+   "slides": [
+    13,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p012a-35",
+    "sh-nephrology-14",
+    "pr-path2-p061-q20"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 35-year-old man has ankle swelling, reduced urine output and a blood pressure of 164/102 mmHg. He says that his urine is darker than usual. The doctor suspects glomerulonephritis. Which test should be done first?",
+   "correct": "Urinalysis with microscopy",
+   "wrong": [
+    {
+     "t": "Renal ultrasound with Doppler",
+     "why": "It shows size and obstruction but cannot show glomerular inflammation."
+    },
+    {
+     "t": "Percutaneous renal biopsy",
+     "why": "It confirms the type, but it comes later, after simple tests."
+    },
+    {
+     "t": "Twenty-four-hour urine protein",
+     "why": "It measures protein but does not show whether red cells come from the glomeruli."
+    }
+   ],
+   "why": "Urine microscopy is quick, and it shows whether the blood is glomerular. Dysmorphic red cells and red cell casts prove a nephritic process. Serology and usually a biopsy follow to find the exact cause.",
+   "key": "Suspected GN: urinalysis with microscopy first, biopsy to confirm the type.",
+   "slides": [
+    13,
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p181d",
+    "b12-p187b",
+    "b12-p185b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A student makes a list of patients whose glomerular disease starts in the kidney itself and is not part of a systemic disease or an infection. Which patient belongs on this list?",
+   "correct": "A man with IgA nephropathy",
+   "wrong": [
+    {
+     "t": "A woman with class IV lupus nephritis",
+     "why": "The kidney is affected by a systemic autoimmune disease, so this is secondary."
+    },
+    {
+     "t": "A man with renal amyloidosis",
+     "why": "Amyloid is a systemic protein deposition disease, so this is secondary."
+    },
+    {
+     "t": "A woman with nodular diabetic nephropathy",
+     "why": "It is a complication of diabetes, so this is secondary."
+    }
+   ],
+   "why": "Primary glomerular diseases are minimal change disease, FSGS, membranous nephropathy, IgA nephropathy, membranoproliferative GN and fibrillary GN. Lupus, diabetes, amyloidosis, vasculitis and infections cause secondary disease.",
+   "key": "Primary GN: MCD, FSGS, membranous, IgA, MPGN, fibrillary.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p187e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "Four adults have biopsy-proven glomerulonephritis of the same type. BP is in mmHg and creatinine in mg/dL. Which one has the worst outlook for kidney function?",
+   "correct": "Protein 5 g/day, BP 160/100 and creatinine 2.1",
+   "wrong": [
+    {
+     "t": "Protein 0.4 g/day, BP 118/74 and creatinine 0.9",
+     "why": "None of the poor prognostic features is present."
+    },
+    {
+     "t": "Protein 0.8 g/day, BP 122/78 and visible haematuria",
+     "why": "Visible blood looks alarming but is not one of the poor prognostic features."
+    },
+    {
+     "t": "Protein 1.5 g/day, BP 126/80 and creatinine 0.9",
+     "why": "The proteinuria is moderate, and blood pressure and kidney function are normal."
+    }
+   ],
+   "why": "Three features predict a bad outcome: heavy proteinuria, impaired kidney function and hypertension. The patient with 5 g/day of protein has all three. Controlling blood pressure and proteinuria with an ACE inhibitor or ARB can improve the outlook.",
+   "key": "Poor prognosis in GN: heavy proteinuria, raised creatinine, hypertension.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 40-year-old man with a BMI of 46 kg/m2 has urine protein of 3 g/day, a normal albumin and a BP of 146/92 mmHg. Biopsy shows focal segmental glomerulosclerosis caused by obesity. Besides weight loss, what is the best treatment?",
+   "correct": "Losartan",
+   "wrong": [
+    {
+     "t": "Prednisolone",
+     "why": "Steroids are for primary FSGS. They do not treat this type and would increase his weight."
+    },
+    {
+     "t": "Cyclophosphamide",
+     "why": "It is for severe immune disease such as vasculitis. There is no immune cause here."
+    },
+    {
+     "t": "Tacrolimus",
+     "why": "It is used in primary FSGS that does not respond to steroids."
+    }
+   ],
+   "why": "FSGS due to obesity is secondary: the glomeruli are damaged by overwork, not by the immune system. Immunosuppression is used only in primary FSGS. An ARB or ACE inhibitor lowers both the blood pressure and the proteinuria.",
+   "key": "FSGS: immunosuppression only if primary; secondary type = treat the cause + ACEi or ARB.",
+   "slides": [
+    16,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

@@ -4,7 +4,10 @@ set -e; W=/home/claude/work; H=/home/claude/tajmee3at-4th-year/handoff
 rm -rf $H; mkdir -p $H/ailec $H/sheikha $H/tools
 python3 $W/ailec/status.py > $H/STATUS.txt
 cp $W/HANDOFF.md $H/; cp $W/tools/*.py $W/tools/*.sh $H/tools/; mv $H/tools/setup.sh $H/
-cp $W/ailec/{SPEC,CHECK}.md $W/ailec/*.py $H/ailec/; cp -r $W/ailec/{out,check,past} $H/ailec/
+cp $W/ailec/{SPEC,CHECK,PICS,PICCHECK}.md $W/ailec/*.py $W/ailec/{order,stems_before_pics}.json $H/ailec/; cp -r $W/ailec/{out,check,past,live,picdone,piccheck,pics} $H/ailec/
+# pictures already on the site are not stored twice
+(cd $H/ailec/pics && find . -name '*.jpg' | while read f; do cmp -s $f $W/out/site/assets/lec/$f && rm $f; done; find . -type d -empty -delete) || true
+mkdir -p $H/ailec/pics
 [ -f $W/ailec/overrides.json ] && cp $W/ailec/overrides.json $H/ailec/
 cp -r $W/sheikha/items $W/sheikha/shaikah.json $H/sheikha/
 python3 -I -c "

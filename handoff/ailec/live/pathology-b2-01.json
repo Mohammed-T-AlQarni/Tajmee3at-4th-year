@@ -1,0 +1,612 @@
+{
+ "lecture_id": "pathology-b2-01",
+ "title": "Bone and joint 1: Non-neoplastic diseases of bone",
+ "slide_count": 56,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A newborn boy dies two hours after birth from respiratory insufficiency. He has very short limbs, frontal bossing, a relatively large head, a small chest and a bell-shaped abdomen. The growth plate shows few proliferating chondrocytes in a disorganized zone. Which molecular change explains this condition?",
+   "correct": "Gain-of-function mutation of FGFR3",
+   "wrong": [
+    {
+     "t": "Loss-of-function mutation of FGFR3",
+     "why": "FGFR3 normally slows cartilage growth, so losing it would not suppress the growth plate. Here the receptor is overactive."
+    },
+    {
+     "t": "Dominant mutation of type I collagen",
+     "why": "This causes osteogenesis imperfecta: fragile bones, fractures and blue sclerae. The perinatal form shows many fractures, not a disorganized growth plate."
+    },
+    {
+     "t": "Inactivating mutation of the OPG gene",
+     "why": "Loss of OPG increases osteoclast activity and is linked to juvenile Paget disease, not to short-limbed lethal dwarfism."
+    }
+   ],
+   "why": "Short limbs, small chest, bell-shaped abdomen and death from respiratory insufficiency describe thanatophoric dysplasia, the most common lethal dwarfism. The FGFR3 receptor signals too strongly, even more than in achondroplasia, and stops chondrocyte proliferation.",
+   "key": "Lethal dwarfism + small chest + bell-shaped abdomen = thanatophoric dysplasia = FGFR3 gain of function.",
+   "slides": [
+    18,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p018-q61",
+    "pr-path2-p008-q17",
+    "pr-path2-p029-q94"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 3-year-old girl has short upper arms and thighs, a trunk of normal length, a large head with a bulging forehead and a depressed nasal root. Her intelligence is normal. Both parents are of normal height and ask why she is affected. Which explanation is most accurate?",
+   "correct": "A new dominant mutation, usually on the paternal allele",
+   "wrong": [
+    {
+     "t": "A recessive mutation carried silently by both her parents",
+     "why": "The disease is autosomal dominant, so healthy carrier parents do not explain it."
+    },
+    {
+     "t": "An X-linked mutation inherited from a healthy mother",
+     "why": "FGFR3 disease is autosomal dominant and affects boys and girls equally."
+    },
+    {
+     "t": "A nutritional deficiency that affected her growth plates",
+     "why": "Vitamin D deficiency gives rickets with poor mineralization, not short proximal limbs with a depressed nasal root."
+    }
+   ],
+   "why": "Short proximal limbs, normal trunk and a large head with normal intelligence indicate achondroplasia. It is autosomal dominant, but about 90% of cases are new mutations on the paternal allele, so the parents are often of normal height.",
+   "key": "Achondroplasia: FGFR3, autosomal dominant, ~90% new mutations (paternal allele), normal life span and intelligence.",
+   "slides": [
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p008-q17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 6-year-old boy has had five fractures after minor falls. He has blue sclerae, hearing loss and small, misshapen, blue-yellow teeth. His father had many fractures in childhood. What is the reason for the color of his sclerae?",
+   "correct": "Thin collagen lets the underlying choroid show through",
+   "wrong": [
+    {
+     "t": "Copper is deposited in the outer layer of the cornea",
+     "why": "Copper in the cornea gives the Kayser-Fleischer ring of Wilson disease, not blue sclerae with fractures."
+    },
+    {
+     "t": "Unmineralized osteoid collects in the scleral stroma",
+     "why": "Excess unmineralized osteoid belongs to rickets and osteomalacia, and it collects in bone, not in the eye."
+    },
+    {
+     "t": "Small neural foramina compress the exiting optic nerve",
+     "why": "Nerve compression by narrow foramina occurs in osteopetrosis and gives nerve deficits, not a color change."
+    }
+   ],
+   "why": "Repeated fractures, hearing loss, abnormal teeth and a dominant family history point to osteogenesis imperfecta. Type I collagen (α1 or α2 chains) is defective, so collagen-rich tissues such as the sclera are thin and the choroid is seen through them.",
+   "key": "Osteogenesis imperfecta = type I collagen defect: fractures, blue sclerae, hearing loss, bad teeth.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p030-q95"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 17-year-old boy has repeated fractures, anemia and mild facial weakness. X-rays show diffuse, symmetric, dense bones without a medullary canal, and the distal femurs are widened into a bulbous shape. Which defect is the primary cause?",
+   "correct": "Failure of osteoclasts to acidify the resorption pit",
+   "wrong": [
+    {
+     "t": "Failure of osteoblasts to make normal type I collagen",
+     "why": "This gives osteogenesis imperfecta, where bone is too little and thin rather than dense."
+    },
+    {
+     "t": "Failure of osteoid to mineralize at the bone surface",
+     "why": "This is osteomalacia or rickets; bones look less dense, not sclerotic."
+    },
+    {
+     "t": "Failure of chondrocytes to proliferate in the physis",
+     "why": "This is the FGFR3 group (achondroplasia, thanatophoric dysplasia), with short limbs and normal bone density."
+    }
+   ],
+   "why": "Dense brittle bones, absent medullary canal, Erlenmeyer flask deformity, anemia and cranial nerve deficits are osteopetrosis. Osteoclasts cannot acidify the pit, hydroxyapatite is not dissolved and the primary spongiosa fills the marrow space.",
+   "key": "Dense but brittle bone + Erlenmeyer flask + anemia + nerve palsies = osteopetrosis (osteoclast failure).",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p031-q99"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 31-year-old woman starts estrogen replacement after surgical removal of both ovaries. Her doctor explains that estrogen protects the skeleton through the osteoblasts and stromal cells. Which effect is responsible?",
+   "correct": "Higher OPG expression, so less RANKL reaches RANK",
+   "wrong": [
+    {
+     "t": "Higher M-CSF release, so more precursors mature",
+     "why": "M-CSF from stromal cells is needed to form osteoclasts, so more of it would increase resorption."
+    },
+    {
+     "t": "Higher IL-1 release, so osteoclasts are suppressed",
+     "why": "IL-1 promotes osteoclast differentiation. It rises when estrogen is lost."
+    },
+    {
+     "t": "Higher RANKL expression, so osteoblasts multiply",
+     "why": "RANKL drives osteoclast formation. Estrogen suppresses its production."
+    }
+   ],
+   "why": "Sex hormones favor bone formation by increasing osteoprotegerin (OPG). OPG is a decoy receptor: it binds RANKL and prevents RANK activation on osteoclast precursors, so resorption falls.",
+   "key": "Estrogen ↑ OPG and ↓ RANKL. PTH, IL-1 and glucocorticoids push the other way.",
+   "slides": [
+    14,
+    12,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p085-q95"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "Two women have DEXA scores of −3.0. The first is 54 years old and stopped menstruating three years ago; the second is 83 years old. Which process best explains the bone loss in the second woman compared with the first?",
+   "correct": "Low turnover from reduced osteoblast activity",
+   "wrong": [
+    {
+     "t": "High turnover from cytokine-driven osteoclasts",
+     "why": "This is the postmenopausal type of the first woman: estrogen loss raises IL-1, IL-6, TNF and RANKL."
+    },
+    {
+     "t": "Low turnover from failed osteoclast acidification",
+     "why": "Failure of osteoclast acidification gives osteopetrosis, with increased and not decreased bone mass."
+    },
+    {
+     "t": "High turnover from disordered mosaic remodeling",
+     "why": "Disordered remodeling with a mosaic pattern is Paget disease, usually focal and with thickened bone."
+    }
+   ],
+   "why": "In senile osteoporosis old osteoblasts proliferate less, synthesize less matrix and respond poorly to growth factors, so formation falls: a low-turnover state. After menopause both formation and resorption rise but resorption dominates: a high-turnover state.",
+   "key": "Senile = low turnover (weak osteoblasts). Postmenopausal = high turnover (strong osteoclasts).",
+   "slides": [
+    29,
+    30,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p030-q96",
+    "pr-path2-p086-q99"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 66-year-old woman has lost 5 cm in height and has new back pain. Lumbar X-ray is reported as normal in density, and serum calcium, phosphorus and alkaline phosphatase are normal. What is the most appropriate test to estimate her bone mass?",
+   "correct": "Dual-energy X-ray absorptiometry",
+   "wrong": [
+    {
+     "t": "Serum parathyroid hormone assay",
+     "why": "PTH helps to find a secondary cause such as hyperparathyroidism, but it does not measure bone mass; her calcium is normal."
+    },
+    {
+     "t": "Repeat plain film in six months",
+     "why": "Plain films show osteoporosis only after 30-40% of bone mass is lost, so waiting misses the disease."
+    },
+    {
+     "t": "Technetium bone scan of the spine",
+     "why": "A bone scan shows areas of high bone activity, for example metastases, but not bone density."
+    }
+   ],
+   "why": "Loss of height with back pain suggests osteoporotic vertebral fractures. Routine blood tests are not diagnostic and X-ray is insensitive until 30-40% of bone is gone. DEXA and quantitative CT give the best estimate.",
+   "key": "Normal X-ray and normal Ca/P/ALP do not exclude osteoporosis: measure with DEXA (≤ −2.5 SD).",
+   "slides": [
+    33,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 38-year-old night-shift worker who rarely sees sunlight has diffuse bone pain and a femoral neck fracture after a trivial fall. Bone biopsy is taken. Which microscopic finding is most expected?",
+   "correct": "Trabeculae covered by excess unmineralized matrix",
+   "wrong": [
+    {
+     "t": "Thin trabeculae with normally mineralized matrix",
+     "why": "This is osteoporosis: the bone that is present is normal in composition but too little."
+    },
+    {
+     "t": "Trabeculae with a mosaic pattern of cement lines",
+     "why": "The mosaic pattern of lamellar bone is pathognomonic of Paget disease, seen in late adulthood."
+    },
+    {
+     "t": "Trabeculae with empty lacunae and no osteocytes",
+     "why": "Empty lacunae mean dead bone, as in osteonecrosis or a sequestrum."
+    }
+   ],
+   "why": "Lack of sunlight causes vitamin D deficiency. In adults this gives osteomalacia: bone formed during remodeling is undermineralized, unmineralized matrix (osteoid) accumulates and fractures occur easily.",
+   "key": "Vitamin D deficiency: impaired mineralization → excess osteoid. Child = rickets, adult = osteomalacia.",
+   "slides": [
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p030-q97",
+    "pr-path2-p087-q102",
+    "pr-path2-p085-q96"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 44-year-old woman with two recent fractures has calcium 11.9 mg/dL (normal 8.5-10.5), phosphate 2.1 mg/dL (normal 2.5-4.5) and a high parathyroid hormone. By which mechanism does the hormone increase bone resorption?",
+   "correct": "It raises RANKL on osteoblasts, which activates osteoclasts",
+   "wrong": [
+    {
+     "t": "It binds RANK on osteoclasts, which activates them directly",
+     "why": "RANK is bound by RANKL, not by PTH. The hormone acts through the osteoblast."
+    },
+    {
+     "t": "It raises OPG from osteoblasts, which activates osteoclasts",
+     "why": "OPG is a decoy receptor that blocks RANKL, so more OPG means less resorption."
+    },
+    {
+     "t": "It blocks vitamin D activation, which starves the osteoblasts",
+     "why": "PTH increases active vitamin D through renal α1-hydroxylase."
+    }
+   ],
+   "why": "High calcium, low phosphate and high PTH mean primary hyperparathyroidism. PTH increases RANKL on osteoblasts; RANKL then binds RANK on osteoclast precursors and resorption rises. Calcium is mobilized from bone.",
+   "key": "PTH works through the osteoblast: ↑ RANKL → osteoclast activation → resorption.",
+   "slides": [
+    35,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p023-q76",
+    "pr-path2-p008-q19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 40-year-old man with untreated parathyroid adenoma has a painful lytic lesion of the jaw. Biopsy shows hemorrhage, many hemosiderin-laden macrophages and reparative fibrous tissue; nearby trabeculae are tunneled by osteoclasts. What is the best way to reverse the bone changes?",
+   "correct": "Parathyroidectomy",
+   "wrong": [
+    {
+     "t": "Curettage of the jaw",
+     "why": "Curettage is used for giant cell tumor of bone. Here the lesion is reactive, and others will form while PTH stays high."
+    },
+    {
+     "t": "Local radiotherapy",
+     "why": "This is not a true neoplasm, so radiation does not treat the cause and may itself damage bone."
+    },
+    {
+     "t": "Vitamin D therapy",
+     "why": "Vitamin D treats rickets and osteomalacia; it would raise his calcium further."
+    }
+   ],
+   "why": "The lesion is a brown tumor: microfractures bleed and are filled by macrophages and fibrous tissue. With osteoclasts tunneling the trabeculae (dissecting osteitis) and fibrosis it forms part of osteitis fibrosa cystica. Removing the source of PTH reverses the bone changes.",
+   "key": "Brown tumor is not a neoplasm: treat the hyperparathyroidism and it regresses.",
+   "slides": [
+    36,
+    37
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p088-q105",
+    "pr-path2-p048-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 63-year-old man from the United Kingdom has an incidental lytic area in the skull. Biopsy shows many very large osteoclasts, some with about 100 nuclei, lying in resorption pits; osteoblasts are few. Genetic testing shows an SQSTM1 mutation. Which stage of his disease does the biopsy show?",
+   "correct": "Osteolytic phase",
+   "wrong": [
+    {
+     "t": "Mixed phase",
+     "why": "In the mixed phase osteoclasts persist, but bone surfaces are also lined by prominent osteoblasts."
+    },
+    {
+     "t": "Osteosclerotic phase",
+     "why": "The late burned-out phase shows thick bone with a mosaic pattern and little cell activity."
+    },
+    {
+     "t": "Remodeling phase",
+     "why": "Remodeling is the last step of normal fracture healing, not a phase of this disease."
+    }
+   ],
+   "why": "SQSTM1 mutation and giant osteoclasts in resorption pits indicate Paget disease of bone in its first, osteolytic phase. The mutation raises NF-κB and so osteoclast activity. The mixed and then the osteosclerotic phases follow.",
+   "key": "Paget order: osteolytic → mixed → burned-out osteosclerotic (mosaic pattern).",
+   "slides": [
+    40,
+    38,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p031-q100"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 72-year-old man has headaches, reduced hearing, a larger hat size and anterior bowing of both tibias. X-ray shows thick, sclerotic cortical bone. Which serum result is most likely?",
+   "correct": "Normal calcium, normal phosphate, high alkaline phosphatase",
+   "wrong": [
+    {
+     "t": "High calcium, low phosphate, high alkaline phosphatase",
+     "why": "This is primary hyperparathyroidism, where X-ray shows reduced density and not thick sclerotic bone."
+    },
+    {
+     "t": "Low calcium, low phosphate, high alkaline phosphatase",
+     "why": "This suggests osteomalacia with soft, undermineralized bone and bone pain."
+    },
+    {
+     "t": "Normal calcium, normal phosphate, normal alkaline phosphatase",
+     "why": "This fits osteoporosis, in which these tests are not diagnostic."
+    }
+   ],
+   "why": "Skull enlargement, hearing loss, bowed legs and thick sclerotic cortex are Paget disease of bone. New bone formation raises alkaline phosphatase, while calcium and phosphate stay normal.",
+   "key": "Paget: isolated high ALP with normal calcium and phosphate.",
+   "slides": [
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p087-q103",
+    "pr-path2-p086-q100"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 76-year-old man with severe polyostotic Paget disease has been stable for 12 years. Over two months he develops constant, increasing thigh pain. X-ray shows a new destructive mass in the femur with soft tissue extension. Which complication is most likely?",
+   "correct": "Secondary osteosarcoma",
+   "wrong": [
+    {
+     "t": "Chalk-stick fracture",
+     "why": "A chalk-stick fracture gives sudden pain and a transverse break, not a growing destructive mass."
+    },
+    {
+     "t": "Secondary osteoarthritis",
+     "why": "Joint damage from bowed bones gives slow pain related to use, without a mass."
+    },
+    {
+     "t": "Brown tumor of bone",
+     "why": "Brown tumor belongs to hyperparathyroidism, not to Paget disease."
+    }
+   ],
+   "why": "New constant pain and a destructive mass in pagetic bone mean malignant change. Osteosarcoma develops in less than 1% overall but in 5-10% of patients with severe polyostotic disease.",
+   "key": "Paget + new severe pain + destructive mass = osteosarcoma (risk 5-10% in severe polyostotic disease).",
+   "slides": [
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p086-q100"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 20-year-old army recruit doubles his marching distance and slowly develops shin pain over four weeks. There was no fall. X-ray shows a fine cortical line in the tibia, and the bone is otherwise healthy. Which type of fracture is this?",
+   "correct": "Stress fracture",
+   "wrong": [
+    {
+     "t": "Greenstick fracture",
+     "why": "This is an incomplete break in the soft bones of infants and young children after a bending injury."
+    },
+    {
+     "t": "Pathologic fracture",
+     "why": "This needs bone already weakened by disease such as a tumor; his bone is healthy."
+    },
+    {
+     "t": "Comminuted fracture",
+     "why": "This is a break with several bone fragments, usually after high-energy trauma."
+    }
+   ],
+   "why": "The pain developed slowly after repetitive loading during increased activity, without a single injury and in normal bone. This is the definition of a stress fracture.",
+   "key": "Repetitive loading, slow onset = stress; child with a partial break = greenstick; diseased bone = pathologic.",
+   "slides": [
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p008-q18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 34-year-old man has a well-immobilized closed tibial fracture. A sample from the fracture site is examined three weeks after the injury. It shows new bone with many osteocytes and collagen fibers running in random directions. What does this finding mean?",
+   "correct": "Normal bony callus made of woven bone",
+   "wrong": [
+    {
+     "t": "Delayed union with immature soft callus",
+     "why": "The soft callus of the first week is mostly uncalcified tissue. Bone is already present at this time point."
+    },
+    {
+     "t": "Completed repair with lamellar bone",
+     "why": "Lamellar bone has parallel collagen and fewer cells, and it returns during weeks to months of remodeling."
+    },
+    {
+     "t": "Early Paget disease in healing bone",
+     "why": "Paget disease shows huge osteoclasts and later a mosaic of lamellar bone, not simple random fibers."
+    }
+   ],
+   "why": "Woven bone is made rapidly, is cellular and has haphazard collagen. Outside fetal life it is expected in fracture repair, where osteoblasts deposit it at about 2-3 weeks. Remodeling later replaces it with lamellar bone.",
+   "key": "Woven = fast, random, cellular (fetus, callus). Lamellar = slow, parallel, strong (adult bone).",
+   "slides": [
+    46,
+    4,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p019-q63"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 45-year-old man removed his cast early after a humeral shaft fracture. One year later the arm bends painlessly at the old fracture site. The gap contains a cystic space lined by synovial-like cells. What is this complication called?",
+   "correct": "Pseudoarthrosis",
+   "wrong": [
+    {
+     "t": "Septic arthritis",
+     "why": "This is infection of a real joint with pain, fever and pus; his site is painless and not a joint."
+    },
+    {
+     "t": "Involucrum",
+     "why": "This is a shell of new living bone around dead infected bone in chronic osteomyelitis."
+    },
+    {
+     "t": "Osteonecrosis",
+     "why": "This is ischemic death of bone, with empty lacunae and usually pain."
+    }
+   ],
+   "why": "Without adequate immobilization the callus keeps moving and cannot mature, giving nonunion. In persistent nonunion the callus undergoes cystic degeneration and becomes lined by synovial-like cells, which creates a false joint.",
+   "key": "Poor immobilization → nonunion → false joint (pseudoarthrosis).",
+   "slides": [
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 29-year-old woman with SLE has taken prednisolone for four years. She has groin pain, first with walking and now also at rest. The resected femoral head shows a pale wedge-shaped area under a viable cartilage surface. Which microscopic finding is expected in this area?",
+   "correct": "Trabeculae with empty lacunae",
+   "wrong": [
+    {
+     "t": "Thick seams of pale osteoid",
+     "why": "Unmineralized osteoid is the finding of osteomalacia, not of an infarct."
+    },
+    {
+     "t": "Neutrophils in the marrow",
+     "why": "Neutrophils indicate acute pyogenic osteomyelitis; she has no fever and the lesion is wedge-shaped."
+    },
+    {
+     "t": "Mosaic-like cement lines",
+     "why": "These are seen in the late phase of Paget disease."
+    }
+   ],
+   "why": "Long-term corticosteroids and pain that becomes constant suggest osteonecrosis of the femoral head. The subchondral infarct is wedge-shaped and its dead bone has lacunae without osteocytes. The cartilage survives because synovial fluid nourishes it.",
+   "key": "Steroids + hip pain + wedge infarct = osteonecrosis: empty lacunae, cartilage viable; later collapse and osteoarthritis.",
+   "slides": [
+    49,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p088-q104",
+    "pr-path2-p086-q98",
+    "pr-path2-p012-q30"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "Blood cultures and a bone aspirate are taken from an 8-year-old boy with sickle cell disease, fever and a tender, swollen tibia. Compared with a healthy boy of the same age, which organism becomes especially likely?",
+   "correct": "Salmonella species",
+   "wrong": [
+    {
+     "t": "Staphylococcus aureus",
+     "why": "This is the most common cause overall and in healthy older children, so it is not what sickle cell disease adds."
+    },
+    {
+     "t": "Group B streptococci",
+     "why": "These, with E. coli, are typical in neonates."
+    },
+    {
+     "t": "Mycobacterium tuberculosis",
+     "why": "This gives a slow illness over months, most often in the spine, and is not linked with sickle cell disease."
+    }
+   ],
+   "why": "Sickle cell disease causes bone necrosis and loss of splenic function. These favor osteomyelitis by Salmonella and other gram-negative organisms.",
+   "key": "Osteomyelitis: overall S. aureus; neonate group B strep/E. coli; sickle cell Salmonella.",
+   "slides": [
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p007-q16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 9-year-old boy had an open tibial fracture one year ago. He now has leg pain and a skin opening that drains pus. The resected bone shows a dead fragment of the original cortex lying inside a shell of living new bone. What is the correct name of the dead fragment?",
+   "correct": "Sequestrum",
+   "wrong": [
+    {
+     "t": "Involucrum",
+     "why": "This is the living shell of new subperiosteal bone that surrounds the dead piece."
+    },
+    {
+     "t": "Procallus",
+     "why": "This is the soft, mostly uncalcified tissue that bridges a fracture by the end of week one."
+    },
+    {
+     "t": "Osteophyte",
+     "why": "This is a bony outgrowth at the margin of a joint with osteoarthritis."
+    }
+   ],
+   "why": "A draining sinus one year after an open fracture means chronic osteomyelitis. The infected cortex loses its blood supply and dies (sequestrum), and the lifted periosteum makes new bone around it (involucrum).",
+   "key": "SEquestrum = SEparated dead bone; INVOLucrum = living bone that INVOLves (wraps) it.",
+   "slides": [
+    51,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p087-q101"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 36-year-old man with treated pulmonary tuberculosis has months of back pain, weight loss and low-grade fever. MRI shows destruction of two neighboring thoracic vertebrae and the disc between them, with a psoas collection. How did the infection most likely reach the spine?",
+   "correct": "Through the bloodstream",
+   "wrong": [
+    {
+     "t": "Through a skin wound",
+     "why": "Direct implantation follows open fractures or surgery and usually brings pyogenic bacteria."
+    },
+    {
+     "t": "From a nearby rib",
+     "why": "Direct extension from the lung to a rib is possible, but it is not the usual way to the spine."
+    },
+    {
+     "t": "From an infected kidney",
+     "why": "Ascending urinary infection is not a route of spinal tuberculosis."
+    }
+   ],
+   "why": "Slow back pain, destruction across the disc and a psoas abscess are typical of tuberculous spondylitis (Pott disease). Mycobacterial bone infection is usually bloodborne; direct extension from the lung or nodes is less common.",
+   "key": "Pott disease: hematogenous spread, crosses the discs, psoas abscess, kyphosis.",
+   "slides": [
+    54,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p016-q55",
+    "pr-path2-p016-q53"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

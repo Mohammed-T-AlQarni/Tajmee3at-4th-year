@@ -1,0 +1,471 @@
+{
+ "lecture_id": "orthopaedic-surgery-05",
+ "title": "Sports injuries",
+ "slide_count": 24,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 23-year-old sprinter feels sudden pain in the back of the thigh in the middle of a race. The area is swollen and tender, and knee flexion is weak. Ultrasound shows torn muscle fibres near the musculotendinous junction. What is the correct term for this injury?",
+   "correct": "Strain",
+   "wrong": [
+    {
+     "t": "Sprain",
+     "why": "A sprain is a tear of a ligament, for example at the ankle."
+    },
+    {
+     "t": "Contusion",
+     "why": "A contusion comes from a direct blow that damages small vessels, without a tear from stretching."
+    },
+    {
+     "t": "Tendinopathy",
+     "why": "This is a tendon problem from overuse, with slow onset of pain on movement."
+    }
+   ],
+   "why": "A strain is a tear of muscle fibres with pain, swelling and loss of strength. Hamstring strain is common in sprinting, when the muscle is suddenly stretched. It is graded I-III, and grade III is a complete tear.",
+   "key": "sTrain = muscle or Tendon fibres; sprain = ligament.",
+   "slides": [
+    4,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p071c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 25-year-old footballer had a hamstring strain five weeks ago. He is pain-free and wants to play a match this weekend. Testing shows that the injured leg has 70% of the strength of the other leg. What is the best advice to prevent another tear?",
+   "correct": "Wait until strength reaches about 90%",
+   "wrong": [
+    {
+     "t": "Play now because the pain has gone",
+     "why": "Freedom from pain is not enough; weak muscle tears again easily."
+    },
+    {
+     "t": "Play now if the thigh is well strapped",
+     "why": "Strapping does not replace the missing strength."
+    },
+    {
+     "t": "Wait until a full three months have passed",
+     "why": "The decision depends on strength, not on a fixed time."
+    }
+   ],
+   "why": "Treatment of a hamstring strain is supportive, followed by stretching and strengthening. Return to play should wait until strength is about 90% of the opposite side. At 70% the risk of recurrence is still high.",
+   "key": "Hamstring strain: return to play at about 90% of the strength of the other side.",
+   "slides": [
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p071c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 24-year-old football player has had groin and lower abdominal pain for two months, worse with kicking and sit-ups. There is no lump, and no cough impulse at the inguinal ring. MRI of the hip is normal. What is the main underlying problem?",
+   "correct": "Injury of the anterior abdominal wall muscles",
+   "wrong": [
+    {
+     "t": "Protrusion of bowel in the inguinal canal",
+     "why": "A true inguinal hernia gives a lump or cough impulse, which he does not have."
+    },
+    {
+     "t": "Tear of the labrum in the hip joint",
+     "why": "This gives groin pain with hip rotation, and MRI of the hip would help to show it."
+    },
+    {
+     "t": "Inflammation of the iliopsoas bursa",
+     "why": "This gives pain with hip flexion, and imaging would show the bursa."
+    }
+   ],
+   "why": "This is athletic pubalgia (\"sports hernia\"), which is common in soccer. The muscles of the abdominal wall or the adductor longus are injured. It gives groin pain without the physical signs of a true hernia.",
+   "key": "Sports hernia = abdominal wall or adductor longus muscle injury, with no real hernia.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p071d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 27-year-old soccer player is diagnosed with athletic pubalgia after other causes of groin pain have been excluded. He has had no treatment so far. What is the most appropriate first management?",
+   "correct": "Rest and physiotherapy for 6-8 weeks",
+   "wrong": [
+    {
+     "t": "Early repair of the abdominal wall",
+     "why": "Surgery is only for cases that fail conservative treatment."
+    },
+    {
+     "t": "Mesh repair of the inguinal canal",
+     "why": "This treats a true inguinal hernia, which is absent here."
+    },
+    {
+     "t": "Steroid injection and return to play",
+     "why": "Playing on an injured muscle keeps the problem going."
+    }
+   ],
+   "why": "Athletic pubalgia is treated nonoperatively first, with 6-8 weeks of rest and physiotherapy. Repair or reinforcement of the anterior abdominal wall is considered only if this fails.",
+   "key": "Sports hernia: 6-8 weeks of conservative treatment first, surgery only if it fails.",
+   "slides": [
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p071d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 19-year-old basketball player lands on another player's foot and his ankle turns inward. He has swelling and tenderness just in front of the lateral malleolus. X-ray shows no fracture. Which ligament is most likely torn?",
+   "correct": "Anterior talofibular ligament",
+   "wrong": [
+    {
+     "t": "Posterior talofibular ligament",
+     "why": "This is the strongest lateral ligament and tears only in severe injuries."
+    },
+    {
+     "t": "Calcaneofibular ligament",
+     "why": "This is usually the second to tear, when the force is greater."
+    },
+    {
+     "t": "Medial deltoid ligament",
+     "why": "This is on the medial side and is injured by eversion."
+    }
+   ],
+   "why": "An inversion injury stretches the lateral ligaments. The anterior talofibular ligament is the weakest and tears first, which explains the tenderness in front of the lateral malleolus.",
+   "key": "Inversion ankle sprain = anterior talofibular ligament first.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p070a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 41-year-old man suddenly feels as if he was shot in the back of the ankle during a squash game. He walks with a limp and cannot stand on his toes. Which clinical test is most helpful to confirm the diagnosis?",
+   "correct": "Thompson test",
+   "wrong": [
+    {
+     "t": "McMurray test",
+     "why": "This is for tears of the knee meniscus."
+    },
+    {
+     "t": "Lachman test",
+     "why": "This is for the anterior cruciate ligament of the knee."
+    },
+    {
+     "t": "Hook test",
+     "why": "This is for rupture of the distal biceps tendon at the elbow."
+    }
+   ],
+   "why": "The feeling of being shot and weak push-off suggest Achilles tendon rupture. In the Thompson test the calf is squeezed, and the foot should normally plantar flex. If the foot does not move, the tendon is ruptured.",
+   "key": "\"Shot in the heel\" + no plantar flexion on calf squeeze (Thompson) = Achilles rupture.",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 21-year-old handball player has his third anterior shoulder dislocation in two years. It is reduced easily, and the axillary nerve is normal. What is the most appropriate long-term management?",
+   "correct": "Surgical stabilization of the shoulder",
+   "wrong": [
+    {
+     "t": "Sling for three weeks after each episode",
+     "why": "This is acceptable after a first dislocation, but it does not stop repeated ones."
+    },
+    {
+     "t": "Steroid injection into the shoulder joint",
+     "why": "This is used for a frozen shoulder, not for instability."
+    },
+    {
+     "t": "Manipulation under general anaesthesia",
+     "why": "This is an option for a stiff frozen shoulder, not for an unstable one."
+    }
+   ],
+   "why": "The shoulder most often dislocates anteriorly. When it has happened more than once, surgical treatment is needed because the joint is unstable. Each new episode can damage the labrum, bone and axillary nerve.",
+   "key": "Recurrent anterior shoulder dislocation = surgery.",
+   "slides": [
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p072a",
+    "b12-p072b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 26-year-old rugby player is hit on the outer side of the knee. The medial side is painful. The anterior and posterior drawer tests are negative. With the knee flexed to 30 degrees, a valgus force opens the medial side of the joint. Which structure is injured?",
+   "correct": "Medial collateral ligament",
+   "wrong": [
+    {
+     "t": "Anterior cruciate ligament",
+     "why": "This would give a positive Lachman or anterior drawer test."
+    },
+    {
+     "t": "Medial meniscus",
+     "why": "This gives joint line pain and a positive McMurray test, not medial opening."
+    },
+    {
+     "t": "Lateral collateral ligament",
+     "why": "This follows a blow to the medial side and opens with varus stress."
+    }
+   ],
+   "why": "A blow from the lateral side pushes the knee into valgus and stretches the medial side. Medial opening on valgus stress at 30 degrees shows a tear of the medial collateral ligament. The slide only names knee ligament injuries and refers to Apley for the details.",
+   "key": "Lateral blow + positive valgus stress = MCL.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p058a",
+    "sh-orthopaedic-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 20-year-old footballer twists his knee while changing direction. He hears a pop, and the knee swells within two hours. The Lachman test is positive and the X-ray is normal. Which investigation is best to confirm the injury?",
+   "correct": "MRI of the knee",
+   "wrong": [
+    {
+     "t": "CT of the knee",
+     "why": "CT is good for bone detail, such as a plateau fracture, but poor for ligaments."
+    },
+    {
+     "t": "Ultrasound of the knee",
+     "why": "The cruciate ligaments are deep in the joint, so ultrasound shows them poorly."
+    },
+    {
+     "t": "Stress X-ray of the knee",
+     "why": "This shows abnormal opening or shift of the bones, but not the ligament itself."
+    }
+   ],
+   "why": "A pop, rapid swelling and a positive Lachman test suggest an anterior cruciate ligament tear. MRI is the best test because it shows the ligament and also the menisci. The slide only names knee ligament injuries and refers to Apley for the details.",
+   "key": "Suspected ACL tear = MRI.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p085a",
+    "sh-orthopaedic-surgery-02",
+    "b12-p072c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 28-year-old man twisted his knee while playing football three weeks ago. The knee locks sometimes and swells after activity. There is tenderness on the medial joint line, and McMurray test is positive. The drawer and valgus stress tests are normal. What is the most likely diagnosis?",
+   "correct": "Medial meniscus tear",
+   "wrong": [
+    {
+     "t": "Anterior cruciate tear",
+     "why": "The drawer test would be positive, and the knee would feel unstable."
+    },
+    {
+     "t": "Medial collateral tear",
+     "why": "The valgus stress test would be painful or open the joint."
+    },
+    {
+     "t": "Patellofemoral syndrome",
+     "why": "This gives pain at the front of the knee, worse on stairs, without locking."
+    }
+   ],
+   "why": "Locking, slow repeated swelling and joint line tenderness after a twist are typical of a meniscal tear. McMurray test supports it, and the normal stability tests exclude ligament tears. The slide only names meniscal lesions and refers to Apley for the details.",
+   "key": "Twist + locking + joint line pain + McMurray positive = meniscus tear.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p073b-373"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 38-year-old tennis player has pain on the outer side of the elbow. It is worse when he lifts a cup or extends the wrist against resistance. Which muscle origin is mainly affected?",
+   "correct": "Extensor carpi radialis brevis",
+   "wrong": [
+    {
+     "t": "Extensor carpi radialis longus",
+     "why": "It starts higher on the humerus and is less often involved."
+    },
+    {
+     "t": "Flexor carpi radialis",
+     "why": "It starts from the medial epicondyle, so it is involved in golfer's elbow."
+    },
+    {
+     "t": "Extensor carpi ulnaris",
+     "why": "It shares the lateral origin but is not the main muscle involved."
+    }
+   ],
+   "why": "Pain at the lateral epicondyle with resisted wrist extension is lateral epicondylitis (tennis elbow). The origin of extensor carpi radialis brevis is the main site. The slide only names tennis elbow and golfer's elbow and refers to Apley for the details.",
+   "key": "Tennis elbow = lateral = ECRB; golfer's elbow = medial = flexor origin.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p083a",
+    "sh-orthopaedic-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 56-year-old swimming coach has shoulder pain at night. He cannot start abduction of the arm, but passive movement is full. X-ray shows no fracture or dislocation. Which imaging test is the most sensitive for the suspected injury?",
+   "correct": "MRI of the shoulder",
+   "wrong": [
+    {
+     "t": "CT of the shoulder",
+     "why": "CT shows bone well, but tendons are poorly seen."
+    },
+    {
+     "t": "Bone scan of the shoulder",
+     "why": "This shows bone activity, not a tendon tear."
+    },
+    {
+     "t": "Axillary X-ray view",
+     "why": "This is used to confirm the direction of a dislocation."
+    }
+   ],
+   "why": "Weak active abduction with full passive movement suggests a rotator cuff tear, mainly of supraspinatus. MRI shows the tendons directly, so it is the most sensitive of these tests. The slide only names rotator cuff disorders and refers to Apley for the details.",
+   "key": "Rotator cuff tear: active movement is weak, passive is full; best imaging is MRI.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p083b",
+    "sh-orthopaedic-surgery-01"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 54-year-old woman with type 2 diabetes has had shoulder pain for five months, and now the joint is very stiff. Both active and passive movements are reduced, and external rotation is the most limited. The shoulder X-ray is normal. What is the most likely diagnosis?",
+   "correct": "Adhesive capsulitis",
+   "wrong": [
+    {
+     "t": "Rotator cuff tear",
+     "why": "Active movement is weak, but passive movement is usually full."
+    },
+    {
+     "t": "Subacromial impingement",
+     "why": "This gives a painful arc in abduction, and passive external rotation is kept."
+    },
+    {
+     "t": "Glenohumeral osteoarthritis",
+     "why": "This also limits movement, but the X-ray shows narrowing and osteophytes."
+    }
+   ],
+   "why": "Loss of both active and passive movement, mainly external rotation, with a normal X-ray is a frozen shoulder. Diabetes, stroke and heart disease are risk factors. It goes through painful, stiff and recovery phases.",
+   "key": "Diabetic + stiff shoulder in active AND passive movement (external rotation) = frozen shoulder.",
+   "slides": [
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 66-year-old man with long-standing shoulder pain feels a snap while lifting a bag. A round bulge now appears in the lower part of his upper arm. The old shoulder pain is better, and elbow flexion is almost normal. What is the most likely diagnosis?",
+   "correct": "Proximal biceps tendon rupture",
+   "wrong": [
+    {
+     "t": "Distal biceps tendon rupture",
+     "why": "This gives clear weakness and a positive hook test at the elbow, with a bulge higher in the arm."
+    },
+    {
+     "t": "Supraspinatus tendon rupture",
+     "why": "This gives weak shoulder abduction and no bulge in the arm."
+    },
+    {
+     "t": "Pectoralis major rupture",
+     "why": "This follows heavy bench pressing and changes the shape of the front of the armpit."
+    }
+   ],
+   "why": "The bulge is the Popeye sign of a proximal (long head) biceps rupture. It happens in middle or old age with chronic cuff disease, and it may even relieve the pain. Strength is almost normal, unlike in distal rupture.",
+   "key": "Popeye sign + little weakness = proximal biceps rupture; weakness + hook test = distal rupture.",
+   "slides": [
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 29-year-old hockey player has groin pain when he sits low or bends the hip. Internal rotation is limited. Passive flexion, adduction and internal rotation of the hip reproduce his pain. X-ray shows a bump on the edge of the femoral head. What is the diagnosis?",
+   "correct": "Cam femoroacetabular impingement",
+   "wrong": [
+    {
+     "t": "Pincer femoroacetabular impingement",
+     "why": "Here the extra bone is on the rim of the acetabulum, not on the femoral head."
+    },
+    {
+     "t": "External snapping of the iliotibial band",
+     "why": "This gives a snap over the greater trochanter, with pain on the lateral side."
+    },
+    {
+     "t": "Avascular necrosis of the femoral head",
+     "why": "This gives rest and night pain, with sclerosis or collapse of the head on imaging."
+    }
+   ],
+   "why": "Pain with flexion, adduction and internal rotation is a positive anterior impingement test. A bump on a femoral head that is not round is the cam type. In the pincer type the acetabular rim covers too much.",
+   "key": "FAI: cam = bump on the femoral head; pincer = extra acetabular rim; test = flexion, adduction, internal rotation.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 31-year-old long-distance runner has pain on the lateral side of the knee that starts after 5 km and is worse when walking downstairs. There was no injury, no swelling and no locking. The knee ligaments are stable. What is the most likely diagnosis?",
+   "correct": "Iliotibial band syndrome",
+   "wrong": [
+    {
+     "t": "Lateral meniscus tear",
+     "why": "This usually follows a twist and gives joint line pain, swelling or locking."
+    },
+    {
+     "t": "Patellofemoral pain syndrome",
+     "why": "This is also worse on stairs, but the pain is at the front of the knee."
+    },
+    {
+     "t": "Lateral collateral sprain",
+     "why": "This follows a varus injury and gives pain or opening on varus stress."
+    }
+   ],
+   "why": "A tight iliotibial band gives pain anywhere from the hip to the lateral knee. It is worse with running and with eccentric activity such as going downstairs. The normal knee examination makes a tear unlikely.",
+   "key": "Runner + lateral knee pain, worse downhill or downstairs = ITB syndrome.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

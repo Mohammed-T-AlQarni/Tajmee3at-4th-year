@@ -1,0 +1,550 @@
+{
+ "lecture_id": "cardiology-01",
+ "title": "CVS history taking and physical examination",
+ "slide_count": 74,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 74-year-old man has had three sudden blackouts without any warning. His pulse is regular at 36/min and BP is 150/60 mmHg. From time to time a giant wave is seen in the neck veins. Which rhythm best explains these findings?",
+   "correct": "Complete heart block",
+   "wrong": [
+    {
+     "t": "Atrial fibrillation",
+     "why": "There is no organised atrial contraction in AF, so the a wave is lost, not giant; the pulse would also be irregular."
+    },
+    {
+     "t": "Sinus bradycardia",
+     "why": "Atria and ventricles still beat in order, so the right atrium does not contract against a closed tricuspid valve."
+    },
+    {
+     "t": "First-degree heart block",
+     "why": "Every atrial beat is still conducted, so it does not cause a rate of 36/min with cannon waves or blackouts."
+    }
+   ],
+   "why": "Giant (cannon) a waves appear when the right atrium contracts against a closed tricuspid valve. This happens when atria and ventricles beat independently. Blackouts without warning (Stokes-Adams attacks) and a very slow regular pulse point to complete heart block.",
+   "key": "Cannon a waves + slow regular pulse + sudden blackouts = complete heart block.",
+   "slides": [
+    57,
+    25,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p255d",
+    "sh-cardiology-09",
+    "b12-p276d-23"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 66-year-old woman has palpitations and an irregularly irregular pulse of 110/min. You examine her neck veins with her lying at 45°. Which jugular venous pulse finding do you expect?",
+   "correct": "Loss of the a wave",
+   "wrong": [
+    {
+     "t": "Giant cannon a waves",
+     "why": "These need an atrium that contracts strongly against a closed tricuspid valve, as in complete heart block."
+    },
+    {
+     "t": "Dominant a waves",
+     "why": "These reflect forceful atrial contraction in tricuspid stenosis, pulmonary stenosis or pulmonary hypertension."
+    },
+    {
+     "t": "Slow y descent",
+     "why": "This is seen when right atrial emptying is obstructed, as in tricuspid stenosis or right atrial myxoma."
+    }
+   ],
+   "why": "An irregularly irregular pulse means atrial fibrillation. The a wave is made by atrial contraction, so it is lost when the atria only fibrillate. The x descent is also absent, because there is no atrial relaxation.",
+   "key": "No atrial contraction, no a wave: absent a wave = atrial fibrillation.",
+   "slides": [
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p267a",
+    "b12-p276d-24"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 31-year-old man who injects drugs has fatigue and leg swelling. The neck veins show a large wave with each systole. The liver is enlarged and pulsates. A pansystolic murmur at the lower left sternal edge gets louder on inspiration. What is the diagnosis?",
+   "correct": "Tricuspid regurgitation",
+   "wrong": [
+    {
+     "t": "Tricuspid stenosis",
+     "why": "It gives a dominant a wave with a slow y descent and a diastolic murmur, not a systolic pulsating liver."
+    },
+    {
+     "t": "Mitral regurgitation",
+     "why": "Its pansystolic murmur is loudest at the apex and does not cause a large v wave or a pulsatile liver."
+    },
+    {
+     "t": "Pulmonary stenosis",
+     "why": "It gives an ejection systolic murmur and a dominant a wave rather than a dominant v wave."
+    }
+   ],
+   "why": "The right ventricle pushes blood back through the tricuspid valve in systole. This wave reaches the neck veins (dominant v wave) and the hepatic veins (pulsatile liver, a very reliable sign). Right-sided murmurs become louder on inspiration.",
+   "key": "Dominant v wave + pulsatile liver = tricuspid regurgitation.",
+   "slides": [
+    57,
+    70
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p275b-3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 29-year-old man has had sharp central chest pain for one day after a viral illness. The pain is worse when he lies flat and when he breathes in. Glyceryl trinitrate does not help. A scratching sound is heard over the precordium. What is the most likely cause?",
+   "correct": "Acute pericarditis",
+   "wrong": [
+    {
+     "t": "Unstable angina",
+     "why": "This pain is tight or heavy and is not changed by breathing or position."
+    },
+    {
+     "t": "Aortic dissection",
+     "why": "The pain is of very sudden onset and radiates to the back; a rub is not the typical finding."
+    },
+    {
+     "t": "Oesophageal reflux",
+     "why": "It can be worse lying down, but the pain is burning, not affected by breathing, and there is no rub."
+    }
+   ],
+   "why": "Sharp pain that is worse when supine and with respiration, not relieved by nitrates, favours pericarditis over angina. The scratching sound is a pericardial rub, which supports the diagnosis.",
+   "key": "Sharp pain, worse lying flat and on breathing in, plus a rub = pericarditis.",
+   "slides": [
+    12,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p261a",
+    "b12-p267e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 64-year-old hypertensive man develops central chest pain while sitting at his desk. It reached its worst intensity within seconds and goes through to his back. He is sweating and BP is 185/100 mmHg. Which diagnosis does this history favour most?",
+   "correct": "Aortic dissection",
+   "wrong": [
+    {
+     "t": "Myocardial infarction",
+     "why": "The pain is usually tight or heavy, builds up over minutes and goes to the jaw or left arm."
+    },
+    {
+     "t": "Acute pericarditis",
+     "why": "This pain is sharp and changes with breathing and position, which is not described here."
+    },
+    {
+     "t": "Spontaneous pneumothorax",
+     "why": "It also starts suddenly, but the pain is pleuritic and comes with prominent dyspnoea."
+    }
+   ],
+   "why": "Pain of very sudden onset that radiates to the back is the typical pattern of aortic dissection. Ischaemic pain is more often heavy, comes on with effort and radiates to the jaw or left arm. Long-standing hypertension also fits.",
+   "key": "Very sudden chest pain radiating to the back: think aortic dissection first.",
+   "slides": [
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p275a-2",
+    "b12-p275a-3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 57-year-old man has had central chest tightness for 2 years with no recent change. Each episode lasts about 5 minutes and is relieved quickly by glyceryl trinitrate. The episodes have no relation to exertion or emotion. How is his pain classified using the European Society of Cardiology clinical criteria?",
+   "correct": "Atypical angina",
+   "wrong": [
+    {
+     "t": "Typical angina",
+     "why": "This needs all three features, and his pain is not provoked by exertion or emotion."
+    },
+    {
+     "t": "Non-cardiac pain",
+     "why": "This label is used when only one or none of the three features is present."
+    },
+    {
+     "t": "Refractory angina",
+     "why": "This means angina that is not controlled despite treatment, not a pattern of clinical features."
+    }
+   ],
+   "why": "Three features are counted: typical retrosternal discomfort, provocation by exertion or emotion, and relief by rest or GTN. He has the first and the third only. Two of three means atypical angina.",
+   "key": "Three features = typical, two = atypical, one or none = non-cardiac.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The 2021 AHA/ACC chest pain guideline advises against the word 'atypical' and uses cardiac, possibly cardiac and noncardiac pain. For the exam, use the classification on the slide."
+  },
+  {
+   "n": 7,
+   "stem": "A 61-year-old woman with known heart failure is comfortable while sitting. She becomes breathless when she dresses herself or walks slowly to the bathroom. What is her NYHA functional class?",
+   "correct": "Class III",
+   "wrong": [
+    {
+     "t": "Class I",
+     "why": "Here heart disease is present but ordinary activity causes no symptoms."
+    },
+    {
+     "t": "Class II",
+     "why": "Symptoms appear with ordinary activity, such as normal-paced walking or climbing stairs, not with dressing."
+    },
+    {
+     "t": "Class IV",
+     "why": "Symptoms are present even at rest, but she is comfortable while sitting."
+    }
+   ],
+   "why": "Dressing and a slow walk to the bathroom are less than ordinary activity. She has no symptoms at rest. Dyspnoea during less than ordinary activity is class III.",
+   "key": "II = ordinary activity, III = less than ordinary, IV = at rest.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "f2-p007a",
+    "b12-p255c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 70-year-old man with ischaemic heart disease has gone to bed with swollen legs. Two hours later he wakes suddenly with severe breathlessness and must sit on the edge of the bed. Which mechanism best explains this attack?",
+   "correct": "Sudden rise in pulmonary venous pressure",
+   "wrong": [
+    {
+     "t": "Spasm of the small airways during sleep",
+     "why": "This describes nocturnal asthma, in which wheeze dominates and leg oedema is not expected."
+    },
+    {
+     "t": "Repeated collapse of the upper airway",
+     "why": "This is obstructive sleep apnoea, which causes snoring and daytime sleepiness."
+    },
+    {
+     "t": "Marked fall in the circulating volume",
+     "why": "The opposite happens: oedema fluid returns to the circulation when he lies down."
+    }
+   ],
+   "why": "This is paroxysmal nocturnal dyspnoea. Lying down lets leg oedema return to the blood. Left ventricular output suddenly fails, pulmonary venous and capillary pressures rise, and fluid moves into the interstitium.",
+   "key": "PND = LV output fails suddenly, pulmonary venous pressure rises, fluid leaks into the lung.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-cardiology-13",
+    "sh-cardiology-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 55-year-old woman has had swelling of both ankles for 3 weeks. She has no dyspnoea. The jugular venous pressure, serum albumin and urinalysis are normal. Several medicines were started one month ago. Which one is the most likely cause?",
+   "correct": "Amlodipine",
+   "wrong": [
+    {
+     "t": "Bisoprolol",
+     "why": "Beta-blockers are linked to bradycardia, not typically to ankle oedema."
+    },
+    {
+     "t": "Lisinopril",
+     "why": "ACE inhibitors are better known for cough and are not a usual cause of ankle swelling."
+    },
+    {
+     "t": "Atorvastatin",
+     "why": "Statins cause muscle symptoms, not pitting ankle oedema."
+    }
+   ],
+   "why": "A normal JVP makes heart failure unlikely, and normal albumin excludes hypoproteinaemia. A vasodilating calcium channel blocker is a common cause of ankle oedema. This is why the drug history is part of the work-up of leg swelling.",
+   "key": "Ankle oedema with a normal JVP: ask about calcium channel blockers.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p249c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 24-year-old woman has attacks of fast regular palpitations that start and stop suddenly. She feels pounding in her neck. She has learned that she can end an attack by holding her breath. Which arrhythmia is most likely?",
+   "correct": "Supraventricular tachycardia",
+   "wrong": [
+    {
+     "t": "Paroxysmal atrial fibrillation",
+     "why": "The palpitations would feel completely irregular and are not usually ended by holding the breath."
+    },
+    {
+     "t": "Ventricular tachycardia",
+     "why": "It is suspected when there is loss of consciousness or a previous heart attack or heart failure."
+    },
+    {
+     "t": "Sinus tachycardia with anxiety",
+     "why": "It speeds up and slows down gradually instead of switching on and off."
+    }
+   ],
+   "why": "Sudden start and stop, termination by breath holding (a vagal effect) and pounding in the neck are the clues for SVT. A completely irregular rhythm would suggest atrial fibrillation.",
+   "key": "Sudden on/off palpitations that stop with breath holding = SVT.",
+   "slides": [
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 33-year-old woman with rheumatic fever in childhood has exertional dyspnoea. You suspect a low-pitched mid-diastolic murmur of mitral stenosis but you cannot hear it well. How should you listen for it?",
+   "correct": "Bell at the apex, left lateral position",
+   "wrong": [
+    {
+     "t": "Diaphragm at the apex, sitting forward",
+     "why": "The low-pitched mitral murmur is heard better with the bell, and sitting forward moves the apex away."
+    },
+    {
+     "t": "Bell at the left sternal edge, standing",
+     "why": "This is the wrong area, and standing does not bring the mitral area close to the chest wall."
+    },
+    {
+     "t": "Diaphragm at the aortic area, lying flat",
+     "why": "This area is used for aortic valve murmurs, not for mitral stenosis."
+    }
+   ],
+   "why": "Mitral stenosis is listened for in the mitral area with the bell and with the patient rolled to the left side. This position brings the apex closer to the chest wall. The bell picks up low-pitched sounds.",
+   "key": "Mitral stenosis: bell, apex, left lateral position.",
+   "slides": [
+    62,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-cardiology-06",
+    "f2-p003b",
+    "sh-cardiology-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 71-year-old man has chest tightness and dizziness when he walks uphill. A harsh ejection systolic murmur is loudest at the second right intercostal space and is also heard over both carotids. Which valve lesion is most likely?",
+   "correct": "Aortic stenosis",
+   "wrong": [
+    {
+     "t": "Aortic regurgitation",
+     "why": "It causes an early diastolic murmur, although it is also an aortic valve lesion."
+    },
+    {
+     "t": "Mitral regurgitation",
+     "why": "The murmur is pansystolic, loudest at the apex, and spreads to the axilla."
+    },
+    {
+     "t": "Pulmonary stenosis",
+     "why": "It is an ejection murmur too, but it is loudest at the left second intercostal space."
+    }
+   ],
+   "why": "The second right intercostal space is the aortic area, and a systolic murmur there suggests aortic stenosis. Radiation to the neck is why the carotids are auscultated. Symptoms during exertion fit obstruction of left ventricular outflow.",
+   "key": "Harsh systolic murmur at the right second space going to the carotids = aortic stenosis.",
+   "slides": [
+    64,
+    65
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-cardiology-05",
+    "b12-p281b-77",
+    "b12-p278b-42"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 17-year-old boy collapses while sprinting in a football match and recovers within one minute. He had no nausea, no jerking and no tongue biting. His uncle died suddenly at the age of 30. Which cause of syncope must be considered first?",
+   "correct": "Hypertrophic cardiomyopathy",
+   "wrong": [
+    {
+     "t": "Vasovagal syncope",
+     "why": "It follows emotion such as the sight of blood, with nausea and clamminess, not maximal exertion."
+    },
+    {
+     "t": "Orthostatic hypotension",
+     "why": "It occurs on standing up, often with dehydration or antihypertensive drugs."
+    },
+    {
+     "t": "Situational syncope",
+     "why": "It occurs with a specific trigger such as micturition or prolonged coughing."
+    }
+   ],
+   "why": "Syncope during exertion favours obstruction of left ventricular outflow, that is aortic stenosis or hypertrophic cardiomyopathy. In a teenager with a sudden death in the family, hypertrophic cardiomyopathy is the main concern.",
+   "key": "Collapse during exercise + family sudden death = hypertrophic cardiomyopathy until excluded.",
+   "slides": [
+    25,
+    7,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-cardiology-07",
+    "b12-p278a-38"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 59-year-old woman is being treated for a chest infection. On day 3 she faints, and the monitor shows a prolonged QT interval with short runs of ventricular tachycardia. Which drug on her chart is most likely responsible?",
+   "correct": "Clarithromycin",
+   "wrong": [
+    {
+     "t": "Amoxicillin",
+     "why": "This antibiotic is not on the list of drugs that prolong the QT interval."
+    },
+    {
+     "t": "Metoprolol",
+     "why": "Beta-blockers can cause syncope through bradycardia, not through QT prolongation."
+    },
+    {
+     "t": "Diltiazem",
+     "why": "This calcium channel blocker is linked to bradycardia, not to a long QT interval."
+    }
+   ],
+   "why": "Macrolide antibiotics such as clarithromycin and erythromycin can prolong the QT interval and cause ventricular arrhythmias. Beta-blockers, verapamil, diltiazem and digoxin cause syncope by slowing the heart instead.",
+   "key": "Long-QT syncope: think macrolides, antipsychotics, antiarrhythmics and domperidone.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 26-year-old man is very tall, with long arms, spider-like fingers, a high-arched palate and pectus excavatum. A soft early diastolic murmur is heard at the left sternal edge when he leans forward. Which arterial pulse character do you expect?",
+   "correct": "Collapsing pulse",
+   "wrong": [
+    {
+     "t": "Plateau pulse",
+     "why": "This slow-rising pulse is caused by aortic stenosis, which gives a systolic murmur."
+    },
+    {
+     "t": "Alternating pulse",
+     "why": "Strong and weak beats in turn (pulsus alternans) are a sign of left ventricular failure."
+    },
+    {
+     "t": "Small-volume pulse",
+     "why": "This is found in aortic stenosis and pericardial effusion, not when a large volume is ejected and then leaks back."
+    }
+   ],
+   "why": "The body build is typical of Marfan's syndrome, which is associated with aortic regurgitation. The early diastolic murmur fits this. Blood leaks back from the aorta in diastole, so the pulse rises and then falls away quickly (collapsing).",
+   "key": "Marfan's syndrome + early diastolic murmur = aortic regurgitation = collapsing pulse.",
+   "slides": [
+    42,
+    55,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p259c",
+    "b12-p277b-33"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 48-year-old woman with a prosthetic mitral valve has had fever and sweats for 3 weeks. The tip of her spleen is palpable. There are two small, raised, red and tender swellings on the pulps of her fingers. What are these finger lesions?",
+   "correct": "Osler's nodes",
+   "wrong": [
+    {
+     "t": "Janeway's lesions",
+     "why": "These also occur in infective endocarditis, but they are flat, painless spots on the palms and soles."
+    },
+    {
+     "t": "Tendon xanthomata",
+     "why": "These are firm, painless lipid deposits over tendons in patients with high cholesterol."
+    },
+    {
+     "t": "Splinter haemorrhages",
+     "why": "These are thin dark lines under the nails, not swellings on the finger pulps."
+    }
+   ],
+   "why": "Long fever, a prosthetic valve and a palpable spleen suggest infective endocarditis. Tender raised nodules on the finger pulps are Osler's nodes. The hands should be checked for all three signs: Osler's nodes, Janeway's lesions and splinter haemorrhages.",
+   "key": "Osler = painful nodes on finger pulps. Janeway = painless spots on palms and soles.",
+   "slides": [
+    47,
+    48,
+    46,
+    71
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p275a-2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 22-year-old man has a systolic murmur at the left sternal edge, and hypertrophic cardiomyopathy is suspected. You want to use a bedside manoeuvre that should make this murmur louder. Which one do you choose?",
+   "correct": "Strain phase of Valsalva",
+   "wrong": [
+    {
+     "t": "Squatting from standing",
+     "why": "This increases preload, so the murmur of hypertrophic cardiomyopathy becomes softer."
+    },
+    {
+     "t": "Sustained hand gripping",
+     "why": "This increases afterload, so this murmur becomes softer; the murmur of mitral regurgitation becomes louder."
+    },
+    {
+     "t": "Passive raising of the legs",
+     "why": "This increases preload like squatting, so this murmur becomes softer; aortic stenosis becomes louder."
+    }
+   ],
+   "why": "The Valsalva strain reduces the blood returning to the heart (less preload). The left ventricle becomes smaller, the outflow obstruction gets worse and the murmur is louder. The murmur of aortic stenosis does the opposite and becomes softer.",
+   "key": "Valsalva strain: HCM louder, aortic stenosis softer. Squatting: the reverse.",
+   "slides": [
+    67
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p278a-38",
+    "sh-cardiology-07"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 53-year-old man has a loud systolic murmur at the apex. With your hand flat on the chest you can just feel a faint vibration over the same area. The murmur is not audible when the stethoscope is lifted off the chest. Which grade is this murmur?",
+   "correct": "Grade 4/6",
+   "wrong": [
+    {
+     "t": "Grade 2/6",
+     "why": "This is a soft murmur that an experienced listener detects almost immediately; there is no thrill."
+    },
+    {
+     "t": "Grade 3/6",
+     "why": "This is a moderate murmur without a thrill, but here a vibration can be felt."
+    },
+    {
+     "t": "Grade 5/6",
+     "why": "This is a very loud murmur with a thrill that is easily felt, not just felt."
+    }
+   ],
+   "why": "The vibration is a thrill, and a thrill separates grade 3 (none) from grade 4. Here it is only just palpable, so the grade is 4/6. In grade 5 the thrill is easy to feel, and grade 6 is heard without placing the stethoscope on the chest.",
+   "key": "A thrill means at least grade 4/6.",
+   "slides": [
+    66
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 18
+}

@@ -1,0 +1,499 @@
+{
+ "lecture_id": "nephrology-03",
+ "title": "Chronic kidney disease and diabetic kidney disease",
+ "slide_count": 33,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 57-year-old man has had type 2 diabetes for 12 years. For the last 6 months his eGFR has stayed at about 38 mL/min/1.73 m2. His urine albumin-to-creatinine ratio is 420 mg/g. How should his chronic kidney disease be classified?",
+   "correct": "Stage G3b, category A3",
+   "wrong": [
+    {
+     "t": "Stage G3a, category A3",
+     "why": "G3a is an eGFR of 45-59. His is 38."
+    },
+    {
+     "t": "Stage G3b, category A2",
+     "why": "A2 is 30-300 mg/g. His ratio is above 300 mg/g."
+    },
+    {
+     "t": "Stage G4, category A3",
+     "why": "G4 is an eGFR of 15-29."
+    }
+   ],
+   "why": "CKD is staged by eGFR and albuminuria together. An eGFR of 30-44 is G3b, and albuminuria above 300 mg/g is A3. This combination is in the red (highest-risk) part of the table and needs a nephrologist.",
+   "key": "G3a 45-59, G3b 30-44, G4 15-29, G5 <15; A1 <30, A2 30-300, A3 >300 mg/g.",
+   "slides": [
+    10,
+    11,
+    12,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p007b",
+    "b12-p193a",
+    "b12-p173b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 52-year-old woman feels well. A routine blood test shows an eGFR of 54 mL/min/1.73 m2. Her urine albumin is normal, and a kidney ultrasound is normal. She has no earlier results. What is needed before chronic kidney disease can be diagnosed?",
+   "correct": "Low eGFR that persists for at least 3 months",
+   "wrong": [
+    {
+     "t": "Low eGFR that falls below 45 on a repeat test",
+     "why": "A value below 60 is enough. 45 is the border between G3a and G3b."
+    },
+    {
+     "t": "Raised albuminuria together with the low eGFR",
+     "why": "Either kidney damage or an eGFR below 60 is enough. Both are not needed."
+    },
+    {
+     "t": "Symptoms of uraemia together with the low eGFR",
+     "why": "CKD is usually silent, and symptoms appear late."
+    }
+   ],
+   "why": "CKD means kidney damage or an eGFR below 60 that lasts for 3 months or more. One low value could be an acute kidney injury. The test must be repeated to prove that the change is chronic.",
+   "key": "CKD = eGFR <60 or kidney damage for ≥3 months.",
+   "slides": [
+    7,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 49-year-old man was diagnosed with type 2 diabetes last month. His blood pressure is 128/78 mmHg and his eGFR is normal. Which test is best to find early diabetic kidney disease?",
+   "correct": "Spot urine albumin-to-creatinine ratio",
+   "wrong": [
+    {
+     "t": "Urine dipstick test for total protein",
+     "why": "A dipstick can miss small amounts of albumin, so early disease is not seen."
+    },
+    {
+     "t": "Ultrasound scan of both the kidneys",
+     "why": "It shows structure and is usually normal in early diabetic kidney disease."
+    },
+    {
+     "t": "Percutaneous biopsy of the left kidney",
+     "why": "It is not needed for screening. It is kept for unusual features."
+    }
+   ],
+   "why": "Early diabetic kidney disease shows as a small rise in urine albumin while creatinine is still normal. A spot urine albumin-to-creatinine ratio detects this. A value above 30 mg/g that persists means kidney damage.",
+   "key": "Screen diabetic kidney disease with urine ACR; >30 mg/g is abnormal.",
+   "slides": [
+    4,
+    7,
+    12,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p176c",
+    "b4-p011e",
+    "b4-p015c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A dialysis unit reviews 200 older adults who have started regular haemodialysis. Before looking at the individual files, which disease should the team expect to be the most common cause of their kidney failure?",
+   "correct": "Diabetes mellitus",
+   "wrong": [
+    {
+     "t": "Glomerulonephritis",
+     "why": "It is an important cause, but it is in the smaller 'other causes' group."
+    },
+    {
+     "t": "Polycystic kidney",
+     "why": "It is the main inherited cause, but far fewer patients have it."
+    },
+    {
+     "t": "Multiple myeloma",
+     "why": "It can cause kidney failure in older people, but it is uncommon."
+    }
+   ],
+   "why": "Diabetes and hypertension together cause about 75% of CKD, and diabetes comes first. Glomerulonephritis, tubulo-interstitial disease, polycystic kidneys and myeloma are the other causes.",
+   "key": "Diabetes is the leading cause of CKD and end-stage kidney disease; hypertension is second.",
+   "slides": [
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p173f",
+    "b12-p173g"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 60-year-old man with type 2 diabetes and CKD has an eGFR of 48 mL/min/1.73 m2 and a urine ACR of 620 mg/g. He takes the maximum dose of lisinopril, metformin and atorvastatin. BP is 126/76 mmHg, potassium is 4.6 mEq/L and HbA1c is 7.8%. Which drug should be added to slow his kidney disease?",
+   "correct": "Dapagliflozin",
+   "wrong": [
+    {
+     "t": "Losartan",
+     "why": "An ARB replaces an ACE inhibitor. Taking both raises the risk of hyperkalaemia and AKI."
+    },
+    {
+     "t": "Gliclazide",
+     "why": "It lowers glucose but does not protect the kidney, and it can cause hypoglycaemia."
+    },
+    {
+     "t": "Amlodipine",
+     "why": "It lowers blood pressure, which is already at target, and it does not reduce albuminuria."
+    }
+   ],
+   "why": "He still has heavy albuminuria although he takes a full dose of an ACE inhibitor. An SGLT2 inhibitor is the next step: it slows the loss of kidney function and lowers cardiovascular risk. Finerenone is another option later.",
+   "key": "Diabetic kidney disease: ACEi or ARB at maximum dose + SGLT2 inhibitor, then finerenone.",
+   "slides": [
+    25,
+    31,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p013b",
+    "b12-p245a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 54-year-old woman with type 2 diabetes has a blood pressure of 150/92 mmHg on two visits. Her urine ACR is 340 mg/g, eGFR is 66 mL/min/1.73 m2 and potassium is 4.2 mEq/L. She takes no blood pressure medicine. Which is the best first drug for her?",
+   "correct": "Enalapril",
+   "wrong": [
+    {
+     "t": "Amlodipine",
+     "why": "It lowers pressure but not the pressure inside the glomerulus. It is a good second drug."
+    },
+    {
+     "t": "Bisoprolol",
+     "why": "A beta blocker is used for heart disease and does not specifically reduce albuminuria."
+    },
+    {
+     "t": "Furosemide",
+     "why": "It is used for fluid overload, not as the first drug for hypertension with albuminuria."
+    }
+   ],
+   "why": "Diabetes with albuminuria and hypertension needs an ACE inhibitor or an ARB. These drugs relax the efferent arteriole, which lowers the pressure in the glomerulus and the protein leak. The benefit goes beyond the fall in blood pressure.",
+   "key": "Diabetes + albuminuria + hypertension = ACE inhibitor or ARB first.",
+   "slides": [
+    24,
+    29,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252a",
+    "b4-p013b",
+    "b12-p282a-79"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 63-year-old man with CKD stage G3b and albuminuria starts lisinopril today. His creatinine is 1.8 mg/dL and his potassium is 4.7 mEq/L. Which blood tests should be repeated, and when?",
+   "correct": "Creatinine and potassium after 1-2 weeks",
+   "wrong": [
+    {
+     "t": "Creatinine and potassium after 6 months",
+     "why": "This is too late. A dangerous rise usually appears in the first weeks."
+    },
+    {
+     "t": "Haemoglobin and ferritin after 1-2 weeks",
+     "why": "These are followed in CKD anaemia. They do not show the harm of an ACE inhibitor."
+    },
+    {
+     "t": "Calcium and phosphate after 1-2 weeks",
+     "why": "These are followed in CKD bone disease, not after starting an ACE inhibitor."
+    }
+   ],
+   "why": "ACE inhibitors lower the filtration pressure and reduce aldosterone. Creatinine and potassium can therefore rise soon after the start. Check both before treatment and again 1-2 weeks after starting or increasing the dose.",
+   "key": "After starting or raising an ACEi/ARB: check K+ and creatinine in 1-2 weeks.",
+   "slides": [
+    24,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "KDIGO 2024 gives 2-4 weeks for this check. The slides say 1-2 weeks, so use that for the exam."
+  },
+  {
+   "n": 8,
+   "stem": "A 59-year-old woman with diabetic nephropathy has a urine ACR of 900 mg/g and an eGFR of 41 mL/min/1.73 m2. Her clinic blood pressure is 148/88 mmHg on losartan. Which blood pressure goal should be used for her?",
+   "correct": "Below 130/80 mmHg",
+   "wrong": [
+    {
+     "t": "Below 140/90 mmHg",
+     "why": "This older goal is not strict enough for a patient with diabetes and heavy albuminuria."
+    },
+    {
+     "t": "Below 150/90 mmHg",
+     "why": "This goal has been used for some elderly patients, not for proteinuric kidney disease."
+    },
+    {
+     "t": "Below 100/60 mmHg",
+     "why": "This is too low and would reduce blood flow to the kidneys."
+    }
+   ],
+   "why": "High pressure speeds up the loss of kidney function and raises cardiovascular risk. The goal in CKD is below 130/80 mmHg, with an ACE inhibitor or ARB as the first drug.",
+   "key": "CKD or diabetic nephropathy: BP target <130/80 with ACEi or ARB.",
+   "slides": [
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p188b"
+   ],
+   "note": "KDIGO 2021 and 2024 suggest a systolic pressure below 120 mmHg if tolerated, with standardised measurement (shown in the figure on slide 25). For the exam, below 130/80 is the answer."
+  },
+  {
+   "n": 9,
+   "stem": "A 61-year-old man with CKD stage G4 has bone pain. Calcium is 7.9 mg/dL (8.5-10.5), phosphate is 6.4 mg/dL (2.5-4.5) and parathyroid hormone is 5 times the upper normal limit. What is the diagnosis?",
+   "correct": "Secondary hyperparathyroidism",
+   "wrong": [
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "why": "It comes after many years of kidney failure, and calcium is high because the glands work on their own."
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "why": "A gland adenoma gives high calcium and low phosphate."
+    },
+    {
+     "t": "Pseudohypoparathyroidism",
+     "why": "It gives similar blood results, but it is a rare inherited disease seen in young people with normal kidneys."
+    }
+   ],
+   "why": "Failing kidneys keep phosphate and make less active vitamin D, so calcium falls. The parathyroid glands respond by making more hormone. Low calcium, high phosphate and high PTH in CKD is secondary hyperparathyroidism, which causes renal bone disease.",
+   "key": "CKD: low Ca + high PO4 + high PTH = secondary; high Ca + very high PTH = tertiary.",
+   "slides": [
+    19,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p176a",
+    "b4-p005f",
+    "b12-p177a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 66-year-old woman on haemodialysis has a phosphate of 7.1 mg/dL (2.5-4.5) and a calcium of 10.9 mg/dL (8.5-10.5) in spite of a low-phosphate diet. Which treatment is the most suitable for her phosphate?",
+   "correct": "Sevelamer with meals",
+   "wrong": [
+    {
+     "t": "Calcium carbonate with meals",
+     "why": "It binds phosphate, but the extra calcium would make her hypercalcaemia worse."
+    },
+    {
+     "t": "Sevelamer at bedtime",
+     "why": "The drug is right but the time is wrong. It must meet the food in the gut to bind phosphate."
+    },
+    {
+     "t": "Alfacalcidol with meals",
+     "why": "Active vitamin D raises both calcium and phosphate and should be stopped when calcium is high."
+    }
+   ],
+   "why": "Phosphate binders work only when taken with food. There are calcium-based binders and non-calcium binders (sevelamer, lanthanum). Her calcium is already high, so a non-calcium binder is the right choice.",
+   "key": "Phosphate binders go with meals; if calcium is high, use sevelamer or lanthanum.",
+   "slides": [
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p180d-60"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 58-year-old man with CKD stage G4 is tired. Haemoglobin is 8.8 g/dL, MCV 87 fL, transferrin saturation 13% and ferritin 60 ng/mL. He has no visible bleeding. What should be given first for his anaemia?",
+   "correct": "Iron replacement",
+   "wrong": [
+    {
+     "t": "Darbepoetin",
+     "why": "It works poorly when iron is low. It is added after iron stores are corrected."
+    },
+    {
+     "t": "Blood transfusion",
+     "why": "It is kept for severe symptoms or bleeding, and it can cause antibodies that make transplantation harder."
+    },
+    {
+     "t": "Vitamin B12 injection",
+     "why": "B12 deficiency gives a high MCV. His MCV is normal."
+    }
+   ],
+   "why": "Anaemia is common in CKD, but his transferrin saturation is only 13%. The slides advise iron to keep it above 20%. Erythropoietin or darbepoetin follows if haemoglobin stays low, with a target of 10-12 g/dL.",
+   "key": "CKD anaemia: first correct iron (TSAT >20%), then ESA; target Hb 10-12 g/dL.",
+   "slides": [
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p176d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 47-year-old woman with stage G5 CKD has a haemoglobin of 8.4 g/dL. The MCV is 88 fL, the reticulocyte count is low, and iron, B12 and folate are normal. What is the main cause of her anaemia?",
+   "correct": "Lack of erythropoietin from the kidney",
+   "wrong": [
+    {
+     "t": "Destruction of red cells in the spleen",
+     "why": "Haemolysis gives a high reticulocyte count. Hers is low."
+    },
+    {
+     "t": "Slow blood loss from the bowel mucosa",
+     "why": "Uraemic platelets do increase bleeding, but this would lower her iron and MCV."
+    },
+    {
+     "t": "Failure of all bone marrow cell lines",
+     "why": "Aplastic anaemia would also lower the white cells and platelets."
+    }
+   ],
+   "why": "Healthy kidneys make erythropoietin, which drives red cell production. When kidney function is lost, the marrow makes fewer red cells. The cells are normal in size and colour, so the anaemia is normocytic normochromic.",
+   "key": "CKD anaemia = normocytic normochromic, from low erythropoietin.",
+   "slides": [
+    19,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p176d",
+    "pr-path4-p045-q17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 50-year-old man with vomiting and fatigue has a creatinine of 7.8 mg/dL. No earlier results are available. Which finding best shows that his kidney failure is chronic and not acute?",
+   "correct": "Small kidneys on ultrasound",
+   "wrong": [
+    {
+     "t": "Potassium of 6.2 mEq/L",
+     "why": "Hyperkalaemia occurs in both acute and chronic kidney failure."
+    },
+    {
+     "t": "Bicarbonate of 14 mEq/L",
+     "why": "Metabolic acidosis occurs in both acute and chronic kidney failure."
+    },
+    {
+     "t": "Urea of 190 mg/dL",
+     "why": "Urea rises in any kidney failure and says nothing about duration."
+    }
+   ],
+   "why": "Potassium, acid and urea change quickly, so they cannot separate acute from chronic disease. A structural change on imaging takes a long time to develop. Small, shrunken kidneys mean long-standing scarring.",
+   "key": "Small shrunken kidneys = chronic. Diabetes, amyloid and polycystic disease can keep the size normal or large.",
+   "slides": [
+    7,
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p173c",
+    "sh-nephrology-02",
+    "sh-nephrology-03"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "Four adults with type 2 diabetes and albuminuria are seen in the clinic. Which one most needs a kidney biopsy?",
+   "correct": "Red cell casts and a creatinine that doubled in 6 weeks",
+   "wrong": [
+    {
+     "t": "Retinopathy and an eGFR that fell slowly over 9 years",
+     "why": "This is the classic course of diabetic nephropathy, so no biopsy is needed."
+    },
+    {
+     "t": "A bland urine sediment and an ACR of 500 mg/g for 3 years",
+     "why": "Slowly increasing albuminuria with bland urine fits diabetic nephropathy."
+    },
+    {
+     "t": "Diabetes for 15 years and an ACR that rose to 350 mg/g",
+     "why": "Long duration with gradual albuminuria is typical and does not need tissue."
+    }
+   ],
+   "why": "Long-standing diabetes, retinopathy and a bland urine are enough to diagnose diabetic nephropathy. The red flags are rapid loss of function, an active sediment and a sudden nephrotic syndrome. These suggest another disease, such as glomerulonephritis.",
+   "key": "In diabetes, biopsy only for red flags: rapid decline, active sediment, acute nephrotic syndrome.",
+   "slides": [
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p185a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 62-year-old man with type 2 diabetes for 18 years and retinopathy has slowly progressive proteinuria. A kidney biopsy was done during another operation. Which light microscopy finding is typical of his disease?",
+   "correct": "Nodular glomerulosclerosis with hyaline arterioles",
+   "wrong": [
+    {
+     "t": "Cellular crescents with fibrin in Bowman space",
+     "why": "These are seen in rapidly progressive glomerulonephritis."
+    },
+    {
+     "t": "Thick basement membranes with silver-stain spikes",
+     "why": "This is membranous nephropathy. It is also nephrotic but has immune deposits."
+    },
+    {
+     "t": "Normal glomeruli with fused epithelial processes",
+     "why": "This is minimal change disease, in which only electron microscopy is abnormal."
+    }
+   ],
+   "why": "The classic lesion of diabetic nephropathy is the Kimmelstiel-Wilson nodule. It comes with diffuse mesangial expansion and hyaline thickening of both the afferent and efferent arterioles.",
+   "key": "Kimmelstiel-Wilson nodules = diabetic nephropathy.",
+   "slides": [
+    30,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 64-year-old woman with CKD stage G3b has a blood pressure of 124/74 mmHg on ramipril. Haemoglobin is 12.1 g/dL, bicarbonate is 24 mEq/L and phosphate is normal. She asks how to lower her risk of the most common cause of death in people with kidney disease. Which drug should be added?",
+   "correct": "Atorvastatin",
+   "wrong": [
+    {
+     "t": "Sevelamer",
+     "why": "It is for high phosphate. Hers is normal."
+    },
+    {
+     "t": "Darbepoetin",
+     "why": "Her haemoglobin is already at target, and higher values increase cardiovascular events."
+    },
+    {
+     "t": "Sodium bicarbonate",
+     "why": "It is for metabolic acidosis. Her bicarbonate is normal."
+    }
+   ],
+   "why": "Most people with CKD die of cardiovascular disease. Risk reduction is therefore part of the treatment: blood pressure control, a statin, exercise and no smoking. Her other complications are not present, so they need no drugs.",
+   "key": "Cardiovascular disease is the main killer in CKD: control BP and give a statin.",
+   "slides": [
+    23,
+    25,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p173h",
+    "b4-p014a"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

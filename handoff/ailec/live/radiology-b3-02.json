@@ -1,0 +1,584 @@
+{
+ "lecture_id": "radiology-b3-02",
+ "title": "GI and hepatobiliary imaging (part 2)",
+ "slide_count": 46,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 58-year-old man with many years of heartburn has slowly increasing difficulty swallowing solid food. Barium swallow shows a long narrowed segment of the lower esophagus. The change from normal to narrow is gradual, with smooth edges. What is the most likely diagnosis?",
+   "correct": "Benign stricture",
+   "wrong": [
+    {
+     "t": "Esophageal carcinoma",
+     "why": "A malignant stricture is short, with an abrupt change and shouldered edges."
+    },
+    {
+     "t": "Mixed hiatal hernia",
+     "why": "This shows part of the stomach above the diaphragm, not a long narrowed esophagus."
+    },
+    {
+     "t": "Esophageal perforation",
+     "why": "This shows contrast leaking outside the lumen, usually with sudden severe pain."
+    }
+   ],
+   "why": "Two features separate the strictures. A benign one is long and tapers smoothly; a malignant one is short and changes abruptly. Long-standing reflux is a usual cause of a benign stricture.",
+   "key": "Long + smooth tapering = benign; short + abrupt shouldering = malignant.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p025-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 67-year-old smoker has 3 months of progressive dysphagia and 9 kg weight loss. A contrast swallow is done before endoscopy. Which description of the narrowed segment would most strongly suggest a malignant stricture?",
+   "correct": "Short segment with abrupt shouldered edges",
+   "wrong": [
+    {
+     "t": "Long segment with smooth tapering edges",
+     "why": "This is the description of a benign stricture."
+    },
+    {
+     "t": "Smooth outward pouch filled with contrast",
+     "why": "An outward pouch is a diverticulum, not a narrowed segment."
+    },
+    {
+     "t": "Gastric folds seen above the diaphragm",
+     "why": "This describes a hiatal hernia."
+    }
+   ],
+   "why": "Age, smoking, fast progression and weight loss suggest cancer. On the swallow a malignant stricture is short and changes suddenly from normal to abnormal. The overhanging edge at this point is called shouldering.",
+   "key": "Shouldering on a contrast study = malignant stricture.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p026-q14",
+    "pr-rad3-p026-q13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 41-year-old woman has fever, tachycardia and left shoulder pain on day 3 after a sleeve gastrectomy. The surgeon suspects a leak from the staple line and asks for a fluoroscopic swallow. Which contrast agent should she drink?",
+   "correct": "Water-soluble iodinated contrast",
+   "wrong": [
+    {
+     "t": "Thick barium sulfate suspension",
+     "why": "Barium that leaks out of the gut can cause severe inflammation, so it is avoided when perforation is suspected."
+    },
+    {
+     "t": "Barium with gas-producing crystals",
+     "why": "This is a double-contrast study for mucosal detail and it still puts barium at the leak."
+    },
+    {
+     "t": "Water-like neutral oral contrast",
+     "why": "This is used for CT enterography and it would not show a leak on fluoroscopy."
+    }
+   ],
+   "why": "A leak after surgery is an opening in the upper GI tract. When this is suspected, a water-soluble agent such as Gastrografin is used. If it escapes into the peritoneum it is absorbed, but barium is not.",
+   "key": "Suspected upper GI perforation or leak = Gastrografin, not barium.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p024-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 34-year-old man with ulcerative colitis has fever, tachycardia and a tender, swollen abdomen. Abdominal X-ray shows a transverse colon 9 cm wide. A junior doctor requests a barium enema to assess how far the disease extends. What is the correct response?",
+   "correct": "Cancel it, because toxic megacolon is a contraindication",
+   "wrong": [
+    {
+     "t": "Do it, because it shows the extent of colitis",
+     "why": "Barium enema can help in stable inflammatory bowel disease, but not in a toxic patient with a dilated colon."
+    },
+    {
+     "t": "Do it, but add air to make it double-contrast",
+     "why": "Pumping in air raises the pressure further and may perforate the colon."
+    },
+    {
+     "t": "Delay it, because he must first fast for 24 hours",
+     "why": "Fasting does not remove the risk of perforation."
+    }
+   ],
+   "why": "A toxic patient with a colon wider than 6 cm has toxic megacolon. The thin, inflamed wall can perforate when contrast is pushed in. Toxic megacolon is therefore a contraindication to barium enema.",
+   "key": "Barium enema is contraindicated in toxic megacolon, pseudomembranous colitis, perforation and after recent biopsy.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p009-q8",
+    "pr-rad3-p007-q18",
+    "pr-rad3-p004-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 71-year-old woman has rectal bleeding and thinner stools for 2 months. Colonoscopy could not be completed, so a barium enema is done. It shows a short circumferential narrowing of the descending colon with overhanging edges at both ends. What is the most likely diagnosis?",
+   "correct": "Colonic cancer",
+   "wrong": [
+    {
+     "t": "Diverticulosis",
+     "why": "This shows many small outpouchings beyond the wall, without a shouldered narrowing."
+    },
+    {
+     "t": "Crohn's disease",
+     "why": "This gives diseased segments separated by normal ones, most often in the terminal ileum."
+    },
+    {
+     "t": "Sigmoid volvulus",
+     "why": "This is a twist with acute obstruction, not a chronic shouldered narrowing."
+    }
+   ],
+   "why": "A short ring-like stricture with shouldering at both ends gives the apple-core appearance. This is typical of colonic cancer. Failed colonoscopy is an accepted indication for barium enema.",
+   "key": "Apple-core lesion on barium enema = colon cancer.",
+   "slides": [
+    13,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p025-q12",
+    "pr-rad3-p021-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 64-year-old man with constipation has a barium enema. Many small round pouches filled with barium project beyond the wall of the sigmoid colon. The lumen is not narrowed and he has no fever or pain. What is the diagnosis?",
+   "correct": "Diverticulosis",
+   "wrong": [
+    {
+     "t": "Colonic cancer",
+     "why": "This gives a short, shouldered narrowing of the lumen, not outpouchings."
+    },
+    {
+     "t": "Diverticulitis",
+     "why": "This is inflammation of a pouch, so he would have pain and fever; CT is the test of choice for it."
+    },
+    {
+     "t": "Toxic megacolon",
+     "why": "This gives a very dilated colon in a toxic patient, in whom barium enema is contraindicated."
+    }
+   ],
+   "why": "Barium has filled small sacs that stick out from the lumen beyond the colonic wall. These are diverticula, and the sigmoid colon is the usual place. No fever or pain means that they are not inflamed.",
+   "key": "Barium-filled outpouchings of the sigmoid = diverticulosis; add pain and fever = diverticulitis (CT).",
+   "slides": [
+    14,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p017-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 46-year-old woman has pain in the right upper abdomen after fatty meals. Ultrasound of the gallbladder shows a stone that moves when she changes position. How does a stone usually look on ultrasound?",
+   "correct": "Echogenic focus with posterior shadowing",
+   "wrong": [
+    {
+     "t": "Echogenic focus with posterior enhancement",
+     "why": "A stone blocks the sound, so the area behind it is dark; enhancement is seen behind fluid."
+    },
+    {
+     "t": "Anechoic focus with posterior enhancement",
+     "why": "This is the appearance of a simple cyst, for example in the liver."
+    },
+    {
+     "t": "Hypoechoic focus with posterior shadowing",
+     "why": "The surface of a stone reflects the sound strongly, so it is bright and not dark."
+    }
+   ],
+   "why": "A gallstone reflects almost all the sound, so it appears bright. No sound passes through it, which leaves a black band behind it called the posterior acoustic shadow. Ultrasound is the modality of choice for gallstones.",
+   "key": "Gallstone = bright focus + black shadow behind it.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p013-q10",
+    "pr-rad3-p023-q4",
+    "pr-rad3-p024-q9"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 52-year-old woman has right upper abdominal pain for the first time after dinner. She is afebrile with normal white cells and bilirubin. Biliary disease is suspected. Which imaging test should be done first?",
+   "correct": "Ultrasound of the abdomen",
+   "wrong": [
+    {
+     "t": "CT of the abdomen with contrast",
+     "why": "CT may be used later, but it needs radiation and contrast and misses many stones."
+    },
+    {
+     "t": "MRI with MRCP sequences",
+     "why": "This is better for stones in the bile duct and usually follows ultrasound."
+    },
+    {
+     "t": "ERCP with contrast injection",
+     "why": "This is invasive and is kept mainly for treatment, not for first imaging."
+    }
+   ],
+   "why": "For right upper quadrant pain with suspected biliary disease, abdominal ultrasound is rated usually appropriate as the initial test. It has no radiation and is the modality of choice for gallstones. The other tests are for selected cases or later steps.",
+   "key": "Right upper quadrant pain, suspected biliary disease: ultrasound first.",
+   "slides": [
+    17,
+    20,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p012-q6",
+    "g2-p074b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 49-year-old woman has 2 days of constant right upper abdominal pain and fever. Ultrasound shows a distended gallbladder with stones and a wall 6 mm thick. She stops breathing in when the probe presses over the gallbladder. What is the diagnosis?",
+   "correct": "Acute cholecystitis",
+   "wrong": [
+    {
+     "t": "Biliary colic",
+     "why": "The pain comes and goes, and there is no fever, wall thickening or sonographic Murphy's sign."
+    },
+    {
+     "t": "Common bile duct stone",
+     "why": "This gives jaundice and a duct wider than 6 mm; the wall of the gallbladder need not be thick."
+    },
+    {
+     "t": "Chronic pancreatitis",
+     "why": "This is a disease of the pancreas and does not give tenderness over the gallbladder."
+    }
+   ],
+   "why": "Stones alone can exist without inflammation. Here there is also a thick wall (normal about 2 mm), a distended lumen and tenderness under the probe. Together these are the classic ultrasound findings of cholecystitis.",
+   "key": "Stones + thick wall + distension + sonographic Murphy's sign = cholecystitis; stones alone with colic = biliary colic.",
+   "slides": [
+    19,
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p024-q7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 43-year-old woman has had repeated biliary-type pain for a year. Two ultrasound scans show no stones, a thin gallbladder wall and a normal bile duct. Her doctor suspects that the gallbladder does not work well. Which test best assesses this?",
+   "correct": "HIDA scan",
+   "wrong": [
+    {
+     "t": "MRCP",
+     "why": "This shows the anatomy of the ducts and stones, but not how the gallbladder functions."
+    },
+    {
+     "t": "ERCP",
+     "why": "This is invasive and shows or treats the bile duct; it does not measure gallbladder function."
+    },
+    {
+     "t": "CT scan",
+     "why": "This shows anatomy and complications, but gives no functional data about the gallbladder."
+    }
+   ],
+   "why": "The question is about function, and nuclear scans give functional data. HIDA uses a Tc-99m tracer that follows the drainage of bile. It is used for gallbladder dysfunction, chronic cholecystitis and bile leak.",
+   "key": "Gallbladder dysfunction, chronic cholecystitis or bile leak = HIDA scan.",
+   "slides": [
+    38,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p006-q14",
+    "pr-rad3-p004-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 60-year-old man with gallstones has jaundice and dark urine. Ultrasound shows a bile duct 10 mm wide, but bowel gas hides its lower end. He is stable and has no fever. Which non-invasive test is best to look for a stone in the duct?",
+   "correct": "MRCP",
+   "wrong": [
+    {
+     "t": "HIDA scan",
+     "why": "This shows bile flow and leaks, but its poor anatomical detail makes it weak for finding a duct stone."
+    },
+    {
+     "t": "Barium meal",
+     "why": "This shows the stomach and duodenum, not the bile ducts."
+    },
+    {
+     "t": "CT KUB",
+     "why": "This unenhanced scan is for ureteric stones; many bile duct stones are not visible on it."
+    }
+   ],
+   "why": "A duct wider than 6 mm with jaundice suggests a stone in the common bile duct. MRCP is superior for detecting these stones. It needs no contrast injection, because bile itself gives a high T2 signal.",
+   "key": "Stone in the common bile duct, non-invasive test = MRCP (bile is bright on T2).",
+   "slides": [
+    18,
+    36,
+    37
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p012-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 55-year-old woman has an ultrasound for mild right upper abdominal discomfort. The right lobe of the liver contains a 4 cm round lesion with sharp margins. It is completely black inside, and the tissue behind it looks brighter. What is the diagnosis?",
+   "correct": "Hepatic cyst",
+   "wrong": [
+    {
+     "t": "Hepatic hemangioma",
+     "why": "This is a small, well-defined lesion that is bright (hyperechoic) on ultrasound."
+    },
+    {
+     "t": "Liver metastasis",
+     "why": "These are usually multiple, with a dark halo that gives a bull's eye appearance."
+    },
+    {
+     "t": "Gallbladder stone",
+     "why": "A stone is bright with a dark shadow behind it, and it lies in the gallbladder."
+    }
+   ],
+   "why": "Black inside means anechoic, which is fluid. Sound passes easily through fluid, so the tissue behind looks brighter; this is posterior acoustic enhancement. A sharp, anechoic lesion with enhancement is a simple cyst.",
+   "key": "Anechoic + sharp margin + posterior enhancement = cyst.",
+   "slides": [
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p026-q16",
+    "pr-rad3-p027-q17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 50-year-old man has a solid 3 cm liver lesion found by chance on ultrasound. He has normal kidney function and no metal implants. His doctor wants the test that best characterises the lesion. Which one should be chosen?",
+   "correct": "Multiphase MRI",
+   "wrong": [
+    {
+     "t": "Multiphase CT",
+     "why": "This can assess solid organ lesions, but soft tissue characterisation is better with MRI."
+    },
+    {
+     "t": "Doppler ultrasound",
+     "why": "This adds information about flow, but does not characterise a solid lesion as well as MRI."
+    },
+    {
+     "t": "Unenhanced CT",
+     "why": "Without contrast phases the enhancement pattern of the lesion cannot be studied."
+    }
+   ],
+   "why": "MRI separates soft tissues better than the other tests. With several contrast phases it gives the best characterisation of a focal lesion in a solid organ. It also has no radiation, and he has no contraindication.",
+   "key": "Best test to characterise a liver lesion = MRI.",
+   "slides": [
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p013-q9",
+    "g2-p072a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 16-year-old girl has 1 day of pain that moved from the umbilicus to the right lower abdomen, with low-grade fever. Ultrasound finds a blind-ending tube arising from the caecum. Which finding would best support acute appendicitis?",
+   "correct": "The tube is 9 mm wide and does not compress",
+   "wrong": [
+    {
+     "t": "The tube is 5 mm wide and compresses easily",
+     "why": "A normal appendix is up to 6 mm wide and flattens under the probe."
+    },
+    {
+     "t": "The tube is 3 mm wide with a thin, even wall",
+     "why": "This is a normal appendix."
+    },
+    {
+     "t": "The tube shows peristalsis and changes in width",
+     "why": "Peristalsis suggests a loop of small bowel, not an inflamed appendix."
+    }
+   ],
+   "why": "The normal appendix does not exceed 6 mm and can be compressed. When inflamed it becomes thick and stays open under pressure. The fat around it also looks thickened.",
+   "key": "Appendix >6 mm and non-compressible on ultrasound = appendicitis.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p016-q7",
+    "pr-rad3-p016-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 48-year-old man has severe epigastric pain for 5 hours. Lipase is 8 times the upper limit and ultrasound shows gallstones. He is stable and the diagnosis is clear. When is the first contrast-enhanced CT best done to assess pancreatic necrosis?",
+   "correct": "After at least 72-96 hours",
+   "wrong": [
+    {
+     "t": "Immediately in the emergency room",
+     "why": "An early scan underestimates the damage and can miss necrosis; the diagnosis is already made."
+    },
+    {
+     "t": "After about 24 hours",
+     "why": "This is still too early to show the true extent of necrosis."
+    },
+    {
+     "t": "After at least 4-5 weeks",
+     "why": "This is far too late to assess severity; the exam trap is weeks instead of days."
+    }
+   ],
+   "why": "Two of three criteria, typical pain and high lipase, already make the diagnosis without imaging. Necrosis takes time to appear on CT. The first scan is therefore best at 72-96 hours or later, which exam questions write as day 4-5.",
+   "key": "CT for pancreatic necrosis: wait 72-96 hours (about day 4-5).",
+   "slides": [
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p010-q9",
+    "pr-rad3-p006-q15",
+    "pr-rad3-p011-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 57-year-old man who takes ibuprofen every day has sudden severe upper abdominal pain. Erect X-ray shows free air under the diaphragm. After fluids he is stable. Which test best confirms the perforation and shows its likely site?",
+   "correct": "CT scan of the abdomen",
+   "wrong": [
+    {
+     "t": "Upper GI endoscopy",
+     "why": "This blows air into the gut and can make a perforation worse."
+    },
+    {
+     "t": "Barium meal study",
+     "why": "Barium must not be used when an upper GI perforation is suspected."
+    },
+    {
+     "t": "Abdominal ultrasound",
+     "why": "Gas blocks the sound, so ultrasound is poor at finding the site of a perforation."
+    }
+   ],
+   "why": "He is stable, so there is time for imaging before surgery. CT is very accurate in showing gas outside the bowel. It also predicts the site of the perforation correctly in about 86% of cases.",
+   "key": "Perforation in a stable patient = CT; it shows the free gas and the likely site.",
+   "slides": [
+    29,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p027-q18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 73-year-old woman with atrial fibrillation has sudden severe abdominal pain, but the abdomen is soft. CT angiography shows a filling defect in the superior mesenteric artery and thin lines of gas within the wall of the small bowel loops. What do these gas lines indicate?",
+   "correct": "Necrosis of ischemic bowel",
+   "wrong": [
+    {
+     "t": "Rupture of a duodenal ulcer",
+     "why": "This gives free gas around the liver and under the diaphragm, not gas in the bowel wall."
+    },
+    {
+     "t": "Stricture from Crohn's disease",
+     "why": "This gives a thick wall with mucosal enhancement, not gas in the wall."
+    },
+    {
+     "t": "Gas from an infected gallbladder",
+     "why": "This would lie in or around the gallbladder, not in the small bowel wall."
+    }
+   ],
+   "why": "The artery that supplies the small bowel is blocked, so the bowel is ischemic. Gas inside the wall is called pneumatosis intestinalis and is a sign of necrosis in advanced cases. Gas in the portal vein and free peritoneal gas are the other late signs.",
+   "key": "SMA occlusion + gas in the bowel wall (pneumatosis intestinalis) = bowel necrosis.",
+   "slides": [
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 24-year-old woman has chronic diarrhea, right lower abdominal pain and weight loss. CT enterography shows a thick terminal ileum with bright mucosa, engorged vasa recta lined up like the teeth of a comb, and extra fat around the loop. What is the diagnosis?",
+   "correct": "Crohn's disease",
+   "wrong": [
+    {
+     "t": "Ulcerative colitis",
+     "why": "This starts in the rectum and affects the colon without skipping; creeping fat is not a feature."
+    },
+    {
+     "t": "Acute appendicitis",
+     "why": "This is a short illness with a thick, non-compressible appendix, not a chronic ileal disease."
+    },
+    {
+     "t": "Mesenteric ischemia",
+     "why": "This is acute severe pain with a blocked vessel and poor enhancement of the bowel wall."
+    }
+   ],
+   "why": "The engorged vasa recta are the comb sign, and the extra fat is creeping fat. With a thick terminal ileum and bright mucosa these show active Crohn's disease. CT or MR enterography has largely replaced the small bowel barium series.",
+   "key": "Comb sign + creeping fat + skip lesions in the terminal ileum = Crohn's disease.",
+   "slides": [
+    11,
+    12,
+    34,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p044-q33"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 39-year-old man has sudden severe left loin pain that spreads to the groin, with blood in the urine. His creatinine is 210 µmol/L (normal 60-110). Which imaging test should be requested to look for a ureteric stone?",
+   "correct": "CT KUB without contrast",
+   "wrong": [
+    {
+     "t": "CT urography with IV contrast",
+     "why": "Contrast is not needed to see a stone and may harm his already impaired kidneys."
+    },
+    {
+     "t": "MRI abdomen with gadolinium",
+     "why": "MRI takes long and shows small stones poorly, so it is not the test for renal colic."
+    },
+    {
+     "t": "X-ray KUB with a barium meal",
+     "why": "Barium fills the gut and would hide a stone."
+    }
+   ],
+   "why": "Pain from loin to groin with hematuria suggests a ureteric stone. Unenhanced CT (CT KUB) is the modality of choice. His kidney function is reduced, and contrast could cause nephropathy, so an unenhanced scan is also the safest CT.",
+   "key": "Ureteric stone = unenhanced CT KUB; avoid IV contrast in renal impairment.",
+   "slides": [
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p158c"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 19
+}

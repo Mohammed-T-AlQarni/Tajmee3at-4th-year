@@ -4,6 +4,7 @@
  "slide_count": 43,
  "questions": [
   {
+   "n": 1,
    "stem": "A 13-year-old boy squeezes his eyes to read the board from the back of the class. He reads his phone without difficulty. Unaided vision is 6/36 in both eyes. When he looks at a distant object without glasses, where does the light focus?",
    "correct": "In front of the retina",
    "wrong": [
@@ -35,6 +36,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 23-year-old driver cannot read road signs at night. The auto refractometer prints S -3.25, C 0.00 for each eye. The eye is otherwise healthy and she wants glasses. Which lens should be prescribed?",
    "correct": "Minus (concave) lens",
    "wrong": [
@@ -66,6 +68,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 19-year-old student has gradual blurring of vision in both eyes with no pain. Vision is 6/24 in each eye. When he looks through a pinhole, he reads 6/6 with each eye. What is the most likely cause of his poor vision?",
    "correct": "Uncorrected refractive error",
    "wrong": [
@@ -95,6 +98,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 30-year-old man has S -8.00 in both eyes and forgot his glasses. Vision is 6/60 and improves only to 6/24 with a pinhole. With his glasses last month he read 6/6. The eye examination is unchanged. What best explains the limited pinhole result?",
    "correct": "Pinhole corrects only about 3 D of error",
    "wrong": [
@@ -123,6 +127,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 46-year-old accountant always had perfect vision. For six months she has held her papers at arm's length because she cannot read at 40 cm. Distance vision is 6/6 in both eyes. What is the cause of her symptom?",
    "correct": "Reduced focusing ability of the lens",
    "wrong": [
@@ -153,6 +158,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 26-year-old tailor gets headache and tired eyes when stitching. Vision blurs when she looks from near work to the distance and back. Refraction is S +3.50 in both eyes, with no cylinder. What is the usual cause of this refractive error?",
    "correct": "An eyeball smaller than normal",
    "wrong": [
@@ -183,6 +189,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 21-year-old woman says that letters look hazy, with a shadow beside each one, at any distance. The shadow stays when either eye is covered. Refraction shows S 0.00, C -2.50 at axis 180. Which refractive error does she have?",
    "correct": "Astigmatism",
    "wrong": [
@@ -212,6 +219,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 61-year-old man with raised eye pressure needs a visual field test. The team wants a computer-controlled map that can be repeated every year and compared for early loss. Which test is most suitable?",
    "correct": "Humphrey perimetry",
    "wrong": [
@@ -242,6 +250,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "At the slit lamp, a drop of fluorescein and anaesthetic is put in the eye. A small prism with blue light touches the cornea, and the doctor turns a dial until the inner edges of two green half-circles just touch. What is being measured?",
    "correct": "Intraocular pressure",
    "wrong": [
@@ -271,6 +280,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A doctor wears a light source on the head and holds a 20 D lens in front of the eye of a lying patient to see the fundus. How does the image appear with this method?",
    "correct": "Inverted, magnified about 5 times",
    "wrong": [
@@ -301,6 +311,7 @@
    "note": "The slide gives 5 times for the indirect method. Many textbooks give about 3 times with a 20 D lens. Use 5 times for this lecture; the exam idea (indirect = lower magnification, inverted) does not change."
   },
   {
+   "n": 11,
    "stem": "A 17-year-old boy has a vision test for a driving licence. His right eye is recorded as 6/12. His father asks what this number means. Which explanation is correct?",
    "correct": "He sees at 6 m what a normal eye sees at 12 m",
    "wrong": [
@@ -327,6 +338,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 5-year-old girl with severe speech delay comes for a vision check. She hears and follows instructions but cannot name letters. What is the best way to measure her visual acuity?",
    "correct": "Letter matching game",
    "wrong": [
@@ -353,6 +365,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 2-year-old boy is brought because his older brothers all have high hypermetropia. He does not cooperate with any questions. Which method can find out his refractive error?",
    "correct": "Retinoscopy",
    "wrong": [
@@ -382,6 +395,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 34-year-old man asks for a spare pair of glasses. He has no prescription paper, but he brought the glasses that he sees well with. Which instrument reads the power of these glasses?",
    "correct": "Lensometer",
    "wrong": [
@@ -410,6 +424,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A colour fundus photo of one eye shows a bright round optic disc on the right side of the picture and the darker macula on the left side. Which eye is this, and why?",
    "correct": "Right eye, because the disc is nasal",
    "wrong": [
@@ -435,5 +450,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

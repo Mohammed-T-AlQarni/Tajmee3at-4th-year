@@ -1,0 +1,431 @@
+{
+ "lecture_id": "endocrinology-06",
+ "title": "Pancreatitis",
+ "slide_count": 57,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 43-year-old woman with known gallstones has had constant boring pain in the upper abdomen for 6 hours. It started suddenly, goes through to her back and is easier when she leans forward. She has vomited 3 times. She has epigastric tenderness, and Murphy sign is negative. ECG and erect chest X-ray are normal. What is the most likely diagnosis?",
+   "correct": "Acute pancreatitis",
+   "wrong": [
+    {
+     "t": "Acute cholecystitis",
+     "why": "This gives right upper quadrant pain that goes to the shoulder, with a positive Murphy sign and fever."
+    },
+    {
+     "t": "Perforated peptic ulcer",
+     "why": "The patient lies still with a rigid abdomen, and the erect X-ray usually shows free air."
+    },
+    {
+     "t": "Inferior wall infarction",
+     "why": "This can give epigastric pain, but the ECG is normal."
+    }
+   ],
+   "why": "Sudden, boring upper abdominal pain that radiates to the back and is relieved by leaning forward is typical of acute pancreatitis. Her gallstones are the likely cause. The other three are in the differential diagnosis, but each lacks its key sign here.",
+   "key": "Boring epigastric pain to the back, better leaning forward = acute pancreatitis.",
+   "slides": [
+    13,
+    14,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p057f",
+    "b3-p038a-84",
+    "b3-p064a-15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 24-year-old man has fever and painful swelling in front of both ears, and it hurts to chew. He has no abdominal pain and his abdomen is soft. Serum amylase is 390 U/L (normal up to 110) and serum lipase is normal. What is the best explanation for his amylase result?",
+   "correct": "Salivary gland inflammation",
+   "wrong": [
+    {
+     "t": "Early viral acute pancreatitis",
+     "why": "Mumps can cause pancreatitis, but he has no abdominal pain and his lipase is normal."
+    },
+    {
+     "t": "Reduced clearance by the kidney",
+     "why": "Renal failure raises amylase, but nothing here suggests kidney disease."
+    },
+    {
+     "t": "Leakage from an inflamed bowel",
+     "why": "Bowel inflammation and peritonitis raise amylase, but his abdomen is soft and painless."
+    }
+   ],
+   "why": "Amylase is made in the salivary glands as well as in the pancreas, so parotitis can raise it. Other causes are renal failure, cirrhosis, peritonitis and a ruptured ectopic pregnancy. Lipase is more specific for the pancreas, and here it is normal.",
+   "key": "Amylase is not specific: parotitis, renal failure, ectopic pregnancy, peritonitis. Lipase is better.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p057a",
+    "b3-p081a-20"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 33-year-old kidney transplant recipient has acute pancreatitis. He drinks no alcohol, ultrasound shows no gallstones, and calcium and triglycerides are normal. He takes several regular medicines, and one was started 3 weeks ago. Which one is a recognised cause of pancreatitis?",
+   "correct": "Azathioprine",
+   "wrong": [
+    {
+     "t": "Amlodipine",
+     "why": "This calcium-channel blocker is not among the recognised drug causes. Its usual side effect is ankle oedema."
+    },
+    {
+     "t": "Bisoprolol",
+     "why": "This beta blocker causes bradycardia and tiredness. It is not a listed cause."
+    },
+    {
+     "t": "Levothyroxine",
+     "why": "An excess gives symptoms of hyperthyroidism, not pancreatitis."
+    }
+   ],
+   "why": "When stones, alcohol and metabolic causes are excluded, the drug list must be checked. The drugs to remember are corticosteroids, azathioprine, asparaginase, valproic acid, thiazides and oestrogens.",
+   "key": "Drug causes: azathioprine, steroids, valproate, thiazides, oestrogens, asparaginase.",
+   "slides": [
+    8,
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 61-year-old man dies of severe acute pancreatitis. The pancreas shows interstitial oedema, dead fat and large areas of haemorrhage from damaged vessel walls. Which activated pancreatic enzyme is mainly responsible for the haemorrhage?",
+   "correct": "Elastase",
+   "wrong": [
+    {
+     "t": "Lipase",
+     "why": "Lipase, together with phospholipase, causes the fat necrosis."
+    },
+    {
+     "t": "Amylase",
+     "why": "Amylase digests starch. It is a useful marker but does not damage the tissue."
+    },
+    {
+     "t": "Phospholipase",
+     "why": "This breaks down cell membranes and takes part in fat necrosis, not in the bleeding."
+    }
+   ],
+   "why": "Injury to acinar cells activates the enzymes inside the pancreas, and it digests itself. Proteases break down protein, lipase and phospholipase cause fat necrosis, and elastase destroys the elastic tissue of vessels and causes haemorrhage.",
+   "key": "Autodigestion: proteases = tissue breakdown, lipase = fat necrosis, elastase = haemorrhage.",
+   "slides": [
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p082b-87"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 55-year-old man was admitted 2 days ago with acute pancreatitis. He is stable, and the team wants one blood test today to help predict whether the attack is severe. Which result would indicate severity?",
+   "correct": "C-reactive protein of 210 mg/L",
+   "wrong": [
+    {
+     "t": "Serum lipase level of 3,100 U/L",
+     "why": "A very high lipase confirms the diagnosis but does not predict severity."
+    },
+    {
+     "t": "Serum amylase level of 1,900 U/L",
+     "why": "Amylase falls early and does not match the severity of the attack."
+    },
+    {
+     "t": "Alkaline phosphatase of 340 U/L",
+     "why": "This points to an obstructed bile duct, which is a cause and not a measure of severity."
+    }
+   ],
+   "why": "CRP above 150 mg/L at 48 hours after the start of symptoms is an indicator of severe pancreatitis. It needs time to rise, so it is less useful on arrival. Enzyme levels are for diagnosis only.",
+   "key": "CRP >150 mg/L at 48 hours = severe pancreatitis. It is the best single marker.",
+   "slides": [
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p081a-21"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 50-year-old man has severe upper abdominal pain and vomiting. Lipase is 6 times normal. A supine abdominal X-ray shows one dilated loop of jejunum in the left upper quadrant. The rest of the bowel gas is normal. What does this finding represent?",
+   "correct": "Local ileus beside an inflamed organ",
+   "wrong": [
+    {
+     "t": "Early obstruction from an adhesion",
+     "why": "Obstruction gives several dilated loops with fluid levels and colicky pain."
+    },
+    {
+     "t": "Spasm at the flexure of the colon",
+     "why": "This gives the colon cut-off sign, with gas in the proximal colon that stops at the splenic flexure."
+    },
+    {
+     "t": "Free gas from a perforated ulcer",
+     "why": "Free gas collects under the diaphragm on an erect film, not inside a bowel loop."
+    }
+   ],
+   "why": "A single dilated proximal jejunal loop is the sentinel loop sign. It is a small area of adynamic ileus next to an inflammatory process. In the upper abdomen it suggests acute pancreatitis.",
+   "key": "Sentinel loop = one dilated jejunal loop (local ileus). Colon cut-off = gas stops at the splenic flexure.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 46-year-old man is admitted 8 hours after the start of severe pain from acute pancreatitis. The diagnosis is certain, and he is being resuscitated. The team wants a contrast CT to show how much of the pancreas is necrotic. When will CT show this most reliably?",
+   "correct": "More than 72 hours after the onset",
+   "wrong": [
+    {
+     "t": "On arrival, before IV fluids start",
+     "why": "Very early CT may look normal. Fluids must not wait for a scan either."
+    },
+    {
+     "t": "Within the first 12 hours of onset",
+     "why": "Necrosis is not yet fully developed, so CT underestimates it."
+    },
+    {
+     "t": "At 24 hours, with the ultrasound",
+     "why": "Ultrasound is done within 24 hours for gallstones. CT at this time is still too early for necrosis."
+    }
+   ],
+   "why": "In the first 72 hours CT may underestimate the extent of necrosis. Early CT is needed only if the diagnosis is uncertain. Later it separates interstitial from necrotizing pancreatitis and shows local complications.",
+   "key": "CT for necrosis: wait until after 72 hours. Earlier CT only if the diagnosis is in doubt.",
+   "slides": [
+    27,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p006-q15",
+    "pr-rad3-p011-q3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 59-year-old man has been in hospital for 15 days with severe acute pancreatitis. He was improving, but now has a temperature of 39.1 °C, a pulse of 124/min and WBC of 23,000/mm³. CT shows a large part of the pancreas without enhancement and with gas bubbles inside it. What is the most likely diagnosis?",
+   "correct": "Infected pancreatic necrosis",
+   "wrong": [
+    {
+     "t": "Sterile pancreatic necrosis",
+     "why": "This also shows no enhancement, but without gas in the tissue and with less sepsis."
+    },
+    {
+     "t": "Acute peripancreatic fluid",
+     "why": "This follows interstitial pancreatitis. The pancreas enhances normally around it."
+    },
+    {
+     "t": "Infected pancreatic pseudocyst",
+     "why": "A pseudocyst needs at least 4 weeks to form and has a well-defined wall outside the pancreas."
+    }
+   ],
+   "why": "Clinical deterioration with fever and leukocytosis in the second week suggests that the necrosis has become infected. Dead tissue does not enhance on CT, and gas inside it points to infection. New sepsis or deterioration is an indication for CT.",
+   "key": "Week 2 + new fever and leukocytosis + non-enhancing pancreas (gas) = infected necrosis.",
+   "slides": [
+    33,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p058b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 37-year-old man had mild acute pancreatitis 6 weeks ago. He now has upper abdominal fullness and vomits after meals. A smooth epigastric mass is palpable. He is afebrile. CT shows an 8 cm round collection of clear fluid with a well-defined wall, next to a pancreas that enhances normally. What is the diagnosis?",
+   "correct": "Pancreatic pseudocyst",
+   "wrong": [
+    {
+     "t": "Walled-off necrosis",
+     "why": "This also has a wall after 4 weeks, but it follows necrotizing pancreatitis and contains solid debris."
+    },
+    {
+     "t": "Acute necrotic collection",
+     "why": "This occurs in the first 4 weeks of necrotizing pancreatitis and has no complete wall."
+    },
+    {
+     "t": "Peripancreatic collection",
+     "why": "The acute fluid collection of interstitial pancreatitis is seen before 4 weeks and has no defined wall."
+    }
+   ],
+   "why": "A pseudocyst is amylase-rich fluid inside a wall of fibrous or granulation tissue. It lies outside the pancreas, usually after mild pancreatitis, and needs 4 weeks or more to form. A collection with solid debris after necrotizing disease is walled-off necrosis. Past exam cases used 3 weeks after discharge and still expected pseudocyst.",
+   "key": "After 4 weeks: interstitial → pseudocyst, necrotizing → walled-off necrosis.",
+   "slides": [
+    46,
+    47,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p057c",
+    "b3-p057e",
+    "pr-path3-p012-q28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "Four patients have a pancreatic pseudocyst on CT, and none of them has symptoms. The surgeon must decide which cyst is unlikely to disappear with observation alone. Which cyst is the least likely to resolve?",
+   "correct": "8 cm wide, thick wall, present for 14 weeks",
+   "wrong": [
+    {
+     "t": "5 cm wide, thin wall, present for 10 weeks",
+     "why": "It is under 6 cm and under 12 weeks, so it can still resolve."
+    },
+    {
+     "t": "4 cm wide, thin wall, present for 5 weeks",
+     "why": "A small, young cyst with a thin wall usually resolves."
+    },
+    {
+     "t": "3 cm wide, thin wall, present for 11 weeks",
+     "why": "It is small, and it has not yet passed 12 weeks."
+    }
+   ],
+   "why": "Most pseudocysts resolve without treatment. The ones less likely to resolve are larger than 6 cm, have a thick wall, are older than 12 weeks, or arise in chronic pancreatitis.",
+   "key": "Pseudocyst unlikely to resolve: >6 cm, >12 weeks, thick wall, or chronic pancreatitis.",
+   "slides": [
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p057e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 51-year-old man is waiting for treatment of a 10 cm pancreatic pseudocyst. He suddenly has severe abdominal pain and becomes pale. BP is 84/50 mmHg, pulse is 130/min and haemoglobin fell from 13.1 to 8.0 g/dL. He is afebrile. CT shows new dense material inside the cyst. What has happened?",
+   "correct": "The cyst has eroded into a vessel",
+   "wrong": [
+    {
+     "t": "The cyst has become infected",
+     "why": "This gives fever and sepsis, not a sudden fall in haemoglobin."
+    },
+    {
+     "t": "The cyst has ruptured into the peritoneum",
+     "why": "This gives peritonitis with free fluid. The bleeding here is inside the cyst."
+    },
+    {
+     "t": "The cyst has compressed the bile duct",
+     "why": "This gives obstructive jaundice and develops slowly."
+    }
+   ],
+   "why": "Sudden pain with shock and a falling haemoglobin means bleeding. The enzymes in a pseudocyst can erode a nearby artery and cause haemorrhage into the cyst or haemoperitoneum. Other complications are infection, rupture and pressure on the bile duct or bowel.",
+   "key": "Pseudocyst + sudden pain + falling Hb = erosion into a vessel (bleeding).",
+   "slides": [
+    33,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 56-year-old man with heavy alcohol use for 25 years has had upper abdominal pain for 3 years, worse after eating. His stools are bulky, oily and difficult to flush. He has lost 9 kg and was recently found to have diabetes. X-ray shows many small calcifications in the upper abdomen at the level of L1-L2. What is the most likely diagnosis?",
+   "correct": "Chronic pancreatitis",
+   "wrong": [
+    {
+     "t": "Pancreatic cancer",
+     "why": "It causes weight loss and new diabetes, but it does not cause widespread calcifications over years."
+    },
+    {
+     "t": "Coeliac disease",
+     "why": "This gives steatorrhoea and weight loss, but not pancreatic calcification or an alcohol history."
+    },
+    {
+     "t": "Chronic cholecystitis",
+     "why": "This gives pain after fatty meals, not steatorrhoea or diabetes."
+    }
+   ],
+   "why": "Long alcohol use, chronic pain, steatorrhoea and diabetes show loss of both exocrine and endocrine function. Calcifications in the line of the pancreas confirm chronic pancreatitis. Repeated acute attacks lead to fibrosis and atrophy.",
+   "key": "Alcohol + chronic pain + steatorrhoea + diabetes + pancreatic calcification = chronic pancreatitis.",
+   "slides": [
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p045c-41",
+    "pr-path3-p011-q24",
+    "pr-path4-p051-q15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 64-year-old woman has been in the ICU for 4 days with severe acute pancreatitis. She is on a ventilator and will not be able to eat for many days. She has no vomiting, and her bowel sounds have returned. What is the best way to feed her?",
+   "correct": "Enteral feeding by nasogastric tube",
+   "wrong": [
+    {
+     "t": "Parenteral feeding by a central line",
+     "why": "TPN has more infections and complications. It is used only if enteral feeding fails."
+    },
+    {
+     "t": "Glucose infusion by peripheral line",
+     "why": "This does not give enough calories or protein for a very ill patient."
+    },
+    {
+     "t": "Nil by mouth until lipase is normal",
+     "why": "Lipase does not guide feeding, and long fasting worsens malnutrition and gut function."
+    }
+   ],
+   "why": "In severe pancreatitis, enteral (nasogastric) feeding should be considered when nutritional support is needed. It uses the gut and protects its barrier. The rest of the care is supportive: ICU, oxygen, fluids, analgesia and close monitoring.",
+   "key": "Severe pancreatitis needs nutrition: enteral (NG) first, TPN only if it fails.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 48-year-old man with alcoholic pancreatitis is reviewed on day 4 for grading by the Atlanta classification. He has several abnormal findings. Which one makes this attack severe?",
+   "correct": "PaO2 of 52 mmHg since day 1",
+   "wrong": [
+    {
+     "t": "Lipase of 12 times normal",
+     "why": "The height of the enzyme is not part of the classification."
+    },
+    {
+     "t": "Fluid beside the pancreas",
+     "why": "A local complication without persistent organ failure is moderately severe."
+    },
+    {
+     "t": "Creatinine rise for one day",
+     "why": "Organ failure that resolves within 48 hours is transient, so it is moderately severe."
+    }
+   ],
+   "why": "Severe acute pancreatitis is defined by organ failure that lasts more than 48 hours. Respiratory failure since day 1 is persistent on day 4. Local complications or transient organ failure alone give the moderately severe grade.",
+   "key": "Atlanta severe = organ failure (lung, heart or kidney) for more than 48 hours.",
+   "slides": [
+    36,
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p056a"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

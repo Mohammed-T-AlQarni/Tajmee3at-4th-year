@@ -1,0 +1,598 @@
+{
+ "lecture_id": "anaesthesia-04",
+ "title": "Complications of anesthesia",
+ "slide_count": 50,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 6-year-old boy is extubated after dental extractions. One minute later he has a crowing inspiratory stridor and see-saw chest movement. SpO2 falls to 84%. There is blood in his pharynx, which is suctioned. What is the best immediate treatment?",
+   "correct": "100% oxygen with CPAP by a tight mask",
+   "wrong": [
+    {
+     "t": "Nebulised salbutamol with 100% oxygen",
+     "why": "Salbutamol treats bronchospasm, which causes expiratory wheeze and not inspiratory stridor."
+    },
+    {
+     "t": "Nebulised adrenaline with humid oxygen",
+     "why": "This is for post-extubation croup, which gives a barking cough and is less sudden."
+    },
+    {
+     "t": "Suxamethonium before giving any oxygen",
+     "why": "Suxamethonium is used only if oxygen, CPAP and propofol fail."
+    }
+   ],
+   "why": "Sudden inspiratory stridor after extubation, with blood as a trigger, is laryngospasm: reflex closure of the vocal cords. First remove the stimulus, then give 100% oxygen with CPAP through a tight mask. The next steps are Larson's manoeuvre, propofol and finally suxamethonium.",
+   "key": "Laryngospasm: stop stimulus -> 100% O2 + CPAP -> Larson -> propofol -> suxamethonium.",
+   "slides": [
+    7,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p100a",
+    "b12-p095b",
+    "f4-p046c",
+    "sh-anaesthesia-03"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 3-year-old child develops complete laryngospasm during inhalational induction. CPAP with 100% oxygen has failed and SpO2 is 70%. No intravenous line has been placed yet. Which drug and dose should be given now?",
+   "correct": "Suxamethonium 4 mg/kg intramuscularly",
+   "wrong": [
+    {
+     "t": "Suxamethonium 1 mg/kg subcutaneously",
+     "why": "This route is too slow and is not used; the low dose is for intravenous use."
+    },
+    {
+     "t": "Adrenaline 10 micrograms/kg intramuscularly",
+     "why": "This intramuscular dose is for anaphylaxis; it does not open the vocal cords."
+    },
+    {
+     "t": "Atropine 20 micrograms/kg intramuscularly",
+     "why": "Atropine prevents bradycardia but does not relax the larynx."
+    }
+   ],
+   "why": "When laryngospasm does not respond to CPAP, the vocal cords must be relaxed. With a vein, propofol or a small intravenous dose of suxamethonium is used. Without a vein, suxamethonium is given intramuscularly in a larger dose of 4 mg/kg.",
+   "key": "Laryngospasm with no IV: suxamethonium 4 mg/kg IM.",
+   "slides": [
+    7,
+    42,
+    46
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p100a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 58-year-old man is very sleepy in the recovery room after surgery. He is lying on his back. He has a snoring noise, poor chest movement and SpO2 of 89%. The noise disappears when the nurse lifts his jaw. What caused his airway obstruction?",
+   "correct": "Tongue falling back",
+   "wrong": [
+    {
+     "t": "Glottic closure",
+     "why": "Laryngospasm gives a high-pitched crowing stridor and does not clear at once with a jaw lift."
+    },
+    {
+     "t": "Bronchial spasm",
+     "why": "Bronchospasm gives expiratory wheeze and is not relieved by jaw lift."
+    },
+    {
+     "t": "Pharyngeal edema",
+     "why": "Swelling stays when the jaw is lifted and usually follows trauma or allergy."
+    }
+   ],
+   "why": "In a patient who is not fully awake, the pharyngeal muscles lose their tone and the tongue falls against the back of the pharynx. This makes a snoring sound. Lifting the jaw moves the tongue forward, which both proves and treats the cause.",
+   "key": "Commonest obstruction in an obtunded patient = tongue; treat with chin lift or jaw thrust.",
+   "slides": [
+    5,
+    6,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p095f"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 27-year-old man with asthma is intubated for appendectomy. Ten minutes later the peak airway pressure rises from 18 to 38 cmH2O. There is wheeze over both lungs and slow expiration. A suction catheter passes easily through the tube. What is the best treatment?",
+   "correct": "Deepen the anesthesia and give salbutamol",
+   "wrong": [
+    {
+     "t": "Remove the tube and insert a larger one",
+     "why": "The catheter passes easily, so the tube is patent and does not need changing."
+    },
+    {
+     "t": "Put a needle in the second rib space",
+     "why": "Tension pneumothorax gives one-sided absent breath sounds, not wheeze on both sides."
+    },
+    {
+     "t": "Lighten the anesthesia and give atropine",
+     "why": "Light anesthesia is a trigger of bronchospasm, so this makes it worse."
+    }
+   ],
+   "why": "Wheeze on both sides, long expiration and high airway pressure in an asthmatic patient mean bronchospasm. A kinked or blocked tube was excluded with the suction catheter. Treatment is 100% oxygen, deeper anesthesia and salbutamol, then hydrocortisone, and adrenaline if severe.",
+   "key": "Bronchospasm: 100% O2, deepen, salbutamol, hydrocortisone, adrenaline if severe.",
+   "slides": [
+    8,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "During ear surgery the patient's head is turned to the left. The peak airway pressure suddenly rises and the ventilator can hardly deliver the breaths. Breath sounds are equally weak on both sides, without wheeze. Blood pressure is stable. What should be done first?",
+   "correct": "Pass a suction catheter down the tube",
+   "wrong": [
+    {
+     "t": "Give hydrocortisone and salbutamol",
+     "why": "These treat bronchospasm, but there is no wheeze and the head was just moved."
+    },
+    {
+     "t": "Insert a chest drain on the left side",
+     "why": "Nothing suggests pneumothorax: the sounds are equal and blood pressure is stable."
+    },
+    {
+     "t": "Give a second dose of muscle relaxant",
+     "why": "Muscle tension is less likely, and a blocked tube must be excluded first."
+    }
+   ],
+   "why": "Turning the head can kink the tube, and secretions or a blood clot can block it. Passing a suction catheter shows at once if the tube is open and also clears it. After that, deflate the cuff, reposition the head and check the depth; change the tube if nothing helps.",
+   "key": "Sudden high airway pressure without wheeze: check the tube first with a suction catheter.",
+   "slides": [
+    9,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 52-year-old woman with a large neck mass is booked for surgery. She has stridor when lying flat, limited neck extension and Mallampati class IV. She is calm and SpO2 is 97% on room air. What is the safest plan to secure her airway?",
+   "correct": "Awake fiberoptic intubation",
+   "wrong": [
+    {
+     "t": "Rapid sequence intubation",
+     "why": "This removes her breathing and relaxes the airway, and intubation may then be impossible."
+    },
+    {
+     "t": "Laryngeal mask under propofol",
+     "why": "A mask above the larynx may not work with a compressed airway, and she would be asleep."
+    },
+    {
+     "t": "Emergency cricothyroidotomy",
+     "why": "This is for a patient who cannot be intubated or oxygenated, not for a planned stable case."
+    }
+   ],
+   "why": "The difficulty is known BEFORE induction, so she should keep breathing by herself while the airway is secured. Awake fiberoptic intubation does this. If she is put to sleep first, the airway can close and neither ventilation nor intubation may work.",
+   "key": "Difficult airway known before induction = awake fiberoptic intubation.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p091a-2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "After induction in a 45-year-old man, three attempts at intubation fail. Mask ventilation is now impossible, and a laryngeal mask also gives no chest movement. SpO2 is 58% and falling. Help has been called. What is the next step?",
+   "correct": "Scalpel-bougie cricothyroidotomy",
+   "wrong": [
+    {
+     "t": "Awake fiberoptic intubation now",
+     "why": "This is for expected difficulty in an awake patient and takes too long here."
+    },
+    {
+     "t": "One more video laryngoscopy attempt",
+     "why": "Another attempt wastes time while he has no oxygen; it fits when mask ventilation still works."
+    },
+    {
+     "t": "Blind nasal tube insertion",
+     "why": "This is an option for planned awake cases and may cause bleeding."
+    }
+   ],
+   "why": "He cannot be intubated and cannot be oxygenated, even with a supraglottic device. This is a CICO emergency. The only way to give oxygen is front-of-neck access, by scalpel-bougie cricothyroidotomy.",
+   "key": "Can't intubate + can't oxygenate, LMA failed = front-of-neck access immediately.",
+   "slides": [
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p091a-3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 33-year-old man vomits a large amount of fluid during induction. Gastric fluid is seen in his pharynx and SpO2 drops from 99% to 82%. What should be done first, before intubating him?",
+   "correct": "Tilt him head-down and suction the pharynx",
+   "wrong": [
+    {
+     "t": "Tilt him head-up and give salbutamol",
+     "why": "Head-up lets the fluid run into the trachea; bronchodilators are only for later wheeze."
+    },
+    {
+     "t": "Keep him supine and ventilate through the mask",
+     "why": "Mask ventilation pushes the fluid into the lungs and more air into the stomach."
+    },
+    {
+     "t": "Keep him supine and give antibiotics",
+     "why": "Antibiotics are not routine after aspiration and do not clear the airway."
+    }
+   ],
+   "why": "Aspiration needs immediate drainage of the fluid. The head-down lateral position uses gravity, and suction clears the pharynx. Then he is intubated, given 100% oxygen and the trachea is suctioned. Steroids and antibiotics are not given routinely.",
+   "key": "Aspiration: head-down lateral + suction -> intubate, 100% O2, suction trachea; no routine antibiotics or steroids.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-anaesthesia-04"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 24-year-old woman needs emergency laparotomy for a ruptured spleen after a car crash. She ate a full meal one hour before the crash. Her airway examination is normal. Which method of induction is the most suitable?",
+   "correct": "Rapid sequence with cricoid pressure",
+   "wrong": [
+    {
+     "t": "Slow inhalational with mask ventilation",
+     "why": "The airway stays unprotected for minutes and mask breaths fill the stomach with air."
+    },
+    {
+     "t": "Propofol with laryngeal mask insertion",
+     "why": "A laryngeal mask does not protect the lungs from gastric contents."
+    },
+    {
+     "t": "Awake fiberoptic with topical lidocaine",
+     "why": "This is for an expected difficult airway, but her examination is normal."
+    }
+   ],
+   "why": "She has a full stomach and trauma, so the risk of aspiration is high. Rapid sequence induction makes the time between loss of consciousness and intubation as short as possible. Cricoid pressure is applied to reduce regurgitation.",
+   "key": "Full stomach or emergency trauma + normal airway = rapid sequence induction.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p091a-1",
+    "sh-anaesthesia-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "Five minutes after skin incision, a healthy 40-year-old man has a BP of 188/108 mmHg and a heart rate of 116/min. His eyes are tearing and his hand moves slightly. SpO2 is 99%, EtCO2 is 36 mmHg and temperature is 36.5 °C. What should be done first?",
+   "correct": "Deepen anesthesia and analgesia",
+   "wrong": [
+    {
+     "t": "Give intravenous labetalol",
+     "why": "Blood pressure drugs come after light anesthesia has been excluded and corrected."
+    },
+    {
+     "t": "Give intravenous dantrolene",
+     "why": "Malignant hyperthermia would give a rising EtCO2 and rigidity; both are absent."
+    },
+    {
+     "t": "Start a sodium nitroprusside infusion",
+     "why": "This is for severe hypertension that continues after the cause is treated."
+    }
+   ],
+   "why": "Hypertension, tachycardia, tearing and movement at the time of incision mean that he feels the surgical stimulus. Light anesthesia is the most common cause of intraoperative hypertension. Normal SpO2 and EtCO2 exclude hypoxia and hypercapnia.",
+   "key": "Intraoperative hypertension = light anesthesia until proven otherwise: deepen first.",
+   "slides": [
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p095d",
+    "f4-p066a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "Minutes after propofol induction, a 72-year-old woman is on 5% sevoflurane. Before any incision her BP drops from 135/80 to 74/42 mmHg. Heart rate is 72/min, airway pressure and EtCO2 are normal, and there is no rash. What is the most likely cause?",
+   "correct": "Anesthetic drug overdose",
+   "wrong": [
+    {
+     "t": "Acute surgical blood loss",
+     "why": "Surgery has not started, and bleeding usually gives a fast heart rate."
+    },
+    {
+     "t": "Rocuronium anaphylaxis",
+     "why": "Anaphylaxis would give tachycardia, wheeze with high airway pressure, or a rash."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "why": "This would raise airway pressure and heart rate and reduce breath sounds on one side."
+    }
+   ],
+   "why": "Induction agents and volatile agents dilate the vessels and depress the heart, more so in the elderly. She has a high sevoflurane dose and no other abnormal sign. The first step is to reduce the depth, then give fluid and a vasopressor such as ephedrine.",
+   "key": "Low BP after induction = anesthetic effect: reduce depth, fluid, ephedrine or phenylephrine.",
+   "slides": [
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p095a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 68-year-old woman is under general anesthesia for hip fracture fixation. EtCO2 suddenly falls from 36 to 12 mmHg, BP drops to 65/35 mmHg and SpO2 falls. The circuit is connected, and airway pressure and breath sounds are unchanged. What is the most likely cause?",
+   "correct": "Pulmonary embolism",
+   "wrong": [
+    {
+     "t": "Severe bronchospasm",
+     "why": "This raises the airway pressure and causes wheeze; both are absent."
+    },
+    {
+     "t": "Malignant hyperthermia",
+     "why": "This makes EtCO2 go up, not down."
+    },
+    {
+     "t": "Drug hypoventilation",
+     "why": "Low ventilation keeps CO2 in the body, so EtCO2 rises slowly."
+    }
+   ],
+   "why": "CO2 reaches the lungs through the blood. When an embolus blocks the pulmonary arteries, EtCO2 falls suddenly although ventilation continues, and blood pressure collapses. Hip fracture is a strong risk factor. Disconnection was excluded.",
+   "key": "Sudden EtCO2 fall + hypotension = pulmonary embolism (also think arrest, disconnection, obstruction).",
+   "slides": [
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p088d",
+    "sh-anaesthesia-12"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 19-year-old man receives suxamethonium and sevoflurane. Twenty minutes later EtCO2 rises from 38 to 72 mmHg despite more ventilation. His heart rate is 140/min, his muscles are rigid and his temperature is 39.1 °C. Sevoflurane is stopped. Which drug should be given now?",
+   "correct": "Dantrolene",
+   "wrong": [
+    {
+     "t": "Neostigmine",
+     "why": "This reverses non-depolarising relaxants and does not treat this muscle rigidity."
+    },
+    {
+     "t": "Lipid emulsion",
+     "why": "This is the antidote for local anesthetic toxicity."
+    },
+    {
+     "t": "Sugammadex",
+     "why": "This reverses rocuronium, which is not the problem here."
+    }
+   ],
+   "why": "Rising EtCO2, tachycardia, rigidity and fever after a volatile agent and suxamethonium are malignant hyperthermia. The triggers are stopped and he is hyperventilated with 100% oxygen. Dantrolene 2.5 mg/kg IV is the specific treatment and is repeated every 5 minutes if needed.",
+   "key": "Malignant hyperthermia: earliest sign is rising EtCO2; stop triggers, dantrolene 2.5 mg/kg.",
+   "slides": [
+    39,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p102b-91",
+    "sh-anaesthesia-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "Three minutes after intravenous cefazolin, an anesthetised 50-year-old woman has a BP of 58/30 mmHg and a heart rate of 142/min. Airway pressure rises with wheeze, and there is urticaria under the drapes. The antibiotic is stopped. Which drug should be given first?",
+   "correct": "Intravenous adrenaline",
+   "wrong": [
+    {
+     "t": "Intravenous hydrocortisone",
+     "why": "Steroids act slowly and are given after adrenaline and fluid."
+    },
+    {
+     "t": "Intravenous chlorphenamine",
+     "why": "Antihistamines help the skin but do not treat shock or bronchospasm."
+    },
+    {
+     "t": "Intravenous phenylephrine",
+     "why": "It raises blood pressure but does not relieve bronchospasm or stop mast cell release."
+    }
+   ],
+   "why": "Collapse, bronchospasm and urticaria just after a drug are anaphylaxis. Adrenaline treats all parts: it constricts vessels, opens the bronchi and stops mast cell release. Under anesthesia it is given as a 50 microgram IV bolus and repeated, or 0.5 mg IM if there is no vein.",
+   "key": "Tachycardia + hypotension + wheeze after a drug = anaphylaxis: adrenaline first, tryptase later.",
+   "slides": [
+    38,
+    45,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 60 kg healthy man needs wound repair under local infiltration with plain lidocaine 1% (10 mg/ml). What is the largest volume that stays within the maximum safe dose?",
+   "correct": "18 ml",
+   "wrong": [
+    {
+     "t": "12 ml",
+     "why": "This is 120 mg or 2 mg/kg, which is the limit for plain bupivacaine."
+    },
+    {
+     "t": "15 ml",
+     "why": "This is 150 mg or 2.5 mg/kg, which is the limit for bupivacaine with adrenaline."
+    },
+    {
+     "t": "42 ml",
+     "why": "This is 420 mg or 7 mg/kg, which is allowed only when adrenaline is added."
+    }
+   ],
+   "why": "The maximum dose of plain lidocaine is 3 mg/kg. For 60 kg this is 180 mg. A 1% solution has 10 mg in each ml, so the largest volume is 18 ml.",
+   "key": "Lidocaine 3 mg/kg plain, 7 with adrenaline; bupivacaine 2 plain, 2.5 with adrenaline. 1% = 10 mg/ml.",
+   "slides": [
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Many references allow up to 4.5 mg/kg of plain lidocaine (27 ml here). The slide uses 3 mg/kg, so use this in the exam."
+  },
+  {
+   "n": 16,
+   "stem": "A 55-year-old woman has a seizure and then a wide-QRS bradycardia with BP 60/30 mmHg, a few minutes after a brachial plexus block with bupivacaine. The injection is stopped, she is intubated and midazolam controls the seizure. What is the specific treatment now?",
+   "correct": "Lipid emulsion 20% intravenously",
+   "wrong": [
+    {
+     "t": "Verapamil bolus intravenously",
+     "why": "Calcium-channel blockers depress the heart further and must be avoided."
+    },
+    {
+     "t": "Vasopressin bolus intravenously",
+     "why": "Vasopressin must be avoided in local anesthetic toxicity."
+    },
+    {
+     "t": "Esmolol infusion intravenously",
+     "why": "Beta-blockers worsen bradycardia and low cardiac output."
+    }
+   ],
+   "why": "Seizure followed by wide QRS and collapse after a block is local anesthetic systemic toxicity. Lipid emulsion takes the fat-soluble bupivacaine away from the heart and brain. The dose is 1.5 ml/kg over one minute, then 0.25 ml/kg/min.",
+   "key": "LAST: stop, oxygen, benzodiazepine, lipid emulsion 20%; avoid vasopressin, Ca-blockers, beta-blockers.",
+   "slides": [
+    34,
+    36,
+    45,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 65-year-old man had a five-hour laparotomy with cold fluids and no warming device. At the end his core temperature is 34.3 °C. He is still not awake 40 minutes after the drugs were stopped, although the doses were normal. How did hypothermia cause this?",
+   "correct": "It slows anesthetic drug metabolism",
+   "wrong": [
+    {
+     "t": "It increases cerebral blood flow",
+     "why": "Cold lowers brain metabolism and blood flow; this does not explain late waking."
+    },
+    {
+     "t": "It lowers the tissue oxygen demand",
+     "why": "Shivering in recovery increases oxygen demand up to threefold."
+    },
+    {
+     "t": "It prevents wound clot formation",
+     "why": "Coagulopathy is a real hazard of hypothermia but does not delay waking."
+    }
+   ],
+   "why": "Enzymes work slowly in a cold body, so anesthetic drugs and muscle relaxants last longer and recovery is delayed. Other hazards are arrhythmia, bleeding, shivering and wound infection. Warming should start before induction.",
+   "key": "Hypothermia <36 °C: delayed recovery, bleeding, arrhythmia, shivering, wound infection.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p095c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 30-year-old man wakes up in the recovery room after tibial fixation. He is shouting, pulling at his lines and trying to leave the bed. The nurse asks for a sedative. What should be done first?",
+   "correct": "Check his oxygen saturation",
+   "wrong": [
+    {
+     "t": "Give him IV midazolam now",
+     "why": "Sedation can hide hypoxia and make it worse; it is used only after treatable causes are excluded."
+    },
+    {
+     "t": "Give him IV morphine now",
+     "why": "Pain is a very common cause, but an opioid before excluding hypoxia is dangerous."
+    },
+    {
+     "t": "Insert a urinary catheter",
+     "why": "A full bladder is a possible cause, but it is not the most dangerous one."
+    }
+   ],
+   "why": "Emergence agitation often has a treatable cause: hypoxia, hypercapnia, pain, full bladder, low blood pressure or low glucose. Hypoxia is the most dangerous, so SpO2 is checked first. Then pain and the other causes are treated.",
+   "key": "Agitation in recovery: check SpO2 FIRST; pain is the most common cause.",
+   "slides": [
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p095e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 36-year-old woman will have laparoscopic surgery. She has never smoked. She vomited after a previous anesthetic, and she will need morphine after the operation. What is her score on the simplified Apfel scale for postoperative nausea and vomiting?",
+   "correct": "4 points",
+   "wrong": [
+    {
+     "t": "1 point",
+     "why": "This counts only one factor, such as the previous vomiting."
+    },
+    {
+     "t": "2 points",
+     "why": "This is easy to get when non-smoking and postoperative opioids are forgotten."
+    },
+    {
+     "t": "3 points",
+     "why": "This misses one factor; non-smoking is the one most often forgotten."
+    }
+   ],
+   "why": "The scale gives one point each for female sex, non-smoker, history of PONV or motion sickness, and postoperative opioids. She has all four. She needs prophylaxis with drugs from different classes, such as ondansetron plus dexamethasone, and TIVA should be considered.",
+   "key": "Apfel: female, non-smoker, previous PONV or motion sickness, postoperative opioids (1 point each).",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 48-year-old man had a four-hour perineal operation with his legs in lithotomy stirrups. The next day he cannot lift his right foot, and the skin on the top of the foot is numb. Which nerve was compressed during surgery?",
+   "correct": "Common peroneal nerve",
+   "wrong": [
+    {
+     "t": "Posterior tibial nerve",
+     "why": "Injury gives weak plantar flexion and a numb sole, not foot drop."
+    },
+    {
+     "t": "Deep femoral nerve",
+     "why": "Injury gives weak knee extension and a numb front of the thigh."
+    },
+    {
+     "t": "Lateral sural nerve",
+     "why": "This is a sensory branch and does not cause foot drop."
+    }
+   ],
+   "why": "The common peroneal nerve lies close to the skin at the neck of the fibula, where a stirrup can press on it. Injury causes foot drop and numbness on the top of the foot. It is the typical nerve injury of the lithotomy position.",
+   "key": "Lithotomy -> common peroneal (foot drop); elbow pressure -> ulnar; lateral position -> brachial plexus, sciatic.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

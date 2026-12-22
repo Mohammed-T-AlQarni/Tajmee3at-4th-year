@@ -1,0 +1,452 @@
+{
+ "lecture_id": "pulmonology-04",
+ "title": "Restrictive lung diseases (ILD) and pulmonary fibrosis",
+ "slide_count": 58,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 69-year-old retired accountant has 14 months of slowly worsening exertional dyspnea and dry cough. He has clubbing and fine basal crackles. He takes no regular drugs and has no pets or joint symptoms. HRCT shows basal, subpleural reticulation with honeycombing. Autoimmune tests are negative. What is the diagnosis?",
+   "correct": "Idiopathic pulmonary fibrosis",
+   "wrong": [
+    {
+     "t": "Chronic hypersensitivity pneumonitis",
+     "why": "This needs an exposure such as birds or hay, and usually shows mosaic areas or upper-mid lung disease."
+    },
+    {
+     "t": "Pulmonary sarcoidosis, late stage",
+     "why": "Sarcoidosis favours the upper and mid lungs, with enlarged lymph nodes."
+    },
+    {
+     "t": "Asbestosis with lung fibrosis",
+     "why": "It can look similar, but needs asbestos exposure, and pleural plaques are a clue."
+    }
+   ],
+   "why": "An older patient with months of dry cough and dyspnea, clubbing, basal crackles and a definite UIP pattern has pulmonary fibrosis. There is no exposure, drug or connective tissue disease to explain it, so it is idiopathic.",
+   "key": "IPF = older patient + dry cough + clubbing + fine basal crackles + UIP on HRCT + no known cause.",
+   "slides": [
+    17,
+    18,
+    27,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p145a",
+    "sh-pulmonology-06"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 66-year-old man is being assessed for suspected pulmonary fibrosis. The radiologist reports that the HRCT meets the criteria for a definite usual interstitial pneumonia (UIP) pattern. Which finding must have been present?",
+   "correct": "Basal subpleural honeycombing",
+   "wrong": [
+    {
+     "t": "Diffuse ground-glass opacity",
+     "why": "Mild ground glass is allowed, but if it predominates another diagnosis is likely."
+    },
+    {
+     "t": "Clear mosaic attenuation",
+     "why": "Marked mosaic attenuation suggests an alternative, such as hypersensitivity pneumonitis."
+    },
+    {
+     "t": "Upper lobe micronodules",
+     "why": "Many small nodules in the upper lungs suggest sarcoidosis or silicosis."
+    }
+   ],
+   "why": "UIP is found mainly at the bases under the pleura. Honeycombing, with or without traction bronchiectasis, is needed for a definite pattern. Reticulation with traction bronchiectasis but no honeycombing is called probable UIP.",
+   "key": "Definite UIP = subpleural + basal + HONEYCOMBING. Without honeycombing but with traction bronchiectasis = probable UIP.",
+   "slides": [
+    46,
+    47,
+    48,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p145a",
+    "sh-pulmonology-06"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 71-year-old woman has idiopathic pulmonary fibrosis confirmed at a specialist meeting. Her FVC has fallen from 78% to 69% of predicted in one year. Which drug is most appropriate to slow the progression of her disease?",
+   "correct": "Oral nintedanib",
+   "wrong": [
+    {
+     "t": "Oral azathioprine",
+     "why": "This is used in connective tissue disease ILD; with prednisone it is harmful in IPF."
+    },
+    {
+     "t": "Oral prednisone",
+     "why": "Long-term steroid does not slow IPF; it is used in inflammatory types of ILD."
+    },
+    {
+     "t": "Oral cyclosporine",
+     "why": "This immunosuppressant is for inflammatory or autoimmune ILD, not IPF."
+    }
+   ],
+   "why": "IPF is driven by fibroblasts and abnormal wound healing, not mainly by inflammation. Antifibrotic drugs slow the loss of FVC. The options are nintedanib, pirfenidone and nerandomilast.",
+   "key": "IPF treatment = antifibrotics: nintedanib or pirfenidone (also nerandomilast). Not steroids.",
+   "slides": [
+    44,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p144d",
+    "sh-pulmonology-07"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 73-year-old man takes amiodarone for atrial fibrillation, plus apixaban, atorvastatin and bisoprolol. Over 4 months he develops dry cough and dyspnea. Crackles are heard at both bases, BNP is normal and HRCT shows new interstitial changes. What is the first step in management?",
+   "correct": "Stop the amiodarone",
+   "wrong": [
+    {
+     "t": "Stop the bisoprolol",
+     "why": "Beta-blockers can cause wheeze, but not interstitial lung disease."
+    },
+    {
+     "t": "Start nintedanib now",
+     "why": "An antifibrotic is for IPF or progressive fibrosis; first remove the cause."
+    },
+    {
+     "t": "Increase the diuretic",
+     "why": "A normal BNP and interstitial changes make heart failure unlikely."
+    }
+   ],
+   "why": "Amiodarone is a well-known cause of drug-induced interstitial lung disease. The timing and the new HRCT changes fit. The first step is to stop the drug and choose another rhythm or rate treatment; a steroid may be added.",
+   "key": "New ILD in a patient on amiodarone, methotrexate, nitrofurantoin or bleomycin: stop the drug first.",
+   "slides": [
+    15,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-pulmonology-08",
+    "b12-p127c-52"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 34-year-old woman has long-standing breathlessness on exertion. Her lungs are clear. TLC is 58% of predicted, FVC 55% and FEV1/FVC 0.88. DLCO corrected for lung volume is normal, and HRCT shows normal lung tissue. Which condition best explains these results?",
+   "correct": "Severe kyphoscoliosis",
+   "wrong": [
+    {
+     "t": "Idiopathic pulmonary fibrosis",
+     "why": "This is restrictive too, but DLCO falls and HRCT is abnormal."
+    },
+    {
+     "t": "Panacinar emphysema",
+     "why": "This is obstructive: TLC is high and FEV1/FVC is low."
+    },
+    {
+     "t": "Pulmonary sarcoidosis",
+     "why": "This affects the lung tissue, so nodes or nodules and a low DLCO are expected."
+    }
+   ],
+   "why": "Low TLC with a high FEV1/FVC ratio is a restrictive pattern. Normal diffusion and normal lung tissue place the problem outside the lung. Chest wall deformity, pleural disease, obesity and muscle weakness are extrinsic causes.",
+   "key": "Restriction = low TLC, normal or high FEV1/FVC. Normal diffusion = extrinsic cause. Low diffusion = ILD.",
+   "slides": [
+    3,
+    4,
+    7,
+    8,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p119a",
+    "b12-p124a-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 52-year-old man keeps 40 pigeons. For 2 years he has had cough, fever and dyspnea a few hours after cleaning their cages. HRCT now shows ground glass, mosaic attenuation and early fibrosis. Which measure is most important in his treatment?",
+   "correct": "Avoiding contact with birds",
+   "wrong": [
+    {
+     "t": "Taking lifelong prednisone",
+     "why": "Steroids may calm a flare, but disease continues if exposure continues."
+    },
+    {
+     "t": "Starting oral pirfenidone",
+     "why": "This is an antifibrotic for IPF and does not remove the cause here."
+    },
+    {
+     "t": "Using inhaled salbutamol",
+     "why": "This treats bronchospasm in asthma, not alveolar inflammation."
+    }
+   ],
+   "why": "Symptoms hours after contact with birds suggest hypersensitivity pneumonitis (bird fancier's lung), caused by inhaled organic dust. Avoiding the antigen is the key step for treatment and for preventing fibrosis.",
+   "key": "Organic dust (birds, hay, mold) = hypersensitivity pneumonitis. Main treatment: avoid the antigen.",
+   "slides": [
+    16,
+    21,
+    57
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p125c-31",
+    "b12-p126b-42",
+    "b12-p127c-53"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 44-year-old woman has 3 months of dry cough and dyspnea. She has purple swollen eyelids, scaly red papules over the knuckles and rough cracked skin on the fingertips. Creatine kinase is 2,900 U/L (normal <170). Which test should be done next for her chest symptoms?",
+   "correct": "High-resolution CT",
+   "wrong": [
+    {
+     "t": "Ventilation-perfusion scan",
+     "why": "This looks for pulmonary embolism, which does not explain 3 months of symptoms and this rash."
+    },
+    {
+     "t": "Bronchial challenge test",
+     "why": "This tests for asthma, which would not give this skin and muscle disease."
+    },
+    {
+     "t": "Lung ultrasound study",
+     "why": "It is good for effusions, but it cannot define the pattern of ILD."
+    }
+   ],
+   "why": "The eyelid rash, knuckle papules, rough fingertips ('mechanic's hands') and high creatine kinase indicate dermatomyositis. This disease often causes interstitial lung disease, so HRCT is the best test to show it and its pattern.",
+   "key": "Dermatomyositis + dry cough or dyspnea = look for ILD with HRCT.",
+   "slides": [
+    14,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p111b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 45-year-old man who smokes 40 cigarettes a day has 5 months of dyspnea. Tar stains are seen on his fingers. HRCT shows ground-glass opacities at both bases without honeycombing. Biopsy shows alveoli filled with pigmented macrophages. What is the most likely diagnosis?",
+   "correct": "Desquamative interstitial pneumonia",
+   "wrong": [
+    {
+     "t": "Lymphocytic interstitial pneumonia",
+     "why": "This is linked with Sjogren syndrome, and the cells are lymphocytes."
+    },
+    {
+     "t": "Cryptogenic organizing pneumonia",
+     "why": "This looks like pneumonia that does not clear, with plugs of tissue in the airspaces."
+    },
+    {
+     "t": "Usual interstitial pneumonia",
+     "why": "This shows patchy fibrosis and honeycombing with fibroblast foci."
+    }
+   ],
+   "why": "Heavy smoking causes some interstitial diseases in which macrophages fill the alveoli. This is desquamative interstitial pneumonia, also called alveolar macrophage pneumonia (AMP). Stopping smoking is the first treatment.",
+   "key": "Heavy smoker + ground glass + alveoli full of macrophages = DIP (AMP).",
+   "slides": [
+    17,
+    19,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p123b-6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 47-year-old woman has dry eyes, dry mouth and positive anti-Ro antibodies. She now has 5 months of exertional dyspnea and dry cough. HRCT shows ground glass and a few thin-walled cysts. Which type of interstitial pneumonia is classically linked to her disease?",
+   "correct": "Lymphocytic",
+   "wrong": [
+    {
+     "t": "Desquamative",
+     "why": "This is linked with heavy smoking."
+    },
+    {
+     "t": "Eosinophilic",
+     "why": "This is linked with drugs or allergy, with raised eosinophils in blood or lavage."
+    },
+    {
+     "t": "Organizing",
+     "why": "This looks like a pneumonia that does not clear, with patches of consolidation."
+    }
+   ],
+   "why": "Dry eyes and mouth with anti-Ro antibodies indicate Sjogren syndrome. Lymphocytes attack the glands and can also fill the lung interstitium, which gives lymphocytic interstitial pneumonia (LIP).",
+   "key": "Sjogren syndrome + ILD = think of LIP.",
+   "slides": [
+    17,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p123b-7"
+   ],
+   "note": "LIP is the classic exam link. In practice, nonspecific interstitial pneumonia (NSIP) is found more often in Sjogren syndrome."
+  },
+  {
+   "n": 10,
+   "stem": "A 32-year-old woman has 6 weeks of dry cough, painful red shin nodules and blurred vision. Chest X-ray shows enlarged lymph nodes at both hila. Calcium is 2.9 mmol/L (normal 2.1-2.6). Which blood test is often raised in this disease?",
+   "correct": "Angiotensin-converting enzyme",
+   "wrong": [
+    {
+     "t": "Antineutrophil cytoplasmic antibody",
+     "why": "This is a test for vasculitis, which gives hemoptysis, sinus or kidney disease."
+    },
+    {
+     "t": "Anti-basement membrane antibody",
+     "why": "This is for Goodpasture syndrome, with lung bleeding and nephritis."
+    },
+    {
+     "t": "Creatine kinase in the serum",
+     "why": "This is raised in polymyositis and dermatomyositis."
+    }
+   ],
+   "why": "Bilateral hilar nodes, erythema nodosum, eye disease and high calcium in a young adult suggest sarcoidosis, a granulomatous disease of unknown cause. The angiotensin-converting enzyme level is often high, but it supports the diagnosis and does not prove it.",
+   "key": "Bilateral hilar nodes + erythema nodosum + uveitis + high calcium = sarcoidosis. ACE often raised.",
+   "slides": [
+    18,
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p127c-55",
+    "b4-p009a-191"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 70-year-old man removed pipe insulation in shipyards for 25 years. He has progressive dyspnea, clubbing and basal crackles. HRCT shows basal fibrosis and calcified plaques on the pleura of both sides. What is the most likely diagnosis?",
+   "correct": "Asbestosis",
+   "wrong": [
+    {
+     "t": "Silicosis",
+     "why": "This follows stone, sand or mining dust, with upper lobe nodules."
+    },
+    {
+     "t": "Berylliosis",
+     "why": "This follows aerospace or electronics work and looks like sarcoidosis."
+    },
+    {
+     "t": "Farmer's lung",
+     "why": "This is caused by moldy hay, an organic dust, without pleural plaques."
+    }
+   ],
+   "why": "The shipyard insulation work, basal fibrosis and calcified pleural plaques fit asbestos-related disease. When fibrosis looks like IPF but pleural plaques are present, asbestosis should be considered.",
+   "key": "Lung fibrosis + pleural plaques + shipyard or insulation work = asbestosis.",
+   "slides": [
+    16,
+    21,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p014-q40",
+    "b12-p118e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 49-year-old woman with systemic sclerosis has interstitial lung disease treated with mycophenolate. Over 2 years her dyspnea increases, FVC falls by 12% and HRCT shows more fibrosis. Which drug can be added because her disease now behaves as progressive pulmonary fibrosis?",
+   "correct": "Nintedanib",
+   "wrong": [
+    {
+     "t": "Azathioprine",
+     "why": "This is another immunosuppressant, like the one that already failed; it does not act on fibrosis."
+    },
+    {
+     "t": "Hydralazine",
+     "why": "This is a vasodilator that can itself cause lung injury."
+    },
+    {
+     "t": "Methotrexate",
+     "why": "This treats arthritis but can cause drug-induced pneumonitis."
+    }
+   ],
+   "why": "Fibrosis from any known cause, such as systemic sclerosis, can keep getting worse in spite of immunosuppression. This is progressive pulmonary fibrosis (PPF). Nintedanib and nerandomilast are used for both IPF and PPF.",
+   "key": "PPF = non-IPF fibrosis that worsens despite treatment. Add nintedanib (or nerandomilast).",
+   "slides": [
+    51,
+    52,
+    53,
+    55
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p144d",
+    "sh-pulmonology-07",
+    "b12-p208c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 64-year-old woman with early interstitial lung disease has SpO2 of 96% at rest. After walking for 4 minutes it falls to 85%. Her lungs show no airflow obstruction, and PaCO2 is low. What is the main reason for this fall?",
+   "correct": "Impaired diffusion of oxygen",
+   "wrong": [
+    {
+     "t": "Failure of the breathing pump",
+     "why": "Pump failure causes a high PaCO2; hers is low."
+    },
+    {
+     "t": "Narrowing of the small airways",
+     "why": "Airflow is preserved in restrictive disease, and she has no obstruction."
+    },
+    {
+     "t": "Low inspired oxygen pressure",
+     "why": "This happens at high altitude, not during a walk in the clinic."
+    }
+   ],
+   "why": "In ILD the alveolar wall is thick, so oxygen passes slowly, and ventilation does not match perfusion. During exercise blood moves faster through the lungs and has less time to take up oxygen. Hypoxemia at rest comes later.",
+   "key": "ILD: desaturation on exercise comes first; hypoxemia at rest is a late sign. Cause: V/Q mismatch and poor diffusion.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 26-year-old man has 10 days of hemoptysis and dyspnea. X-ray shows opacities in both lungs. Hemoglobin is 8.4 g/dL, creatinine 280 µmol/L, and urine shows red cell casts. ANCA is negative. Which test is most likely to give the diagnosis?",
+   "correct": "Anti-GBM antibody level",
+   "wrong": [
+    {
+     "t": "Rheumatoid factor level",
+     "why": "This screens for rheumatoid arthritis, which does not cause this picture."
+    },
+    {
+     "t": "Serum creatine kinase",
+     "why": "This is for polymyositis, with muscle weakness."
+    },
+    {
+     "t": "Serum ACE level",
+     "why": "This is often raised in sarcoidosis, which gives hilar nodes, not lung bleeding."
+    }
+   ],
+   "why": "Lung hemorrhage with acute glomerulonephritis is a pulmonary-renal syndrome. With negative ANCA in a young man, Goodpasture syndrome is most likely. It is caused by antibodies against the glomerular basement membrane.",
+   "key": "Hemoptysis + nephritis: test ANCA (vasculitis) and anti-GBM (Goodpasture).",
+   "slides": [
+    18,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

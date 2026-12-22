@@ -1,0 +1,426 @@
+{
+ "lecture_id": "dermatology-05",
+ "title": "Psoriasis vulgaris",
+ "slide_count": 25,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 35-year-old man has salmon-pink, well-demarcated plaques with thick silvery scale on both elbows and knees. The doctor gently scrapes the scale from one plaque. Which finding is expected?",
+   "correct": "Pinpoint bleeding points",
+   "wrong": [
+    {
+     "t": "Honey-coloured crusting",
+     "why": "This is typical of impetigo, not of a plaque after scraping."
+    },
+    {
+     "t": "Separation of the epidermis",
+     "why": "Skin that peels with pressure is seen in pemphigus."
+    },
+    {
+     "t": "Greasy yellow residue",
+     "why": "Greasy yellow scale is typical of seborrheic dermatitis."
+    }
+   ],
+   "why": "Silvery scale on salmon-pink plaques over the extensors is psoriasis vulgaris. When the scale is removed, small bleeding points appear. This is the Auspitz sign.",
+   "key": "Scrape the scale, see bleeding points = Auspitz sign = psoriasis.",
+   "slides": [
+    5,
+    6,
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p046a",
+    "b12-p235a-3",
+    "sh-dermatology-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A biopsy is taken from a chronic scaly plaque on the elbow of a 44-year-old man. It shows regular acanthosis, a thin granular layer and neutrophils collected in the epidermis. Which additional finding is expected?",
+   "correct": "Nuclei retained in the stratum corneum",
+   "wrong": [
+    {
+     "t": "Fluid collected between keratinocytes",
+     "why": "This is spongiosis, the main finding of eczema."
+    },
+    {
+     "t": "Fungal hyphae in the stratum corneum",
+     "why": "This is found in tinea, which has a ring shape with an active edge."
+    },
+    {
+     "t": "Keratinocytes separated by acantholysis",
+     "why": "This is seen in pemphigus vulgaris, with intraepidermal blisters."
+    }
+   ],
+   "why": "Regular acanthosis, hypogranulosis and neutrophil collections (Munro abscesses) are psoriasis. The expected partner is parakeratosis, which means nuclei remain in the stratum corneum. It happens because the cells reach the surface too quickly.",
+   "key": "Psoriasis histology: parakeratosis, regular acanthosis, hypogranulosis, Munro abscesses.",
+   "slides": [
+    4,
+    18,
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p226a-1"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 16-year-old girl suddenly develops many small scaly pink papules, 2-6 mm wide, on the trunk. Two weeks ago she had fever and a painful throat with tonsillar exudate. What is the most likely diagnosis?",
+   "correct": "Guttate psoriasis",
+   "wrong": [
+    {
+     "t": "Pityriasis rosea",
+     "why": "It starts with one large herald patch, then a Christmas tree pattern."
+    },
+    {
+     "t": "Pustular psoriasis",
+     "why": "It shows sterile pustules on red skin, triggered by steroid withdrawal or pregnancy."
+    },
+    {
+     "t": "Plaque psoriasis",
+     "why": "It gives large thick chronic plaques on the scalp and extensors."
+    }
+   ],
+   "why": "A sudden shower of small drop-like scaly papules on the trunk of a young person is guttate psoriasis. It typically follows streptococcal pharyngitis by 1-3 weeks.",
+   "key": "Strep throat, then 1-3 weeks later drop-like papules on the trunk = guttate psoriasis.",
+   "slides": [
+    9,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235a-3",
+    "b12-p240a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 58-year-old man with chronic plaque psoriasis stopped all his treatment suddenly one month ago. He is now shivering, with redness and scaling of the face, trunk and limbs covering about 95% of his body. Which type of psoriasis is this?",
+   "correct": "Erythrodermic psoriasis",
+   "wrong": [
+    {
+     "t": "Generalized pustular psoriasis",
+     "why": "This would show many sterile pustules on the red skin."
+    },
+    {
+     "t": "Chronic plaque psoriasis",
+     "why": "The plaques are separate, with normal skin between them."
+    },
+    {
+     "t": "Inverse flexural psoriasis",
+     "why": "This is limited to body folds such as the axillae and groin."
+    }
+   ],
+   "why": "Redness and scaling over more than 90% of the body surface is erythroderma. In psoriasis it is a severe form. Stopping treatment abruptly is a typical trigger.",
+   "key": "Erythema and scale over >90% of body surface = erythroderma.",
+   "slides": [
+    9,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p235a-2",
+    "b12-p235c-4"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 42-year-old woman with plaque psoriasis has fever and sheets of small sterile pustules on red skin over the trunk. Cultures are negative. Which recent event most likely triggered this?",
+   "correct": "Rapid tapering of oral prednisolone",
+   "wrong": [
+    {
+     "t": "Regular use of topical calcipotriol",
+     "why": "Vitamin D analogues are a standard treatment for plaque psoriasis."
+    },
+    {
+     "t": "A course of narrowband UVB sessions",
+     "why": "This is a treatment option and not a usual trigger."
+    },
+    {
+     "t": "A long period of low-fat dieting",
+     "why": "Diet is not one of the known triggers of this form."
+    }
+   ],
+   "why": "Sterile pustules on red skin with fever are generalized pustular psoriasis. Known triggers are rapid steroid tapering, pregnancy, hypocalcaemia and infection. This is one reason to avoid systemic steroids in psoriasis.",
+   "key": "Pustular psoriasis triggers: steroid withdrawal, pregnancy, hypocalcaemia, infection.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 50-year-old woman has bright red, shiny, sharply demarcated plaques under both breasts and in the gluteal cleft, with small fissures and almost no scale. She has nail pitting. There are no satellite lesions and Wood lamp is negative. What is the diagnosis?",
+   "correct": "Inverse psoriasis",
+   "wrong": [
+    {
+     "t": "Candidal intertrigo",
+     "why": "It typically has satellite papules or pustules around the main red area."
+    },
+    {
+     "t": "Erythrasma",
+     "why": "It is brown and finely scaly, and shows coral-red fluorescence."
+    },
+    {
+     "t": "Seborrheic dermatitis",
+     "why": "It also affects folds but has greasy yellow scale and does not cause nail pitting."
+    }
+   ],
+   "why": "Psoriasis in body folds loses its scale because of moisture, so it looks shiny and red. The sharp border and nail pitting support psoriasis. This is inverse psoriasis.",
+   "key": "Shiny, sharply bordered red plaque in a fold with little scale = inverse psoriasis.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p236b",
+    "sh-dermatology-08"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 47-year-old man has small pits in several fingernails and separation of the nail plate from the nail bed. One nail has a yellow-brown spot like a drop of oil. Which skin lesion should you look for?",
+   "correct": "Silvery scaly plaque on the scalp",
+   "wrong": [
+    {
+     "t": "Violaceous flat papules on the wrist",
+     "why": "This is lichen planus, which does not typically give an oil drop spot."
+    },
+    {
+     "t": "Greasy scaling in the nasolabial folds",
+     "why": "This is seborrheic dermatitis, which does not affect the nails."
+    },
+    {
+     "t": "Lichenified plaques in elbow flexures",
+     "why": "This is chronic atopic dermatitis, a disease of the flexures."
+    }
+   ],
+   "why": "Pitting, onycholysis and the oil drop sign together are characteristic of nail psoriasis. Hidden sites such as the scalp, sacrum and extensors should be examined for plaques.",
+   "key": "Pitting + onycholysis + oil drop = psoriasis.",
+   "slides": [
+    8,
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p229b",
+    "pr-path2-p084-q90"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 40-year-old woman has had scaly plaques on her knees for 12 years. For three months she has had swollen finger joints and morning stiffness lasting 90 minutes. Her fingernails are pitted, and rheumatoid factor is negative. What is the most likely cause of her joint pain?",
+   "correct": "Psoriatic arthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It is usually seropositive and is not linked with plaques and nail pitting."
+    },
+    {
+     "t": "Osteoarthritis",
+     "why": "Its morning stiffness is short, usually less than 30 minutes."
+    },
+    {
+     "t": "Gouty arthritis",
+     "why": "It gives sudden severe attacks, often in the big toe."
+    }
+   ],
+   "why": "Long morning stiffness and swelling in a patient with psoriasis is psoriatic arthritis. It is seronegative and can affect up to 30% of patients. Most of these patients have nail changes.",
+   "key": "Psoriasis + nail changes + stiffness for more than 1 hour, RF negative = psoriatic arthritis.",
+   "slides": [
+    10,
+    15,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-dermatology-18",
+    "b12-p218a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 29-year-old man has three small psoriatic plaques on the elbows, covering about 1% of his body. His joints and nails are normal. What is the most appropriate first treatment?",
+   "correct": "Topical steroid with calcipotriol",
+   "wrong": [
+    {
+     "t": "Oral methotrexate once weekly",
+     "why": "It is a systemic drug for extensive disease or joint involvement."
+    },
+    {
+     "t": "Subcutaneous adalimumab injections",
+     "why": "Biologics are used in moderate to severe disease, not for small plaques."
+    },
+    {
+     "t": "Topical ketoconazole with zinc",
+     "why": "This suits seborrheic dermatitis, not thick plaques on the elbows."
+    }
+   ],
+   "why": "Small localized plaques are treated topically. Options are corticosteroids, vitamin D analogues such as calcipotriol, coal tar and salicylic acid. Phototherapy, systemic drugs and biologics are kept for more extensive disease.",
+   "key": "Psoriasis ladder: topical, then phototherapy, then systemic, then biologic.",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 52-year-old man has plaque psoriasis over 25% of his body. Topical treatment and a full course of narrowband UVB have failed. Liver and kidney tests are normal. Which oral drug is a suitable next treatment?",
+   "correct": "Methotrexate",
+   "wrong": [
+    {
+     "t": "Prednisolone",
+     "why": "Systemic steroids can trigger pustular psoriasis when they are reduced."
+    },
+    {
+     "t": "Isotretinoin",
+     "why": "This retinoid is for severe acne; acitretin is the retinoid used in psoriasis."
+    },
+    {
+     "t": "Griseofulvin",
+     "why": "It is an antifungal for tinea capitis and has no effect on psoriasis."
+    }
+   ],
+   "why": "Extensive psoriasis that fails topical treatment and phototherapy needs a systemic drug. The classic choices are methotrexate, cyclosporine and acitretin. Biologics are a later or alternative step.",
+   "key": "Systemic psoriasis drugs: methotrexate, cyclosporine, acitretin. Not prednisolone.",
+   "slides": [
+    13,
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235c-2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 45-year-old woman with severe plaque psoriasis did not improve with methotrexate. She starts secukinumab injections. Which molecule does this drug block?",
+   "correct": "Interleukin-17",
+   "wrong": [
+    {
+     "t": "Interleukin-23",
+     "why": "This is the target of guselkumab."
+    },
+    {
+     "t": "Tumour necrosis factor",
+     "why": "This is the target of etanercept, infliximab and adalimumab."
+    },
+    {
+     "t": "Phosphodiesterase-4",
+     "why": "This is the target of apremilast, which is an oral drug."
+    }
+   ],
+   "why": "Psoriasis is driven by TNF-α, IL-17 and IL-23, and each one has a biologic against it. Secukinumab is the anti-IL-17 antibody.",
+   "key": "Secukinumab = IL-17. Guselkumab = IL-23. Adalimumab, infliximab, etanercept = TNF.",
+   "slides": [
+    4,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 22-year-old man with new plaque psoriasis asks why his father and sister have the same disease. Which genetic marker is most linked with psoriasis vulgaris of the skin?",
+   "correct": "HLA-Cw6",
+   "wrong": [
+    {
+     "t": "HLA-B27",
+     "why": "This is linked with ankylosing spondylitis and other spondyloarthritis."
+    },
+    {
+     "t": "HLA-DR4",
+     "why": "This is linked with rheumatoid arthritis."
+    },
+    {
+     "t": "HLA-DQ2",
+     "why": "This is linked with coeliac disease and dermatitis herpetiformis."
+    }
+   ],
+   "why": "Psoriasis has a genetic background, and HLA-Cw6 is the main marker. In people at risk, trauma, infection, drugs, stress or alcohol can start the disease through Th1 and Th17 cells.",
+   "key": "Psoriasis = HLA-Cw6 + Th1/Th17 + triggers.",
+   "slides": [
+    3
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 48-year-old man with severe psoriasis for 15 years comes for review. His skin is now controlled and his joints are normal. Which group of tests is most useful to look for associated disease?",
+   "correct": "Blood pressure, glucose and lipids",
+   "wrong": [
+    {
+     "t": "Thyroid hormones, ANA and vitamin B12",
+     "why": "This screen is for vitiligo, which has autoimmune associations."
+    },
+    {
+     "t": "Total IgE and food allergy panel",
+     "why": "These relate to atopic dermatitis, not to psoriasis."
+    },
+    {
+     "t": "Serum zinc, iron and calcium",
+     "why": "These are not a routine screen for the diseases associated with psoriasis."
+    }
+   ],
+   "why": "Psoriasis is a systemic inflammatory disease. It is associated with metabolic syndrome and a higher cardiovascular risk. Mood should be reviewed too, because depression and anxiety are common.",
+   "key": "Psoriasis: think of metabolic syndrome, heart disease and depression.",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 31-year-old woman with psoriasis scratches her forearm on a thorn bush. Ten days later a line of red scaly papules appears exactly along the scratch. What best explains this?",
+   "correct": "Isomorphic response to trauma",
+   "wrong": [
+    {
+     "t": "Allergic reaction to the plant",
+     "why": "This gives an itchy vesicular rash and not silvery scaly papules."
+    },
+    {
+     "t": "Secondary bacterial infection",
+     "why": "This would give pain, pus or crusting rather than dry scale."
+    },
+    {
+     "t": "Superficial fungal infection",
+     "why": "This gives a ring that spreads outwards, not a line along the scratch."
+    }
+   ],
+   "why": "Typical lesions of a disease that appear at a site of injury are the Koebner phenomenon, also named the isomorphic response. Psoriasis is a classic example, and trauma is one of its triggers.",
+   "key": "Koebner phenomenon = isomorphic response = psoriasis at the site of injury.",
+   "slides": [
+    3,
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

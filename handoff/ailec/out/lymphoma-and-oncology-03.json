@@ -4,6 +4,7 @@
  "slide_count": 61,
  "questions": [
   {
+   "n": 1,
    "stem": "A 34-year-old man has had enlarged nodes in both sides of the neck for 7 months, with fever and a weight loss of 11 kg. The largest node is 3 cm, rubbery and painless. HIV and tuberculosis tests are negative. What is the best next step?",
    "correct": "Excisional biopsy of a cervical node",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 24-year-old woman has a painless supraclavicular node and a mediastinal mass. Excisional biopsy shows large cells with two nuclei and prominent nucleoli (owl-eye appearance), among many inflammatory cells. Which marker pattern do you expect on these large cells?",
    "correct": "CD30 positive, often CD15 positive",
    "wrong": [
@@ -67,6 +69,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 31-year-old man has painless rubbery nodes in the neck, axillae and groins. Biopsy confirms classical Hodgkin lymphoma. He has no other illness. What is the main first-line treatment?",
    "correct": "Combination chemotherapy",
    "wrong": [
@@ -96,6 +99,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 27-year-old woman has Hodgkin lymphoma. PET-CT shows active nodes in the left neck, the mediastinum and the left groin. The spleen, liver and bone marrow are normal. She has drenching night sweats and fever of 38.6 °C. What is the Ann Arbor stage?",
    "correct": "Stage IIIB",
    "wrong": [
@@ -128,6 +132,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 40-year-old man has newly diagnosed lymphoma. Six months ago he weighed 80 kg. He now has several complaints and wants to know which one counts as a B symptom. Which one is it?",
    "correct": "Weight loss of 10 kg without dieting",
    "wrong": [
@@ -157,6 +162,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 29-year-old man has classical Hodgkin lymphoma proven by excisional biopsy. He has a normal blood count and normal renal function. Which imaging test is best for baseline staging and for later assessment of response?",
    "correct": "PET-CT",
    "wrong": [
@@ -187,6 +193,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 9-year-old boy has an abdominal mass that has doubled in size within a week. Biopsy shows sheets of medium-sized cells with many pale macrophages between them, giving a starry-sky pattern. Which genetic change drives this tumour?",
    "correct": "MYC rearrangement",
    "wrong": [
@@ -216,6 +223,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 19-year-old man has Burkitt lymphoma with a bulky abdominal mass. LDH and uric acid are high, and creatinine is still normal. Intensive chemotherapy will start tomorrow. Which measure is most important before the first dose?",
    "correct": "IV hydration with a urate-lowering drug",
    "wrong": [
@@ -244,6 +252,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "Twenty-four hours after the first chemotherapy for bulky diffuse large B-cell lymphoma, a 60-year-old man has muscle cramps and little urine. His creatinine has doubled. Tumour lysis syndrome is suspected. Which blood result supports this?",
    "correct": "High phosphate with low calcium",
    "wrong": [
@@ -271,6 +280,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 66-year-old woman has small painless nodes in the neck and axillae that come and go. Biopsy shows low-grade follicular lymphoma, stage III. She feels well. Blood count, LDH and renal function are normal, and no node is bulky. What is the best management now?",
    "correct": "Observation with regular follow-up",
    "wrong": [
@@ -302,6 +312,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 63-year-old man with follicular lymphoma has been observed for 4 years. In 3 weeks, one axillary node has grown from 2 to 7 cm. He has new night sweats, and his LDH has doubled. What is the best next step?",
    "correct": "New biopsy of the fast-growing node",
    "wrong": [
@@ -332,6 +343,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 58-year-old woman with stage IV follicular lymphoma is about to start her first treatment because of cytopenia. She asks what to expect in the long term. Which statement is the most accurate?",
    "correct": "It often relapses, but survival can be long",
    "wrong": [
@@ -363,6 +375,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 64-year-old man has a neck mass that grew to 8 cm in 4 weeks. Biopsy shows sheets of large B cells that replace the node. Staging is complete, and he is fit. What is the standard first-line treatment?",
    "correct": "Chemotherapy with an anti-CD20 antibody",
    "wrong": [
@@ -391,6 +404,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 55-year-old man has epigastric pain for months. Endoscopy shows a thick, ulcerated gastric area, and biopsy shows marginal-zone (MALT) lymphoma. Which infection should be looked for, because it is linked to this lymphoma?",
    "correct": "Helicobacter pylori",
    "wrong": [
@@ -419,6 +433,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 20-year-old student has had fever, sore throat and fatigue for 2 weeks. The cervical nodes on both sides are tender and mobile, and the spleen tip is palpable. The blood film shows 15% atypical lymphocytes. Which test should be done first?",
    "correct": "Epstein-Barr virus serology",
    "wrong": [
@@ -447,5 +462,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

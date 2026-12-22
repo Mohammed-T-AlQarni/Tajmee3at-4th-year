@@ -1,0 +1,461 @@
+{
+ "lecture_id": "lymphoma-and-oncology-02",
+ "title": "Leukemia",
+ "slide_count": 84,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 25-year-old man has gum bleeding and many bruises for one week. Hb is 8.1 g/dL, platelets 16,000/µL, PT is prolonged and fibrinogen is low. The film shows large cells with bilobed nuclei, heavy granules and bundles of Auer rods. Which chromosomal change is most likely?",
+   "correct": "t(15;17), PML-RARA",
+   "wrong": [
+    {
+     "t": "t(8;21), AML1-ETO",
+     "why": "This is found in AML with maturation (M2). Auer rods occur, but DIC and heavily granular bilobed cells do not suggest it."
+    },
+    {
+     "t": "inv(16), CBFB-MYH11",
+     "why": "This is found in M4 with abnormal eosinophils, not with promyelocytes."
+    },
+    {
+     "t": "t(9;22), BCR-ABL",
+     "why": "This is the Philadelphia chromosome. In acute leukemia it means poor prognosis, especially in ALL."
+    }
+   ],
+   "why": "Bilobed granular cells with many Auer rods are abnormal promyelocytes, so this is acute promyelocytic leukemia (AML-M3). DIC with low fibrinogen is typical of this type and explains the severe bleeding. The cause is the PML-RARA fusion gene.",
+   "key": "Bleeding/DIC + bilobed granular cells + many Auer rods = APL (AML-M3) = t(15;17) PML-RARA.",
+   "slides": [
+    20,
+    26,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p074e-27",
+    "b4-p074e-29",
+    "b4-p080d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 30-year-old woman has bleeding from her gums and DIC. Bone marrow shows acute promyelocytic leukemia with the PML-RARA fusion protein. Treatment with ATRA is started the same day. How does this drug work?",
+   "correct": "It makes the abnormal cells mature",
+   "wrong": [
+    {
+     "t": "It stops DNA synthesis in the blasts",
+     "why": "This is the action of cytarabine, the base of induction in other types of AML."
+    },
+    {
+     "t": "It breaks down asparagine in plasma",
+     "why": "This is the action of L-asparaginase, used in acute lymphoblastic leukemia."
+    },
+    {
+     "t": "It blocks the FLT3 receptor kinase",
+     "why": "FLT3 mutations drive proliferation in some AML cases, but ATRA does not act on them."
+    }
+   ],
+   "why": "PML-RARA stops maturation at the promyelocyte stage. ATRA is a vitamin A analogue that binds this fusion protein and lets the cells differentiate. Combined with other therapy, complete remission is above 85%, so this is one of the most curable types of AML.",
+   "key": "APL = ATRA (vitamin A analogue): differentiation therapy that binds PML-RARA.",
+   "slides": [
+    78
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p074e-27",
+    "b4-p074e-29"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 34-year-old man has been taking ATRA for acute promyelocytic leukemia for 10 days. He now has fever, dyspnea and a weight gain of 6 kg. Chest X-ray shows infiltrates with pleural effusions, and creatinine is rising. Blood cultures are negative. Which drug should be given?",
+   "correct": "Dexamethasone",
+   "wrong": [
+    {
+     "t": "Rasburicase",
+     "why": "It lowers uric acid in tumor lysis syndrome, which does not cause effusions and weight gain."
+    },
+    {
+     "t": "Hydroxyurea",
+     "why": "It lowers the white cell count in leukostasis, which appears with very high blast counts, usually at diagnosis."
+    },
+    {
+     "t": "Amphotericin B",
+     "why": "Fungal pneumonia is possible in neutropenia, but it does not explain the fluid gain and effusions."
+    }
+   ],
+   "why": "Fever, dyspnea, weight gain, effusions, lung infiltrates and renal impairment after starting ATRA make the differentiation syndrome. It occurs in 15-25% of patients. The treatment is to hold ATRA and give dexamethasone, with diuretics if needed.",
+   "key": "ATRA + fever + dyspnea + weight gain + effusions = differentiation syndrome: dexamethasone, hold ATRA.",
+   "slides": [
+    78
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The European LeukemiaNet 2019 advice is to give dexamethasone at the first suspicion and to stop ATRA only in severe cases. The same guideline uses ATRA with arsenic trioxide as first-line therapy in low-risk APL, while the lecture lists arsenic as second line."
+  },
+  {
+   "n": 4,
+   "stem": "A 48-year-old woman has painful swollen gums that partly cover her teeth, with fever and bruising. White cells are 74,000/µL. Marrow shows 88% blasts with abundant cytoplasm and no Auer rods. Non-specific esterase is strongly positive and myeloperoxidase is only faintly positive. Which FAB type is this?",
+   "correct": "AML-M5",
+   "wrong": [
+    {
+     "t": "AML-M2",
+     "why": "Myeloblasts with maturation are strongly myeloperoxidase positive and non-specific esterase negative."
+    },
+    {
+     "t": "AML-M3",
+     "why": "Promyelocytes have many granules and Auer rods, with strong myeloperoxidase and negative esterase."
+    },
+    {
+     "t": "AML-M7",
+     "why": "Megakaryoblasts are negative for both stains and express CD41 and CD61."
+    }
+   ],
+   "why": "Non-specific esterase stains monoblasts strongly, while myeloperoxidase is weak or negative. Monocytic cells like to infiltrate tissues, so gum hypertrophy is the classic sign. M4 also has positive esterase, but its myeloperoxidase is clearly positive.",
+   "key": "Gum hypertrophy + non-specific esterase positive + no Auer rods = acute monocytic leukemia (M5).",
+   "slides": [
+    27,
+    34,
+    49,
+    50,
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p081a",
+    "b4-p081d",
+    "g3-p145b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 60-year-old man has pancytopenia. Bone marrow examination shows 24% myeloblasts with dysplasia in all cell lines. How should this result be interpreted?",
+   "correct": "Acute leukemia by WHO, but not by FAB",
+   "wrong": [
+    {
+     "t": "Acute leukemia by FAB, but not by WHO",
+     "why": "The two limits are reversed here. The FAB limit is the higher one."
+    },
+    {
+     "t": "Acute leukemia by both WHO and FAB",
+     "why": "This would need at least 30% blasts to satisfy both systems."
+    },
+    {
+     "t": "No acute leukemia by WHO or by FAB",
+     "why": "This would be true below 20% blasts, for example in a myelodysplastic syndrome."
+    }
+   ],
+   "why": "The FAB classification needs at least 30% blasts for acute leukemia. The WHO classification lowered the limit to 20%, in blood or marrow. With 24% blasts he meets only the WHO limit and should be treated as having acute leukemia.",
+   "key": "Blast threshold for acute leukemia: FAB ≥30%, WHO ≥20%.",
+   "slides": [
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p081b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 39-year-old man has AML. The team explains that the chromosome result strongly affects his chance of long-term survival. Which result carries the best prognosis?",
+   "correct": "t(8;21) translocation",
+   "wrong": [
+    {
+     "t": "t(9;22) translocation",
+     "why": "The Philadelphia chromosome is unfavorable in AML, and also in ALL."
+    },
+    {
+     "t": "Loss of chromosome 7",
+     "why": "Loss of chromosome 5 or 7 is unfavorable and is often seen after alkylating agents."
+    },
+    {
+     "t": "Complex karyotype",
+     "why": "Several changes together mean unfavorable disease that responds poorly to chemotherapy."
+    }
+   ],
+   "why": "Three recurrent changes are favorable in AML: t(8;21), t(15;17) and inv(16). Long-term disease-free survival is about 60-70% with chemotherapy, so transplant is usually kept for intermediate and high risk.",
+   "key": "Good-risk AML: t(8;21), t(15;17), inv(16). Bad: -5, -7, t(9;22), complex karyotype.",
+   "slides": [
+    35,
+    55,
+    59,
+    77
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p080d",
+    "b4-p080c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 52-year-old man with newly diagnosed AML has a white cell count of 185,000/µL, mostly blasts. He is confused and breathless at rest, with diffuse infiltrates on chest X-ray. Hb is 7.4 g/dL and he is not bleeding. Which action should be AVOIDED at this moment?",
+   "correct": "Red cell transfusion",
+   "wrong": [
+    {
+     "t": "Leukapheresis",
+     "why": "This removes white cells quickly and is recommended in leukostasis."
+    },
+    {
+     "t": "Oral hydroxyurea",
+     "why": "This is the cytoreductive drug used in AML to bring the count down."
+    },
+    {
+     "t": "Intravenous fluids",
+     "why": "Hydration protects the kidneys, because tumor lysis is likely with such a high count."
+    }
+   ],
+   "why": "He has leukostasis: large sticky blasts block small vessels in the brain and lungs. This is an emergency when white cells are above 100,000/µL in AML. Adding red cells makes the blood thicker and can worsen the blockage, so transfusion waits until the count falls.",
+   "key": "Leukostasis (AML >100,000; ALL >200,000): leukapheresis + cytoreduction, avoid red cell transfusion.",
+   "slides": [
+    25,
+    72,
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 19-year-old man with ALL and a white cell count of 160,000/µL started chemotherapy yesterday. Urine output has fallen. Potassium is 6.6 mmol/L, phosphate and uric acid are high, and creatinine has doubled. Along with IV hydration, which drug treats the underlying metabolic problem?",
+   "correct": "Rasburicase",
+   "wrong": [
+    {
+     "t": "Dexamethasone",
+     "why": "It kills lymphoblasts and could release still more potassium and uric acid."
+    },
+    {
+     "t": "Cytarabine",
+     "why": "This is another cytotoxic drug. More cell death now would make the problem worse."
+    },
+    {
+     "t": "Filgrastim",
+     "why": "This growth factor raises neutrophils and does not change uric acid or potassium."
+    }
+   ],
+   "why": "Fast death of many blasts releases potassium, phosphate and uric acid, and the kidneys fail. This is tumor lysis syndrome. Management is hydration, correction of electrolytes, allopurinol or rasburicase for uric acid, and hemodialysis if these fail.",
+   "key": "High K + high phosphate + high uric acid after chemotherapy = tumor lysis: fluids + allopurinol/rasburicase ± dialysis.",
+   "slides": [
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 51-year-old woman received melphalan for another disease six years ago. For three months she had pancytopenia with a dysplastic marrow, and now marrow blasts are 45%. Which chromosomal change is most typical of her leukemia?",
+   "correct": "Loss of chromosome 5 or 7",
+   "wrong": [
+    {
+     "t": "Rearrangement of 11q23",
+     "why": "This follows topoisomerase II inhibitors such as etoposide, only 1-2 years later and without a dysplastic phase."
+    },
+    {
+     "t": "Translocation t(15;17)",
+     "why": "This is typical of acute promyelocytic leukemia, which presents suddenly with DIC."
+    },
+    {
+     "t": "Inversion of chromosome 16",
+     "why": "This is a favorable change in M4 with eosinophils, usually in new (de novo) disease."
+    }
+   ],
+   "why": "Melphalan is an alkylating agent. Leukemia after these drugs appears after 5-7 years and often starts as a myelodysplastic syndrome. The karyotype is complex and involves chromosomes 5 and 7, so the prognosis is poor.",
+   "key": "Alkylators: 5-7 years, MDS first, chr 5/7. Topoisomerase II inhibitors: 1-2 years, no MDS, M5, chr 11.",
+   "slides": [
+    17,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p077e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 4-year-old boy has had bone pain and limping for three weeks. He is pale, with petechiae on his legs, enlarged neck nodes and a palpable spleen. Hb is 7.0 g/dL and platelets 21,000/µL. X-ray shows lucent bands near the growth plates of both knees. What is the most likely diagnosis?",
+   "correct": "Acute lymphoblastic leukemia",
+   "wrong": [
+    {
+     "t": "Immune thrombocytopenic purpura",
+     "why": "Petechiae fit, but the child would look well, with no anemia, bone pain or enlarged spleen."
+    },
+    {
+     "t": "Juvenile rheumatoid arthritis",
+     "why": "It can cause limping and an enlarged spleen, but not a very low platelet count."
+    },
+    {
+     "t": "Acquired aplastic anemia",
+     "why": "It explains the low counts, but not the large nodes and spleen or the bone pain."
+    }
+   ],
+   "why": "This is the commonest childhood cancer, with a peak at 3-5 years. Marrow failure gives pallor and petechiae, and blasts also infiltrate bone, nodes and spleen. The lucent metaphyseal bands are a known X-ray sign in children. Marrow examination confirms the diagnosis.",
+   "key": "Child 3-5 years + bone pain + petechiae + pallor + big nodes or spleen = ALL.",
+   "slides": [
+    12,
+    23,
+    27,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p049c-35",
+    "b4-p050a-45",
+    "pr-rad4-p024-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 7-year-old girl has 80% blasts in the marrow. The blasts are small with scanty cytoplasm and no Auer rods. Myeloperoxidase is negative and PAS shows block-like staining. Which set of markers do you expect on flow cytometry?",
+   "correct": "CD10, CD19 and TdT",
+   "wrong": [
+    {
+     "t": "CD13, CD33 and CD117",
+     "why": "These are myeloid antigens, found in AML."
+    },
+    {
+     "t": "CD2, CD7 and TdT",
+     "why": "These are found in T-cell ALL, which shows focal acid phosphatase staining and not PAS blocks."
+    },
+    {
+     "t": "CD14, CD36 and CD64",
+     "why": "These are monocytic antigens, found in AML-M4 and M5."
+    }
+   ],
+   "why": "Small cells with little cytoplasm, no Auer rods and negative myeloperoxidase are lymphoblasts. PAS blocks suggest B-lineage ALL. CD19 and CD10 show the B lineage, and TdT shows that the cells are immature.",
+   "key": "B-ALL: CD19, CD10, TdT, PAS blocks. T-ALL: CD2, CD3, CD7, TdT. AML: CD13, CD33, CD117, MPO.",
+   "slides": [
+    43,
+    49,
+    50,
+    64,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 9-year-old boy with ALL reaches complete remission after induction chemotherapy. His cerebrospinal fluid is clear and he has no headache. The next plan includes a treatment given only to prevent relapse in the nervous system. Which treatment is this?",
+   "correct": "Intrathecal methotrexate",
+   "wrong": [
+    {
+     "t": "Intravenous vincristine",
+     "why": "It is part of induction and maintenance, but it does not protect the central nervous system."
+    },
+    {
+     "t": "Oral 6-mercaptopurine",
+     "why": "This is a maintenance drug that prevents relapse in the marrow."
+    },
+    {
+     "t": "Intravenous asparaginase",
+     "why": "It is used in induction and consolidation and acts in the plasma."
+    }
+   ],
+   "why": "Blasts can hide in the meninges, where most systemic drugs do not reach. CNS prophylaxis is therefore a separate part of ALL treatment even without symptoms. It uses intrathecal methotrexate or cytarabine, with or without cranial irradiation.",
+   "key": "ALL = induction + consolidation + maintenance + CNS prophylaxis (intrathecal methotrexate or cytarabine).",
+   "slides": [
+    27,
+    67,
+    80,
+    81
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 44-year-old man with AML finished cytarabine and daunorubicin induction four weeks ago. He feels well, and there are no blasts in his blood. Neutrophils are 2,100/µL, platelets 160,000/µL and Hb 11.2 g/dL. Which marrow result is needed to call this complete remission?",
+   "correct": "Blasts below 5% with normal cellularity",
+   "wrong": [
+    {
+     "t": "Blasts below 20% with normal cellularity",
+     "why": "20% is the WHO limit to diagnose acute leukemia, not a target of treatment."
+    },
+    {
+     "t": "Blasts below 10% with low cellularity",
+     "why": "Too many blasts remain, and normal blood formation has not returned."
+    },
+    {
+     "t": "No leukemic cells by molecular testing",
+     "why": "This describes absence of minimal residual disease, a deeper response than the definition requires."
+    }
+   ],
+   "why": "Complete remission means that visible leukemia has gone and normal blood formation is back. The limits are marrow blasts below 5%, neutrophils above 1,500, platelets above 100,000 and Hb above 10 g/dL. Disease can still be present below the level of light microscopy.",
+   "key": "Complete remission: marrow blasts <5% + recovered counts + no signs. Residual disease may still exist, so consolidate.",
+   "slides": [
+    67,
+    68
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 36-year-old woman is on day 9 of induction for AML. She has no fever and no bleeding. Vital signs are normal. Hb is 8.4 g/dL and platelets are 17,000/µL. What is the correct plan for blood products today?",
+   "correct": "No transfusion; repeat the count tomorrow",
+   "wrong": [
+    {
+     "t": "Transfuse platelets to keep above 50,000",
+     "why": "This level is used when the patient is bleeding."
+    },
+    {
+     "t": "Transfuse platelets to keep above 30,000",
+     "why": "This level is used when the patient is febrile. She has a normal temperature."
+    },
+    {
+     "t": "Transfuse red cells to keep Hb above 10",
+     "why": "The usual aim is Hb 7-8 g/dL, and hers is above this."
+    }
+   ],
+   "why": "Low counts are expected after induction. In a stable patient, platelets are kept above 10,000/µL and Hb about 7-8 g/dL. She is above both limits, so close monitoring is enough. Fever or bleeding would raise the platelet target.",
+   "key": "Platelet targets in acute leukemia: >10,000 stable; >30,000 febrile; >50,000 bleeding. Hb 7-8 g/dL.",
+   "slides": [
+    69
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 13-year-old boy treated for AML has a growing mass behind the right eye that pushes the eye forward. Biopsy shows sheets of myeloblasts that are positive for myeloperoxidase. His latest bone marrow is normal. What is this lesion?",
+   "correct": "Granulocytic sarcoma",
+   "wrong": [
+    {
+     "t": "Orbital lymphoma",
+     "why": "This would show lymphoid cells with CD20 or CD3, and myeloperoxidase would be negative."
+    },
+    {
+     "t": "Metastatic neuroblastoma",
+     "why": "It also causes proptosis in children, but these cells are neural and myeloperoxidase negative."
+    },
+    {
+     "t": "Fungal orbital abscess",
+     "why": "This is a risk in neutropenia, but biopsy would show hyphae and necrosis."
+    }
+   ],
+   "why": "Myeloblasts can form a solid tumor outside the marrow. It is also called chloroma because of its greenish color. It may appear while marrow and blood are normal, for example after treatment or transplantation.",
+   "key": "Solid mass of myeloblasts = chloroma = granulocytic (myeloid) sarcoma; marrow may be normal.",
+   "slides": [
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p005-q8"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

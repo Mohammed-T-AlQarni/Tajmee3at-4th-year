@@ -1,0 +1,428 @@
+{
+ "lecture_id": "general-surgery-05",
+ "title": "Common soft tissue infections",
+ "slide_count": 72,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 23-year-old man has many small, itchy pustules on the beard area three days after shaving. Each pustule has a hair in its centre. He is well and has no fever. Which organism is the most common cause?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "This is the main cause of erysipelas, which is a spreading plaque and not separate pustules."
+    },
+    {
+     "t": "Pseudomonas aeruginosa",
+     "why": "This causes folliculitis mainly after the use of a hot tub, not after shaving."
+    },
+    {
+     "t": "Klebsiella pneumoniae",
+     "why": "This is a gram-negative organism of some abscesses, not a usual cause at the hair follicle."
+    }
+   ],
+   "why": "Small pustules around hairs are folliculitis, a superficial infection of the hair follicle. S. aureus is the most common cause of folliculitis, furuncle, carbuncle and skin abscess.",
+   "key": "Hair follicle infection = Staphylococcus aureus, unless there was a hot tub.",
+   "slides": [
+    8,
+    11,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p046b",
+    "sh-general-surgery-18",
+    "f3-p036a-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "Four friends have itchy red papules and small pustules on the trunk and buttocks. All of them used the same hotel hot tub two days ago. They have no fever. Which organism is the most likely cause?",
+   "correct": "Pseudomonas aeruginosa",
+   "wrong": [
+    {
+     "t": "Staphylococcus aureus",
+     "why": "This is the most common cause in general, but a group of cases after a hot tub points to another organism."
+    },
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "This causes erysipelas and impetigo. It is not linked to hot tubs."
+    },
+    {
+     "t": "Clostridium perfringens",
+     "why": "This causes gas gangrene in deep muscle, with a very ill patient."
+    }
+   ],
+   "why": "This is hot tub folliculitis. Pseudomonas aeruginosa grows in warm water and infects the hair follicles of the skin that was under the water. Antibiotics are often not needed, and warm moist compresses help.",
+   "key": "Folliculitis after a hot tub = Pseudomonas aeruginosa.",
+   "slides": [
+    71
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p046b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 30-year-old overweight man has one firm, tender, red nodule 2 cm wide on the inner thigh, where the skin rubs. It started around a single hair and now extends into the subcutaneous tissue. What is the diagnosis?",
+   "correct": "Furuncle",
+   "wrong": [
+    {
+     "t": "Folliculitis",
+     "why": "This is superficial, with small pustules. It does not form a deep nodule in the subcutaneous tissue."
+    },
+    {
+     "t": "Carbuncle",
+     "why": "This involves many follicles joined together, with several sinus tracts and often fever."
+    },
+    {
+     "t": "Erysipelas",
+     "why": "This is a flat, spreading, raised-edge infection of the dermis, not a nodule around a hair."
+    }
+   ],
+   "why": "A furuncle (boil) is a deep infection of one hair follicle that extends into the subcutaneous tissue. It appears where there is friction, such as the inner thighs and axilla. Obesity, diabetes and corticosteroids increase the risk.",
+   "key": "Folliculitis = superficial. Furuncle = one deep follicle. Carbuncle = many follicles.",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-general-surgery-15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 61-year-old diabetic man has a large, painful, red and hard area on the back of the neck. Pus comes out from several openings, and he has fever and malaise. What is the most likely diagnosis?",
+   "correct": "Carbuncle",
+   "wrong": [
+    {
+     "t": "Furuncle",
+     "why": "This is an infection of one follicle, with one nodule and one point of drainage."
+    },
+    {
+     "t": "Hidradenitis",
+     "why": "This is linked to the sweat glands and is typical in the axilla and groin, not the nape of the neck."
+    },
+    {
+     "t": "Antibioma",
+     "why": "This is a tough-walled old abscess after poor drainage, without many draining openings."
+    }
+   ],
+   "why": "A carbuncle is a deep infection of multiple hair follicles that destroys the fibrous septa and makes interconnected abscesses. Multiple sinus tracts, fever and the nape of the neck in a diabetic patient are typical.",
+   "key": "Nape of neck + diabetic + many sinus openings = carbuncle.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-general-surgery-15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 57-year-old man has had a carbuncle on the upper back three times in the same place. Each time it was drained and he took oral antibiotics. What should be done to prevent it from coming back?",
+   "correct": "Wide local excision of skin and subcutaneous fat",
+   "wrong": [
+    {
+     "t": "Repeat drainage with a smaller incision each time",
+     "why": "Drainage alone has already failed. The diseased tissue with its sinus tracts is still there."
+    },
+    {
+     "t": "Long-term oral antibiotics without any surgery",
+     "why": "Antibiotics do not reach well into connected abscesses and scar tissue."
+    },
+    {
+     "t": "Warm compresses at home until it drains by itself",
+     "why": "This is the first treatment of a small furuncle, not of a recurrent carbuncle."
+    }
+   ],
+   "why": "A carbuncle has many connected pockets and sinus tracts. Treatment is incision and drainage with a careful search for loculated areas and an antibiotic against S. aureus. To prevent recurrence, the involved skin and subcutaneous fat are widely excised.",
+   "key": "Recurrent carbuncle: excise the whole area, do not only drain it.",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 26-year-old athlete has a furuncle in the axilla. He used warm compresses and an oral antibiotic against S. aureus for four days. The nodule is now larger, soft and fluctuant, but no pus has come out. What is the best next step?",
+   "correct": "Incision and drainage",
+   "wrong": [
+    {
+     "t": "A second oral antibiotic",
+     "why": "Antibiotics do not enter a closed pus collection well. The pus must come out."
+    },
+    {
+     "t": "Four more days of compresses",
+     "why": "Compresses help early drainage, but they have failed, and waiting can lead to deeper infection."
+    },
+    {
+     "t": "Wide local excision",
+     "why": "This is used to prevent recurrent carbuncle. It is too much for a single furuncle."
+    }
+   ],
+   "why": "Warm compresses and an oral anti-staphylococcal drug are the initial treatment. When the lesion does not drain by itself, incision and drainage is necessary. Poor drainage can cause recurrence and more serious infection.",
+   "key": "Where there is pus, let it out.",
+   "slides": [
+    14,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 40-year-old woman has a throbbing, fluctuant swelling in the thigh. It is incised, and thick yellow fluid is sent to the laboratory. What will the microscope mainly show?",
+   "correct": "Neutrophils, exudate and bacteria",
+   "wrong": [
+    {
+     "t": "Lymphocytes, plasma cells and fibrosis",
+     "why": "These cells are typical of chronic inflammation, not of an acute abscess."
+    },
+    {
+     "t": "Epithelioid cells and giant cells",
+     "why": "These make a granuloma, as in tuberculosis."
+    },
+    {
+     "t": "Keratin, squames and cholesterol",
+     "why": "These fill an epidermal (sebaceous) cyst, which is painless when it is not infected."
+    }
+   ],
+   "why": "An abscess is a localized collection of pus, and pus is made of neutrophils, exudate and bacteria. Enzymes from the bacteria and the white cells liquefy the tissue. The throbbing pain comes from the pressure of pus on nerve endings.",
+   "key": "Pus = neutrophils + exudate + bacteria.",
+   "slides": [
+    20,
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-general-surgery-17",
+    "pr-path1-p057-q47"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 38-year-old man who injects drugs has a red, fluctuant swelling with a necrotic centre on the forearm. It got worse after five days of oral cephalexin. He has never been admitted to hospital. Which organism is most likely?",
+   "correct": "Community-acquired MRSA",
+   "wrong": [
+    {
+     "t": "Methicillin-sensitive S. aureus",
+     "why": "This organism is usually killed by cephalexin, so the infection should have improved."
+    },
+    {
+     "t": "Group A streptococcus",
+     "why": "This gives spreading infection without pus, and it is sensitive to cephalexin."
+    },
+    {
+     "t": "Clostridium perfringens",
+     "why": "This causes gas gangrene with crepitus and a toxic patient, not a localized abscess."
+    }
+   ],
+   "why": "S. aureus is the most common cause of skin abscess. A strain that does not respond to a cephalosporin in a patient from the community suggests CA-MRSA. The abscess must be drained, and the pus must be sent for culture and sensitivity.",
+   "key": "Abscess that fails a beta-lactam: think CA-MRSA, drain and culture.",
+   "slides": [
+    5,
+    22,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p055a-2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 42-year-old man had an abscess in the buttock two months ago. It was never drained, and he took several courses of antibiotics by himself. He now has a hard lump with a thick wall at the same place, with little pain and no fever. What is it?",
+   "correct": "Antibioma",
+   "wrong": [
+    {
+     "t": "Lipoma",
+     "why": "This is a soft, slow-growing fatty lump. It does not follow an infection."
+    },
+    {
+     "t": "Carbuncle",
+     "why": "This is painful, red and draining from many openings, often with fever."
+    },
+    {
+     "t": "Epidermal cyst",
+     "why": "This is a smooth skin cyst, often with a punctum, and is not caused by untreated pus."
+    }
+   ],
+   "why": "An antibioma is a tough-walled abscess. It forms when pus is not drained, or is drained poorly, and antibiotics are used in the wrong way. The antibiotics reduce the inflammation, but the pus stays inside a thick fibrous wall.",
+   "key": "Undrained abscess + misuse of antibiotics = antibioma (tough wall).",
+   "slides": [
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-general-surgery-14"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 50-year-old woman has fever and a painful, bright red plaque on the cheek since yesterday. The plaque is raised, and you can feel exactly where it ends. There is no pus. What is the most likely diagnosis?",
+   "correct": "Erysipelas",
+   "wrong": [
+    {
+     "t": "Cellulitis",
+     "why": "This is deeper, so it is flat and its border is irregular and unclear."
+    },
+    {
+     "t": "Impetigo",
+     "why": "This gives vesicles with honey-coloured crusts, usually on the face of a child."
+    },
+    {
+     "t": "Folliculitis",
+     "why": "This gives many small pustules at the hair follicles, not one large plaque."
+    }
+   ],
+   "why": "A raised, tender, bright red area with a sharply demarcated border is erysipelas. The sharp border separates it from other skin infections. The face and legs are common sites, and the usual cause is group A beta-hemolytic streptococcus.",
+   "key": "Raised + sharp border + bright red = erysipelas (group A strep).",
+   "slides": [
+    42,
+    44,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p055a-3",
+    "sh-general-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "Erysipelas has a sharp raised edge, while cellulitis has an unclear edge. This difference comes from the depth of the infection. Which part of the skin is mainly infected in erysipelas?",
+   "correct": "Dermis and its superficial lymphatics",
+   "wrong": [
+    {
+     "t": "Epidermis only, above the basal layer",
+     "why": "This is the level of impetigo, which gives surface crusts."
+    },
+    {
+     "t": "Subcutaneous fat and its deep lymphatics",
+     "why": "This is the level of cellulitis, so the edge cannot be seen or felt clearly."
+    },
+    {
+     "t": "Deep fascia and its perforating vessels",
+     "why": "This is the level of necrotizing fasciitis, with thrombosis and dead tissue."
+    }
+   ],
+   "why": "Erysipelas is an infection of the dermis that can extend to the superficial cutaneous lymphatics. Because it is close to the surface, the swelling is raised and the border is easy to see and feel.",
+   "key": "Impetigo = epidermis. Erysipelas = dermis. Cellulitis = subcutaneous. NF = fascia.",
+   "slides": [
+    42,
+    43,
+    50,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-general-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 36-year-old man has mild erysipelas of the leg. He has no fever, is not diabetic and has no drug allergy. He can be treated at home. Which oral antibiotic is the best choice?",
+   "correct": "Amoxicillin",
+   "wrong": [
+    {
+     "t": "Metronidazole",
+     "why": "This covers anaerobes only. It has no effect on streptococci."
+    },
+    {
+     "t": "Ciprofloxacin",
+     "why": "This is mainly for gram-negative bacteria and is weak against streptococci."
+    },
+    {
+     "t": "Doxycycline",
+     "why": "This is useful for some MRSA infections, but many streptococci are resistant to it."
+    }
+   ],
+   "why": "Erysipelas is typically caused by group A beta-hemolytic streptococcus, so the antibiotic must target streptococci. Oral penicillin or amoxicillin is enough in mild cases, and IV penicillin is used in severe cases. Rest and elevation reduce the edema.",
+   "key": "Erysipelas = strep = penicillin or amoxicillin. IV penicillin if severe.",
+   "slides": [
+    44,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "For penicillin allergy the slide gives ceftriaxone or cefazolin. After a severe penicillin reaction, a non-beta-lactam such as clindamycin is the usual safe choice."
+  },
+  {
+   "n": 13,
+   "stem": "A 46-year-old man has a painful, fluctuant swelling next to the anus. He has no immune disease. Besides the usual skin bacteria, which organisms from this site should the antibiotic also cover?",
+   "correct": "Gram-negative bacilli",
+   "wrong": [
+    {
+     "t": "Atypical mycobacteria",
+     "why": "These cause slow, chronic skin infections. They are not normal bacteria of the perianal area."
+    },
+    {
+     "t": "Dermatophyte fungi",
+     "why": "These cause superficial ring-shaped skin infection, not an acute abscess."
+    },
+    {
+     "t": "Vibrio species",
+     "why": "These enter through a wound contaminated with sea water."
+    }
+   ],
+   "why": "Most skin infections come from S. aureus and beta-hemolytic streptococci. At special sites the local (indigenous) organisms take part, and in a perianal abscess these are gram-negative bacilli from the bowel. Drainage is still the main treatment.",
+   "key": "Perianal abscess: add cover for gram-negative bacilli from the bowel.",
+   "slides": [
+    5,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "f1-p032a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 71-year-old woman has red, itchy, swollen skin on both lower legs for six months, with brown colour around the ankles and varicose veins. She has no fever, and two courses of antibiotics did not help. What is the most likely diagnosis?",
+   "correct": "Venous stasis dermatitis",
+   "wrong": [
+    {
+     "t": "Bilateral leg cellulitis",
+     "why": "Cellulitis is nearly always on one side, is acute, and improves with antibiotics."
+    },
+    {
+     "t": "Recurrent leg erysipelas",
+     "why": "This gives sudden fever and a sharp raised plaque, usually on one leg."
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "why": "This gives acute swelling of one leg, not six months of itching on both sides."
+    }
+   ],
+   "why": "First decide if the lesion is on one side or both sides. Skin and soft tissue infections are usually unilateral. Bilateral redness suggests venous stasis dermatitis, peripheral artery disease or lymphedema. Varicose veins and brown skin point to the venous cause.",
+   "key": "Both legs red, no fever: think venous stasis, not infection.",
+   "slides": [
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

@@ -1,0 +1,630 @@
+{
+ "lecture_id": "pathology-b2-04",
+ "title": "Male genital system",
+ "slide_count": 74,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 39-year-old man has a painless testicular mass. The cut surface is uniform, creamy and gray-white. Microscopy shows nests of large round cells with clear cytoplasm and distinct borders, divided by thin fibrous bands full of lymphocytes. Which feature is typical of this tumor?",
+   "correct": "High sensitivity to radiation",
+   "wrong": [
+    {
+     "t": "Early blood spread to the brain",
+     "why": "This is typical of choriocarcinoma."
+    },
+    {
+     "t": "Strong staining for cytokeratin",
+     "why": "Embryonal carcinoma and yolk sac tumor are cytokeratin positive; this tumor is negative."
+    },
+    {
+     "t": "Raised serum alpha-fetoprotein",
+     "why": "AFP must be normal in the pure form; a high AFP means a yolk sac or other component."
+    }
+   ],
+   "why": "Clear \"fried egg\" cells, fibrous septa and lymphocytes are the picture of classical seminoma, the most common testicular germ cell tumor. It is the most radiosensitive testicular tumor and tends to stay localized longer than the others.",
+   "key": "Seminoma: age 35-45, clear cells + septa + lymphocytes, PLAP and OCT3/4 positive, very radiosensitive.",
+   "slides": [
+    11,
+    13,
+    14,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p076-q63",
+    "pr-path2-p076-q64",
+    "pr-path2-p079-q72"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 36-year-old man has an orchiectomy. The first sections show only classical seminoma. His serum AFP before surgery was 520 ng/mL (normal below 10) and the liver is normal. How should his tumor be managed?",
+   "correct": "As a non-seminomatous tumor",
+   "wrong": [
+    {
+     "t": "As a localized pure seminoma",
+     "why": "Pure seminoma has a normal AFP, so this label does not fit."
+    },
+    {
+     "t": "As a spermatocytic tumor",
+     "why": "This tumor has three cell sizes and all serum markers are normal."
+    },
+    {
+     "t": "As a primary testis lymphoma",
+     "why": "Lymphoma affects older men, is LCA positive and does not raise AFP."
+    }
+   ],
+   "why": "Pure seminoma does not make AFP. When AFP is high, another germ cell component is present even if the sections missed it, so the patient is treated as having a non-seminomatous tumor.",
+   "key": "Seminoma on the slide + high AFP = treat as non-seminoma.",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 28-year-old man has a poorly circumscribed testicular mass with hemorrhage and necrosis. Microscopy shows large, very pleomorphic cells with unclear borders in solid, papillary and gland-like patterns. Serum AFP and hCG are normal. Which positive stain best separates this tumor from seminoma?",
+   "correct": "CD30",
+   "wrong": [
+    {
+     "t": "PLAP",
+     "why": "Both tumors are PLAP positive."
+    },
+    {
+     "t": "OCT3/4",
+     "why": "Both tumors are OCT3/4 positive."
+    },
+    {
+     "t": "LCA",
+     "why": "LCA (CD45) marks lymphoma and is negative in both tumors."
+    }
+   ],
+   "why": "Anaplastic cells in solid, papillary and glandular patterns are embryonal carcinoma, and markers are normal when it is pure. It shares PLAP and OCT3/4 with seminoma but is also positive for CD30 and cytokeratin.",
+   "key": "Embryonal carcinoma = CD30 + cytokeratin positive; seminoma = both negative.",
+   "slides": [
+    16,
+    18,
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p020-q68",
+    "pr-path2-p077-q65",
+    "pr-path2-p078-q70"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 2-year-old boy has a painless swelling of the left testis. Serum AFP is 3,400 ng/mL. The tumor has a gelatinous cut surface and a lace-like, microcystic pattern on microscopy. Which other microscopic structure is most likely to be found?",
+   "correct": "Schiller-Duval bodies",
+   "wrong": [
+    {
+     "t": "Michaelis-Gutmann bodies",
+     "why": "These are laminated bodies in the macrophages of malakoplakia."
+    },
+    {
+     "t": "Syncytiotrophoblast cells",
+     "why": "These are found in choriocarcinoma, which raises hCG."
+    },
+    {
+     "t": "Keratin pearl formation",
+     "why": "This is a sign of squamous cell carcinoma."
+    }
+   ],
+   "why": "Yolk sac tumor is the most common testicular germ cell tumor of infants and young children, and AFP is usually high. A reticular pattern with bodies that look like primitive glomeruli confirms it.",
+   "key": "Small child + testicular mass + high AFP = yolk sac tumor; look for Schiller-Duval bodies.",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p074-q57",
+    "pr-path2-p052-q15",
+    "pr-path2-p078-q69"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 27-year-old man coughs up blood and has a severe headache. Imaging shows several lung nodules and a brain lesion. A small, soft, very hemorrhagic tumor is found in the right testis. Which serum marker is expected to be very high?",
+   "correct": "hCG",
+   "wrong": [
+    {
+     "t": "AFP",
+     "why": "It is the marker of yolk sac tumor."
+    },
+    {
+     "t": "PLAP",
+     "why": "It is raised in seminoma, which tends to stay localized for a long time."
+    },
+    {
+     "t": "PSA",
+     "why": "It is a prostate marker, for a disease of older men."
+    }
+   ],
+   "why": "A small hemorrhagic testicular tumor with early spread by blood to the lungs and brain is choriocarcinoma. It contains cytotrophoblasts and syncytiotrophoblasts, and the syncytiotrophoblasts produce hCG.",
+   "key": "Choriocarcinoma = hemorrhagic, early blood spread, very high hCG.",
+   "slides": [
+    13,
+    26,
+    27,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p077-q67"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 6-year-old boy has a firm, well-circumscribed testicular mass with solid and cystic areas. Microscopy shows only mature cartilage, respiratory-type epithelium and nerve tissue. What pattern of serum tumor markers is expected before surgery?",
+   "correct": "AFP normal, hCG normal",
+   "wrong": [
+    {
+     "t": "AFP high, hCG normal",
+     "why": "This suggests yolk sac tumor, the most common germ cell tumor at a young age."
+    },
+    {
+     "t": "AFP normal, hCG very high",
+     "why": "This suggests choriocarcinoma."
+    },
+    {
+     "t": "AFP high, hCG very high",
+     "why": "This suggests a mixed germ cell tumor with several components."
+    }
+   ],
+   "why": "Mature tissues from different germ layers make a mature teratoma, the second most common testicular tumor in children. In its pure form LDH, AFP and hCG are not raised.",
+   "key": "Teratoma: pure in children with normal markers; in adults usually mixed, often with embryonal carcinoma.",
+   "slides": [
+    29,
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p078-q68"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 54-year-old man has a slowly growing, soft testicular mass. Microscopy shows sheets of three cell types: small lymphocyte-like cells, intermediate cells and giant cells, without lymphocytes in the stroma. PLAP and OCT3/4 are negative. What is expected of this tumor?",
+   "correct": "A good prognosis without metastasis",
+   "wrong": [
+    {
+     "t": "Early spread to the lungs and the liver",
+     "why": "This is choriocarcinoma, which is hemorrhagic and hCG positive."
+    },
+    {
+     "t": "Origin from in situ germ cell neoplasia",
+     "why": "In situ neoplasia precedes most germ cell tumors, but not this one."
+    },
+    {
+     "t": "Mixture with embryonal carcinoma",
+     "why": "This tumor is not mixed with other germ cell tumors."
+    }
+   ],
+   "why": "Three cell sizes in a man of about 50 with negative germ cell markers is spermatocytic tumor. It has no lymphocytic infiltrate, no in situ neoplasia, no PLAP and practically no metastases.",
+   "key": "Spermatocytic tumor = older man, 3 cell types, markers negative, excellent outlook.",
+   "slides": [
+    32,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p079-q71"
+   ],
+   "note": "Slide 10 lists spermatocytic tumor with the non-seminomatous tumors that can be mixed. In the WHO classification it is separate from the tumors that arise from germ cell neoplasia in situ, as slide 34 describes."
+  },
+  {
+   "n": 8,
+   "stem": "A 72-year-old man has a rapidly enlarging, painless testicular mass. Microscopy shows diffuse sheets of large atypical cells growing between the tubules, without fibrous septa. PLAP, OCT3/4 and cytokeratin are negative; CD45 is positive. What is the most likely diagnosis?",
+   "correct": "Malignant lymphoma",
+   "wrong": [
+    {
+     "t": "Classical seminoma",
+     "why": "It has septa with lymphocytes, occurs around 40 and is PLAP positive."
+    },
+    {
+     "t": "Spermatocytic tumor",
+     "why": "It also affects older men, but shows three cell sizes and is CD45 negative."
+    },
+    {
+     "t": "Embryonal carcinoma",
+     "why": "It is positive for cytokeratin, CD30 and OCT3/4, in young men."
+    }
+   ],
+   "why": "Lymphoma is the most common testicular tumor in elderly men. CD45, also called leukocyte common antigen (LCA), proves that the cells are lymphoid.",
+   "key": "Testicular mass over 60 + LCA (CD45) positive = lymphoma.",
+   "slides": [
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p014-q36"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 38-year-old man has had bilateral breast enlargement for a year. A 1.4-cm mass is felt in the left testis. Testosterone and estradiol are high, while AFP and hCG are normal. Which tumor is most likely?",
+   "correct": "Leydig cell tumor",
+   "wrong": [
+    {
+     "t": "Choriocarcinoma",
+     "why": "It can cause gynecomastia, but through a very high hCG."
+    },
+    {
+     "t": "Yolk sac tumor",
+     "why": "It raises AFP and is rare in pure form in adults."
+    },
+    {
+     "t": "Classical seminoma",
+     "why": "It does not usually make sex steroids."
+    }
+   ],
+   "why": "The tumor itself makes sex hormones: testosterone and estradiol are raised without hCG. This points to the interstitial Leydig cells, a sex cord-stromal (non-germ cell) tumor.",
+   "key": "Gynecomastia + high sex steroids + normal AFP and hCG = Leydig cell tumor, sex cord-stromal.",
+   "slides": [
+    10,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p074-q56",
+    "pr-path2-p052-q14",
+    "pr-path2-p075-q60",
+    "pr-path2-p077-q66"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 34-year-old man is diagnosed with a testicular germ cell tumor and asks why he developed it. Which point in his history has the strongest link with this tumor?",
+   "correct": "Undescended testis in childhood",
+   "wrong": [
+    {
+     "t": "Mumps orchitis at the age of 15",
+     "why": "Mumps can inflame and shrink the testis, but it is not listed as a main tumor risk."
+    },
+    {
+     "t": "Anabolic steroid use for sport",
+     "why": "It causes testicular atrophy, not germ cell tumors."
+    },
+    {
+     "t": "Alcohol dependence for ten years",
+     "why": "It is another cause of testicular atrophy."
+    }
+   ],
+   "why": "Cryptorchidism has the strongest correlation with germ cell tumors, especially seminoma. An undescended testis is small, makes few sperm and may contain germ cell neoplasia in situ. Other risks are an earlier or family tumor, testicular dysgenesis and Klinefelter syndrome.",
+   "key": "Cryptorchidism: infertility is the commonest problem; it is also the strongest risk factor for germ cell tumors.",
+   "slides": [
+    7,
+    8,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 29-year-old man is seen for infertility. He is very tall, with long legs, enlarged breasts and little facial hair. Both testes are in the scrotum but have been small and firm since puberty. He takes no drugs and does not drink alcohol. What is the most likely cause of the testicular atrophy?",
+   "correct": "Klinefelter syndrome",
+   "wrong": [
+    {
+     "t": "Anabolic steroid abuse",
+     "why": "He takes no drugs, and users have large muscles."
+    },
+    {
+     "t": "Bilateral cryptorchidism",
+     "why": "Both testes are in the normal position."
+    },
+    {
+     "t": "Granulomatous orchitis",
+     "why": "It would be a painful or firm swelling in an older man, not lifelong small testes."
+    }
+   ],
+   "why": "Tall body, gynecomastia and small testes since puberty suggest a 47,XXY karyotype. Klinefelter syndrome is a cause of testicular atrophy, together with long-standing testicular disease, anabolic steroids and alcoholism.",
+   "key": "47,XXY = tall + gynecomastia + testicular atrophy + infertility, with a higher risk of germ cell tumors.",
+   "slides": [
+    9,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p007-q15"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 71-year-old man has a weak stream, hesitancy and nocturia. The prostate is smoothly enlarged and PSA is 5.6 ng/mL. Biopsy shows nodules of large glands with a double cell layer and bland stroma. In which part of the prostate does this condition mainly develop?",
+   "correct": "Transition zone",
+   "wrong": [
+    {
+     "t": "Peripheral zone",
+     "why": "Most prostatic carcinomas arise here, so they are felt on rectal examination."
+    },
+    {
+     "t": "Central zone",
+     "why": "This zone lies around the ejaculatory ducts and is seldom the origin."
+    },
+    {
+     "t": "Anterior stroma",
+     "why": "This fibromuscular part contains no glands."
+    }
+   ],
+   "why": "Nodular hyperplasia of glands and stroma forms around the proximal urethra in the transition zone, so urinary obstruction comes early. It is the most common non-cancer cause of a raised PSA and is not a risk factor for cancer.",
+   "key": "Hyperplasia = transition zone, obstruction early. Carcinoma = usually peripheral zone, silent early.",
+   "slides": [
+    35,
+    36,
+    37,
+    38,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p074-q58",
+    "pr-path2-p075-q59"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 67-year-old man has a hard nodule on rectal examination and a PSA of 13 ng/mL. Needle biopsy shows crowded small glands lined by a single cell layer with prominent nucleoli. Which immunostaining result supports carcinoma?",
+   "correct": "p63 negative around the glands",
+   "wrong": [
+    {
+     "t": "p63 positive around the glands",
+     "why": "A p63-positive basal layer means the glands are benign."
+    },
+    {
+     "t": "AMACR negative in the glands",
+     "why": "AMACR (racemase) is typically positive in malignant acini."
+    },
+    {
+     "t": "PSA negative in the glands",
+     "why": "PSA is made by both benign and malignant prostate glands."
+    }
+   ],
+   "why": "Benign prostate glands have two layers; malignant acini lose the basal layer. The basal marker p63 is therefore absent, while AMACR and PSA are positive.",
+   "key": "Prostate cancer = no basal cells: p63 negative, AMACR positive.",
+   "slides": [
+    44,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p025-q83",
+    "pr-path2-p075-q61"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A prostate biopsy from a 69-year-old man shows adenocarcinoma. About 80% of the tumor is made of small, separate, well-formed infiltrating glands. The remaining 20% shows fused and cribriform glands. What is the Gleason score?",
+   "correct": "3 + 4 = 7",
+   "wrong": [
+    {
+     "t": "4 + 3 = 7",
+     "why": "The first number is the most common pattern; here the fused glands are the minority."
+    },
+    {
+     "t": "3 + 3 = 6",
+     "why": "This would need separate glands only, without a fused or cribriform part."
+    },
+    {
+     "t": "4 + 4 = 8",
+     "why": "This would need fused, cribriform or poorly formed glands throughout."
+    }
+   ],
+   "why": "Separate small acini are pattern 3, the most common pattern. Fused, cribriform or poorly formed glands are pattern 4. The score adds the most common pattern to the second one, in that order. A lower score has a better prognosis.",
+   "key": "Gleason score = most common pattern + second pattern; separate glands 3, fused or cribriform 4.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p019-q62"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 76-year-old man has back pain. X-ray shows dense sclerotic areas in several vertebrae, and serum alkaline phosphatase is high. Bone biopsy shows metastatic adenocarcinoma. Which positive immunostain would best show that the tumor comes from the prostate?",
+   "correct": "PSA",
+   "wrong": [
+    {
+     "t": "p63",
+     "why": "It marks basal cells and is lost in prostatic carcinoma."
+    },
+    {
+     "t": "GATA3",
+     "why": "It marks urothelial carcinoma, together with CK7 and CK20."
+    },
+    {
+     "t": "CD30",
+     "why": "It marks embryonal carcinoma of the testis."
+    }
+   ],
+   "why": "Prostate cancer spreads to the spine, ribs and pelvis and makes osteoblastic (sclerotic) deposits, so alkaline phosphatase rises. PSA staining is useful to prove the origin of a metastasis.",
+   "key": "Old man + sclerotic bone lesions + high alkaline phosphatase = prostate; confirm with PSA stain.",
+   "slides": [
+    42,
+    46,
+    47,
+    69
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 46-year-old woman has had frequency and suprapubic pain for two years. Repeated urine cultures are negative and antibiotics do not help. Cystoscopy shows an ulcer in the bladder mucosa. Biopsy shows inflammation through the whole wall with fibrosis. Which cell is typically increased?",
+   "correct": "Mast cells",
+   "wrong": [
+    {
+     "t": "Eosinophils",
+     "why": "They dominate in eosinophilic cystitis, a different subtype."
+    },
+    {
+     "t": "Neutrophils",
+     "why": "They dominate in acute cystitis, usually with a positive culture."
+    },
+    {
+     "t": "Foamy macrophages",
+     "why": "Sheets of macrophages with laminated bodies suggest malakoplakia."
+    }
+   ],
+   "why": "A middle-aged woman with long-lasting symptoms, sterile urine and a mucosal (Hunner) ulcer has chronic interstitial cystitis. Transmural inflammation, fibrosis and many mast cells are typical, and treatment often fails.",
+   "key": "Interstitial cystitis = middle-aged woman, negative cultures, Hunner ulcer, mast cells.",
+   "slides": [
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p013-q32"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 55-year-old woman with repeated E. coli urinary infections has soft yellow plaques on the bladder mucosa. Biopsy shows sheets of large macrophages containing round, laminated basophilic bodies. Which defect explains these bodies?",
+   "correct": "Poor digestion of bacteria by phagocytes",
+   "wrong": [
+    {
+     "t": "Low production of antibodies by B cells",
+     "why": "This gives repeated infections but not laminated bodies in macrophages."
+    },
+    {
+     "t": "Release of histamine by mast cells",
+     "why": "Mast cells are increased in interstitial cystitis, not in this disease."
+    },
+    {
+     "t": "Change of urothelium to mucous glands",
+     "why": "This is cystitis glandularis, a metaplasia of the lining."
+    }
+   ],
+   "why": "Yellow plaques and macrophages with Michaelis-Gutmann bodies are malakoplakia. The phagocytes work poorly, so bacterial fragments stay inside lysosomes and form the laminated bodies.",
+   "key": "Malakoplakia = E. coli + yellow plaques + Michaelis-Gutmann bodies = defective phagocytosis.",
+   "slides": [
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p076-q62"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 64-year-old man has sudden painless hematuria. Transurethral resection of a bladder tumor shows high-grade urothelial carcinoma growing between the bundles of the detrusor muscle. There are no distant metastases. What is the most appropriate treatment?",
+   "correct": "Radical cystectomy",
+   "wrong": [
+    {
+     "t": "Intravesical BCG",
+     "why": "It is used after resection of tumors that have not invaded muscle."
+    },
+    {
+     "t": "Tumor fulguration",
+     "why": "It is part of conservative treatment for superficial tumors."
+    },
+    {
+     "t": "Intravesical chemotherapy",
+     "why": "It treats the surface only and does not reach muscle."
+    }
+   ],
+   "why": "Treatment depends on stage. Invasion of the muscularis propria (T2 or more) sharply lowers survival and needs radical cystectomy, with or without chemotherapy. Superficial tumors are resected and given BCG or intravesical drugs.",
+   "key": "Bladder cancer in detrusor muscle, or refractory to conservative therapy = radical cystectomy.",
+   "slides": [
+    64,
+    65
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p010-q24",
+    "pr-path2-p067-q38"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 48-year-old farmer from a rural area of the Nile valley has blood in the urine. Cystoscopy shows a large ulcerated bladder mass. Biopsy shows nests of cells with keratin pearls, next to squamous metaplasia. Which exposure most likely led to this tumor?",
+   "correct": "Schistosoma haematobium infection",
+   "wrong": [
+    {
+     "t": "Cigarette smoking for many years",
+     "why": "It is the main risk today, but for urothelial carcinoma."
+    },
+    {
+     "t": "Work with azo (aniline) dyes",
+     "why": "It increases the risk of urothelial carcinoma."
+    },
+    {
+     "t": "Cyclophosphamide treatment",
+     "why": "It causes hemorrhagic cystitis and later urothelial carcinoma."
+    }
+   ],
+   "why": "Keratin pearls mean pure squamous cell carcinoma, not the usual urothelial type. It grows in squamous metaplasia, usually caused by chronic schistosomiasis, and most cases have a poor prognosis.",
+   "key": "Bladder: smoking = urothelial carcinoma; schistosomiasis = squamous cell carcinoma as well as urothelial.",
+   "slides": [
+    58,
+    60,
+    70
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p009-q22",
+    "pr-path2-p068-q41",
+    "pr-path2-p069-q44"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 66-year-old man has a frond-like tumor on the lateral wall of the bladder. Biopsy shows coarse, often fused papillae lined by cells with marked pleomorphism, very dark nuclei and many mitoses. The basement membrane is intact. What is the diagnosis?",
+   "correct": "High-grade papillary urothelial carcinoma",
+   "wrong": [
+    {
+     "t": "Low-grade papillary urothelial carcinoma",
+     "why": "It has long, delicate, rarely fused papillae, with mild atypia and few mitoses."
+    },
+    {
+     "t": "Flat urothelial carcinoma in situ",
+     "why": "It has full-thickness atypia but no papillae."
+    },
+    {
+     "t": "Exophytic urothelial papilloma",
+     "why": "Its papillae are lined by normal-looking urothelium, typically in young men."
+    }
+   ],
+   "why": "Papillae exclude flat carcinoma in situ, and the intact basement membrane means non-invasive. Coarse fused papillae with marked atypia and frequent mitoses make it high grade.",
+   "key": "Grade papillary tumors by papillae and nuclei: delicate + mild = low grade; fused + marked = high grade.",
+   "slides": [
+    59,
+    61,
+    66,
+    67,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p020-q66"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

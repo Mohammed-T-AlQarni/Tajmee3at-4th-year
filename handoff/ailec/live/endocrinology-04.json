@@ -1,0 +1,487 @@
+{
+ "lecture_id": "endocrinology-04",
+ "title": "Calcium and phosphorus metabolism",
+ "slide_count": 64,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 63-year-old woman has tiredness, constipation and low mood for several months. She takes no medicines. Serum calcium is 11.4 mg/dL (normal 8.5-10.5), confirmed on a second sample with normal albumin. Creatinine is normal. What is the best next test?",
+   "correct": "Parathyroid hormone",
+   "wrong": [
+    {
+     "t": "PTH-related peptide",
+     "why": "It is measured when PTH is suppressed and cancer is suspected."
+    },
+    {
+     "t": "25-hydroxyvitamin D",
+     "why": "It finds vitamin D intoxication, which is looked for after a low PTH."
+    },
+    {
+     "t": "Serum free cortisol",
+     "why": "Adrenal insufficiency is a rare cause and is checked after the common ones."
+    }
+   ],
+   "why": "Hypercalcemia is confirmed, so the next question is whether PTH drives it. A high PTH means primary or tertiary hyperparathyroidism. A low PTH sends you to look for malignancy, vitamin D excess, granulomatous or endocrine disease.",
+   "key": "High calcium: PTH first. High PTH = parathyroid; low PTH = cancer, vitamin D, sarcoid.",
+   "slides": [
+    18,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p003a",
+    "sh-endocrinology-20"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 57-year-old woman has passed two kidney stones and has a wrist fracture after a minor fall. Calcium is 11.8 mg/dL (8.5-10.5), phosphate 2.0 mg/dL (2.5-4.5) and PTH 162 pg/mL (29-85). Creatinine is normal and T-score is -2.9. What is the definitive treatment?",
+   "correct": "Parathyroidectomy",
+   "wrong": [
+    {
+     "t": "Oral cinacalcet",
+     "why": "It lowers PTH by acting on the calcium sensor, but it does not remove the adenoma."
+    },
+    {
+     "t": "IV zoledronic acid",
+     "why": "It lowers calcium for a while, but the parathyroid gland keeps producing PTH."
+    },
+    {
+     "t": "Oral calcium and vitamin D",
+     "why": "This treats secondary hyperparathyroidism and could raise her calcium more."
+    }
+   ],
+   "why": "High calcium, low phosphate and high PTH with normal kidneys mean primary hyperparathyroidism, usually from a single adenoma. Stones and bone disease are complications of it. Removing the abnormal gland cures her.",
+   "key": "Ca high + phosphate low + PTH high = primary HPT = adenoma = parathyroidectomy.",
+   "slides": [
+    20,
+    21,
+    32,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p006b",
+    "b4-p005e",
+    "sh-endocrinology-17",
+    "sh-endocrine-surgery-08"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 66-year-old smoker has weight loss, thirst and confusion. Chest X-ray shows a 5 cm hilar mass. Calcium is 13.2 mg/dL (8.5-10.5), phosphate 2.3 mg/dL (2.5-4.5) and PTH 8 pg/mL (29-85). Bone scan is normal. Which substance is most likely raised?",
+   "correct": "PTH-related protein",
+   "wrong": [
+    {
+     "t": "1,25-dihydroxyvitamin D",
+     "why": "This is raised in sarcoidosis, TB and lymphoma, not usually in lung cancer."
+    },
+    {
+     "t": "25-hydroxyvitamin D",
+     "why": "This is raised in vitamin D intoxication from too many supplements."
+    },
+    {
+     "t": "Fibroblast growth factor 23",
+     "why": "This lowers phosphate and calcitriol, but it does not raise calcium."
+    }
+   ],
+   "why": "Calcium is high but PTH is suppressed, so the parathyroid glands are not the cause. The lung mass releases PTH-related protein, which acts like PTH on bone and kidney. This explains the low phosphate without bone metastases.",
+   "key": "Cancer + high Ca + LOW PTH = PTHrP. Bone deposits are the other cancer mechanism.",
+   "slides": [
+    18,
+    22,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p005d",
+    "b4-p008e-182",
+    "sh-endocrinology-18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 33-year-old woman has a dry cough and painful red nodules on her shins. Chest X-ray shows enlarged hilar nodes on both sides. Calcium is 12.1 mg/dL (8.5-10.5), PTH 11 pg/mL (29-85), and 1,25-dihydroxyvitamin D is high. After IV fluids, which drug best treats this cause?",
+   "correct": "Prednisolone",
+   "wrong": [
+    {
+     "t": "Cinacalcet",
+     "why": "It reduces PTH secretion, but her PTH is already low."
+    },
+    {
+     "t": "Denosumab",
+     "why": "It blocks bone resorption and is for refractory cases or severe renal impairment."
+    },
+    {
+     "t": "Calcitonin",
+     "why": "It acts within hours but is weak and stops working after 48 hours."
+    }
+   ],
+   "why": "Bilateral hilar nodes with erythema nodosum suggest sarcoidosis. The granulomas make extra calcitriol, so more calcium is absorbed from the gut. Glucocorticoids reduce calcitriol production and lower calcium in 2-5 days.",
+   "key": "Sarcoid, TB or lymphoma: excess calcitriol, low PTH; treat with glucocorticoids.",
+   "slides": [
+    18,
+    22,
+    27,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p009a-191"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 52-year-old man has had chronic kidney disease for 6 years and is not on dialysis. Calcium is 8.2 mg/dL (8.5-10.5), phosphate 6.0 mg/dL (2.5-4.5) and PTH 290 pg/mL (29-85). What is the best explanation for these results?",
+   "correct": "Secondary hyperparathyroidism",
+   "wrong": [
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "why": "It also follows kidney disease with a high PTH, but calcium is high."
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "why": "Calcium would be high and phosphate low."
+    },
+    {
+     "t": "Primary hypoparathyroidism",
+     "why": "Calcium is low and phosphate high here too, but PTH would be low."
+    }
+   ],
+   "why": "The failing kidney keeps phosphate and makes little calcitriol, so calcium falls. All four parathyroid glands respond by growing and producing more PTH. A high PTH with low or low-normal calcium is secondary hyperparathyroidism.",
+   "key": "High PTH + low/normal Ca = secondary HPT. Causes: CKD and vitamin D deficiency.",
+   "slides": [
+    33,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p005f",
+    "sh-endocrinology-22",
+    "b4-p034c-16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 60-year-old man has been on dialysis for 12 years. His PTH has been high for a long time. He now has bone pain and itching. Calcium is 11.6 mg/dL (8.5-10.5), phosphate 6.4 mg/dL (2.5-4.5) and PTH 980 pg/mL (29-85). What has happened to his parathyroid glands?",
+   "correct": "Autonomous hyperplasia",
+   "wrong": [
+    {
+     "t": "Compensatory hypertrophy",
+     "why": "This is the earlier, secondary stage, when calcium is still low or normal."
+    },
+    {
+     "t": "A single benign adenoma",
+     "why": "This causes primary disease, with low phosphate and working kidneys."
+    },
+    {
+     "t": "A calcium-receptor mutation",
+     "why": "This causes familial hypocalciuric hypercalcemia, a mild benign condition."
+    }
+   ],
+   "why": "After many years of stimulation the glands stop listening to calcium and secrete PTH by themselves. Calcium becomes high, phosphate stays high because the kidneys have failed, and PTH is very high. This is tertiary hyperparathyroidism, treated by parathyroidectomy.",
+   "key": "Long CKD + high Ca + very high PTH = tertiary HPT = parathyroidectomy.",
+   "slides": [
+    34,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p009a-195",
+    "b4-p008f-184",
+    "b12-p177a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 29-year-old man feels well. A routine test shows calcium of 11.0 mg/dL (8.5-10.5), and his father and sister have the same finding. PTH is 92 pg/mL (29-85) and phosphate is normal. His 24-hour urine calcium is very low. What is the best management?",
+   "correct": "Reassurance without treatment",
+   "wrong": [
+    {
+     "t": "Surgical parathyroidectomy",
+     "why": "The parathyroids are not diseased, so surgery does not correct the calcium."
+    },
+    {
+     "t": "Annual IV zoledronic acid",
+     "why": "Bone resorption is not the problem, and he has no complications."
+    },
+    {
+     "t": "Long-term oral prednisolone",
+     "why": "This is for calcitriol-driven hypercalcemia, such as sarcoidosis."
+    }
+   ],
+   "why": "High calcium, very low urine calcium and affected relatives point to familial hypocalciuric hypercalcemia. An inactive calcium-sensing receptor makes the glands and kidneys read calcium as low. It is autosomal dominant and has a benign course.",
+   "key": "High Ca + LOW urine Ca + family history = FHH. Do not operate.",
+   "slides": [
+    37
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p009a-190",
+    "sh-endocrinology-19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 70-year-old woman with breast cancer is confused and very thirsty. BP is 98/60 mmHg, pulse 112/min, and her tongue is dry. Calcium is 14.6 mg/dL (normal 8.5-10.5). ECG shows a short QT interval. She has no heart failure. What should be given first?",
+   "correct": "IV isotonic saline",
+   "wrong": [
+    {
+     "t": "IV zoledronic acid",
+     "why": "It is very effective in cancer, but it needs 2-4 days to work."
+    },
+    {
+     "t": "SC calcitonin",
+     "why": "It works within 4-6 hours but is weak. It is added to fluids, not given instead."
+    },
+    {
+     "t": "IV hydrocortisone",
+     "why": "This is preferred in vitamin D-mediated hypercalcemia, not in solid cancer."
+    }
+   ],
+   "why": "High calcium causes salt and water loss in the urine, so she is volume depleted. Low volume then stops the kidney from clearing calcium. Saline breaks this circle and is the first step, followed by calcitonin and a bisphosphonate.",
+   "key": "Severe hypercalcemia: saline first, calcitonin for hours, bisphosphonate for days.",
+   "slides": [
+    20,
+    24,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 64-year-old man has multiple bone metastases. He has received IV fluids, but calcium is still 13.4 mg/dL (normal 8.5-10.5). His eGFR is 18 mL/min/1.73 m². Which drug is the most suitable to control his calcium over the next weeks?",
+   "correct": "Denosumab",
+   "wrong": [
+    {
+     "t": "Pamidronate",
+     "why": "Bisphosphonates are contraindicated in significant renal impairment."
+    },
+    {
+     "t": "Calcitonin",
+     "why": "It starts quickly but loses its effect after 48 hours."
+    },
+    {
+     "t": "Cinacalcet",
+     "why": "It inhibits PTH secretion, so it helps in hyperparathyroidism only."
+    }
+   ],
+   "why": "His calcium comes from bone resorption by osteoclasts. A bisphosphonate would be the usual choice, but his eGFR is too low. Denosumab is used in severe renal impairment and when bisphosphonates have failed.",
+   "key": "Bisphosphonate contraindicated by poor renal function = denosumab.",
+   "slides": [
+    25,
+    26,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 27-year-old woman with celiac disease has chronic diarrhea, bone pain and tingling around the mouth. Calcium is 7.4 mg/dL (8.5-10.5), phosphate 1.9 mg/dL (2.5-4.5), PTH 210 pg/mL (29-85), and alkaline phosphatase is high. Creatinine is normal. What is the cause of her low calcium?",
+   "correct": "Vitamin D deficiency",
+   "wrong": [
+    {
+     "t": "Hypoparathyroidism",
+     "why": "PTH would be low and phosphate high."
+    },
+    {
+     "t": "Pseudohypoparathyroidism",
+     "why": "PTH is high here too, but phosphate would be high because the kidney ignores PTH."
+    },
+    {
+     "t": "Chronic kidney disease",
+     "why": "PTH is high here too, but phosphate and creatinine would be high."
+    }
+   ],
+   "why": "Malabsorption reduces vitamin D, so less calcium and phosphate are absorbed from the gut. PTH rises to compensate and makes the kidney waste phosphate. Low calcium with LOW phosphate and high PTH is the key pattern.",
+   "key": "Low Ca: phosphate low + PTH high = vitamin D deficiency; phosphate high + PTH low = hypoparathyroidism.",
+   "slides": [
+    9,
+    40,
+    61,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p003b",
+    "sh-endocrinology-21",
+    "b4-p008e-181"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 15-year-old girl has hand cramps. She is short, with a round face and short fourth metacarpals. Calcium is 6.8 mg/dL (8.5-10.5), phosphate 6.2 mg/dL (2.5-4.5) and PTH 190 pg/mL (29-85). Vitamin D and creatinine are normal. What is the underlying problem?",
+   "correct": "Resistance to PTH action",
+   "wrong": [
+    {
+     "t": "Deficiency of PTH",
+     "why": "This is hypoparathyroidism. Calcium and phosphate look the same, but PTH is low."
+    },
+    {
+     "t": "Autonomous PTH release",
+     "why": "This is tertiary hyperparathyroidism, in which calcium is high."
+    },
+    {
+     "t": "Deficiency of vitamin D",
+     "why": "PTH is high here too, but phosphate and vitamin D levels would be low."
+    }
+   ],
+   "why": "Low calcium with high phosphate looks like missing PTH, yet her PTH is high. The hormone is present but the kidney and bone do not respond. This is pseudohypoparathyroidism, and the round face and short metacarpals are typical.",
+   "key": "Low Ca + high phosphate: PTH low = hypopara; PTH high with normal kidneys = pseudohypopara.",
+   "slides": [
+    40,
+    61,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p006c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 42-year-old woman had a total thyroidectomy yesterday. She now has painful carpopedal spasm and noisy breathing. Tapping in front of her ear makes the face twitch. Calcium is 6.1 mg/dL (normal 8.5-10.5). What is the most appropriate immediate treatment?",
+   "correct": "Intravenous calcium",
+   "wrong": [
+    {
+     "t": "Oral calcium and vitamin D",
+     "why": "This suits mild or chronic hypocalcemia. It is too slow for tetany with stridor."
+    },
+    {
+     "t": "Recombinant parathyroid hormone",
+     "why": "This is an option for long-term replacement, not for an emergency."
+    },
+    {
+     "t": "Intravenous magnesium alone",
+     "why": "It is given if magnesium is also low, but it does not replace calcium."
+    }
+   ],
+   "why": "The parathyroid glands were injured or removed during surgery, so calcium fell quickly. Spasm of the hands and glottis means severe symptoms. These patients need rapid correction with IV calcium, then oral calcium and vitamin D.",
+   "key": "Tetany, stridor or seizures from low calcium = IV calcium now.",
+   "slides": [
+    42,
+    44,
+    45,
+    46,
+    52
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p008d",
+    "b4-p033b",
+    "b4-p008e-183"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 50-year-old man had neck radiotherapy 5 years ago. He has numb lips and fingers, and his hand goes into spasm when the BP cuff stays inflated for 3 minutes. PTH is 9 pg/mL (normal 29-85). Which ECG change is most likely?",
+   "correct": "Prolonged QT interval",
+   "wrong": [
+    {
+     "t": "Shortened QT interval",
+     "why": "This is the ECG change of hypercalcemia."
+    },
+    {
+     "t": "Tall, tented T waves",
+     "why": "These are the ECG change of hyperkalemia."
+    },
+    {
+     "t": "Flat T with U waves",
+     "why": "These are the ECG changes of hypokalemia."
+    }
+   ],
+   "why": "Spasm of the hand with an inflated cuff is Trousseau sign, a sign of hypocalcemia. Radiation destroyed his parathyroid glands, so PTH is low. Low calcium prolongs the QT interval, and arrhythmias can follow.",
+   "key": "Low calcium = long QT; high calcium = short QT.",
+   "slides": [
+    20,
+    42,
+    46,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p010a-199",
+    "b4-p003c-98",
+    "b4-p008a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 58-year-old man with alcohol dependence and poor diet has muscle cramps and calcium of 7.0 mg/dL (normal 8.5-10.5). He receives IV and oral calcium for 2 days, but calcium is still 7.1 mg/dL. Creatinine and vitamin D are normal. Deficiency of which substance should be corrected?",
+   "correct": "Magnesium",
+   "wrong": [
+    {
+     "t": "Phosphate",
+     "why": "Low phosphate does not cause low calcium, and extra phosphate would lower calcium more."
+    },
+    {
+     "t": "Potassium",
+     "why": "It may be low in such patients, but it does not control calcium."
+    },
+    {
+     "t": "Calcitonin",
+     "why": "This hormone lowers calcium, so giving it would make him worse."
+    }
+   ],
+   "why": "Low calcium that does not improve with calcium should make you think of low magnesium. Without magnesium the parathyroid glands cannot release or use PTH normally. Magnesium must be replaced together with calcium.",
+   "key": "Hypocalcemia not responding to calcium = check and correct magnesium.",
+   "slides": [
+    40,
+    51,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 24-year-old man started chemotherapy for aggressive lymphoma 4 days ago. He passes almost no urine. Phosphate is 11.2 mg/dL (2.5-4.5), calcium 6.9 mg/dL (8.5-10.5), and creatinine has risen from 0.9 to 4.8 mg/dL (0.7-1.3). What is the best treatment for his high phosphate?",
+   "correct": "Hemodialysis",
+   "wrong": [
+    {
+     "t": "Saline infusion",
+     "why": "It raises phosphate excretion only when renal function is intact."
+    },
+    {
+     "t": "Phosphate binders",
+     "why": "They reduce absorption from food and are used in chronic hyperphosphatemia."
+    },
+    {
+     "t": "Low-phosphate diet",
+     "why": "His phosphate comes from dying tumor cells, not from food."
+    }
+   ],
+   "why": "Chemotherapy destroyed many tumor cells, which released their phosphate. This is tumor lysis syndrome. The phosphate bound calcium and the kidneys have failed, so he cannot excrete it, and hemodialysis is needed.",
+   "key": "Acute high phosphate: kidneys working = saline; kidneys failing = hemodialysis. Chronic = diet + binders.",
+   "slides": [
+    57,
+    59,
+    60
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

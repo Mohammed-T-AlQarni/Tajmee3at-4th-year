@@ -1,0 +1,423 @@
+{
+ "lecture_id": "cardiology-02",
+ "title": "Rheumatic fever and rheumatic heart disease",
+ "slide_count": 24,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 10-year-old girl had an untreated sore throat 3 weeks ago. She now has fever, a swollen left knee that improved as her right ankle became swollen, and a new apical systolic murmur. Which mechanism best explains the damage to her heart?",
+   "correct": "Antibodies that cross-react with heart tissue",
+   "wrong": [
+    {
+     "t": "Direct invasion of the valves by bacteria",
+     "why": "This happens in infective endocarditis; in rheumatic fever the streptococci stay in the throat."
+    },
+    {
+     "t": "An IgE-mediated reaction to streptococci",
+     "why": "IgE reactions cause urticaria and anaphylaxis within minutes, not carditis after weeks."
+    },
+    {
+     "t": "Septic emboli spreading from the tonsils",
+     "why": "Septic emboli would give a very ill patient with positive blood cultures and abscesses."
+    }
+   ],
+   "why": "Migratory arthritis and carditis 1-3 weeks after pharyngitis suggest acute rheumatic fever. Streptococcal antigens resemble antigens of heart and connective tissue. Antibodies made against the bacteria therefore also attack the heart.",
+   "key": "Rheumatic fever is an immune cross-reaction after group A streptococcal pharyngitis, not an infection of the heart.",
+   "slides": [
+    2,
+    5
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p042-q1",
+    "pr-path1-p035-q16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 12-year-old boy from a low-risk population has a raised anti-streptolysin O titre after a sore throat. He has fever of 38.7 °C, a high CRP and pain in both knees without any swelling. The heart and skin are normal. What is still needed to diagnose acute rheumatic fever by the revised Jones criteria?",
+   "correct": "One major criterion",
+   "wrong": [
+    {
+     "t": "One more minor criterion",
+     "why": "Adding minor criteria is not enough, because at least one major criterion must be present."
+    },
+    {
+     "t": "Two more minor criteria",
+     "why": "He already has enough minor criteria; the missing part is a major one."
+    },
+    {
+     "t": "Three major criteria",
+     "why": "Two major criteria are enough alone, or one major with two minor criteria."
+    }
+   ],
+   "why": "Fever, raised CRP and arthralgia are all minor criteria, and evidence of streptococcal infection is present. Diagnosis needs two major, or one major plus two minor criteria. He has no major criterion yet, because joint pain without swelling is arthralgia, not arthritis.",
+   "key": "Arthralgia is minor, arthritis is major: 2 major, or 1 major + 2 minor, plus strep evidence.",
+   "slides": [
+    5,
+    11,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p214c",
+    "pr-path1-p010-q27"
+   ],
+   "note": "The 2015 AHA revision of the Jones criteria counts polyarthralgia as a major criterion in moderate- and high-risk populations. The slide does not make this distinction."
+  },
+  {
+   "n": 3,
+   "stem": "An 11-year-old girl has had sudden, purposeless movements of her hands and face for 2 weeks and cries easily. Her mother recalls a severe sore throat about 6 months ago. What do you expect to find in this patient?",
+   "correct": "A normal ESR and no arthritis",
+   "wrong": [
+    {
+     "t": "A high ESR and swollen knees",
+     "why": "These belong to the early stage; chorea appears months later, when inflammation has settled."
+    },
+    {
+     "t": "A low ASOT and joint deformity",
+     "why": "Rheumatic arthritis leaves no deformity, so this does not fit."
+    },
+    {
+     "t": "A high ESR and lifelong tremor",
+     "why": "Chorea is self-limiting, and the ESR is not raised at this late stage."
+    }
+   ],
+   "why": "Involuntary movements with emotional instability in a girl after streptococcal infection suggest Sydenham's chorea. It appears very late, at about 6 months. By then arthritis is absent and the ESR is not raised.",
+   "key": "Sydenham's chorea: girls, about 6 months late, no arthritis, ESR not raised, self-limiting.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path1-p035-q16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 9-year-old boy with fever and a new murmur has a rash on his trunk and upper arms. There are pink rings with clear centres that are not itchy or painful. They blanch on pressure and change from hour to hour. What is this rash?",
+   "correct": "Erythema marginatum",
+   "wrong": [
+    {
+     "t": "Erythema nodosum",
+     "why": "These are painful, tender red nodules, usually on the shins."
+    },
+    {
+     "t": "Erythema multiforme",
+     "why": "These are target lesions, often on the hands, and they stay fixed for days."
+    },
+    {
+     "t": "Erythema migrans",
+     "why": "This expanding ring follows a tick bite in Lyme disease and is usually a single lesion."
+    }
+   ],
+   "why": "In erythema marginatum the margin advances while the centre clears. It affects the trunk and proximal limbs, and it is non-pruritic, painless and evanescent. It is a major Jones criterion associated with carditis.",
+   "key": "Evanescent, non-itchy rings on the trunk = erythema marginatum, a major criterion.",
+   "slides": [
+    10
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path1-p010-q27"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 13-year-old boy with acute rheumatic carditis has a soft mid-diastolic murmur at the apex. Six weeks later he is well and the murmur has disappeared. What was the most likely cause of this murmur?",
+   "correct": "Oedema of the mitral valve cusps",
+   "wrong": [
+    {
+     "t": "Fibrosis of the mitral valve cusps",
+     "why": "Fibrosis causes permanent stenosis later in life, so the murmur would not disappear."
+    },
+    {
+     "t": "Perforation of the aortic cusps",
+     "why": "This would cause an early diastolic murmur of aortic regurgitation."
+    },
+    {
+     "t": "Adhesion of the pericardial layers",
+     "why": "Adhesive pericarditis is rare and does not cause a mid-diastolic murmur."
+    }
+   ],
+   "why": "This is the Carey-Coombs murmur. Swollen mitral cusps cause a relative stenosis in the acute stage only. When the oedema settles, the murmur goes away.",
+   "key": "Carey-Coombs = temporary mid-diastolic murmur from oedematous mitral cusps in acute carditis.",
+   "slides": [
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 21-year-old man has acute rheumatic fever with hot, swollen and very painful knees and wrists. His parents are worried that he will have crippled joints. What should you tell them about the joints?",
+   "correct": "They will recover fully without deformity",
+   "wrong": [
+    {
+     "t": "They will be stiff every morning for years",
+     "why": "Long-lasting morning stiffness suggests rheumatoid arthritis, not rheumatic fever."
+    },
+    {
+     "t": "They will slowly lose cartilage and bone",
+     "why": "Rheumatic arthritis is an exudative process and does not erode the joint."
+    },
+    {
+     "t": "They will improve only with steroid tablets",
+     "why": "The arthritis settles by itself or responds dramatically to salicylates."
+    }
+   ],
+   "why": "Rheumatic arthritis moves between big joints and leaves each joint completely normal after a few days. The lesion is exudative and heals without scarring. It responds dramatically to salicylates.",
+   "key": "Rheumatic fever licks the joints but bites the heart.",
+   "slides": [
+    4,
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p213e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A pathologist studies heart tissue from a young woman who died of severe rheumatic carditis. Which lesion explains why this disease can leave permanent valve damage?",
+   "correct": "Aschoff nodules that heal by fibrosis",
+   "wrong": [
+    {
+     "t": "Serous exudates that heal by resorption",
+     "why": "Exudative lesions affect serous membranes and mostly heal without scarring."
+    },
+    {
+     "t": "Caseating granulomas with calcification",
+     "why": "Caseation is typical of tuberculosis, not of rheumatic fever."
+    },
+    {
+     "t": "Bacterial vegetations that destroy cusps",
+     "why": "These occur in infective endocarditis, where live bacteria grow on the valve."
+    }
+   ],
+   "why": "Rheumatic fever has two tissue reactions. The exudative one affects serous membranes and leaves no scar. The proliferative one (Aschoff nodules) affects the heart and heals by fibrosis, which deforms the valves.",
+   "key": "Exudative = joints, no scar. Proliferative (Aschoff) = heart, fibrosis.",
+   "slides": [
+    4
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p060-q66"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 14-year-old girl has fever, migratory arthritis and carditis that started 3 weeks after a sore throat. A throat culture is negative. Which test is the most useful to show that she had a recent streptococcal infection?",
+   "correct": "Anti-streptolysin O titre",
+   "wrong": [
+    {
+     "t": "Erythrocyte sedimentation rate",
+     "why": "It is markedly raised and useful for follow-up, but it is not specific for streptococci."
+    },
+    {
+     "t": "C-reactive protein level",
+     "why": "It only shows inflammation and does not prove streptococcal infection."
+    },
+    {
+     "t": "Polymorph leucocyte count",
+     "why": "Leucocytosis occurs in many infections and inflammatory diseases."
+    }
+   ],
+   "why": "Throat culture is positive in only a few cases by the time rheumatic fever appears. The ASO titre is raised in about 80% of cases and shows recent streptococcal infection. ESR and CRP are minor criteria, not streptococcal evidence.",
+   "key": "Strep evidence = ASOT, positive culture, rapid antigen test or recent scarlet fever; not ESR or CRP.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p214c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 19-year-old man has acute rheumatic fever with fever and painful swelling of the knees and ankles. Examination, ECG and echocardiography show no carditis. He has no contraindication to any drug. Besides antibiotics, which treatment is the first choice?",
+   "correct": "High-dose aspirin",
+   "wrong": [
+    {
+     "t": "Oral prednisolone",
+     "why": "Steroids are kept for carditis or when salicylates fail or are not tolerated."
+    },
+    {
+     "t": "Oral methotrexate",
+     "why": "This is used in rheumatoid arthritis and has no role in rheumatic fever."
+    },
+    {
+     "t": "Low-dose colchicine",
+     "why": "This is used in gout and pericarditis, not for rheumatic arthritis."
+    }
+   ],
+   "why": "Aspirin is indicated in rheumatic fever without carditis or with only mild carditis. The arthritis usually improves dramatically. Steroids are chosen when there is significant carditis.",
+   "key": "No carditis or mild carditis: aspirin. Real carditis: steroid.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p214c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 12-year-old boy with acute rheumatic fever has a heart rate of 135/min, basal crackles, an enlarged heart and mitral regurgitation on echocardiography. Diuretics and penicillin have been started. Which anti-inflammatory treatment is most appropriate?",
+   "correct": "Prednisolone 2 mg/kg/day",
+   "wrong": [
+    {
+     "t": "Aspirin 60 mg/kg/day",
+     "why": "Aspirin alone is for cases without carditis or with mild carditis; he has carditis with heart failure."
+    },
+    {
+     "t": "Ibuprofen 30 mg/kg/day",
+     "why": "This is not the recommended drug here, and NSAIDs can worsen heart failure."
+    },
+    {
+     "t": "Azathioprine 2 mg/kg/day",
+     "why": "This immunosuppressant is not used for acute rheumatic carditis."
+    }
+   ],
+   "why": "Cardiac enlargement and heart failure show severe rheumatic carditis, which is the indication for steroids. After 3 weeks they are withdrawn slowly. Aspirin is given during and after the withdrawal.",
+   "key": "Rheumatic carditis with failure: steroid 2 mg/kg/day, then taper with aspirin cover.",
+   "slides": [
+    8,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p214c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 13-year-old girl has recovered from her first attack of acute rheumatic fever. She has no drug allergy. Which plan best protects her against another attack?",
+   "correct": "Benzathine penicillin IM every 3-4 weeks",
+   "wrong": [
+    {
+     "t": "Aspirin tablets daily for the next 5 years",
+     "why": "Aspirin treats inflammation but does not prevent a new streptococcal infection."
+    },
+    {
+     "t": "Amoxicillin only before each dental visit",
+     "why": "This is prophylaxis for infective endocarditis, not for rheumatic fever."
+    },
+    {
+     "t": "Prednisolone at the start of a sore throat",
+     "why": "Steroids do not eradicate streptococci and do not prevent recurrence."
+    }
+   ],
+   "why": "Each new streptococcal throat infection can cause another attack and more valve damage. Secondary prevention is long-acting penicillin, 1,200,000 units by IM injection every 3-4 weeks.",
+   "key": "Secondary prevention of rheumatic fever = benzathine penicillin IM every 3-4 weeks.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p306e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 14-year-old boy had acute rheumatic fever with carditis. One year later, echocardiography still shows moderate mitral regurgitation. Until what age should he continue benzathine penicillin, as a minimum?",
+   "correct": "Until 40 years of age",
+   "wrong": [
+    {
+     "t": "Until 19 years of age",
+     "why": "This is 5 years after the attack, which applies only to patients without carditis (or until 21 if longer)."
+    },
+    {
+     "t": "Until 21 years of age",
+     "why": "This is the age limit when no valve disease remains."
+    },
+    {
+     "t": "Until 24 years of age",
+     "why": "This is 10 years after the attack, but the longer of the two periods must be used."
+    }
+   ],
+   "why": "He has carditis with residual valve disease. The duration is 10 years or until 40 years of age, whichever is longer. For a 14-year-old that means until 40, and sometimes for life.",
+   "key": "No carditis: 5 y or 21. Carditis healed: 10 y or 21. Valve disease left: 10 y or 40. Take the longer.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p306e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "An 18-year-old man has his first attack of rheumatic fever with arthritis and fever. Repeated examination and echocardiography show no carditis. He takes penicillin injections and has no further attack. When can prophylaxis be stopped at the earliest?",
+   "correct": "At 23 years of age",
+   "wrong": [
+    {
+     "t": "At 21 years of age",
+     "why": "This is only 3 years after the attack, and the longer of the two periods applies."
+    },
+    {
+     "t": "At 28 years of age",
+     "why": "Ten years is the duration for patients who had carditis."
+    },
+    {
+     "t": "At 40 years of age",
+     "why": "This limit is for patients with residual valve disease."
+    }
+   ],
+   "why": "Without carditis the duration is 5 years or until 21 years of age, whichever is longer. Five years after an attack at 18 is 23 years, which is later than 21.",
+   "key": "Without carditis: 5 years or age 21, whichever is LONGER.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p306e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 46-year-old woman was kept in bed for weeks with rheumatic fever when she was a child. She now has slowly progressive exertional dyspnoea. Which heart valve is the most likely to be diseased?",
+   "correct": "Mitral valve",
+   "wrong": [
+    {
+     "t": "Aortic valve",
+     "why": "It is the second most often affected valve, after the mitral valve."
+    },
+    {
+     "t": "Tricuspid valve",
+     "why": "Right-sided valves are affected much less often than left-sided ones."
+    },
+    {
+     "t": "Pulmonary valve",
+     "why": "It is the least likely valve to be damaged by rheumatic fever."
+    }
+   ],
+   "why": "Rheumatic valvulitis affects the left side of the heart more, first the mitral and then the aortic valve. Healing by fibrosis can cause stenosis, regurgitation or both many years later.",
+   "key": "Rheumatic valve disease: mitral first, then aortic.",
+   "slides": [
+    8,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p012a"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 14
+}

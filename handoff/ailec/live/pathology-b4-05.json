@@ -1,0 +1,612 @@
+{
+ "lecture_id": "pathology-b4-05",
+ "title": "Endocrine Pancreas, Adrenal Gland and MEN Syndromes",
+ "slide_count": 45,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 62-year-old obese man had type 2 diabetes for 15 years and died of a heart attack. In the pancreas, many islets contain pink homogeneous material between the cells. It turns red with Congo red and shows apple-green birefringence. What is this material?",
+   "correct": "Amyloid",
+   "wrong": [
+    {
+     "t": "Collagen",
+     "why": "Fibrosis can occur in diabetic islets, but collagen does not give apple-green birefringence with Congo red."
+    },
+    {
+     "t": "Iron pigment",
+     "why": "Iron collects in the pancreas in hemochromatosis. It is brown and is not a Congo red-positive material."
+    },
+    {
+     "t": "Glycogen",
+     "why": "Glycogen is not the material described in these islets, and it does not stain with Congo red."
+    }
+   ],
+   "why": "Amyloid between the islet cells is the typical islet change of type 2 diabetes. It looks pink on H&E, stains with Congo red and gives apple-green birefringence. Lymphocytes, fewer islets and beta cell degranulation are changes of type 1.",
+   "key": "Type 2 diabetes → islet amyloid. Type 1 diabetes → insulitis.",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p029-q101",
+    "pr-path4-p028-q95",
+    "pr-path4-p071-q42",
+    "pr-path4-p015-q51"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 9-year-old thin girl has polyuria, thirst and weight loss for 3 weeks. Blood glucose is 27 mmol/L (normal 3.9-5.5), and she has antibodies against beta cells. Which change would be expected in her pancreatic islets?",
+   "correct": "Lymphocytic infiltrate with loss of beta cells",
+   "wrong": [
+    {
+     "t": "Amyloid deposits between the islet cells",
+     "why": "This is the change of type 2 diabetes, which is seen mostly in adults."
+    },
+    {
+     "t": "Increase in the number and size of islets",
+     "why": "In this disease the number and size of islets decrease, not increase."
+    },
+    {
+     "t": "Encapsulated nest of uniform beta cells",
+     "why": "This is an islet cell adenoma such as insulinoma, which causes low glucose."
+    }
+   ],
+   "why": "A thin child with rapid symptoms and antibodies against beta cells has type 1 diabetes. The islets show insulitis (lymphocytes and edema), beta cell degranulation with depleted insulin stores, and later fewer and smaller islets.",
+   "key": "Type 1: insulitis, beta cell degranulation, fewer and smaller islets.",
+   "slides": [
+    32,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p073-q47",
+    "pr-path4-p029-q101"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 24-year-old man has repeated attacks of confusion with low blood glucose. He also has high calcium with high PTH, and endoscopy shows several duodenal ulcers. MRI shows a small pituitary adenoma. Which syndrome explains all these findings?",
+   "correct": "MEN 1",
+   "wrong": [
+    {
+     "t": "MEN 2A",
+     "why": "It combines medullary thyroid carcinoma, pheochromocytoma and parathyroid hyperplasia, without peptic ulcers."
+    },
+    {
+     "t": "MEN 2B",
+     "why": "It has the MEN 2 tumors with mucocutaneous neuromas of the lips, tongue and eyelids."
+    },
+    {
+     "t": "VHL disease",
+     "why": "Von Hippel-Lindau disease is on the slides as a familial cause of pheochromocytoma, not of pituitary and parathyroid disease."
+    }
+   ],
+   "why": "MEN 1 (Wermer syndrome) affects the three Ps: parathyroid (95%), pancreas (40%) and pituitary (30%). The pancreatic tumors can be insulinoma, which explains the low glucose, or gastrinoma, which explains the ulcers.",
+   "key": "MEN 1 = parathyroid + pancreas + pituitary, with peptic ulcers.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p028-q96"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 30-year-old woman has a right adrenal pheochromocytoma. Calcium is 2.85 mmol/L (normal 2.1-2.6) with high PTH. Her mother died of a thyroid tumor. Which tumor is present in nearly all patients with her syndrome and must be looked for?",
+   "correct": "Medullary thyroid carcinoma",
+   "wrong": [
+    {
+     "t": "Pituitary prolactin adenoma",
+     "why": "Pituitary adenoma is part of MEN 1, found in about 30% of those patients."
+    },
+    {
+     "t": "Pancreatic islet cell adenoma",
+     "why": "Islet cell tumors belong to MEN 1. They cause hypoglycemia or peptic ulcers."
+    },
+    {
+     "t": "Papillary thyroid carcinoma",
+     "why": "It is the commonest thyroid cancer in general, but it is not the thyroid tumor of the MEN syndromes."
+    }
+   ],
+   "why": "Pheochromocytoma with parathyroid disease indicates MEN 2A (Sipple syndrome). The figures on the slide are medullary thyroid carcinoma 100%, pheochromocytoma 50% and parathyroid hyperplasia 33%.",
+   "key": "MEN 2A: medullary thyroid carcinoma in about 100%.",
+   "slides": [
+    21,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p069-q35",
+    "sh-endocrine-surgery-05",
+    "g3-p033a-8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 48-year-old man has severe upper abdominal pain and diarrhea. Endoscopy shows many ulcers in the duodenum and proximal jejunum that did not heal with treatment. CT shows a 2.5 cm pancreatic mass. What is correct about this pancreatic tumor?",
+   "correct": "It secretes gastrin and is often malignant",
+   "wrong": [
+    {
+     "t": "It secretes gastrin and is rarely malignant",
+     "why": "The hormone is right, but 60-90% of these tumors are malignant."
+    },
+    {
+     "t": "It secretes insulin and is rarely malignant",
+     "why": "Insulinoma (5-10% malignant) causes low glucose with confusion, not peptic ulcers."
+    },
+    {
+     "t": "It secretes glucagon and is often malignant",
+     "why": "Glucagonoma causes mild diabetes, anemia and a necrotizing skin rash."
+    }
+   ],
+   "why": "Multiple ulcers, also in unusual sites such as the jejunum, with a pancreatic mass indicate Zollinger-Ellison syndrome from a gastrinoma. Gastrin causes gastric hyperacidity. On the slide, 60-90% of gastrinomas are malignant.",
+   "key": "Many resistant ulcers + pancreatic mass = gastrinoma; 60-90% malignant.",
+   "slides": [
+    27,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p004-q7",
+    "pr-path4-p074-q49"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 40-year-old woman becomes confused and sweaty when she misses breakfast, and she recovers after drinking juice. During an attack glucose is 2.1 mmol/L (normal 3.9-5.5). A 1.3 cm well-defined nodule is removed from the pancreas. From which cells did it arise?",
+   "correct": "Beta cells",
+   "wrong": [
+    {
+     "t": "Alpha cells",
+     "why": "They produce glucagon, so a tumor of these cells raises blood glucose."
+    },
+    {
+     "t": "Delta cells",
+     "why": "They produce somatostatin. Their tumor gives diabetes, steatorrhea and low gastric acid."
+    },
+    {
+     "t": "G cells",
+     "why": "They produce gastrin, so their tumor causes gastric hyperacidity and ulcers."
+    }
+   ],
+   "why": "Attacks of hypoglycemia with confusion that improve with sugar, together with a pancreatic nodule, indicate insulinoma, a tumor of beta cells. Only 5-10% are malignant, and tumors smaller than 2 cm usually behave in a benign way.",
+   "key": "Insulinoma: beta cells, hypoglycemia, confusion, 5-10% malignant.",
+   "slides": [
+    27,
+    28,
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 56-year-old woman has newly diagnosed mild diabetes. She also has anemia and a painful red rash on the groin and legs with areas of skin necrosis. CT shows a mass in the tail of the pancreas. What is the most likely tumor?",
+   "correct": "Glucagonoma",
+   "wrong": [
+    {
+     "t": "Somatostatinoma",
+     "why": "It also causes diabetes, but with steatorrhea and low gastric acid, not with a necrotic rash."
+    },
+    {
+     "t": "Insulinoma",
+     "why": "It lowers blood glucose and causes confusion or loss of consciousness."
+    },
+    {
+     "t": "Gastrinoma",
+     "why": "It causes gastric hyperacidity and peptic ulcers and does not cause diabetes."
+    }
+   ],
+   "why": "Mild diabetes, anemia and necrotizing skin erythema are the triad on the slide for glucagonoma, a tumor of alpha cells. Glucagon raises blood glucose, so this is a form of secondary diabetes.",
+   "key": "Glucagonoma: mild diabetes + anemia + necrotizing skin erythema.",
+   "slides": [
+    27,
+    29,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p073-q48"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 52-year-old man with a lifelong anemia has received blood transfusions many times. He now has gray-bronze skin, joint pain, an enlarged liver and new diabetes. Liver biopsy shows brown granules in Kupffer cells and hepatocytes. What is the cause of his diabetes?",
+   "correct": "Iron deposition in the pancreas",
+   "wrong": [
+    {
+     "t": "Amyloid deposition in the islets",
+     "why": "This is the islet change of type 2 diabetes. It does not explain the skin and liver findings."
+    },
+    {
+     "t": "Autoimmune attack on the islets",
+     "why": "This is type 1 diabetes, which has insulitis and no liver pigment."
+    },
+    {
+     "t": "Cortisol excess from the adrenals",
+     "why": "Cushing syndrome can cause diabetes, but with central obesity and striae, not bronze skin."
+    }
+   ],
+   "why": "Repeated transfusions overload the body with iron (acquired hemochromatosis, or hemosiderosis). Iron collects in the liver, heart, pancreas, joints and skin. Damage to the pancreas causes secondary diabetes.",
+   "key": "Bronze skin + liver disease + diabetes + many transfusions = iron overload.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p026-q90",
+    "pr-path4-p025-q85"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 31-year-old woman has 6 months of fatigue, vomiting and weight loss. Her face and nipples have become darker. BP is 86/54 mmHg, glucose is 3.1 mmol/L (normal 3.9-5.5) and ACTH is 290 pg/mL (normal 10-60). Both adrenals are small and shrunken. What is the most common cause of this disease?",
+   "correct": "Autoimmune destruction of the cortex",
+   "wrong": [
+    {
+     "t": "Tuberculous infection of the glands",
+     "why": "TB is a known cause of Addison disease, but it is less common than autoimmune adrenalitis."
+    },
+    {
+     "t": "Metastatic cancer in the glands",
+     "why": "Lung and breast cancers can spread to the adrenals, but this is less common, and glands would not be shrunken."
+    },
+    {
+     "t": "Ischemic necrosis of the pituitary",
+     "why": "This gives secondary insufficiency, with low ACTH and no skin darkening."
+    }
+   ],
+   "why": "Weakness, weight loss, hyperpigmentation, low pressure and high ACTH indicate chronic primary adrenal insufficiency (Addison disease). Autoimmune adrenalitis causes 60-70% of cases and leaves small, flattened glands with cortical atrophy and an intact medulla.",
+   "key": "Addison disease: commonest cause is autoimmune adrenalitis (60-70%).",
+   "slides": [
+    14,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p028-q97",
+    "pr-path4-p006-q12",
+    "pr-path4-p051-q16",
+    "b4-p022c-22"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "Two patients have fatigue, low blood pressure and low cortisol. The first has dark skin over the face and areola. The second, who had severe bleeding at delivery, has no skin change. What explains the difference in skin color?",
+   "correct": "ACTH and MSH are high only in the first patient",
+   "wrong": [
+    {
+     "t": "ACTH and MSH are high only in the second patient",
+     "why": "After pituitary necrosis these hormones fall, so the skin does not become darker."
+    },
+    {
+     "t": "Aldosterone is high only in the first patient",
+     "why": "Aldosterone is low in primary disease, which contributes to hypotension. It does not color the skin."
+    },
+    {
+     "t": "Iron is deposited only in the first patient",
+     "why": "Iron overload gives bronze skin with liver disease, but it is not the usual cause of pigmentation here."
+    }
+   ],
+   "why": "In primary adrenal disease, low cortisol removes the feedback on the pituitary, so ACTH and MSH rise and the skin darkens. The second patient has Sheehan syndrome, a secondary cause with low ACTH and MSH, so there is no hyperpigmentation.",
+   "key": "Hyperpigmentation = primary adrenal insufficiency (high ACTH and MSH).",
+   "slides": [
+    14,
+    17
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 17-year-old boy has fever, neck stiffness and widespread purpura. Within hours he develops shock and disseminated intravascular coagulation, and he dies. What is the most likely finding in his adrenal glands at autopsy?",
+   "correct": "Massive hemorrhage",
+   "wrong": [
+    {
+     "t": "Lymphocytic atrophy",
+     "why": "This is chronic autoimmune adrenalitis, which develops over months and not within hours."
+    },
+    {
+     "t": "Diffuse hyperplasia",
+     "why": "This results from long stimulation by ACTH, as in Cushing disease."
+    },
+    {
+     "t": "Granulomatous necrosis",
+     "why": "This would suggest tuberculosis, a chronic cause of Addison disease."
+    }
+   ],
+   "why": "Overwhelming sepsis, commonly meningitis, with purpura, DIC and shock is Waterhouse-Friderichsen syndrome. Endotoxin damages vessels and one or both adrenals fill with blood, which causes acute adrenal insufficiency.",
+   "key": "Meningitis + purpura + shock → Waterhouse-Friderichsen = adrenal hemorrhage.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 45-year-old woman took prednisolone daily for 3 years and developed a round face and striae. She stops the tablets suddenly. Two days later she has vomiting, hypotension and low glucose. What is the expected state of her adrenal glands?",
+   "correct": "Atrophy of both cortices",
+   "wrong": [
+    {
+     "t": "Hyperplasia of both cortices",
+     "why": "This occurs when ACTH is high, for example from a pituitary or lung tumor."
+    },
+    {
+     "t": "Hemorrhage in both medullae",
+     "why": "Hemorrhage causes adrenal crisis in severe sepsis or with anticoagulants, not after steroid tablets."
+    },
+    {
+     "t": "Adenoma in one cortex",
+     "why": "An adrenal adenoma can cause Cushing syndrome, but the drug explains her features."
+    }
+   ],
+   "why": "External steroids are the commonest cause of Cushing syndrome. They suppress ACTH, so both adrenal cortices atrophy. When the drug stops suddenly, the atrophic glands cannot make enough cortisol and an adrenal crisis follows.",
+   "key": "Long-term steroids → low ACTH → bilateral cortical atrophy → crisis if stopped suddenly.",
+   "slides": [
+    10,
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 64-year-old smoker has weakness, high blood glucose and bruising. Cortisol is high and ACTH is 320 pg/mL (normal 10-60). Pituitary MRI is normal. Chest CT shows a central lung mass, and biopsy shows small cell carcinoma. What would the adrenals show?",
+   "correct": "Bilateral diffuse hyperplasia",
+   "wrong": [
+    {
+     "t": "Bilateral cortical atrophy",
+     "why": "This needs low ACTH, as in treatment with external steroids."
+    },
+    {
+     "t": "Unilateral cortical adenoma",
+     "why": "A cortisol-producing adenoma would suppress ACTH, but his ACTH is very high."
+    },
+    {
+     "t": "Unilateral medullary tumor",
+     "why": "Pheochromocytoma secretes catecholamines and causes hypertension with palpitations."
+    }
+   ],
+   "why": "Small cell lung carcinoma can secrete ACTH, which is paraneoplastic Cushing syndrome. Carcinoid and medullary thyroid carcinoma can do the same. High ACTH from any source stimulates both adrenal cortices and makes them hyperplastic.",
+   "key": "High ACTH (pituitary or ectopic) → both adrenals enlarge. External steroids → both shrink.",
+   "slides": [
+    8,
+    10
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 39-year-old man has blood pressure of 172/104 mmHg on three visits and muscle weakness. Potassium is 2.8 mmol/L (normal 3.5-5.0) and renin is low. CT shows a solitary 1.5 cm nodule in the left adrenal. Which treatment fits the most likely cause?",
+   "correct": "Surgical removal of the lesion",
+   "wrong": [
+    {
+     "t": "Long-term medical treatment alone",
+     "why": "This is the approach on the slides for bilateral adrenal hyperplasia, not for a solitary adenoma."
+    },
+    {
+     "t": "Removal of the pituitary gland",
+     "why": "The pituitary is not the source here. It is treated in Cushing disease."
+    },
+    {
+     "t": "Improvement of renal blood flow",
+     "why": "Low renal perfusion causes secondary hyperaldosteronism, in which renin is high."
+    }
+   ],
+   "why": "Hypertension with low potassium and low renin is primary hyperaldosteronism. A solitary encapsulated adenoma smaller than 2 cm (Conn syndrome) causes about 80% of cases on the slide and is treated by surgery.",
+   "key": "Hypertension + hypokalemia + adrenal nodule = Conn syndrome → surgery.",
+   "slides": [
+    7,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Newer studies show that bilateral disease is at least as common as a single adenoma. The slide figure (80% adenoma) is the older teaching."
+  },
+  {
+   "n": 15,
+   "stem": "A 42-year-old woman has attacks of severe headache, palpitations and sweating with blood pressure of 210/120 mmHg. Urinary vanillylmandelic acid is high. The adrenal tumor shows nests of cells separated by a rich network of fine vessels. From which cells does it arise?",
+   "correct": "Chromaffin cells",
+   "wrong": [
+    {
+     "t": "Zona fasciculata cells",
+     "why": "These cortical cells make cortisol, so their tumor gives Cushing syndrome."
+    },
+    {
+     "t": "Zona glomerulosa cells",
+     "why": "These cortical cells make aldosterone. Their tumor gives hypertension with low potassium."
+    },
+    {
+     "t": "Sympathetic ganglion cells",
+     "why": "These are seen in ganglioneuroblastoma, a tumor of young children."
+    }
+   ],
+   "why": "Paroxysmal hypertension with high urinary catecholamine metabolites indicates pheochromocytoma. The nests are called zellballen. The tumor comes from chromaffin cells of the adrenal medulla, which are of neural crest origin.",
+   "key": "Pheochromocytoma: chromaffin cells, zellballen, high urinary VMA.",
+   "slides": [
+    5,
+    19,
+    20,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p027-q94",
+    "b4-p031a"
+   ],
+   "note": "Slide 5 writes 'zona granulosa' for the outer layer. The correct name is zona glomerulosa."
+  },
+  {
+   "n": 16,
+   "stem": "A 50-year-old man had a pheochromocytoma removed. The report mentions invasion of the capsule, tumor cells in a small vessel and some mitoses. He asks if his tumor is malignant. Which finding would prove malignancy?",
+   "correct": "Tumor deposit in a lymph node",
+   "wrong": [
+    {
+     "t": "Tumor spread through the capsule",
+     "why": "Capsular invasion does not prove malignancy in this tumor, although it does in follicular thyroid tumors."
+    },
+    {
+     "t": "Tumor cells inside small vessels",
+     "why": "Vascular invasion alone is not accepted as proof of malignancy here."
+    },
+    {
+     "t": "Tumor present on the two sides",
+     "why": "About 10% are bilateral, and up to 50% in familial cases. This does not mean malignancy."
+    }
+   ],
+   "why": "In pheochromocytoma, capsular or vascular invasion and mitoses do not imply malignancy. Only metastasis, to lymph nodes or through the blood, proves it. About 10% are malignant.",
+   "key": "Pheochromocytoma: malignancy = metastasis only. Rule of 10s.",
+   "slides": [
+    21
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "The WHO classification since 2017 considers all pheochromocytomas to have metastatic potential and no longer uses the terms benign and malignant."
+  },
+  {
+   "n": 17,
+   "stem": "A 47-year-old woman has rapid virilization and weight gain. CT shows a 13 cm adrenal mass that invades the kidney. The cut surface shows hemorrhage, necrosis and cysts, and microscopy shows bizarre pleomorphic cells. What is the diagnosis?",
+   "correct": "Adrenal cortical carcinoma",
+   "wrong": [
+    {
+     "t": "Adrenal cortical adenoma",
+     "why": "It is small (1-2 cm), encapsulated and yellow-brown, and its cells look like normal cortex."
+    },
+    {
+     "t": "Adrenal pheochromocytoma",
+     "why": "It secretes catecholamines and causes attacks of hypertension, with cells in zellballen."
+    },
+    {
+     "t": "Adrenal neuroblastoma",
+     "why": "It is a small round cell tumor of children, mostly below 5 years."
+    }
+   ],
+   "why": "A very large, poorly demarcated, invasive mass with necrosis and pleomorphic cells is adrenal cortical carcinoma. It is more often functional than adenoma, which explains the hormone effects. Size and metastases support the diagnosis, and it is usually fatal in about 2 years.",
+   "key": "Large + invasive + necrosis + hormone excess = adrenal cortical carcinoma.",
+   "slides": [
+    10,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p037-q126"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 3-year-old boy has a firm abdominal mass that crosses the midline. Urinary vanillylmandelic acid is high. Biopsy shows small round blue cells in sheets with pseudorosettes, and there are also scattered large mature ganglion cells. What is the diagnosis?",
+   "correct": "Ganglioneuroblastoma",
+   "wrong": [
+    {
+     "t": "Neuroblastoma",
+     "why": "It has the same small cells and pseudorosettes, but it lacks the differentiated ganglion cells."
+    },
+    {
+     "t": "Pheochromocytoma",
+     "why": "It also raises urinary VMA, but it shows nests of chromaffin cells and is mainly a tumor of adults."
+    },
+    {
+     "t": "Pancreatoblastoma",
+     "why": "It is a pancreatic tumor of children. It does not raise VMA or show pseudorosettes."
+    }
+   ],
+   "why": "Small primitive cells with Homer-Wright pseudorosettes and high VMA place the tumor in the neuroblastoma group. The presence of mature ganglion cells shows differentiation, so the name becomes ganglioneuroblastoma.",
+   "key": "Homer-Wright pseudorosettes = neuroblastoma; add ganglion cells = ganglioneuroblastoma.",
+   "slides": [
+    20,
+    22,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p005-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 58-year-old woman with diabetes for 18 years has blurred vision. Eye examination shows microaneurysms and small retinal hemorrhages. Which other finding in this patient would result from the same type of vessel disease?",
+   "correct": "Heavy proteinuria with leg edema",
+   "wrong": [
+    {
+     "t": "Chest pain with ST elevation",
+     "why": "This is caused by atherosclerosis of a large coronary artery, not by small vessel disease."
+    },
+    {
+     "t": "Black toe with absent foot pulses",
+     "why": "Absent pulses indicate occlusion of large limb arteries by atherosclerosis."
+    },
+    {
+     "t": "Neck carbuncle with high fever",
+     "why": "This is due to increased liability to infection and not to vessel damage."
+    }
+   ],
+   "why": "Microaneurysms are a sign of retinopathy, caused by diabetic microangiopathy. The same small vessel disease causes the diabetic triopathy: retinopathy, neuropathy and nephropathy. Glomerulosclerosis leads to nephrotic syndrome with proteinuria, low albumin and edema.",
+   "key": "Microangiopathy → retinopathy, neuropathy, nephropathy.",
+   "slides": [
+    38,
+    41,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p072-q45"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 60-year-old man with type 2 diabetes for 20 years also has hypertension and high cholesterol. He asks which complication most often causes death in people with diabetes. What is the correct answer?",
+   "correct": "Myocardial infarction",
+   "wrong": [
+    {
+     "t": "Chronic renal failure",
+     "why": "It is an important result of nephropathy, but it causes fewer deaths than coronary disease."
+    },
+    {
+     "t": "Cerebral hemorrhage",
+     "why": "It is listed as a complication, but it is not the leading cause of death."
+    },
+    {
+     "t": "Gangrene of the foot",
+     "why": "It is a common reason for amputation, but it is not the leading cause of death."
+    }
+   ],
+   "why": "Diabetes accelerates atherosclerosis of large arteries. This leads to myocardial infarction, stroke and gangrene of the limbs. Among these, myocardial infarction is the most common cause of death.",
+   "key": "Diabetes: most common cause of death is myocardial infarction.",
+   "slides": [
+    39,
+    40,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

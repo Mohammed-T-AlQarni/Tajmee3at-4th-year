@@ -4,6 +4,7 @@
  "slide_count": 48,
  "questions": [
   {
+   "n": 1,
    "stem": "A 26-year-old woman has had numbness from the waist down and urinary urgency for 6 days. Two years ago she lost vision in the right eye with pain on eye movement, and it recovered in a month. Examination shows brisk knee reflexes and upgoing plantars. She has no fever. Which investigation is the most useful next step?",
    "correct": "MRI of brain and spine with gadolinium",
    "wrong": [
@@ -37,6 +38,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 31-year-old woman with relapsing neurological symptoms says that when she bends her neck to look at her phone, a sudden electric shock runs down her back into her legs. It disappears when she lifts her head. What is this sign called?",
    "correct": "Lhermitte sign",
    "wrong": [
@@ -65,6 +67,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 23-year-old woman is told that she has multiple sclerosis after her first symptom. In a large group of patients like her, which type of symptom is the most common at the start of the disease?",
    "correct": "Sensory symptoms such as tingling",
    "wrong": [
@@ -95,6 +98,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 47-year-old man has had stiffness and weakness of both legs that has slowly become worse over 4 years. He has never had a sudden attack or a period of improvement. MRI shows periventricular and spinal cord plaques, and CSF shows oligoclonal bands. Which type of MS does he have?",
    "correct": "Primary progressive MS",
    "wrong": [
@@ -126,6 +130,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 44-year-old woman was diagnosed with MS at the age of 27. For 12 years she had attacks of numbness or visual loss with good recovery. For the last 5 years she has had no clear attacks, but her walking has become steadily worse and she now uses a stick. How is her present disease classified?",
    "correct": "Secondary progressive MS",
    "wrong": [
@@ -157,6 +162,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 29-year-old man with newly diagnosed MS asks why he became ill. He works night shifts indoors and almost never goes out in the sun. His diet is balanced. Which environmental factor in his history is linked to a higher risk of MS?",
    "correct": "Low vitamin D level",
    "wrong": [
@@ -187,6 +193,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 34-year-old woman with relapsing-remitting MS has had new weakness of the left leg for 3 days, and now she cannot walk without help. She has no fever, and urine analysis is normal. What is the best initial treatment?",
    "correct": "High-dose IV methylprednisolone",
    "wrong": [
@@ -217,6 +224,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 38-year-old woman with MS has had old right leg weakness return since yesterday. She also has burning urine and a temperature of 38.7 °C. She has no new neurological symptoms. Urine analysis shows many white cells and nitrites. What is the best next step?",
    "correct": "Treat the urinary infection and the fever",
    "wrong": [
@@ -246,6 +254,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 30-year-old man with MS has a severe relapse with weakness of all four limbs. He received IV methylprednisolone 1 g daily for 5 days, but he is still unable to stand one week later. There is no infection. What is the best next treatment for this attack?",
    "correct": "Plasma exchange",
    "wrong": [
@@ -273,6 +282,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 28-year-old woman has had two episodes of optic neuritis, and her MRI shows a few white matter lesions that are not typical. A lumbar puncture is done to support the diagnosis of MS. Which CSF finding would be most helpful?",
    "correct": "IgG oligoclonal bands not found in serum",
    "wrong": [
@@ -303,6 +313,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 36-year-old woman has severe loss of vision in both eyes and, 3 weeks later, paralysis of both legs. MRI shows signal change in the optic chiasm and a long cervical cord lesion, but the brain is normal. CSF has 140 white cells/mm³ and no oligoclonal bands. What is the most likely diagnosis?",
    "correct": "Neuromyelitis optica",
    "wrong": [
@@ -329,6 +340,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 7-year-old boy had a viral illness 10 days ago. He is now drowsy, had a seizure this morning, and is weak in all limbs. MRI of the brain shows large, symmetric white matter lesions on both sides. He was completely well before. What is the most likely diagnosis?",
    "correct": "Acute disseminated encephalomyelitis",
    "wrong": [
@@ -355,6 +367,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 33-year-old woman has had one episode of incomplete transverse myelitis. She reports no visual symptoms, and visual acuity and fundoscopy are normal. The doctor wants to find out if there is a silent lesion of the optic nerve. Which test is designed for this?",
    "correct": "Visual evoked potentials",
    "wrong": [
@@ -383,6 +396,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 25-year-old woman has her first attack of unilateral optic neuritis, and she is recovering well. She has no other symptoms. Which additional finding most strongly suggests that she will develop multiple sclerosis?",
    "correct": "Demyelinating lesions on brain MRI",
    "wrong": [
@@ -409,6 +423,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 29-year-old woman with relapsing-remitting MS has recovered from her second relapse in one year. She takes no regular treatment. MRI shows two new lesions. Which of the following is suitable as long-term therapy to reduce further relapses?",
    "correct": "Ocrelizumab infusions",
    "wrong": [
@@ -437,5 +452,6 @@
    ],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

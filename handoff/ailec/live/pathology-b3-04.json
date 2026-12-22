@@ -1,0 +1,616 @@
+{
+ "lecture_id": "pathology-b3-04",
+ "title": "CNS 2: Non-neoplastic diseases of the CNS",
+ "slide_count": 76,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 12-day-old girl has fever, poor feeding and a bulging fontanelle. Lumbar puncture gives turbid CSF with many neutrophils and almost no glucose. Which organism is the most likely cause at this age?",
+   "correct": "Escherichia coli",
+   "wrong": [
+    {
+     "t": "Neisseria meningitidis",
+     "why": "This is the typical cause in adolescents and young adults."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "why": "In this lecture it is listed for older adults, together with Streptococcus pneumoniae."
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "This is a main cause in older adults, not in newborns."
+    }
+   ],
+   "why": "Turbid CSF with neutrophils and very low glucose is acute pyogenic meningitis. The likely organism depends on age. In neonates the two main causes are E. coli and group B streptococci.",
+   "key": "Bacterial meningitis in neonates: E. coli and group B streptococci.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p021-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 76-year-old woman has one day of fever, severe headache and neck stiffness. Her CSF is under high pressure and purulent, with high protein and very low glucose. Which of these organisms is most likely at her age?",
+   "correct": "Listeria monocytogenes",
+   "wrong": [
+    {
+     "t": "Neisseria meningitidis",
+     "why": "This is the main cause in adolescents and young adults."
+    },
+    {
+     "t": "Group B streptococci",
+     "why": "These cause meningitis in newborns, together with E. coli."
+    },
+    {
+     "t": "Treponema pallidum",
+     "why": "This causes neurosyphilis, a chronic meningitis and not an acute purulent one."
+    }
+   ],
+   "why": "The CSF shows acute bacterial meningitis. In older adults the two organisms to remember are Streptococcus pneumoniae and Listeria monocytogenes. Only Listeria is offered here.",
+   "key": "Bacterial meningitis in older adults: Streptococcus pneumoniae and Listeria monocytogenes.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p026-q6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 44-year-old man dies two days after the onset of fever, photophobia and a stiff neck. At autopsy the meningeal vessels are engorged and a creamy exudate follows them over the brain surface. The cortex below shows areas of haemorrhagic infarction. What caused these infarcts?",
+   "correct": "Phlebitis with venous occlusion",
+   "wrong": [
+    {
+     "t": "Rupture of a saccular aneurysm",
+     "why": "This gives subarachnoid blood, not a creamy exudate along the vessels."
+    },
+    {
+     "t": "Emboli from the carotid artery",
+     "why": "Emboli do not explain pus over the brain surface."
+    },
+    {
+     "t": "Autoimmune loss of myelin",
+     "why": "This gives grey-tan white matter plaques and not cortical infarcts."
+    }
+   ],
+   "why": "Engorged vessels with tracts of pus are the gross picture of acute pyogenic meningitis. When the leptomeningeal veins are badly involved (phlebitis), they can occlude. This causes haemorrhagic infarction of the brain below. Other complications are cerebritis, abscess and ventriculitis.",
+   "key": "Pyogenic meningitis can cause phlebitis, venous occlusion and haemorrhagic infarction.",
+   "slides": [
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p122-qimg2"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 21-year-old student has two days of headache, mild fever and neck stiffness but is alert. CSF shows 180 cells/uL, mostly lymphocytes, slightly raised protein and glucose of 65 mg/dL (normal 45-80). Gram stain is negative. What is the usual course of this illness?",
+   "correct": "Self-limiting without antibiotics",
+   "wrong": [
+    {
+     "t": "Fatal without early antibiotics",
+     "why": "This fits pyogenic meningitis, where neutrophils are high and glucose is very low."
+    },
+    {
+     "t": "Progressive over many months",
+     "why": "This fits chronic meningitis due to tuberculosis, syphilis or fungi."
+    },
+    {
+     "t": "Relapsing with new brain lesions",
+     "why": "This fits multiple sclerosis, which is not a meningeal infection."
+    }
+   ],
+   "why": "Lymphocytes with a normal glucose and a mild protein rise point to aseptic (viral) meningitis. It is less fulminant than pyogenic meningitis and is typically self-limiting. The brain may look normal, with only a mild lymphocytic infiltrate in the leptomeninges.",
+   "key": "Viral meningitis: lymphocytes, moderate protein rise, normal glucose, self-limiting.",
+   "slides": [
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 39-year-old man has five weeks of headache, night sweats and confusion. A meningeal biopsy shows granulomas with caseous necrosis. Which CSF result would you expect?",
+   "correct": "High protein, mononuclear cells, low glucose",
+   "wrong": [
+    {
+     "t": "High protein, only neutrophils, absent glucose",
+     "why": "This is acute pyogenic meningitis, which has a short and severe course."
+    },
+    {
+     "t": "Low protein, mononuclear cells, high glucose",
+     "why": "Protein rises in meningitis, and glucose does not go up."
+    },
+    {
+     "t": "Normal protein, no cells, normal glucose",
+     "why": "This is normal CSF, which does not fit active granulomatous meningitis."
+    }
+   ],
+   "why": "Caseating granulomas with a long course mean tuberculous meningitis. The CSF has a moderate rise in cells, either mononuclear or mixed, with raised protein. Glucose is typically moderately reduced or normal.",
+   "key": "TB meningitis CSF: mononuclear or mixed cells, high protein, glucose moderately low or normal.",
+   "slides": [
+    26,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p007-q6",
+    "pr-path3-p122-qimg3"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 34-year-old woman from a crowded shelter has headache and fever for two months. MRI shows a single well-circumscribed ring-enhancing mass inside the brain. Biopsy shows epithelioid granulomas, giant cells and central caseous necrosis. What is this mass?",
+   "correct": "Tuberculoma",
+   "wrong": [
+    {
+     "t": "Pyogenic abscess",
+     "why": "This also has a ring on MRI, but the centre is pus with neutrophils and there are no granulomas."
+    },
+    {
+     "t": "Glioblastoma",
+     "why": "This can also show a ring, but biopsy would show malignant glial cells."
+    },
+    {
+     "t": "Tumefactive plaque",
+     "why": "This is demyelination that forms a mass, usually with an incomplete ring and no caseous necrosis."
+    }
+   ],
+   "why": "Many lesions enhance as a ring, so the biopsy decides. Epithelioid granulomas with caseous necrosis mean Mycobacterium tuberculosis. A well-circumscribed mass inside the brain due to this infection is called a tuberculoma.",
+   "key": "Ring-enhancing mass + caseating granuloma = tuberculoma.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p014-q4"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 41-year-old man with untreated HIV has three weeks of headache and confusion. MRI shows many small cystic spaces in the basal ganglia that look like soap bubbles. Which finding would confirm the most likely cause?",
+   "correct": "Capsulated yeasts on India ink",
+   "wrong": [
+    {
+     "t": "Spherules filled with endospores",
+     "why": "These are seen in Coccidioides immitis, which causes chronic basilar meningitis."
+    },
+    {
+     "t": "Tiny yeasts inside macrophages",
+     "why": "These are seen in Histoplasma capsulatum infection."
+    },
+    {
+     "t": "Spirochetes on a silver stain",
+     "why": "These are seen in neurosyphilis, which is also more common with HIV but has no soap-bubble lesions."
+    }
+   ],
+   "why": "HIV with subacute meningoencephalitis and soap-bubble lesions is typical of Cryptococcus neoformans. The bubbles are dilated Virchow-Robin spaces filled with the organism. Diagnosis is by CSF antigen or India ink, which shows encapsulated budding yeasts.",
+   "key": "HIV + soap-bubble lesions = Cryptococcus; confirm with CSF antigen or India ink.",
+   "slides": [
+    31,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 9-year-old boy dies of encephalitis six weeks after a stray dog bit his leg. Purkinje cells of the cerebellum contain round pink cytoplasmic inclusions. By which route did the organism reach the brain?",
+   "correct": "Along peripheral nerves",
+   "wrong": [
+    {
+     "t": "Through arterial blood",
+     "why": "This is the most common route for CNS infections in general, but not for this virus."
+    },
+    {
+     "t": "From infected air sinuses",
+     "why": "This is local extension, typical of epidural abscess and subdural empyema."
+    },
+    {
+     "t": "By direct implantation",
+     "why": "This follows open or penetrating head trauma, and the bite here was on the leg."
+    }
+   ],
+   "why": "The inclusions are Negri bodies, so this is rabies. The virus first multiplies in muscle near the bite. It then moves up the peripheral nerves and spinal cord to the brain. Herpes zoster is the other virus listed for this route.",
+   "key": "Rabies travels up peripheral nerves; Negri bodies in Purkinje cells.",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p015-q7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 16-year-old boy with untreated frontal sinusitis develops fever, headache, neck stiffness and weakness of the left arm. MRI shows a collection of pus between the skull and the dura. Which management gives the best chance of full recovery?",
+   "correct": "Prompt surgical drainage",
+   "wrong": [
+    {
+     "t": "Oral steroids for two weeks",
+     "why": "Steroids do not remove pus and may worsen an infection."
+    },
+    {
+     "t": "Observation with repeat MRI",
+     "why": "Delay is dangerous because the patient can progress to lethargy and coma."
+    },
+    {
+     "t": "Antiviral drugs for ten days",
+     "why": "The infection from the sinus is bacterial or fungal, not viral."
+    }
+   ],
+   "why": "This is an epidural abscess that spread from the sinus. Epidural abscess and subdural empyema share the same sources: ear or sinus infection, local trauma or surgery. Treatment is surgical drainage, and with prompt treatment complete recovery is usual.",
+   "key": "Epidural abscess or subdural empyema: from ear or sinus infection; treat with surgical drainage.",
+   "slides": [
+    11,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 29-year-old woman had blurred vision two years ago that got better. She now has leg weakness and urinary incontinence. MRI shows several white matter lesions beside the ventricles. Which process starts this disease?",
+   "correct": "TH1 and TH17 cells attack myelin antigens",
+   "wrong": [
+    {
+     "t": "JC virus infects and kills oligodendrocytes",
+     "why": "This is another way to lose myelin, but this relapsing disease is autoimmune."
+    },
+    {
+     "t": "Misfolded proteins collect inside neurons",
+     "why": "This is the shared mechanism of neurodegenerative diseases such as Parkinson disease."
+    },
+    {
+     "t": "Gene mutations stop myelin formation",
+     "why": "This is the hereditary group of myelin diseases, not this acquired one."
+    }
+   ],
+   "why": "Attacks separated in time with lesions separated in space, in a young woman, mean multiple sclerosis. It is started by TH1 and TH17 T cells that react to myelin antigens and secrete cytokines. The HLA-DRB1*1501 allele raises the risk.",
+   "key": "MS: autoimmune, TH1 and TH17 cells against myelin, linked to HLA-DRB1*1501.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p015-q8",
+    "pr-path3-p122-qimg6"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "Two grey-tan, slightly depressed plaques are sampled at autopsy from the periventricular white matter of a woman with multiple sclerosis. The pathologist reports one as active and the other as inactive. Which finding marks the active plaque?",
+   "correct": "Many CD68-positive cells filled with myelin debris",
+   "wrong": [
+    {
+     "t": "Dense astrocytic proliferation with marked gliosis",
+     "why": "This is the picture of an inactive plaque after the inflammation has gone."
+    },
+    {
+     "t": "Many neutrophils with central liquefied necrosis",
+     "why": "This is an abscess, not a demyelinating plaque."
+    },
+    {
+     "t": "Complete absence of axons with no inflammation",
+     "why": "Axons are relatively preserved in active plaques, and inflammation is present."
+    }
+   ],
+   "why": "Active plaques contain many macrophages full of myelin debris, which are positive for CD68. This shows that myelin is still being broken down. CD3-positive lymphocytes also form cuffs around vessels. Inactive plaques show little myelin, astrocytic proliferation and gliosis.",
+   "key": "Active MS plaque = macrophages (CD68) with myelin debris; inactive plaque = gliosis.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p035-q12",
+    "pr-path3-p027-q8",
+    "pr-path3-p107-q169"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 77-year-old retired teacher gets lost near her home and can no longer pay her bills. Over three years her memory has become much worse. She has no tremor and no weakness. Which histological findings are expected in her cortex?",
+   "correct": "Neuritic plaques and neurofibrillary tangles",
+   "wrong": [
+    {
+     "t": "Lewy bodies and loss of pigmented neurons",
+     "why": "This is Parkinson disease, which presents with a movement disorder."
+    },
+    {
+     "t": "Loss of striatal neurons with gliosis",
+     "why": "This is Huntington disease, with jerky involuntary movements."
+    },
+    {
+     "t": "Demyelinated plaques with lymphocyte cuffs",
+     "why": "This is multiple sclerosis, which usually starts at 20-40 years."
+    }
+   ],
+   "why": "Slow loss of memory and daily skills in an older person is most often Alzheimer disease, the most common cause of dementia. Microscopy shows extracellular neuritic plaques and intracellular neurofibrillary tangles.",
+   "key": "Alzheimer disease = neuritic (Abeta) plaques + neurofibrillary (tau) tangles.",
+   "slides": [
+    52,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p035-q11",
+    "pr-path3-p108-q172",
+    "pr-path3-p113-q187"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "The hippocampus of an 85-year-old man with dementia shows basophilic, flame-like bundles of paired helical filaments inside neurons. They push aside or encircle the nucleus. Which protein forms these structures?",
+   "correct": "Tau",
+   "wrong": [
+    {
+     "t": "A-beta",
+     "why": "This forms the core of the neuritic plaque, which is outside the neuron."
+    },
+    {
+     "t": "TDP-43",
+     "why": "This forms cytoplasmic inclusions in amyotrophic lateral sclerosis."
+    },
+    {
+     "t": "Huntingtin",
+     "why": "This aggregates in Huntington disease, mainly in the striatum."
+    }
+   ],
+   "why": "Bundles of paired helical filaments within the neuron are neurofibrillary tangles, and they are made of tau. The other lesion of Alzheimer disease is the neuritic plaque, which lies in the neuropil and has an Abeta amyloid core.",
+   "key": "Tangles = tau, inside the neuron. Plaques = Abeta, outside the neuron.",
+   "slides": [
+    54,
+    55,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg1",
+    "pr-path3-p122-qimg7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "An 81-year-old man with long-standing Alzheimer disease has a brain MRI. The cerebral sulci are wide and the lateral ventricles are large, but there are no signs of raised intracranial pressure. What explains the large ventricles?",
+   "correct": "Compensation for loss of cortical tissue",
+   "wrong": [
+    {
+     "t": "Blockage of the ventricular foramina",
+     "why": "This is obstructive hydrocephalus, which raises intracranial pressure."
+    },
+    {
+     "t": "Reduced absorption of CSF by the arachnoid",
+     "why": "This is communicating hydrocephalus and does not explain the wide sulci."
+    },
+    {
+     "t": "Excess production of CSF by the choroid",
+     "why": "This is rare and raises the pressure."
+    }
+   ],
+   "why": "Alzheimer disease causes diffuse cortical atrophy with wide sulci. The ventricles enlarge to fill the lost space. This is called hydrocephalus ex vacuo, and it does not come from a problem with CSF flow.",
+   "key": "Hydrocephalus ex vacuo = large ventricles because of brain atrophy, without raised pressure.",
+   "slides": [
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p101-q150"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 68-year-old man has a resting tremor of one hand, a mask-like face and a shuffling gait with small steps. He dies of pneumonia years later. Which gross finding is expected at autopsy?",
+   "correct": "Pale substantia nigra",
+   "wrong": [
+    {
+     "t": "Shrunken caudate nucleus",
+     "why": "This is the gross finding of Huntington disease, a hyperkinetic disorder."
+    },
+    {
+     "t": "Small hippocampus",
+     "why": "This goes with Alzheimer disease, where memory loss is the main problem."
+    },
+    {
+     "t": "Grey periventricular plaques",
+     "why": "These are the lesions of multiple sclerosis."
+    }
+   ],
+   "why": "Tremor, mask-like face and short steps are the hypokinetic picture of Parkinson disease. It is caused by loss of pigmented dopaminergic neurons in the substantia nigra of the midbrain. The substantia nigra and locus coeruleus therefore look pale.",
+   "key": "Parkinson disease: loss of pigmented dopaminergic neurons, pale substantia nigra.",
+   "slides": [
+    57,
+    61,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p007-q7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A midbrain section from a 72-year-old man with slow movements and rigidity shows few pigmented neurons. One remaining neuron contains a round eosinophilic body in its cytoplasm. A mutation in the gene of which protein can cause a familial form of this disease?",
+   "correct": "Alpha-synuclein",
+   "wrong": [
+    {
+     "t": "Huntingtin",
+     "why": "Its gene has a CAG expansion in Huntington disease, which affects the striatum."
+    },
+    {
+     "t": "TDP-43",
+     "why": "This is the inclusion protein in most cases of amyotrophic lateral sclerosis."
+    },
+    {
+     "t": "Beta-amyloid",
+     "why": "This collects outside the neurons in Alzheimer disease."
+    }
+   ],
+   "why": "The inclusion is a Lewy body, the diagnostic feature of Parkinson disease. It contains alpha-synuclein, a protein of synaptic transmission. Most cases are sporadic, but mutations and duplications of its gene cause autosomal dominant disease.",
+   "key": "Lewy body = alpha-synuclein = Parkinson disease.",
+   "slides": [
+    60,
+    61,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg9",
+    "pr-path3-p111-q184",
+    "pr-path3-p108-q170"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 43-year-old man has irritability and jerky, writhing movements of his limbs that he cannot stop. MRI shows large lateral ventricles because the tissue in their lateral wall has shrunk. Which structure is most affected?",
+   "correct": "Caudate nucleus",
+   "wrong": [
+    {
+     "t": "Substantia nigra",
+     "why": "Its loss causes Parkinson disease, with slow and few movements."
+    },
+    {
+     "t": "Hippocampus",
+     "why": "Its loss causes memory problems, as in Alzheimer disease."
+    },
+    {
+     "t": "Cerebellar cortex",
+     "why": "Disease here causes ataxia, as in spinocerebellar ataxias."
+    }
+   ],
+   "why": "Jerky and writhing involuntary movements are the hyperkinetic picture of Huntington disease. The striatum degenerates, with striking atrophy of the caudate nucleus and often less of the putamen. Microscopy shows severe neuron loss and gliosis.",
+   "key": "Huntington disease: chorea + atrophy of the caudate (and putamen).",
+   "slides": [
+    65,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p108-q171",
+    "pr-path3-p122-qimg5",
+    "pr-path3-p109-q179"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 47-year-old woman has involuntary jerky movements and poor planning. Her father had the same illness and died at 52. Her adult son asks about genetic testing. Which abnormality should the laboratory look for?",
+   "correct": "CAG repeat expansion on chromosome 4",
+   "wrong": [
+    {
+     "t": "Alpha-synuclein gene duplication",
+     "why": "This causes a rare dominant form of Parkinson disease, which is hypokinetic."
+    },
+    {
+     "t": "HLA-DRB1*1501 allele on chromosome 6",
+     "why": "This is a risk factor for multiple sclerosis, not a test for this disease."
+    },
+    {
+     "t": "SOD-1 gene mutation on chromosome 21",
+     "why": "SOD-1 is linked to amyotrophic lateral sclerosis, which causes weakness."
+    }
+   ],
+   "why": "Chorea with an affected parent suggests Huntington disease, which is autosomal dominant. The cause is an expanded CAG trinucleotide repeat in the huntingtin gene at 4p16.3. Each child has a 50% risk.",
+   "key": "Huntington disease: autosomal dominant, CAG repeat, huntingtin gene, 4p16.3.",
+   "slides": [
+    65,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p113-q186"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 62-year-old man has six months of slurred speech and weak hands. Examination shows wasted hand muscles with fasciculations, brisk knee reflexes and a positive Babinski sign. Sensation is normal. What is the most likely diagnosis?",
+   "correct": "Amyotrophic lateral sclerosis",
+   "wrong": [
+    {
+     "t": "Multiple sclerosis",
+     "why": "It usually starts at 20-40 years, with relapses and white matter lesions, not muscle wasting."
+    },
+    {
+     "t": "Diabetic peripheral neuropathy",
+     "why": "It affects sensation first and gives no upper motor neuron signs."
+    },
+    {
+     "t": "Guillain-Barre syndrome",
+     "why": "This is a disease of peripheral nerves, so a Babinski sign is not expected."
+    }
+   ],
+   "why": "The patient has lower motor neuron signs (wasting, fasciculations) and upper motor neuron signs (brisk reflexes, Babinski) together, with normal sensation. This is the key pattern of amyotrophic lateral sclerosis. The hallmark is cytoplasmic TDP-43 inclusions, and respiratory failure is the leading cause of death.",
+   "key": "UMN + LMN signs with normal sensation = ALS; TDP-43 inclusions.",
+   "slides": [
+    68,
+    69,
+    70
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p112-q185"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 59-year-old woman has had type 2 diabetes for 18 years with poor control. She has numbness and tingling in both feet, equal on the two sides. Which form of diabetic neuropathy is this?",
+   "correct": "Distal sensorimotor neuropathy",
+   "wrong": [
+    {
+     "t": "Lumbosacral radiculopathy",
+     "why": "This gives asymmetric pain that can progress to leg weakness and muscle atrophy."
+    },
+    {
+     "t": "Autonomic neuropathy",
+     "why": "This changes bowel, bladder, cardiac or sexual function."
+    },
+    {
+     "t": "Demyelinating polyneuropathy",
+     "why": "This is an immune disease of nerves, not a form of diabetic neuropathy."
+    }
+   ],
+   "why": "Symmetrical numbness and paraesthesia of the feet fit distal symmetrical sensorimotor polyneuropathy, the most common form in diabetes. Sensory axons are hit more than motor axons. Strict glycaemic control is the best therapy.",
+   "key": "Diabetes is the most common cause of peripheral neuropathy; the usual form is distal, symmetrical and mainly sensory.",
+   "slides": [
+    74,
+    75
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

@@ -4,6 +4,7 @@
  "slide_count": 27,
  "questions": [
   {
+   "n": 1,
    "stem": "A 61-year-old man has an abnormal protein found by chance and feels well. Serum M protein is 3.6 g/dL, urine Bence Jones protein is 600 mg/24 h and clonal marrow plasma cells are 25%. Hb, calcium and creatinine are normal. CT shows a punched-out area in the pelvis. Which finding proves that his myeloma is active and not smoldering?",
    "correct": "Osteolytic pelvic lesion on CT",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 64-year-old woman has smoldering multiple myeloma. M protein is 3.2 g/dL and marrow plasma cells are 14%. Hb, calcium, creatinine and MRI are normal, the free light chain ratio is 9, and cytogenetics show no high-risk change. What is the recommended management?",
    "correct": "Active surveillance",
    "wrong": [
@@ -65,6 +67,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 70-year-old man has tiredness, rib pain and repeated chest infections. Bone marrow shows 35% clonal plasma cells and X-rays show lytic lesions in the skull and ribs. Which blood result would be LEAST expected in this patient?",
    "correct": "Low serum calcium",
    "wrong": [
@@ -98,6 +101,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 67-year-old woman has back pain and fatigue. Hb is 9.3 g/dL, ESR 110 mm/h, total protein 10.4 g/dL and albumin 2.8 g/dL. You suspect a plasma cell disorder. Which test best confirms that a monoclonal protein is present?",
    "correct": "Serum and urine immunofixation",
    "wrong": [
@@ -128,6 +132,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 66-year-old man has back pain, constipation and confusion. Calcium is 13.4 mg/dL (normal 8.5-10.5) with a low PTH. Hb is 8.9 g/dL and creatinine 2.6 mg/dL. X-rays show punched-out lesions in the skull and spine. Urine contains Bence Jones protein. What is the most likely diagnosis?",
    "correct": "Multiple myeloma",
    "wrong": [
@@ -161,6 +166,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 59-year-old man has a serum M protein found during tests for hypertension. Clonal marrow plasma cells are 65%. Hb is 13.9 g/dL, and calcium and creatinine are normal. Whole-body CT and MRI show no bone lesion. How should his disease be classified?",
    "correct": "Active multiple myeloma",
    "wrong": [
@@ -192,6 +198,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 72-year-old woman has a serum M protein of 1.1 g/dL found by chance. She has no symptoms. Clonal marrow plasma cells are 4%. Hb, calcium, creatinine and the skeletal survey are normal, and there is no Bence Jones protein. What is the most likely diagnosis?",
    "correct": "Monoclonal gammopathy (MGUS)",
    "wrong": [
@@ -223,6 +230,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 55-year-old man has pain in one thoracic vertebra. Biopsy shows a mass of clonal plasma cells. Marrow from another site is normal, and PET/CT shows no other lesion. Hb, calcium and creatinine are normal. The spine is stable and he has no neurologic signs. What is the primary treatment?",
    "correct": "Radiation therapy",
    "wrong": [
@@ -249,6 +257,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 68-year-old woman with known multiple myeloma has had increasing thoracic back pain for one week. Since this morning both legs are weak, and she has lost sensation below the umbilicus. Which imaging study should be done urgently?",
    "correct": "MRI of the spine",
    "wrong": [
@@ -277,6 +286,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 63-year-old man with multiple myeloma has numbness of both thumbs and index fingers at night. His tongue is large with teeth marks on its edges. Purple patches appeared around his eyes after coughing. Which complication explains these findings?",
    "correct": "Light chain amyloidosis",
    "wrong": [
@@ -304,6 +314,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A fit 54-year-old man has newly diagnosed symptomatic multiple myeloma with anemia and lytic lesions. Heart, lung and kidney function are good. Which treatment plan is most appropriate?",
    "correct": "Induction, then autologous transplant",
    "wrong": [
@@ -331,6 +342,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 57-year-old woman with multiple myeloma had induction therapy, then high-dose chemotherapy with autologous transplantation. Three months later she is in very good remission. Which drug is typically used now as maintenance therapy?",
    "correct": "Low-dose lenalidomide",
    "wrong": [
@@ -357,6 +369,7 @@
    "note": "For relapsed myeloma, CAR T-cell therapies are now approved after fewer prior treatments than the ≥4 written on the slide (FDA 2024). This does not change the answer about maintenance."
   },
   {
+   "n": 13,
    "stem": "A 69-year-old man with multiple myeloma has had nosebleeds, blurred vision, headache and drowsiness for three days. His fundus shows dilated veins with hemorrhages. Platelets are 190,000/µL, calcium is normal and M protein is 8.5 g/dL. Which test best explains his symptoms?",
    "correct": "Serum viscosity",
    "wrong": [
@@ -386,6 +399,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 62-year-old man has just been diagnosed with multiple myeloma. He asks how doctors can best predict the course of his disease. Hb is 9 g/dL, albumin 3.1 g/dL, and he has had a rib fracture. Which result is the most accurate guide to prognosis?",
    "correct": "Marrow cytogenetics",
    "wrong": [
@@ -413,5 +427,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

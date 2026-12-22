@@ -1,7 +1,7 @@
 #!/bin/bash
 # deploy.sh "message"  -> GitHub Pages + ZIP
 set -e; S=/home/claude/work/out/site; R=/home/claude/tajmee3at-4th-year
-rsync -a --delete --exclude .git --exclude README.md --exclude CLAUDE.md --exclude handoff $S/ $R/ 2>/dev/null || { cp $S/index.html $R/; cp $S/data/*.js $R/data/; }
+for x in assets data; do rm -rf $R/$x; cp -r $S/$x $R/; done; cp $S/index.html $R/
 /home/claude/work/tools/sync_handoff.sh; cd $R; git add -A; git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -qm "$1" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JQHM9LhLHzVr4EuDECGb9u"
 git show --stat --oneline HEAD | tail -6; git -c push.negotiate=true push origin main 2>&1 | tail -1

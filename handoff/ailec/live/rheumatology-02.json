@@ -1,0 +1,506 @@
+{
+ "lecture_id": "rheumatology-02",
+ "title": "Seronegative spondyloarthropathies",
+ "slide_count": 53,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 26-year-old man has had low back pain for 9 months that started slowly. There was no injury. You suspect ankylosing spondylitis. Which feature in his history would support this diagnosis most?",
+   "correct": "Pain that wakes him late at night",
+   "wrong": [
+    {
+     "t": "Pain that settles with bed rest",
+     "why": "Relief with rest is mechanical back pain. Inflammatory pain gets worse with inactivity."
+    },
+    {
+     "t": "Pain that shoots below the knee",
+     "why": "Leg pain below the knee suggests a disc prolapse with nerve root pressure."
+    },
+    {
+     "t": "Stiffness for less than 10 minutes",
+     "why": "Short stiffness is mechanical. In ankylosing spondylitis it lasts more than 30 minutes."
+    }
+   ],
+   "why": "Inflammatory back pain starts slowly before 40, lasts more than 3 months, and is worse in the morning, late at night or after inactivity. It interferes with sleep and improves with activity.",
+   "key": "Inflammatory back pain: night pain, long morning stiffness, better with exercise.",
+   "slides": [
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p204c",
+    "b12-p223a",
+    "b12-p196b-53"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 23-year-old woman has 7 months of low back pain with an hour of morning stiffness and pain that alternates between the buttocks. CRP is raised. The pelvic X-ray shows normal sacroiliac joints. What is the best next investigation?",
+   "correct": "MRI of the sacroiliac joints",
+   "wrong": [
+    {
+     "t": "CT of the lumbar facet joints",
+     "why": "This looks for wear of the lumbar spine, which gives mechanical or radicular pain and not alternating buttock pain."
+    },
+    {
+     "t": "Repeat sacroiliac X-ray in a year",
+     "why": "X-ray changes come late. Waiting would delay treatment when a better test exists."
+    },
+    {
+     "t": "Anti-CCP antibody in the serum",
+     "why": "Anti-CCP supports rheumatoid arthritis, which spares the sacroiliac joints."
+    }
+   ],
+   "why": "The history is inflammatory back pain. Plain X-ray is done first, but it can be normal early. MRI is used when radiographs are normal or equivocal, because it shows bone marrow edema, joint fluid and erosions.",
+   "key": "Suspected AS: X-ray of the SI joints first; if normal or unclear, do MRI.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p217b",
+    "sh-rheumatology-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 29-year-old man with ankylosing spondylitis says he can no longer touch his toes. You want to measure the loss of forward flexion in his lumbar spine. Which bedside test should you do?",
+   "correct": "Modified Schober's test",
+   "wrong": [
+    {
+     "t": "FABER (Patrick's) test",
+     "why": "FABER stresses the hip and sacroiliac joint and does not measure lumbar flexion."
+    },
+    {
+     "t": "Occiput to wall distance",
+     "why": "This measures the forward stoop of the upper back and neck."
+    },
+    {
+     "t": "Chest expansion measurement",
+     "why": "This shows stiffness of the ribs and thoracic spine, not lumbar flexion."
+    }
+   ],
+   "why": "The modified Schober's test marks the skin over the lumbar spine and measures how much the distance increases when the patient bends forward. Reduced lengthening means reduced lumbar flexion.",
+   "key": "Schober = lumbar flexion; occiput-to-wall = thoracic/cervical; FABER = SI joint.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-rheumatology-11",
+    "b12-p205a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 34-year-old man with ankylosing spondylitis has had good control of his back pain for 2 years. He now has one day of pain in the left eye, with redness, photophobia and blurred vision. What is the most likely cause?",
+   "correct": "Acute uveitis",
+   "wrong": [
+    {
+     "t": "Conjunctivitis",
+     "why": "It gives redness and discharge, but not marked pain, photophobia and blurred vision. It is more typical of reactive arthritis."
+    },
+    {
+     "t": "Episcleritis",
+     "why": "This gives mild redness without loss of vision and is linked more with rheumatoid arthritis."
+    },
+    {
+     "t": "Sicca syndrome",
+     "why": "Dry eyes are gritty on both sides and go with RA or Sjögren's syndrome."
+    }
+   ],
+   "why": "Uveitis occurs in 25-40% of patients with AS. It is acute and unilateral, with pain, photophobia and blurry vision. It does not follow disease activity, so it can appear while the back is quiet.",
+   "key": "AS + painful red eye with photophobia = acute unilateral uveitis, even when the back is controlled.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p215b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 55-year-old man has had ankylosing spondylitis for 25 years. He now has shortness of breath on exertion. Pulse pressure is wide and there is an early diastolic murmur at the left sternal edge. Which valve lesion is most likely?",
+   "correct": "Aortic regurgitation",
+   "wrong": [
+    {
+     "t": "Mitral regurgitation",
+     "why": "This gives a pansystolic murmur at the apex and is not the typical lesion of AS."
+    },
+    {
+     "t": "Mitral stenosis",
+     "why": "This gives a mid-diastolic rumble at the apex and is usually due to rheumatic fever."
+    },
+    {
+     "t": "Aortic stenosis",
+     "why": "This gives an ejection systolic murmur with a narrow pulse pressure."
+    }
+   ],
+   "why": "Long-standing AS can cause aortitis with dilation of the aortic root, so the valve leaks. Conduction abnormalities can also occur.",
+   "key": "AS and the heart: aortitis, root dilation, aortic regurgitation and conduction block.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p215b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 27-year-old man with inflammatory back pain has spinal X-rays. The radiologist says that the disease is still at an early stage. Which finding on the lateral lumbar film would fit an early stage of ankylosing spondylitis?",
+   "correct": "Squaring of the vertebral bodies",
+   "wrong": [
+    {
+     "t": "Complete bamboo-like spine fusion",
+     "why": "Bamboo spine is fusion of facet joints and vertebral bodies, which is a late finding."
+    },
+    {
+     "t": "Collapse of one vertebral body",
+     "why": "Collapse suggests fracture, infection or tumor, not early AS."
+    },
+    {
+     "t": "Forward slip of one vertebral body",
+     "why": "This is spondylolisthesis, a mechanical problem."
+    }
+   ],
+   "why": "Inflammation at the entheses erodes the upper and lower vertebral margins. The normal anterior concavity is lost and the body looks square. Syndesmophytes and bamboo spine come later.",
+   "key": "Early AS X-ray = squaring and shiny corners; late AS = syndesmophytes and bamboo spine.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p224a-46"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 67-year-old obese man with type 2 diabetes has stiffness of the upper back. X-ray shows thick, flowing calcification along the front of six thoracic vertebrae. Both sacroiliac joints and CRP are normal. What is the most likely diagnosis?",
+   "correct": "Diffuse idiopathic skeletal hyperostosis",
+   "wrong": [
+    {
+     "t": "Ankylosing spondylitis with bamboo spine",
+     "why": "AS starts in young adults and involves the sacroiliac joints, usually with a high CRP."
+    },
+    {
+     "t": "Psoriatic arthritis with axial disease",
+     "why": "This would need psoriasis or inflammatory features, and it mainly affects the cervical spine."
+    },
+    {
+     "t": "Lumbar spinal stenosis with claudication",
+     "why": "This gives leg pain on walking and does not explain calcification in front of thoracic vertebrae."
+    }
+   ],
+   "why": "DISH affects older men with diabetes, obesity and abnormal lipids. It calcifies the anterior longitudinal ligament and bridges at least four vertebrae, typically thoracic. Normal sacroiliac joints separate it from AS.",
+   "key": "Old, diabetic, obese + flowing anterior ligament calcification + normal SI joints = DISH.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 58-year-old man with a 30-year history of ankylosing spondylitis and bamboo spine slips at home. He has new severe neck pain, although the fall was minor. Which complication must be excluded first?",
+   "correct": "Spinal fracture",
+   "wrong": [
+    {
+     "t": "Disc prolapse",
+     "why": "In a fused spine the discs are ossified, and a fracture is far more likely and more dangerous."
+    },
+    {
+     "t": "Muscle strain",
+     "why": "This is a diagnosis of exclusion here. A stiff spine can break after a small injury."
+    },
+    {
+     "t": "Disease flare",
+     "why": "A flare develops slowly with morning stiffness and does not start suddenly after a fall."
+    }
+   ],
+   "why": "A fused and osteoporotic spine breaks like a stick, even after minor trauma. The fracture can press on the spinal cord and cause sensory or motor loss, so it has to be excluded by imaging.",
+   "key": "AS + new pain after a minor fall = fracture until proven otherwise.",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 39-year-old man has 4 months of pain and swelling in the distal interphalangeal joints of both hands. His nails show pitting and onycholysis, and there is a pink scaly plaque on the right elbow. Which X-ray change is most characteristic of his disease?",
+   "correct": "Pencil-in-cup deformity",
+   "wrong": [
+    {
+     "t": "Overhanging edge erosions",
+     "why": "Punched-out erosions with overhanging edges are typical of gout."
+    },
+    {
+     "t": "Marginal osteophytes only",
+     "why": "Osteophytes with joint space narrowing suggest osteoarthritis, which also affects the DIP joints."
+    },
+    {
+     "t": "Chondrocalcinosis lines",
+     "why": "Calcified cartilage suggests calcium pyrophosphate disease."
+    }
+   ],
+   "why": "DIP arthritis with nail changes and a scaly plaque is psoriatic arthritis. Bone is lost and formed at the same time, so one bone end becomes sharp and fits into a widened neighbour. This is the pencil-in-cup deformity.",
+   "key": "DIP arthritis + nail pitting + scaly plaque = PsA; X-ray shows pencil-in-cup.",
+   "slides": [
+    24,
+    26,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p218a",
+    "b12-p224a-44"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 36-year-old woman has a sausage-like swelling of the left third toe, Achilles pain and swollen DIP joints. RF is negative. She says that she has no skin disease, but her sister has psoriasis. Where should you look most carefully for hidden lesions?",
+   "correct": "Scalp and gluteal cleft",
+   "wrong": [
+    {
+     "t": "Cheeks and nasal bridge",
+     "why": "A rash in this area suggests the malar rash of SLE."
+    },
+    {
+     "t": "Eyelids and knuckles",
+     "why": "These are the sites of the heliotrope rash and Gottron's papules in dermatomyositis."
+    },
+    {
+     "t": "Shins and ankles",
+     "why": "Painful nodules here suggest erythema nodosum, which is not psoriasis."
+    }
+   ],
+   "why": "Dactylitis, enthesitis, DIP disease and an affected first-degree relative suggest psoriatic arthritis. Psoriasis can be hidden, so the scalp, hairline, gluteal cleft, groin and nails must be checked. In about 15% the arthritis comes before the skin disease.",
+   "key": "Possible PsA without a rash: check scalp, gluteal cleft, groin and nails.",
+   "slides": [
+    23,
+    24,
+    25,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 41-year-old woman has had painful swelling of several finger joints for 8 months. She has plaque psoriasis and once had a sausage-shaped toe. Her nails are normal. Which hand X-ray finding is also an item in the CASPAR criteria for psoriatic arthritis?",
+   "correct": "New bone formation near the joints",
+   "wrong": [
+    {
+     "t": "Loss of bone density near the joints",
+     "why": "Juxta-articular osteopenia is an early X-ray sign of rheumatoid arthritis."
+    },
+    {
+     "t": "Calcium deposits inside the cartilage",
+     "why": "Chondrocalcinosis suggests calcium pyrophosphate disease."
+    },
+    {
+     "t": "Cysts in the bone under the cartilage",
+     "why": "Subchondral cysts suggest osteoarthritis, which can also affect finger joints."
+    }
+   ],
+   "why": "CASPAR needs inflammatory joint disease plus points from psoriasis, psoriatic nail changes, negative RF, dactylitis and juxta-articular new bone formation on X-ray of the hands or feet. New bone next to a joint separates psoriatic arthritis from RA.",
+   "key": "CASPAR items: psoriasis, nail dystrophy, negative RF, dactylitis, juxta-articular new bone.",
+   "slides": [
+    29,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 25-year-old man has a tense swollen right knee and a painful left ankle. Three weeks ago he had fever and bloody diarrhea for 5 days. He also has bilateral conjunctivitis. Which synovial fluid result would you expect?",
+   "correct": "Inflammatory fluid with sterile culture",
+   "wrong": [
+    {
+     "t": "Purulent fluid growing Salmonella",
+     "why": "This would be septic arthritis. In reactive arthritis viable organisms do not enter the joint."
+    },
+    {
+     "t": "Inflammatory fluid with urate crystals",
+     "why": "This is gout, which is unusual at 25 and does not follow diarrhea with conjunctivitis."
+    },
+    {
+     "t": "Clear fluid with a normal cell count",
+     "why": "A tense inflamed joint in reactive arthritis gives inflammatory fluid."
+    }
+   ],
+   "why": "Asymmetric arthritis of the lower limbs 1-4 weeks after a gut infection, with conjunctivitis, is reactive arthritis. The joint reacts to an infection elsewhere, so the synovial culture is negative.",
+   "key": "Reactive arthritis: 1-4 weeks after gut or urogenital infection, synovial culture negative.",
+   "slides": [
+    36,
+    38,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-52"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 28-year-old man has knee and heel pain 3 weeks after an episode of urethritis. He also has red eyes and thick, waxy, scaly lesions on both soles. RF is negative. What is this skin lesion?",
+   "correct": "Keratoderma blennorrhagica",
+   "wrong": [
+    {
+     "t": "Pyoderma gangrenosum ulcer",
+     "why": "This is a painful ulcer with a purple edge, seen with inflammatory bowel disease."
+    },
+    {
+     "t": "Circinate balanitis lesion",
+     "why": "This also occurs in reactive arthritis, but the lesions are on the glans penis."
+    },
+    {
+     "t": "Erythema nodosum nodule",
+     "why": "This gives tender deep nodules on the shins, not scaly lesions on the soles."
+    }
+   ],
+   "why": "Urethritis, arthritis and conjunctivitis form the old Reiter's triad of reactive arthritis. Keratoderma blennorrhagica affects the palms and soles in about 20% of patients.",
+   "key": "Reactive arthritis skin: keratoderma on palms/soles, circinate balanitis on the glans.",
+   "slides": [
+    36,
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p196b-52"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 31-year-old woman with Crohn's disease has joint symptoms at several sites. Her gastroenterologist starts treatment, and the bowel disease becomes quiet. Which joint problem is most likely to improve together with the bowel?",
+   "correct": "Peripheral arthritis",
+   "wrong": [
+    {
+     "t": "Sacroiliitis",
+     "why": "Axial disease does not follow the activity of the bowel disease."
+    },
+    {
+     "t": "Achilles enthesitis",
+     "why": "Enthesopathy does not correlate with IBD activity and can appear before the IBD diagnosis."
+    },
+    {
+     "t": "Lumbar spondylitis",
+     "why": "Spondylitis runs its own course and can also appear before the IBD diagnosis."
+    }
+   ],
+   "why": "In enteropathic arthritis only the peripheral arthritis goes up and down with the bowel. Spondylitis and enthesopathy are independent of bowel activity.",
+   "key": "IBD: peripheral arthritis follows the gut; axial disease and enthesitis do not.",
+   "slides": [
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 30-year-old man has back pain and swelling of one knee. The team is deciding between a seronegative spondyloarthropathy and rheumatoid arthritis. Which finding would favor rheumatoid arthritis?",
+   "correct": "Subcutaneous nodules",
+   "wrong": [
+    {
+     "t": "Anterior uveitis",
+     "why": "Anterior uveitis belongs to the spondyloarthropathies. RA gives scleritis and dry eyes."
+    },
+    {
+     "t": "Achilles enthesitis",
+     "why": "Enthesitis is the main problem in spondyloarthropathy."
+    },
+    {
+     "t": "HLA-B27 positivity",
+     "why": "HLA-B27 is associated with spondyloarthropathy and has no association with RA."
+    }
+   ],
+   "why": "RA is polyarticular, affects small joints of the upper limbs, and gives nodules, sicca and scleritis with positive RF or anti-CCP. Spondyloarthropathy affects few large joints of the lower limbs with uveitis, enthesitis and HLA-B27.",
+   "key": "Nodules, RF/CCP and small hand joints = RA; enthesitis, uveitis and B27 = SpA.",
+   "slides": [
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p204a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 32-year-old man has active ankylosing spondylitis limited to the spine. He did regular physiotherapy and took two different NSAIDs at full dose for 3 months, but still has 2 hours of morning stiffness and a high CRP. Which drug is the best next step?",
+   "correct": "TNF inhibitor",
+   "wrong": [
+    {
+     "t": "Methotrexate",
+     "why": "It is listed as a csDMARD, but it helps peripheral arthritis and has little effect on the spine."
+    },
+    {
+     "t": "Sulfasalazine",
+     "why": "It can be used when there is peripheral arthritis. His disease is only axial."
+    },
+    {
+     "t": "Hydroxychloroquine",
+     "why": "It is used in SLE and rheumatoid arthritis and is not a treatment for AS."
+    }
+   ],
+   "why": "Physiotherapy and NSAIDs are the base of treatment. When they fail in axial disease, a biologic is needed. The lecture says that biologics give a rapid and sustained response in all aspects of the disease.",
+   "key": "Axial AS not controlled by NSAIDs and physiotherapy: go to a biologic (TNF or IL-17 inhibitor).",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 50-year-old man who never smoked has had ankylosing spondylitis for 24 years. He has no cough. Chest expansion is 1.5 cm (normal about 5 cm), FVC is 64% of predicted and FEV1/FVC is 85%. Which chest X-ray finding would best fit the lung disease seen in this condition?",
+   "correct": "Fibrosis in both upper lobes",
+   "wrong": [
+    {
+     "t": "Fibrosis in both lower lobes",
+     "why": "Fibrosis at the bases is the pattern of idiopathic pulmonary fibrosis or rheumatoid lung."
+    },
+    {
+     "t": "Large lymph nodes at both hila",
+     "why": "Bilateral hilar nodes suggest sarcoidosis, which is not linked to ankylosing spondylitis."
+    },
+    {
+     "t": "Pleural effusions on both sides",
+     "why": "Pleural effusions suggest lupus, rheumatoid arthritis or heart failure."
+    }
+   ],
+   "why": "The low FVC with a normal ratio is a restrictive pattern, caused by a stiff spine and ribs. Long-standing AS can also cause interstitial lung disease with fibrosis of the upper lobes, and most patients have no symptoms from it.",
+   "key": "AS and the lung: upper lobe fibrosis + restriction from a stiff chest wall.",
+   "slides": [
+    9,
+    15,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 17
+}

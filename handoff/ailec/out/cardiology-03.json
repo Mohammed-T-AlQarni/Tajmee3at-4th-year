@@ -4,6 +4,7 @@
  "slide_count": 25,
  "questions": [
   {
+   "n": 1,
    "stem": "A 67-year-old man with an old myocardial infarction has worsening dyspnoea and orthopnoea. He has pitting oedema of both legs and fine crackles at both lung bases. Heart rate is 108/min. Which extra finding do you most expect on auscultation of the heart?",
    "correct": "Third heart sound",
    "wrong": [
@@ -32,6 +33,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 70-year-old woman with severe left ventricular failure has cold hands and a BP of 95/65 mmHg. Her radial pulse is regular, but strong and weak beats follow each other. What is this pulse called?",
    "correct": "Pulsus alternans",
    "wrong": [
@@ -61,6 +63,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 63-year-old man with ischaemic cardiomyopathy comes with 5 days of increasing leg swelling, orthopnoea and bibasal crackles. BP is 135/80 mmHg and oxygen saturation is 91%. Which drug will relieve his congestion most quickly?",
    "correct": "Intravenous furosemide",
    "wrong": [
@@ -90,6 +93,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 71-year-old man with severe COPD has a raised JVP, a tender enlarged liver, ascites and leg oedema. You wonder if his left ventricle is also failing. Which finding would support additional left-sided failure?",
    "correct": "Fine basal crepitations",
    "wrong": [
@@ -121,6 +125,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 59-year-old woman has a raised JVP, hepatomegaly and leg oedema. The echocardiogram shows a dilated right ventricle with reduced function. Before looking further, which cause is the most frequent one for this condition?",
    "correct": "Left-sided heart failure",
    "wrong": [
@@ -149,6 +154,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 65-year-old man with a very low ejection fraction complains of dizziness, muscle weakness and passing little urine. His hands and feet are cold. He sleeps flat, his lungs are clear and he has no oedema. What is the main cause of these symptoms?",
    "correct": "Low forward cardiac output",
    "wrong": [
@@ -177,6 +183,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 58-year-old man had stable heart failure for 2 years. Two weeks after moving to a new city he has severe orthopnoea and leg oedema. He has no fever. ECG shows sinus rhythm, haemoglobin is 14.2 g/dL and TSH is normal. He says he could not find a clinic to renew his prescriptions. What precipitated his decompensation?",
    "correct": "Stopping his regular drugs",
    "wrong": [
@@ -203,6 +210,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 49-year-old man with heart failure has a severely dilated left ventricle on echocardiography. The cardiologist explains that the ventricle has been exposed to chronic volume overload. Which disease in his history is the best explanation?",
    "correct": "Aortic regurgitation",
    "wrong": [
@@ -231,6 +239,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 72-year-old woman with both COPD and hypertension comes to the emergency department with acute dyspnoea. Examination is not conclusive. Which blood test would help most to decide whether the dyspnoea is due to heart failure?",
    "correct": "B-type natriuretic peptide",
    "wrong": [
@@ -257,6 +266,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 60-year-old man has new dyspnoea, orthopnoea and leg oedema. BNP is high and the ECG shows left ventricular hypertrophy. Which investigation should be done next to measure the ejection fraction and look at the valves?",
    "correct": "Echocardiography",
    "wrong": [
@@ -286,6 +296,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 69-year-old woman has severe dyspnoea and pink frothy sputum. Chest X-ray shows an enlarged heart, prominent upper-zone vessels, bilateral hazy shadowing around the hila and in the lower zones, and a line of fluid in the horizontal fissure. What is the most likely cause of this picture?",
    "correct": "Congestive heart failure",
    "wrong": [
@@ -315,6 +326,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 62-year-old man has slowly progressive left ventricular dysfunction. As renal blood flow falls, his body retains salt and water and constricts the arterioles to keep up the cardiac output. Which compensatory mechanism is responsible for this?",
    "correct": "Renin-angiotensin-aldosterone activation",
    "wrong": [
@@ -342,6 +354,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 57-year-old man with type 2 diabetes has just recovered from decompensated heart failure. His ejection fraction is 30% and eGFR is 70 mL/min. Which glucose-lowering drug class is also a recommended treatment for his heart failure?",
    "correct": "SGLT2 inhibitors",
    "wrong": [
@@ -371,6 +384,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 54-year-old man in cardiogenic shock has an intra-aortic balloon pump inserted while he waits for surgery. Where does the balloon lie, and when is it inflated?",
    "correct": "Descending aorta, inflated in diastole",
    "wrong": [
@@ -398,6 +412,7 @@
    "note": ""
   },
   {
+   "n": 15,
    "stem": "A 45-year-old man with end-stage dilated cardiomyopathy is waiting for a heart transplant. A mechanical pump is implanted that takes blood from the apex of the left ventricle and returns it to the ascending aorta. Which device has he received?",
    "correct": "Left ventricular assist device",
    "wrong": [
@@ -424,5 +439,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 15
 }

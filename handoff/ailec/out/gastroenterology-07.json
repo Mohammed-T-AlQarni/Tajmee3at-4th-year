@@ -4,6 +4,7 @@
  "slide_count": 34,
  "questions": [
   {
+   "n": 1,
    "stem": "A 52-year-old man has had severe constant epigastric pain through to his back since last night, with vomiting. He is stable with epigastric tenderness. Serum lipase is 110 U/L (normal up to 60). ECG, troponin and erect chest X-ray are normal. Which test is best to confirm acute pancreatitis now?",
    "correct": "Contrast-enhanced abdominal CT",
    "wrong": [
@@ -35,6 +36,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 47-year-old man who drinks heavily comes to the clinic after 5 days of epigastric pain that goes to his back. The pain is now less, but he still vomits. Serum amylase is 95 U/L (normal up to 110). Which blood test is most useful to support acute pancreatitis at this stage?",
    "correct": "Serum lipase",
    "wrong": [
@@ -65,6 +67,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 50-year-old woman is admitted with acute pancreatitis. Her admission blood results are all abnormal. Which of these results adds a point when you assess the severity of her attack on admission?",
    "correct": "White cell count of 18,500/mm³",
    "wrong": [
@@ -96,6 +99,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 58-year-old man with alcoholic pancreatitis is reassessed 48 hours after admission with Ranson's criteria. Which new result adds a point to the 48-hour part of the score?",
    "correct": "Serum calcium of 7.2 mg/dL",
    "wrong": [
@@ -124,6 +128,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 44-year-old woman with gallstone pancreatitis has a creatinine of 2.3 mg/dL and low urine output 12 hours after admission. With IV fluids, her creatinine is 0.9 mg/dL after another 24 hours. CT shows no necrosis or fluid collection. How is her attack classified?",
    "correct": "Moderately severe acute pancreatitis",
    "wrong": [
@@ -151,6 +156,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 39-year-old woman with known gallstones has severe epigastric pain radiating to her back for 1 day. BP is 88/60 mmHg and pulse 118/min. There is guarding and a new bluish discoloration of the skin around the umbilicus. What does this skin change indicate?",
    "correct": "Blood in the peritoneal cavity",
    "wrong": [
@@ -182,6 +188,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 41-year-old Saudi woman is admitted with a first attack of mild acute pancreatitis. The diagnosis is clear from her pain and a lipase of 1,400 U/L. She does not drink alcohol and takes no drugs. Which imaging test should she have in the first 24 hours?",
    "correct": "Transabdominal ultrasound",
    "wrong": [
@@ -212,6 +219,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 63-year-old woman with gallstone pancreatitis has a temperature of 39.2 °C, rigors and jaundice. Bilirubin is 7.8 mg/dL, WBC 19,000/mm³, and ultrasound shows a common bile duct of 12 mm. Fluids and antibiotics have been started. What is the best next step?",
    "correct": "ERCP with sphincterotomy within 24 hours",
    "wrong": [
@@ -240,6 +248,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 36-year-old man has mild acute pancreatitis after heavy drinking. He is afebrile, with a pulse of 92/min and no organ failure. Which item on his admission plan is NOT indicated?",
    "correct": "Prophylactic IV antibiotics",
    "wrong": [
@@ -269,6 +278,7 @@
    "note": "Current guidelines (ACG 2024, AGA 2018) advise early oral feeding, within 24-48 hours if tolerated, instead of long fasting."
   },
   {
+   "n": 10,
    "stem": "A 49-year-old woman was admitted with mild gallstone pancreatitis. On day 4 she has no pain, eats normally and her liver tests are normal. Ultrasound shows several gallbladder stones and a normal bile duct. She is fit for surgery. What is the best plan to prevent another attack?",
    "correct": "Cholecystectomy now that she has recovered",
    "wrong": [
@@ -297,6 +307,7 @@
    "note": "Guidelines (AGA, IAP/APA) advise doing it in the same admission for mild disease."
   },
   {
+   "n": 11,
    "stem": "A 54-year-old woman has her second attack of acute pancreatitis. She has a history of kidney stones and constipation. She does not drink alcohol, and ultrasound shows no gallstones. Calcium is 12.9 mg/dL (normal 8.5-10.5) and triglycerides are 140 mg/dL. What is the most likely cause?",
    "correct": "Hypercalcaemia",
    "wrong": [
@@ -324,6 +335,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 57-year-old man with severe acute pancreatitis develops painful muscle spasms in his hands on day 2. Calcium is 6.4 mg/dL with a normal magnesium. Which process in his abdomen explains these spasms?",
    "correct": "Saponification of necrotic fat",
    "wrong": [
@@ -353,6 +365,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 48-year-old man with severe acute pancreatitis becomes breathless on day 3. SpO2 is 82% on 10 L of oxygen and he breathes 36 times a minute. Chest X-ray shows diffuse bilateral alveolar shadowing with a normal heart size. JVP is not raised. Which complication has developed?",
    "correct": "Acute respiratory distress syndrome",
    "wrong": [
@@ -381,6 +394,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 45-year-old woman is recovering from gallstone pancreatitis. She has no fever or pain, but bilirubin remains 3.4 mg/dL on day 3. Ultrasound shows a 9 mm bile duct, and gas hides its lower end. Which test can best show a duct stone without the risk of causing pancreatitis?",
    "correct": "Magnetic resonance cholangiography",
    "wrong": [
@@ -408,5 +422,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

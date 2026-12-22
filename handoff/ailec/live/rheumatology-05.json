@@ -1,0 +1,399 @@
+{
+ "lecture_id": "rheumatology-05",
+ "title": "Rheumatological history taking and physical examination",
+ "slide_count": 64,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 42-year-old woman has had pain in many joints of both hands for 2 months. You are taking the history of the presenting illness. Which question helps most to decide if the pain is inflammatory?",
+   "correct": "How long the morning stiffness lasts",
+   "wrong": [
+    {
+     "t": "Whether she injured these joints before",
+     "why": "Past injury matters more in pain of a single joint. It is the least useful point in polyarticular pain."
+    },
+    {
+     "t": "Whether simple painkillers reduce the pain",
+     "why": "Many kinds of joint pain improve with painkillers, so this does not separate them."
+    },
+    {
+     "t": "Whether her work involves using her hands",
+     "why": "Work belongs to the social history and does not show if the joints are inflamed."
+    }
+   ],
+   "why": "The details of joint pain include onset, duration, site, symmetry, swelling, warmth and morning stiffness with its duration. Long morning stiffness points to inflammatory arthritis, while short stiffness is mechanical.",
+   "key": "Polyarticular pain: always ask about morning stiffness, its duration, the pattern and constitutional symptoms.",
+   "slides": [
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p203c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 30-year-old man has swelling and warmth of the right knee, the left ankle and the right wrist. All other joints are normal. Which term describes the number of joints involved?",
+   "correct": "Oligoarthritis",
+   "wrong": [
+    {
+     "t": "Polyarthritis",
+     "why": "This term is used when five or more joints are inflamed."
+    },
+    {
+     "t": "Monoarthritis",
+     "why": "This term is used when only one joint is inflamed."
+    },
+    {
+     "t": "Polyarthralgia",
+     "why": "Arthralgia means joint pain without swelling. His joints are swollen and warm."
+    }
+   ],
+   "why": "Three joints are inflamed. Monoarthritis is one joint, oligoarthritis is two to four joints, and polyarthritis is five or more. The pattern matters because each one has its own differential diagnosis.",
+   "key": "1 = mono, 2-4 = oligo, 5 or more = poly.",
+   "slides": [
+    3,
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 28-year-old man with low back pain also has pain at the back of both heels. There is swelling and tenderness exactly where the Achilles tendon joins the calcaneus. The ankle joints move freely. What is this finding called?",
+   "correct": "Enthesitis",
+   "wrong": [
+    {
+     "t": "Dactylitis",
+     "why": "This is swelling of a whole finger or toe, like a sausage."
+    },
+    {
+     "t": "Bursitis",
+     "why": "This is inflammation of a fluid sac, for example over the olecranon."
+    },
+    {
+     "t": "Synovitis",
+     "why": "This is inflammation of the joint lining, which would limit ankle movement."
+    }
+   ],
+   "why": "The enthesis is the place where a tendon or ligament joins the bone. Its inflammation at the heel is typical of spondyloarthritis, so entheses are part of the examination in a patient with back pain.",
+   "key": "Enthesitis = tendon insertion; dactylitis = whole digit; bursitis = bursa.",
+   "slides": [
+    5,
+    62,
+    63
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p215b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 40-year-old man has swelling of several distal interphalangeal joints. His fingernails show many small pits and ridges. Which part of the examination is most likely to confirm the cause?",
+   "correct": "Extensor elbows for scaly plaques",
+   "wrong": [
+    {
+     "t": "Outer ear for chalky white nodules",
+     "why": "These are tophi of gout, which does not cause nail pitting."
+    },
+    {
+     "t": "Finger pulps for calcium deposits",
+     "why": "Calcinosis is seen in systemic sclerosis, which gives tight skin."
+    },
+    {
+     "t": "Eyelids for a purple discoloration",
+     "why": "This is the heliotrope rash of dermatomyositis, which affects muscle."
+    }
+   ],
+   "why": "Nail pitting with DIP arthritis suggests psoriatic arthritis. The elbows are inspected as part of the hand examination because psoriatic plaques and rheumatoid nodules are found there.",
+   "key": "Nail pitting + DIP arthritis: look at the elbows and scalp for psoriasis.",
+   "slides": [
+    32,
+    33,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p218a",
+    "b12-p211a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 48-year-old woman finds it hard to climb stairs and to comb her hair. The hands show flat-topped, pink-purple papules directly over the PIP and MCP joints. What is the most likely diagnosis?",
+   "correct": "Dermatomyositis",
+   "wrong": [
+    {
+     "t": "Systemic lupus",
+     "why": "A lupus hand rash usually spares the skin over the joints. Weakness is less prominent."
+    },
+    {
+     "t": "Systemic sclerosis",
+     "why": "It gives tight shiny skin, telangiectasia and calcinosis, not these papules."
+    },
+    {
+     "t": "Psoriatic arthritis",
+     "why": "It gives scaly plaques and nail pitting, without proximal weakness."
+    }
+   ],
+   "why": "The papules are Gottron's papules, which lie over the PIP and MCP joints. Together with weakness of proximal muscles, they indicate dermatomyositis.",
+   "key": "Gottron's papules over MCP/PIP + proximal weakness = dermatomyositis.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p212a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 66-year-old woman has hard, bony swellings over the DIP and PIP joints and a square shape at the base of both thumbs. Morning stiffness lasts about 10 minutes. What is the most likely diagnosis?",
+   "correct": "Osteoarthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It gives soft swelling of MCP and PIP joints with long stiffness, and it spares the DIP joints."
+    },
+    {
+     "t": "Psoriatic arthritis",
+     "why": "It can affect DIP joints, but with nail changes, soft swelling and longer stiffness."
+    },
+    {
+     "t": "Tophaceous gout",
+     "why": "Tophi are irregular chalky deposits and are not lined up symmetrically over DIP and PIP joints."
+    }
+   ],
+   "why": "The hard swellings are Heberden's nodes at the DIP joints and Bouchard's nodes at the PIP joints. Squaring of the first carpometacarpal joint is also typical of osteoarthritis of the hand.",
+   "key": "Heberden (DIP) + Bouchard (PIP) + square thumb base = osteoarthritis.",
+   "slides": [
+    36,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p213d",
+    "b12-p224a-45"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 59-year-old woman with long-standing rheumatoid arthritis has a deformed ring finger. The PIP joint is fixed in flexion, and the DIP joint is hyperextended. What is this deformity called?",
+   "correct": "Boutonniere deformity",
+   "wrong": [
+    {
+     "t": "Swan neck deformity",
+     "why": "This is the opposite: hyperextension at the PIP joint with flexion at the DIP joint."
+    },
+    {
+     "t": "Z-shaped deformity",
+     "why": "This affects the thumb, not the ring finger."
+    },
+    {
+     "t": "Mallet finger deformity",
+     "why": "Here only the DIP joint droops in flexion, usually after an injury of the extensor tendon."
+    }
+   ],
+   "why": "Boutonniere means that the PIP joint is flexed and pushes up like a button through a buttonhole, while the DIP joint is hyperextended. All three deformities in the lecture are typical of rheumatoid arthritis and not of osteoarthritis.",
+   "key": "Boutonniere = PIP flexed, DIP extended; swan neck = PIP extended, DIP flexed.",
+   "slides": [
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p213d",
+    "b12-p219a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 45-year-old woman has fingers that turn white in the cold. The skin of her hands is tight and shiny, and the fingers cannot be fully straightened. There are many telangiectases and hard white deposits in the fingertips. What is the most likely diagnosis?",
+   "correct": "Systemic sclerosis",
+   "wrong": [
+    {
+     "t": "Dermatomyositis",
+     "why": "It gives Gottron's papules and muscle weakness. Tight shiny skin is not its main sign."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It deforms the joints, but the skin is not tight and has no telangiectases."
+    },
+    {
+     "t": "Dupuytren's contracture",
+     "why": "It bends the fingers because of thick palmar fascia, without Raynaud's or telangiectases."
+    }
+   ],
+   "why": "Sclerodactyly, flexion contractures, telangiectases and calcinosis are the hand signs of systemic sclerosis. Raynaud's phenomenon is often the first symptom, so it is part of the rheumatology history.",
+   "key": "Tight shiny fingers + Raynaud's + telangiectasia + calcinosis = systemic sclerosis.",
+   "slides": [
+    10,
+    40,
+    41,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p222b",
+    "b12-p200b-60"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 62-year-old man cannot straighten his ring and little fingers. There is no pain. You feel a thick cord in the palm, and the fingers are bent at the MCP joints. The joints are not swollen. What is the most likely cause?",
+   "correct": "Dupuytren's contracture",
+   "wrong": [
+    {
+     "t": "Trigger finger nodule",
+     "why": "A nodule on the flexor tendon makes the finger catch and then snap straight."
+    },
+    {
+     "t": "Boutonniere deformity",
+     "why": "This is flexion at the PIP joint, usually after joint inflammation in RA."
+    },
+    {
+     "t": "Carpal tunnel syndrome",
+     "why": "This gives numbness and thenar weakness, not a cord in the palm."
+    }
+   ],
+   "why": "When the palmar fascia thickens, it pulls the fingers into flexion at the MCP joints. This is found by palpating the palm, which is a separate step of the hand examination.",
+   "key": "Thick palmar fascia + flexed ring/little finger = Dupuytren's contracture.",
+   "slides": [
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 50-year-old woman with wrist synovitis wakes at night with numbness of the thumb, index and middle fingers. Which special test should be added to the hand examination?",
+   "correct": "Phalen's test (held flexion)",
+   "wrong": [
+    {
+     "t": "Patrick's (FABER) test of the hip",
+     "why": "FABER is for the hip and the sacroiliac joint."
+    },
+    {
+     "t": "Modified Schober's test of the back",
+     "why": "Schober's test measures lumbar flexion in ankylosing spondylitis."
+    },
+    {
+     "t": "Bulge test for fluid in the knee",
+     "why": "This looks for a knee effusion and does not test a nerve."
+    }
+   ],
+   "why": "Night numbness in the median nerve area suggests carpal tunnel syndrome, which can be caused by wrist synovitis. Holding both wrists in full flexion reproduces the numbness. Tapping over the nerve at the wrist (Tinel's test) is the other special test shown.",
+   "key": "Numb thumb, index and middle finger at night: do Phalen's and Tinel's tests.",
+   "slides": [
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 27-year-old man has alternating buttock pain and an hour of morning stiffness. Which examination test is aimed at his sacroiliac joints?",
+   "correct": "FABER (Patrick's) test",
+   "wrong": [
+    {
+     "t": "Modified Schober's test",
+     "why": "This measures forward flexion of the lumbar spine."
+    },
+    {
+     "t": "Occiput to wall test",
+     "why": "This measures fixed forward flexion of the neck and upper back."
+    },
+    {
+     "t": "Fingertip to floor distance",
+     "why": "This is a general measure of bending and does not stress the sacroiliac joint."
+    }
+   ],
+   "why": "In FABER the hip is placed in flexion, abduction and external rotation and then pressed down, which stresses the sacroiliac joint. Tenderness, compression and distraction tests are the other sacroiliac tests in the lecture.",
+   "key": "SI joint: tenderness, FABER, compression, distraction. Spine mobility: Schober, occiput-to-wall, fingertip-to-floor.",
+   "slides": [
+    60,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-rheumatology-10",
+    "sh-rheumatology-11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 64-year-old man with diabetes has one day of severe pain in the left knee. The joint is red, hot and swollen, and he cannot bend it. Temperature is 38.7 °C. Which diagnosis must be excluded first?",
+   "correct": "Septic arthritis",
+   "wrong": [
+    {
+     "t": "Osteoarthritis flare",
+     "why": "It can affect one knee, but it does not cause high fever with a red hot joint."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It can start in one joint, but it is usually polyarticular and is not an emergency."
+    },
+    {
+     "t": "Avascular necrosis",
+     "why": "It gives gradual pain, typically in the hip, without fever or redness."
+    }
+   ],
+   "why": "Septic arthritis, crystals and trauma are the main causes of acute monoarthritis. Infection is excluded first because it can destroy the joint quickly. Fever and diabetes raise the suspicion.",
+   "key": "One hot swollen joint + fever = septic arthritis until proven otherwise.",
+   "slides": [
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-44",
+    "b12-p203d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A student is examining the hands of a woman with rheumatoid arthritis. The student has asked about pain, and has finished inspection and palpation. What is the correct way to examine movement?",
+   "correct": "Active movement first, then passive",
+   "wrong": [
+    {
+     "t": "Passive movement first, then active",
+     "why": "Passive movement can hurt if you do not know how far the patient can move alone."
+    },
+    {
+     "t": "Power grip first, then all joints",
+     "why": "Grip is a functional test that is done after movement."
+    },
+    {
+     "t": "Painful joints first, then the others",
+     "why": "Starting with painful joints makes the patient guard and spoils the examination."
+    }
+   ],
+   "why": "The order is look, feel and move, working from distal to proximal and from superficial to deep. Active movement is always assessed before passive movement, because it shows the comfortable range.",
+   "key": "Look, feel, move; ask about pain first; active before passive.",
+   "slides": [
+    27,
+    28,
+    48,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 13
+}

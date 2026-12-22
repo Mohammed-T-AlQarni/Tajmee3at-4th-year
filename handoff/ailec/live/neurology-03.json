@@ -1,0 +1,592 @@
+{
+ "lecture_id": "neurology-03",
+ "title": "Stroke",
+ "slide_count": 112,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 58-year-old hypertensive man suddenly cannot move his right arm and leg and cannot find his words. His wife saw him well 50 minutes ago. In the emergency room his BP is 168/92 mmHg and his glucose is 6.4 mmol/L. What is the most important next step?",
+   "correct": "Non-contrast CT of the brain",
+   "wrong": [
+    {
+     "t": "Intravenous alteplase at once",
+     "why": "He is within the time window, but haemorrhage must be excluded by CT before any thrombolysis."
+    },
+    {
+     "t": "Aspirin 300 mg by mouth now",
+     "why": "Aspirin is given only after a bleed is excluded, and he may also have trouble swallowing."
+    },
+    {
+     "t": "Carotid Doppler ultrasound",
+     "why": "This looks for the cause later; it does not separate infarct from haemorrhage."
+    }
+   ],
+   "why": "A sudden focal deficit is a stroke until proven otherwise. Infarction and haemorrhage look the same at the bedside, and their treatments are opposite. The stroke code therefore puts non-contrast CT first, within about 20 minutes of arrival.",
+   "key": "Suspected acute stroke: glucose and BP, then NON-CONTRAST CT before any treatment.",
+   "slides": [
+    83,
+    101
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p009a",
+    "b3-p008b",
+    "b3-p022a-54"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 74-year-old woman arrives 45 minutes after sudden right face and arm weakness with severe non-fluent aphasia. The non-contrast CT shows no haemorrhage. Which imaging test should be done immediately after this to decide on her reperfusion treatment?",
+   "correct": "CT angiography of the head and neck",
+   "wrong": [
+    {
+     "t": "Transthoracic echocardiography",
+     "why": "This is part of the later search for a cardiac source."
+    },
+    {
+     "t": "Doppler ultrasound of the carotids",
+     "why": "It shows only the neck arteries and is used later when planning prevention."
+    },
+    {
+     "t": "24-hour Holter ECG monitoring",
+     "why": "This looks for hidden atrial fibrillation after the acute treatment."
+    }
+   ],
+   "why": "Aphasia with face and arm weakness suggests a left MCA occlusion. Once haemorrhage is excluded, the stroke pathway goes straight to CTA to look for a large-vessel occlusion. If one is present, the thrombectomy team is activated, and thrombolysis is given if she is eligible.",
+   "key": "CT shows no bleed -> CTA head and neck to find a large-vessel occlusion.",
+   "slides": [
+    58,
+    85,
+    101
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p009d",
+    "b3-p008e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 66-year-old man was last seen well 10 hours ago. He has left hemiplegia and left-sided neglect. CT shows no haemorrhage and only a small infarct core. CT angiography shows occlusion of the right M1 segment. What is the best treatment?",
+   "correct": "Mechanical thrombectomy",
+   "wrong": [
+    {
+     "t": "Intravenous alteplase",
+     "why": "The usual window is 4.5 hours from onset, and he has a large-vessel occlusion that can be removed."
+    },
+    {
+     "t": "Intravenous heparin",
+     "why": "Heparin does not open the artery and is not acute reperfusion treatment."
+    },
+    {
+     "t": "Dual antiplatelet drugs",
+     "why": "These are for selected minor strokes or TIA, not for a large-vessel occlusion."
+    }
+   ],
+   "why": "The M1 segment is a large vessel, so this is an LVO. Thrombectomy can be done up to 24 hours from onset in selected patients. He is beyond the 4.5-hour window for thrombolysis, but a small core means that brain can still be saved.",
+   "key": "Windows: IV thrombolysis 4.5 h; thrombectomy for large-vessel occlusion up to 24 h.",
+   "slides": [
+    84,
+    85,
+    101
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p008e",
+    "b3-p009d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 63-year-old woman has had disabling left-sided weakness for 90 minutes. CT excludes haemorrhage, and CTA shows no large-vessel occlusion. Platelets and INR are normal. Her blood pressure is 208/118 mmHg on two readings. What should be done next?",
+   "correct": "Lower BP below 185/110, then give alteplase",
+   "wrong": [
+    {
+     "t": "Give alteplase now and treat the BP afterwards",
+     "why": "Thrombolysis with BP above 185/110 raises the risk of brain haemorrhage."
+    },
+    {
+     "t": "Withhold alteplase and give only oral aspirin",
+     "why": "Only BP that stays above 185/110 despite treatment excludes thrombolysis."
+    },
+    {
+     "t": "Lower BP below 120/80, then give alteplase",
+     "why": "Such a large fall reduces flow to the ischaemic brain and is not required."
+    }
+   ],
+   "why": "She is within 4.5 hours with a disabling deficit, so she can have thrombolysis. The only problem is her blood pressure. The exclusion is BP that persists above 185/110 mmHg despite treatment, so it is treated first.",
+   "key": "Before IV thrombolysis BP must be below 185/110 mmHg: treat it, do not cancel the treatment.",
+   "slides": [
+    85,
+    86
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 70-year-old man has had aphasia and right arm weakness for 2 hours. CT shows no haemorrhage. The team is checking whether he can receive IV thrombolysis. Which of these findings is a contraindication?",
+   "correct": "Platelet count of 82,000/mm³",
+   "wrong": [
+    {
+     "t": "Hernia repair 7 months ago",
+     "why": "Abdominal surgery this long ago is not an exclusion; recent intracranial surgery is."
+    },
+    {
+     "t": "Blood pressure of 172/96 mmHg",
+     "why": "The limit is 185/110 mmHg, so this value is acceptable."
+    },
+    {
+     "t": "INR of 1.4 while on warfarin",
+     "why": "Warfarin excludes treatment only when the INR is above 1.7."
+    }
+   ],
+   "why": "Major exclusions include platelets below 100,000/mm³, INR above 1.7, BP above 185/110 despite treatment, therapeutic LMWH within 24 hours and recent DOAC use. Only his platelet count crosses a limit.",
+   "key": "No thrombolysis if: platelets <100,000, INR >1.7, BP >185/110 despite treatment, LMWH <24 h, recent DOAC, any bleed.",
+   "slides": [
+    86
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p008e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 60-year-old man wakes with sudden weakness of the right leg. Power is 1/5 in the right leg, 4/5 in the right arm and normal in the face. He has passed urine without control and seems to lack motivation. Which artery is most likely blocked?",
+   "correct": "Left anterior cerebral artery",
+   "wrong": [
+    {
+     "t": "Left middle cerebral artery",
+     "why": "This gives weakness of the face and arm more than the leg, with aphasia."
+    },
+    {
+     "t": "Left posterior cerebral artery",
+     "why": "This mainly gives a right homonymous hemianopia."
+    },
+    {
+     "t": "Left lenticulostriate branch",
+     "why": "A lacunar infarct gives equal face, arm and leg weakness without cortical signs."
+    }
+   ],
+   "why": "The leg area lies on the medial surface of the frontal lobe, which the ACA supplies. Urinary incontinence and abulia (loss of motivation) are also frontal ACA signs. The deficit is on the opposite side, so the left ACA is involved.",
+   "key": "ACA = contralateral LEG weakness + incontinence + abulia. MCA = face and arm + speech. PCA = vision.",
+   "slides": [
+    25,
+    55,
+    63,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p007c",
+    "sh-neurology-18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 69-year-old right-handed man suddenly has weakness of the right face and arm; the leg is almost normal. He speaks slowly with much effort, in single words, and looks frustrated. He follows two-step commands correctly but cannot repeat a sentence. Which vessel is most likely occluded?",
+   "correct": "Superior division of the left MCA",
+   "wrong": [
+    {
+     "t": "Inferior division of the left MCA",
+     "why": "This gives Wernicke aphasia: fluent, meaningless speech with poor comprehension and little weakness."
+    },
+    {
+     "t": "Superior division of the right MCA",
+     "why": "The right side is non-dominant and would cause left-sided weakness without aphasia."
+    },
+    {
+     "t": "Posterior branch of the left PCA",
+     "why": "This would cause visual loss and alexia without agraphia, not arm weakness."
+    }
+   ],
+   "why": "Non-fluent, effortful speech with good comprehension and poor repetition is Broca aphasia. Broca's area is in the inferior frontal gyrus, close to the motor area for face and arm. Both are supplied by the superior division of the MCA in the dominant hemisphere.",
+   "key": "Broca = broken speech + face/arm weakness = superior MCA division. Wernicke = wordy, no understanding = inferior division.",
+   "slides": [
+    33,
+    36,
+    61,
+    62
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p021a-28"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 62-year-old man has sudden vertigo, vomiting and hoarseness. He has right limb ataxia, a small right pupil with ptosis, and loss of pain and temperature sensation on the right face and the left arm and leg. Power is normal. Which artery is most likely involved?",
+   "correct": "Posterior inferior cerebellar artery",
+   "wrong": [
+    {
+     "t": "Anterior inferior cerebellar artery",
+     "why": "AICA infarcts are similar but add facial paralysis and hearing loss, not hoarseness."
+    },
+    {
+     "t": "Superior cerebellar artery",
+     "why": "This gives mainly dysarthria and limb ataxia."
+    },
+    {
+     "t": "Anterior spinal artery",
+     "why": "This gives the medial medullary syndrome: tongue deviation, contralateral weakness and proprioception loss."
+    }
+   ],
+   "why": "This is the lateral medullary (Wallenberg) syndrome: ipsilateral ataxia, Horner syndrome and facial pain-temperature loss with contralateral body loss. Hoarseness comes from the nucleus ambiguus, which localises the lesion to the PICA territory. Power is normal because the motor tract is medial.",
+   "key": "Lateral medulla = PICA: vertigo, ataxia, Horner, crossed sensory loss, and hoarseness/dysphagia (\"PICA-chew\").",
+   "slides": [
+    63,
+    68,
+    69,
+    71,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p007b",
+    "b3-p010b-12",
+    "sh-neurology-17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 57-year-old man is found unable to move any limb or speak. He is awake. When asked to look up for \"yes\", he does it correctly each time, but he cannot look to either side. Where is the lesion?",
+   "correct": "Bilateral ventral pons",
+   "wrong": [
+    {
+     "t": "Bilateral dorsal midbrain",
+     "why": "This affects vertical eye movements first, which he has kept."
+    },
+    {
+     "t": "Bilateral medial thalami",
+     "why": "This usually causes sleepiness and memory loss, not paralysis with full awareness."
+    },
+    {
+     "t": "Bilateral lateral medulla",
+     "why": "This gives ataxia, vertigo and crossed sensory loss; the motor tracts are spared."
+    }
+   ],
+   "why": "Quadriplegia and loss of speech with preserved consciousness, vertical eye movements and blinking is locked-in syndrome. It is caused by damage to both sides of the ventral pons, usually from basilar artery disease. The patient can hear and understand everything.",
+   "key": "Awake + quadriplegic + only vertical eye movements = locked-in syndrome = bilateral ventral pons.",
+   "slides": [
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p010b-10",
+    "b3-p010d-23"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 65-year-old man has sudden double vision. His right eyelid droops, and the right eye is turned down and out. He also has weakness and ataxia of the left arm and leg. Where is the most likely site of the stroke?",
+   "correct": "Right midbrain",
+   "wrong": [
+    {
+     "t": "Right lower pons",
+     "why": "Pontine lesions affect cranial nerves V to VIII, for example the sixth or seventh nerve."
+    },
+    {
+     "t": "Left midbrain",
+     "why": "The cranial nerve sign is on the same side as the lesion, so the lesion is on the right."
+    },
+    {
+     "t": "Right medial medulla",
+     "why": "Here the tongue deviates because the twelfth nerve is involved, not the third."
+    }
+   ],
+   "why": "A cranial nerve deficit on one side with limb signs on the other side is a crossed sign, which means brainstem. The third and fourth nerves come from the midbrain. The nerve palsy is on the same side as the lesion, so it is the right midbrain.",
+   "key": "Crossed signs = brainstem. The nerve gives the level: III-IV midbrain, V-VIII pons, IX-XII medulla; same side as the lesion.",
+   "slides": [
+    43,
+    45,
+    78,
+    79
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 71-year-old man with hypertension and diabetes develops equal weakness of the left face, arm and leg. Sensation, vision and speech content are normal, and he has no neglect. CT shows no haemorrhage. Where is the infarct most likely to be?",
+   "correct": "Posterior limb of the right internal capsule",
+   "wrong": [
+    {
+     "t": "Precentral gyrus of the right frontal lobe",
+     "why": "A cortical MCA infarct affects face and arm more than leg, usually with cortical signs."
+    },
+    {
+     "t": "Lateral thalamus of the right hemisphere",
+     "why": "A lacune here gives pure sensory loss without weakness."
+    },
+    {
+     "t": "Paracentral lobule of the right frontal lobe",
+     "why": "This ACA area gives weakness mainly of the opposite leg."
+    }
+   ],
+   "why": "Equal weakness of face, arm and leg with no sensory, visual or cortical signs is a pure motor lacunar stroke. Motor fibres are tightly packed in the posterior limb of the internal capsule, so a tiny infarct causes a dense deficit. Small perforating arteries are involved.",
+   "key": "Pure motor stroke (face = arm = leg, no cortical signs) = lacune in the posterior limb of the internal capsule.",
+   "slides": [
+    26,
+    29,
+    76,
+    77
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 67-year-old woman with hypertension and high cholesterol had sudden right arm weakness and slurred speech for 15 minutes. She recovered fully before reaching hospital. Examination is normal, and MRI of the brain shows no infarct. What is the diagnosis?",
+   "correct": "Transient ischaemic attack",
+   "wrong": [
+    {
+     "t": "Lacunar cerebral infarction",
+     "why": "A lacunar infarct leaves a lasting deficit and is seen on MRI."
+    },
+    {
+     "t": "Intracerebral haemorrhage",
+     "why": "A bleed would be visible on imaging and would not resolve in minutes."
+    },
+    {
+     "t": "Migraine aura without headache",
+     "why": "Aura spreads slowly with positive symptoms such as zigzag lines, not sudden weakness."
+    }
+   ],
+   "why": "A sudden focal deficit in a patient with vascular risk factors is vascular. It resolved within minutes, and imaging shows no infarction, so it is a TIA. It is a warning of a coming stroke, so she needs the same work-up and secondary prevention.",
+   "key": "Transient focal deficit + full recovery + no infarct on imaging = TIA. Work it up like a stroke.",
+   "slides": [
+    10,
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p010a-67",
+    "b3-p010e-29",
+    "b3-p010f-44"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 76-year-old man recovers from a left MCA infarct. His pulse is irregular, and Holter monitoring shows atrial fibrillation. Carotid imaging is normal, and he has no bleeding risk. Which long-term drug is best to prevent another stroke?",
+   "correct": "Apixaban",
+   "wrong": [
+    {
+     "t": "Clopidogrel",
+     "why": "An antiplatelet is the choice for non-cardioembolic strokes."
+    },
+    {
+     "t": "Aspirin",
+     "why": "Aspirin protects much less than anticoagulation in atrial fibrillation."
+    },
+    {
+     "t": "Enoxaparin",
+     "why": "This injection is not used as long-term stroke prevention in atrial fibrillation."
+    }
+   ],
+   "why": "Atrial fibrillation with normal carotids makes this a cardioembolic stroke. Such strokes need oral anticoagulation, for example apixaban or warfarin, unless there is a contraindication. Non-cardioembolic strokes get antiplatelet drugs instead.",
+   "key": "Cardioembolic (AF) stroke = anticoagulant; all other ischaemic strokes = antiplatelet.",
+   "slides": [
+    89,
+    93,
+    94
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p008c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 68-year-old man had a small right hemisphere infarct 10 days ago with good recovery. CT angiography shows 80% stenosis of the right internal carotid artery at its origin. He is already on aspirin and a high-intensity statin, and his BP is controlled. What should be added?",
+   "correct": "Carotid endarterectomy",
+   "wrong": [
+    {
+     "t": "Oral anticoagulation",
+     "why": "This is for cardioembolic stroke such as atrial fibrillation, not for carotid plaque."
+    },
+    {
+     "t": "Mechanical thrombectomy",
+     "why": "This is for acute occlusion of a large intracranial vessel within 24 hours."
+    },
+    {
+     "t": "Yearly Doppler follow-up",
+     "why": "This may suit asymptomatic stenosis; his stenosis is severe and has caused a stroke."
+    }
+   ],
+   "why": "The narrowed artery supplies the area of his stroke, so the stenosis is symptomatic. For symptomatic stenosis of 70-99%, carotid endarterectomy is recommended in addition to best medical therapy. Below 50%, medical therapy alone is used.",
+   "key": "Symptomatic carotid stenosis: 70-99% = endarterectomy; 50-69% = consider it; <50% = medical therapy only.",
+   "slides": [
+    91,
+    92
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 59-year-old man with untreated hypertension has sudden headache, vomiting and left hemiplegia. CT shows a haemorrhage in the right basal ganglia. BP is 205/110 mmHg, and he takes no anticoagulants. Which blood pressure plan is best?",
+   "correct": "IV nicardipine to a systolic of about 140 mmHg",
+   "wrong": [
+    {
+     "t": "IV nicardipine to a systolic of about 110 mmHg",
+     "why": "Systolic BP below 130 should be avoided because it lowers blood flow to organs."
+    },
+    {
+     "t": "Oral amlodipine to reach 140 mmHg over a week",
+     "why": "The haematoma grows in the first hours, so control must be fast and by IV drugs."
+    },
+    {
+     "t": "No treatment unless systolic is over 220 mmHg",
+     "why": "Leaving BP high is an approach for some infarcts; in a bleed it lets the haematoma expand."
+    }
+   ],
+   "why": "High pressure in the first hours makes the haematoma grow. When systolic BP is 150-220 mmHg, the target is about 140 with smooth control (130-150). IV labetalol or nicardipine is used, in an ICU or stroke unit.",
+   "key": "Acute ICH: lower systolic BP to about 140 mmHg with IV labetalol or nicardipine; avoid <130.",
+   "slides": [
+    102,
+    103,
+    104
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p113b",
+    "b3-p008a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 77-year-old woman on warfarin for atrial fibrillation becomes drowsy with right-sided weakness. CT shows a left lobar intracerebral haemorrhage. Her INR is 3.4. Her airway is safe, and BP control has started. What is the best way to reverse her anticoagulation?",
+   "correct": "4-factor PCC with intravenous vitamin K",
+   "wrong": [
+    {
+     "t": "Protamine sulfate with intravenous vitamin K",
+     "why": "Protamine reverses heparin, not warfarin."
+    },
+    {
+     "t": "Fresh frozen plasma without any vitamin K",
+     "why": "FFP is only a second choice when PCC is not available, and vitamin K is still needed."
+    },
+    {
+     "t": "Idarucizumab with intravenous tranexamic acid",
+     "why": "Idarucizumab reverses only dabigatran."
+    }
+   ],
+   "why": "Warfarin blocks the vitamin K-dependent clotting factors. Prothrombin complex concentrate replaces them within minutes, and vitamin K keeps the effect going. Reversal should not be delayed, because the haematoma is expanding.",
+   "key": "Reversal: warfarin = PCC + vitamin K; heparin = protamine; dabigatran = idarucizumab; apixaban = andexanet or PCC.",
+   "slides": [
+    102,
+    103,
+    104
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 44-year-old woman had a sudden explosive headache 14 hours ago, the worst of her life, and then a stiff neck. She is alert with no focal deficit. Non-contrast CT of the head is normal. What is the best next step?",
+   "correct": "Lumbar puncture",
+   "wrong": [
+    {
+     "t": "Cerebral DSA",
+     "why": "Digital subtraction angiography is used when SAH is likely but CTA does not show the aneurysm."
+    },
+    {
+     "t": "Repeat CT",
+     "why": "The sensitivity of CT falls further with time, so a repeat scan would not exclude the bleed."
+    },
+    {
+     "t": "Oral nimodipine",
+     "why": "This is started when SAH is confirmed, to reduce delayed ischaemia."
+    }
+   ],
+   "why": "Thunderclap headache with neck stiffness is subarachnoid haemorrhage until excluded. CT is most reliable in the first 6 hours. When it is negative after that and the suspicion remains, lumbar puncture is done to look for blood products.",
+   "key": "Thunderclap headache: CT first; if CT is negative (especially >6 h) -> lumbar puncture; if CT is positive -> CTA.",
+   "slides": [
+    106,
+    107,
+    109
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurology-05"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 50-year-old woman has a subarachnoid haemorrhage from a ruptured aneurysm, which was coiled within 12 hours. She is now alert. Which drug should she receive to lower the risk of a new ischaemic deficit during the next two weeks?",
+   "correct": "Nimodipine by the enteral route",
+   "wrong": [
+    {
+     "t": "Nicardipine by continuous infusion",
+     "why": "This short-acting drug is used for acute BP control, not to prevent delayed ischaemia."
+    },
+    {
+     "t": "Mannitol by repeated IV boluses",
+     "why": "This lowers raised intracranial pressure; it can also dehydrate her, which is harmful here."
+    },
+    {
+     "t": "Dexamethasone by the oral route",
+     "why": "Steroids do not prevent ischaemia after a subarachnoid haemorrhage."
+    }
+   ],
+   "why": "After SAH, vasospasm and delayed cerebral ischaemia occur mainly on days 3-14. Enteral nimodipine is started early to reduce this risk. Normal fluid volume is maintained, and hydrocephalus is watched for.",
+   "key": "SAH: secure the aneurysm within 24 h + enteral nimodipine + euvolaemia; vasospasm risk on days 3-14.",
+   "slides": [
+    110
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 70-year-old man with atrial fibrillation suddenly keeps bumping into things on his left. Power, sensation and speech are normal. Field testing shows loss of the left half of vision in both eyes, but the centre of vision is kept. Where is the infarct?",
+   "correct": "Right occipital lobe",
+   "wrong": [
+    {
+     "t": "Right temporal lobe",
+     "why": "Damage to Meyer's loop here gives only a left upper quadrant loss (\"pie in the sky\")."
+    },
+    {
+     "t": "Right parietal lobe",
+     "why": "The optic radiation here carries the lower field, so the loss would be a left lower quadrant (\"pie on the floor\")."
+    },
+    {
+     "t": "Left occipital lobe",
+     "why": "The type of defect fits, but a left-sided lesion causes loss of the right half of vision."
+    }
+   ],
+   "why": "The same half of vision is lost in both eyes, so this is a homonymous hemianopia and the lesion is behind the optic chiasm, on the opposite side. Keeping the centre (macular sparing) points to the visual cortex in the occipital lobe. This area is supplied by the posterior cerebral artery, so normal power and speech fit.",
+   "key": "Behind the chiasm = opposite homonymous defect; with macular sparing = visual cortex (PCA).",
+   "slides": [
+    40,
+    41,
+    55,
+    63
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 19
+}

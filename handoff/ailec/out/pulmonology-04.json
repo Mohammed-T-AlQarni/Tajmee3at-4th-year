@@ -4,6 +4,7 @@
  "slide_count": 58,
  "questions": [
   {
+   "n": 1,
    "stem": "A 69-year-old retired accountant has 14 months of slowly worsening exertional dyspnea and dry cough. He has clubbing and fine basal crackles. He takes no regular drugs and has no pets or joint symptoms. HRCT shows basal, subpleural reticulation with honeycombing. Autoimmune tests are negative. What is the diagnosis?",
    "correct": "Idiopathic pulmonary fibrosis",
    "wrong": [
@@ -36,6 +37,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 66-year-old man is being assessed for suspected pulmonary fibrosis. The radiologist reports that the HRCT meets the criteria for a definite usual interstitial pneumonia (UIP) pattern. Which finding must have been present?",
    "correct": "Basal subpleural honeycombing",
    "wrong": [
@@ -68,6 +70,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 71-year-old woman has idiopathic pulmonary fibrosis confirmed at a specialist meeting. Her FVC has fallen from 78% to 69% of predicted in one year. Which drug is most appropriate to slow the progression of her disease?",
    "correct": "Oral nintedanib",
    "wrong": [
@@ -98,6 +101,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 73-year-old man takes amiodarone for atrial fibrillation, plus apixaban, atorvastatin and bisoprolol. Over 4 months he develops dry cough and dyspnea. Crackles are heard at both bases, BNP is normal and HRCT shows new interstitial changes. What is the first step in management?",
    "correct": "Stop the amiodarone",
    "wrong": [
@@ -128,6 +132,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 34-year-old woman has long-standing breathlessness on exertion. Her lungs are clear. TLC is 58% of predicted, FVC 55% and FEV1/FVC 0.88. DLCO corrected for lung volume is normal, and HRCT shows normal lung tissue. Which condition best explains these results?",
    "correct": "Severe kyphoscoliosis",
    "wrong": [
@@ -161,6 +166,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 52-year-old man keeps 40 pigeons. For 2 years he has had cough, fever and dyspnea a few hours after cleaning their cages. HRCT now shows ground glass, mosaic attenuation and early fibrosis. Which measure is most important in his treatment?",
    "correct": "Avoiding contact with birds",
    "wrong": [
@@ -193,6 +199,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 44-year-old woman has 3 months of dry cough and dyspnea. She has purple swollen eyelids, scaly red papules over the knuckles and rough cracked skin on the fingertips. Creatine kinase is 2,900 U/L (normal <170). Which test should be done next for her chest symptoms?",
    "correct": "High-resolution CT",
    "wrong": [
@@ -227,6 +234,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "A 45-year-old man who smokes 40 cigarettes a day has 5 months of dyspnea. Tar stains are seen on his fingers. HRCT shows ground-glass opacities at both bases without honeycombing. Biopsy shows alveoli filled with pigmented macrophages. What is the most likely diagnosis?",
    "correct": "Desquamative interstitial pneumonia",
    "wrong": [
@@ -257,6 +265,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 47-year-old woman has dry eyes, dry mouth and positive anti-Ro antibodies. She now has 5 months of exertional dyspnea and dry cough. HRCT shows ground glass and a few thin-walled cysts. Which type of interstitial pneumonia is classically linked to her disease?",
    "correct": "Lymphocytic",
    "wrong": [
@@ -286,6 +295,7 @@
    "note": "LIP is the classic exam link. In practice, nonspecific interstitial pneumonia (NSIP) is found more often in Sjogren syndrome."
   },
   {
+   "n": 10,
    "stem": "A 32-year-old woman has 6 weeks of dry cough, painful red shin nodules and blurred vision. Chest X-ray shows enlarged lymph nodes at both hila. Calcium is 2.9 mmol/L (normal 2.1-2.6). Which blood test is often raised in this disease?",
    "correct": "Angiotensin-converting enzyme",
    "wrong": [
@@ -317,6 +327,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 70-year-old man removed pipe insulation in shipyards for 25 years. He has progressive dyspnea, clubbing and basal crackles. HRCT shows basal fibrosis and calcified plaques on the pleura of both sides. What is the most likely diagnosis?",
    "correct": "Asbestosis",
    "wrong": [
@@ -348,6 +359,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 49-year-old woman with systemic sclerosis has interstitial lung disease treated with mycophenolate. Over 2 years her dyspnea increases, FVC falls by 12% and HRCT shows more fibrosis. Which drug can be added because her disease now behaves as progressive pulmonary fibrosis?",
    "correct": "Nintedanib",
    "wrong": [
@@ -381,6 +393,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "A 64-year-old woman with early interstitial lung disease has SpO2 of 96% at rest. After walking for 4 minutes it falls to 85%. Her lungs show no airflow obstruction, and PaCO2 is low. What is the main reason for this fall?",
    "correct": "Impaired diffusion of oxygen",
    "wrong": [
@@ -407,6 +420,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 26-year-old man has 10 days of hemoptysis and dyspnea. X-ray shows opacities in both lungs. Hemoglobin is 8.4 g/dL, creatinine 280 µmol/L, and urine shows red cell casts. ANCA is negative. Which test is most likely to give the diagnosis?",
    "correct": "Anti-GBM antibody level",
    "wrong": [
@@ -433,5 +447,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

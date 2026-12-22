@@ -1,0 +1,469 @@
+{
+ "lecture_id": "nephrology-04",
+ "title": "Electrolyte disorders (hyponatremia, hyperkalemia)",
+ "slide_count": 49,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 66-year-old smoker with small cell lung cancer is mildly confused. He is not dehydrated and has no oedema. Serum sodium is 122 mEq/L, serum osmolality 256 mOsm/kg, urine osmolality 510 mOsm/kg and urine sodium 58 mEq/L. Thyroid and cortisol tests are normal, and he takes no diuretic. What is the diagnosis?",
+   "correct": "Inappropriate ADH secretion",
+   "wrong": [
+    {
+     "t": "Primary adrenal insufficiency",
+     "why": "It also gives a high urine sodium, but the patient is volume depleted and cortisol is low."
+    },
+    {
+     "t": "Psychogenic polydipsia",
+     "why": "The kidneys would make very dilute urine, with an osmolality of 100 or less."
+    },
+    {
+     "t": "Pseudohyponatraemia",
+     "why": "Serum osmolality would be normal (280-295). His is low."
+    }
+   ],
+   "why": "He has a low serum osmolality with concentrated urine, which means that ADH is acting when it should be off. Normal volume, urine sodium above 30 and no thyroid, adrenal or diuretic cause complete the diagnosis. Small cell lung cancer is a classic source.",
+   "key": "SIADH: euvolaemic, low serum osmolality, concentrated urine, urine Na >30.",
+   "slides": [
+    33,
+    34,
+    35,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p180d-58",
+    "b12-p191a-2",
+    "sh-nephrology-08",
+    "b12-p025a-7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 58-year-old woman has taken carbamazepine for 2 months. She feels well apart from slight tiredness. Serum sodium is 127 mEq/L and was 128 mEq/L a week ago. She is euvolaemic and her urine osmolality is 460 mOsm/kg. Besides reviewing the drug, what is the best first treatment?",
+   "correct": "Fluid restriction",
+   "wrong": [
+    {
+     "t": "Isotonic saline infusion",
+     "why": "It is for hypovolaemic patients. In SIADH the kidney keeps the water, and sodium can fall further."
+    },
+    {
+     "t": "3% saline bolus",
+     "why": "It is for acute or severely symptomatic hyponatraemia, such as seizures or coma."
+    },
+    {
+     "t": "Desmopressin injection",
+     "why": "It is an ADH analogue. It worsens SIADH and is used only to stop an overcorrection."
+    }
+   ],
+   "why": "Carbamazepine is a listed drug cause of SIADH. Her hyponatraemia is chronic with mild symptoms, so there is no emergency. The problem is too much water, so the first step is to restrict fluids. Urea, tolvaptan and loop diuretics are later options.",
+   "key": "Chronic SIADH: restrict fluid. Isotonic saline is for hypovolaemia, 3% saline for severe symptoms.",
+   "slides": [
+    35,
+    38,
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p180d-58"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 21-year-old man drinks many litres of water after taking MDMA at a party. He is brought in with a generalised seizure and is still drowsy. Serum sodium is 114 mEq/L. What is the most important immediate treatment?",
+   "correct": "150 mL of 3% saline over 20 minutes",
+   "wrong": [
+    {
+     "t": "1 litre of 0.9% saline over 8 hours",
+     "why": "This is too slow and too weak for brain swelling, and it can fail when ADH is high."
+    },
+    {
+     "t": "Fluid restriction to 1 litre per day",
+     "why": "This is right for chronic mild SIADH, but it works over days."
+    },
+    {
+     "t": "40 mg of oral tolvaptan once daily",
+     "why": "It acts slowly and is not used for an emergency with seizures."
+    }
+   ],
+   "why": "Acute hyponatraemia with a seizure means cerebral oedema. A small bolus of 3% saline (100-150 mL over 20 minutes, repeated up to 3 times) quickly draws water out of the brain. This is done whatever the cause.",
+   "key": "Hyponatraemia + seizure or coma = 3% saline bolus at once.",
+   "slides": [
+    35,
+    37,
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 55-year-old man with alcohol dependence is admitted with a serum sodium of 106 mEq/L that had developed over weeks. After 24 hours of treatment it is 127 mEq/L. Four days later he cannot swallow or speak clearly, and all his limbs are weak. What has most likely happened?",
+   "correct": "Osmotic demyelination",
+   "wrong": [
+    {
+     "t": "Cerebral oedema",
+     "why": "This is the danger of low sodium itself, early and before correction."
+    },
+    {
+     "t": "Wernicke encephalopathy",
+     "why": "It is linked to alcohol, but it gives eye signs, ataxia and confusion, not weakness of all limbs."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "why": "It causes ascending weakness after an infection and has no link with the rise in sodium."
+    }
+   ],
+   "why": "In chronic hyponatraemia the brain cells have adapted. His sodium rose by 21 mEq/L in one day, which pulled water out of the brain cells and damaged the myelin, mainly in the pons. The limit is 8-10 mmol/L per day and below 18 in 48 hours.",
+   "key": "Correct chronic hyponatraemia by no more than 8-10 mmol/L per day; too fast = osmotic demyelination.",
+   "slides": [
+    37,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 24-year-old woman has had food poisoning with diarrhoea and vomiting for 2 days and has been drinking plain water. BP is 88/56 mmHg, pulse is 118/min and her skin turgor is poor. Serum sodium is 126 mEq/L and urine sodium is 7 mEq/L. She is alert. What is the best treatment?",
+   "correct": "Isotonic 0.9% saline",
+   "wrong": [
+    {
+     "t": "Oral fluid restriction",
+     "why": "It is for SIADH and hypervolaemic states. It would worsen her shock."
+    },
+    {
+     "t": "Intravenous furosemide",
+     "why": "It is for hypervolaemic hyponatraemia, as in heart failure. She is dry."
+    },
+    {
+     "t": "Hypertonic 3% saline",
+     "why": "It is for seizures, coma or other severe symptoms. She is alert."
+    }
+   ],
+   "why": "Low blood pressure, fast pulse and poor turgor show hypovolaemia. A urine sodium below 10 shows that the loss is outside the kidney. Isotonic fluid restores volume, which switches off ADH and lets the kidney excrete the extra water.",
+   "key": "Hypovolaemic hyponatraemia: gut loss has urine Na <10; treat with isotonic saline.",
+   "slides": [
+    29,
+    30,
+    34,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p051b"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 34-year-old woman has weakness, weight loss and darkening of her skin. BP is 86/54 mmHg. Serum sodium is 124 mEq/L, potassium 6.1 mEq/L, urine sodium 46 mEq/L and glucose 62 mg/dL. She takes no medicines. Which condition best explains these results?",
+   "correct": "Addison disease",
+   "wrong": [
+    {
+     "t": "Prolonged vomiting",
+     "why": "It lowers blood pressure and sodium, but potassium is low."
+    },
+    {
+     "t": "SIADH from a tumour",
+     "why": "It gives a similar serum and urine sodium, but blood pressure and potassium are normal."
+    },
+    {
+     "t": "Congestive heart failure",
+     "why": "It gives hyponatraemia with oedema and a low urine sodium."
+    }
+   ],
+   "why": "She is losing salt in the urine although she is hypovolaemic (urine sodium above 20). Without aldosterone the kidney wastes sodium and keeps potassium. Low sodium, high potassium, low pressure and pigmentation point to primary adrenal failure.",
+   "key": "Low Na + high K + hypotension + pigmentation = Addison disease (urine Na >20).",
+   "slides": [
+    34,
+    38,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p028c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 60-year-old man with type 2 diabetes is very thirsty and drowsy. Serum glucose is 900 mg/dL, sodium 126 mEq/L and BUN 28 mg/dL. The measured serum osmolality is 313 mOsm/kg. Why is his sodium low?",
+   "correct": "Glucose pulled water out of the cells into the plasma",
+   "wrong": [
+    {
+     "t": "ADH excess kept water and diluted the plasma",
+     "why": "This gives a low serum osmolality. His is high."
+    },
+    {
+     "t": "High blood lipids gave a falsely low sodium",
+     "why": "This is pseudohyponatraemia, in which osmolality is normal (280-295)."
+    },
+    {
+     "t": "Glucose pushed sodium out of the plasma into the cells",
+     "why": "Sodium does not enter the cells. It is the water that moves."
+    }
+   ],
+   "why": "The osmolality is high, so this is hypertonic hyponatraemia. Glucose stays outside the cells and draws water out, which dilutes the sodium. Mannitol does the same. Sodium rises again as the glucose falls.",
+   "key": "Always check serum osmolality: high = hyperglycaemia or mannitol, normal = lipids or proteins, low = true hyponatraemia.",
+   "slides": [
+    13,
+    34,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "One day after surgery for a pituitary tumour, a 45-year-old man passes 7 litres of pale urine and is very thirsty. Serum sodium is 151 mEq/L and urine osmolality is 85 mOsm/kg. Lack of which hormone explains this?",
+   "correct": "Vasopressin",
+   "wrong": [
+    {
+     "t": "Aldosterone",
+     "why": "Its lack causes sodium loss with low serum sodium and high potassium."
+    },
+    {
+     "t": "Angiotensin II",
+     "why": "It stimulates thirst and aldosterone. Its lack would lower blood pressure and sodium, not cause dilute polyuria."
+    },
+    {
+     "t": "Cortisol",
+     "why": "It may be low after pituitary surgery, but low cortisol causes hyponatraemia."
+    }
+   ],
+   "why": "Vasopressin (antidiuretic hormone, ADH) is made in the hypothalamus and released from the posterior pituitary. It opens aquaporin-2 channels in the collecting duct through the V2 receptor. Without it, water is lost as dilute urine, and the water deficit raises the sodium. This is diabetes insipidus.",
+   "key": "No ADH = dilute polyuria + hypernatraemia (diabetes insipidus).",
+   "slides": [
+    15,
+    19,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p180d-57",
+    "b4-p022c-19",
+    "f4-p011a-27",
+    "sh-nephrology-09"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "An 80-year-old woman in a nursing home has been too weak to drink for 3 days. Serum sodium is 150 mEq/L, glucose is 180 mg/dL and BUN is 56 mg/dL. What is her calculated serum osmolality?",
+   "correct": "330 mOsm/kg",
+   "wrong": [
+    {
+     "t": "300 mOsm/kg",
+     "why": "This is 2 x Na only. It is a quick estimate that ignores the raised BUN and glucose."
+    },
+    {
+     "t": "310 mOsm/kg",
+     "why": "This is 2 x Na + glucose/18, which leaves out the BUN."
+    },
+    {
+     "t": "320 mOsm/kg",
+     "why": "This is 2 x Na + BUN/2.8, which leaves out the glucose."
+    }
+   ],
+   "why": "Calculated osmolality = 2 x Na + glucose/18 + BUN/2.8. Here it is 300 + 10 + 20 = 330 mOsm/kg. Sodium gives by far the largest part, which is why doubling the sodium is a good quick estimate.",
+   "key": "Osmolality = 2 x Na + glucose/18 + BUN/2.8; sodium is the main determinant.",
+   "slides": [
+    11,
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p179d"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 57-year-old man on dialysis missed two sessions and now feels weak. Potassium is 7.6 mEq/L. The ECG shows tall narrow T waves, absent P waves and wide QRS complexes. What should be given first?",
+   "correct": "Intravenous calcium gluconate",
+   "wrong": [
+    {
+     "t": "Intravenous insulin with glucose",
+     "why": "It lowers potassium and comes next, but it does not protect the heart at once."
+    },
+    {
+     "t": "Intravenous sodium bicarbonate",
+     "why": "It can be considered when there is acidosis, but it is slow and not the first drug."
+    },
+    {
+     "t": "Oral potassium-binding resin",
+     "why": "It removes potassium over hours, too late for these ECG changes."
+    }
+   ],
+   "why": "These ECG changes mean that the heart is at risk of ventricular fibrillation. Calcium stabilises the heart muscle membrane within minutes ('restore'). It does not lower potassium, so insulin with glucose and then dialysis must follow.",
+   "key": "Hyperkalaemia with ECG changes: calcium first, then insulin-glucose, then remove potassium.",
+   "slides": [
+    46,
+    47,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p180c",
+    "b4-p010a-200"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 70-year-old woman with acute kidney injury has a potassium of 6.9 mEq/L. Calcium gluconate has been given and her ECG is now normal. She passes almost no urine. Which treatment will lower her plasma potassium fastest while dialysis is prepared?",
+   "correct": "Insulin with glucose",
+   "wrong": [
+    {
+     "t": "Intravenous furosemide",
+     "why": "It needs working kidneys and urine flow. She is almost anuric."
+    },
+    {
+     "t": "Repeated calcium gluconate",
+     "why": "It protects the heart but does not change the potassium level."
+    },
+    {
+     "t": "Oral potassium binder",
+     "why": "It removes potassium through the gut but takes hours to days."
+    }
+   ],
+   "why": "The second step is to move potassium into the cells ('redistribute'). Insulin with glucose, and salbutamol, do this within 15-30 minutes. The effect is temporary, so potassium must still be removed, and in anuric AKI that means dialysis.",
+   "key": "Restore (calcium) → Redistribute (insulin-glucose, salbutamol) → Remove (diuretic, binder, dialysis).",
+   "slides": [
+    47,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p180c"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A healthy 26-year-old man has blood taken before a sports check. The nurse had difficulty with the vein. The laboratory reports potassium 6.3 mEq/L and a pink, haemolysed sample. Creatinine is normal, he takes no drugs, and his ECG is normal. What is the best next step?",
+   "correct": "Repeat the measurement",
+   "wrong": [
+    {
+     "t": "Give calcium gluconate",
+     "why": "It is for true hyperkalaemia with ECG changes or a very high level."
+    },
+    {
+     "t": "Give insulin and glucose",
+     "why": "It could cause a dangerous fall in potassium if the true level is normal."
+    },
+    {
+     "t": "Start a potassium binder",
+     "why": "It is used for persistent true hyperkalaemia, for example in CKD."
+    }
+   ],
+   "why": "Red cells are full of potassium. When they break in the tube, the measured level is falsely high (pseudohyperkalaemia). A healthy person with a normal ECG, normal creatinine and a haemolysed sample needs a new, carefully drawn sample. High white cell or platelet counts can do the same.",
+   "key": "High K+ in a well patient with a normal ECG: think haemolysed sample and repeat.",
+   "slides": [
+    44,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 69-year-old man with hypertension takes losartan. Five days after starting an antibiotic for a urinary tract infection, his potassium has risen from 4.6 to 6.2 mEq/L. His creatinine is almost unchanged. Which antibiotic is the most likely cause?",
+   "correct": "Trimethoprim",
+   "wrong": [
+    {
+     "t": "Ciprofloxacin",
+     "why": "It is used for urinary infection, but it does not affect potassium secretion."
+    },
+    {
+     "t": "Nitrofurantoin",
+     "why": "It is used for cystitis and is not a cause of hyperkalaemia."
+    },
+    {
+     "t": "Ceftriaxone",
+     "why": "It is used for pyelonephritis and does not block the sodium channel."
+    }
+   ],
+   "why": "Trimethoprim blocks the sodium channel in the collecting duct, as amiloride does. Less sodium enters the cell, so less potassium is secreted. Losartan already lowers aldosterone, so the two together are dangerous.",
+   "key": "Trimethoprim, amiloride, ACEi/ARB, spironolactone, NSAIDs and heparin all raise potassium.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p250a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 61-year-old woman started hydrochlorothiazide for hypertension one month ago. She now has muscle cramps, constipation and weak legs with reduced reflexes. Which ECG change is most likely?",
+   "correct": "Flat T waves with U waves",
+   "wrong": [
+    {
+     "t": "Peaked T waves with wide QRS",
+     "why": "This is hyperkalaemia, seen with spironolactone or ACE inhibitors."
+    },
+    {
+     "t": "Short QT interval with normal T waves",
+     "why": "This is typical of high calcium, not of low potassium."
+    },
+    {
+     "t": "Diffuse ST elevation with PR depression",
+     "why": "This is acute pericarditis."
+    }
+   ],
+   "why": "Thiazides cause potassium loss in the urine. Cramps, constipation and weakness with reduced reflexes are typical of hypokalaemia. The ECG shows flat T waves, U waves and a long QT interval, with a risk of arrhythmia.",
+   "key": "Low K+: flat T, U wave, long QT. High K+: small P, peaked T, wide QRS.",
+   "slides": [
+    40,
+    41,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p250a",
+    "b12-p088e"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 53-year-old man has taken omeprazole for years and has chronic loose stools. His potassium is 2.8 mEq/L. After 3 days of adequate potassium replacement it is still 2.9 mEq/L. Which blood test is the most important now?",
+   "correct": "Magnesium",
+   "wrong": [
+    {
+     "t": "Aldosterone",
+     "why": "This is tested in hypokalaemia with hypertension. Nothing here suggests high blood pressure."
+    },
+    {
+     "t": "Phosphate",
+     "why": "It may be low in malnutrition, but it does not make the kidney waste potassium."
+    },
+    {
+     "t": "Creatine kinase",
+     "why": "It shows muscle damage from hypokalaemia but does not explain the failed treatment."
+    }
+   ],
+   "why": "When magnesium is low, the kidney keeps losing potassium, so replacement fails until magnesium is corrected. Proton pump inhibitors and diarrhoea both lower magnesium.",
+   "key": "Hypokalaemia that does not correct = check and replace magnesium.",
+   "slides": [
+    40,
+    42,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ],
+ "max_n": 15
+}

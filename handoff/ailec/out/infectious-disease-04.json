@@ -4,6 +4,7 @@
  "slide_count": 63,
  "questions": [
   {
+   "n": 1,
    "stem": "A 54-year-old man has 6 days of fever, dry cough and increasing breathlessness. His brother has COVID-19. Chest CT shows bilateral peripheral ground-glass opacities. CRP is 60 mg/L. Which test confirms the diagnosis?",
    "correct": "SARS-CoV-2 RT-PCR on respiratory samples",
    "wrong": [
@@ -35,6 +36,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 77-year-old woman with PCR-confirmed COVID-19 was admitted yesterday. Today she has ARDS and needs invasive mechanical ventilation. Her blood pressure is 110/70 mmHg. How is the severity of her disease classified?",
    "correct": "Critical",
    "wrong": [
@@ -63,6 +65,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 60-year-old man with confirmed COVID-19 has fever, cough and breathlessness. Respiratory rate is 34/min and oxygen saturation is 87% on room air. Blood pressure is 128/76 mmHg. He improves on nasal oxygen and does not need ventilation. Which severity category fits him?",
    "correct": "Severe",
    "wrong": [
@@ -91,6 +94,7 @@
    "note": "The 90% limit is from the Saudi MoH protocol and WHO. NIH guidelines used SpO2 below 94%."
   },
   {
+   "n": 4,
    "stem": "A 69-year-old woman with diabetes and COPD has had fever, sore throat and cough for 2 days. COVID-19 PCR is positive. Oxygen saturation is 97% on room air and her chest is clear. Kidney and liver function are normal. Which treatment is most suitable at home?",
    "correct": "Nirmatrelvir-ritonavir for 5 days",
    "wrong": [
@@ -118,6 +122,7 @@
    "note": ""
   },
   {
+   "n": 5,
    "stem": "A 66-year-old man with hypertension and high cholesterol has mild COVID-19 confirmed today. You plan to give nirmatrelvir with ritonavir for 5 days. Which of his regular medicines is the greatest concern for a drug interaction?",
    "correct": "Simvastatin",
    "wrong": [
@@ -144,6 +149,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "A 58-year-old man is admitted with COVID-19 pneumonia. Oxygen saturation is 86% on room air and 94% with 4 L/min of oxygen. He is stable and his kidney function is normal. Which drug treatment is recommended?",
    "correct": "Remdesivir and dexamethasone",
    "wrong": [
@@ -172,6 +178,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 49-year-old man with COVID-19 pneumonia is receiving dexamethasone and remdesivir. Over 12 hours his oxygen need rises from 4 L/min to high-flow oxygen. CRP is 180 mg/L and there is no sign of bacterial infection. Which drug should be considered now?",
    "correct": "Tocilizumab, single IV dose",
    "wrong": [
@@ -199,6 +206,7 @@
    "note": ""
   },
   {
+   "n": 8,
    "stem": "Four patients are admitted with COVID-19 on the same day. You want to find the one at high risk of developing cytokine storm. Which admission blood result meets the criteria?",
    "correct": "Ferritin of 900 ug/L",
    "wrong": [
@@ -225,6 +233,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A nurse leaves the room of a patient with COVID-19. She is wearing a gown, gloves, eye protection and an N95 respirator. Which item should she remove first?",
    "correct": "Gloves",
    "wrong": [
@@ -251,6 +260,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 62-year-old man with suspected COVID-19 is about to be intubated in the emergency department. Which protection should the team use?",
    "correct": "Airborne and contact precautions with an N95 respirator",
    "wrong": [
@@ -279,6 +289,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A 50-year-old camel owner from central Saudi Arabia has fever, cough and rapidly worsening breathlessness. Chest X-ray shows bilateral pneumonia and his creatinine is rising. SARS-CoV-2 and influenza PCR are negative. Which coronavirus is most likely?",
    "correct": "MERS-CoV",
    "wrong": [
@@ -307,6 +318,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "Researchers design a vaccine that produces antibodies against the coronavirus protein responsible for attaching to the host cell receptor and fusing with the cell membrane. This protein gives the virus its crown-like appearance. Which protein is it?",
    "correct": "Spike (S)",
    "wrong": [
@@ -335,6 +347,7 @@
    "note": ""
   },
   {
+   "n": 13,
    "stem": "During an outbreak of a new coronavirus, the basic reproduction number (R0) is first estimated as 2.2. After masks and isolation are introduced, the reproduction number falls to 0.8. What does this change mean?",
    "correct": "The outbreak will gradually shrink",
    "wrong": [
@@ -361,6 +374,7 @@
    "note": ""
   },
   {
+   "n": 14,
    "stem": "A 38-year-old previously healthy man has severe ARDS from MERS-CoV. Despite optimal mechanical ventilation, his oxygen level stays dangerously low for 24 hours. Which rescue treatment was linked to lower mortality in such patients in Saudi Arabia?",
    "correct": "Extracorporeal membrane oxygenation",
    "wrong": [
@@ -388,5 +402,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 14
 }

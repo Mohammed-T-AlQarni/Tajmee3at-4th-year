@@ -1,0 +1,492 @@
+{
+ "lecture_id": "ophthalmology-04",
+ "title": "Ocular emergencies",
+ "slide_count": 35,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 31-year-old construction worker is brought to the emergency room directly after wet cement splashed into his right eye. The eye is red and very painful, and he cannot open it well. What should be done first?",
+   "correct": "Copious irrigation for 30 minutes",
+   "wrong": [
+    {
+     "t": "Fluorescein staining of the cornea",
+     "why": "Staining shows the epithelial damage, but it must wait until the chemical is washed out."
+    },
+    {
+     "t": "Antibiotic ointment and eye patch",
+     "why": "A patch keeps the chemical in contact with the eye; antibiotics come after irrigation."
+    },
+    {
+     "t": "Neutralisation with a weak acid",
+     "why": "Adding another chemical can cause more damage; the pH is restored by irrigation."
+    }
+   ],
+   "why": "Cement contains lime, which is an alkali. Every minute of contact causes more damage, so irrigation starts before the full examination. The goal is to remove the substance and bring the pH back to normal, and this can need up to 20 liters. Artificial tears, antibiotics, cycloplegic and steroid drops come later.",
+   "key": "Chemical splash = irrigate first (about 30 minutes, until pH is normal), examine later.",
+   "slides": [
+    3,
+    5
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p133b",
+    "b3-p134c",
+    "sh-ophthalmology-10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "Two cleaners have eye burns after the same contact time. One was splashed with an oven cleaner and the other with vinegar. Both had irrigation. The doctor is more worried about the oven cleaner burn. What is the reason?",
+   "correct": "Alkali penetrates the eye faster and deeper",
+   "wrong": [
+    {
+     "t": "Alkali stays only at the area of contact",
+     "why": "This describes acid, whose damage is localized to the area of contact."
+    },
+    {
+     "t": "Acid causes its damage after several days",
+     "why": "Acid does its maximum damage within the first few hours."
+    },
+    {
+     "t": "Acid injures the eyelids but not the cornea",
+     "why": "Acid can injure the cornea as well; the damage is just less progressive."
+    }
+   ],
+   "why": "Oven cleaner is an alkali and vinegar is acetic acid. Alkali burns are more severe because the chemical penetrates rapidly, and the damage depends on alkalinity and concentration. Acid burns are less progressive and stay localized.",
+   "key": "Alkali (ammonia, oven cleaner, cement) is worse than acid: rapid, deep penetration.",
+   "slides": [
+    3
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 40-year-old farmer had a fertilizer splash in the left eye. After irrigation, the whole corneal epithelium is lost and the cornea is so cloudy that no iris details can be seen. About 40% of the limbus is white and ischemic. How is this burn graded?",
+   "correct": "Grade III, guarded prognosis",
+   "wrong": [
+    {
+     "t": "Grade I, good prognosis",
+     "why": "Grade I has epithelial damage only, with no limbal ischemia."
+    },
+    {
+     "t": "Grade II, good prognosis",
+     "why": "In grade II the cornea is hazy but iris details are visible, and less than 1/3 of the limbus is ischemic."
+    },
+    {
+     "t": "Grade IV, very poor prognosis",
+     "why": "Grade IV has an opaque cornea that hides iris and pupil, with more than 1/2 of the limbus ischemic."
+    }
+   ],
+   "why": "Two things grade a chemical burn: how clearly the iris is seen and how much of the limbus is ischemic. Total epithelial loss, no iris details and limbal ischemia between 1/3 and 1/2 mean grade III.",
+   "key": "Limbal ischemia: none = I, <1/3 = II, 1/3-1/2 = III, >1/2 = IV.",
+   "slides": [
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 58-year-old man noticed a bright red patch on the white of his left eye this morning. He has no pain, discharge or trauma. Vision, pupil and fundus are normal, and his blood pressure is 128/78 mmHg. What is the best plan?",
+   "correct": "Reassurance without treatment",
+   "wrong": [
+    {
+     "t": "Topical antibiotic for a week",
+     "why": "This is for bacterial conjunctivitis, which has purulent discharge."
+    },
+    {
+     "t": "Topical steroid with cycloplegic",
+     "why": "This is for anterior uveitis, which has pain, photophobia and cells and flare."
+    },
+    {
+     "t": "Surgical exploration of the globe",
+     "why": "This is needed when a penetrating injury is suspected; there was no trauma here."
+    }
+   ],
+   "why": "A flat red patch with no pain and normal vision is a subconjunctival hemorrhage. It can be spontaneous or follow minor trauma or hypertension, so the blood pressure and fundus are checked. It resolves by itself.",
+   "key": "Subconjunctival hemorrhage: painless, normal vision = check BP and fundus, then reassure.",
+   "slides": [
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p134d",
+    "sh-ophthalmology-13"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 26-year-old carpenter worked without goggles and feels something in his eye. A small wood particle lies on the surface of the cornea. The rest of the eye has been examined and there is no intraocular foreign body. After anesthetic drops, what is used to remove the particle?",
+   "correct": "Moist cotton-tipped applicator",
+   "wrong": [
+    {
+     "t": "Fine forceps under microscope",
+     "why": "Forceps are for a foreign body that is deeply embedded, not one on the surface."
+    },
+    {
+     "t": "Anterior chamber paracentesis",
+     "why": "This removes aqueous from inside the eye and is used in retinal artery occlusion."
+    },
+    {
+     "t": "Debridement of the epithelium",
+     "why": "This is done for loose epithelium in a corneal abrasion."
+    }
+   ],
+   "why": "The particle is superficial, so a moist cotton-tipped applicator is enough. The whole eye must first be examined to rule out an intraocular foreign body. After removal, give topical antibiotics, ointment and a cycloplegic, with or without a patch.",
+   "key": "Superficial foreign body = moist cotton tip; deep = forceps; first rule out an intraocular one.",
+   "slides": [
+    8,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 30-year-old mother was scratched in the eye by her baby's fingernail. She has pain, tearing and photophobia. The cornea is clear with no infiltrate, and fluorescein shows a green stained area 3 mm wide. The anterior chamber is quiet. What is the best treatment?",
+   "correct": "Antibiotic ointment with cycloplegic",
+   "wrong": [
+    {
+     "t": "Steroid drops with cycloplegic",
+     "why": "This is for anterior uveitis; steroid drops can delay healing of an open epithelial defect."
+    },
+    {
+     "t": "Glaucoma drops with iridotomy",
+     "why": "This is for acute angle closure, with high pressure and a shallow chamber."
+    },
+    {
+     "t": "Intravenous antibiotics with shield",
+     "why": "This is for a ruptured globe, with a flat chamber or prolapsed tissue."
+    }
+   ],
+   "why": "Trauma followed by pain and a fluorescein-stained defect is a corneal abrasion. No infiltrate means there is no keratitis yet. Loose epithelium is removed, antibiotic prevents infection and the cycloplegic relieves pain; patching is optional.",
+   "key": "Corneal abrasion: fluorescein uptake; antibiotic + cycloplegic, no steroid.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 17-year-old boy from the Eastern Province was hit in the eye by a football. Vision is reduced, and a level of blood fills one third of the anterior chamber. The eye pressure is 31 mmHg. Which blood disorder must be ruled out, because it changes the decision for early surgical wash-out?",
+   "correct": "Sickle cell anemia",
+   "wrong": [
+    {
+     "t": "Beta thalassemia major",
+     "why": "It causes severe anemia but it is not the disorder that changes the plan for hyphema."
+    },
+    {
+     "t": "Iron deficiency anemia",
+     "why": "It is common but it has no effect on the surgical decision in hyphema."
+    },
+    {
+     "t": "Hereditary spherocytosis",
+     "why": "It causes hemolysis but it is not an indication for wash-out of the blood."
+    }
+   ],
+   "why": "Blood in the anterior chamber after blunt trauma is a hyphema, usually from a tear in the anterior face of the ciliary body. Sickle cell anemia must be ruled out, and it is one of the indications for surgical wash-out. Sickled cells block the outflow of aqueous, and the optic nerve is easily damaged by the pressure.",
+   "key": "Hyphema: always check for sickle cell; it lowers the threshold for surgical wash-out.",
+   "slides": [
+    13,
+    14,
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p139b-63"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 34-year-old man was injured while cutting wire. Vision is hand motion. The pupil is pulled to one side like a teardrop, brown tissue comes out of a corneal wound and the anterior chamber is flat. What is the correct initial management?",
+   "correct": "Eye shield and prepare for surgery",
+   "wrong": [
+    {
+     "t": "Eye patch and antibiotic ointment",
+     "why": "A patch presses on the open globe and can push out more tissue."
+    },
+    {
+     "t": "Tonometry and glaucoma drops",
+     "why": "Pressing on the eye to measure the pressure is dangerous; the pressure is low in a rupture."
+    },
+    {
+     "t": "Copious irrigation and steroids",
+     "why": "Irrigation for 30 minutes is for chemical burns, not for an open wound."
+    }
+   ],
+   "why": "A distorted pupil, prolapsed iris and flat anterior chamber mean a ruptured globe. Put a shield over the eye and never a patch. Give tetanus prophylaxis, IV antibiotics, pain relief and antiemetics, consider CT, and ask about the last meal. Delay of the repair increases the risk of endophthalmitis.",
+   "key": "Open globe: shield, NOT patch; tetanus, IV antibiotics, fasting, early repair.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-11",
+    "b3-p139b-64"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 28-year-old man with chronic low back stiffness that is worse in the morning has a painful red left eye with photophobia. Redness is strongest around the cornea, and the slit lamp shows cells and flare. The iris is stuck to the lens at two points. What is the first-line treatment?",
+   "correct": "Topical steroid with cycloplegic",
+   "wrong": [
+    {
+     "t": "Topical antibiotic with ointment",
+     "why": "This is for bacterial infection; there is no discharge or corneal infiltrate."
+    },
+    {
+     "t": "Topical antihistamine with steroid",
+     "why": "This is for allergic conjunctivitis with itching, not for cells and flare."
+    },
+    {
+     "t": "Oral acetazolamide with iridotomy",
+     "why": "This is for acute angle closure, with a shallow chamber and very high pressure."
+    }
+   ],
+   "why": "Ciliary flush, photophobia, cells and flare and posterior synechiae mean anterior uveitis (iritis). The back stiffness suggests an HLA-B27 disease as the cause. Topical steroid treats the inflammation, and the cycloplegic relieves pain and prevents synechiae. The cause and any secondary glaucoma are also treated.",
+   "key": "Cells + flare + ciliary flush = iritis: topical steroid + cycloplegic, then look for the cause.",
+   "slides": [
+    19,
+    20,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p136a-6",
+    "g1-p007a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 62-year-old woman has severe right eye pain, headache and vomiting since last evening. The eye is red, the pupil is mid-dilated and does not react, and the anterior chamber is shallow. The pressure falls from 58 to 20 mmHg after drops and IV medicine. Which procedure is needed next?",
+   "correct": "Laser peripheral iridotomy",
+   "wrong": [
+    {
+     "t": "Laser retinal photocoagulation",
+     "why": "This treats the retina, for example in proliferative diabetic retinopathy."
+    },
+    {
+     "t": "Anterior chamber wash-out",
+     "why": "This is for a hyphema that does not clear or keeps the pressure high."
+    },
+    {
+     "t": "Corneal epithelial debridement",
+     "why": "This is for loose epithelium in a corneal abrasion."
+    }
+   ],
+   "why": "Pain, vomiting, a fixed mid-dilated pupil and a shallow chamber mean acute angle-closure glaucoma. Emergency drops and oral or IV drugs lower the pressure first. The laser then makes a small hole in the iris so that aqueous can pass and the angle opens again.",
+   "key": "Acute angle closure: lower the IOP with medicine, then laser peripheral iridotomy.",
+   "slides": [
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p134e",
+    "b3-p136a-7"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 22-year-old student swims in her contact lenses. She has severe pain, photophobia and reduced vision in one eye for two days. There is a white infiltrate in the cornea and a white fluid level in the anterior chamber. What should be done before the first antibiotic drop?",
+   "correct": "Corneal scrape for stain and culture",
+   "wrong": [
+    {
+     "t": "Blood tests for HLA, ACE and ESR",
+     "why": "This is the work-up of iritis; a corneal infiltrate points to infection instead."
+    },
+    {
+     "t": "Conjunctival swab for viral PCR",
+     "why": "Viral conjunctivitis gives watery discharge with follicles, without an infiltrate or hypopyon."
+    },
+    {
+     "t": "Tonometry and angle examination",
+     "why": "This is the priority in angle closure, which has a shallow chamber and hazy cornea without a white infiltrate."
+    }
+   ],
+   "why": "Contact lens wear with pain, a corneal infiltrate and hypopyon is microbial keratitis, an ocular emergency. Bacteria are the usual cause, and fungi or acanthamoeba are possible. The cornea is scraped for stain and culture, then topical antibiotics are started at once.",
+   "key": "Contact lens + infiltrate + hypopyon = microbial keratitis: scrape, then topical antibiotics.",
+   "slides": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p003a",
+    "sh-ophthalmology-12",
+    "b3-p136a-8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 69-year-old man with atrial fibrillation lost the vision of his right eye within seconds, 40 minutes ago. There is no pain. The retina is pale and white with a red spot at the fovea. Which measure should be started immediately?",
+   "correct": "Ocular massage",
+   "wrong": [
+    {
+     "t": "Laser iridotomy",
+     "why": "This is for acute angle closure, with a painful red eye and a shallow chamber."
+    },
+    {
+     "t": "Topical steroids",
+     "why": "These treat iritis, with a painful red eye and cells and flare."
+    },
+    {
+     "t": "Eye irrigation",
+     "why": "This is for chemical burns of the ocular surface."
+    }
+   ],
+   "why": "Painless loss of vision over seconds with a white retina and cherry red spot is central retinal artery occlusion. Atrial fibrillation suggests an embolus. The taught first measures are immediate ocular massage and anterior chamber paracentesis, to lower the pressure and move the embolus.",
+   "key": "Cherry red spot + white retina = CRAO: ocular massage, anterior chamber paracentesis.",
+   "slides": [
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p133a-1",
+    "sh-ophthalmology-14"
+   ],
+   "note": "Know ocular massage and paracentesis for this exam, but not for real practice: a 2015 meta-analysis (JAMA Neurology) found that they do not help and may be harmful. The American Heart Association (2021) treats CRAO as an acute ischemic stroke: send the patient to the emergency department at once, where IV tPA may be considered within 4.5 hours."
+  },
+  {
+   "n": 13,
+   "stem": "A 73-year-old woman has sudden painless loss of vision in one eye. The retina is white with a cherry red spot. For two months she has had headache, pain on combing her hair and jaw pain while chewing. ESR is 96 mm/h. What is the underlying cause?",
+   "correct": "Giant cell arteritis",
+   "wrong": [
+    {
+     "t": "Carotid artery embolus",
+     "why": "An embolus is a common cause of CRAO, but it does not explain the jaw pain and high ESR."
+    },
+    {
+     "t": "Hypercoagulable state",
+     "why": "This is a cause of central retinal vein occlusion, with diffuse hemorrhages."
+    },
+    {
+     "t": "Polyarteritis nodosa",
+     "why": "It is a vasculitis of medium arteries, without this picture of scalp and jaw pain in the elderly."
+    }
+   ],
+   "why": "The fundus shows central retinal artery occlusion, which can come from an embolus, a thrombosis or giant cell arteritis. New headache, scalp tenderness, jaw claudication and a high ESR in an old patient point to giant cell arteritis. The other eye is at risk, so steroids must not be delayed.",
+   "key": "Age >50 + jaw claudication + high ESR + visual loss = giant cell arteritis.",
+   "slides": [
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p135a",
+    "b3-p136b-65",
+    "sh-ophthalmology-19"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 38-year-old woman who smokes and takes oral contraceptive pills wakes with painless blurred vision in the left eye. The fundus shows hemorrhages in all four quadrants, dilated veins and a swollen disc. The right eye is normal. What is the diagnosis?",
+   "correct": "Central retinal vein occlusion",
+   "wrong": [
+    {
+     "t": "Central retinal artery occlusion",
+     "why": "The retina would be white with a cherry red spot, without diffuse hemorrhages."
+    },
+    {
+     "t": "Anterior ischemic optic neuropathy",
+     "why": "Hemorrhages are only small splinters around the swollen disc, not in all quadrants."
+    },
+    {
+     "t": "Proliferative diabetic retinopathy",
+     "why": "This has new vessels, usually in both eyes, in a patient with diabetes."
+    }
+   ],
+   "why": "Diffuse hemorrhages in all quadrants with disc edema and painless loss of vision mean central retinal vein occlusion. Smoking and oral contraceptives are causes, together with hypertension, diabetes, hypercoagulable states and glaucoma. Treat the underlying cause and lower the eye pressure.",
+   "key": "Blood in all four quadrants = CRVO; white retina with a cherry red spot = CRAO.",
+   "slides": [
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p133a-5",
+    "b3-p134a"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 45-year-old man with high myopia sees flashes and many floaters. Today a dark curtain covers part of his right visual field. The fundus shows a horseshoe-shaped tear, with a grey raised retina and fluid behind it. What is the diagnosis?",
+   "correct": "Rhegmatogenous detachment",
+   "wrong": [
+    {
+     "t": "Tractional detachment",
+     "why": "The retina is pulled off by membranes, as in advanced diabetic retinopathy, with no break."
+    },
+    {
+     "t": "Exudative detachment",
+     "why": "Fluid collects behind a retina that has no break, for example in inflammation or tumor."
+    },
+    {
+     "t": "Serous choroidal detachment",
+     "why": "The choroid is lifted together with the retina, and there is no retinal tear."
+    }
+   ],
+   "why": "Flashes, floaters and a curtain over the field are the classic symptoms of retinal detachment. A break in the retina lets fluid pass behind it, which defines the rhegmatogenous type. In tractional and exudative detachment the retina is not broken.",
+   "key": "Flashes + floaters + curtain = RD; tear present = rhegmatogenous.",
+   "slides": [
+    31,
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p004c",
+    "sh-ophthalmology-16"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 64-year-old man with diabetes and hypertension woke with loss of the lower half of vision in his left eye. There is no pain, also with eye movement, and it is the same after three days. The disc is swollen with small splinter hemorrhages. ESR is normal. What is the diagnosis?",
+   "correct": "Anterior ischemic optic neuropathy",
+   "wrong": [
+    {
+     "t": "Optic neuritis with disc swelling",
+     "why": "This affects younger patients and is painful when the eye moves."
+    },
+    {
+     "t": "Central retinal artery occlusion",
+     "why": "The retina would be white with a cherry red spot, and the disc is not the main finding."
+    },
+    {
+     "t": "Superior retinal detachment",
+     "why": "This gives flashes, floaters and a spreading curtain, with a raised retina."
+    }
+   ],
+   "why": "Sudden, painless, non-progressive loss of vision in one eye with an altitudinal field defect is anterior ischemic optic neuropathy. Diabetes, hypertension and hyperlipidemia are the usual background. The swollen disc later becomes pale. The normal ESR makes giant cell arteritis unlikely.",
+   "key": "Older vascular patient + painless + altitudinal defect + swollen disc = AION.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p136a-9",
+    "b3-p139b-60"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 16
+}

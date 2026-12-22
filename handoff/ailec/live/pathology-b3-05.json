@@ -1,0 +1,624 @@
+{
+ "lecture_id": "pathology-b3-05",
+ "title": "CNS 3: CNS tumors",
+ "slide_count": 71,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A 9-year-old boy has morning headache and an unsteady gait. MRI shows a well-defined cyst in the cerebellum with a bright nodule on its wall. Biopsy shows compact and loose areas, thin bipolar cells and thick, bright pink, corkscrew-like fibres. What is the diagnosis?",
+   "correct": "Pilocytic astrocytoma",
+   "wrong": [
+    {
+     "t": "Medulloblastoma",
+     "why": "It is also cerebellar in children, but shows dense sheets of small dark cells with many mitoses."
+    },
+    {
+     "t": "Ganglioglioma",
+     "why": "It can also be a cyst with a nodule, but it is usually in the temporal lobe and contains neoplastic ganglion cells."
+    },
+    {
+     "t": "Infratentorial ependymoma",
+     "why": "It sits in the 4th ventricle and shows pseudorosettes around vessels."
+    }
+   ],
+   "why": "A child with a cerebellar cyst and an enhancing mural nodule is the classic picture of pilocytic astrocytoma. The biopsy is biphasic with hair-like cells and Rosenthal fibres. It is a circumscribed WHO grade 1 tumor with MAPK pathway changes.",
+   "key": "Child + cerebellar cyst with mural nodule + Rosenthal fibres = pilocytic astrocytoma, grade 1.",
+   "slides": [
+    38,
+    39,
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p035-q13",
+    "pr-path3-p027-q9",
+    "pr-path3-p022-q10",
+    "pr-path3-p117-q196"
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "stem": "A 41-year-old man has a first seizure. MRI shows an infiltrating mass in the left frontal lobe, and the biopsy confirms a diffuse glioma with an IDH1 mutation. Which extra molecular result would make this an oligodendroglioma and not an astrocytoma?",
+   "correct": "1p/19q codeletion",
+   "wrong": [
+    {
+     "t": "CDKN2A/B deletion",
+     "why": "This marks a worse outcome in IDH-mutant astrocytoma, but does not make it an oligodendroglioma."
+    },
+    {
+     "t": "ZFTA alteration",
+     "why": "This is found in supratentorial ependymoma."
+    },
+    {
+     "t": "MAPK pathway alteration",
+     "why": "This is found in pilocytic astrocytoma and ganglioglioma."
+    }
+   ],
+   "why": "Both diffuse astrocytoma and oligodendroglioma carry an IDH1 or IDH2 mutation. Only oligodendroglioma also has the combined loss of 1p and 19q. The frontal lobe site and seizures, seen in two thirds of patients, also fit.",
+   "key": "IDH mutation + 1p/19q codeletion = oligodendroglioma; IDH mutation alone = astrocytoma.",
+   "slides": [
+    27,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p024-q17",
+    "pr-path3-p030-q17"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "stem": "A 66-year-old man has headache and right-sided weakness for six weeks. MRI shows a large mass with a dark centre that crosses the corpus callosum. Biopsy shows a diffuse astrocytic glioma with rows of tumor cells around necrosis and clusters of new small vessels. Which molecular profile is expected?",
+   "correct": "IDH-wildtype, 1p/19q intact",
+   "wrong": [
+    {
+     "t": "IDH-mutant, 1p/19q intact",
+     "why": "This is the profile of IDH-mutant astrocytoma, which has a longer survival even at grade 4."
+    },
+    {
+     "t": "IDH-wildtype, ZFTA altered",
+     "why": "ZFTA alteration belongs to supratentorial ependymoma, which is circumscribed and shows pseudorosettes."
+    },
+    {
+     "t": "IDH-mutant, 1p/19q codeleted",
+     "why": "This combination defines oligodendroglioma, which has a much better outcome."
+    }
+   ],
+   "why": "An older patient with necrosis and microvascular proliferation in a diffuse astrocytic glioma has a glioblastoma. Glioblastoma is by definition IDH-wildtype and WHO grade 4. Its survival is shorter than that of a grade 4 IDH-mutant astrocytoma.",
+   "key": "Glioblastoma = IDH-wildtype, grade 4, necrosis and microvascular proliferation.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p114-q191",
+    "pr-path3-p024-q18"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "stem": "A 38-year-old woman has an IDH-mutant astrocytoma without 1p/19q codeletion. The biopsy shows few mitoses, no necrosis and no microvascular proliferation. Which molecular finding would still predict a poor outcome?",
+   "correct": "CDKN2A/B homozygous loss",
+   "wrong": [
+    {
+     "t": "YAP1 gene fusion",
+     "why": "This is seen in supratentorial ependymoma, not in astrocytoma."
+    },
+    {
+     "t": "MAPK pathway activation",
+     "why": "This is seen in grade 1 tumors such as pilocytic astrocytoma and ganglioglioma."
+    },
+    {
+     "t": "Germline NF2 mutation",
+     "why": "This predisposes to schwannoma, meningioma and spinal ependymoma."
+    }
+   ],
+   "why": "The outcome of IDH-mutant astrocytoma normally follows its grade. The exception is homozygous deletion of CDKN2A and/or CDKN2B, which gives a poor outcome even when the histology looks low grade. In the WHO system it makes the tumor grade 4.",
+   "key": "IDH-mutant astrocytoma + homozygous CDKN2A/B deletion = behaves as grade 4.",
+   "slides": [
+    12,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p016-q10"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "stem": "A 44-year-old man has an infiltrating astrocytic tumor in the right frontal lobe. The report says: moderate nuclear atypia, brisk mitotic activity, no necrosis and no microvascular proliferation. Molecular tests show an IDH1 mutation and no high-risk change. Which WHO grade fits?",
+   "correct": "Grade 3",
+   "wrong": [
+    {
+     "t": "Grade 1",
+     "why": "Grade 1 tumors are circumscribed with low proliferation and may be cured by resection."
+    },
+    {
+     "t": "Grade 2",
+     "why": "Grade 2 tumors infiltrate but have low proliferation, so brisk mitoses do not fit."
+    },
+    {
+     "t": "Grade 4",
+     "why": "Grade 4 needs necrosis or microvascular proliferation, or a high-risk molecular change."
+    }
+   ],
+   "why": "The tumor infiltrates, so it is not grade 1. Brisk mitoses and nuclear atypia lift it above grade 2. Without necrosis or microvascular proliferation it stays at grade 3.",
+   "key": "Mitoses + atypia = grade 3; add necrosis or microvascular proliferation = grade 4.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p116-q194"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "stem": "A 4-year-old girl has vomiting and morning headache. MRI shows a circumscribed mass filling the 4th ventricle and blocking CSF flow. Microscopy shows uniform cells with speckled nuclei. Around the blood vessels there is a pink fibrillary zone without nuclei. What is the diagnosis?",
+   "correct": "Ependymoma",
+   "wrong": [
+    {
+     "t": "Medulloblastoma",
+     "why": "Its rosettes surround fibrillary material, not vessels, and the cells are small, dark and crowded."
+    },
+    {
+     "t": "Pilocytic astrocytoma",
+     "why": "It shows Rosenthal fibres and hair-like cells, usually with a cerebellar cyst."
+    },
+    {
+     "t": "Central neurocytoma",
+     "why": "It grows in the lateral or 3rd ventricle of adults aged 20-40 years."
+    }
+   ],
+   "why": "The nucleus-free zones around vessels are perivascular pseudorosettes, and the nuclei are described as salt and pepper. Together with a circumscribed 4th ventricle mass in a child, this is posterior fossa ependymoma. It often causes secondary hydrocephalus.",
+   "key": "Child + 4th ventricle mass + perivascular pseudorosettes = ependymoma.",
+   "slides": [
+    45,
+    46,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p118-q201",
+    "pr-path3-p029-q14",
+    "pr-path3-p016-q11"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "stem": "A 6-year-old boy has vomiting and falls to both sides when he walks. MRI shows a midline cerebellar mass. Microscopy shows sheets of small cells with scant cytoplasm, dark carrot-shaped nuclei and many mitoses. Some cells form rings around pink fibrils. What is the diagnosis?",
+   "correct": "Medulloblastoma",
+   "wrong": [
+    {
+     "t": "Ependymoma",
+     "why": "Its cells are uniform with speckled nuclei, and they gather around vessels or a true lumen."
+    },
+    {
+     "t": "Oligodendroglioma",
+     "why": "This is a tumor of the cerebral hemispheres, mostly in the frontal lobe."
+    },
+    {
+     "t": "Glioblastoma",
+     "why": "This is a tumor mainly of older adults, with necrosis and microvascular proliferation."
+    }
+   ],
+   "why": "Dense sheets of undifferentiated small cells with carrot-shaped nuclei are typical of medulloblastoma. The rings around fibrils are Homer-Wright rosettes, seen in up to 40% of cases. It is an embryonal tumor of the cerebellum or 4th ventricle and is WHO grade 4.",
+   "key": "Child + cerebellar small dark cells + Homer-Wright rosettes = medulloblastoma, grade 4.",
+   "slides": [
+    55,
+    56,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p033-q7",
+    "pr-path3-p114-q189"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "stem": "A 7-year-old girl has a grade 4 embryonal tumor removed from the cerebellum. Before more treatment, the doctor orders an MRI of the whole spine, although she has no back pain. Which feature of this tumor is the reason?",
+   "correct": "Spread along the CSF pathways",
+   "wrong": [
+    {
+     "t": "Spread through the blood to bone",
+     "why": "CNS tumors rarely metastasize outside the CNS."
+    },
+    {
+     "t": "Direct growth along spinal nerves",
+     "why": "This is not how this tumor reaches the spine; nerve tumors are schwannoma and neurofibroma."
+    },
+    {
+     "t": "Link with spinal cord ependymoma",
+     "why": "Spinal ependymoma is linked with NF2, not with this tumor."
+    }
+   ],
+   "why": "A grade 4 embryonal tumor of the cerebellum is a medulloblastoma. Primary CNS tumors rarely leave the CNS, but some spread inside it through the CSF. The lecture names medulloblastoma, germ cell tumor and CNS lymphoma, and also lists CSF spread for ependymoma.",
+   "key": "Tumors that seed the CSF: medulloblastoma, germ cell tumor, CNS lymphoma (also ependymoma).",
+   "slides": [
+    11,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p115-q193"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "stem": "A 28-year-old man has headaches and papilloedema. MRI shows a mass inside the lateral ventricle. Microscopy shows sheets of uniform small round cells in a neuropil-like background, and synaptophysin is positive. What is the most likely diagnosis?",
+   "correct": "Central neurocytoma",
+   "wrong": [
+    {
+     "t": "Supratentorial ependymoma",
+     "why": "It shows perivascular pseudorosettes or true rosettes and is a glial, not a neuronal, tumor."
+    },
+    {
+     "t": "Choroid plexus carcinoma",
+     "why": "This is a malignant tumor linked with Li-Fraumeni syndrome, not one of uniform neuronal cells."
+    },
+    {
+     "t": "Oligodendroglioma",
+     "why": "Its round cells can look similar, but it grows in the frontal lobe and not in a ventricle."
+    }
+   ],
+   "why": "Synaptophysin shows a neuronal phenotype, and the tumor lies within a ventricle in a young adult. This is central neurocytoma, found in the lateral or 3rd ventricle at 20-40 years. It is WHO grade 2 with a favorable prognosis.",
+   "key": "Young adult + lateral or 3rd ventricle + uniform neuronal cells = central neurocytoma, grade 2.",
+   "slides": [
+    50,
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p034-q10",
+    "pr-path3-p030-q15",
+    "pr-path3-p013-q30"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "stem": "A 19-year-old man has seizures that do not respond well to drugs. MRI shows a cyst with an enhancing nodule in the temporal lobe. Microscopy shows abnormal large nerve cells mixed with neoplastic glial cells. What is the diagnosis?",
+   "correct": "Ganglioglioma",
+   "wrong": [
+    {
+     "t": "Pilocytic astrocytoma",
+     "why": "It also forms a cyst with a nodule, but usually in the cerebellum and without neoplastic nerve cells."
+    },
+    {
+     "t": "Central neurocytoma",
+     "why": "It is a neuronal tumor, but it lies in a ventricle and has uniform small cells."
+    },
+    {
+     "t": "Oligodendroglioma",
+     "why": "It also causes seizures, but it infiltrates the frontal lobe and has no ganglion cells."
+    }
+   ],
+   "why": "The key is the mixture of neoplastic ganglion cells and glial cells. With a temporal lobe site and seizures, this is ganglioglioma. It is a slow-growing WHO grade 1 tumor, and the diagnosis needs proof of the neoplastic neuronal part.",
+   "key": "Temporal lobe + seizures + ganglion and glial cells = ganglioglioma, grade 1.",
+   "slides": [
+    50,
+    51,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p033-q8"
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "stem": "A 52-year-old woman has slowly increasing headache. MRI shows a bright mass attached to the dura over the frontal lobe, with a tail of dural enhancement. The removed tumor shows tight whorls and round layered calcified bodies. From which cells does it most likely arise?",
+   "correct": "Arachnoid meningothelial cells",
+   "wrong": [
+    {
+     "t": "Schwann cells of cranial nerves",
+     "why": "These give schwannoma, for example at the cerebellopontine angle."
+    },
+    {
+     "t": "Fibroblasts of the outer dura",
+     "why": "The tumor sticks to the dura and may invade it, but it does not arise from dural fibroblasts."
+    },
+    {
+     "t": "Astrocytes of the frontal cortex",
+     "why": "These give intra-axial gliomas within the brain tissue."
+    }
+   ],
+   "why": "An extra-axial mass with a dural tail, whorls and psammoma bodies is a meningioma. It is the most common primary brain tumor in adults. It most likely derives from the meningothelial cells of the arachnoid mater.",
+   "key": "Meningioma: extra-axial, dural tail, whorls + psammoma bodies, from arachnoid meningothelial cells.",
+   "slides": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p033-q6",
+    "pr-path3-p119-q203",
+    "pr-path3-p028-q11",
+    "pr-path3-p114-q190"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "stem": "A 47-year-old man was cured of childhood leukaemia with treatment that included cranial therapy. He now has a slow-growing extra-axial mass with psammoma bodies. Which past exposure is the main established environmental risk factor for this tumor?",
+   "correct": "Ionizing radiation",
+   "wrong": [
+    {
+     "t": "Cigarette smoking",
+     "why": "This is a major risk for lung cancer, but it is not the established risk for this tumor."
+    },
+    {
+     "t": "Alkylating chemotherapy",
+     "why": "It can cause later blood cancers, but it is not the known environmental risk here."
+    },
+    {
+     "t": "Epstein-Barr virus",
+     "why": "This virus is linked with some lymphomas, not with meningioma."
+    }
+   ],
+   "why": "A slow extra-axial tumor with psammoma bodies is a meningioma. The primary established environmental risk factor is exposure to ionizing radiation, as in earlier cranial radiotherapy.",
+   "key": "Main environmental risk factor for meningioma = ionizing radiation.",
+   "slides": [
+    58,
+    60
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "stem": "A 55-year-old man has had slowly worsening hearing loss and ringing in the left ear for a year. MRI shows one enhancing mass at the left cerebellopontine angle. Microscopy shows compact areas with rows of parallel nuclei next to loose areas. What is the diagnosis?",
+   "correct": "Schwannoma",
+   "wrong": [
+    {
+     "t": "Meningioma",
+     "why": "It can also occur at this angle, but it shows whorls and psammoma bodies."
+    },
+    {
+     "t": "Neurofibroma",
+     "why": "It is found in the skin or spinal nerve roots and has mixed cells in a myxoid matrix."
+    },
+    {
+     "t": "Ependymoma",
+     "why": "It lies in or near the ventricles or spinal cord and shows rosettes."
+    }
+   ],
+   "why": "Slow one-sided hearing loss and tinnitus with a cerebellopontine angle mass suggest a tumor of the 8th nerve. The biphasic pattern of compact and loose areas confirms schwannoma. More than 90% are solitary and sporadic.",
+   "key": "Unilateral hearing loss + cerebellopontine angle mass + compact and loose areas = schwannoma.",
+   "slides": [
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p024-q19",
+    "pr-path3-p116-q195"
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "stem": "A 26-year-old woman is losing hearing in both ears. MRI shows enhancing tumors on both 8th cranial nerves and a small dural mass. Her mother had similar tumors. Which other CNS tumor should be looked for in her condition?",
+   "correct": "Spinal ependymoma",
+   "wrong": [
+    {
+     "t": "Optic pathway glioma",
+     "why": "This belongs to neurofibromatosis type 1, with cafe-au-lait macules."
+    },
+    {
+     "t": "Choroid plexus carcinoma",
+     "why": "This belongs to Li-Fraumeni syndrome, with a TP53 mutation."
+    },
+    {
+     "t": "Giant cell astrocytoma",
+     "why": "The subependymal form belongs to tuberous sclerosis."
+    }
+   ],
+   "why": "Bilateral 8th nerve schwannomas mean neurofibromatosis type 2, an autosomal dominant syndrome. The dural mass is probably a meningioma. The third typical tumor is the spinal ependymoma.",
+   "key": "NF2 = schwannomas (bilateral 8th nerve) + meningiomas + spinal ependymomas.",
+   "slides": [
+    49,
+    63,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p008-q10"
+   ],
+   "note": "Since the 2022 international consensus, NF2 is called NF2-related schwannomatosis. The exam still uses NF2."
+  },
+  {
+   "n": 15,
+   "stem": "A 5-year-old boy has failing vision in one eye. He has eight light-brown skin patches and freckles in both armpits. MRI shows an enlarged optic nerve, and the biopsy shows pilocytic astrocytoma. Which gene is most likely mutated?",
+   "correct": "NF1",
+   "wrong": [
+    {
+     "t": "NF2",
+     "why": "This causes schwannomas, meningiomas and spinal ependymomas, not optic glioma with skin patches."
+    },
+    {
+     "t": "TSC1",
+     "why": "This causes tuberous sclerosis, with epilepsy, cortical tubers and cardiac rhabdomyoma."
+    },
+    {
+     "t": "TP53",
+     "why": "This causes Li-Fraumeni syndrome, with sarcomas and breast cancer."
+    }
+   ],
+   "why": "Cafe-au-lait macules and skinfold freckling with an optic pathway glioma are typical of neurofibromatosis type 1. It is autosomal dominant. Iris hamartomas and neurofibromas are the other signs to look for.",
+   "key": "Cafe-au-lait macules + freckling + optic glioma + iris hamartoma = NF1.",
+   "slides": [
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p021-q5"
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 3-year-old girl has a new brain tumor. Two years ago she had a soft tissue sarcoma, and her mother had breast cancer at 31. Testing shows a germline TP53 mutation. Which brain tumor is part of this syndrome?",
+   "correct": "Choroid plexus carcinoma",
+   "wrong": [
+    {
+     "t": "Vestibular schwannoma",
+     "why": "This is typical of neurofibromatosis type 2."
+    },
+    {
+     "t": "Optic nerve glioma",
+     "why": "This is typical of neurofibromatosis type 1."
+    },
+    {
+     "t": "Cerebellar hemangioblastoma",
+     "why": "This is typical of von Hippel-Lindau syndrome."
+    }
+   ],
+   "why": "Sarcoma in a child, early breast cancer in the mother and a germline TP53 mutation mean Li-Fraumeni syndrome. Its brain tumors are choroid plexus carcinoma, medulloblastoma and gliomas. It is autosomal dominant.",
+   "key": "Li-Fraumeni (TP53): breast cancer, sarcoma, choroid plexus carcinoma, medulloblastoma, glioma.",
+   "slides": [
+    8,
+    70
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p016-q9"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 10-year-old boy has severe epilepsy since infancy. As a baby he had a cardiac rhabdomyoma, and ultrasound now shows angiomyolipomas in both kidneys. MRI shows cortical tubers and a mass next to the lateral ventricle. What is the mass most likely to be?",
+   "correct": "Giant cell astrocytoma",
+   "wrong": [
+    {
+     "t": "Supratentorial ependymoma",
+     "why": "It can lie near the ventricle, but it is not part of this syndrome."
+    },
+    {
+     "t": "Central neurocytoma",
+     "why": "It lies in the lateral ventricle of young adults and is not linked with this syndrome."
+    },
+    {
+     "t": "Intraventricular meningioma",
+     "why": "Multiple meningiomas suggest neurofibromatosis type 2."
+    }
+   ],
+   "why": "Epilepsy, cardiac rhabdomyoma, renal angiomyolipomas and cortical tubers together mean tuberous sclerosis. It comes from a TSC1 mutation on 9q or a TSC2 mutation on 16p. Its typical brain tumor is the subependymal giant cell astrocytoma (SEGA).",
+   "key": "Tuberous sclerosis = epilepsy, tubers, SEGA, cardiac rhabdomyoma, renal angiomyolipoma.",
+   "slides": [
+    8,
+    69
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p120-q205"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 33-year-old man with many skin neurofibromas and cafe-au-lait macules has a deep thigh mass. It has grown quickly for three months and is painful. MRI shows that it arises from the sciatic nerve. What is the most likely diagnosis?",
+   "correct": "Malignant peripheral nerve sheath tumor",
+   "wrong": [
+    {
+     "t": "Plexiform neurofibroma of the sciatic nerve",
+     "why": "It is benign and grows slowly, so fast painful growth suggests malignant change."
+    },
+    {
+     "t": "Solitary schwannoma of the sciatic nerve",
+     "why": "It is slow-growing, and multiple schwannomas go with NF2, not NF1."
+    },
+    {
+     "t": "Myxopapillary spinal cord ependymoma",
+     "why": "This arises in the spinal canal and not from a nerve in the thigh."
+    }
+   ],
+   "why": "The skin signs show neurofibromatosis type 1. A fast-growing mass of a large nerve in such a patient is a malignant peripheral nerve sheath tumor until proven otherwise. The sciatic nerve is the most common nerve, and the prognosis is worse in NF1 than in sporadic cases.",
+   "key": "NF1 + rapidly growing nerve mass (often sciatic) = MPNST, poor prognosis.",
+   "slides": [
+    62,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 17-year-old girl had a colectomy because of hundreds of adenomatous polyps. She now has headache and ataxia, and MRI shows a malignant cerebellar tumor. Which gene links her bowel disease with her brain tumor?",
+   "correct": "APC",
+   "wrong": [
+    {
+     "t": "PTCH",
+     "why": "This causes Gorlin syndrome, which also carries medulloblastoma but not colonic polyposis."
+    },
+    {
+     "t": "PTEN",
+     "why": "This causes Cowden disease, with dysplastic gangliocytoma of the cerebellum."
+    },
+    {
+     "t": "VHL",
+     "why": "This causes von Hippel-Lindau syndrome, with cerebellar hemangioblastoma."
+    }
+   ],
+   "why": "Colonic polyposis with a malignant brain tumor is Turcot syndrome. The gene is APC on 5q21. The brain tumors listed are astrocytoma, glioblastoma and medulloblastoma, and medulloblastoma fits a cerebellar tumor best.",
+   "key": "Turcot syndrome: APC, colonic polyposis + medulloblastoma or glioma.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p061-q40"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 36-year-old man has a cystic cerebellar mass. The resected tumor is made of many capillary-sized vessels. His brother had the same tumor. The family carries a mutation on chromosome 3p25. Which syndrome is most likely?",
+   "correct": "Von Hippel-Lindau syndrome",
+   "wrong": [
+    {
+     "t": "Gorlin syndrome",
+     "why": "This is due to PTCH on 9q22 and gives medulloblastoma."
+    },
+    {
+     "t": "Neurofibromatosis type 2",
+     "why": "This is due to NF2 on 22q12 and gives schwannoma, meningioma and ependymoma."
+    },
+    {
+     "t": "Li-Fraumeni syndrome",
+     "why": "This is due to TP53 on 17p13 and gives gliomas and choroid plexus carcinoma."
+    }
+   ],
+   "why": "A very vascular cerebellar tumor in an adult is a hemangioblastoma. When it runs in a family with a 3p25 mutation, the gene is VHL and the syndrome is von Hippel-Lindau.",
+   "key": "Hemangioblastoma of the cerebellum + VHL gene on 3p25 = von Hippel-Lindau syndrome.",
+   "slides": [
+    8
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p048-q42"
+   ],
+   "note": ""
+  }
+ ],
+ "max_n": 20
+}

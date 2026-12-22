@@ -4,6 +4,7 @@
  "slide_count": 22,
  "questions": [
   {
+   "n": 1,
    "stem": "A 39-year-old woman has had widespread body pain for two years. Her examination, blood tests and imaging are all normal. A colleague says that she cannot have real pain because there is no tissue damage. Which reply is the most accurate?",
    "correct": "Pain is a personal experience and her report is valid",
    "wrong": [
@@ -31,6 +32,7 @@
    "note": ""
   },
   {
+   "n": 2,
    "stem": "A 58-year-old man with diabetes for 18 years has burning pain and tingling in both feet, worse at night. Touch and vibration sense are reduced up to the ankles. There is no wound or swelling. How is his pain classified by etiology?",
    "correct": "Peripheral neuropathic pain",
    "wrong": [
@@ -57,6 +59,7 @@
    "note": ""
   },
   {
+   "n": 3,
    "stem": "A 50-year-old woman had a right thalamic stroke five months ago. She now has constant burning pain in her left arm and leg. Nerve conduction studies are normal, and the joints and skin are healthy. Which type of pain is this?",
    "correct": "Central neuropathic pain",
    "wrong": [
@@ -83,6 +86,7 @@
    "note": ""
   },
   {
+   "n": 4,
    "stem": "A 44-year-old man had an inguinal hernia repair. The wound healed well, but eight months later he still has daily pain in the groin that is difficult to relieve. No recurrence is found. How should his pain be classified by duration?",
    "correct": "Chronic, because it has lasted over 6 months",
    "wrong": [
@@ -111,6 +115,7 @@
    "note": "The slide uses 6 months. The IASP and ICD-11 definition of chronic pain is pain lasting more than 3 months."
   },
   {
+   "n": 5,
    "stem": "A 22-year-old football player sprains his ankle. It is swollen and painful, and he is given ibuprofen. The drug works at the injured tissue, where the painful stimulus is changed into a nerve signal. Which step of the pain pathway does it mainly block?",
    "correct": "Transduction",
    "wrong": [
@@ -137,6 +142,7 @@
    "note": ""
   },
   {
+   "n": 6,
    "stem": "After major spine surgery, a 47-year-old woman receives low-dose ketamine. The aim is to block NMDA receptors in the dorsal horn so that pain signals are weakened before they go up to the brain. Which step of the pain pathway is the target?",
    "correct": "Modulation",
    "wrong": [
@@ -164,6 +170,7 @@
    "note": ""
   },
   {
+   "n": 7,
    "stem": "A 61-year-old man has pain from bone metastases. He takes regular paracetamol and ibuprofen at full doses, but his pain is still 5 out of 10. He has never taken an opioid. According to the analgesic ladder, what should be added next?",
    "correct": "A weak opioid such as codeine",
    "wrong": [
@@ -190,6 +197,7 @@
    "note": "For cancer pain, the WHO 2018 guideline no longer uses strict steps, and many experts go directly to low-dose morphine. The slide follows the stepladder."
   },
   {
+   "n": 8,
    "stem": "A 66-year-old woman with pancreatic cancer has severe upper abdominal pain. She takes high-dose oral morphine, uses a fentanyl patch and also takes paracetamol. Her pain stays 8 out of 10 and she is very drowsy. What is the best next step?",
    "correct": "Refer for a neurolytic nerve block",
    "wrong": [
@@ -217,6 +225,7 @@
    "note": ""
   },
   {
+   "n": 9,
    "stem": "A 4-year-old girl is in the ward after appendectomy. She is awake and calm but cannot count and does not understand the words mild or moderate. The nurse wants the child to rate her own pain. Which tool is most suitable?",
    "correct": "Wong-Baker FACES scale",
    "wrong": [
@@ -244,6 +253,7 @@
    "note": ""
   },
   {
+   "n": 10,
    "stem": "A 35-year-old man has severe pain after femur surgery. The ward has a clear pain protocol, morphine is available, and he asks for it. The nurse has time but gives only half of the dose because she is afraid he will become addicted. Which barrier to pain control is this?",
    "correct": "A staff-related barrier",
    "wrong": [
@@ -271,6 +281,7 @@
    "note": ""
   },
   {
+   "n": 11,
    "stem": "A healthy 64-year-old woman has just had a total knee replacement. The team wants good pain control with as little opioid as possible, so that she can walk early. Which plan is the best example of multimodal analgesia?",
    "correct": "Paracetamol, celecoxib and a nerve block",
    "wrong": [
@@ -298,6 +309,7 @@
    "note": ""
   },
   {
+   "n": 12,
    "stem": "A 48-year-old teacher has had low back pain for three years without a surgical cause. He avoids all activity because he is afraid of making it worse, and he feels hopeless. He asks for a psychological treatment without drugs. Which option fits best?",
    "correct": "Cognitive-behavioral therapy",
    "wrong": [
@@ -324,5 +336,6 @@
    "past": [],
    "note": ""
   }
- ]
+ ],
+ "max_n": 12
 }
