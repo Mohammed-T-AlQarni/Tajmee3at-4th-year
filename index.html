@@ -33,15 +33,15 @@ select{background:var(--card2);border:1px solid var(--line);border-radius:10px;p
 body{background:linear-gradient(180deg,#1a191f 0%,#15161c 420px) no-repeat,var(--bg)}
 body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
 /* ---------- AI mode: NeuroState theme (gold on charcoal) ---------- */
-body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#F0B45A;--pinkd:#DDA048;
+body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#d3ab6c;--pinkd:#b98f51;
   background:radial-gradient(ellipse at top right,#1C2833 0%,#121A21 55%,#0E151B 100%) fixed;background-color:#0E151B}
 body.ai .btn:hover{background:#303c47}
 body.ai .btn.pri,body.ai .chip[aria-pressed=true],body.ai .opt[aria-checked=true] .k{color:#121A21}
 body.ai .btn.pri:hover{filter:brightness(1.06)}
 body.ai .prog{background:#121A21}
-body.ai .opt .k{background:#121A21;color:#F0B45A}
+body.ai .opt .k{background:#121A21;color:#d3ab6c}
 body.ai .bdg{background:#121A21;color:#cfd6dc}
-body.ai .bdg.t{background:#3a2e17;color:#F0B45A}
+body.ai .bdg.t{background:#3a2e17;color:#d3ab6c}
 body.ai .set,body.ai .fb{background:#121A21}
 body.ai .fb .refs li{color:#cfd6dc}
 body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
@@ -53,20 +53,32 @@ body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 .mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#d68ca9;box-shadow:0 0 0 4px rgba(214,140,169,.15)}
 .mode .sw[hidden]{display:none}
 .mode .sw{border-radius:999px;padding:10px 18px;min-height:44px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-.mode .sw.toai{background:linear-gradient(90deg,#3D4A55,#F0B45A);color:#121A21;box-shadow:0 0 0 1px #F0B45A inset}
+.mode .sw.toai{background:linear-gradient(90deg,#3D4A55,#d3ab6c);color:#121A21;box-shadow:0 0 0 1px #d3ab6c inset}
 .mode .sw.toai:hover{filter:brightness(1.1)}
 .mode .sw.topast{background:#d68ca9;color:#2a0e1b}
 .mode .sw.topast:hover{background:#c47a97}
-body.ai .mode{background:#121A21;border-bottom:2px solid #F0B45A}
-body.ai .mode .dotm{background:#F0B45A;box-shadow:0 0 0 4px rgba(240,180,90,.22)}
-body.ai .mode .msg{color:#F0B45A}
-.aitag{display:inline-block;font:700 12px/1 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#F0B45A;border:1px solid #F0B45A;border-radius:999px;padding:6px 10px;margin-bottom:10px}
-body.ai .hd{background:linear-gradient(120deg,#121A21 0%,#1C2833 60%,#2a2a22 100%);border-bottom:3px solid #F0B45A}
-body.ai .hd h1{font-family:Lora,Georgia,serif;font-style:italic;font-weight:600;color:#F0B45A}
+body.ai .mode{background:#121A21;border-bottom:1px solid #2c3640}
+body.ai .mode .dotm{background:#d3ab6c;box-shadow:0 0 0 4px rgba(211,171,108,.16)}
+body.ai .mode .msg{color:#d3ab6c}
+.aitag{display:inline-block;font:700 12px/1 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#d3ab6c;border:1px solid #d3ab6c;border-radius:999px;padding:6px 10px;margin-bottom:10px}
+body.ai .hd{background:linear-gradient(180deg,rgba(14,21,27,0) 50%,#0E151B 100%),linear-gradient(120deg,#141c23 0%,#1C2833 55%,#2b281f 100%);border-bottom:1px solid #4a3f2c}
+body.ai .hd h1{font-family:Lora,Georgia,serif;font-style:italic;font-weight:600;color:#d3ab6c}
 body.ai .hd p{color:#cfd6dc}
-body.ai .stat b{color:#F0B45A}
+body.ai .stat b{color:#d3ab6c}
 body.ai .stat span{color:#A9B3BC}
-.bdg.ai{background:#F0B45A;color:#121A21;font-weight:700}
+.bdg.ai{background:#d3ab6c;color:#121A21;font-weight:700}
+body.ai.deep #sub,body.ai.deep #aitag{display:none}body.ai.deep .hd{padding:14px 0 12px}body.ai.deep .hd h1{font-size:26px}body.ai.deep .stats,body.ai.deep .bar-row{margin-top:10px}
+.aib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.rc.big{padding:28px 24px}.rc.big h3{font-size:26px;margin-bottom:8px}
+.lecs{display:grid;gap:10px}
+.lec{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:linear-gradient(120deg,var(--card),#1d252c);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.lec .no{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:#121A21;color:#d3ab6c}
+.lec .nm{flex:1}.lec .nm b{display:block;font-size:17px;line-height:1.3}.lec .nm small{color:var(--mut);font-size:13px}.lec .prog{height:5px;margin:8px 0 0}
+.lec .st{flex:none;color:#d3ab6c;font-weight:700;font-size:15px}
+a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(--ok)}
+.keyp{font-size:15px;border-left:3px solid #a88a50;background:var(--card2);border-radius:10px;padding:8px 12px;margin-top:10px}
+.whyn{margin-top:12px;font-size:15px}.whyn li{margin:4px 0;color:#cfd6dc}.whyn li b{color:var(--ink);font-weight:600}
+@media(max-width:480px){.lec{flex-wrap:wrap}.lec .nm{flex:1 1 200px}.lec .st{margin-left:48px}}
 .based{font-size:14px;color:var(--mut);margin-top:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -87,10 +99,10 @@ body.ai .stat span{color:#A9B3BC}
   <div class="wrap">
     <div id="aitag"></div>
     <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
-    <p id="sub">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
+    <p id="sub" style="max-width:66ch">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
     <section class="wn" id="whatsnew" aria-labelledby="wnh"><h2 id="wnh">What's new in <span dir="rtl" lang="ar">تجميعات</span> V2</h2>
       <p><b>Shaikah MCQs.</b> Shaikah (MED222) wrote a file called "End of Year Important Info", with the points she says you must know from the Q bank for every rotation. We turned each point into an MCQ. They are <b>not</b> past-paper questions.</p>
-      <p>Look for the <b class="vio">violet box</b> under each rotation. The answers follow her file, and a note appears where current guidelines differ.</p></section>
+      <p>Each rotation now has two buttons: <b class="cy">Start past years</b> and <b class="vio">Start Shaikah MCQs</b>. The answers follow her file, and a note appears where current guidelines differ.</p></section>
     <div class="stats" id="stats" aria-live="polite"></div>
     <div class="bar-row" role="group" aria-label="Block filter" id="blocks"></div>
   </div>
@@ -169,7 +181,7 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .bdg.nw{background:#22d3ee;color:#04232a;font-weight:800}
 .wn{margin-top:16px;max-width:760px;border:1px solid var(--vio);border-radius:16px;padding:14px 18px;background:transparent}
 .wn[hidden]{display:none}
-.wn h2{font-size:20px;color:var(--ink)}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#d5d3da}.wn .vio{color:#b5a9d8}
+.wn h2{font-size:20px;color:var(--ink)}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#d5d3da}.wn .vio{color:#b5a9d8}.wn .cy{color:#9fced6}
 .shb{display:block;margin:0 12px 12px;padding:12px 14px;border:1.5px solid var(--vio);border-radius:13px;background:transparent;color:var(--ink);text-decoration:none}
 .shb:hover{background:var(--card2);border-color:#a698d4}
 .shb:focus-visible{outline-color:#a698d4}
@@ -177,6 +189,11 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .shb .vnew{font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;border:1px solid var(--vio);color:#b5a9d8;border-radius:999px;padding:4px 7px}
 .shb .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);margin-top:6px}
 .shb .prog{height:6px;margin:8px 0 0;background:#2a2d3d}.shb .prog i{background:linear-gradient(90deg,#5f5785,#9a8cc9)}
+.go{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 14px;border-radius:11px;font-weight:700;font-size:15px;text-decoration:none;text-align:center}
+.go.past{margin:0 16px 12px;color:#d6eef1;border:1px solid #4f8791;background:linear-gradient(120deg,#1f444d,#2a5d67)}
+.go.past:hover{background:linear-gradient(120deg,#25505a,#326c77)}
+.go.shgo{margin-top:10px;color:#e4def4;border:1px solid var(--vio);background:linear-gradient(120deg,#292638,#37324c)}
+.shb:hover .go.shgo{background:linear-gradient(120deg,#322e45,#423b5b)}
 .rcw.only{border-color:var(--line)}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
 body.sh{--pink:#a698d4;--pinkd:#9486c4}
 body.sh .btn.pri,body.sh .opt[aria-checked=true] .k{color:#1d1238}
@@ -194,7 +211,7 @@ body.sh .btn.pri,body.sh .opt[aria-checked=true] .k{color:#1d1238}
 .grade small{font-weight:500;opacity:.8}
 .kbd{font-size:13px;color:var(--mut);margin-top:12px}
 .ulist .card{margin-bottom:10px}
-@media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:1}}
+@media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:0 0 auto}}
 </style>
 
 <script src="data/questions.js"></script>
@@ -208,8 +225,16 @@ const D=window.RQC_DATA||{q:[],u:[]};
 const HD=window.RQC_HEALTH||{q:[],u:[]};
 const PRD=window.RQC_PR||{q:[],u:[]};
 const SHQ=(window.RQC_SH||{q:[]}).q;                 // MCQs made from Shaikah's file, kept apart from past questions
-const PQ=D.q.concat(HD.q,PRD.q,SHQ), AQ=window.RQC_AI||[], U=D.u.concat(HD.u,PRD.u), BYP={}, BYA={};
-PQ.forEach(q=>{BYP[q.i]=q;});AQ.forEach(q=>{BYA[q.i]=q;});
+const PQ=D.q.concat(HD.q,PRD.q,SHQ), U=D.u.concat(HD.u,PRD.u), BYP={}, BYA={};
+let AQ=[], LECS=[], aiState='';           // lecture questions: data/lecture_questions.js, loaded on first use
+PQ.forEach(q=>{BYP[q.i]=q;});
+function loadAI(){
+  if(aiState==='loading')return; aiState='loading';
+  const s=document.createElement('script');s.src='data/lecture_questions.js';
+  s.onload=()=>{const d=window.RQC_LEC||{l:[],q:[]};AQ=d.q;LECS=d.l;AQ.forEach((q,k)=>{BYA[q.i]=q;RANK[q.i]=k;});aiState='ready';if(AI())Q=AQ;route();};
+  s.onerror=()=>{aiState='';s.remove();if(AI())app.innerHTML='<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">The AI questions did not load</h3><p>Check your connection and try again.</p><button class="btn pri" onclick="location.reload()">Try again</button></div>';};
+  document.head.appendChild(s);
+}
 let Q=PQ, BY=BYP, MODE='past';
 const AI=()=>MODE==='ai';
 const H=k=>(AI()?'#ai-':'#')+k;               // H('home') H('r-x') H('review')
@@ -246,18 +271,16 @@ const RANK={};
     });
     res.forEach((id,k)=>{RANK[id]=k;});
   }
-  // AI questions follow the order of the past question they were built from
-  AQ.forEach(q=>{const b=q.src&&RANK[q.src.base];const v=+(q.i.match(/-v(\d+)$/)||[0,0])[1];RANK[q.i]=(b==null?1e5:b)+0.1+v*0.01;});
 })();
 function setMode(m){
   if(m===MODE&&document.body.classList.contains('ready'))return;
   MODE=m;Q=AI()?AQ:PQ;BY=AI()?BYA:BYP;
   document.body.classList.add('ready');document.body.classList.toggle('ai',AI());
-  document.title=AI()?'Tajme3at AI · coming soon':'Tajme3at';
+  document.title=AI()?'Tajme3at AI · lecture questions':'Tajme3at';
   document.getElementById('modesw').hidden=!AI();document.getElementById('modebar').hidden=!AI();   // top bar only on the AI pages
-  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">Coming soon</span>':'';
+  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">AI made · from our lectures</span>':'';
   const t=document.getElementById('ttl');t.textContent=AI()?'Tajme3at AI':'Tajme3at';t.href=HOME();
-  document.getElementById('sub').innerHTML=AI()?'New AI questions are being prepared.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+  document.getElementById('sub').innerHTML=AI()?'Study a lecture, then test yourself on it here. When you can solve its questions, you are ready for the past years.<br>Every question is made from the lecture slides and explained with the slide number. They are <b>not</b> past-paper questions.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
   document.getElementById('whatsnew').hidden=AI();
 }
 function setMsg(){
@@ -289,7 +312,7 @@ function load(){
   }catch(e){storageOK=false;}
   if(['all','1-2','3','4','health'].indexOf(S.block)<0)S.block='all';
   delete S.repeats; S.noDup=!!S.noDup; if(!S.done||typeof S.done!=='object')S.done={};
-  for(const id in S.mistakes)if(!BYP[id]&&!BYA[id])delete S.mistakes[id];
+  for(const id in S.mistakes)if(!BYP[id]&&id.indexOf('lec-')!==0)delete S.mistakes[id];
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
 load();
@@ -297,9 +320,12 @@ load();
 /* ---------- header ---------- */
 function blockQ(){return Q.filter(q=>!q.sh&&inBlock(q,S.block)&&shown(q));}
 function shQs(r){return AI()?[]:SHQ.filter(q=>inBlock(q,S.block)&&(!r||q.pr===r));}
-function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&inBlock(BY[id],S.block)&&shown(BY[id]));}
+function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&(AI()||inBlock(BY[id],S.block)&&shown(BY[id])));}
 function renderHeader(){
-  const st=document.getElementById('stats'),bl=document.getElementById('blocks');st.hidden=bl.hidden=AI();if(AI()){st.innerHTML=bl.innerHTML='';return;}
+  const st=document.getElementById('stats'),bl=document.getElementById('blocks');if(AI()){
+    let an=0,okk=0;AQ.forEach(q=>{const a=S.answers[q.i];if(a){an++;if(a.ok)okk++;}});
+    st.innerHTML=`<div class="stat"><b>${AQ.length}</b><span>lecture questions</span></div><div class="stat"><b>${an}</b><span>answered</span></div><div class="stat"><b>${an?Math.round(okk*100/an):0}%</b><span>correct when answered</span></div>`;
+    bl.innerHTML=`<span class="grow"></span><a class="btn pri" href="#ai-review" id="revbtn">Review mistakes (${mistakeIds().length})</a>`;return;}
   const sq=shQs();
   const qs=blockQ(); let ans=0,ok=0,done=0,cnt=0;
   qs.forEach(q=>{if(isDone(q.r)){done++;return;}const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
@@ -310,7 +336,7 @@ function renderHeader(){
     (sq.length?`<div class="stat"><b style="color:#b5a9d8">${sq.filter(q=>S.answers[q.i]).length} / ${sq.length}</b><span>Shaikah MCQs answered</span></div>`:'')+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
-  document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="#ai"><span>AI questions</span><small>New version coming soon →</small></a>`+BLOCKS.map(([k,l])=>
+  document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="#ai"><span>AI questions</span><small>MCQs for every lecture →</small></a>`+BLOCKS.map(([k,l])=>
     `<button class="chip${k==='health'?' gold':''}" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
     `<span class="grow"></span>`+(AI()?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
     `<a class="btn pri" href="${H('review')}" id="revbtn">Review mistakes (${n})</a>`;
@@ -359,12 +385,43 @@ function rotations(){
 function shBox(r){
   const qs=shQs(r);if(!qs.length)return '';
   let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});
-  return `<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Click here for Shaikah MCQs → <span class="vnew">NEW</span></span>
+  return `<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Shaikah MCQs <span class="vnew">NEW</span></span>
     <span class="prog" style="display:block" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></span>
-    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span></a>`;
+    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span><span class="go shgo">${a?'Continue':'Start'} Shaikah MCQs →</span></a>`;
+}
+/* ---------- AI: block -> rotation -> lecture ---------- */
+const AIB=[['12','Blocks 1 & 2'],['34','Blocks 3 & 4']];
+function tally(qs){let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});return {n:qs.length,a:a,ok:ok,p:qs.length?Math.round(a*100/qs.length):0};}
+const bar=(c)=>`<div class="prog" role="img" aria-label="${c.a} of ${c.n} answered"><i style="width:${c.p}%"></i></div><div class="row"><span>${c.a} / ${c.n} answered</span><span>${c.a?Math.round(c.ok*100/c.a)+'% correct':'not started'}</span></div>`;
+function renderAIHome(){
+  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Choose your blocks</h2></div><div class="aib">`+AIB.map(([b,l])=>{
+    const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))];
+    return `<a class="rc big" href="#ai-b-${b}"><h3>${esc(l)}</h3><div class="meta">${rs.length} rotations · ${ls.length} lectures</div>${bar(tally(AQ.filter(q=>q.b===b)))}</a>`;}).join('')+`</div>`;
+}
+function renderAIBlock(b){
+  const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))].sort((x,y)=>x.localeCompare(y)),nm=(AIB.find(x=>x[0]===b)||[])[1];
+  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai">← Blocks</a><h2>${esc(nm)}</h2></div><div class="grid">`+rs.map(r=>{
+    const l=ls.filter(x=>x.r===r),rd=l.filter(x=>x.n).length;
+    return `<a class="rc" href="#ai-r-${slug(r)}"><h3>${esc(r)}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a>`;}).join('')+`</div>`;
+}
+function renderAIRot(s){
+  const ls=LECS.filter(x=>slug(x.r)===s);if(!ls.length){renderAIHome();return;}
+  const r=ls[0].r,b=ls[0].b;
+  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai-b-${b}">← Rotations</a><h2>${esc(r)}</h2></div>
+   <p class="src">Choose the lecture you studied and solve its questions.</p><div class="lecs">`+ls.map((x,k)=>{
+    const c=tally(AQ.filter(q=>q.lid===x.id));
+    if(!x.n)return `<div class="lec soon"><span class="no">${k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>Coming soon</small></span></div>`;
+    return `<a class="lec${c.a===c.n?' full':''}" href="#ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a>`;}).join('')+`</div>
+   <a class="go past" style="margin:18px 0 0" href="#r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`;
+}
+function openLec(id){
+  const x=LECS.find(y=>y.id===id);if(!x||!x.n){V=null;renderAIHome();return;}
+  V={mode:'rot',rot:x.l,lec:id,lr:x.r,idx:0,sel:null,checked:false};buildList();
+  const p=S.pos['lec|'+id+'|'+S.practice];if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
+  primeCurrent();renderQuiz();
 }
 function renderHome(){
-  if(AI()){app.innerHTML=`<div class="empty"><h2 style="font-size:26px;margin-bottom:10px">New AI questions are coming soon</h2><p>The old AI questions were removed because many of them were outside our lectures. A new set is being prepared.</p><a class="btn pri" href="#home">← Back to past questions</a></div>`;return;}
+  if(AI()){renderAIHome();return;}
   const rs=rotations();
   [...new Set(shQs().map(q=>q.pr))].forEach(r=>{if(!rs.some(x=>x[0]===r)&&!D.q.some(q=>q.r===r))rs.push([r,[]]);});
   rs.sort((a,b)=>a[0].localeCompare(b[0]));
@@ -379,6 +436,7 @@ function renderHome(){
     return `<div class="rcw${dn?' done':''}${nw?' new':''}"><a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}${nw?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
+      <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} past years →</a>
       <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>${shBox(r)}</div>`;
   }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
   ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear under All blocks.</div>`:'')+
@@ -390,9 +448,9 @@ function renderHome(){
 let V=null; // view state: {mode:'rot'|'review', rot, list:[ids], idx, sel, checked, fresh}
 function rotByslug(s){const r=[...new Set(Q.map(q=>q.r))].find(r=>slug(r)===s);return r||null;}
 function buildList(){
-  let qs=(V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q))).sort(byRank);
+  let qs=(V.mode==='review'?mistakeIds().map(id=>BY[id]):(V.lec?Q.filter(q=>q.lid===V.lec):Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q)))).sort(byRank);
   if(V.mode==='rot'){
-    if(S.type!=='all'&&!V.sh)qs=qs.filter(q=>q.t===S.type);
+    if(S.type!=='all'&&!V.sh&&!V.lec)qs=qs.filter(q=>q.t===S.type);
     if(S.practice==='unanswered')qs=qs.filter(q=>!S.answers[q.i]);
     if(S.practice==='mistakes')qs=qs.filter(q=>S.mistakes[q.i]);
   }
@@ -415,11 +473,11 @@ function primeCurrent(){
 }
 function cur(){return BY[V.list[V.idx]];}
 function renderQuiz(focusCard){
-  const title=V.mode==='review'?'Review mistakes':V.rot;
-  let html=`<div class="qtop"><a class="btn" href="${HOME()}">← Rotations</a><h2>${esc(title)}</h2></div>`;
+  const title=V.mode==='review'?'Review mistakes':V.rot, back=V.lec?'#ai-r-'+slug(V.lr):HOME();
+  let html=`<div class="qtop"><a class="btn" href="${back}">← ${V.lec?'Lectures':AI()?'Blocks':'Rotations'}</a><h2>${esc(title)}</h2></div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
-      ${V.sh?'':'<label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>'}
+      ${V.sh||V.lec?'':'<label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>'}
       <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
       ${rotProgress()}</div>`;
   }else{
@@ -428,7 +486,7 @@ function renderQuiz(focusCard){
   if(!V.list.length){
     html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
       <p>${V.mode==='review'?'Questions you get wrong appear here until you answer them correctly.':'Change the filters above or pick another rotation.'}</p>
-      <a class="btn pri" href="${HOME()}">Back to rotations</a></div>`;
+      <a class="btn pri" href="${back}">Back to ${V.lec?'lectures':AI()?'blocks':'rotations'}</a></div>`;
     app.innerHTML=html;wireFilters();return;
   }
   if(V.idx>=V.list.length)V.idx=V.list.length-1;
@@ -454,15 +512,15 @@ function centerQ(){
   c.focus({preventScroll:true});
 }
 function rotProgress(){
-  const qs=Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
-  return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation${isDone(V.rot)?' · marked as done':''}</span>`;
+  const qs=V.lec?Q.filter(q=>q.lid===V.lec):Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
+  return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this ${V.lec?'lecture':'rotation'}${!V.lec&&isDone(V.rot)?' · marked as done':''}</span>`;
 }
 function srcLine(q){
-  const s=q.src;if(q.au&&q.au.ai){const b=BYP[s.base];return 'AI made variation of a past question'+(b?' ('+srcLine(b)+')':'');}let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
+  const s=q.src;let t=`${s.f}, PDF page ${s.p}`;if(s.q)t+=`, question ${s.q}`;if(s.ed)t+=`, ${s.ed} paper`;return t;
 }
 function questionHTML(q){
   const a=V.checked, right=q.a;
-  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.sh?q.pr:q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${q.sh?'<span class="bdg shq">Shaikah MCQ</span>':''}</div>
+  let h=q.lc?`<div class="badges"><span class="bdg">${esc(q.r)}</span>${V.lec?'':`<span class="bdg">${esc(q.l)}</span>`}<span class="bdg ai">AI made</span></div>`:`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.sh?q.pr:q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${q.sh?'<span class="bdg shq">Shaikah MCQ</span>':''}</div>
     <div class="src">${q.sh?"Made from: "+esc(srcLine(q))+" · not a past-paper question":"Source: "+esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){(Array.isArray(q.fig)?q.fig:[q.fig]).forEach(f=>{h+=`<figure class="fig"><img src="${esc(f.src)}" alt="${esc(f.alt)}" loading="lazy"><figcaption>${esc(f.c)}</figcaption></figure>`;});}
@@ -481,8 +539,24 @@ function questionHTML(q){
   else{h+=feedbackHTML(q);}
   return h;
 }
+const TAGS={asked:'Asked in past years',similar:'Similar to past years','high-yield':'High yield'};
+function lecFeedback(q,ok,L){
+  const last=V.mode==='rot'&&V.idx===V.list.length-1;
+  const pq=(q.pa||[]).map(id=>BYP[id]).filter(x=>x&&!x.sh)[0];
+  return `<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
+   (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+
+   `<p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>
+    <div class="keyp"><b>Remember:</b> ${esc(q.k)}</div>
+    <div class="whyn"><b>Why the others are wrong</b><ul>${q.o.map((o,i)=>i===q.a?'':`<li><b>${LET[i]}. ${esc(o)}:</b> ${esc(q.wo[i])}</li>`).join('')}</ul></div>
+    ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
+    ${pq?`<details><summary>A past question on this point</summary><p>${esc(pq.s)}</p><p><b>Answer:</b> ${esc(pq.o[pq.a])}</p></details>`:''}
+    <p class="based"><span class="bdg">${TAGS[q.tg]||''}</span> From the lecture${q.fl?' (file '+q.fl+')':''}, slide${q.sl.length>1?'s':''} ${q.sl.join(', ')}</p>
+    ${last?`<div class="acts"><a class="btn" href="#ai-r-${slug(q.r)}">Next lecture</a><a class="go past" style="margin:0" href="#r-${slug(q.r)}">Start ${esc(q.r)} past years →</a></div>`:''}
+    ${!V.checkedNow&&!freshMode()?`<div class="acts"><button class="btn" id="retry">Try again</button></div>`:''}</div>`;
+}
 function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
+  if(q.lc)return lecFeedback(q,ok,L);
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
     (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
     <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>
@@ -504,7 +578,7 @@ function feedbackHTML(q){
 function wireFilters(){
   const ft=document.getElementById('ftype'),fp=document.getElementById('fprac');
   if(ft){ft.value=S.type;ft.onchange=()=>{S.type=ft.value;save();openRot(V.rot);};}
-  if(fp){fp.value=S.practice;fp.onchange=()=>{S.practice=fp.value;save();openRot(V.rot);};}
+  if(fp){fp.value=S.practice;fp.onchange=()=>{S.practice=fp.value;save();V.lec?openLec(V.lec):openRot(V.rot);};}
 }
 function choose(i){
   if(V.checked)return;const q=cur();if(i<0||i>=q.o.length)return;
@@ -537,7 +611,7 @@ function move(to){
   if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
   if(!V.list.length){V.idx=0;renderQuiz();return;}
   V.idx=Math.max(0,Math.min(V.list.length-1,to));V.checkedNow=false;
-  if(V.mode==='rot')S.pos[MODE+'|'+V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
+  if(V.lec)S.pos['lec|'+V.lec+'|'+S.practice]=V.list[V.idx];else if(V.mode==='rot')S.pos[MODE+'|'+V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
   primeCurrent();renderQuiz(true);
 }
 function wireQuiz(){
@@ -554,7 +628,7 @@ function wireQuiz(){
 }
 document.addEventListener('keydown',e=>{
   if(document.getElementById('modal'))return;
-  if(!V||!location.hash.match(/^#(ai-)?(r-|review)/))return;
+  if(!V||!location.hash.match(/^#(r-|review|ai-l-|ai-review)/))return;
   const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key;
@@ -585,10 +659,15 @@ function renderUnscored(){
 
 /* ---------- routing ---------- */
 function route(){
-  let h=location.hash.replace('#','');
-  if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h='home';}else setMode('past');
+  let h=location.hash.replace('#','');document.body.classList.toggle('deep',/^ai-/.test(h));
+  if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h=h==='ai'?'home':h.slice(3);
+    if(aiState!=='ready'){V=null;renderHeader();setMsg();app.innerHTML='<p>Loading lecture questions…</p>';loadAI();return;}}else setMode('past');
   renderHeader();
   if(h==='review'){openReview();}
+  else if(AI()){
+    if(h.indexOf('l-')===0)openLec(h.slice(2));
+    else{V=null;if(h==='b-12'||h==='b-34')renderAIBlock(h.slice(2));else if(h.indexOf('r-')===0)renderAIRot(h.slice(2));else renderAIHome();}
+  }
   else if(h.indexOf('r-')===0){const r=rotByslug(h.slice(2));if(r)openRot(r);else{V=null;renderHome();}}
   else if(h==='unscored'){V=null;renderUnscored();}
   else{V=null;renderHome();}
