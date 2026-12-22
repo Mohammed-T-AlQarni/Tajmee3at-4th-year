@@ -49,6 +49,7 @@ body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 .mode .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .mode .msg{flex:1 1 240px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center}
 .mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#ff8dbb;box-shadow:0 0 0 4px rgba(255,141,187,.2)}
+.mode .sw[hidden]{display:none}
 .mode .sw{border-radius:999px;padding:10px 18px;min-height:44px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .mode .sw.toai{background:linear-gradient(90deg,#3D4A55,#F0B45A);color:#121A21;box-shadow:0 0 0 1px #F0B45A inset}
 .mode .sw.toai:hover{filter:brightness(1.1)}
@@ -73,24 +74,28 @@ body.ai .stat span{color:#A9B3BC}
 .hd{background:linear-gradient(120deg,#392432 0%,#2b2a3c 55%,#202e44 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
 .hd h1{font-size:clamp(28px,5vw,44px)}
 .hd p{margin:6px 0 0;color:#e7dfe6;max-width:60ch}
+.stats[hidden],.bar-row[hidden]{display:none!important}
 .stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px}
 .stat b{display:block;font-size:24px;font-weight:800}.stat span{font-size:13px;color:#d8cfda}
 .bar-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
 .bar-row .grow{flex:1}
 </style>
-<div class="mode" id="modebar" role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>You are now solving past questions</span></div><a class="sw toai" id="modesw" href="#ai">Click here for AI made questions →</a></div></div>
+<div class="mode" id="modebar" role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>You are now solving past questions</span></div><a class="sw topast" id="modesw" href="#home" hidden>← Back to Tajme3at past questions</a></div></div>
 <header class="hd">
   <div class="wrap">
     <div id="aitag"></div>
     <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
     <p id="sub">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
+    <section class="wn" id="whatsnew" aria-labelledby="wnh"><h2 id="wnh">What's new in <span dir="rtl" lang="ar">تجميعات</span> V2</h2>
+      <p><b>Shaikah MCQs.</b> Shaikah (MED222) wrote a file called "End of Year Important Info", with the points she says you must know from the Q bank for every rotation. We turned each point into an MCQ. They are <b>not</b> past-paper questions.</p>
+      <p>Look for the <b class="vio">violet box</b> under each rotation. The answers follow her file, and a note appears where current guidelines differ.</p></section>
     <div class="stats" id="stats" aria-live="polite"></div>
     <div class="bar-row" role="group" aria-label="Block filter" id="blocks"></div>
   </div>
 </header>
 
 <style>
-main{padding:22px 0 60px}
+main.wrap{padding-top:22px;padding-bottom:60px}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
 .toolbar .grow{flex:1}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
@@ -160,12 +165,27 @@ main{padding:22px 0 60px}
   color:#04232a;background:linear-gradient(90deg,#22d3ee,#a5f3fc);border-radius:999px;padding:5px 9px;box-shadow:0 0 0 1px #67e8f9}
 .rcw.new .rc{border-color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
 .bdg.nw{background:#22d3ee;color:#04232a;font-weight:800}
-.hbtn{flex:1 0 100%;border:1px solid #b08a63;border-radius:14px;min-height:48px;padding:12px 18px;cursor:pointer;
-  font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#3b2414;text-align:left;
-  background:linear-gradient(100deg,#ffffff 0%,#f3e7d8 40%,#c9a27a 75%,#7a4b2a 100%);box-shadow:0 2px 10px rgba(122,75,42,.25)}
-.hbtn:hover{filter:brightness(1.05)}
-.hbtn[aria-pressed=true]{border:2px solid #fff;box-shadow:0 0 0 3px #7a4b2a}
-.hbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.wn{margin-top:16px;max-width:760px;border:2px solid #a78bfa;border-radius:16px;padding:14px 18px;background:rgba(76,45,140,.28)}
+.wn[hidden]{display:none}
+.wn h2{font-size:20px;color:#d8c9ff}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#ece6fb}.wn .vio{color:#c9b5ff}
+.shb{display:block;margin:0 12px 12px;padding:12px 14px;border:2px solid #a78bfa;border-radius:13px;background:#2a2147;color:#f1ebff;text-decoration:none}
+.shb:hover{background:#352a5a;border-color:#c4b1ff}
+.shb:focus-visible{outline-color:#c4b1ff}
+.shb .t{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-weight:800;font-size:15px;line-height:1.25}
+.shb .vnew{font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;background:#c4b1ff;color:#21143f;border-radius:999px;padding:5px 8px}
+.shb .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#cfc2ee;margin-top:6px}
+.shb .prog{height:6px;margin:8px 0 0;background:#1b1430}.shb .prog i{background:#a78bfa}
+.rcw.only{border-color:#a78bfa}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
+body.sh{--pink:#b79cff;--pinkd:#a287f0}
+body.sh .mode{background:#2a2147;border-bottom:2px solid #a78bfa}body.sh .mode .dotm{background:#a78bfa;box-shadow:0 0 0 4px rgba(167,139,250,.25)}
+body.sh .btn.pri,body.sh .opt[aria-checked=true] .k{color:#1d1238}
+.bdg.shq{background:#a78bfa;color:#1d1238;font-weight:800}
+.point{font-size:14px;border-left:3px solid #a78bfa;background:#2a2147;border-radius:10px;padding:8px 12px;color:#e9e0ff;margin-top:10px}
+.chip.gold{background:linear-gradient(100deg,#f6d98b,#d9a441);border-color:#f0c65f;color:#2c1d04;font-weight:800}
+.chip.gold[aria-pressed=true]{background:linear-gradient(100deg,#ffe9ae,#f0b93f);border-color:#fff;color:#2c1d04;box-shadow:0 0 0 3px #d9a441}
+.aibtn{flex:1 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;text-decoration:none;border:1px solid #F0B45A;border-radius:14px;min-height:48px;padding:12px 18px;
+  font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#F0B45A;background:linear-gradient(100deg,#0E151B 0%,#1C2833 60%,#3a2e17 100%)}
+.aibtn:hover{filter:brightness(1.15)}.aibtn small{font-size:13px;font-weight:600;color:#ECE6DA}
 .grade{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .grade .btn{flex:1 1 150px;min-height:48px;font-weight:800}
 .grade .ny{background:#3a1d22;color:#ffb3b3;border:1px solid var(--bad)}.grade .ny:hover{background:#4a242b}
@@ -177,28 +197,30 @@ main{padding:22px 0 60px}
 </style>
 
 <script src="data/questions.js"></script>
-<script src="data/ai_questions.js"></script>
 <script src="data/health_questions.js"></script>
 <script src="data/pathrad_questions.js"></script>
+<script src="data/shaikah_questions.js"></script>
 <script>
 {
 const KEY='clinical-rotations-block-1-2-v1';
 const D=window.RQC_DATA||{q:[],u:[]};
 const HD=window.RQC_HEALTH||{q:[],u:[]};
 const PRD=window.RQC_PR||{q:[],u:[]};
-const PQ=D.q.concat(HD.q,PRD.q), AQ=window.RQC_AI||[], U=D.u.concat(HD.u,PRD.u), BYP={}, BYA={};
+const SHQ=(window.RQC_SH||{q:[]}).q;                 // MCQs made from Shaikah's file, kept apart from past questions
+const PQ=D.q.concat(HD.q,PRD.q,SHQ), AQ=window.RQC_AI||[], U=D.u.concat(HD.u,PRD.u), BYP={}, BYA={};
 PQ.forEach(q=>{BYP[q.i]=q;});AQ.forEach(q=>{BYA[q.i]=q;});
 let Q=PQ, BY=BYP, MODE='past';
 const AI=()=>MODE==='ai';
 const H=k=>(AI()?'#ai-':'#')+k;               // H('home') H('r-x') H('review')
 const HOME=()=>AI()?'#ai':'#home';
 const app=document.getElementById('app');
-const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','Block 4']];
+const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','Block 4'],['health','Health']];
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-// Health questions (b:'H') show in every block tab; the Health button ('health') shows only them.
-const inBlock=(q,b)=>b==='all'||(b==='health'?(AI()||q.b==='H'):(q.b===b||q.b==='H'));
+// Health questions (b:'H') are their own tab, and also show under All blocks.
+const inBlock=(q,b)=>b==='all'||(b==='health'?q.b==='H':q.b===b);
+const shRot=r=>'Shaikah MCQs · '+r;
 const isRep=q=>!!(q.au&&q.au.dup);
 const shown=q=>!S.noDup||!isRep(q);
 /* Stable "random" order: originals keep source order, each repeat is placed far from its original. */
@@ -230,14 +252,16 @@ function setMode(m){
   if(m===MODE&&document.body.classList.contains('ready'))return;
   MODE=m;Q=AI()?AQ:PQ;BY=AI()?BYA:BYP;
   document.body.classList.add('ready');document.body.classList.toggle('ai',AI());
-  document.title=AI()?'Tajme3at AI · AI made questions':'Tajme3at';
-  document.getElementById('modemsg').innerHTML='<span class="dotm"></span><span>'+(AI()?'You are now solving AI made questions that are variations of past questions':'You are now solving past questions')+'</span>';
-  const sw=document.getElementById('modesw');
-  sw.className='sw '+(AI()?'topast':'toai');sw.href=AI()?'#home':'#ai';
-  sw.textContent=AI()?'← Back to Tajme3at past questions':'Click here for AI made questions →';
-  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">AI made · not past papers</span>':'';
+  document.title=AI()?'Tajme3at AI · coming soon':'Tajme3at';
+  document.getElementById('modesw').hidden=!AI();
+  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">Coming soon</span>':'';
   const t=document.getElementById('ttl');t.textContent=AI()?'Tajme3at AI':'Tajme3at';t.href=HOME();
-  document.getElementById('sub').innerHTML=AI()?'Questions written by AI from the clinical variations under each past question, in the same blocks and rotations. They are <b>not</b> past-paper questions. Your progress here is kept separate from your past-question progress.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+  document.getElementById('sub').innerHTML=AI()?'New AI questions are being prepared.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+  document.getElementById('whatsnew').hidden=AI();
+}
+function setMsg(){
+  const sh=V&&V.mode==='rot'&&V.sh;document.body.classList.toggle('sh',!!sh);
+  document.getElementById('modemsg').innerHTML='<span class="dotm"></span><span>'+(AI()?'AI questions':sh?'You are now solving Shaikah MCQs (not past questions)':'You are now solving past questions')+'</span>';
 }
 const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
 window.RQC_RANK=RANK;
@@ -271,27 +295,29 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storag
 load();
 
 /* ---------- header ---------- */
-function blockQ(){return Q.filter(q=>inBlock(q,S.block)&&shown(q));}
+function blockQ(){return Q.filter(q=>!q.sh&&inBlock(q,S.block)&&shown(q));}
+function shQs(r){return AI()?[]:SHQ.filter(q=>inBlock(q,S.block)&&(!r||q.pr===r));}
 function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&inBlock(BY[id],S.block)&&shown(BY[id]));}
 function renderHeader(){
+  const st=document.getElementById('stats'),bl=document.getElementById('blocks');st.hidden=bl.hidden=AI();if(AI()){st.innerHTML=bl.innerHTML='';return;}
+  const sq=shQs();
   const qs=blockQ(); let ans=0,ok=0,done=0,cnt=0;
   qs.forEach(q=>{if(isDone(q.r)){done++;return;}const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
   document.getElementById('stats').innerHTML=
-    `<div class="stat"><b>${qs.length}</b><span>questions</span></div>`+
+    `<div class="stat"><b>${qs.length}</b><span>past questions</span></div>`+
     `<div class="stat"><b>${ans+done}</b><span>${done?'answered or marked done':'answered'}</span></div>`+
     `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered${done?' (done rotations not counted)':''}</span></div>`+
+    (sq.length?`<div class="stat"><b style="color:#c9b5ff">${sq.filter(q=>S.answers[q.i]).length} / ${sq.length}</b><span>Shaikah MCQs answered</span></div>`:'')+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
-  const hOn=S.block==='health'&&!AI();
-  document.getElementById('blocks').innerHTML=(AI()?'':`<button class="hbtn" id="hbtn" aria-pressed="${hOn}">${hOn?'Showing Health past questions only · tap to show everything':'Click here for Health past questions'}</button>`)+BLOCKS.map(([k,l])=>
-    `<button class="chip" data-block="${k}" aria-pressed="${S.block===k||(AI()&&S.block==='health'&&k==='all')}">${esc(l)}</button>`).join('')+
+  document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="#ai"><span>AI questions</span><small>New version coming soon →</small></a>`+BLOCKS.map(([k,l])=>
+    `<button class="chip${k==='health'?' gold':''}" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
     `<span class="grow"></span>`+(AI()?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
     `<a class="btn pri" href="${H('review')}" id="revbtn">Review mistakes (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
   const goHome=()=>{const h=HOME();if(location.hash===h||(!AI()&&location.hash===''))route();else location.hash=h;};
   if(e.target.closest('#dupbtn')){S.noDup=!S.noDup;save();goHome();return;}
-  if(e.target.closest('#hbtn')){S.block=S.block==='health'?'all':'health';save();goHome();return;}
   const b=e.target.closest('[data-block]');if(!b)return;
   S.block=b.dataset.block;save();goHome();
 });
@@ -330,11 +356,22 @@ function rotations(){
   blockQ().forEach(q=>{if(!m.has(q.r))m.set(q.r,[]);m.get(q.r).push(q);});
   return [...m.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
 }
+function shBox(r){
+  const qs=shQs(r);if(!qs.length)return '';
+  let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});
+  return `<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Click here for Shaikah MCQs → <span class="vnew">NEW</span></span>
+    <span class="prog" style="display:block" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></span>
+    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span></a>`;
+}
 function renderHome(){
+  if(AI()){app.innerHTML=`<div class="empty"><h2 style="font-size:26px;margin-bottom:10px">New AI questions are coming soon</h2><p>The old AI questions were removed because many of them were outside our lectures. A new set is being prepared.</p><a class="btn pri" href="#home">← Back to past questions</a></div>`;return;}
   const rs=rotations();
+  [...new Set(shQs().map(q=>q.pr))].forEach(r=>{if(!rs.some(x=>x[0]===r)&&!D.q.some(q=>q.r===r))rs.push([r,[]]);});
+  rs.sort((a,b)=>a[0].localeCompare(b[0]));
   const nu=U.filter(u=>inBlock(u,S.block)).length;
-  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">${AI()?'AI made questions · rotations':'Rotations'}</h2></div>`+
+  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Rotations</h2></div>`+
   (rs.length?`<div class="grid">`+rs.map(([r,qs])=>{
+    if(!qs.length)return `<div class="rcw only"><div class="solo"><h3>${esc(r)}</h3><div class="meta">${esc([...new Set(shQs(r).map(q=>blockLabel(q.b)))].join(', '))} · Shaikah MCQs only, no past questions</div></div>${shBox(r)}</div>`;
     let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
     const dn=isDone(r);
@@ -342,10 +379,9 @@ function renderHome(){
     return `<div class="rcw${dn?' done':''}${nw?' new':''}"><a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}${nw?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
-      <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button></div>`;
+      <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>${shBox(r)}</div>`;
   }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
-  (AI()?`<div class="foot">Every question here was written by AI from one of the clinical variations listed under a past question, and each one names the past question it came from. They are practice material, not past-paper questions. Progress is saved in this browser only, separately from your past-question progress.</div>`:
-  (S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear in every block tab.</div>`:'')+
+  ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
    ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
 }
@@ -354,9 +390,9 @@ function renderHome(){
 let V=null; // view state: {mode:'rot'|'review', rot, list:[ids], idx, sel, checked, fresh}
 function rotByslug(s){const r=[...new Set(Q.map(q=>q.r))].find(r=>slug(r)===s);return r||null;}
 function buildList(){
-  let qs=(V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q))).sort(byRank);
+  let qs=(V.mode==='review'?mistakeIds().map(id=>BY[id]):Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q))).sort(byRank);
   if(V.mode==='rot'){
-    if(S.type!=='all')qs=qs.filter(q=>q.t===S.type);
+    if(S.type!=='all'&&!V.sh)qs=qs.filter(q=>q.t===S.type);
     if(S.practice==='unanswered')qs=qs.filter(q=>!S.answers[q.i]);
     if(S.practice==='mistakes')qs=qs.filter(q=>S.mistakes[q.i]);
   }
@@ -364,7 +400,7 @@ function buildList(){
 }
 function freshMode(){return V.mode==='review'||S.practice==='mistakes';}
 function openRot(rot){
-  V={mode:'rot',rot:rot,idx:0,sel:null,checked:false};
+  V={mode:'rot',rot:rot,sh:SHQ.some(q=>q.r===rot),idx:0,sel:null,checked:false};
   buildList();
   const p=S.pos[MODE+'|'+rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')];
   if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
@@ -383,7 +419,7 @@ function renderQuiz(focusCard){
   let html=`<div class="qtop"><a class="btn" href="${HOME()}">← Rotations</a><h2>${esc(title)}</h2></div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
-      <label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>
+      ${V.sh?'':'<label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>'}
       <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
       ${rotProgress()}</div>`;
   }else{
@@ -418,7 +454,7 @@ function centerQ(){
   c.focus({preventScroll:true});
 }
 function rotProgress(){
-  const qs=Q.filter(q=>q.r===V.rot&&inBlock(q,S.block)&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
+  const qs=Q.filter(q=>q.r===V.rot&&(V.sh||inBlock(q,S.block))&&shown(q));let a=0;qs.forEach(q=>{if(S.answers[q.i])a++;});
   return `<span style="font-size:13px;color:var(--mut)">${a} / ${qs.length} answered in this rotation${isDone(V.rot)?' · marked as done':''}</span>`;
 }
 function srcLine(q){
@@ -426,8 +462,8 @@ function srcLine(q){
 }
 function questionHTML(q){
   const a=V.checked, right=q.a;
-  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${AI()?'<span class="bdg ai">AI made</span>':''}</div>
-    <div class="src">Source: ${esc(srcLine(q))}</div>`;
+  let h=`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.sh?q.pr:q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${q.sh?'<span class="bdg shq">Shaikah MCQ</span>':''}</div>
+    <div class="src">${q.sh?"Made from: "+esc(srcLine(q))+" · not a past-paper question":"Source: "+esc(srcLine(q))}</div>`;
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(q.fig){(Array.isArray(q.fig)?q.fig:[q.fig]).forEach(f=>{h+=`<figure class="fig"><img src="${esc(f.src)}" alt="${esc(f.alt)}" loading="lazy"><figcaption>${esc(f.c)}</figcaption></figure>`;});}
   h+=`<p class="stem" id="stem" dir="auto">${esc(q.s)}</p><ul class="opts" role="radiogroup" aria-labelledby="stem">`;
@@ -450,6 +486,8 @@ function feedbackHTML(q){
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
     (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
     <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>
+    ${q.pt?`<div class="point"><b>From Shaikah's file:</b> ${esc(q.pt)}</div>`:''}
+    ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
     ${q.m?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
     ${q.v&&q.v.length?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
@@ -548,12 +586,13 @@ function renderUnscored(){
 /* ---------- routing ---------- */
 function route(){
   let h=location.hash.replace('#','');
-  if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h=h==='ai'?'home':h.slice(3);if(h==='unscored')h='home';}else setMode('past');
+  if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h='home';}else setMode('past');
   renderHeader();
   if(h==='review'){openReview();}
   else if(h.indexOf('r-')===0){const r=rotByslug(h.slice(2));if(r)openRot(r);else{V=null;renderHome();}}
   else if(h==='unscored'){V=null;renderUnscored();}
   else{V=null;renderHome();}
+  setMsg();
   const ae=document.activeElement;if(ae&&ae.closest&&ae.closest('#modebar'))ae.blur();
   window.scrollTo(0,0);
 }
