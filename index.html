@@ -28,7 +28,8 @@ button,select,input{font:inherit;color:inherit}
 .btn.pri{background:linear-gradient(120deg,var(--pink),var(--pinkd));color:#2a0e1b}.btn.pri:hover{filter:brightness(1.06)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;color:var(--ink)}
-.chip[aria-pressed=true]{background:linear-gradient(120deg,var(--pink),var(--pinkd));border-color:transparent;color:#2a0e1b;font-weight:700}
+.chip[aria-pressed=true]{background:linear-gradient(120deg,#2f384d,#1b202c);border-color:#5b6a8c;color:#e8edf8;font-weight:700}
+#revbtn{background:linear-gradient(120deg,#7a2c33,#3c171c);border:1px solid #8c4047;color:#fbe3e3}#revbtn:hover{background:linear-gradient(120deg,#88343b,#481c22);filter:none}
 select{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px}
 body{background:linear-gradient(180deg,#131318 0%,#101115 420px) no-repeat,var(--bg)}
 body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
@@ -179,7 +180,7 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 #qcard:focus{outline:none}
 .newtag{display:inline-block;vertical-align:middle;margin-left:6px;font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;
   color:#a9d3da;background:transparent;border:1px solid #5c97a1;border-radius:999px;padding:4px 8px}
-.rcw.new .rc{border-color:#4d7f88;box-shadow:inset 3px 0 0 #5c97a1}
+.rcw.new{border-color:#3f6870}
 .bdg.nw{background:#22d3ee;color:#04232a;font-weight:800}
 .wn{margin-top:16px;max-width:760px;border:1px solid var(--vio);border-radius:16px;padding:14px 18px;background:transparent}
 .wn[hidden]{display:none}
@@ -196,13 +197,14 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .go.past:hover{background:linear-gradient(120deg,#25505a,#326c77)}
 .go.shgo{margin-top:10px;color:#e4def4;border:1px solid var(--vio);background:linear-gradient(120deg,#292638,#37324c)}
 .shb:hover .go.shgo{background:linear-gradient(120deg,#322e45,#423b5b)}
-.rcw.only{border-color:var(--line)}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
+.rcw.only{border-color:var(--line)}
+.grid.small{margin-top:14px;align-items:start}.grid.small .rc{flex:none}.grid.small .solo{flex:none;padding:16px 16px 12px}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
 body.sh{--pink:#a698d4;--pinkd:#9486c4}
 body.sh .btn.pri,body.sh .opt[aria-checked=true] .k{color:#1d1238}
 .bdg.shq{background:transparent;border:1px solid var(--vio);color:#b5a9d8;font-weight:700}
 .point{font-size:14px;border-left:3px solid var(--vio);background:var(--card2);border-radius:10px;padding:8px 12px;color:#dcdae4;margin-top:10px}
 .chip.gold{background:transparent;border-color:#a88a50;color:#d3b77c;font-weight:700}
-.chip.gold[aria-pressed=true]{background:linear-gradient(120deg,#cfb27a,#a98a52);border-color:transparent;color:#261a05}
+.chip.gold[aria-pressed=true]{background:linear-gradient(120deg,#4c3f25,#241f16);border-color:#a88a50;color:#ecd6a4}
 .aibtn{flex:1 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;text-decoration:none;border:1px solid #7d6541;border-radius:14px;min-height:48px;padding:12px 18px;
   font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#d3ab6c;background:linear-gradient(100deg,#171d23 0%,#1f252a 60%,#2c271f 100%)}
 .aibtn:hover{filter:brightness(1.15)}.aibtn small{font-size:13px;font-weight:600;color:#ECE6DA}
@@ -429,7 +431,7 @@ function renderHome(){
   rs.sort((a,b)=>a[0].localeCompare(b[0]));
   const nu=U.filter(u=>inBlock(u,S.block)).length;
   app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Rotations</h2></div>`+
-  (rs.length?`<div class="grid">`+rs.map(([r,qs])=>{
+  (rs.length?[rs.filter(x=>x[1].length&&shQs(x[0]).length),rs.filter(x=>!(x[1].length&&shQs(x[0]).length))].map((g,k)=>g.length?`<div class="grid${k?' small':''}"${k&&g.length===rs.length?' style="margin-top:0"':''}>`+g.map(([r,qs])=>{
     if(!qs.length)return `<div class="rcw only"><div class="solo"><h3>${esc(r)}</h3><div class="meta">${esc([...new Set(shQs(r).map(q=>blockLabel(q.b)))].join(', '))} · Shaikah MCQs only, no past questions</div></div>${shBox(r)}</div>`;
     let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
@@ -440,7 +442,7 @@ function renderHome(){
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
       <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} past years →</a>
       <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>${shBox(r)}</div>`;
-  }).join('')+`</div>`:`<div class="empty">No questions in this block.</div>`)+
+  }).join('')+`</div>`:'').join(''):`<div class="empty">No questions in this block.</div>`)+
   ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
    ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
