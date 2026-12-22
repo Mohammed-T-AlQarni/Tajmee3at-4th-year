@@ -12,9 +12,9 @@
 /* VOICE clinical, calm, focused study tool
    IDEA a pocket exam card deck: one question card at a time, rotation tabs like ward lists
    PICTURE the live question card itself, with a ward-board of rotation cards on the home view
-   COLOUR canvas #15161c, cards #1c1e27, plum to navy header gradient, pink #ff8dbb actions
+   COLOUR canvas #15161c, cards #1c1e27, plum to navy header gradient, soft rose #d68ca9 actions, dimmed accents
    TYPE Figtree 800 for titles, Figtree for text; LAYOUT single column under 860px, cards in a responsive grid */
-:root{color-scheme:dark;--bg:#15161c;--card:#1c1e27;--card2:#232634;--line:#30344a;--ink:#f3f1ee;--mut:#a9adbf;--pink:#ff8dbb;--pinkd:#e86fa0;--ok:#5fd3a0;--bad:#ff7a7a;--warn:#ffd27a}
+:root{color-scheme:dark;--bg:#15161c;--card:#1c1e27;--card2:#232634;--line:#30344a;--ink:#f3f1ee;--mut:#a9adbf;--pink:#d68ca9;--pinkd:#c47a97;--ok:#6dbb98;--bad:#d97f7f;--warn:#d9bb7c;--vio:#8a7bbd}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -25,18 +25,19 @@ button,select,input{font:inherit;color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;white-space:nowrap;border:0;border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--card2);color:var(--ink);font-weight:600}
 .btn:hover{background:#2b2f40}
-.btn.pri{background:var(--pink);color:#2a0e1b}.btn.pri:hover{background:var(--pinkd)}
+.btn.pri{background:linear-gradient(120deg,var(--pink),var(--pinkd));color:#2a0e1b}.btn.pri:hover{filter:brightness(1.06)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;color:var(--ink)}
-.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#2a0e1b;font-weight:700}
+.chip[aria-pressed=true]{background:linear-gradient(120deg,var(--pink),var(--pinkd));border-color:transparent;color:#2a0e1b;font-weight:700}
 select{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px}
+body{background:linear-gradient(180deg,#1a191f 0%,#15161c 420px) no-repeat,var(--bg)}
 body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
 /* ---------- AI mode: NeuroState theme (gold on charcoal) ---------- */
 body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#F0B45A;--pinkd:#DDA048;
   background:radial-gradient(ellipse at top right,#1C2833 0%,#121A21 55%,#0E151B 100%) fixed;background-color:#0E151B}
 body.ai .btn:hover{background:#303c47}
 body.ai .btn.pri,body.ai .chip[aria-pressed=true],body.ai .opt[aria-checked=true] .k{color:#121A21}
-body.ai .btn.pri:hover{background:var(--pinkd)}
+body.ai .btn.pri:hover{filter:brightness(1.06)}
 body.ai .prog{background:#121A21}
 body.ai .opt .k{background:#121A21;color:#F0B45A}
 body.ai .bdg{background:#121A21;color:#cfd6dc}
@@ -45,16 +46,17 @@ body.ai .set,body.ai .fb{background:#121A21}
 body.ai .fb .refs li{color:#cfd6dc}
 body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 /* mode bar */
-.mode{position:sticky;top:0;z-index:40;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);background:#2a1b26}
+.mode[hidden]{display:none}
+.mode{position:sticky;top:0;z-index:40;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);background:#211820}
 .mode .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .mode .msg{flex:1 1 240px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center}
-.mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#ff8dbb;box-shadow:0 0 0 4px rgba(255,141,187,.2)}
+.mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#d68ca9;box-shadow:0 0 0 4px rgba(214,140,169,.15)}
 .mode .sw[hidden]{display:none}
 .mode .sw{border-radius:999px;padding:10px 18px;min-height:44px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .mode .sw.toai{background:linear-gradient(90deg,#3D4A55,#F0B45A);color:#121A21;box-shadow:0 0 0 1px #F0B45A inset}
 .mode .sw.toai:hover{filter:brightness(1.1)}
-.mode .sw.topast{background:#ff8dbb;color:#2a0e1b}
-.mode .sw.topast:hover{background:#e86fa0}
+.mode .sw.topast{background:#d68ca9;color:#2a0e1b}
+.mode .sw.topast:hover{background:#c47a97}
 body.ai .mode{background:#121A21;border-bottom:2px solid #F0B45A}
 body.ai .mode .dotm{background:#F0B45A;box-shadow:0 0 0 4px rgba(240,180,90,.22)}
 body.ai .mode .msg{color:#F0B45A}
@@ -71,7 +73,7 @@ body.ai .stat span{color:#A9B3BC}
 </head>
 <body>
 <style>
-.hd{background:linear-gradient(120deg,#392432 0%,#2b2a3c 55%,#202e44 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
+.hd{background:linear-gradient(180deg,rgba(21,22,28,0) 55%,#15161c 100%),linear-gradient(120deg,#33242e 0%,#262433 50%,#1e2a3a 100%);padding:clamp(20px,3.5vw,40px) 0 22px}
 .hd h1{font-size:clamp(28px,5vw,44px)}
 .hd p{margin:6px 0 0;color:#e7dfe6;max-width:60ch}
 .stats[hidden],.bar-row[hidden]{display:none!important}
@@ -80,7 +82,7 @@ body.ai .stat span{color:#A9B3BC}
 .bar-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
 .bar-row .grow{flex:1}
 </style>
-<div class="mode" id="modebar" role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>You are now solving past questions</span></div><a class="sw topast" id="modesw" href="#home" hidden>← Back to Tajme3at past questions</a></div></div>
+<div class="mode" id="modebar" hidden role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>AI questions</span></div><a class="sw topast" id="modesw" href="#home" hidden>← Back to Tajme3at past questions</a></div></div>
 <header class="hd">
   <div class="wrap">
     <div id="aitag"></div>
@@ -114,7 +116,7 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .rc h3{font-size:19px;margin-bottom:4px}
 .rc .meta{font-size:13px;color:var(--mut)}
 .prog{height:8px;border-radius:99px;background:#2a2d3d;overflow:hidden;margin:12px 0 6px}
-.prog i{display:block;height:100%;background:var(--pink)}
+.prog i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#8f6a86,var(--pink))}
 .rc .row{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
 .empty{background:var(--card);border-radius:16px;padding:28px;text-align:center}
 .foot{color:var(--mut);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
@@ -140,8 +142,8 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .opt .k{flex:none;width:28px;height:28px;border-radius:8px;background:#2f3346;display:grid;place-items:center;font-weight:700}
 .opt[aria-checked=true]{border-color:var(--pink)}
 .opt[aria-checked=true] .k{background:var(--pink);color:#2a0e1b}
-.opt.right{border-color:var(--ok);background:#18342b}.opt.right .k{background:var(--ok);color:#06251a}
-.opt.wrong{border-color:var(--bad);background:#3a1d22}.opt.wrong .k{background:var(--bad);color:#2b0708}
+.opt.right{border-color:var(--ok);background:linear-gradient(100deg,#1c332c,#20282d)}.opt.right .k{background:var(--ok);color:#06251a}
+.opt.wrong{border-color:var(--bad);background:linear-gradient(100deg,#35232a,#25242e)}.opt.wrong .k{background:var(--bad);color:#2b0708}
 .opt .tag{margin-left:auto;font-size:13px;font-weight:700;flex:0 0 auto;max-width:42%;text-align:right}
 .opt>span[dir]{flex:1 1 auto;min-width:0}
 .opt.pdf{border-color:var(--warn);background:#3a3018}.opt.pdf .k{background:var(--warn);color:#2b2105}.opt.pdf .tag{color:var(--warn);white-space:normal;text-align:right;max-width:46%}
@@ -157,34 +159,33 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .fb summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center}
 .fb ul{margin:6px 0;padding-left:20px}
 .fb .refs li{font-size:14px;color:#cfd2e2}
-.note{font-size:14px;background:#2b2418;border-radius:10px;padding:8px 12px;color:#ffe7b8;margin-top:10px}
+.note{font-size:14px;background:#26231d;border-radius:10px;padding:8px 12px;color:#e2d4b5;margin-top:10px}
 .jump{display:flex;gap:6px;align-items:center}
 .jump input{width:80px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;font-size:16px}
 #qcard:focus{outline:none}
 .newtag{display:inline-block;vertical-align:middle;margin-left:6px;font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;
-  color:#04232a;background:linear-gradient(90deg,#22d3ee,#a5f3fc);border-radius:999px;padding:5px 9px;box-shadow:0 0 0 1px #67e8f9}
-.rcw.new .rc{border-color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+  color:#a9d3da;background:transparent;border:1px solid #5c97a1;border-radius:999px;padding:4px 8px}
+.rcw.new .rc{border-color:#4d7f88;box-shadow:inset 3px 0 0 #5c97a1}
 .bdg.nw{background:#22d3ee;color:#04232a;font-weight:800}
-.wn{margin-top:16px;max-width:760px;border:2px solid #a78bfa;border-radius:16px;padding:14px 18px;background:rgba(76,45,140,.28)}
+.wn{margin-top:16px;max-width:760px;border:1px solid var(--vio);border-radius:16px;padding:14px 18px;background:transparent}
 .wn[hidden]{display:none}
-.wn h2{font-size:20px;color:#d8c9ff}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#ece6fb}.wn .vio{color:#c9b5ff}
-.shb{display:block;margin:0 12px 12px;padding:12px 14px;border:2px solid #a78bfa;border-radius:13px;background:#2a2147;color:#f1ebff;text-decoration:none}
-.shb:hover{background:#352a5a;border-color:#c4b1ff}
-.shb:focus-visible{outline-color:#c4b1ff}
+.wn h2{font-size:20px;color:var(--ink)}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#d5d3da}.wn .vio{color:#b5a9d8}
+.shb{display:block;margin:0 12px 12px;padding:12px 14px;border:1.5px solid var(--vio);border-radius:13px;background:transparent;color:var(--ink);text-decoration:none}
+.shb:hover{background:var(--card2);border-color:#a698d4}
+.shb:focus-visible{outline-color:#a698d4}
 .shb .t{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-weight:800;font-size:15px;line-height:1.25}
-.shb .vnew{font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;background:#c4b1ff;color:#21143f;border-radius:999px;padding:5px 8px}
-.shb .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#cfc2ee;margin-top:6px}
-.shb .prog{height:6px;margin:8px 0 0;background:#1b1430}.shb .prog i{background:#a78bfa}
-.rcw.only{border-color:#a78bfa}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
-body.sh{--pink:#b79cff;--pinkd:#a287f0}
-body.sh .mode{background:#2a2147;border-bottom:2px solid #a78bfa}body.sh .mode .dotm{background:#a78bfa;box-shadow:0 0 0 4px rgba(167,139,250,.25)}
+.shb .vnew{font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;border:1px solid var(--vio);color:#b5a9d8;border-radius:999px;padding:4px 7px}
+.shb .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);margin-top:6px}
+.shb .prog{height:6px;margin:8px 0 0;background:#2a2d3d}.shb .prog i{background:linear-gradient(90deg,#5f5785,#9a8cc9)}
+.rcw.only{border-color:var(--line)}.rcw .solo{padding:16px;flex:1}.rcw .solo h3{font-size:19px;margin-bottom:4px}.rcw .solo .meta{font-size:13px;color:var(--mut)}
+body.sh{--pink:#a698d4;--pinkd:#9486c4}
 body.sh .btn.pri,body.sh .opt[aria-checked=true] .k{color:#1d1238}
-.bdg.shq{background:#a78bfa;color:#1d1238;font-weight:800}
-.point{font-size:14px;border-left:3px solid #a78bfa;background:#2a2147;border-radius:10px;padding:8px 12px;color:#e9e0ff;margin-top:10px}
-.chip.gold{background:linear-gradient(100deg,#f6d98b,#d9a441);border-color:#f0c65f;color:#2c1d04;font-weight:800}
-.chip.gold[aria-pressed=true]{background:linear-gradient(100deg,#ffe9ae,#f0b93f);border-color:#fff;color:#2c1d04;box-shadow:0 0 0 3px #d9a441}
-.aibtn{flex:1 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;text-decoration:none;border:1px solid #F0B45A;border-radius:14px;min-height:48px;padding:12px 18px;
-  font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#F0B45A;background:linear-gradient(100deg,#0E151B 0%,#1C2833 60%,#3a2e17 100%)}
+.bdg.shq{background:transparent;border:1px solid var(--vio);color:#b5a9d8;font-weight:700}
+.point{font-size:14px;border-left:3px solid var(--vio);background:var(--card2);border-radius:10px;padding:8px 12px;color:#dcdae4;margin-top:10px}
+.chip.gold{background:transparent;border-color:#a88a50;color:#d3b77c;font-weight:700}
+.chip.gold[aria-pressed=true]{background:linear-gradient(120deg,#cfb27a,#a98a52);border-color:transparent;color:#261a05}
+.aibtn{flex:1 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;text-decoration:none;border:1px solid #7d6541;border-radius:14px;min-height:48px;padding:12px 18px;
+  font:800 16px/1.2 Figtree,system-ui,sans-serif;color:#d3ab6c;background:linear-gradient(100deg,#171d23 0%,#1f252a 60%,#2c271f 100%)}
 .aibtn:hover{filter:brightness(1.15)}.aibtn small{font-size:13px;font-weight:600;color:#ECE6DA}
 .grade{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .grade .btn{flex:1 1 150px;min-height:48px;font-weight:800}
@@ -253,7 +254,7 @@ function setMode(m){
   MODE=m;Q=AI()?AQ:PQ;BY=AI()?BYA:BYP;
   document.body.classList.add('ready');document.body.classList.toggle('ai',AI());
   document.title=AI()?'Tajme3at AI · coming soon':'Tajme3at';
-  document.getElementById('modesw').hidden=!AI();
+  document.getElementById('modesw').hidden=!AI();document.getElementById('modebar').hidden=!AI();   // top bar only on the AI pages
   document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">Coming soon</span>':'';
   const t=document.getElementById('ttl');t.textContent=AI()?'Tajme3at AI':'Tajme3at';t.href=HOME();
   document.getElementById('sub').innerHTML=AI()?'New AI questions are being prepared.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
@@ -261,7 +262,6 @@ function setMode(m){
 }
 function setMsg(){
   const sh=V&&V.mode==='rot'&&V.sh;document.body.classList.toggle('sh',!!sh);
-  document.getElementById('modemsg').innerHTML='<span class="dotm"></span><span>'+(AI()?'AI questions':sh?'You are now solving Shaikah MCQs (not past questions)':'You are now solving past questions')+'</span>';
 }
 const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
 window.RQC_RANK=RANK;
@@ -307,7 +307,7 @@ function renderHeader(){
     `<div class="stat"><b>${qs.length}</b><span>past questions</span></div>`+
     `<div class="stat"><b>${ans+done}</b><span>${done?'answered or marked done':'answered'}</span></div>`+
     `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered${done?' (done rotations not counted)':''}</span></div>`+
-    (sq.length?`<div class="stat"><b style="color:#c9b5ff">${sq.filter(q=>S.answers[q.i]).length} / ${sq.length}</b><span>Shaikah MCQs answered</span></div>`:'')+
+    (sq.length?`<div class="stat"><b style="color:#b5a9d8">${sq.filter(q=>S.answers[q.i]).length} / ${sq.length}</b><span>Shaikah MCQs answered</span></div>`:'')+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
   document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="#ai"><span>AI questions</span><small>New version coming soon →</small></a>`+BLOCKS.map(([k,l])=>
