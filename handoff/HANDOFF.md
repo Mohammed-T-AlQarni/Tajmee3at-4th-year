@@ -16,8 +16,8 @@ Tajme3at is a quiz website for 4th-year medical students. It is one page plus da
 - **Shaikah MCQs**: 431 questions, in a violet-outlined box under each rotation.
 - **AI questions**: block > rotation > lecture > MCQs, made only from the real lecture slides. The 116 clinical lectures were finished first.
 
-## 2. The current job
-Adding 36 Pathology and Radiology lectures to the AI tab, as rotations "Pathology B1" to "Radiology B4". Agreed:
+## 2. The last job (written and checked)
+36 Pathology and Radiology lectures were added to the AI tab, as rotations "Pathology B1" to "Radiology B4". Agreed:
 - No TBL lectures, no Histopathology laboratory overview, no General Molecular Pathology.
 - Introduction to Radiology and Image Wisely are made once, under Radiology B1. Breast imaging parts 1 and 2 are one deck.
 - Real slides only, no student transcripts. Same style as the other lectures.

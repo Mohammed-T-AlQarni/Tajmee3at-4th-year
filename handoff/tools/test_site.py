@@ -256,7 +256,7 @@ try:
         for b in ('12', '34'):
             pg.goto(BASE + '#ai-b-' + b); pg.wait_for_selector('.qtop')
             want = sorted({x['r'] for x in LEC['l'] if x['b'] == b})
-            ok(f'block {b} lists its rotations', sorted(pg.locator('.rc h3').all_inner_texts()) == want, f'{len(want)}')
+            ok(f'block {b} lists its rotations', sorted(x.replace('NEW', '').strip() for x in pg.locator('.rc h3').all_inner_texts()) == want, f'{len(want)}')
         lx = next(x for x in LEC['l'] if x['n']); rs = re.sub(r'[^a-z0-9]+', '-', lx['r'].lower().replace('&', 'and')).strip('-')
         pg.goto(BASE + '#ai-r-' + rs); pg.wait_for_selector('.lec')
         ok('rotation lists its lectures', pg.locator('.lec').count() == sum(x['r'] == lx['r'] for x in LEC['l']))

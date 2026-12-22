@@ -188,7 +188,7 @@
   },
   {
    "stem": "A radiologist reports four nodules, each 1.2 cm, in four different patients. All of them have normal TSH and no enlarged lymph nodes. Which ultrasound description carries the highest risk of cancer?",
-   "correct": "Solid nodule with microlobulated margins",
+   "correct": "Solid dark nodule, microlobulated border",
    "wrong": [
     {
      "t": "Solid nodule with equal echoes to thyroid",
@@ -203,8 +203,8 @@
      "why": "This is a spongiform nodule, with a risk below 3%."
     }
    ],
-   "why": "Irregular margins, meaning infiltrative or microlobulated, put a nodule in the high suspicion group (above 70-90%). The others are microcalcifications, taller than wide, extension outside the thyroid, and abnormal nodes. This matches TI-RADS 5.",
-   "key": "Irregular or microlobulated margin = high suspicion pattern (TI-RADS 5).",
+   "why": "Irregular margins, meaning infiltrative or microlobulated, put a nodule in the high suspicion group (above 70-90%). The others are microcalcifications, taller than wide, extension outside the thyroid, and abnormal nodes. A dark nodule with these margins that is also taller than wide is TI-RADS 5.",
+   "key": "Irregular or microlobulated margin = high suspicion pattern; if also taller than wide = TI-RADS 5.",
    "slides": [
     27,
     33,

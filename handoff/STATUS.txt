@@ -1,12 +1,6 @@
-152 lectures | not written: 0 | needs repair: 0 | written but not checked: 13 | done: 139
+152 lectures | not written: 0 | needs repair: 0 | written but not checked: 0 | done: 152
 NOT WRITTEN: none
 NEEDS REPAIR: none
-NOT CHECKED: radiology-b1-02 radiology-b1-03 radiology-b1-04 pathology-b2-04 pathology-b2-05 radiology-b2-03 pathology-b3-04 pathology-b3-05 radiology-b3-04 pathology-b4-03 pathology-b4-04 pathology-b4-05 radiology-b4-03
+NOT CHECKED: none
 
-===== CHECKER PROMPTS (one agent each, after the writers finish) =====
-
---- checker 1 ---
-Read /home/claude/work/ailec/CHECK.md and follow it exactly. Lectures to check: radiology-b1-02, radiology-b1-03, radiology-b1-04, pathology-b2-04, pathology-b2-05, radiology-b2-03, pathology-b3-04, pathology-b3-05, radiology-b3-04, pathology-b4-03. If src/<id>/ (or src/<id>-1/, -2/) has no pictures, run "python3 /home/claude/work/ailec/fetch.py <id>" first. For Pathology and Radiology compare the described picture with the cited slide for at least 5 questions per lecture. Guideline notes were written from memory: for any note you are not certain about, do a quick web search (at most 8 in total) or remove the note. Use uniquely named temp files.
-
---- checker 2 ---
-Read /home/claude/work/ailec/CHECK.md and follow it exactly. Lectures to check: pathology-b4-04, pathology-b4-05, radiology-b4-03. If src/<id>/ (or src/<id>-1/, -2/) has no pictures, run "python3 /home/claude/work/ailec/fetch.py <id>" first. For Pathology and Radiology compare the described picture with the cited slide for at least 5 questions per lecture. Guideline notes were written from memory: for any note you are not certain about, do a quick web search (at most 8 in total) or remove the note. Use uniquely named temp files.
+Everything is written and checked: go to "Publish" in HANDOFF.md
