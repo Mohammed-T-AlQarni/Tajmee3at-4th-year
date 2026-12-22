@@ -1,0 +1,517 @@
+{
+ "lecture_id": "radiology-b1-07",
+ "title": "Chest imaging (part 1)",
+ "slide_count": 43,
+ "questions": [
+  {
+   "stem": "A 45-year-old man comes to the emergency department with two days of cough, mild shortness of breath and left-sided chest pain. He is stable, with SpO2 96% on room air. No imaging has been done yet. Which imaging test should be requested first?",
+   "correct": "Chest X-ray",
+   "wrong": [
+    {
+     "t": "Chest CT scan",
+     "why": "CT is used later, to evaluate an abnormality already seen on the X-ray or to answer a special question such as embolism."
+    },
+    {
+     "t": "Chest ultrasound",
+     "why": "Ultrasound is one of the chest modalities, but it is not the first general test for these symptoms."
+    },
+    {
+     "t": "Chest MRI scan",
+     "why": "MRI is rarely needed in the chest; its special use is brachial plexus invasion by a Pancoast tumour."
+    }
+   ],
+   "why": "Cough, shortness of breath and chest pain are the common indications for a chest X-ray. It is widely available and sensitive, although not very specific. PA and lateral are the routine adult views.",
+   "key": "Chest symptoms: start with a chest X-ray (sensitive, not very specific).",
+   "slides": [
+    6,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p010-q28"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old woman had a knee replacement 9 days ago. She now has sudden shortness of breath and pleuritic chest pain. Her heart rate is 115/min, her chest X-ray is normal and her kidney function is normal. Which test is the modality of choice now?",
+   "correct": "CT pulmonary angiography",
+   "wrong": [
+    {
+     "t": "High-resolution chest CT",
+     "why": "HRCT shows the lung tissue, for example interstitial disease, and is done without a study of the pulmonary arteries."
+    },
+    {
+     "t": "Ventilation/perfusion scan",
+     "why": "V/Q gives a probability of embolism. It is an alternative, for example when iodinated contrast cannot be given."
+    },
+    {
+     "t": "Catheter pulmonary angiography",
+     "why": "Injecting contrast directly into the pulmonary artery has been largely replaced by CT."
+    }
+   ],
+   "why": "Recent surgery, sudden dyspnoea, tachycardia and a normal X-ray suggest pulmonary embolism. CT pulmonary angiography is the modality of choice and shows the clot as a filling defect in the artery.",
+   "key": "Suspected PE: CTPA, look for a filling defect.",
+   "slides": [
+    9,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p003-q1",
+    "pr-rad1-p014-q42",
+    "pr-rad1-p014-q39"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man with suspected pulmonary embolism cannot receive iodinated contrast because of a severe allergy, so a V/Q scan is done. His chest X-ray is normal. Which result would be reported as high probability for pulmonary embolism?",
+   "correct": "Two large segmental defects on perfusion with normal ventilation",
+   "wrong": [
+    {
+     "t": "Two large segmental defects on ventilation with normal perfusion",
+     "why": "This is the reverse pattern: the airway is the problem, while the blood flow is preserved."
+    },
+    {
+     "t": "Two large segmental defects matching on ventilation and perfusion",
+     "why": "Matched defects suggest airway or lung disease, not a clot in the artery."
+    },
+    {
+     "t": "One small segmental defect on perfusion with normal ventilation",
+     "why": "A single small defect is not enough; the criterion needs two or more large mismatched segments."
+    }
+   ],
+   "why": "A clot stops blood flow but the air still enters, so perfusion is lost and ventilation is kept. This is a mismatch. Two or more large mismatched segmental defects with a normal X-ray mean high probability.",
+   "key": "High-probability V/Q: at least two large mismatched segmental defects with a normal X-ray.",
+   "slides": [
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p003-q1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has had progressive breathlessness on exertion for 8 months. He has fine crackles at both bases and his pulmonary function test is abnormal, but his chest X-ray is reported as normal. Interstitial lung disease is suspected. What is the best next imaging test?",
+   "correct": "High-resolution CT",
+   "wrong": [
+    {
+     "t": "CT pulmonary angiography",
+     "why": "This looks for pulmonary embolism; the slow course and crackles point to the lung tissue."
+    },
+    {
+     "t": "Virtual CT bronchoscopy",
+     "why": "This is used for airway stenosis and endobronchial lesions."
+    },
+    {
+     "t": "PET-CT with FDG tracer",
+     "why": "PET-CT helps to separate benign from malignant nodules and to find metastases."
+    }
+   ],
+   "why": "Symptoms and abnormal lung function with a normal or equivocal X-ray are the classic reason for high-resolution CT. It is also the test to assess interstitial lung disease, emphysema, allergic alveolitis and small airway disease.",
+   "key": "Abnormal lung function but normal X-ray, or suspected ILD: HRCT.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old smoker has a chest X-ray for a persistent cough. It shows a 4 cm rounded opacity in the right mid zone that was not present two years ago. He is stable. What is the most appropriate next imaging test?",
+   "correct": "CT scan of the chest",
+   "wrong": [
+    {
+     "t": "Fluoroscopy of the chest",
+     "why": "Fluoroscopy shows diaphragm movement and may guide a biopsy, but it does not characterise a new mass."
+    },
+    {
+     "t": "Bronchography of the lung",
+     "why": "Contrast injection into the bronchial tree is an old test that CT has replaced."
+    },
+    {
+     "t": "V/Q scan of the lungs",
+     "why": "This estimates the probability of embolism and does not assess a mass."
+    }
+   ],
+   "why": "An abnormality found on a plain film, such as a lung mass, is a main indication for chest CT. CT also stages lung cancer and shows hilar and mediastinal lymph nodes.",
+   "key": "Mass on chest X-ray: next is chest CT (characterise and stage).",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p034-q23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old man has a new 6 mm lung nodule on CT. A junior doctor suggests a PET-CT with FDG to decide whether it is malignant. The radiologist advises that the result may not be reliable. What is the main reason?",
+   "correct": "The nodule is below the usual size limit",
+   "wrong": [
+    {
+     "t": "The nodule must be calcified to take up FDG",
+     "why": "Uptake depends on glucose metabolism, not calcification; calcification usually suggests a benign nodule."
+    },
+    {
+     "t": "The tracer collects only in bone metastases",
+     "why": "FDG is a glucose analogue and collects in any tissue with high glucose use."
+    },
+    {
+     "t": "The scan needs a nodule inside the airway",
+     "why": "Endobronchial lesions are assessed with bronchoscopy or CT virtual bronchoscopy."
+    }
+   ],
+   "why": "PET-CT helps to tell benign from malignant nodules, but a nodule usually must be larger than 1 cm to be characterised accurately. At 6 mm a cancer can look falsely negative.",
+   "key": "PET-CT characterises nodules reliably only when they are larger than 1 cm.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with a tumour at the right lung apex has pain down his arm and wasting of the small muscles of the hand. CT has confirmed the mass. The surgeon wants to know whether the brachial plexus is invaded. Which test is most useful?",
+   "correct": "MRI",
+   "wrong": [
+    {
+     "t": "PET-CT",
+     "why": "PET-CT shows metabolic activity and metastases, but it does not show nerve invasion in detail."
+    },
+    {
+     "t": "HRCT",
+     "why": "HRCT is for the lung tissue, such as interstitial disease; soft tissue detail is poor."
+    },
+    {
+     "t": "CTPA",
+     "why": "CTPA is designed to show clots in the pulmonary arteries."
+    }
+   ],
+   "why": "An apical tumour with arm pain and hand wasting is a Pancoast tumour affecting the brachial plexus. MRI is rarely needed in chest imaging, and this is its main use.",
+   "key": "MRI in the chest: brachial plexus invasion by a Pancoast tumour.",
+   "slides": [
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p013-q38"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has breathlessness after neck surgery. Her chest X-ray shows that the right hemidiaphragm is raised. The team wants to watch the diaphragm move while she breathes in and sniffs. Which imaging method gives this real-time information?",
+   "correct": "Chest fluoroscopy",
+   "wrong": [
+    {
+     "t": "Virtual bronchoscopy",
+     "why": "This is a CT reconstruction of the inside of the airways, not a live moving image."
+    },
+    {
+     "t": "Bronchography",
+     "why": "This old test filled the bronchial tree with contrast and has been replaced by CT."
+    },
+    {
+     "t": "Lung V/Q scan",
+     "why": "This shows the distribution of air and blood in the lungs, not diaphragm movement."
+    }
+   ],
+   "why": "Fluoroscopy uses X-rays to give live moving pictures. In the chest it is used to assess diaphragmatic movement and to guide lung biopsy.",
+   "key": "Diaphragm movement: fluoroscopy.",
+   "slides": [
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man has noisy breathing two months after a long period of intubation. The doctors suspect a tracheal stenosis and need an accurate map of the airway to plan treatment, without passing a scope. Which study is best?",
+   "correct": "CT virtual bronchoscopy",
+   "wrong": [
+    {
+     "t": "CT pulmonary angiography",
+     "why": "This shows the pulmonary arteries and is chosen for suspected embolism."
+    },
+    {
+     "t": "Radionuclide lung scanning",
+     "why": "This gives a functional map of air and blood flow, not airway anatomy."
+    },
+    {
+     "t": "Conventional bronchography",
+     "why": "It did outline the bronchi with contrast, but it has been replaced by CT."
+    }
+   ],
+   "why": "CT virtual bronchoscopy builds an inside view of the airways from CT data. It assesses stenosis, detects endobronchial lesions and helps to guide intervention.",
+   "key": "Airway stenosis or endobronchial lesion without a scope: CT virtual bronchoscopy.",
+   "slides": [
+    9,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man is too ill to stand, so a portable chest X-ray is taken while he sits in bed. The X-ray tube is in front of him and the film is behind his back. The heart looks large. Two days later a standing PA film shows a normal heart size. What explains the difference?",
+   "correct": "The heart was further from the film on the first X-ray",
+   "wrong": [
+    {
+     "t": "The heart was closer to the film on the first X-ray",
+     "why": "This describes the PA view: the front of the chest touches the film, so the heart is hardly magnified."
+    },
+    {
+     "t": "The beam passed from back to front on the first X-ray",
+     "why": "This is the PA direction. In the first film the tube was in front, so the beam went from front to back."
+    },
+    {
+     "t": "The beam had a much higher energy on the first X-ray",
+     "why": "Beam energy changes how dark the film is (penetration), not the size of the heart."
+    }
+   ],
+   "why": "With the tube in front and the film behind, the view is AP. The heart lies at the front of the chest, so it is far from the film and its shadow is magnified. In a PA view it is close to the film and its size is more accurate.",
+   "key": "AP = tube in front, heart far from film, heart looks falsely large. Judge heart size on PA.",
+   "slides": [
+    24,
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p017-q49",
+    "pr-rad1-p020-q61",
+    "pr-rad1-p022-q66"
+   ],
+   "note": "The captions under the two hand pictures on slide 24 seem to be swapped: the large blurred shadow is the hand FAR from the film."
+  },
+  {
+   "stem": "A 30-year-old woman has a chest X-ray before surgery. The film shows high hemidiaphragms, crowded lung markings at both bases and a heart that looks wide. She has no symptoms. A repeat film a few minutes later is normal. Which technical factor was wrong on the first film?",
+   "correct": "Inspiration",
+   "wrong": [
+    {
+     "t": "Penetration",
+     "why": "Poor penetration makes the whole film too white or too dark; it does not raise the diaphragm."
+    },
+    {
+     "t": "Centralization",
+     "why": "Rotation makes the two sides look unequal, but it does not lift both hemidiaphragms."
+    },
+    {
+     "t": "Projection",
+     "why": "An AP view can enlarge the heart, but the crowded bases and high diaphragms show that the breath was poor."
+    }
+   ],
+   "why": "High hemidiaphragms, crowded bases and a wide heart are the look of a film taken in expiration. It can be mistaken for heart enlargement or basal disease. Check inspiration before reading the film.",
+   "key": "High diaphragms + crowded bases + wide heart: think of an expiratory film.",
+   "slides": [
+    28,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p029-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has a chest X-ray on which both lungs look almost completely black and hardly any vessels can be seen. The report says no lesion. A repeat film with correct exposure shows a small nodule in the left mid zone. Why was the nodule missed at first?",
+   "correct": "The first film was over-penetrated",
+   "wrong": [
+    {
+     "t": "The first film was under-penetrated",
+     "why": "An under-penetrated film is too white and can look like heart failure or consolidation."
+    },
+    {
+     "t": "The first film was taken in expiration",
+     "why": "Expiration raises the diaphragm and makes the bases look whiter, not black."
+    },
+    {
+     "t": "The first film was taken with rotation",
+     "why": "Rotation shifts the mediastinum to one side; it does not turn both lungs black."
+    }
+   ],
+   "why": "Too much X-ray reaching the film makes the lungs too dark, so small opacities disappear. Penetration is one of the checks for an optimum chest X-ray.",
+   "key": "Too dark (over-penetrated) hides nodules; too white (under-penetrated) imitates disease.",
+   "slides": [
+    28,
+    34,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p029-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man with fever has a chest X-ray. There is an opacity in the right lung, and the right border of the heart can no longer be seen. The rest of the heart border is sharp. Why has this border disappeared?",
+   "correct": "Two structures of similar opacity are touching each other",
+   "wrong": [
+    {
+     "t": "Two structures of different opacity are touching each other",
+     "why": "A difference in opacity, such as air next to heart muscle, is what makes a border visible."
+    },
+    {
+     "t": "Two structures of similar opacity overlap without touching",
+     "why": "This is summation: the overlap area looks whiter, but the borders are still seen."
+    },
+    {
+     "t": "Two structures of different opacity overlap without touching",
+     "why": "The borders would still be visible because the structures have different opacity."
+    }
+   ],
+   "why": "Normally the air in the lung outlines the heart. When the lung next to the heart fills with fluid, both have fluid opacity and they touch, so the margin is lost. This is silhouetting.",
+   "key": "Same opacity + touching = lost border (silhouette). Overlap without touching = summation.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A radiograph of a mass on the chest wall is compared with other tissues on the same film. The mass is slightly whiter than the air in the lung, but clearly darker than the heart and the muscles. What is the mass most likely made of?",
+   "correct": "Fat",
+   "wrong": [
+    {
+     "t": "Fluid",
+     "why": "Fluid has the same opacity as the heart and muscles, so it would not look darker than them."
+    },
+    {
+     "t": "Bone",
+     "why": "Bone is whiter than soft tissue and fluid."
+    },
+    {
+     "t": "Metal",
+     "why": "Metal is the whitest of the five opacities."
+    }
+   ],
+   "why": "There are five opacities on a radiograph. From darkest to whitest they are air, fat, fluid (soft tissue), bone and metal. A tissue between air and fluid is fat.",
+   "key": "Darkest to whitest: air, fat, fluid, bone, metal.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with long-standing hypertension has a good-quality PA chest X-ray. The widest diameter of the heart is 17 cm and the widest inner diameter of the chest is 29 cm. How should the heart size be described?",
+   "correct": "Enlarged, because the ratio is above 50%",
+   "wrong": [
+    {
+     "t": "Enlarged, because the ratio is above 25%",
+     "why": "25% is the limit for the mediastinum compared with the chest, not for the heart."
+    },
+    {
+     "t": "Normal, because the ratio is below 60%",
+     "why": "The upper limit in an adult PA film is 50%, not 60%."
+    },
+    {
+     "t": "Normal, because the ratio is below 75%",
+     "why": "A heart taking three quarters of the chest would be severely enlarged."
+    }
+   ],
+   "why": "The cardiothoracic ratio is heart width divided by chest width: 17/29 is about 59%. The normal value on a PA film is less than 50%, so the heart is enlarged.",
+   "key": "Normal cardiothoracic ratio on a PA film is less than 50%.",
+   "slides": [
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p019-q58"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A tall 21-year-old man has sudden right-sided chest pain. On his chest X-ray a thin white line runs parallel to the right chest wall, 3 cm inside it. Outside this line no lung markings are seen. The mediastinum is central. What is the diagnosis?",
+   "correct": "Pneumothorax",
+   "wrong": [
+    {
+     "t": "Pleural effusion",
+     "why": "Fluid gives a white opacity with a blunted costophrenic angle, not a dark area without markings."
+    },
+    {
+     "t": "Emphysema",
+     "why": "Emphysema makes the lungs dark, but lung markings still reach the chest wall and there is no pleural line."
+    },
+    {
+     "t": "Pneumomediastinum",
+     "why": "The air is around the heart and great vessels, not between the lung and the chest wall."
+    }
+   ],
+   "why": "The pleura is normally invisible, and lung markings should reach the chest wall. A visible pleural line with no markings outside it means air in the pleural space.",
+   "key": "You see the pleura only when it is abnormal: white line + no markings beyond it = pneumothorax.",
+   "slides": [
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p009-q25",
+    "pr-rad1-p017-q52",
+    "pr-rad1-p027-q7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A medical student reads a chest X-ray of a healthy 24-year-old man. One hemidiaphragm is slightly higher than the other, and there is a rounded gas shadow below the lower one. Both costophrenic angles are sharp. Which description fits normal anatomy?",
+   "correct": "Right hemidiaphragm higher, gastric gas on the left",
+   "wrong": [
+    {
+     "t": "Left hemidiaphragm higher, gastric gas on the right",
+     "why": "This is reversed on both sides; the stomach normally lies on the left."
+    },
+    {
+     "t": "Left hemidiaphragm higher, gastric gas on the left",
+     "why": "The gas is on the correct side, but the left hemidiaphragm is normally the lower one."
+    },
+    {
+     "t": "Right hemidiaphragm higher, gastric gas on the right",
+     "why": "The right side is normally higher, but the liver lies below it, not the stomach."
+    }
+   ],
+   "why": "The right hemidiaphragm is slightly higher than the left and has the liver directly below it. The stomach bubble is seen below the left hemidiaphragm.",
+   "key": "Normal: right hemidiaphragm slightly higher (liver); stomach bubble under the left.",
+   "slides": [
+    41
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "On a PA chest X-ray of a 58-year-old man, a teacher points to the place where the air-filled trachea divides into the right and left main bronchi, just below the level of the aortic knuckle. What is the name of this landmark?",
+   "correct": "Carina",
+   "wrong": [
+    {
+     "t": "Hilum",
+     "why": "The hilum is the root of each lung, with the pulmonary vessels and bronchi, lateral to this point."
+    },
+    {
+     "t": "Azygos",
+     "why": "The azygos vein lies on the right near the right main bronchus; it is a vessel, not the airway division."
+    },
+    {
+     "t": "Lingula",
+     "why": "The lingula is the part of the left upper lobe that lies next to the left heart border."
+    }
+   ],
+   "why": "The trachea is followed down on the film to its division. The point of division into the two main bronchi is the carina.",
+   "key": "Trachea divides at the carina.",
+   "slides": [
+    11,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p019-q57"
+   ],
+   "note": ""
+  }
+ ]
+}

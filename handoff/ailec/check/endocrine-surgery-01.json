@@ -1,0 +1,22 @@
+{
+ "checked": 18,
+ "blind_correct": 18,
+ "changed": [
+  {
+   "q": 6,
+   "problem": "Urine calcium 250 mg/day sits exactly on the 2022 guideline limit for women, so the 'no criterion' answer was borderline.",
+   "fix": "Changed to 200 mg/day."
+  },
+  {
+   "q": 7,
+   "problem": "Slide limit of 400 mg/day is older than the 2022 Fifth International Workshop limits (250 women, 300 men).",
+   "fix": "Added a note, checked on the web; answer unchanged."
+  },
+  {
+   "q": 15,
+   "problem": "An explanation began with 'Again', which makes no sense when options are shuffled.",
+   "fix": "Reworded."
+  }
+ ],
+ "open": []
+}

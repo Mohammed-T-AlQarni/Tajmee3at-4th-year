@@ -1,0 +1,440 @@
+{
+ "lecture_id": "anaesthesia-01",
+ "title": "Preoperative assessment",
+ "slide_count": 42,
+ "questions": [
+  {
+   "stem": "A 66-year-old man is booked for elective inguinal hernia repair. He had a myocardial infarction 6 weeks ago treated with a coronary stent. He is now pain-free at rest and his blood pressure is 128/76 mmHg. What is his ASA physical status?",
+   "correct": "ASA IV",
+   "wrong": [
+    {
+     "t": "ASA II",
+     "why": "Class II is mild disease without real functional limitation, such as well-controlled hypertension or diabetes."
+    },
+    {
+     "t": "ASA III",
+     "why": "Class III would fit if the infarction or stent was more than 3 months ago."
+    },
+    {
+     "t": "ASA V",
+     "why": "Class V is a moribund patient who is not expected to survive without the operation, such as a ruptured aneurysm."
+    }
+   ],
+   "why": "The key is the time since the infarction. A myocardial infarction, stroke, TIA or coronary stent within the last 3 months is severe disease that is a constant threat to life, which is class IV. Being comfortable today does not lower the class.",
+   "key": "MI, stroke, TIA or stent: less than 3 months = ASA IV, more than 3 months = ASA III.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p089c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman with poorly controlled type 2 diabetes (HbA1c 10.8%) and poorly controlled hypertension needs an emergency operation for an irreducible painful hernia. She is alert, not septic, and has no heart or kidney disease. How should her ASA status be written?",
+   "correct": "ASA III E",
+   "wrong": [
+    {
+     "t": "ASA II E",
+     "why": "Class II needs WELL-controlled diabetes and hypertension; hers are poorly controlled."
+    },
+    {
+     "t": "ASA III",
+     "why": "The class is right, but the letter E must be added because the operation is an emergency."
+    },
+    {
+     "t": "ASA IV E",
+     "why": "Class IV needs a constant threat to life, such as sepsis, recent MI or severe heart failure, and she has none."
+    }
+   ],
+   "why": "Poorly controlled diabetes or hypertension is severe systemic disease, so she is class III. The operation is an emergency, so the suffix E is added to the class. The emergency itself does not raise the number.",
+   "key": "Controlled DM/HTN = II, poorly controlled = III; add E for any emergency operation.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p047a-7",
+    "b12-p089d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man finishes a large lunch at 13:00 and has a motorcycle crash at 15:00. He reaches the emergency department at 16:00 and is taken to theatre for an open tibial fracture at 21:00. For aspiration risk, how long has he fasted?",
+   "correct": "2 hours",
+   "wrong": [
+    {
+     "t": "3 hours",
+     "why": "This counts from the meal to hospital arrival, but the clock stops at the accident."
+    },
+    {
+     "t": "6 hours",
+     "why": "This counts from the accident to theatre, when the stomach was hardly emptying."
+    },
+    {
+     "t": "8 hours",
+     "why": "This counts from the meal to theatre and would be correct only for a patient without trauma."
+    }
+   ],
+   "why": "In trauma, the fasting time is counted from the last meal until the accident, here 13:00 to 15:00. Pain and stress slow gastric emptying after injury. He must be treated as having a full stomach although 8 hours passed since lunch.",
+   "key": "Trauma fasting time = last meal to time of ACCIDENT, not to time of surgery.",
+   "slides": [
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p089e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman with a full stomach needs urgent surgery after a road traffic accident. The anesthesiologist wants to give one drug that lowers the aspiration risk mainly by speeding up gastric emptying. Which drug is most suitable?",
+   "correct": "Metoclopramide",
+   "wrong": [
+    {
+     "t": "Ranitidine",
+     "why": "This H2 blocker makes gastric fluid less acidic but does not speed up emptying."
+    },
+    {
+     "t": "Sodium citrate",
+     "why": "This antacid neutralises acid that is already in the stomach; it does not empty it."
+    },
+    {
+     "t": "Atropine",
+     "why": "This anticholinergic reduces secretions and bradycardia, and it slows gastric emptying."
+    }
+   ],
+   "why": "Each measure for a full stomach has its own job. Metoclopramide helps the stomach to empty, a nasogastric tube reduces the volume, and H2 blockers and antacids make the fluid less acidic. The question asks for faster emptying.",
+   "key": "Full stomach: metoclopramide empties, NGT reduces volume, H2 blocker/antacid reduces acidity.",
+   "slides": [
+    35,
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p089e",
+    "sh-anaesthesia-04"
+   ],
+   "note": "The slide says these drugs \"decrease gastric pH\". This is a slip: H2 blockers and antacids reduce acidity, so gastric pH goes UP."
+  },
+  {
+   "stem": "A healthy 34-year-old man is scheduled for elective knee arthroscopy under general anesthesia at 10:00. He ate dinner at 21:00 last night. He tells you that he drank a glass of clear apple juice at 07:30 this morning. What is the best action?",
+   "correct": "Proceed at the planned time",
+   "wrong": [
+    {
+     "t": "Delay the case until 11:30",
+     "why": "This applies a 4-hour rule, which is for breast milk and not for clear juice."
+    },
+    {
+     "t": "Delay the case until 13:30",
+     "why": "This applies the 6-hour rule, which is for solid food and cow's milk."
+    },
+    {
+     "t": "Cancel and rebook the case",
+     "why": "There is no reason to cancel, because both fasting limits are already met."
+    }
+   ],
+   "why": "Clear fruit juice is a clear fluid: it has no particles and no fat. Clear fluids are allowed up to 2 hours before anesthesia, and he will have waited 2.5 hours. His last solid food was 13 hours before surgery, well over the 6-hour limit.",
+   "key": "Clear fluids (water, clear juice, black tea or coffee) until 2 h; solids until 6 h.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p046b",
+    "b12-p098d",
+    "sh-anaesthesia-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 3-year-old boy is on the list for elective circumcision under general anesthesia. His mother gave him a cup of cow's milk at 06:00 because he was crying. He has had nothing else since last night. What is the earliest acceptable time for induction?",
+   "correct": "12:00",
+   "wrong": [
+    {
+     "t": "08:00",
+     "why": "A 2-hour wait is enough only for clear fluids; milk contains fat and is not clear."
+    },
+    {
+     "t": "10:00",
+     "why": "A 4-hour wait is for breast milk, not for cow's milk."
+    },
+    {
+     "t": "14:00",
+     "why": "An 8-hour wait is longer than needed; the limit for solids in children is 6 hours."
+    }
+   ],
+   "why": "Cow's milk and powdered milk are treated as solid food, so the child must wait 6 hours. Six hours after 06:00 is 12:00. Children have the same 6-hour solid and 2-hour clear fluid limits as adults.",
+   "key": "Fasting 2-4-6: clear fluids 2 h, breast milk 4 h, solids and cow's milk 6 h.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p098d"
+   ],
+   "note": "For infant formula the slide says 4 h, but the ASA fasting guideline says 6 h."
+  },
+  {
+   "stem": "A 48-year-old woman is examined before cholecystectomy. Sitting upright with her mouth wide open and tongue out, only the soft palate and the base of the uvula can be seen. The tonsillar pillars are hidden. Which Mallampati class and expected difficulty fit this view?",
+   "correct": "Class III, moderate difficulty",
+   "wrong": [
+    {
+     "t": "Class I, no difficulty",
+     "why": "In class I the soft palate, whole uvula and tonsillar pillars are all visible."
+    },
+    {
+     "t": "Class II, no difficulty",
+     "why": "In class II most of the uvula is still seen; only the pillars are hidden."
+    },
+    {
+     "t": "Class IV, severe difficulty",
+     "why": "In class IV only the hard palate is seen; here the soft palate is visible."
+    }
+   ],
+   "why": "As the class rises, structures disappear from the bottom up: first the pillars, then the uvula, then the soft palate. Seeing the soft palate but only the base of the uvula is class III. It predicts moderate difficulty at laryngoscopy.",
+   "key": "Mallampati: I pillars, II uvula, III soft palate only, IV hard palate only.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p092a",
+    "b12-p092b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "During airway assessment using the 3-3-2 rule, a 40-year-old man opens his mouth normally by three finger breadths. His neck moves freely. However, his chin is small and the thyromental distance is only 4 cm. What does this abnormal measurement tell you?",
+   "correct": "Little mandibular space for the tongue",
+   "wrong": [
+    {
+     "t": "Poor oral access for the laryngoscope",
+     "why": "Oral access is tested by the first 3, the mouth opening, which is normal here."
+    },
+    {
+     "t": "High larynx close to the tongue base",
+     "why": "The position of the larynx is tested by the 2, from the hyoid bone to the thyroid notch."
+    },
+    {
+     "t": "Poor extension at the upper neck",
+     "why": "Extension is tested separately as N, neck mobility, and his neck moves freely."
+    }
+   ],
+   "why": "The second 3 in the 3-3-2 rule is the thyromental distance and it should be more than 6 cm. It shows how much room the mandibular space has to take the tongue during laryngoscopy. With 4 cm, the tongue blocks the view and laryngoscopy is likely to be difficult.",
+   "key": "3-3-2: mouth opening, thyromental distance (>6 cm), hyoid to thyroid notch.",
+   "slides": [
+    13,
+    14,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman takes digoxin and furosemide for heart disease. At the clinic one week before elective hysterectomy, her serum potassium is 2.8 mmol/L (normal 3.5-5.0). She has no symptoms. What is the best next step?",
+   "correct": "Correct her potassium before the surgery",
+   "wrong": [
+    {
+     "t": "Stop digoxin and operate as planned",
+     "why": "Digoxin is normally continued up to the morning of surgery; the low potassium is the problem."
+    },
+    {
+     "t": "Operate and recheck potassium afterwards",
+     "why": "Low potassium raises the risk of digoxin toxicity and longer muscle relaxation during anesthesia."
+    },
+    {
+     "t": "Replace furosemide with an ACE inhibitor",
+     "why": "This does not treat the current deficit, and ACE inhibitors can cause severe hypotension at induction."
+    }
+   ],
+   "why": "Long-term diuretics can cause hypokalemia. Hypokalemia makes digoxin more toxic and can prolong the effect of muscle relaxants. The operation is elective, so there is time to correct the potassium first.",
+   "key": "Diuretic -> low potassium -> digoxin toxicity and stronger muscle relaxants: correct it first.",
+   "slides": [
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p088e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man is first on tomorrow's list for elective hernia repair. He takes bisoprolol for hypertension, metformin and mealtime insulin lispro for diabetes, and naproxen for back pain. Which of his drugs should he take on the morning of surgery?",
+   "correct": "Bisoprolol",
+   "wrong": [
+    {
+     "t": "Metformin",
+     "why": "Oral hypoglycemics are held on the morning of surgery because he is fasting."
+    },
+    {
+     "t": "Insulin lispro",
+     "why": "Mealtime insulin is held while he is fasting, because it can cause hypoglycemia."
+    },
+    {
+     "t": "Naproxen",
+     "why": "NSAIDs interfere with platelet function and may increase bleeding, so it is not taken."
+    }
+   ],
+   "why": "Most long-term drugs, including antihypertensives, are continued up to the morning of surgery. The beta-blocker is taken, with monitoring because its negative inotropic effect adds to the anesthetics. Insulin and oral hypoglycemics are held that morning.",
+   "key": "Morning of surgery: give antihypertensives, digoxin, anticonvulsants; hold insulin and oral hypoglycemics.",
+   "slides": [
+    4,
+    5,
+    36,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-anaesthesia-10",
+    "sh-anaesthesia-08",
+    "b12-p088e"
+   ],
+   "note": "Long-acting basal insulin is different: newer practice often gives a reduced dose instead of holding it, especially in type 1 diabetes. The slide says to hold the morning insulin dose."
+  },
+  {
+   "stem": "A 29-year-old woman will have major elective pelvic surgery in four months. She is healthy and takes only a combined oral contraceptive pill. What advice about the pill should she receive at the preoperative clinic?",
+   "correct": "Stop it several weeks before surgery",
+   "wrong": [
+    {
+     "t": "Omit it only on the morning of surgery",
+     "why": "This is the rule for oral hypoglycemics; the clotting risk of the pill does not fall in a few hours."
+    },
+    {
+     "t": "Continue it up to the morning of surgery",
+     "why": "This is the rule for antihypertensives, digoxin and anticonvulsants."
+    },
+    {
+     "t": "Replace it with heparin before surgery",
+     "why": "Replacement with heparin is the plan for warfarin, not for contraceptives."
+    }
+   ],
+   "why": "The contraceptive pill increases the risk of thromboembolism, and major pelvic surgery adds to this risk. It is therefore one of the drugs that must be stopped long before the operation. She also needs another method of contraception.",
+   "key": "Stop several weeks before surgery: contraceptive pill and aspirin.",
+   "slides": [
+    5,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-anaesthesia-07"
+   ],
+   "note": "The slide says \"several weeks\"; the Shaikah point says 3 months. NICE advises to consider stopping estrogen-containing pills 4 weeks before elective surgery. Aspirin is now usually stopped only about 7 days before surgery, and it is often continued in patients with coronary stents."
+  },
+  {
+   "stem": "A 55-year-old woman with rheumatoid arthritis has taken prednisolone 15 mg daily for two years. She is admitted for elective hip replacement tomorrow. Which plan for her steroid is best?",
+   "correct": "Give extra doses before and after surgery",
+   "wrong": [
+    {
+     "t": "Stop it one week before the operation",
+     "why": "Sudden stopping is dangerous because her suppressed adrenal glands cannot respond."
+    },
+    {
+     "t": "Hold the morning dose and restart next day",
+     "why": "This is the rule for hypoglycemic drugs; here it risks an adrenal crisis."
+    },
+    {
+     "t": "Keep the usual dose without any additions",
+     "why": "The usual dose does not cover the higher cortisol need of major surgery."
+    }
+   ],
+   "why": "Long-term steroids suppress the adrenal cortex, so she cannot increase cortisol during the stress of surgery. Extra steroid doses are added before and after the operation. Without them she may develop severe hypotension that does not respond well to treatment.",
+   "key": "Long-term steroids: never stop suddenly, add stress doses before and after surgery.",
+   "slides": [
+    5,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-anaesthesia-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman with a mechanical mitral valve takes warfarin. Before elective colectomy, her warfarin was stopped and she now receives an intravenous unfractionated heparin infusion. Surgery is planned at 14:00. When should the infusion be stopped?",
+   "correct": "At 08:00 on the same day",
+   "wrong": [
+    {
+     "t": "At 12:00 on the same day",
+     "why": "Two hours is too short; anticoagulation may still be active at the incision."
+    },
+    {
+     "t": "At 14:00 on the day before",
+     "why": "Stopping 24 hours before leaves the mechanical valve without protection for too long."
+    },
+    {
+     "t": "At 14:00 three days before",
+     "why": "Three days before is when warfarin is replaced by heparin, not when heparin stops."
+    }
+   ],
+   "why": "Heparin is used as a bridge because its effect ends quickly. It is stopped 6 hours before surgery, so 08:00 for a 14:00 operation. It is started again about 6 hours after surgery and followed with the PTT.",
+   "key": "Warfarin -> heparin 3 days before (INR); heparin off 6 h before, on 6 h after (PTT).",
+   "slides": [
+    37
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p092c"
+   ],
+   "note": "The slide switches warfarin 3 days before surgery. Current guidelines (CHEST 2022) stop warfarin at least 5 days before."
+  },
+  {
+   "stem": "A 45-year-old man smokes 20 cigarettes a day and will have elective surgery tomorrow morning. He asks if there is any point in stopping smoking for only one night. What is the main benefit of stopping 12 hours before surgery?",
+   "correct": "Better oxygen delivery to the tissues",
+   "wrong": [
+    {
+     "t": "Recovery of normal airway cilia",
+     "why": "Cilia and sputum need weeks to recover, which is why 6 weeks is the ideal time."
+    },
+    {
+     "t": "Reversal of coronary artery disease",
+     "why": "Vascular disease from smoking does not reverse overnight."
+    },
+    {
+     "t": "Normal postoperative chest risk",
+     "why": "The sixfold higher chest risk needs about 6 weeks of stopping to fall."
+    }
+   ],
+   "why": "Smoke raises carboxyhemoglobin, and hemoglobin that carries carbon monoxide cannot carry oxygen. Carbon monoxide and nicotine levels fall within hours. This is why stopping for at least 12 hours still helps, although 6 weeks is better.",
+   "key": "Smoking: stop 6 weeks before for the lungs, or at least 12 h before to clear CO.",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 10-month-old infant is prepared for emergency surgery. The plan is intubation with succinylcholine. The anesthesiologist gives a drug first to reduce secretions and to prevent a slow heart rate during airway manipulation. Which drug is it?",
+   "correct": "Atropine",
+   "wrong": [
+    {
+     "t": "Midazolam",
+     "why": "A benzodiazepine gives anxiolysis, sedation and amnesia but does not prevent bradycardia."
+    },
+    {
+     "t": "Metoclopramide",
+     "why": "This drug helps gastric emptying and nausea; it has no effect on vagal bradycardia."
+    },
+    {
+     "t": "Ranitidine",
+     "why": "This H2 blocker reduces gastric acidity when the aspiration risk is high."
+    }
+   ],
+   "why": "Children below 2 years easily develop bradycardia after succinylcholine or during airway manipulation because of strong vagal reflexes. Anticholinergic drugs such as atropine or hyoscine block this reflex and also dry secretions. They are specific premedication, not routine.",
+   "key": "Anticholinergic premedication: children under 2 years, against bradycardia and secretions.",
+   "slides": [
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

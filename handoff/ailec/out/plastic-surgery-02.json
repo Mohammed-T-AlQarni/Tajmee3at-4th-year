@@ -1,0 +1,446 @@
+{
+ "lecture_id": "plastic-surgery-02",
+ "title": "Hand infection and trauma",
+ "slide_count": 48,
+ "questions": [
+  {
+   "stem": "Three days after a thorn injury, a 29-year-old gardener has a painful index finger. It is swollen along its whole length like a sausage, he holds it slightly bent, and the palmar side is tender along the tendon sheath. Which further finding best supports flexor tenosynovitis?",
+   "correct": "Pain when the finger is passively extended",
+   "wrong": [
+    {
+     "t": "Pain when the finger is passively flexed",
+     "why": "Passive flexion relaxes the flexor tendon, so it is usually comfortable."
+    },
+    {
+     "t": "Numbness over the tip of the same finger",
+     "why": "Loss of sensation suggests a digital nerve injury, not infection of the sheath."
+    },
+    {
+     "t": "Pus collected under the side of the nail",
+     "why": "Pus at the nail fold is a paronychia."
+    }
+   ],
+   "why": "Infection of the flexor tendon sheath gives the four Kanavel signs. He has three: fusiform swelling, flexed posture and tenderness along the sheath. The fourth is pain on passive extension, because it stretches the infected sheath.",
+   "key": "Kanavel signs: flexed finger, fusiform swelling, sheath tenderness, pain on passive extension.",
+   "slides": [
+    43,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p104a",
+    "b4-p105e",
+    "b4-p108c-32",
+    "sh-plastic-surgery-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 22-year-old cook cuts the palmar side of his ring finger over the proximal phalanx. The finger lies straight, and he cannot actively flex the PIP or the DIP joint. In which flexor tendon zone is the injury?",
+   "correct": "Zone II",
+   "wrong": [
+    {
+     "t": "Zone I",
+     "why": "Zone I is distal to the FDS insertion, where only the FDP tendon can be cut."
+    },
+    {
+     "t": "Zone III",
+     "why": "Zone III is in the palm, between the carpal tunnel and the start of the finger sheath."
+    },
+    {
+     "t": "Zone IV",
+     "why": "Zone IV is the carpal tunnel at the base of the palm."
+    }
+   ],
+   "why": "Loss of both PIP and DIP flexion means that both the superficial (FDS) and the deep (FDP) tendons are cut. In zone II, from the distal palm to the middle phalanx, the two tendons run together inside the tight tendon sheath.",
+   "key": "Flexor zone II = FDS and FDP together in the sheath, from the distal palm to the middle phalanx.",
+   "slides": [
+    14,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p104b",
+    "sh-plastic-surgery-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman cuts the palmar side of her middle finger with a knife, at the crease of the DIP joint. She can bend the PIP joint against resistance, but the fingertip does not flex. Which structure is injured, and in which zone?",
+   "correct": "Flexor digitorum profundus, zone I",
+   "wrong": [
+    {
+     "t": "Flexor digitorum superficialis, zone I",
+     "why": "This tendon inserts on the middle phalanx and flexes the PIP joint, which works."
+    },
+    {
+     "t": "Flexor digitorum profundus, zone III",
+     "why": "Zone III is in the palm; her cut is at the end of the finger."
+    },
+    {
+     "t": "Flexor digitorum superficialis, zone II",
+     "why": "PIP flexion would be lost, and the cut would be nearer to the hand."
+    }
+   ],
+   "why": "Only the FDP tendon reaches the distal phalanx, so it alone flexes the DIP joint. PIP flexion is normal, so the FDS is intact. An injury this far distal is in flexor zone I.",
+   "key": "Cannot flex the DIP = FDP (zone I). Cannot flex the PIP = FDS.",
+   "slides": [
+    19,
+    23,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p106c",
+    "sh-plastic-surgery-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man has a deep cut on the back of his index finger, exactly over the PIP joint. He cannot fully straighten this joint. The central slip is found to be divided. Which extensor tendon zone is injured?",
+   "correct": "Extensor zone III",
+   "wrong": [
+    {
+     "t": "Extensor zone I",
+     "why": "Zone I is at the DIP joint; injury there gives a drooping fingertip."
+    },
+    {
+     "t": "Extensor zone V",
+     "why": "Zone V is over the MCP joint, as in a wound from punching teeth."
+    },
+    {
+     "t": "Extensor zone VII",
+     "why": "Zone VII is at the wrist, under the extensor retinaculum."
+    }
+   ],
+   "why": "The extensor zones are counted from the fingertip. Odd numbers lie over joints: I at the DIP, III at the PIP, V at the MCP and VII at the wrist. The central slip extends the PIP joint, so this is zone III.",
+   "key": "Extensor zones, odd = joints: I DIP, III PIP, V MCP, VII wrist.",
+   "slides": [
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-plastic-surgery-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man falls on broken glass and has a wound across the back of his hand over the metacarpals. He can lift his wrist, but he cannot extend the MCP joints of his fingers. Sensation is normal. Which tendons are most likely cut?",
+   "correct": "Extensor digitorum",
+   "wrong": [
+    {
+     "t": "Extensor carpi radialis",
+     "why": "These tendons extend the wrist, which still works."
+    },
+    {
+     "t": "Extensor pollicis longus",
+     "why": "This tendon goes to the thumb and extends its tip."
+    },
+    {
+     "t": "Dorsal interossei muscles",
+     "why": "These spread the fingers and extend the IP joints; they flex the MCP joints."
+    }
+   ],
+   "why": "The extensor digitorum tendons cross the back of the hand (extensor zone VI) and extend the MCP joints of the fingers. Wrist extension is normal, so the wrist extensors are intact.",
+   "key": "Lost MCP extension after a dorsal hand cut = extensor digitorum (communis).",
+   "slides": [
+    22,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p106b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "After an ulnar nerve injury, a 24-year-old woman cannot hold a sheet of paper between her straight fingers. She can still flex and extend all her finger joints. Which muscles bring the fingers together towards the middle finger?",
+   "correct": "Palmar interossei",
+   "wrong": [
+    {
+     "t": "Dorsal interossei",
+     "why": "These move the fingers apart, away from the middle finger."
+    },
+    {
+     "t": "Lumbrical muscles",
+     "why": "These flex the MCP joints and extend the IP joints."
+    },
+    {
+     "t": "Hypothenar muscles",
+     "why": "These act only on the little finger."
+    }
+   ],
+   "why": "Holding paper between the fingers needs adduction, which is the work of the three palmar interossei. The four dorsal interossei abduct. Both groups are supplied by the ulnar nerve.",
+   "key": "PAD and DAB: Palmar ADduct, Dorsal ABduct; both are ulnar nerve.",
+   "slides": [
+    18,
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p106e",
+    "b4-p104c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man puts his hand through a window and has a deep wound at the front of the wrist. The DIP joints flex normally, but PIP flexion is lost when the other fingers are held straight. The palmar side of the thumb, index and middle fingers is numb. What is injured?",
+   "correct": "Flexor superficialis and median nerve",
+   "wrong": [
+    {
+     "t": "Flexor superficialis and ulnar nerve",
+     "why": "Ulnar injury gives numbness of the little finger and half of the ring finger."
+    },
+    {
+     "t": "Flexor profundus and median nerve",
+     "why": "The profundus tendons flex the DIP joints, which work normally."
+    },
+    {
+     "t": "Flexor profundus and ulnar nerve",
+     "why": "This gives loss of DIP flexion with a numb little finger."
+    }
+   ],
+   "why": "Holding the other fingers straight tests the FDS alone, and it fails here. Numbness of the palmar thumb, index and middle fingers is the median nerve area. Both lie at the front of the wrist, close to each other.",
+   "key": "Test tendon and nerve separately: PIP = FDS, DIP = FDP; radial 3.5 fingers = median, little finger = ulnar.",
+   "slides": [
+    3,
+    12,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p106f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman has a small cut in the palm. Since then, she has no feeling at the tip of the index finger, both on the pulp and on the skin beside the nail on the dorsal side. Which nerve supplies this area?",
+   "correct": "Median nerve",
+   "wrong": [
+    {
+     "t": "Radial nerve",
+     "why": "It supplies the radial back of the hand but stops before the fingertips."
+    },
+    {
+     "t": "Ulnar nerve",
+     "why": "It supplies the little finger and the ulnar half of the ring finger."
+    },
+    {
+     "t": "Musculocutaneous nerve",
+     "why": "It supplies the lateral forearm and does not reach the fingers."
+    }
+   ],
+   "why": "The median nerve supplies the palmar thumb, index, middle and half of the ring finger. Its branches also turn over to the dorsal side of these fingertips. So the whole tip of the index finger is median.",
+   "key": "Index fingertip, front AND back = median nerve; dorsal radial hand = radial nerve.",
+   "slides": [
+    3,
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p106a",
+    "b4-p107f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man wore a very tight watch strap for a week. He has tingling and reduced sensation over the back of the first web space, between the thumb and index finger. Hand strength and palmar sensation are normal. Which nerve is compressed?",
+   "correct": "Superficial radial nerve",
+   "wrong": [
+    {
+     "t": "Dorsal ulnar cutaneous nerve",
+     "why": "This supplies the ulnar side of the back of the hand."
+    },
+    {
+     "t": "Palmar cutaneous median nerve",
+     "why": "This supplies the skin over the thenar side of the palm."
+    },
+    {
+     "t": "Recurrent median motor nerve",
+     "why": "This is a motor branch to the thenar muscles, with no skin area."
+    }
+   ],
+   "why": "The back of the first web space is the typical skin area of the radial nerve. At the wrist its superficial branch lies just under the skin, so a tight strap can compress it. It is only sensory there, so strength is normal.",
+   "key": "Dorsal first web space = superficial branch of the radial nerve.",
+   "slides": [
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p105f",
+    "b4-p108c-30"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman with diabetes wakes at night with numbness in her hand and shakes it for relief. She drops small objects. The thenar muscles are thin, and sensation is reduced over the thumb, index and middle fingers. Where is the nerve compressed?",
+   "correct": "Under the flexor retinaculum",
+   "wrong": [
+    {
+     "t": "In Guyon canal at the wrist",
+     "why": "This compresses the ulnar nerve and affects the little finger."
+    },
+    {
+     "t": "Behind the medial epicondyle",
+     "why": "This is cubital tunnel syndrome, also of the ulnar nerve."
+    },
+    {
+     "t": "Below the extensor retinaculum",
+     "why": "The extensor tendons pass here, on the back of the wrist."
+    }
+   ],
+   "why": "Night numbness of the radial fingers with thenar wasting is carpal tunnel syndrome. The median nerve is compressed under the flexor retinaculum, where it runs with nine flexor tendons.",
+   "key": "Carpal tunnel = median nerve + 9 tendons under the flexor retinaculum; night symptoms, thenar wasting.",
+   "slides": [
+    3,
+    17,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p107d",
+    "b4-p106d",
+    "b4-p108d-36"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Before a radial artery line is placed, a doctor compresses both wrist arteries while the patient opens and closes the fist. The ulnar artery alone is released. The palm is still pale after 15 seconds (normal under 5 seconds). What does this mean?",
+   "correct": "Poor blood flow from the ulnar artery",
+   "wrong": [
+    {
+     "t": "Poor blood flow from the radial artery",
+     "why": "This would be shown by a pale hand after release of the radial artery alone."
+    },
+    {
+     "t": "Good collateral flow between arteries",
+     "why": "With good collateral flow the whole palm turns pink within 5 seconds."
+    },
+    {
+     "t": "Blockage of the deep veins of the arm",
+     "why": "Allen test examines arteries; venous blockage causes swelling and a blue hand."
+    }
+   ],
+   "why": "This is the Allen test, which checks the radial and ulnar arteries and the palmar arches between them. After release of the ulnar artery, the hand should fill in under 5 seconds. It stays pale, so the ulnar supply is not enough and the radial artery should not be used.",
+   "key": "Allen test: release one artery; the hand must turn pink in under 5 seconds.",
+   "slides": [
+    6,
+    8
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p105b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with diabetes pricked his thumb while testing his blood sugar. Four days later the pulp of the fingertip is tense, red and hot, with throbbing pain. The nail fold is normal, and he moves the thumb without much pain. What is the diagnosis?",
+   "correct": "Felon",
+   "wrong": [
+    {
+     "t": "Paronychia",
+     "why": "This is infection of the nail fold, which is normal here."
+    },
+    {
+     "t": "Cellulitis",
+     "why": "This is a spreading skin infection without a tense closed-space swelling."
+    },
+    {
+     "t": "Tenosynovitis",
+     "why": "The whole finger would be swollen and passive extension very painful."
+    }
+   ],
+   "why": "A felon is an abscess of the fingertip pulp. Fibrous septa divide the pulp into small closed spaces, so pressure rises quickly and the pain throbs. It needs drainage, and delay can lead to osteomyelitis of the distal phalanx.",
+   "key": "Pus in the pulp = felon; pus at the nail fold = paronychia.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p108c-27"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old dental nurse has a burning, painful index finger for 3 days. There are several small grouped blisters with clear fluid on a red base near the fingertip. The pulp is soft. She had a similar episode last year. What is the most likely diagnosis?",
+   "correct": "Herpetic whitlow",
+   "wrong": [
+    {
+     "t": "Acute paronychia",
+     "why": "This shows redness and pus beside the nail, without grouped vesicles."
+    },
+    {
+     "t": "Pulp abscess (felon)",
+     "why": "The pulp would be tense and full of pus; hers is soft."
+    },
+    {
+     "t": "Bullous impetigo",
+     "why": "This is a bacterial skin infection with fragile blisters and yellow crusts."
+    }
+   ],
+   "why": "Grouped clear vesicles on a red painful base are typical of herpes simplex infection of the finger. Contact with saliva (dental staff, children) and recurrence support it. It must not be incised, because this can spread the virus; treatment is supportive with an antiviral if needed.",
+   "key": "Grouped vesicles on a finger = herpetic whitlow: do NOT incise.",
+   "slides": [
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p108b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man punched another man in the mouth 2 days ago. He has a 5 mm wound over the third MCP joint. The joint is now swollen, red and very painful with any movement, and cloudy fluid leaks from the wound. What is the most important diagnosis to consider?",
+   "correct": "Septic arthritis of the MCP joint",
+   "wrong": [
+    {
+     "t": "Flexor tenosynovitis of the finger",
+     "why": "This gives swelling along the palmar side of the finger, not over the knuckle."
+    },
+    {
+     "t": "Deep abscess of the midpalmar space",
+     "why": "This gives a swollen, tender palm with loss of the normal hollow."
+    },
+    {
+     "t": "Gouty arthritis of the MCP joint",
+     "why": "A wound from a tooth with leaking cloudy fluid points to infection."
+    }
+   ],
+   "why": "A small wound over the knuckle after a punch is a human bite (fight bite). The tooth can enter the MCP joint and carry mouth bacteria inside. Pain with any joint movement and cloudy fluid mean septic arthritis.",
+   "key": "Wound over the MCP joint after a punch = human bite; think of septic arthritis.",
+   "slides": [
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 10-year-old boy falls and injures the base of his finger. X-ray shows a fracture line through the growth plate that continues up into the metaphysis. The epiphysis and the joint surface are intact. Which Salter-Harris type is this?",
+   "correct": "Type II",
+   "wrong": [
+    {
+     "t": "Type I",
+     "why": "The line goes straight across the growth plate only."
+    },
+    {
+     "t": "Type III",
+     "why": "The line goes from the growth plate down through the epiphysis into the joint."
+    },
+    {
+     "t": "Type IV",
+     "why": "The line crosses the metaphysis, growth plate and epiphysis."
+    }
+   ],
+   "why": "In the SALTER memory aid, I is Straight across, II is Above, III is Lower, IV is Through and V is a cRush of the plate. Here the fracture goes above the plate into the metaphysis, so it is type II.",
+   "key": "SALTER: I Straight, II Above, III Lower, IV Through, V cRush.",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

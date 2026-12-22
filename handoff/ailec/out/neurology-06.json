@@ -1,0 +1,489 @@
+{
+ "lecture_id": "neurology-06",
+ "title": "CNS infection",
+ "slide_count": 41,
+ "questions": [
+  {
+   "stem": "A 20-year-old university student living in a dormitory returns from Umrah with fever and severe headache. Within six hours he becomes stuporous. He has neck stiffness, purple spots on the legs that do not blanch, and blood pressure of 82/48 mmHg. Which organism is most likely?",
+   "correct": "Neisseria meningitidis",
+   "wrong": [
+    {
+     "t": "Haemophilus influenzae",
+     "why": "Most cases are in children under 5 years, usually after an ear or respiratory infection."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "why": "It affects the very young, the old and immunosuppressed patients."
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "It affects older adults, alcoholics or splenectomized patients, and a petechial rash is not typical."
+    }
+   ],
+   "why": "The clues are young age, crowded living, very rapid course, petechial or purpuric rash and shock. This is meningococcal meningitis. The rash is present in about half of the patients, and stupor can appear within hours.",
+   "key": "Young adult + crowding or Umrah + petechial rash + shock = meningococcus.",
+   "slides": [
+    7,
+    9,
+    11,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p034a",
+    "b3-p004c",
+    "b3-p004e",
+    "sh-neurology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old soldier is being treated for proven meningococcal meningitis. His roommate, who is 20 years old and healthy, shared the same small room with him for the last week. The roommate has no symptoms. What should the roommate receive?",
+   "correct": "Single dose of ciprofloxacin",
+   "wrong": [
+    {
+     "t": "Single dose of vancomycin",
+     "why": "Vancomycin treats pneumococcal meningitis and is not used to protect contacts."
+    },
+    {
+     "t": "Oral acyclovir for five days",
+     "why": "Acyclovir treats HSV and VZV and has no effect on bacteria."
+    },
+    {
+     "t": "Oral ampicillin for five days",
+     "why": "Ampicillin can treat sensitive disease but does not clear the bacteria from the nasopharynx of contacts."
+    }
+   ],
+   "why": "People exposed to meningococcal meningitis need prophylaxis even when they feel well. Ciprofloxacin or rifampicin is used. A vaccine is also available for infants, for outbreaks and before travel to endemic areas.",
+   "key": "Close contact of meningococcal meningitis = ciprofloxacin (or rifampicin) prophylaxis.",
+   "slides": [
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p004c",
+    "b3-p006a-2"
+   ],
+   "note": "The slide lists both drugs as a single dose. In CDC guidance ciprofloxacin (or IM ceftriaxone) is a single dose, but rifampicin is given twice daily for 2 days. Where ciprofloxacin-resistant strains are found, another drug is used."
+  },
+  {
+   "stem": "A 67-year-old man has two days of fever, headache, vomiting and neck stiffness. He has no drug allergy. CSF is turbid with 3200 WBC/mm3, mostly neutrophils, and glucose of 22 mg/dL. The Gram stain result is not ready. Which empirical antibiotic regimen is best?",
+   "correct": "Ceftriaxone, vancomycin and ampicillin",
+   "wrong": [
+    {
+     "t": "Ceftriaxone, vancomycin and acyclovir",
+     "why": "This leaves Listeria uncovered; a neutrophilic CSF with low glucose is bacterial, not HSV."
+    },
+    {
+     "t": "Ceftriaxone, rifampicin and isoniazid",
+     "why": "These are for tuberculous disease in part; TB is slower, with lymphocytes in the CSF."
+    },
+    {
+     "t": "Ampicillin, gentamicin and acyclovir",
+     "why": "This does not cover resistant pneumococcus, the most likely organism at his age."
+    }
+   ],
+   "why": "The CSF is typical of bacterial meningitis. Ceftriaxone with vancomycin covers pneumococcus and meningococcus. He is older than 50 years, so ampicillin is added for Listeria. Dexamethasone is considered shortly before the first antibiotic dose.",
+   "key": "Age >50 or immunocompromised: ceftriaxone + vancomycin + ampicillin (Listeria).",
+   "slides": [
+    12,
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p003c",
+    "sh-infectious-disease-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old woman on chemotherapy for lymphoma has fever and headache for three days. She now has ataxia, facial weakness and difficulty swallowing. CSF culture grows a gram-positive bacillus. Which antibiotic is the drug of choice?",
+   "correct": "Ampicillin",
+   "wrong": [
+    {
+     "t": "Ceftriaxone",
+     "why": "Cephalosporins have no activity against Listeria; this is the classic trap."
+    },
+    {
+     "t": "Vancomycin",
+     "why": "It is added for resistant pneumococcus, a gram-positive coccus."
+    },
+    {
+     "t": "Ciprofloxacin",
+     "why": "It is used as prophylaxis for contacts of meningococcal meningitis."
+    }
+   ],
+   "why": "Lymphoma, a gram-positive bacillus and ataxia with cranial nerve palsies (rhombencephalitis) point to Listeria monocytogenes. The treatment is ampicillin or penicillin G, with or without an aminoglycoside, for 14 to 21 days.",
+   "key": "Listeria: old, very young or immunosuppressed; rhombencephalitis; ampicillin.",
+   "slides": [
+    21,
+    22,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p003c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man with sickle cell anemia has his second attack of bacterial meningitis in three years. He has high fever, neck stiffness and a new left sixth nerve palsy. He had otitis media last week. Which organism is most likely?",
+   "correct": "Streptococcus pneumoniae",
+   "wrong": [
+    {
+     "t": "Neisseria meningitidis",
+     "why": "It is common in young adults, but focal signs are very rare and there is no rash."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "why": "It can give cranial nerve palsies, but it affects the old, the very young and the immunosuppressed by lymphoma."
+    },
+    {
+     "t": "Staphylococcus aureus",
+     "why": "It follows penetrating head trauma, neurosurgery or a CSF shunt."
+    }
+   ],
+   "why": "Sickle cell disease destroys the spleen, and the patient loses protection against pneumococcus. Recurrent bacterial meningitis, a recent ear infection and early cranial nerve signs also point to this organism. Pneumococcal vaccine is given to patients without a working spleen.",
+   "key": "No spleen, sickle cell, ear or sinus infection, or recurrent meningitis = pneumococcus.",
+   "slides": [
+    25,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p005a",
+    "b3-p006a-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-day-old baby boy is feeding poorly and is irritable, with a temperature of 38.6 C and a bulging fontanelle. CSF shows 2100 WBC/mm3 with neutrophils and low glucose. The Gram stain shows gram-negative rods. Which organism is most likely?",
+   "correct": "Escherichia coli",
+   "wrong": [
+    {
+     "t": "Neisseria meningitidis",
+     "why": "It is a gram-negative diplococcus and is typical in older children and young adults."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "why": "It is a coccobacillus seen in unvaccinated children after the first months of life."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "why": "It does cause neonatal meningitis, but it is a gram-positive bacillus."
+    }
+   ],
+   "why": "In the first month of life the main organisms are group B Streptococcus, Escherichia coli and Listeria. The Gram stain separates them: only E. coli is a gram-negative rod. A third-generation cephalosporin is given for 21 days.",
+   "key": "Neonatal meningitis: GBS, E. coli, Listeria; gram-negative rod = E. coli.",
+   "slides": [
+    11,
+    12,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p006b-7",
+    "pr-path3-p021-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man has three days of fever, headache and neck stiffness. He is alert with no focal signs. CSF is clear with 95 WBC/mm3 (90% lymphocytes), glucose 62 mg/dL (blood 92) and protein 58 mg/dL (normal 15-45). Which diagnosis fits best?",
+   "correct": "Viral meningitis",
+   "wrong": [
+    {
+     "t": "Bacterial meningitis",
+     "why": "Neutrophils, low glucose, high protein and often thousands of cells are expected."
+    },
+    {
+     "t": "Tuberculous meningitis",
+     "why": "It has a longer course, with very low glucose and high protein."
+    },
+    {
+     "t": "Viral encephalitis",
+     "why": "The brain is involved, so confusion, behavior change or seizures are expected; he is alert."
+    }
+   ],
+   "why": "Clear CSF with a small rise of lymphocytes, normal glucose (about 2/3 of the blood level) and slightly high protein is a viral pattern. Normal mental state means that the meninges, and not the brain, are inflamed. CSF viral PCR is sent.",
+   "key": "Lymphocytes + normal glucose = viral; alert = meningitis, confused = encephalitis.",
+   "slides": [
+    18,
+    19,
+    31,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p006b-9",
+    "b3-p006c-17",
+    "b3-p005d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman has four weeks of low fever, headache and weight loss. For two days she has been drowsy with a sixth nerve palsy. CSF is yellow, with 260 WBC/mm3, mostly lymphocytes, glucose 18 mg/dL (blood 100) and protein 310 mg/dL. Which is the most likely diagnosis?",
+   "correct": "Tuberculous meningitis",
+   "wrong": [
+    {
+     "t": "Pneumococcal meningitis",
+     "why": "It is acute, over hours to days, with neutrophils in the CSF."
+    },
+    {
+     "t": "Herpes simplex encephalitis",
+     "why": "It has a short course and the CSF glucose is typically normal."
+    },
+    {
+     "t": "Enteroviral meningitis",
+     "why": "It resolves in days, with normal glucose and only slightly raised protein."
+    }
+   ],
+   "why": "The weeks-long course separates chronic from acute meningitis. Lymphocytes with a very low glucose and a very high protein are typical of tuberculosis. Acid-fast bacilli are few, so special culture and PCR may be needed.",
+   "key": "Weeks of illness + lymphocytes + very low glucose + very high protein = TB.",
+   "slides": [
+    14,
+    19,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p007-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man has two days of fever and aggressive behavior, and then a generalized seizure. He is drowsy and confused. MRI shows no mass. CSF has 140 WBC/mm3, mostly lymphocytes, normal glucose and high protein. The PCR result will take two days. What should be started now?",
+   "correct": "Intravenous acyclovir",
+   "wrong": [
+    {
+     "t": "Oral valacyclovir",
+     "why": "An oral drug is not enough for brain infection; IV treatment is needed."
+    },
+    {
+     "t": "Intravenous ganciclovir",
+     "why": "This is used for CMV, mostly in immunosuppressed patients."
+    },
+    {
+     "t": "Intravenous dexamethasone",
+     "why": "It is considered with antibiotics in bacterial meningitis and does not treat HSV."
+    }
+   ],
+   "why": "Fever, behavior change, confusion and a seizure with lymphocytes in the CSF mean viral encephalitis, and HSV is the treatable cause. Untreated HSV-1 encephalitis has a high mortality. Acyclovir 10 mg/kg every 8 hours is started immediately and continued until the HSV PCR is negative.",
+   "key": "Fever + behavior change + seizure + lymphocytic CSF = start IV acyclovir, do not wait for PCR.",
+   "slides": [
+    33,
+    34,
+    35,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p004b",
+    "b3-p004f",
+    "sh-neurology-11",
+    "sh-neurology-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman has fever, hallucinations of smell, memory problems and word-finding difficulty for three days. HSV-1 PCR of the CSF is positive. EEG shows spike and slow-wave activity in one region. Which part of the brain is most affected?",
+   "correct": "Temporal lobe",
+   "wrong": [
+    {
+     "t": "Occipital lobe",
+     "why": "This gives visual field loss or visual seizures, not memory and speech problems."
+    },
+    {
+     "t": "Parietal lobe",
+     "why": "This gives sensory loss or neglect and is not the usual site of HSV."
+    },
+    {
+     "t": "Brainstem",
+     "why": "This is the site of Listeria rhombencephalitis, with ataxia and cranial nerve palsies."
+    }
+   ],
+   "why": "HSV encephalitis commonly affects the temporal lobes, and the inferior frontal lobes can be involved. This explains memory loss, personality change, hallucinations, and aphasia when the dominant side is affected. The classic EEG shows temporal spikes and slow waves.",
+   "key": "HSV encephalitis = temporal lobe: memory, behavior, hallucinations, aphasia.",
+   "slides": [
+    33,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p004a",
+    "b3-p004b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has fever, headache and neck stiffness since yesterday. He had a seizure in the ambulance. GCS is 11 and there is papilledema. Blood cultures have been taken. Which order of the next steps is correct?",
+   "correct": "Antibiotics, then CT, then lumbar puncture",
+   "wrong": [
+    {
+     "t": "CT, then lumbar puncture, then antibiotics",
+     "why": "Imaging before LP is right, but treatment must not wait for the tests."
+    },
+    {
+     "t": "Lumbar puncture, then antibiotics, then CT",
+     "why": "LP without imaging can cause herniation when papilledema and low GCS are present."
+    },
+    {
+     "t": "Antibiotics, then lumbar puncture, then CT",
+     "why": "Treatment is early, but CT must come before the LP in this patient."
+    }
+   ],
+   "why": "Seizure, reduced consciousness and papilledema suggest raised intracranial pressure, so CT must come before the LP. The antimicrobial treatment cannot wait for these tests. Blood cultures are taken quickly and empirical therapy starts at once; LP is done if the CT shows no contraindication.",
+   "key": "Seizure, low GCS, papilledema or focal signs: cultures, antibiotics, CT, then LP.",
+   "slides": [
+    14,
+    17,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurology-10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman with suspected meningitis is prepared for lumbar puncture. She is alert with no focal signs, and brain CT is normal. Blood results are: WBC 19,000/mm3, platelets 34,000/mm3, INR 1.1 and glucose 210 mg/dL. Which result makes the procedure unsafe?",
+   "correct": "Platelets 34,000/mm3",
+   "wrong": [
+    {
+     "t": "WBC 19,000/mm3",
+     "why": "A high white cell count is expected in infection and is not a contraindication."
+    },
+    {
+     "t": "Glucose 210 mg/dL",
+     "why": "It must be compared with the CSF glucose, but it does not prevent the LP."
+    },
+    {
+     "t": "INR of 1.1",
+     "why": "This is normal; only a prolonged PT, INR or APTT is a contraindication."
+    }
+   ],
+   "why": "A bleeding tendency is a contraindication to lumbar puncture because of the risk of a spinal hematoma. The limit taught is a platelet count below 50,000. The others are a space-occupying lesion, raised pressure with impending herniation and a skin lesion at the puncture site.",
+   "key": "No LP if platelets <50,000, high INR, mass or herniation, or infected skin.",
+   "slides": [
+    15,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p022a-56"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man with fever and neck pain is placed on his left side with knees drawn to the chest for a lumbar puncture. Between which vertebrae should the needle be inserted?",
+   "correct": "L3 and L4",
+   "wrong": [
+    {
+     "t": "T12 and L1",
+     "why": "This is above the end of the spinal cord, and the needle can injure it."
+    },
+    {
+     "t": "L1 and L2",
+     "why": "The adult cord ends about here, so this level is not safe."
+    },
+    {
+     "t": "S1 and S2",
+     "why": "The sacral vertebrae are fused, so there is no open space here."
+    }
+   ],
+   "why": "The needle must enter below the end of the spinal cord. The spaces L3-L4 and L4-L5 are used, and the lateral position is preferred. The opening pressure should be measured in every lumbar puncture.",
+   "key": "LP: lateral position, L3-L4 or L4-L5, and always measure opening pressure.",
+   "slides": [
+    15,
+    16,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p022a-56"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has suspected pneumococcal meningitis, and the team decides to give dexamethasone 0.15 mg/kg. He has not received any antibiotic yet. When should the first dose of dexamethasone be given?",
+   "correct": "Just before the first antibiotic dose",
+   "wrong": [
+    {
+     "t": "After 24 hours of antibiotic therapy",
+     "why": "By then the bacteria are dead and the inflammation has already done its damage."
+    },
+    {
+     "t": "Once the CSF culture is positive",
+     "why": "Culture takes days; this delay removes the benefit of the drug."
+    },
+    {
+     "t": "Only if hearing loss has developed",
+     "why": "The steroid is given to prevent damage by inflammation, not after it appears."
+    }
+   ],
+   "why": "When antibiotics kill the bacteria, released products increase the inflammation. Dexamethasone must be present before this happens, so it is given about 20 minutes before the antibiotic. It is continued for 2 to 4 days.",
+   "key": "Dexamethasone 0.15 mg/kg: 20 minutes before antibiotics, for 2-4 days.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p003c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old girl with hydrocephalus had a ventriculoperitoneal shunt placed three weeks ago. She now has fever, headache and vomiting, and the shunt is not working well. Which organism is most often responsible for this infection?",
+   "correct": "Coagulase-negative staphylococci",
+   "wrong": [
+    {
+     "t": "Group A beta-hemolytic streptococci",
+     "why": "These are linked with a basilar skull fracture."
+    },
+    {
+     "t": "Neisseria meningitidis serogroups",
+     "why": "These spread by droplets and cause community meningitis, not device infection."
+    },
+    {
+     "t": "Encapsulated Haemophilus influenzae",
+     "why": "This follows ear and respiratory infection or a basilar skull fracture."
+    }
+   ],
+   "why": "A shunt is a foreign body that skin bacteria can colonize during the operation. Coagulase-negative staphylococci are first on the list, then S. aureus, gram-negative bacilli and Propionibacterium acnes. This is different from community meningitis.",
+   "key": "CSF shunt infection = skin organisms, mainly coagulase-negative staphylococci.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old woman has six weeks of memory loss, paranoid ideas and new seizures. She has no fever. CSF shows 18 WBC/mm3, and bacterial culture and HSV PCR are negative twice. MRI shows high FLAIR signal in both medial temporal lobes. What is the most likely diagnosis?",
+   "correct": "Autoimmune encephalitis",
+   "wrong": [
+    {
+     "t": "Herpes simplex encephalitis",
+     "why": "It has the same MRI site, but the onset is over days with fever, and PCR is positive."
+    },
+    {
+     "t": "Tuberculous meningitis",
+     "why": "It gives fever, very low CSF glucose and high protein, without this limbic MRI picture."
+    },
+    {
+     "t": "Primary psychotic disorder",
+     "why": "It does not explain the seizures, CSF cells and MRI changes."
+    }
+   ],
+   "why": "Three criteria are needed: onset in less than 3 months of memory loss, altered mental status or psychiatric symptoms; at least one of new focal signs, unexplained seizures, CSF pleocytosis or suggestive MRI; and exclusion of other causes. She meets all three.",
+   "key": "Subacute memory or psychiatric change + seizures + negative infection tests = autoimmune encephalitis.",
+   "slides": [
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

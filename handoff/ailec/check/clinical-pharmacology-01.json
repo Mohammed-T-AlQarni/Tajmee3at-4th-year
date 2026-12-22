@@ -1,0 +1,17 @@
+{
+ "checked": 18,
+ "blind_correct": 18,
+ "changed": [
+  {
+   "q": 11,
+   "problem": "Edoxaban was a wrong option, but its FDA label also says not recommended in Child-Pugh B, so two options were defensible.",
+   "fix": "Replaced edoxaban with warfarin; added a note."
+  },
+  {
+   "q": 7,
+   "problem": "Note on apixaban in children overstated the past exam and lacked detail.",
+   "fix": "Checked with the FDA approval letter (17 April 2025) and reworded."
+  }
+ ],
+ "open": []
+}

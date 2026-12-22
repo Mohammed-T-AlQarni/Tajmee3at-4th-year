@@ -1,0 +1,427 @@
+{
+ "lecture_id": "plastic-surgery-03",
+ "title": "Burn assessment and management",
+ "slide_count": 35,
+ "questions": [
+  {
+   "stem": "A 35-year-old man has burns after a gas explosion. The whole front of the trunk, the whole left arm and the perineum have blisters or white skin. His face is red without blisters. What is the burned total body surface area (TBSA) to use for fluids?",
+   "correct": "About 28%",
+   "wrong": [
+    {
+     "t": "About 19%",
+     "why": "This counts the front of the trunk and the perineum but forgets the arm (9%)."
+    },
+    {
+     "t": "About 33%",
+     "why": "This adds the face, but simple redness (erythema) is not counted."
+    },
+    {
+     "t": "About 37%",
+     "why": "This counts two arms or a whole leg; only one arm is burned."
+    }
+   ],
+   "why": "By the adult rule of nines, the front of the trunk is 18%, one whole arm is 9% and the perineum is 1%. The total is 28%. The red face is a first-degree burn, and erythema is not included.",
+   "key": "Adult: head 9, each arm 9, front trunk 18, back 18, each leg 18, perineum 1. Do not count erythema.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p110a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 4-year-old boy falls into hot water. The whole of his right leg and the whole back of his trunk have blisters. Using the rule of nines adjusted for children, what is the burned surface area?",
+   "correct": "About 33%",
+   "wrong": [
+    {
+     "t": "About 36%",
+     "why": "This uses the adult value of 18% for the leg."
+    },
+    {
+     "t": "About 31%",
+     "why": "This uses the leg value of a newborn (13%) and does not correct for age."
+    },
+    {
+     "t": "About 35%",
+     "why": "This adds 1% for each year to the leg; the correct value is half a percent."
+    }
+   ],
+   "why": "In small children the head is 19% and each leg is 13%. For each year of age, take 1% from the head and add 0.5% to each leg. At 4 years a leg is 13 + 2 = 15%. The back of the trunk is 18%, so the total is 33%.",
+   "key": "Child under 10: leg = 13% + half the age; head = 19% minus the age.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p110a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70 kg man arrives 2 hours after a flame burn of 30% TBSA (partial and full thickness). He has received no fluid. Use the Parkland formula with 4 ml/kg/%TBSA. At what rate should Ringer lactate run for the rest of the first 8 hours?",
+   "correct": "700 ml per hour",
+   "wrong": [
+    {
+     "t": "525 ml per hour",
+     "why": "This spreads 4200 ml over 8 hours, but 2 hours have already passed."
+    },
+    {
+     "t": "350 ml per hour",
+     "why": "This spreads the whole 8400 ml evenly over 24 hours."
+    },
+    {
+     "t": "1400 ml per hour",
+     "why": "This gives the whole 24-hour volume in 6 hours."
+    }
+   ],
+   "why": "Total for 24 hours: 4 × 70 × 30 = 8400 ml. Half (4200 ml) is given in the first 8 hours, counted from the time of the burn. Two hours are lost, so 4200 ml runs over 6 hours = 700 ml per hour. The other 4200 ml runs over the next 16 hours.",
+   "key": "Parkland: 4 × kg × %TBSA; half in the first 8 h FROM THE BURN, half in the next 16 h.",
+   "slides": [
+    7,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide gives a range of 2-4 ml/kg/%TBSA. The American Burn Association guideline now prefers to start adults at 2 ml and adjust to urine output."
+  },
+  {
+   "stem": "A 3-year-old girl who weighs 15 kg has a 20% TBSA scald. The doctor calculates her Ringer lactate with the Parkland formula. How does fluid treatment in a child differ from that in an adult?",
+   "correct": "Daily maintenance fluid with glucose is added",
+   "wrong": [
+    {
+     "t": "Half of the total is given in the first 16 hours",
+     "why": "The timing is the same: half in the first 8 hours, the rest in 16 hours."
+    },
+    {
+     "t": "The formula volume is halved to protect the heart",
+     "why": "Children need at least as much per kg: 3-4 ml/kg/%TBSA."
+    },
+    {
+     "t": "Blood is used in place of Ringer lactate solution",
+     "why": "The first fluid is still Ringer lactate or acetate, a crystalloid."
+    }
+   ],
+   "why": "Children get 3-4 ml/kg/%TBSA of Ringer lactate, with 50% in the first 8 hours. In addition, the normal 24-hour fluid needs are given as a glucose solution.",
+   "key": "Child burn fluid = Parkland volume + normal maintenance with glucose.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 42-year-old woman with a 40% TBSA burn is receiving Ringer lactate. Her pulse is 112/min and her blood pressure is 118/70 mmHg. Which measurement is the best single guide to the infusion rate?",
+   "correct": "Hourly urine output",
+   "wrong": [
+    {
+     "t": "Hourly pulse rate",
+     "why": "Pain, fear and inflammation keep the pulse high even with enough fluid."
+    },
+    {
+     "t": "Arterial blood pressure",
+     "why": "Pressure can stay normal until the loss of volume is severe."
+    },
+    {
+     "t": "Serum hematocrit level",
+     "why": "It rises with plasma loss, but it is slower and less reliable as a guide."
+    }
+   ],
+   "why": "The formula only gives a starting rate. The infusion is then changed according to perfusion, and urine output measured every hour is the best single indicator. In adults the usual aim is about 0.5 ml/kg/h.",
+   "key": "Best monitor of burn resuscitation = hourly urine output.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man is rescued from a burning room. He has facial burns, burnt nasal hairs and black sputum, and his voice is becoming hoarse. There are blisters in the oropharynx. Oxygen saturation is 97% on a mask. What is the best next step?",
+   "correct": "Early endotracheal intubation",
+   "wrong": [
+    {
+     "t": "Chest X-ray before any decision",
+     "why": "It is often normal early, and it delays control of the airway."
+    },
+    {
+     "t": "Mask oxygen with observation only",
+     "why": "This is enough only when there is no edema or blistering of the upper airway."
+    },
+    {
+     "t": "Ringer lactate by two IV lines",
+     "why": "Fluids are needed, but the airway comes before the circulation."
+    }
+   ],
+   "why": "He was in an enclosed space and has signs of inhalation injury. Hoarseness and blisters show that the upper airway is swelling. It can close quickly, so intubate now, even though saturation is still good.",
+   "key": "Fire + hoarse voice or airway blisters/edema = intubate early, before the swelling closes the airway.",
+   "slides": [
+    7,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p110c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman was in a smoke-filled kitchen for 10 minutes. She coughs up black sputum. Her voice is normal, the throat shows no edema or blisters, and the chest is clear. Oxygen saturation is 96%. What is the most appropriate management now?",
+   "correct": "100% oxygen and continuous observation",
+   "wrong": [
+    {
+     "t": "Immediate intubation and ventilation",
+     "why": "This is for edema or blisters of the airway, or for pulmonary dysfunction."
+    },
+    {
+     "t": "Intravenous antibiotics for 7 days",
+     "why": "Prophylactic antibiotics are not indicated in the early period after a burn."
+    },
+    {
+     "t": "Discharge home with a cough syrup",
+     "why": "Airway edema and lung injury can appear hours later."
+    }
+   ],
+   "why": "Black (carbonaceous) sputum after fire in a closed space means a risk of inhalation injury. All such patients receive 100% oxygen. Without upper airway edema, blisters or pulmonary dysfunction, she is watched continuously and intubated only if she gets worse.",
+   "key": "Suspected inhalation injury: 100% oxygen for all; intubate if edema, blisters or lung dysfunction.",
+   "slides": [
+    17,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p110c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man has a full-thickness burn around the whole circumference of his right forearm. Three hours later the hand is cold and pale, the fingers are numb, and capillary refill is slow. What is the most appropriate treatment?",
+   "correct": "Escharotomy of the forearm",
+   "wrong": [
+    {
+     "t": "Fasciotomy of the forearm",
+     "why": "This opens muscle compartments, for example after a high-voltage electrical burn."
+    },
+    {
+     "t": "Embolectomy of the artery",
+     "why": "The artery is compressed from outside; there is no clot to remove."
+    },
+    {
+     "t": "Immediate skin grafting",
+     "why": "A graft covers the wound later but does not release the pressure."
+    }
+   ],
+   "why": "Dead burned skin (eschar) is stiff. When it goes around a limb, the edema below it presses on the vessels. Cutting the eschar restores blood flow. It is also done on the chest when a tight eschar stops breathing. General anesthesia is not needed.",
+   "key": "Circumferential full-thickness burn + poor perfusion (or poor chest movement) = escharotomy.",
+   "slides": [
+    7,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-plastic-surgery-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Six hours after a 35% TBSA flame burn, a 26-year-old man has marked swelling, also in areas that were not burned. His hematocrit has increased. What is the main mechanism of the swelling?",
+   "correct": "Increased capillary permeability",
+   "wrong": [
+    {
+     "t": "Increased plasma oncotic pressure",
+     "why": "Protein leaks out, so oncotic pressure in the plasma falls."
+    },
+    {
+     "t": "Obstruction of lymphatic vessels",
+     "why": "Lymph flow is not the primary problem in burn edema."
+    },
+    {
+     "t": "Increased cardiac output early on",
+     "why": "Cardiac output decreases early, because plasma volume is lost."
+    }
+   ],
+   "why": "Burned tissue releases histamine, bradykinin, prostaglandins, TNF and interleukin-1. These mediators make capillaries leak fluid and protein into the tissue. The result is edema, a high hematocrit and hypovolemic (burn) shock.",
+   "key": "Burn edema = inflammatory mediators → leaky capillaries → edema, hemoconcentration, shock.",
+   "slides": [
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-plastic-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman spills hot tea on her upper chest. There is a 3% TBSA area that is red, moist and very painful, with blisters. It blanches on pressure. Her airway is clear and she is stable. What is the most appropriate treatment?",
+   "correct": "Topical antimicrobial and dressing",
+   "wrong": [
+    {
+     "t": "Fluids by the Parkland formula",
+     "why": "Formula resuscitation is for large burns, not for 3% TBSA."
+    },
+    {
+     "t": "Prophylactic IV antibiotics",
+     "why": "These are not indicated in the early period after a burn."
+    },
+    {
+     "t": "Early excision and skin graft",
+     "why": "This is for deep burns; hers should heal by itself without a scar."
+    }
+   ],
+   "why": "Blisters, a wet surface, blanching and strong pain mean a superficial partial-thickness (second-degree) burn. It heals in less than 3 weeks, usually without scarring. A small burn in a stable patient needs wound care with a topical agent and a dressing, and pain relief.",
+   "key": "Wet + blisters + painful + blanches = superficial partial thickness: topical agent and dressing.",
+   "slides": [
+    20,
+    29,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p036a",
+    "g2-p037a-40",
+    "sh-plastic-surgery-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has a 4% TBSA burn on his thigh from burning oil. The skin is white and leathery, does not blanch, and he feels almost no pain there. He is stable. What is the best plan for the wound?",
+   "correct": "Early excision and skin grafting",
+   "wrong": [
+    {
+     "t": "Daily dressings until it closes",
+     "why": "It would take over 6 weeks and close by contracture with a bad scar."
+    },
+    {
+     "t": "Skin grafting after three weeks",
+     "why": "Late surgery leaves dead tissue in place, with more infection and scarring."
+    },
+    {
+     "t": "Escharotomy with open dressing",
+     "why": "This is for a circumferential burn that compresses vessels or the chest."
+    }
+   ],
+   "why": "White, non-blanching, almost painless skin is a full-thickness (third-degree) burn. The skin structures needed for healing are destroyed. Remove the dead tissue early, usually within 3-5 days, and cover the wound with a skin graft.",
+   "key": "Full-thickness burn, even if small (4%) = early excision and grafting (within 3-5 days).",
+   "slides": [
+    20,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p036b",
+    "g2-p037a-39",
+    "sh-plastic-surgery-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Two days after a burn, part of a wound on the back is pale yellow, dry and does not blanch. Sensation is reduced but not absent. The surgeon says the lower dermis is involved but the subcutaneous fat is not. How is this burn classified?",
+   "correct": "Deep second-degree",
+   "wrong": [
+    {
+     "t": "First-degree (epidermal)",
+     "why": "This is dry red skin that blanches, is painful and heals in 5-10 days."
+    },
+    {
+     "t": "Superficial second-degree",
+     "why": "This has blisters, a wet surface and strong pain, and it blanches."
+    },
+    {
+     "t": "Third-degree (full)",
+     "why": "This reaches the subcutaneous tissue and looks white, black or brown."
+    }
+   ],
+   "why": "The burn reaches the lower dermis, which is a deep partial-thickness (deep second-degree) burn. It is yellow or white, dry and non-blanching, with decreased sensation. It heals in 3-8 weeks and is likely to scar when it takes more than 3 weeks.",
+   "key": "Blanching and wet = superficial partial; dry, non-blanching, less pain = deep partial or full.",
+   "slides": [
+    19,
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman with a large burn receives good fluid resuscitation from the first hour. The doctor explains that this can save one part of the burn that has poor blood flow but is still alive. Which part is this?",
+   "correct": "Zone of stasis",
+   "wrong": [
+    {
+     "t": "Zone of coagulation",
+     "why": "This is the center, where the tissue is already dead."
+    },
+    {
+     "t": "Zone of hyperemia",
+     "why": "This is the outer part with increased flow; it usually recovers."
+    },
+    {
+     "t": "Zone of necrosis",
+     "why": "This is the dead center (zone of coagulation) and cannot be saved."
+    }
+   ],
+   "why": "Jackson described three zones. The center (coagulation) is dead and the outer zone (hyperemia) recovers. The middle zone of stasis can go either way: good resuscitation preserves it, while poor resuscitation turns it into dead tissue and makes the burn deeper.",
+   "key": "Zone of stasis = the zone saved by adequate resuscitation.",
+   "slides": [
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Four adults come to a small hospital with burns. All are healthy and stable. Which one should be referred to a burn center?",
+   "correct": "2% second-degree burn over the palm and fingers",
+   "wrong": [
+    {
+     "t": "5% second-degree burn over the middle of the back",
+     "why": "A second-degree burn needs referral when it is above 10% TBSA."
+    },
+    {
+     "t": "8% first-degree burn over the front of the chest",
+     "why": "First-degree burns heal by themselves in 5-10 days."
+    },
+    {
+     "t": "3% second-degree burn over the front of the thigh",
+     "why": "It is small and does not involve a special area or a major joint."
+    }
+   ],
+   "why": "The site matters as well as the size. Burns of the face, hands, feet, genitalia, perineum or major joints need referral, even when small. Others are second-degree over 10%, any third-degree, chemical, electrical and inhalation injury.",
+   "key": "Refer: face, hands, feet, genitalia, perineum, joints; 2nd degree over 10%; any 3rd degree; chemical, electrical, inhalation.",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man has a 30% TBSA burn and severe pain one hour after the injury. His hands and feet are cool, and fluids have just been started. How should his pain be treated?",
+   "correct": "Small repeated doses of IV morphine",
+   "wrong": [
+    {
+     "t": "A single large dose of IM morphine",
+     "why": "Absorption from poorly perfused muscle is not predictable, so avoid the IM route."
+    },
+    {
+     "t": "Regular doses of oral paracetamol",
+     "why": "This is too weak for severe pain, and the gut may absorb poorly."
+    },
+    {
+     "t": "Repeated doses of IM diclofenac",
+     "why": "The IM route is avoided, and NSAIDs may harm kidneys that lack fluid."
+    }
+   ],
+   "why": "Burn pain is severe and is usually treated with narcotics. The IM route is avoided. During burn shock, muscle blood flow is low, so the drug is absorbed poorly at first and may enter all at once later. IV doses can be adjusted to effect.",
+   "key": "Burn pain = IV opioid; avoid the IM route.",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

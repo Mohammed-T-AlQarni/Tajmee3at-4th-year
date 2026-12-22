@@ -1,0 +1,599 @@
+{
+ "lecture_id": "hematology-01",
+ "title": "Hemoglobinopathies",
+ "slide_count": 54,
+ "questions": [
+  {
+   "stem": "A 19-year-old man with beta thalassemia major receives a transfusion every 4 weeks. He missed his last two visits and now has fatigue and palpitations. He is pale and jaundiced with hepatosplenomegaly. Hb is 6.8 g/dL. What is the main mechanism of his anemia?",
+   "correct": "Ineffective erythropoiesis in the marrow",
+   "wrong": [
+    {
+     "t": "Immune destruction of coated red cells",
+     "why": "This is autoimmune hemolytic anemia. The defect here is inherited and lies in globin chain synthesis."
+    },
+    {
+     "t": "Polymerization of deoxygenated hemoglobin",
+     "why": "This is how HbS damages red cells in sickle cell disease, not in thalassemia."
+    },
+    {
+     "t": "Oxidative damage from enzyme deficiency",
+     "why": "This describes G6PD deficiency, a red cell enzyme defect with sudden attacks of hemolysis."
+    }
+   ],
+   "why": "In beta thalassemia the beta globin chains are reduced or absent, so the chains are out of balance. This damages red cell precursors, and the marrow works hard but produces few good red cells. Hemolysis adds to the anemia, and the liver and spleen enlarge.",
+   "key": "Beta thalassemia major = defect in globin chain synthesis causing ineffective erythropoiesis plus hemolysis.",
+   "slides": [
+    38,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p046a",
+    "sh-hematology-03",
+    "sh-hematology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "The parents of an 8-year-old boy with transfusion-dependent beta thalassemia often forget his iron chelation. They ask which organ damage from iron is the most likely to cause death in this disease. What is the correct answer?",
+   "correct": "Iron deposition in the heart",
+   "wrong": [
+    {
+     "t": "Iron deposition in the liver",
+     "why": "The liver is a main site of iron and can be damaged, but most deaths are cardiac."
+    },
+    {
+     "t": "Iron deposition in the pancreas",
+     "why": "This can cause diabetes mellitus, a common endocrine complication, but it is not the main cause of death."
+    },
+    {
+     "t": "Iron deposition in the gonads",
+     "why": "Hypogonadism is a typical endocrinopathy of iron overload, but it does not cause most deaths."
+    }
+   ],
+   "why": "Iron comes from regular transfusions and from increased gut absorption. It is deposited mainly in the heart, liver and endocrine glands. All three matter, but most patients die from cardiac complications.",
+   "key": "Thalassemia major: iron goes to heart, liver and endocrine glands, and the heart is what kills.",
+   "slides": [
+    47,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p046a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 22-year-old woman has a blood count before marriage. She feels well. Hb is 11.2 g/dL, MCV 62 fL, red cell count 5.8 million/µL and ferritin 60 ng/mL (normal). HPLC shows HbA2 5.1%. What is the most likely diagnosis?",
+   "correct": "Beta thalassemia minor",
+   "wrong": [
+    {
+     "t": "Alpha thalassemia trait",
+     "why": "It also gives microcytosis with normal ferritin, but HbA2 is not raised."
+    },
+    {
+     "t": "Iron deficiency anemia",
+     "why": "Ferritin would be low, and the Mentzer index would usually be above 13."
+    },
+    {
+     "t": "Beta thalassemia intermedia",
+     "why": "This gives moderate anemia with symptoms from childhood. She is well, with a mild anemia."
+    }
+   ],
+   "why": "The Mentzer index is MCV divided by red cell count: 62 / 5.8 = about 11. Below 13 favors thalassemia over iron deficiency, and her ferritin is normal. HbA2 of 3.5% or more on HPLC identifies the beta thalassemia trait.",
+   "key": "Microcytosis + Mentzer <13 + normal ferritin + HbA2 ≥3.5% = beta thalassemia minor.",
+   "slides": [
+    39,
+    43,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-hematology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 15-year-old boy is well but his brother has anemia. Hb is 11.4 g/dL, MCV 64 fL, red cell count 5.9 million/µL and ferritin 75 ng/mL (normal). Hemoglobin electrophoresis is normal, with HbA2 of 2.4%. What is the most likely diagnosis?",
+   "correct": "Alpha thalassemia trait",
+   "wrong": [
+    {
+     "t": "Beta thalassemia trait",
+     "why": "This is the closest mimic, but its HbA2 is 3.5% or higher. His is normal."
+    },
+    {
+     "t": "Iron deficiency anemia",
+     "why": "A normal ferritin and a Mentzer index of about 11 are against it."
+    },
+    {
+     "t": "Silent alpha carrier state",
+     "why": "With one gene deleted the blood count is completely normal. He has clear microcytosis."
+    }
+   ],
+   "why": "He has microcytosis with a Mentzer index below 13 and normal iron stores, so this is a thalassemia trait. The normal HbA2 excludes the usual beta trait. Two deleted alpha genes give a person without symptoms who has mild microcytosis.",
+   "key": "Thalassemia-type microcytosis + normal iron + normal electrophoresis = alpha thalassemia trait (2 deletions).",
+   "slides": [
+    39,
+    40,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p051b-55",
+    "b4-p064b-133"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "At 30 weeks of pregnancy, ultrasound shows a fetus with skin edema, ascites and pleural effusions. The fetus dies soon after. Both parents are healthy, with MCV around 66 fL, normal ferritin and normal HbA2. Which genotype did the fetus most likely have?",
+   "correct": "--/--",
+   "wrong": [
+    {
+     "t": "--/-α",
+     "why": "Three deletions cause HbH disease. These babies survive and may only have neonatal jaundice."
+    },
+    {
+     "t": "--/αα",
+     "why": "Two deletions cause alpha trait, which is only mild microcytosis. This is probably what each parent has."
+    },
+    {
+     "t": "β⁰/β⁰",
+     "why": "Beta thalassemia major appears after 6 months of age. The fetus uses gamma chains, not beta chains."
+    }
+   ],
+   "why": "This is hydrops fetalis. Both parents look like alpha trait carriers, so a child can lose all four alpha genes. Without alpha chains no HbF can be made. The excess gamma chains form tetramers called Hb Bart's, which is almost always fatal before birth.",
+   "key": "4 alpha deletions = Hb Bart's (gamma-4) = hydrops fetalis. Beta thalassemia never causes hydrops.",
+   "slides": [
+    40,
+    42,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p069a-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old man had neonatal jaundice and has had mild anemia since childhood. He needed one transfusion, during a severe infection. Hb is 9.4 g/dL and MCV 66 fL. Genetic testing shows deletion of three alpha globin genes. What is the structure of the abnormal hemoglobin he makes?",
+   "correct": "Tetramer of beta chains (β₄)",
+   "wrong": [
+    {
+     "t": "Tetramer of gamma chains (γ₄)",
+     "why": "This is Hb Bart's, found when all four alpha genes are missing in the fetus."
+    },
+    {
+     "t": "Two alpha and two gamma (α₂γ₂)",
+     "why": "This is the normal fetal hemoglobin, HbF."
+    },
+    {
+     "t": "Two alpha and two sickle beta (α₂βS₂)",
+     "why": "This is HbS, caused by a point mutation in the beta gene, not by alpha gene deletion."
+    }
+   ],
+   "why": "Loss of three alpha genes is HbH disease. With few alpha chains, the extra beta chains join each other and form HbH. The anemia is usually mild, and transfusion is only needed at times of increased hemolysis, such as infection or pregnancy.",
+   "key": "3 alpha deletions = HbH = β₄. 4 deletions = Hb Bart's = γ₄.",
+   "slides": [
+    40,
+    41,
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p069a-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman with sickle cell disease is admitted with severe back and leg pain. On day 3 she develops chest pain, cough and a temperature of 38.9°C. SpO2 falls from her usual 97% to 90% on room air. Chest X-ray shows a new right lower lobe opacity. What is the most likely diagnosis?",
+   "correct": "Acute chest syndrome",
+   "wrong": [
+    {
+     "t": "Acute coronary syndrome",
+     "why": "It can occur in this disease, but it does not explain fever with a new lobar opacity."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "why": "The risk is high in these patients, but a new segmental opacity with fever fits the criteria for another diagnosis."
+    },
+    {
+     "t": "Acute painful crisis",
+     "why": "This was her problem on admission. Pain alone does not cause a new infiltrate or a fall in SpO2."
+    }
+   ],
+   "why": "A new opacity of at least one lung segment plus one feature such as fever ≥38.5°C, chest pain, cough or an SpO2 fall of more than 3% makes the diagnosis. More than half of the episodes start during or after an acute pain episode, as in this case.",
+   "key": "SCD + new infiltrate + fever or respiratory symptoms = acute chest syndrome, the main cause of death in SCD.",
+   "slides": [
+    12,
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-hematology-07",
+    "b4-p049b-33"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man with sickle cell disease has very severe acute chest syndrome. He has infiltrates in several lobes on both sides, a respiratory rate of 38/min, and SpO2 of 83% on high-flow oxygen. Hb is 9.0 g/dL and his HbS is 85%. Which treatment is needed now?",
+   "correct": "Red cell exchange transfusion",
+   "wrong": [
+    {
+     "t": "Simple top-up transfusion",
+     "why": "This suits low Hb or milder cases. It does not lower HbS quickly and may raise viscosity at Hb 9.0."
+    },
+    {
+     "t": "Therapeutic plasma exchange",
+     "why": "This removes plasma and treats TTP. It does not remove sickle red cells."
+    },
+    {
+     "t": "High-dose oral hydroxyurea",
+     "why": "It prevents future episodes, but takes weeks to months to raise HbF."
+    }
+   ],
+   "why": "In severe or very severe acute chest syndrome the sickle cells must be replaced quickly. Exchange transfusion takes out HbS cells and gives normal cells, aiming for HbS below 30%. The other listed uses are stroke and high-risk surgery.",
+   "key": "Exchange transfusion in SCD: severe ACS, stroke, high-risk surgery. Target HbS <30%.",
+   "slides": [
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p049b-33",
+    "b4-p047a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old woman with sickle cell disease is booked for elective laparoscopic cholecystectomy next week because of pigment gallstones. She has no pain or fever and has never had a stroke. Her Hb is 7.4 g/dL. What is the best preparation of her blood before this operation?",
+   "correct": "Simple blood transfusion",
+   "wrong": [
+    {
+     "t": "Red cell exchange transfusion",
+     "why": "This is for high-risk surgery, severe acute chest syndrome or stroke."
+    },
+    {
+     "t": "Fresh frozen plasma infusion",
+     "why": "This replaces clotting factors. She has anemia, not a coagulation defect."
+    },
+    {
+     "t": "Intravenous iron infusion",
+     "why": "SCD patients are at risk of iron overload. Iron will not correct a hemolytic anemia."
+    }
+   ],
+   "why": "Simple (top-up) transfusion is used before low to intermediate risk operations, and laparoscopic cholecystectomy belongs to this group. It is also used for Hb below 5 g/dL, a drop of 1-2 g/dL below baseline, and chronic transfusion programs.",
+   "key": "SCD before surgery: low-intermediate risk = simple transfusion; high risk = exchange transfusion.",
+   "slides": [
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p046e-54"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man with sickle cell disease has one week of fatigue and dyspnea after a febrile illness with sore throat. The spleen is not palpable. Hb is 4.6 g/dL (baseline 8.5) and reticulocytes are 0.2%. Bilirubin and LDH are at his usual levels. Which crisis is this?",
+   "correct": "Aplastic crisis",
+   "wrong": [
+    {
+     "t": "Hemolytic crisis",
+     "why": "Hb also falls, but reticulocytes, LDH and bilirubin would all rise with worse jaundice."
+    },
+    {
+     "t": "Sequestration crisis",
+     "why": "Hb falls within hours, with a large tender spleen, low blood pressure and raised reticulocytes."
+    },
+    {
+     "t": "Vaso-occlusive crisis",
+     "why": "The main feature is severe pain. It does not stop red cell production."
+    }
+   ],
+   "why": "The reticulocyte count is the key. Red cells in this disease live a short time, so Hb falls when the marrow stops making new ones, often after a viral infection. Unchanged LDH and bilirubin show that hemolysis has not increased. A Hb below 5 g/dL needs simple transfusion.",
+   "key": "Falling Hb in SCD: low reticulocytes = aplastic; high reticulocytes + jaundice = hemolytic; high reticulocytes + big spleen = sequestration.",
+   "slides": [
+    12,
+    20,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p051a-53",
+    "b4-p049b-28",
+    "b4-p047a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 17-year-old boy with sickle cell disease from the Eastern region has sudden left upper abdominal pain and dizziness. Blood pressure is 80/50 mmHg and pulse 130/min. The spleen is tender, 7 cm below the costal margin (2 cm last month). Hb is 5.2 g/dL and reticulocytes 12%. What is the most likely cause?",
+   "correct": "Acute splenic sequestration",
+   "wrong": [
+    {
+     "t": "Aplastic crisis with anemia",
+     "why": "Reticulocytes would be very low, and the spleen would not suddenly enlarge."
+    },
+    {
+     "t": "Acute splenic infarction",
+     "why": "It gives pain on the left side, but not shock with a sudden large fall in Hb."
+    },
+    {
+     "t": "Acute hemolytic crisis",
+     "why": "Hb falls and reticulocytes rise, but jaundice is the main sign and not shock with a growing spleen."
+    }
+   ],
+   "why": "Blood is suddenly trapped in the spleen. It grows quickly and is painful, while Hb and blood pressure fall. The high reticulocytes show that the marrow works. Patients from the Eastern region often keep a large spleen into later life, so this can still happen in a teenager.",
+   "key": "SCD + sudden fall in Hb + hypotension + enlarging spleen = splenic sequestration.",
+   "slides": [
+    12,
+    15,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p051a-54",
+    "b4-p049b-29"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man with sickle cell disease had five admissions for painful crises and two episodes of acute chest syndrome this year. He takes only folic acid. You start the drug that is the mainstay of long-term management. How does this drug mainly work?",
+   "correct": "It raises the level of fetal hemoglobin",
+   "wrong": [
+    {
+     "t": "It raises the level of adult hemoglobin",
+     "why": "The drug does not repair the beta gene, so HbA is not produced in HbSS."
+    },
+    {
+     "t": "It blocks platelet and leukocyte selectins",
+     "why": "This describes crizanlizumab, a second-choice drug used when the mainstay drug fails."
+    },
+    {
+     "t": "It binds iron and lowers tissue deposits",
+     "why": "This is an iron chelator. It treats transfusional overload but does not prevent crises."
+    }
+   ],
+   "why": "The drug is hydroxyurea. HbF does not join the HbS polymer, so there is less sickling and less hemolysis. It can lower the number of pain episodes and acute chest syndrome episodes by 50% or more, and it improves survival.",
+   "key": "Hydroxyurea: mainstay of SCD, raises HbF, halves vaso-occlusive pain and acute chest syndrome.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p047e",
+    "sh-hematology-08",
+    "sh-hematology-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 25-year-old man has premarital screening in Dammam. Hb is 14.6 g/dL and the blood film is normal. HPLC shows HbA 57%, HbS 39%, HbA2 2.8% and HbF 1%. What is the correct interpretation of these results?",
+   "correct": "Sickle cell trait",
+   "wrong": [
+    {
+     "t": "Sickle cell anemia",
+     "why": "HbSS has no HbA, and HbS is about 85-95%."
+    },
+    {
+     "t": "Beta thalassemia trait",
+     "why": "Here HbA2 would be raised above 3.5% and there would be no HbS."
+    },
+    {
+     "t": "Hemoglobin SC disease",
+     "why": "HbS and HbC would each be about 45-50%, with no HbA."
+    }
+   ],
+   "why": "He has one normal and one sickle beta gene, so HbA is still the larger part. HbS between 35% and 45% means trait, while more than 45% means disease. Carriers have a normal Hb and film but can pass the gene to their children.",
+   "key": "HbS 35-45% with HbA larger = trait; HbS >45% = sickle cell disease.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p047d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old woman has painful crises two or three times a year and a palpable spleen. Hb is 10.1 g/dL and MCV 67 fL, with normal ferritin. HPLC shows HbS 72%, HbA 18%, HbA2 5.3% and HbF 4.7%. What is the most likely diagnosis?",
+   "correct": "Sickle beta-plus thalassemia",
+   "wrong": [
+    {
+     "t": "Sickle beta-zero thalassemia",
+     "why": "The pattern is similar, but no HbA can be produced. She has 18% HbA."
+    },
+    {
+     "t": "Homozygous sickle cell anemia",
+     "why": "HbA would be zero in a patient who is not transfused, and the MCV is usually normal."
+    },
+    {
+     "t": "Sickle cell trait with iron deficiency",
+     "why": "In trait HbA is more than HbS, there are no regular crises, and her ferritin is normal."
+    }
+   ],
+   "why": "HbS is above 45%, so this is a sickle cell disease. The low MCV and the high HbA2 point to a beta thalassemia gene on the other side. Because some HbA is present, that gene still works a little (beta-plus). The course is usually mild to moderate.",
+   "key": "HbS > HbA + microcytosis + high HbA2 = sickle beta-plus thalassemia; no HbA = beta-zero, as severe as HbSS.",
+   "slides": [
+    9,
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p047d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man with sickle cell disease has had left groin pain for four months. It is worse on walking and he now limps. He has no fever, and his white cell count and CRP are at baseline. X-ray shows sclerosis and early flattening of the left femoral head. What is the most likely diagnosis?",
+   "correct": "Avascular necrosis",
+   "wrong": [
+    {
+     "t": "Chronic osteomyelitis",
+     "why": "Bone infection is common in SCD, but fever, raised CRP and bone destruction would be expected."
+    },
+    {
+     "t": "Septic arthritis",
+     "why": "This is an acute hot joint with fever and severe pain on any movement, not four months of limping."
+    },
+    {
+     "t": "Acute painful crisis",
+     "why": "This lasts days and settles with fluids and analgesia. It does not change the shape of the bone."
+    }
+   ],
+   "why": "Sickled cells block the small vessels to the femoral head and the bone dies. The result is chronic pain on weight bearing, a limp and later collapse of the head. Hips and shoulders are the typical sites, and it is common in patients from the Eastern region.",
+   "key": "SCD + chronic hip pain + limp + no fever = avascular necrosis of the femoral head.",
+   "slides": [
+    15,
+    16,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p049b-31",
+    "b4-p050a-42"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman with thalassemia intermedia has been transfused only a few times. A chest X-ray for a mild cough shows smooth lobulated masses on both sides of the thoracic spine. She has no fever or weight loss. Hb is 7.9 g/dL. What is the most likely nature of these masses?",
+   "correct": "Extramedullary hematopoiesis",
+   "wrong": [
+    {
+     "t": "Tuberculous paraspinal abscess",
+     "why": "Spinal tuberculosis can cause this, but fever, weight loss and bone destruction would be expected."
+    },
+    {
+     "t": "Non-Hodgkin lymphoma",
+     "why": "Nodes can look lobulated, but nothing here suggests it, and her disease explains the finding."
+    },
+    {
+     "t": "Posterior neurogenic tumor",
+     "why": "This is usually a single mass on one side, and it is not linked with chronic anemia."
+    }
+   ],
+   "why": "In poorly transfused thalassemia, chronic anemia drives blood formation outside the marrow. It occurs in the liver and spleen and also beside the spine. Transfusion aims to prevent or reduce this process.",
+   "key": "Thalassemia + paraspinal masses = extramedullary hematopoiesis; better transfusion reduces it.",
+   "slides": [
+    38,
+    44,
+    48,
+    49
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p050a-46",
+    "b4-p050a-44"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man with sickle cell disease is admitted with a painful crisis of the ribs and back. He breathes shallowly because of pain. Temperature, SpO2 and chest X-ray are normal. He receives opioids, fluids and enoxaparin. Which added measure lowers his risk of acute chest syndrome during this admission?",
+   "correct": "Regular incentive spirometry",
+   "wrong": [
+    {
+     "t": "Elective exchange transfusion",
+     "why": "It is used to treat severe acute chest syndrome, not as routine prevention in a simple crisis."
+    },
+    {
+     "t": "Continuous mask oxygen",
+     "why": "Oxygen corrects hypoxemia, but his SpO2 is normal and it does not open the lung bases."
+    },
+    {
+     "t": "Prophylactic antibiotics",
+     "why": "Antibiotics are given as required for suspected infection. He has no fever or infiltrate."
+    }
+   ],
+   "why": "Rib and back pain make breathing shallow, so the lung bases collapse and local hypoxia increases sickling. Deep breathing with an incentive spirometer reduces the risk. Enoxaparin is given for a different reason: SCD is a hypercoagulable state.",
+   "key": "Admitted SCD patient: analgesia + hydration + incentive spirometry (prevents ACS) + LMWH (prevents VTE).",
+   "slides": [
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man from Qatif has sickle cell disease with the Arab-Indian haplotype. His friend from the Western region has the Benin haplotype. Compared with his friend, which finding is more likely in this man?",
+   "correct": "Large spleen persisting into adult life",
+   "wrong": [
+    {
+     "t": "Early loss of the spleen by infarction",
+     "why": "Early autosplenectomy is typical of the Benin haplotype in the Western region."
+    },
+    {
+     "t": "Repeated attacks of chest syndrome",
+     "why": "Recurrent acute chest syndrome is more frequent in the Western region."
+    },
+    {
+     "t": "Lower baseline fetal hemoglobin",
+     "why": "The Arab-Indian haplotype has a higher HbF, which is one reason for the milder course."
+    }
+   ],
+   "why": "In the Eastern region, HbF is higher and alpha thalassemia is often inherited together with SCD. The disease is milder, with fewer strokes and less acute chest syndrome. The spleen survives longer, but avascular necrosis of the hip is common.",
+   "key": "Eastern SCD (Arab-Indian): high HbF, milder, late splenomegaly, AVN. Western (Benin): severe, early autosplenectomy, stroke, ACS.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old woman with sickle cell disease has pneumococcal sepsis. She takes no regular medication and does not remember any vaccines. On examination the spleen is not palpable. What is the main reason that she is highly susceptible to this infection?",
+   "correct": "Functional asplenia",
+   "wrong": [
+    {
+     "t": "Chronic neutropenia",
+     "why": "White cells are usually normal or high in SCD. Low counts may occur with hydroxyurea, which she does not take."
+    },
+    {
+     "t": "Complement deficiency",
+     "why": "This inherited defect mainly causes repeated meningococcal infection and is not part of SCD."
+    },
+    {
+     "t": "Transfusional iron overload",
+     "why": "It is a complication of many transfusions and damages organs, but does not explain this risk."
+    }
+   ],
+   "why": "Repeated sickling destroys the working tissue of the spleen, which normally clears encapsulated bacteria. This is why vaccines against pneumococcus, meningococcus, Haemophilus influenzae type b, influenza and hepatitis B are a cornerstone of prevention.",
+   "key": "SCD = functional asplenia: vaccinate against pneumococcus, meningococcus and Hib.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old girl with beta thalassemia major is transfused every month and has started an iron chelator. She has no symptoms, and her heart and liver tests are normal. Which test is used for serial monitoring of her iron stores?",
+   "correct": "Serum ferritin level",
+   "wrong": [
+    {
+     "t": "Cardiac and liver MRI",
+     "why": "MRI measures organ iron. It is used when there are signs of organ injury and ferritin rises significantly."
+    },
+    {
+     "t": "Serum iron and TIBC",
+     "why": "These help to diagnose iron deficiency, but they do not follow the total iron load well."
+    },
+    {
+     "t": "Bone marrow iron stain",
+     "why": "This is invasive and does not show iron in the heart or liver."
+    }
+   ],
+   "why": "Repeated transfusions bring iron that the body cannot remove, so chelation and regular checks are needed. Ferritin is simple to repeat and shows the trend. MRI estimates of liver or cardiac iron are added when organ damage is suspected.",
+   "key": "Transfused thalassemia: follow ferritin serially; MRI for heart or liver iron when organ injury is suspected.",
+   "slides": [
+    49,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

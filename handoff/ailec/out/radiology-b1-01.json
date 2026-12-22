@@ -1,0 +1,616 @@
+{
+ "lecture_id": "radiology-b1-01",
+ "title": "Introduction to radiology",
+ "slide_count": 114,
+ "questions": [
+  {
+   "stem": "A 19-year-old man twists his ankle at football and comes to a small health centre. There is bony tenderness, and the doctor suspects a fracture. A plain radiograph is chosen as the first test. What is the best reason for this choice?",
+   "correct": "It is fast, cheap and easy to find",
+   "wrong": [
+    {
+     "t": "It shows deep soft tissues clearly",
+     "why": "Plain films are poor for deep structures and cannot characterise soft tissue; CT or MRI does this."
+    },
+    {
+     "t": "It gives a three-dimensional view",
+     "why": "A plain film is only two-dimensional (AP and lateral); CT gives three dimensions."
+    },
+    {
+     "t": "It works without good positioning",
+     "why": "The opposite is true: plain films need proper positioning and technique."
+    }
+   ],
+   "why": "The question is about a simple bone injury in a small centre. Plain radiography is widely available, low cost and quick, and it shows bone well. Its limits are two dimensions, poor soft tissue detail and the need for correct positioning.",
+   "key": "Plain X-ray = available, cheap, quick, good for bone; weak for soft tissue and deep structures.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p013-q35"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman has progressive leg weakness, and disease of the spinal cord is suspected. She is stable, and MRI is chosen instead of CT. Which property of MRI is its main advantage here?",
+   "correct": "Excellent contrast resolution",
+   "wrong": [
+    {
+     "t": "Short scanning time per patient",
+     "why": "MRI is time consuming; CT is the quick one."
+    },
+    {
+     "t": "Low cost of each examination",
+     "why": "MRI is expensive. Plain X-ray is the low-cost test."
+    },
+    {
+     "t": "Easy use in unstable trauma",
+     "why": "MRI is not practical in trauma patients; CT is used there."
+    }
+   ],
+   "why": "The spinal cord is soft tissue, so the test must separate tissues that look alike. MRI has excellent contrast resolution, uses no ionizing radiation and is the best modality for neuro and musculoskeletal imaging. Its weak points are cost, long scan time and poor use in trauma.",
+   "key": "MRI: excellent contrast resolution, no ionizing radiation, but slow, expensive and not for trauma.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p015-q44",
+    "pr-rad2-p015-q2",
+    "pr-rad2-p031-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man has a suspected brain metastasis, and an MRI of the brain is requested. The radiographer goes through the safety checklist before the scan. Which item in his history is a contraindication to the MRI?",
+   "correct": "Implanted cardiac pacemaker",
+   "wrong": [
+    {
+     "t": "Severe allergy to shellfish",
+     "why": "This is asked about before iodinated contrast, not before entering the magnet."
+    },
+    {
+     "t": "Chest X-ray last week",
+     "why": "MRI uses no ionizing radiation, and a previous X-ray does not matter."
+    },
+    {
+     "t": "Well-controlled asthma",
+     "why": "Severe asthma is a relative contraindication to iodinated contrast, not to MRI."
+    }
+   ],
+   "why": "MRI uses a large magnet. The lecture lists pacemakers, metallic implants and claustrophobia as reasons not to do it. The other items belong to the screening questions for iodinated contrast or are not important.",
+   "key": "Before MRI ask about pacemaker, metal implants and claustrophobia.",
+   "slides": [
+    23,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p028-q22"
+   ],
+   "note": "Some modern pacemakers are 'MR-conditional' and can be scanned under a special protocol (HRS 2017 consensus). For the exam, pacemaker = contraindication."
+  },
+  {
+   "stem": "A 45-year-old woman is worried about her brain MRI. She asks how the machine makes the pictures and if it uses X-rays. Which statement best describes how MRI images are produced?",
+   "correct": "A magnet aligns protons, which then give a signal",
+   "wrong": [
+    {
+     "t": "An X-ray beam rotates around the patient in slices",
+     "why": "This is CT, which gives cross-sectional images with ionizing radiation."
+    },
+    {
+     "t": "A transducer receives sound reflected from tissue",
+     "why": "This is ultrasound."
+    },
+    {
+     "t": "A camera detects photons from an injected tracer",
+     "why": "This is nuclear medicine, where a gamma camera makes the image."
+    }
+   ],
+   "why": "MRI needs a large magnet that lines up the protons in the tissue. The signal from these protons is turned into images by computer, and it depends on the water content of the tissue. No ionizing radiation is used.",
+   "key": "MRI = magnet + protons (water); CT = rotating X-ray; US = reflected sound; NM = gamma camera.",
+   "slides": [
+    21,
+    12,
+    18,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p012-q7",
+    "pr-rad3-p028-q20",
+    "pr-rad3-p029-q25"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old woman who is 22 weeks pregnant has right upper abdominal pain after fatty meals. She has no fever and her vital signs are normal. Which imaging test should be done first?",
+   "correct": "Ultrasound of the abdomen",
+   "wrong": [
+    {
+     "t": "CT abdomen with contrast",
+     "why": "CT gives a higher radiation dose, so it is avoided when a test without radiation can answer the question."
+    },
+    {
+     "t": "Supine abdominal X-ray",
+     "why": "It exposes the fetus to ionizing radiation and shows soft tissue poorly."
+    },
+    {
+     "t": "Nuclear medicine scan",
+     "why": "A radioactive tracer is injected, so the mother and fetus receive radiation."
+    }
+   ],
+   "why": "In pregnancy the first step to limit exposure is to use a test without ionizing radiation, which means ultrasound or MRI. Ultrasound is also real time and good for obstetric patients and for cystic and solid structures.",
+   "key": "Pregnant patient: start with ultrasound (then MRI); avoid ionizing radiation.",
+   "slides": [
+    13,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p006-q13",
+    "pr-rad2-p032-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old woman with breast cancer has a bone scan after injection of a radioactive tracer. It shows increased uptake in two ribs. She fell on that side one month ago, so an X-ray of the ribs is requested to explain the uptake. Which limitation of nuclear medicine makes the extra X-ray necessary?",
+   "correct": "Low specificity",
+   "wrong": [
+    {
+     "t": "Low sensitivity",
+     "why": "The opposite: nuclear medicine is very sensitive for abnormalities, so it finds them early."
+    },
+    {
+     "t": "Lack of functional data",
+     "why": "Showing function is a strength of nuclear medicine (for example PET and cardiac scans)."
+    },
+    {
+     "t": "Lack of radiation",
+     "why": "It uses radiation from the injected tracer, and the dose can be high."
+    }
+   ],
+   "why": "Uptake shows that something is abnormal but not what it is: a healing fracture and a metastasis can both take up the tracer. Nuclear medicine has high sensitivity but low specificity and poor contrast resolution. The gamma camera receives photons from the injected radioactive substance.",
+   "key": "Nuclear medicine: high sensitivity, low specificity; image comes from a gamma camera.",
+   "slides": [
+    24,
+    25,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p007-q16",
+    "pr-rad1-p007-q19",
+    "pr-rad1-p008-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A worker is exposed to radiation several times in an industrial plant. The doctor explains that most possible effects appear only above a threshold dose, but one is a matter of chance and has no safe threshold. Which effect does the doctor mean?",
+   "correct": "Lymphoma",
+   "wrong": [
+    {
+     "t": "Cataract",
+     "why": "Cataract is deterministic: it needs a threshold dose."
+    },
+    {
+     "t": "Skin rash",
+     "why": "Skin reaction is deterministic and is not seen below its threshold."
+    },
+    {
+     "t": "Fibrosis",
+     "why": "Tissue fibrosis is deterministic and depends on the dose."
+    }
+   ],
+   "why": "Cancer and genetic effects are stochastic: the probability rises with exposure, but there is no threshold. Skin rash, cataract, fibrosis and effects on blood cells are deterministic: they occur only after a certain dose.",
+   "key": "Stochastic = chance = cancer and genetic effects. Deterministic = threshold = skin, lens, fibrosis, blood.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p016-q48",
+    "pr-rad2-p015-q3",
+    "pr-rad2-p032-q5"
+   ],
+   "note": "The slide says stochastic effects are 'independent on dose'. This means the severity; the probability does increase with dose, as the same slide says."
+  },
+  {
+   "stem": "During a long fluoroscopy procedure, a nurse stands 1 metre from the radiation source. The radiologist asks the nurse to step back to 2 metres. The exposure time and lead apron stay the same. What happens to the nurse's exposure?",
+   "correct": "It falls to about one quarter",
+   "wrong": [
+    {
+     "t": "It falls to about one half",
+     "why": "This would be true if exposure fell in a simple line with distance, but it follows the square of distance."
+    },
+    {
+     "t": "It falls to about one tenth",
+     "why": "A 90% reduction is what the lecture gives for the lead apron, not for doubling the distance."
+    },
+    {
+     "t": "It stays about the same",
+     "why": "Distance is one of the three main ways to reduce exposure."
+    }
+   ],
+   "why": "Exposure is inversely proportional to the square of the distance. When the distance is doubled, exposure becomes 1/(2 x 2), which is one quarter. The three principles are short time, long distance and shielding.",
+   "key": "Time short, distance long, shielding on. Double the distance = one quarter of the exposure.",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has an upper gastrointestinal study. The radiologist wants an agent that absorbs more X-rays than soft tissue, so that the lumen looks white on the film. Which agent should be used?",
+   "correct": "Barium sulphate",
+   "wrong": [
+    {
+     "t": "Carbon dioxide",
+     "why": "CO2 is a negative agent; it looks dark because X-rays pass through it easily."
+    },
+    {
+     "t": "Plain water",
+     "why": "The lecture lists water with the negative agents."
+    },
+    {
+     "t": "Room air",
+     "why": "Air is a negative agent; it is used to distend the bowel in double contrast studies."
+    }
+   ],
+   "why": "Positive agents look white: barium sulphate (non-iodinated) and the iodinated agents. Negative agents are air, CO2 and water. A double contrast barium enema uses both: barium coats the wall and air distends the lumen.",
+   "key": "Positive = barium and iodine. Negative = air, CO2, water.",
+   "slides": [
+    43,
+    44,
+    49
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p007-q14",
+    "pr-rad3-p006-q16",
+    "pr-rad4-p008-q15",
+    "pr-rad4-p013-q28"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man has chronic diarrhoea and weight loss, and disease of the terminal ileum is suspected. He drinks barium, and films are taken at intervals until the barium reaches the caecum. What is the name of this study?",
+   "correct": "Barium follow-through",
+   "wrong": [
+    {
+     "t": "Double-contrast enema",
+     "why": "Barium is given through the rectum to study the large bowel."
+    },
+    {
+     "t": "Oesophageal swallow",
+     "why": "This study looks at the oesophagus only."
+    },
+    {
+     "t": "Upper GI barium meal",
+     "why": "This study is for the stomach and stops before the small bowel is followed."
+    }
+   ],
+   "why": "The barium is taken by mouth and followed through the small bowel to the caecum, so this is a follow-through. The name of each barium study tells you the part examined: swallow for oesophagus, meal for stomach, enema for large bowel.",
+   "key": "Swallow = oesophagus, meal = stomach, follow-through = small bowel, enema = colon.",
+   "slides": [
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p017-q9",
+    "pr-rad3-p020-q9"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Five minutes after an injection of iodinated contrast for CT, a 40-year-old woman has itchy wheals on her trunk and a slight wheeze. She speaks normally. Blood pressure is 124/78 mmHg and SpO2 is 97%. How should this reaction be graded?",
+   "correct": "Moderate: treat, but no intensive care",
+   "wrong": [
+    {
+     "t": "Mild: watch, with no treatment needed",
+     "why": "Mild reactions are hot flush and vomiting; urticaria with wheeze needs treatment."
+    },
+    {
+     "t": "Severe: treat, with intensive care",
+     "why": "Severe means respiratory or cardiac arrest; this patient is stable."
+    },
+    {
+     "t": "Expected: an effect of all contrast",
+     "why": "A warm feeling is common, but wheals and wheeze are an allergic reaction."
+    }
+   ],
+   "why": "Urticaria and slight wheezing or bronchospasm are moderate reactions. They need treatment but not intensive care. A doctor must be present when contrast is given because a reaction can become severe.",
+   "key": "Contrast reaction: flush/vomiting = mild; urticaria/wheeze = moderate; arrest = severe.",
+   "slides": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man has a routine erect chest X-ray. He stands with the front of his chest against the detector and his hands on his hips. The heart size on the film is close to its true size. Where was the X-ray tube?",
+   "correct": "Behind the patient",
+   "wrong": [
+    {
+     "t": "In front of the patient",
+     "why": "Then the film would be AP, as in portable films of bed-bound patients, and the heart looks bigger."
+    },
+    {
+     "t": "On the patient's left",
+     "why": "A tube at the side gives a lateral view, with the arms raised."
+    },
+    {
+     "t": "On the patient's right",
+     "why": "A tube at the side gives a lateral view, not a frontal one."
+    }
+   ],
+   "why": "The chest touches the detector, so the beam enters from the back and leaves from the front: a PA (posteroanterior) view. The heart is near the detector and is magnified less. In an AP film the tube is in front and the heart looks larger.",
+   "key": "PA: tube behind, chest on detector, true heart size. AP: tube in front, heart looks big.",
+   "slides": [
+    9,
+    59,
+    66
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p017-q49",
+    "pr-rad1-p017-q51",
+    "pr-rad1-p020-q61"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man has a PA erect chest X-ray before surgery. Both diaphragms are high, the lung bases look crowded and hazy, and the heart looks wide. The medial ends of the clavicles are equally far from the midline, and the thoracic disc spaces are just visible behind the heart. A repeat film is normal. What was wrong with the first film?",
+   "correct": "Poor inspiration",
+   "wrong": [
+    {
+     "t": "Patient rotation",
+     "why": "The clavicles are equally far from the midline, so the patient was centred."
+    },
+    {
+     "t": "Low penetration",
+     "why": "Disc spaces just visible through the heart mean the exposure was correct."
+    },
+    {
+     "t": "AP projection",
+     "why": "The film was a PA view; AP also enlarges the heart but would not explain the high diaphragms."
+    }
+   ],
+   "why": "An expiratory film shows high diaphragms, crowded lung bases and a heart that looks bigger than it is. It can be mistaken for basal disease or cardiomegaly. A good film is PA, erect, in full inspiration, centred and correctly exposed.",
+   "key": "Expiratory film = high diaphragm, crowded bases, falsely big heart.",
+   "slides": [
+    61,
+    62,
+    64,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p029-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old woman has fever, cough and chest pain for three days. Her PA chest X-ray shows an opacity in the lower half of the right lung. The right heart border cannot be seen, but the right diaphragm is sharp. Where is the consolidation?",
+   "correct": "Right middle lobe",
+   "wrong": [
+    {
+     "t": "Right lower lobe",
+     "why": "A lower lobe lesion touches the diaphragm, so the diaphragm outline is lost and the heart border stays."
+    },
+    {
+     "t": "Right upper lobe",
+     "why": "The upper lobe lies above the horizontal fissure and touches the upper mediastinum."
+    },
+    {
+     "t": "Left lingula",
+     "why": "The lingula touches the left heart border, not the right."
+    }
+   ],
+   "why": "This is the silhouette sign: a border disappears when an opacity of the same density touches it. The right middle lobe lies against the right heart border. The right lower lobe lies against the diaphragm, which is still sharp here.",
+   "key": "Right heart border lost = middle lobe; diaphragm lost = lower lobe; left heart border lost = lingula.",
+   "slides": [
+    70,
+    75,
+    79,
+    90
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p027-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A student looks at a normal PA chest X-ray and names, from top to bottom, the structures that form the right border of the mediastinum and heart. Which structure should NOT be on this list?",
+   "correct": "Aortic arch",
+   "wrong": [
+    {
+     "t": "Right atrium",
+     "why": "It forms the lower right heart border."
+    },
+    {
+     "t": "Ascending aorta",
+     "why": "It lies on the right side, between the superior vena cava and the right atrium."
+    },
+    {
+     "t": "Superior vena cava",
+     "why": "It forms the upper right border."
+    }
+   ],
+   "why": "The aortic arch (aortic knuckle) makes the first bulge on the left side. Below it on the left are the aortopulmonary window, left pulmonary artery and left ventricle. The right border is made by the right-sided veins, ascending aorta and right atrium.",
+   "key": "Aortic knuckle is on the LEFT border; SVC and right atrium are on the right.",
+   "slides": [
+    75
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p005-q10",
+    "pr-rad1-p009-q24",
+    "b12-p311a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man is intubated in the ICU. He suddenly needs more oxygen. The portable chest X-ray shows a white left hemithorax. The trachea and heart are pulled to the left. What is the most likely diagnosis?",
+   "correct": "Left lung atelectasis",
+   "wrong": [
+    {
+     "t": "Massive left pleural effusion",
+     "why": "A large effusion also makes the side white, but it pushes the mediastinum to the other side."
+    },
+    {
+     "t": "Extensive left pneumonia",
+     "why": "Pneumonia has no volume loss, so the mediastinum is central or pushed away."
+    },
+    {
+     "t": "Left tension pneumothorax",
+     "why": "Air makes the side black, and the mediastinum is pushed to the opposite side."
+    }
+   ],
+   "why": "The key is the direction of the shift. In atelectasis there is volume loss, so the mediastinum moves toward the lesion. In pneumonia there is no volume loss and the shift is absent or to the other side. An air bronchogram can be seen in both.",
+   "key": "White side + shift toward it = collapse. White side + shift away = big effusion.",
+   "slides": [
+    84,
+    85,
+    93
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p020-q60",
+    "pr-rad1-p012-q31"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman has breathlessness for one week. The right lung base is dull on percussion. The erect chest X-ray shows an even white opacity at the right base. It hides the costophrenic angle, and its upper edge is curved and higher at the side. The trachea is central. What is the diagnosis?",
+   "correct": "Pleural effusion",
+   "wrong": [
+    {
+     "t": "Lower lobe pneumonia",
+     "why": "It gives a patchy opacity with air bronchogram, not a smooth curved upper edge."
+    },
+    {
+     "t": "Lower lobe collapse",
+     "why": "It gives volume loss with shift toward the lesion."
+    },
+    {
+     "t": "Hydropneumothorax",
+     "why": "Here the top of the fluid is a straight horizontal line, because air lies above it."
+    }
+   ],
+   "why": "On an erect film, free pleural fluid collects at the bottom, blunts the costophrenic angle and climbs the side wall as a meniscus. The trachea is central because the amount is moderate.",
+   "key": "Blunt costophrenic angle + curved upper edge (meniscus) = pleural effusion.",
+   "slides": [
+    94,
+    95
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p015-q43",
+    "pr-rad1-p024-q1",
+    "pr-rad1-p026-q6",
+    "pr-rad1-p031-q18"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man is brought in after a chest injury with severe breathlessness. Blood pressure is 80/50 mmHg. The right hemithorax is black without lung markings, with a small collapsed lung at the hilum. The heart and trachea are pushed to the left. What is the diagnosis?",
+   "correct": "Tension pneumothorax",
+   "wrong": [
+    {
+     "t": "Simple pneumothorax",
+     "why": "A simple pneumothorax does not push the mediastinum or cause shock."
+    },
+    {
+     "t": "Hydropneumothorax",
+     "why": "There is no air-fluid level on the film."
+    },
+    {
+     "t": "Left lung collapse",
+     "why": "This would pull the heart to the left, but the right side would still have lung markings."
+    }
+   ],
+   "why": "No lung markings on the right means air in the pleural space. The mediastinum is pushed away and the patient is in shock, so the air is under pressure. This is an emergency that must be decompressed at once.",
+   "key": "Black side, no lung markings, mediastinum pushed away = tension pneumothorax.",
+   "slides": [
+    96,
+    97
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p025-q4",
+    "pr-rad1-p035-q26"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man is ventilated after a road accident. A supine portable chest X-ray shows that the left costophrenic angle is unusually deep and dark compared with the right. No lung edge is seen at the apex. What does this finding suggest?",
+   "correct": "Left pneumothorax",
+   "wrong": [
+    {
+     "t": "Left pleural effusion",
+     "why": "On a supine film, fluid spreads behind the lung and makes the side grey, not dark."
+    },
+    {
+     "t": "Left lower atelectasis",
+     "why": "Collapse makes the base white and raises the diaphragm."
+    },
+    {
+     "t": "Pneumomediastinum",
+     "why": "Air is seen as dark lines along the heart and mediastinum, not in the costophrenic angle."
+    }
+   ],
+   "why": "When the patient lies flat, pleural air rises to the front and lower part of the chest, not to the apex. This makes the costophrenic angle look deep and black: the deep sulcus sign. It is easy to miss on ICU films.",
+   "key": "Supine film with a deep, dark costophrenic angle (deep sulcus sign) = pneumothorax.",
+   "slides": [
+    98,
+    99
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p009-q25",
+    "pr-rad1-p017-q52"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man is breathless after pleural fluid was drained from his right chest. The erect film shows a straight horizontal line across the right hemithorax, white below and black without lung markings above. The same level is seen on the lateral view. What is the diagnosis?",
+   "correct": "Hydropneumothorax",
+   "wrong": [
+    {
+     "t": "Pleural effusion",
+     "why": "Fluid alone has a curved upper edge; a straight level needs air above it."
+    },
+    {
+     "t": "Lung abscess",
+     "why": "An abscess has an air-fluid level inside a rounded cavity with a wall, not across the whole side."
+    },
+    {
+     "t": "Pneumomediastinum",
+     "why": "This is air around the heart and vessels, without a fluid level in the pleural space."
+    }
+   ],
+   "why": "A straight horizontal level that crosses the hemithorax means fluid and air together in the pleural space. The black area above has no lung markings because it is pleural air. Here air entered during the drainage.",
+   "key": "Straight air-fluid level across the pleural space = hydropneumothorax; curved edge = effusion.",
+   "slides": [
+    100,
+    101
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p019b"
+   ],
+   "note": ""
+  }
+ ]
+}

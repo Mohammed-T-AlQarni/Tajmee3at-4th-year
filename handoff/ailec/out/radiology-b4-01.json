@@ -1,0 +1,678 @@
+{
+ "lecture_id": "radiology-b4-01",
+ "title": "Breast imaging (parts 1 and 2)",
+ "slide_count": 89,
+ "questions": [
+  {
+   "stem": "A 58-year-old woman has a hard lump in the left breast. The mammogram shows a high-density irregular mass with fine lines radiating from its edge, distortion of the tissue around it and thickening of the skin over it. No biopsy has been done. Which BI-RADS category fits best?",
+   "correct": "BI-RADS 5",
+   "wrong": [
+    {
+     "t": "BI-RADS 3",
+     "why": "This is for a probably benign finding with about a 2% risk of cancer. A spiculated mass is far from that."
+    },
+    {
+     "t": "BI-RADS 4",
+     "why": "This is for a suspicious but less typical finding. Here every feature is classic for cancer (95% or more)."
+    },
+    {
+     "t": "BI-RADS 6",
+     "why": "This needs cancer already proven by histology, and no biopsy has been done yet."
+    }
+   ],
+   "why": "Lines radiating from the edge mean a spiculated margin. With high density, distortion and skin thickening, the chance of carcinoma is at least 95%. That is category 5, and the next step is histological confirmation.",
+   "key": "Spiculated mass + distortion + skin thickening = BI-RADS 5 (95% or more), then biopsy.",
+   "slides": [
+    35,
+    37,
+    47,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p015-q3",
+    "pr-rad4-p019-q16",
+    "pr-rad4-p032-q30"
+   ],
+   "note": "The slide table calls category 5 'probably malignant'. The ACR BI-RADS atlas wording is 'highly suggestive of malignancy'; the 95% figure is the same."
+  },
+  {
+   "stem": "A 35-year-old woman has a mobile lump in the left breast for 2 months. Mammogram shows a high-density round mass with some microlobulations. Ultrasound shows a slightly irregular hypoechoic solid mass, taller than wide, with a partly indistinct margin. The report says BI-RADS 4A. What is the best next step?",
+   "correct": "Core needle biopsy of the mass",
+   "wrong": [
+    {
+     "t": "Repeat ultrasound in 6 months",
+     "why": "Short-term follow-up is for category 3. Any category 4 lesion needs tissue."
+    },
+    {
+     "t": "Return to yearly screening",
+     "why": "Routine screening is for category 1 or 2, when nothing suspicious is seen."
+    },
+    {
+     "t": "Contrast MRI of both breasts",
+     "why": "MRI cannot replace histology and would only delay the diagnosis here."
+    }
+   ],
+   "why": "Category 4A means low suspicion, but the mass is not clearly benign. It is solid, not parallel to the skin and not fully circumscribed. The differential includes atypical fibroadenoma and phyllodes tumor, so a 14G core needle biopsy is done.",
+   "key": "BI-RADS 4 (even 4A) and 5 = histological confirmation, not follow-up.",
+   "slides": [
+    47,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p036-q43",
+    "pr-rad4-p032-q31"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old woman has a painless mobile breast lump. Ultrasound shows an oval, well-circumscribed, homogeneous hypoechoic solid mass lying parallel to the skin. The radiologist reads it as probably benign, BI-RADS 3. What should be recommended?",
+   "correct": "Follow-up imaging in 6 months",
+   "wrong": [
+    {
+     "t": "Core needle biopsy this week",
+     "why": "Histological confirmation is the rule for categories 4 and 5."
+    },
+    {
+     "t": "Routine screening from age 40",
+     "why": "No special follow-up is for category 2, a definitely benign finding such as a simple cyst."
+    },
+    {
+     "t": "Additional mammographic views",
+     "why": "More imaging is for category 0, when the assessment is incomplete."
+    }
+   ],
+   "why": "A smooth oval solid mass in a young woman is typical of a fibroadenoma. Category 3 means probably benign, with only about a 2% chance of carcinoma. A short-term check at 6 months shows that it is stable.",
+   "key": "BI-RADS 3 = probably benign (about 2%) = short-term follow-up in 6 months.",
+   "slides": [
+    47,
+    65
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p036-q41",
+    "pr-rad4-p040-q48",
+    "pr-rad4-p040-q49"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman without symptoms has her first screening mammogram. The CC view shows a small asymmetry that cannot be seen on the MLO view. The radiologist cannot decide if it is real and gives BI-RADS 0. What does she need now?",
+   "correct": "More imaging to finish the study",
+   "wrong": [
+    {
+     "t": "Core biopsy of the area of asymmetry",
+     "why": "Tissue is taken for category 4 or 5. Here it is not even clear that a lesion exists."
+    },
+    {
+     "t": "Follow-up mammogram after six months",
+     "why": "This is for category 3, which is a finished assessment of a probably benign finding."
+    },
+    {
+     "t": "Routine mammogram in one year's time",
+     "why": "This is for category 1 or 2. An unfinished assessment cannot wait a year."
+    }
+   ],
+   "why": "Category 0 means incomplete. The reader needs more information, such as spot compression or magnification views, ultrasound or old films for comparison. After that a final category is given.",
+   "key": "BI-RADS 0 = incomplete = additional views, ultrasound or prior images.",
+   "slides": [
+    22,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p036-q44"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman had a core biopsy of a right breast mass. It shows invasive ductal carcinoma. Before chemotherapy starts, she has a new mammogram that shows the same 3 cm spiculated mass. Which BI-RADS category should this report use?",
+   "correct": "BI-RADS 6",
+   "wrong": [
+    {
+     "t": "BI-RADS 5",
+     "why": "This was right before the biopsy. Once histology proves cancer, the category changes."
+    },
+    {
+     "t": "BI-RADS 4",
+     "why": "This is for a suspicious lesion that still needs histology."
+    },
+    {
+     "t": "BI-RADS 0",
+     "why": "This is for an incomplete assessment that needs more imaging or old films."
+    }
+   ],
+   "why": "The clue is that carcinoma is already proven by histology. Category 6 is used for imaging done after a positive biopsy and before treatment is finished. The patient goes on to oncology management.",
+   "key": "BI-RADS 5 looks like cancer; BI-RADS 6 is cancer proven by biopsy.",
+   "slides": [
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p036-q40"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman has a painful, mobile lump in the right breast. Ultrasound shows a 3 cm oval lesion with a thin smooth wall, no internal echoes, an orientation parallel to the skin and a bright band behind it. What are the diagnosis and BI-RADS category?",
+   "correct": "Simple cyst, BI-RADS 2",
+   "wrong": [
+    {
+     "t": "Simple cyst, BI-RADS 3",
+     "why": "The diagnosis is right, but a simple cyst is definitely benign and needs no 6-month check."
+    },
+    {
+     "t": "Fibroadenoma, BI-RADS 3",
+     "why": "A fibroadenoma is solid, so it has internal echoes (hypoechoic, not anechoic)."
+    },
+    {
+     "t": "Fibroadenoma, BI-RADS 2",
+     "why": "The lesion has no internal echoes and has posterior enhancement, so it is fluid, not solid."
+    }
+   ],
+   "why": "No internal echoes means anechoic, so the lesion is filled with fluid. Sound passes easily through fluid, which gives the bright band behind it (posterior enhancement). An oval, circumscribed, anechoic lesion is a simple cyst, which is benign.",
+   "key": "Anechoic + circumscribed + posterior enhancement = simple cyst = BI-RADS 2.",
+   "slides": [
+    49,
+    65,
+    66
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p034-q36",
+    "pr-rad4-p034-q37",
+    "pr-rad4-p039-q46",
+    "pr-rad4-p039-q47",
+    "pr-rad4-p028-q22"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old woman has a screening mammogram. It shows a 1.5 cm oval circumscribed mass filled with large, dense, popcorn-like calcifications. The rest of both breasts is normal, and she feels well. What is the best plan?",
+   "correct": "Continue routine yearly mammograms",
+   "wrong": [
+    {
+     "t": "Core biopsy of the calcified mass",
+     "why": "Biopsy is for suspicious forms such as fine pleomorphic or fine linear calcifications."
+    },
+    {
+     "t": "Repeat mammogram in 6 months",
+     "why": "This is for category 3. Popcorn calcification is typically benign, category 2."
+    },
+    {
+     "t": "Breast MRI with contrast",
+     "why": "MRI adds nothing when the mammogram already shows a typically benign pattern."
+    }
+   ],
+   "why": "Large coarse calcifications (macrocalcifications) are most likely benign, and the popcorn type is on the typically benign list. The finding is BI-RADS 2, which needs no action beyond normal screening.",
+   "key": "Popcorn calcification = typically benign = BI-RADS 2 = routine screening.",
+   "slides": [
+    39,
+    40,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p036-q42",
+    "pr-rad4-p015-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Four women have calcifications on their screening mammograms, and none of them has a mass. Which description is the most worrying for malignancy and should lead to a biopsy?",
+   "correct": "Tiny, hazy, amorphous grains in a cluster",
+   "wrong": [
+    {
+     "t": "Long parallel tracks along a blood vessel",
+     "why": "Tram-track lines are vascular calcification, which is typically benign."
+    },
+    {
+     "t": "Thin smooth rim around an oily lesion",
+     "why": "Rim (eggshell) calcification is typical of benign change such as fat necrosis."
+    },
+    {
+     "t": "Large rods pointing towards the nipple",
+     "why": "Large rod-like calcification lies in benign dilated ducts (plasma cell mastitis)."
+    }
+   ],
+   "why": "Microcalcifications are suspicious, while large coarse ones are most likely benign. The suspicious forms are amorphous, coarse heterogeneous and fine pleomorphic (4B) and fine linear or fine linear branching (4C). Vascular, rim and large rod-like forms are typically benign.",
+   "key": "Suspicious: amorphous, coarse heterogeneous, fine pleomorphic (4B); fine linear branching is the worst (4C).",
+   "slides": [
+    39,
+    41,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p015-q2",
+    "pr-rad4-p018-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 44-year-old woman comes for her first screening mammogram. She has no symptoms and no family history. Which images of each breast should be taken?",
+   "correct": "Craniocaudal and mediolateral oblique views",
+   "wrong": [
+    {
+     "t": "Craniocaudal and true lateral views",
+     "why": "The true lateral is an additional view used to solve a problem, not a standard screening view."
+    },
+    {
+     "t": "Mediolateral oblique and axillary views",
+     "why": "The axillary view is additional. The craniocaudal view is missing here."
+    },
+    {
+     "t": "Spot compression and magnification views",
+     "why": "These are supplementary views added in a diagnostic mammogram."
+    }
+   ],
+   "why": "She has no symptoms, so this is screening. Screening uses the two standard views, CC and MLO. A diagnostic study starts with the same two views and adds spot compression or magnification views when needed.",
+   "key": "Screening = CC + MLO. Diagnostic = CC + MLO + extra views.",
+   "slides": [
+    7,
+    22,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p006-q10",
+    "pr-rad4-p010-q19",
+    "pr-rad4-p024-q11"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "On one mammographic projection, a bright triangular band of muscle runs down from the upper corner of the image, and small lymph nodes are seen near it. Which part of the breast is best shown on this projection?",
+   "correct": "The axillary tail",
+   "wrong": [
+    {
+     "t": "The medial portion",
+     "why": "This is checked on the craniocaudal view and can be missed on this one."
+    },
+    {
+     "t": "The subareolar area",
+     "why": "This is examined on both standard views, so it does not favor this one."
+    },
+    {
+     "t": "The inner lower quadrant",
+     "why": "The inner half of the breast is best checked on the craniocaudal view."
+    }
+   ],
+   "why": "A long band of pectoral muscle with axillary nodes identifies the mediolateral oblique (MLO) view. It follows the breast tissue up into the axilla, so it shows the tail of Spence best. The CC view is the one for the medial breast.",
+   "key": "MLO = pectoral muscle + axillary tail (tail of Spence). CC = medial breast.",
+   "slides": [
+    3,
+    23,
+    24,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p004-q5",
+    "pr-rad4-p010-q20",
+    "pr-rad4-p037-q41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 43-year-old woman has a mammogram. Both breasts look almost completely white, and the report estimates that 85% of the breast is glandular tissue. No mass is seen. Which ACR density category is this?",
+   "correct": "Category D",
+   "wrong": [
+    {
+     "t": "Category A",
+     "why": "This is a fatty breast with less than 25% glandular tissue."
+    },
+    {
+     "t": "Category B",
+     "why": "This is scattered glandular tissue, 25-50%."
+    },
+    {
+     "t": "Category C",
+     "why": "This is a heterogeneously dense breast, 50-75%."
+    }
+   ],
+   "why": "More than 75% glandular tissue is extremely dense, category D. This matters because a white tumor is hard to see in white tissue, so sensitivity falls. Women with dense breasts also have a higher risk of breast cancer.",
+   "key": "ACR density: A under 25%, B 25-50%, C 50-75%, D over 75%.",
+   "slides": [
+    13,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p016-q6",
+    "pr-rad4-p018-q12"
+   ],
+   "note": "These percentages are used in the slides and past questions. The ACR BI-RADS 5th edition (2013) removed them and defines A-D by description: almost entirely fatty, scattered fibroglandular, heterogeneously dense and extremely dense. The letters stay the same."
+  },
+  {
+   "stem": "A 57-year-old woman started hormone replacement therapy 3 years ago. Her mammogram before treatment showed 30% glandular tissue in both breasts. Today it shows 65%, with no mass or calcification. How has her ACR density category changed?",
+   "correct": "From B to C",
+   "wrong": [
+    {
+     "t": "From A to B",
+     "why": "Category A is under 25%, so 30% was already B."
+    },
+    {
+     "t": "From A to C",
+     "why": "The new category is right, but the first mammogram was not A (under 25%)."
+    },
+    {
+     "t": "From B to D",
+     "why": "Category D needs more than 75% glandular tissue."
+    }
+   ],
+   "why": "30% lies in the B range (25-50%) and 65% lies in the C range (50-75%). After menopause glandular tissue normally shrinks and fat replaces it. Hormone replacement does the opposite and makes the breast denser.",
+   "key": "HRT raises breast density; age, menopause and the end of lactation lower it.",
+   "slides": [
+    29,
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p023-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Which structures in the breast hold up the parenchyma and give it its structural support?",
+   "correct": "Cooper's ligaments",
+   "wrong": [
+    {
+     "t": "Lactiferous ducts",
+     "why": "Ducts carry milk to the nipple. They do not support the breast."
+    },
+    {
+     "t": "Pectoralis fibers",
+     "why": "The breast lies over the pectoralis major, but the muscle is not its internal support."
+    },
+    {
+     "t": "Glandular lobules",
+     "why": "Lobules make milk and change in size with age and pregnancy."
+    }
+   ],
+   "why": "Cooper's ligaments are fibrous bands that run through the breast and support it. The lobes and lobules are the milk-producing part, and the ducts transport the milk.",
+   "key": "Cooper's (suspensory) ligaments = structural support of the breast.",
+   "slides": [
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p006-q11",
+    "pr-rad4-p011-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old woman finds a lump in the upper outer part of her right breast. It is soft, mobile and 2 cm wide. Her mother had breast cancer at 55, and she is very worried. What is the best first step?",
+   "correct": "Breast ultrasound, then biopsy if needed",
+   "wrong": [
+    {
+     "t": "Diagnostic mammogram, then ultrasound",
+     "why": "Mammography is not done routinely under age 30, and dense tissue would hide the lesion."
+    },
+    {
+     "t": "Contrast breast MRI, then core biopsy",
+     "why": "MRI is for high-risk screening and planning. It is not the first test for a lump."
+    },
+    {
+     "t": "Genetic testing, then breast ultrasound",
+     "why": "A gene test does not explain this lump, and imaging must not wait for it."
+    }
+   ],
+   "why": "Age is the clue. Ultrasound is the primary test in young, pregnant and lactating women. It uses no radiation, shows if the lump is cystic or solid, and guides a biopsy if one is needed. The family history does not change the first test.",
+   "key": "Under 30, pregnant or lactating with a breast problem: ultrasound first.",
+   "slides": [
+    54,
+    62,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p042-q53",
+    "pr-rad4-p043-q56",
+    "pr-rad4-p041-q52",
+    "pr-rad4-p028-q21",
+    "pr-rad4-p044-q62"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old woman noticed a firm 2 cm lump in the upper outer quadrant of her left breast 6 weeks ago. Her last mammogram, 3 years ago, was normal. No axillary nodes are felt. Which imaging should be done first?",
+   "correct": "Diagnostic mammogram",
+   "wrong": [
+    {
+     "t": "Screening mammogram",
+     "why": "Screening is only for women without symptoms. She has a lump."
+    },
+    {
+     "t": "Breast MRI with contrast",
+     "why": "MRI is an adjunct for high-risk screening or planning, not the first test."
+    },
+    {
+     "t": "Breast ultrasound alone",
+     "why": "Ultrasound first is for young, pregnant or lactating women. At her age it is added to the mammogram."
+    }
+   ],
+   "why": "She has a symptom, so she needs a diagnostic study, not screening. At 54, mammography is the primary modality. It includes the CC and MLO views, extra views as needed, and then ultrasound of the lump.",
+   "key": "Lump in an older woman: diagnostic mammogram first, with ultrasound added.",
+   "slides": [
+    7,
+    22,
+    88
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p027-q20",
+    "pr-rad4-p041-q51",
+    "pr-rad4-p036-q39",
+    "pr-rad4-p045-q66"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman has a diagnostic mammogram. It shows a 1.8 cm spiculated mass with microcalcifications in the right breast. Which imaging study should come next?",
+   "correct": "Ultrasound of the breast and axilla",
+   "wrong": [
+    {
+     "t": "Repeat mammogram after 6 months",
+     "why": "Waiting is for probably benign findings, not for a spiculated mass."
+    },
+    {
+     "t": "CT of the breast and chest wall",
+     "why": "CT is not part of the standard work-up of a breast mass."
+    },
+    {
+     "t": "Breast-specific gamma imaging",
+     "why": "This is listed as a future technique, not as a routine next step."
+    }
+   ],
+   "why": "Ultrasound is used to look further at a mammographic finding. It shows the solid mass, checks the axillary nodes and is the best modality to guide the biopsy that this lesion needs.",
+   "key": "Suspicious mammogram: targeted ultrasound next, which also guides the biopsy and checks the axilla.",
+   "slides": [
+    62,
+    64,
+    81,
+    88
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p045-q67"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has no breast symptoms. Her sister carries a BRCA1 mutation, and a risk model gives her a 28% lifetime risk of breast cancer. She has no contraindication to any test. Which yearly screening is recommended?",
+   "correct": "Mammogram and breast MRI",
+   "wrong": [
+    {
+     "t": "Mammogram and ultrasound",
+     "why": "Ultrasound is added for intermediate risk with dense breasts, or when MRI cannot be done."
+    },
+    {
+     "t": "Mammogram without other tests",
+     "why": "This is enough only for low risk (0-11%)."
+    },
+    {
+     "t": "Breast MRI without mammogram",
+     "why": "MRI is given together with mammography, not instead of it."
+    }
+   ],
+   "why": "A lifetime risk of 20% or more is high risk. A first-degree relative with a BRCA mutation also qualifies. These women have yearly MRI together with mammography, and ultrasound is the backup when MRI is not possible.",
+   "key": "Lifetime risk over 20%, BRCA, BRCA first-degree relative or chest radiation at age 10-30: yearly MRI + mammogram.",
+   "slides": [
+    75,
+    87
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p003-q1",
+    "pr-rad4-p013-q27",
+    "pr-rad4-p016-q4",
+    "pr-rad4-p018-q11"
+   ],
+   "note": "In the past papers the correct option was written as 'Mammography, ultrasound, MRI'. Choose the option that contains both mammography and MRI."
+  },
+  {
+   "stem": "A 45-year-old woman has a 25% lifetime risk of breast cancer and dense breasts. She has a cardiac pacemaker that is not safe for the MRI scanner. She has no symptoms. Which yearly screening is best for her?",
+   "correct": "Mammogram with breast ultrasound",
+   "wrong": [
+    {
+     "t": "Mammogram with breast MRI scan",
+     "why": "This would be the choice for her risk level, but the pacemaker is a contraindication."
+    },
+    {
+     "t": "Mammogram as the only test",
+     "why": "This is for low-risk women. She is at high risk and has dense breasts."
+    },
+    {
+     "t": "Breast ultrasound as the only test",
+     "why": "Ultrasound adds to mammography but does not replace it, and it can miss DCIS."
+    }
+   ],
+   "why": "Her risk is above 20%, so she would normally have MRI with mammography. Pacemakers, some aneurysm clips and claustrophobia prevent MRI. In that case screening ultrasound is added to the mammogram.",
+   "key": "High risk but cannot have MRI: mammogram + screening ultrasound.",
+   "slides": [
+    64,
+    72,
+    87
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p016-q4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 41-year-old woman of Ashkenazi Jewish descent comes for a check-up. Her father had pancreatic cancer and his sister had ovarian cancer. Her breast examination is normal. What is the most appropriate next step?",
+   "correct": "Genetic counseling and BRCA testing",
+   "wrong": [
+    {
+     "t": "Routine yearly mammograms only",
+     "why": "Standard screening ignores a history that meets the criteria for gene testing."
+    },
+    {
+     "t": "Gene testing if mammogram is abnormal",
+     "why": "The history alone qualifies her. A normal mammogram would not exclude a mutation."
+    },
+    {
+     "t": "Preventive removal of both breasts",
+     "why": "Preventive surgery is considered only after a mutation is found."
+    }
+   ],
+   "why": "Ashkenazi Jewish descent plus a personal or family history of breast, ovarian or pancreatic cancer qualifies for gene testing. BRCA1 carries a 50-80% risk and BRCA2 a 40-70% risk of breast cancer by age 70.",
+   "key": "Ashkenazi descent + breast, ovarian or pancreatic cancer in the family = BRCA counseling and testing.",
+   "slides": [
+    85,
+    86
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p005-q9",
+    "pr-rad4-p012-q26"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman asks when to start screening mammograms. Her mother was diagnosed with breast cancer at age 46, and no other relative is affected. She has no symptoms. At what age should she start?",
+   "correct": "At 36 years",
+   "wrong": [
+    {
+     "t": "At 40 years",
+     "why": "This is the start for women at average risk."
+    },
+    {
+     "t": "At 46 years",
+     "why": "Starting at the mother's age is too late. It should be 10 years before."
+    },
+    {
+     "t": "At 50 years",
+     "why": "This is later than even the average-risk start of 40."
+    }
+   ],
+   "why": "Yearly mammography starts at 40 for average risk. When a close relative had breast cancer, it starts 10 years before the youngest relative's age at diagnosis: 46 minus 10 is 36.",
+   "key": "Family history: start mammograms 10 years before the youngest relative's age at diagnosis.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman with silicone breast implants notices that her left breast has changed shape. MRI shows many thin, dark, curved lines floating inside the bright silicone of the left implant. What is the most likely diagnosis?",
+   "correct": "Rupture of the implant",
+   "wrong": [
+    {
+     "t": "Lymphoma of the breast",
+     "why": "Lymphoma causes skin thickening or enlarged nodes, not lines inside the silicone."
+    },
+    {
+     "t": "Infection of the implant",
+     "why": "Infection gives fever and redness. It does not make folded lines inside the implant."
+    },
+    {
+     "t": "Seroma behind the implant",
+     "why": "A seroma is fluid outside the implant. Here the silicone itself contains the lines."
+    }
+   ],
+   "why": "The floating curved lines are the collapsed implant shell lying in the silicone, called the linguine sign. MRI is the examination of choice when rupture of a silicone implant is suspected.",
+   "key": "Silicone implant rupture: MRI is the best test, and the linguine sign is the finding.",
+   "slides": [
+    71,
+    74
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has a screening mammogram. The MLO views show fine white specks in both axillary skin folds. She has no symptoms, and the breasts themselves are normal. The technologist remembers a step missed before the study. What most likely caused the specks?",
+   "correct": "Deodorant on the skin",
+   "wrong": [
+    {
+     "t": "Clothing over the breast",
+     "why": "Cloth also makes an artifact, but not fine specks like calcium in both armpits."
+    },
+    {
+     "t": "Poor breast compression",
+     "why": "Weak compression causes blur and overlap, not white specks."
+    },
+    {
+     "t": "Missing identity markers",
+     "why": "ID markers name the side and view. Leaving them out does not create specks."
+    }
+   ],
+   "why": "Deodorant and powder contain particles that look like calcifications on the image. They must be removed from the axilla and breast before the study. If this is missed, the skin is cleaned and the view is repeated.",
+   "key": "Remove deodorant and powder before a mammogram: they mimic calcifications.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

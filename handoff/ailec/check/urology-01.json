@@ -1,0 +1,27 @@
+{
+ "checked": 15,
+ "blind_correct": 15,
+ "changed": [
+  {
+   "q": 9,
+   "problem": "Tear was 'near the bladder neck'; EAU guidelines advise surgery when the bladder neck is involved, so open repair was defensible",
+   "fix": "Stem now places the tear in the front wall, away from the bladder neck; note added"
+  },
+  {
+   "q": 4,
+   "problem": "Note claimed EAU/AUA accept early repair within days; not found in the EAU text",
+   "fix": "Note rewritten from the EAU text (nephrostomy or JJ stent first)"
+  },
+  {
+   "q": 12,
+   "problem": "Note cited AUA, which could not be checked",
+   "fix": "Note now cites EAU only, with experienced staff in selected cases"
+  }
+ ],
+ "open": [
+  {
+   "q": 4,
+   "doubt": "Slide plan (nephrostomy, repair at 3-6 months) is kept as key; early repair within days is a real-life alternative that I could not confirm in a guideline"
+  }
+ ]
+}

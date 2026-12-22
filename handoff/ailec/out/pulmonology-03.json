@@ -1,0 +1,491 @@
+{
+ "lecture_id": "pulmonology-03",
+ "title": "Pneumonias",
+ "slide_count": 146,
+ "questions": [
+  {
+   "stem": "A 33-year-old man suddenly has a shaking chill, then high fever, right-sided chest pain on breathing and rusty sputum. Chest X-ray shows a uniform opacity filling the right upper lobe with air bronchograms. Which organism is most likely?",
+   "correct": "Streptococcus pneumoniae",
+   "wrong": [
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "It starts slowly with dry cough and myalgia, and signs of consolidation are uncommon."
+    },
+    {
+     "t": "Staphylococcus aureus",
+     "why": "Think of it after influenza or with IV drug use; it often gives cavities or many lobes."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "why": "It is seen more in chronic lung disease and does not give this classic sudden picture."
+    }
+   ],
+   "why": "Sudden rigor, pleuritic pain and rusty sputum are the classic history of pneumococcal pneumonia. A lobar opacity with air bronchograms also favours it. It is the most common bacterial cause of community-acquired pneumonia.",
+   "key": "Sudden rigor + pleuritic pain + rusty sputum + lobar consolidation = Streptococcus pneumoniae.",
+   "slides": [
+    26,
+    33,
+    37,
+    42,
+    59,
+    60
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p126b-39",
+    "b12-p128a-58",
+    "b3-p107b-44",
+    "pr-rad1-p009-q27"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old student in a dormitory has had fever, sore throat and dry cough for 12 days. He now has target-shaped skin lesions and pallor. Hemoglobin is 9 g/dL with a raised reticulocyte count and bilirubin. Which test is preferred to confirm the infection?",
+   "correct": "PCR of a respiratory sample",
+   "wrong": [
+    {
+     "t": "Serum cold agglutinin titer",
+     "why": "It fits with the hemolysis, but it is not specific for this organism."
+    },
+    {
+     "t": "Gram stain of the sputum",
+     "why": "This organism is not seen on Gram stain; pus cells appear without a clear organism."
+    },
+    {
+     "t": "Routine culture of sputum",
+     "why": "Culture is not useful for identifying this organism."
+    }
+   ],
+   "why": "A slow illness with dry cough in a closed community, with erythema multiforme and autoimmune hemolytic anemia, suggests Mycoplasma pneumoniae. Nucleic acid testing by PCR is the preferred test.",
+   "key": "Mycoplasma: young, dry cough, rash, hemolysis. Confirm with PCR, not cold agglutinins or Gram stain.",
+   "slides": [
+    85,
+    86,
+    88,
+    92
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p117f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old smoker returns from a hotel stay with 5 days of fever 40.2°C, headache, confusion and watery diarrhea, then cough. Pulse is 82/min. Sodium is 126 mmol/L and liver enzymes are mildly raised. X-ray shows opacities in two lobes. What is the most likely cause?",
+   "correct": "Legionella pneumophila",
+   "wrong": [
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "It is usually mild in young people; high fever, diarrhea and low sodium are not typical."
+    },
+    {
+     "t": "Chlamydia psittaci",
+     "why": "This follows contact with birds and is rare, under 1% of cases."
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "It gives sudden rigor and rusty sputum, not marked gut and brain symptoms."
+    }
+   ],
+   "why": "Hotel stay, smoking, very high fever with a relatively slow pulse, diarrhea, confusion and hyponatremia together point to Legionnaires' disease. It is acquired by inhaling aerosols from contaminated water. Check with urinary antigen and PCR or culture of lower airway samples.",
+   "key": "Pneumonia + diarrhea + confusion + low sodium + hotel or water exposure = Legionella. Send urinary antigen. Treat with azithromycin or a fluoroquinolone.",
+   "slides": [
+    33,
+    78,
+    79,
+    80,
+    82,
+    83
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p128a-57"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old woman with pneumonia is disoriented in time and place. Respiratory rate is 32/min, blood pressure 118/72 mmHg, temperature 38.9°C and urea 10 mmol/L. What are her CURB-65 score and the best place of care?",
+   "correct": "Score 4; admit and assess for ICU",
+   "wrong": [
+    {
+     "t": "Score 2; treat at home with tablets",
+     "why": "She has more than 2 points, and even a score of 2 usually favours admission."
+    },
+    {
+     "t": "Score 3; admit to a general ward",
+     "why": "This misses one point; count confusion, urea, respiratory rate and age."
+    },
+    {
+     "t": "Score 5; admit straight to the ICU",
+     "why": "Her blood pressure gives no point: systolic is not below 90 and diastolic is not below 60."
+    }
+   ],
+   "why": "She gets one point each for confusion, urea above 7 mmol/L, respiratory rate of 30 or more, and age 65 or more. A score of 3-5 needs hospital admission, and 4 or 5 should be assessed for intensive care. Fever is not part of the score.",
+   "key": "CURB-65: Confusion, Urea above 7, RR 30 or more, BP below 90/60, age 65 or more. 3-5 = admit; 4-5 = think ICU.",
+   "slides": [
+    121
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p118d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man is admitted to a ward with left lower lobe community-acquired pneumonia. He needs 2 L/min oxygen. Blood pressure is normal. He has no allergy, no recent antibiotics or hospital stay, and no previous resistant organisms. Which empirical treatment is best?",
+   "correct": "Ceftriaxone plus azithromycin",
+   "wrong": [
+    {
+     "t": "Vancomycin plus cefepime",
+     "why": "This covers MRSA and Pseudomonas; he has no risk factors for either."
+    },
+    {
+     "t": "Amoxicillin by mouth alone",
+     "why": "This is for outpatients without comorbidities."
+    },
+    {
+     "t": "Metronidazole plus gentamicin",
+     "why": "This does not cover pneumococcus or atypical organisms properly."
+    }
+   ],
+   "why": "This is non-severe pneumonia that needs a hospital bed. The standard choice is a beta-lactam such as ceftriaxone plus a macrolide. This covers pneumococcus and atypical organisms. A respiratory fluoroquinolone is an alternative.",
+   "key": "Inpatient CAP without resistance risk: beta-lactam (ceftriaxone) + macrolide (azithromycin).",
+   "slides": [
+    133,
+    135,
+    136
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p118c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old teacher has 3 days of fever and productive cough. Chest X-ray shows a small right lower lobe opacity. SpO2 is 97%, respiratory rate 18/min and blood pressure normal. She has no chronic illness or allergy. Viral tests are negative. What is the best treatment?",
+   "correct": "Oral amoxicillin at home",
+   "wrong": [
+    {
+     "t": "Oral levofloxacin at home",
+     "why": "Fluoroquinolones are kept for allergy or for comorbidities because of harm and resistance."
+    },
+    {
+     "t": "Oral amoxicillin with prednisolone",
+     "why": "Steroids are recommended only in severe pneumonia."
+    },
+    {
+     "t": "Intravenous ceftriaxone in hospital",
+     "why": "Her CURB-65 is 0, so she does not need admission."
+    }
+   ],
+   "why": "She is a low-risk outpatient with no comorbidity. High-dose amoxicillin or doxycycline alone is enough. Outpatients with comorbidities need a wider choice, such as amoxicillin-clavulanate plus a macrolide.",
+   "key": "Outpatient CAP, no comorbidity: amoxicillin or doxycycline alone. With comorbidity: amoxicillin-clavulanate or a cephalosporin + macrolide.",
+   "slides": [
+    133,
+    135,
+    136
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p118c",
+    "b12-p118d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman with community-acquired pneumonia is intubated and needs noradrenaline. She is already on ceftriaxone and azithromycin. Influenza and SARS-CoV-2 tests are negative, and she has no previous MRSA or Pseudomonas. Which treatment should be added?",
+   "correct": "Systemic corticosteroid",
+   "wrong": [
+    {
+     "t": "Intravenous vancomycin",
+     "why": "MRSA cover needs previous MRSA or recent admission with IV antibiotics."
+    },
+    {
+     "t": "Oral oseltamivir course",
+     "why": "The antiviral is for influenza, and her test is negative."
+    },
+    {
+     "t": "Intravenous meropenem",
+     "why": "This is for previous Pseudomonas or similar risk factors, which she does not have."
+    }
+   ],
+   "why": "Mechanical ventilation and need for vasopressors are the two major criteria, and either one defines severe pneumonia. In severe CAP, systemic corticosteroids are recommended with antibiotics. They should not be given in non-severe CAP.",
+   "key": "Severe CAP (ventilated, vasopressors, or 3 minor criteria): add systemic steroid. Non-severe CAP: no steroid.",
+   "slides": [
+    119,
+    131,
+    132,
+    135,
+    137,
+    138
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man vomits during a prolonged seizure. Chest X-ray on arrival is clear. Three hours later he is hypoxic with widespread new opacities in both lungs. He has no fever, and he had no cough before today. What is the most likely diagnosis?",
+   "correct": "Aspiration pneumonitis",
+   "wrong": [
+    {
+     "t": "Bacterial aspiration pneumonia",
+     "why": "Bacterial infection takes longer to develop, usually with fever and purulent sputum."
+    },
+    {
+     "t": "Hospital-acquired pneumonia",
+     "why": "This appears more than 48 hours after admission."
+    },
+    {
+     "t": "Pneumococcal lobar pneumonia",
+     "why": "This gives rigor, fever and one dense lobe, not both lungs within hours."
+    }
+   ],
+   "why": "Reduced consciousness with vomiting lets gastric contents reach the lungs. Extensive opacities within hours are typical of chemical injury, called aspiration pneumonitis. Bacterial infection may follow later.",
+   "key": "Vomiting + low consciousness + bilateral opacities within HOURS = aspiration pneumonitis (chemical).",
+   "slides": [
+    15,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p144a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man is admitted with an acute stroke. He is drowsy, his speech is slurred and his cough is weak. The nurse asks how to lower his risk of pneumonia. What should be done first?",
+   "correct": "Assess his swallowing before any oral intake",
+   "wrong": [
+    {
+     "t": "Start a five-day course of oral amoxicillin",
+     "why": "Routine preventive antibiotics are not part of stroke care; only comatose patients after emergency intubation get 24 hours."
+    },
+    {
+     "t": "Keep him lying flat for the first two days",
+     "why": "A flat position raises aspiration risk; he should be semi-recumbent."
+    },
+    {
+     "t": "Insert a tube and begin gastric feeding now",
+     "why": "Tube feeding itself is a risk factor for aspiration and does not come before assessment."
+    }
+   ],
+   "why": "Stroke impairs swallowing, cough and consciousness, so oral bacteria reach the lungs. Early swallow assessment and good oral care are the key preventive steps. Head positioning and early mobilisation also help.",
+   "key": "After stroke: swallow assessment + oral care + head up. Almost 1 in 10 stroke inpatients get pneumonia.",
+   "slides": [
+    15,
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman was recovering from influenza when she became much worse, with high fever, hemoptysis and hypotension. White cells are 2,100/µL. CT shows opacities in several lobes with cavities. Which organism best explains this picture?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "It is the most common bacterium after influenza, but cavities rarely develop."
+    },
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "It is usually mild and does not cause cavities or low white cells."
+    },
+    {
+     "t": "Legionella pneumophila",
+     "why": "It follows exposure to contaminated water, with gut and brain symptoms."
+    }
+   ],
+   "why": "Bacterial pneumonia after influenza is mainly due to pneumococcus and then S. aureus. Multilobar cavities and a low white cell count point to a necrotising, toxin-producing S. aureus.",
+   "key": "Post-influenza pneumonia with cavities and leukopenia = S. aureus (CA-MRSA).",
+   "slides": [
+    39,
+    49,
+    61,
+    68,
+    69,
+    97
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man with pneumonia still has fever of 39°C after 4 days of ceftriaxone and azithromycin. The right base is now stony dull. Ultrasound shows a moderate effusion with septations. What is the most appropriate next step?",
+   "correct": "Pleural fluid sampling",
+   "wrong": [
+    {
+     "t": "Repeat sputum culture",
+     "why": "This does not test the pleural space, which is the likely source of the fever."
+    },
+    {
+     "t": "Bronchoscopy with lavage",
+     "why": "This helps when an obstructing lesion or unusual organism is suspected, after the effusion is sampled."
+    },
+    {
+     "t": "Change to meropenem alone",
+     "why": "New antibiotics will not cure undrained pus."
+    }
+   ],
+   "why": "No improvement after 72 hours of proper antibiotics is non-responding pneumonia. Empyema is one of the most common causes, and septations suggest it. Fluid must be sampled for pH, LDH, protein, Gram stain and culture.",
+   "key": "Pneumonia not better after 72 hours + effusion: do thoracentesis to look for empyema.",
+   "slides": [
+    53,
+    62,
+    63,
+    140,
+    143
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p040a-43",
+    "b12-p026a-19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man with 60 pack-years had right upper lobe pneumonia treated with 7 days of antibiotics. Eight weeks later the opacity is still there. He has lost 5 kg but has no fever. What is the most appropriate next step?",
+   "correct": "Chest CT and bronchoscopy",
+   "wrong": [
+    {
+     "t": "A longer antibiotic course",
+     "why": "He has no fever, and repeating antibiotics only delays the diagnosis."
+    },
+    {
+     "t": "Repeat X-ray in six months",
+     "why": "Waiting is unsafe with weight loss and an opacity that does not clear."
+    },
+    {
+     "t": "Trial of oral prednisolone",
+     "why": "Steroids treat organizing pneumonia, but tissue is needed first."
+    }
+   ],
+   "why": "A non-infectious disease can look like pneumonia that does not resolve. In a heavy smoker with an upper lobe opacity, lung cancer is the main concern. CT and bronchoscopy with biopsy and lavage are used to find it.",
+   "key": "Smoker + upper lobe 'pneumonia' that does not clear = lung cancer until proven otherwise.",
+   "slides": [
+    143,
+    144
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p108a",
+    "pr-path1-p038-q27"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has been ventilated in the ICU for 6 days after head injury. He develops fever, purulent secretions and a new infiltrate. Before results come back, which organism should the first antibiotics cover?",
+   "correct": "Pseudomonas aeruginosa",
+   "wrong": [
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "This is the main cause of community-acquired pneumonia, not of infection after days in the ICU."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "why": "This is mostly a community organism in people with chronic lung disease."
+    },
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "This spreads by droplets in the community and affects young outpatients."
+    }
+   ],
+   "why": "Pneumonia that starts more than 48 hours after intubation is ventilator-associated pneumonia. The main organisms are P. aeruginosa, S. aureus and Enterobacteriaceae. Take bronchial aspirates and blood cultures first, then start antibiotics without delay.",
+   "key": "VAP = more than 48 h after intubation. Think P. aeruginosa, S. aureus, Enterobacteriaceae.",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old woman with type 2 diabetes comes for a routine visit. She has never had a pneumococcal vaccine and asks if she needs one. What is the best advice?",
+   "correct": "One dose of PCV20 now",
+   "wrong": [
+    {
+     "t": "One dose of PPSV23 now",
+     "why": "For a person never vaccinated, a conjugate vaccine is given first; PPSV23 alone is not enough."
+    },
+    {
+     "t": "No vaccine before age 65",
+     "why": "This applies only to healthy younger adults; diabetes is an indication."
+    },
+    {
+     "t": "PCV15 now, then no more",
+     "why": "PCV15 has to be followed by PPSV23 at least one year later."
+    }
+   ],
+   "why": "Adults aged 19-64 with a chronic condition such as diabetes should be vaccinated. Someone never vaccinated gets either PCV20 alone, or PCV15 followed by PPSV23 at least a year later.",
+   "key": "Never vaccinated + age 65 or more, or a chronic disease: PCV20 alone, OR PCV15 then PPSV23 after 1 year or more.",
+   "slides": [
+    114,
+    115
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Newer US advice (ACIP, October 2024) starts routine pneumococcal vaccination at age 50 and also accepts PCV21 alone. The answer here does not change."
+  },
+  {
+   "stem": "During a winter outbreak, a 60-year-old man has 6 days of fever, dry cough and worsening dyspnea. SpO2 is 88%. CT shows ground-glass opacities in the outer parts of both lower lobes. Which test will confirm the cause?",
+   "correct": "SARS-CoV-2 RT-PCR on a swab",
+   "wrong": [
+    {
+     "t": "Blood cultures from two sites",
+     "why": "These look for bacteremia, which is unlikely with this CT pattern."
+    },
+    {
+     "t": "Serum procalcitonin level",
+     "why": "It helps to decide on antibiotics but does not name the organism."
+    },
+    {
+     "t": "Pneumococcal urinary antigen",
+     "why": "This is used in severe CAP; pneumococcus gives lobar consolidation."
+    }
+   ],
+   "why": "Bilateral peripheral ground-glass opacities in an outbreak suggest COVID pneumonia. Imaging supports the diagnosis, but it is confirmed by finding the virus. Test for SARS-CoV-2 and influenza when these viruses are common in the community.",
+   "key": "Bilateral peripheral ground-glass opacities in an outbreak: confirm COVID with RT-PCR.",
+   "slides": [
+    47,
+    101,
+    102
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p110a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man with newly diagnosed HIV has a CD4 count of 110 cells/µL. He has no symptoms and his chest X-ray is normal. Kidney function and G6PD are normal. Which drug should be given to prevent Pneumocystis jirovecii pneumonia?",
+   "correct": "Trimethoprim-sulfamethoxazole",
+   "wrong": [
+    {
+     "t": "Azithromycin once a week",
+     "why": "This is used against Mycobacterium avium complex, not Pneumocystis."
+    },
+    {
+     "t": "Fluconazole once a day",
+     "why": "Pneumocystis is a fungus, but fluconazole does not work against it."
+    },
+    {
+     "t": "Amoxicillin-clavulanate daily",
+     "why": "This treats common bacteria and has no effect on Pneumocystis."
+    }
+   ],
+   "why": "Pneumocystis pneumonia affects people with weak immunity, such as those with HIV, transplants or immunosuppressive drugs. Trimethoprim-sulfamethoxazole is the main preventive drug. Alternatives are atovaquone, inhaled pentamidine and dapsone, which is avoided in G6PD deficiency.",
+   "key": "PJP prevention: TMP-SMX first. Dapsone is contraindicated in G6PD deficiency.",
+   "slides": [
+    94,
+    95
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p103a"
+   ],
+   "note": ""
+  }
+ ]
+}

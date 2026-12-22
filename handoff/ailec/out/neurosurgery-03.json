@@ -1,0 +1,594 @@
+{
+ "lecture_id": "neurosurgery-03",
+ "title": "Head trauma",
+ "slide_count": 83,
+ "questions": [
+  {
+   "stem": "A 19-year-old falls from a bicycle without a helmet. He loses consciousness for a minute, wakes and talks normally. Ninety minutes later he vomits and becomes drowsy. CT shows a temporal biconvex hyperdense collection that stops at the suture lines. Which vessel is most likely torn?",
+   "correct": "Middle meningeal artery",
+   "wrong": [
+    {
+     "t": "Cortical bridging veins",
+     "why": "Bridging veins cause a subdural hematoma, which is crescent-shaped and crosses sutures."
+    },
+    {
+     "t": "Middle cerebral artery",
+     "why": "This artery lies inside the subarachnoid space; injury would not give an extradural lens."
+    },
+    {
+     "t": "Small pial cortical vessels",
+     "why": "Tearing of pial vessels gives traumatic subarachnoid blood in the sulci and cisterns."
+    }
+   ],
+   "why": "Brief loss of consciousness, a lucid interval and then rapid decline is the classic story of epidural hematoma. The lens shape that does not cross sutures confirms it, because the dura is fixed there. The source is usually arterial, from the middle meningeal artery under the temporoparietal skull.",
+   "key": "EDH = lucid interval, biconvex, does not cross sutures, middle meningeal artery.",
+   "slides": [
+    59,
+    60,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p030c",
+    "b3-p030e",
+    "sh-neurosurgery-04",
+    "pr-path3-p007-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man is hit by a car. He is confused, with GCS 14 and equal reactive pupils. CT shows a right temporal epidural hematoma with a volume of 40 cm³ and a 4 mm midline shift. What is the best next step?",
+   "correct": "Craniotomy to evacuate the clot",
+   "wrong": [
+    {
+     "t": "Repeat CT after 6 hours in the ICU",
+     "why": "Observation is only for small hematomas without shift, thickness or deficit; this one is already above the limit."
+    },
+    {
+     "t": "Mannitol infusion until GCS is 15",
+     "why": "Mannitol is only a bridge to surgery when there are signs of herniation."
+    },
+    {
+     "t": "Burr-hole drainage under sedation",
+     "why": "Burr holes drain liquid chronic subdural blood; a fresh epidural clot is solid."
+    }
+   ],
+   "why": "An epidural hematoma larger than 30 cm³ must be removed whatever the GCS. A good GCS should not reassure you, because these patients can talk and then deteriorate. The outcome is good when the clot is evacuated before herniation.",
+   "key": "EDH > 30 cm³ = craniotomy regardless of GCS.",
+   "slides": [
+    60,
+    77
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p030e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man who drinks heavily is found on the floor. GCS is 12. CT shows a left hyperdense crescent-shaped collection, 13 mm thick, that crosses the sutures, with a midline shift of 7 mm. He takes no regular drugs. What is the most appropriate management?",
+   "correct": "Emergency surgical evacuation",
+   "wrong": [
+    {
+     "t": "Observation with repeat CT",
+     "why": "Observation may be used for thin acute collections without shift in a stable patient."
+    },
+    {
+     "t": "Burr-hole drainage next week",
+     "why": "Burr holes suit a symptomatic chronic subdural, when the clot has become liquid."
+    },
+    {
+     "t": "Mannitol without any surgery",
+     "why": "Osmotherapy lowers ICP for a short time but does not remove the mass."
+    }
+   ],
+   "why": "A crescent that crosses sutures is an acute subdural hematoma. Evacuation is indicated when thickness is over 10 mm or midline shift is over 5 mm, whatever the GCS. He passes both limits.",
+   "key": "Acute SDH: > 10 mm thick OR > 5 mm shift = evacuate now, any GCS.",
+   "slides": [
+    62,
+    63,
+    77
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p113c",
+    "sh-neurosurgery-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old woman on warfarin for atrial fibrillation falls at home. Four hours later she has right-sided weakness and GCS falls from 13 to 10. CT shows an acute left subdural hematoma with 9 mm midline shift. INR is 3.8. What is the best plan?",
+   "correct": "Vitamin K and PCC, with surgery in parallel",
+   "wrong": [
+    {
+     "t": "Vitamin K alone, with surgery once INR is normal",
+     "why": "Vitamin K is slow, and surgery should never wait for the INR to become normal."
+    },
+    {
+     "t": "Idarucizumab, with surgery the next morning",
+     "why": "Idarucizumab reverses dabigatran only, and a delay is dangerous."
+    },
+    {
+     "t": "Stop warfarin and repeat the CT after 24 hours",
+     "why": "She is deteriorating with a large shift, so observation is unsafe."
+    }
+   ],
+   "why": "Warfarin is reversed with IV vitamin K plus four-factor PCC; FFP is used if PCC is not available. She has a subdural hematoma with over 5 mm shift and is getting worse, so she needs an urgent craniotomy. Reversal and surgery go on at the same time.",
+   "key": "Warfarin + SDH: vitamin K 10 mg IV + 4F-PCC and operate in parallel, do not wait for the INR.",
+   "slides": [
+    61,
+    78
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p019a-17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 80-year-old man has had growing confusion and an unsteady gait for three weeks. He bumped his head on a door a month ago. CT shows a mixed-density crescent collection over the left hemisphere. What is the treatment of choice?",
+   "correct": "Burr-hole drainage",
+   "wrong": [
+    {
+     "t": "Decompressive craniectomy",
+     "why": "This is for refractory raised ICP after other treatment, mostly in severe TBI."
+    },
+    {
+     "t": "Dexamethasone for a week",
+     "why": "Steroids are not part of the management in this lecture and are harmful in acute severe TBI."
+    },
+    {
+     "t": "External ventricular drain",
+     "why": "An EVD drains CSF in hydrocephalus or IVH; it does not reach the subdural space."
+    }
+   ],
+   "why": "A slow decline over weeks with a mixed-density crescent is a chronic subdural hematoma. Brain atrophy in old age stretches the bridging veins, so a minor knock can tear them. A symptomatic chronic subdural is drained through burr holes.",
+   "key": "Old person + weeks of confusion + mixed-density crescent = chronic SDH: burr hole if symptomatic.",
+   "slides": [
+    62,
+    80
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p098-q143",
+    "pr-rad3-p018-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man arrives after a car crash. He opens his eyes only when his nail bed is pressed, makes incomprehensible sounds, and bends his arms in a decorticate posture. What are his GCS and the most appropriate action?",
+   "correct": "GCS 7, intubate now",
+   "wrong": [
+    {
+     "t": "GCS 8, intubate now",
+     "why": "This scores the motor response as 4 (withdrawal), but decorticate flexion is only 3."
+    },
+    {
+     "t": "GCS 9, observe closely",
+     "why": "This scores too high; 9-12 is moderate injury and would not fit eye 2, verbal 2, motor 3."
+    },
+    {
+     "t": "GCS 6, observe closely",
+     "why": "Decorticate posture is 3, not 2, and any score of 8 or less needs a protected airway."
+    }
+   ],
+   "why": "Eyes open to pain = 2. Incomprehensible sounds = 2. Abnormal flexion (decorticate) = 3. The total is 2 + 2 + 3 = 7, a severe injury. With GCS 8 or less the airway is not safe, so he should be intubated with cervical spine protection.",
+   "key": "E2 V2 M3 = 7. GCS 8 or less: intubate.",
+   "slides": [
+    25,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p112a",
+    "sh-neurosurgery-06",
+    "sh-neurosurgery-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman is examined after a fall from a ladder. She opens her eyes when spoken to, uses clear single words that do not fit the questions, and moves her hand to push away the examiner's painful stimulus. How severe is her brain injury?",
+   "correct": "Moderate, GCS 11",
+   "wrong": [
+    {
+     "t": "Moderate, GCS 10",
+     "why": "This counts the motor response as withdrawal (4), but pushing the stimulus away is localizing (5)."
+    },
+    {
+     "t": "Moderate, GCS 12",
+     "why": "This counts speech as confused (4), but words that do not fit the questions are inappropriate (3)."
+    },
+    {
+     "t": "Severe, GCS 8",
+     "why": "A score of 3-8 is severe; her responses add up to more than this."
+    }
+   ],
+   "why": "Eyes open to voice = 3. Inappropriate words = 3. Localizes pain = 5. The total is 3 + 3 + 5 = 11. A score of 9-12 is a moderate injury, which needs close observation.",
+   "key": "Confused sentences = V4, wrong words = V3, sounds = V2; localizes = M5, withdraws = M4.",
+   "slides": [
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p112a",
+    "sh-neurosurgery-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old man is brought after a high-speed crash. He has bruising around both eyes and clear fluid running from his nose. He is intubated and the stomach is distended. Which procedure must be avoided?",
+   "correct": "Nasogastric tube insertion",
+   "wrong": [
+    {
+     "t": "Orogastric tube insertion",
+     "why": "The mouth is the safe route for emptying the stomach in this patient."
+    },
+    {
+     "t": "Urinary catheter insertion",
+     "why": "A catheter is part of trauma care and is not affected by the skull fracture."
+    },
+    {
+     "t": "Head elevation to 30 degrees",
+     "why": "Raising the head helps venous drainage and is used to treat a CSF leak."
+    }
+   ],
+   "why": "Raccoon eyes with CSF rhinorrhea are signs of a basilar skull fracture. Battle sign and CSF otorrhea are the others. A tube passed through the nose may enter the skull through the fracture, so nasal instrumentation is avoided.",
+   "key": "Raccoon eyes, Battle sign, CSF from nose or ear = basilar fracture: nothing through the nose.",
+   "slides": [
+    11,
+    72
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p019a-16",
+    "sh-neurosurgery-05",
+    "pr-path3-p100-q147"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old man has been in coma since a high-speed crash. Pupils are equal and reactive. CT shows only two tiny hemorrhages at the gray-white junction, without mass effect. Which investigation best confirms the suspected diagnosis?",
+   "correct": "MRI with SWI or GRE sequences",
+   "wrong": [
+    {
+     "t": "Repeat CT with IV contrast",
+     "why": "Contrast does not show torn axons; CT may stay nearly normal."
+    },
+    {
+     "t": "CT angiography of the neck",
+     "why": "This looks for vessel dissection, suggested by focal deficits or neck injury."
+    },
+    {
+     "t": "Lumbar puncture with opening pressure",
+     "why": "It adds nothing here and is risky if ICP is raised."
+    }
+   ],
+   "why": "Coma that is out of proportion to the CT is the clue to diffuse axonal injury. Rapid acceleration, deceleration and rotation shear the axons at the gray-white junction, corpus callosum and brainstem. MRI with GRE or SWI and DTI shows it best.",
+   "key": "Deep coma + near-normal CT = DAI: MRI (GRE/SWI, DTI).",
+   "slides": [
+    9,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p019a-18"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man with a severe head injury is being watched in the emergency room. His blood pressure rises from 130/80 to 190/95 mmHg, his pulse falls from 90 to 46/min and his breathing becomes irregular. What does this change indicate?",
+   "correct": "Late raised ICP with brainstem compression",
+   "wrong": [
+    {
+     "t": "Hidden bleeding with hypovolemic shock",
+     "why": "Shock causes low blood pressure with a fast pulse, the opposite pattern."
+    },
+    {
+     "t": "Neurogenic shock from a cervical injury",
+     "why": "Neurogenic shock gives bradycardia with low blood pressure, not high."
+    },
+    {
+     "t": "Paroxysmal sympathetic hyperactivity",
+     "why": "This gives high blood pressure with tachycardia, fever and posturing."
+    }
+   ],
+   "why": "Hypertension, bradycardia and irregular respiration form the Cushing reflex. It is a late and ominous sign that ICP is very high and herniation is near. He needs immediate ICP-lowering measures, urgent CT and a neurosurgeon.",
+   "key": "Cushing reflex = high BP + low pulse + irregular breathing = late sign of raised ICP.",
+   "slides": [
+    13,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p031a",
+    "b3-p030d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man with a right temporal hematoma suddenly becomes less responsive. The right pupil is 7 mm and does not react; the left is 3 mm and reactive. The left arm is weak. Which type of herniation is occurring?",
+   "correct": "Uncal herniation",
+   "wrong": [
+    {
+     "t": "Subfalcine herniation",
+     "why": "The cingulate gyrus passes under the falx; it is often clinically silent."
+    },
+    {
+     "t": "Tonsillar herniation",
+     "why": "The cerebellar tonsils press on the medulla, giving cardiorespiratory failure."
+    },
+    {
+     "t": "Central herniation",
+     "why": "This gives a stepwise decline from top to bottom, without one early blown pupil."
+    }
+   ],
+   "why": "A fixed dilated pupil on the side of the lesion means the uncus of the temporal lobe is pressing on the third cranial nerve. Hemiparesis and coma follow. A blown pupil in a deteriorating patient is a surgical emergency.",
+   "key": "Uncal = same-side blown pupil (CN III); subfalcine = often silent; tonsillar = cardiorespiratory arrest.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path3-p014-q1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man with severe TBI is sedated and ventilated. MAP is 72 mmHg and ICP is 20 mmHg. He is euvolemic and the CT shows no lesion that needs surgery. What is the best way to reach the recommended cerebral perfusion pressure?",
+   "correct": "Start norepinephrine",
+   "wrong": [
+    {
+     "t": "Start a hypotonic infusion",
+     "why": "Hypotonic fluid enters the brain and makes cerebral edema worse."
+    },
+    {
+     "t": "Hyperventilate to PaCO2 25",
+     "why": "This constricts brain vessels and causes ischemia, so perfusion gets worse."
+    },
+    {
+     "t": "Accept it as adequate",
+     "why": "His CPP is 52 mmHg, below the target of 60-70 mmHg."
+    }
+   ],
+   "why": "CPP = MAP - ICP = 72 - 20 = 52 mmHg. The target is 60-70 mmHg. His volume is normal and ICP is below the treatment limit of 22 mmHg, so the MAP must be raised with a vasopressor. The lecture recommends norepinephrine.",
+   "key": "CPP = MAP - ICP, target 60-70 mmHg; norepinephrine supports it.",
+   "slides": [
+    17,
+    46,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man is seen two hours after a fall. He lost consciousness for a minute and has vomited three times since. He is now fully oriented, GCS 15, with no focal deficit. What is the most appropriate investigation?",
+   "correct": "CT head without contrast",
+   "wrong": [
+    {
+     "t": "CT head with IV contrast",
+     "why": "Contrast is bright on CT and can hide fresh blood."
+    },
+    {
+     "t": "MRI head without contrast",
+     "why": "MRI is slower and is kept for problem-solving, such as suspected axonal injury."
+    },
+    {
+     "t": "Skull X-ray, two views",
+     "why": "X-ray may show a fracture but misses bleeding inside the skull."
+    }
+   ],
+   "why": "Non-contrast CT is the first imaging test in head injury because it is fast and shows acute blood. In mild TBI a decision rule tells you who needs it. Two or more episodes of vomiting is a high-risk criterion in the Canadian CT Head Rule.",
+   "key": "Head injury imaging = CT without contrast; vomiting 2 or more times is a Canadian rule criterion.",
+   "slides": [
+    36,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p029b",
+    "pr-rad3-p029-q24",
+    "pr-rad3-p038-q64"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Four children, all under 2 years of age and behaving normally, are seen after minor falls. Under the PECARN rule, which finding is a reason to consider CT of the head?",
+   "correct": "A boggy swelling over the occiput",
+   "wrong": [
+    {
+     "t": "A firm swelling over the forehead",
+     "why": "A frontal scalp hematoma is not a PECARN criterion at this age."
+    },
+    {
+     "t": "A single vomit soon after the fall",
+     "why": "Vomiting is a criterion at 2 years and older, not under 2 years."
+    },
+    {
+     "t": "A clean cut on the scalp or eyebrow",
+     "why": "A simple laceration is not part of the rule."
+    }
+   ],
+   "why": "Under 2 years, the scalp hematoma that matters is the non-frontal one (occipital, parietal or temporal). Altered mental status, palpable skull fracture, loss of consciousness of 5 seconds or more and a severe mechanism are the other criteria. PECARN is made to avoid needless radiation.",
+   "key": "PECARN < 2 y: non-frontal hematoma, palpable fracture, LOC 5 s or more. From 2 y: basilar signs, LOC, vomiting, severe headache.",
+   "slides": [
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p017c",
+    "sh-neurosurgery-13"
+   ],
+   "note": "In the full PECARN rule, altered mental status or a palpable/basilar fracture means CT, while a non-frontal hematoma alone allows observation or CT."
+  },
+  {
+   "stem": "A 45-year-old man with severe TBI and a pelvic fracture develops a dilated left pupil while waiting for theatre. Blood pressure is 88/50 mmHg and serum sodium is 138 mEq/L. Which treatment for his raised ICP is most suitable?",
+   "correct": "Hypertonic saline",
+   "wrong": [
+    {
+     "t": "Mannitol bolus",
+     "why": "Mannitol is a diuretic and causes hypovolemia, which is dangerous at this blood pressure."
+    },
+    {
+     "t": "Dexamethasone IV",
+     "why": "Corticosteroids increase mortality in TBI and must not be given."
+    },
+    {
+     "t": "Half-normal saline",
+     "why": "This is hypotonic and makes brain edema worse."
+    }
+   ],
+   "why": "He has signs of herniation, so osmotherapy is indicated. Both mannitol and hypertonic saline lower ICP in minutes, but mannitol depletes volume. Hypertonic saline lowers ICP and also expands the circulation, so it is better in a hypotensive patient.",
+   "key": "Herniation + hypotension: choose hypertonic saline; mannitol causes hypovolemia (hold if osmolality > 320).",
+   "slides": [
+    53,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man has severe TBI with diffuse brain swelling. The team reviews his treatment. Which order should be cancelled because it increases mortality?",
+   "correct": "Methylprednisolone infusion",
+   "wrong": [
+    {
+     "t": "Levetiracetam for seven days",
+     "why": "This is the preferred seizure prophylaxis in severe TBI, given for 7 days."
+    },
+    {
+     "t": "Paracetamol to treat fever",
+     "why": "Fever raises brain metabolism and ICP, so it should be treated."
+    },
+    {
+     "t": "Propofol and fentanyl infusion",
+     "why": "Sedation and analgesia are an early step in controlling ICP."
+    }
+   ],
+   "why": "Corticosteroids are contraindicated in TBI because a large trial (CRASH) showed increased mortality. Steroids help the vasogenic edema around tumours, and students often mix the two. Prophylactic hypothermia and prolonged hyperventilation are also not recommended.",
+   "key": "No steroids in head trauma: they increase mortality (CRASH).",
+   "slides": [
+    51,
+    52,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman is admitted with GCS 6 after a road traffic accident. She has had no seizure. Which plan for seizure prevention is most appropriate?",
+   "correct": "Levetiracetam for 7 days",
+   "wrong": [
+    {
+     "t": "Levetiracetam for 6 months",
+     "why": "Prophylaxis beyond 7 days is not recommended; it does not prevent late epilepsy."
+    },
+    {
+     "t": "Phenytoin for 3 months",
+     "why": "Phenytoin is the alternative drug, and it would also be limited to 7 days."
+    },
+    {
+     "t": "No drug unless she has a seizure",
+     "why": "This is right for mild and moderate TBI, but her injury is severe."
+    }
+   ],
+   "why": "Prophylaxis is given in severe TBI (GCS 3-8) to prevent early seizures. Levetiracetam is preferred because it is safer than phenytoin. It is stopped after 7 days unless seizures occur.",
+   "key": "Severe TBI: levetiracetam for 7 days, then stop.",
+   "slides": [
+    52,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man falls backward and hits his occiput. GCS is 14. CT shows small mixed-density hemorrhages in both frontal lobes. The next day he becomes drowsy. What is the most likely reason?",
+   "correct": "Expansion of the contusions",
+   "wrong": [
+    {
+     "t": "Rebleeding from an aneurysm",
+     "why": "There is no sign of an aneurysm; the lesions are in the brain tissue opposite the blow."
+    },
+    {
+     "t": "Post-concussion syndrome",
+     "why": "This causes headache, dizziness and poor memory, without hemorrhage on CT or falling GCS."
+    },
+    {
+     "t": "Second impact syndrome",
+     "why": "This follows a second head injury while the patient still has symptoms from the first."
+    }
+   ],
+   "why": "Frontal and temporal lesions after a blow to the back of the head are contrecoup contusions. They often grow over 24-72 hours, called blossoming. Serial examination and a repeat CT are needed when the patient gets worse.",
+   "key": "Contusions are frontal and temporal and can blossom over 24-72 h: repeat the CT if worse.",
+   "slides": [
+    65,
+    69
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p030b",
+    "pr-path3-p026-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 17-year-old football player is briefly confused after a collision. CT is normal and concussion is diagnosed. Two days later he still has headache and dizziness but wants to play in the final. What is the best advice?",
+   "correct": "Do not play until free of symptoms",
+   "wrong": [
+    {
+     "t": "Play if a repeat CT is still normal",
+     "why": "CT is usually normal in concussion, so it cannot clear him to play."
+    },
+    {
+     "t": "Play with a helmet and a short warm-up",
+     "why": "A helmet does not prevent a second impact on a brain that has not recovered."
+    },
+    {
+     "t": "Do not play sport for the rest of his life",
+     "why": "Most patients recover in weeks to months and return in graded steps."
+    }
+   ],
+   "why": "Concussion is a temporary brain dysfunction, usually with a normal CT. A second blow while symptoms persist can cause second impact syndrome, a rapid brain swelling with high mortality. After symptoms resolve, he returns through a supervised six-step programme, about 24 hours per step.",
+   "key": "Concussion: no play while symptomatic, then six graded steps. Fear second impact syndrome.",
+   "slides": [
+    69
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p030a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has GCS 6 after an assault. He shows abnormal extension of the left arm to pain. Blood pressure has been normal and the first CT is normal. Which statement about ICP monitoring is correct for him?",
+   "correct": "Indicated: age over 40 and posturing",
+   "wrong": [
+    {
+     "t": "Indicated: GCS under 8 is enough alone",
+     "why": "With a normal CT, a low GCS alone is not enough; two risk factors are also required."
+    },
+    {
+     "t": "Not indicated: the CT must be abnormal",
+     "why": "A normal CT does not exclude the need when two of the three risk factors are present."
+    },
+    {
+     "t": "Not indicated: he was never hypotensive",
+     "why": "Low blood pressure is one of the three factors, but only two are needed."
+    }
+   ],
+   "why": "Severe TBI with an abnormal CT is a direct indication for monitoring. When the CT is normal, two of three are needed: age over 40, systolic pressure under 90 mmHg, or abnormal posturing. He has two of them.",
+   "key": "Severe TBI + normal CT: monitor ICP if 2 of 3 (age > 40, SBP < 90, posturing).",
+   "slides": [
+    50
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

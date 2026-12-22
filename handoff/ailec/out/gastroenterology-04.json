@@ -1,0 +1,419 @@
+{
+ "lecture_id": "gastroenterology-04",
+ "title": "Gastroesophageal reflux disease (GERD)",
+ "slide_count": 59,
+ "questions": [
+  {
+   "stem": "A 26-year-old man has burning behind the breastbone two or three times a week, mostly after heavy meals and when he bends forward. Sour fluid sometimes comes up into his mouth. He has no dysphagia, weight loss or anemia. What is the most appropriate next step?",
+   "correct": "Trial of a proton pump inhibitor",
+   "wrong": [
+    {
+     "t": "Upper endoscopy with biopsies",
+     "why": "This is needed for alarm symptoms, an atypical history or no response to treatment. He has none of these."
+    },
+    {
+     "t": "24-hour esophageal pH monitoring",
+     "why": "This is the gold standard test, but it is kept for unclear or resistant cases."
+    },
+    {
+     "t": "Barium swallow and meal study",
+     "why": "Radiology has very limited value for diagnosing GERD."
+    }
+   ],
+   "why": "Heartburn and regurgitation after meals and on bending are typical of GERD. In a young patient without alarm symptoms the diagnosis is made from the symptoms and a trial of acid suppression. Tests are added when the history is atypical or treatment fails.",
+   "key": "Typical heartburn, no alarm symptoms = PPI trial, no test first.",
+   "slides": [
+    8,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p038c-63",
+    "sh-gastroenterology-14",
+    "b3-p034f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 42-year-old woman has typical reflux symptoms that continue on treatment. Upper endoscopy is normal. The surgeon wants objective proof of acid reflux before an operation. Which test is the gold standard?",
+   "correct": "Ambulatory esophageal pH monitoring",
+   "wrong": [
+    {
+     "t": "High-resolution esophageal manometry",
+     "why": "This measures pressure and peristalsis. It is done to find a motility disorder, not to measure acid."
+    },
+    {
+     "t": "Repeat upper endoscopy with biopsies",
+     "why": "It is the best test for esophagitis and Barrett's, but about 60% of patients with GERD have normal mucosa."
+    },
+    {
+     "t": "Double-contrast barium swallow study",
+     "why": "It may show a stricture or a large hiatal hernia, but not how much acid refluxes."
+    }
+   ],
+   "why": "pH monitoring measures directly how long the esophagus is exposed to acid. It is the most objective way to document reflux, and it also shows severity and the response to treatment. It is especially useful when endoscopy is normal.",
+   "key": "GERD gold standard = ambulatory pH monitoring. Esophagitis or Barrett's = endoscopy.",
+   "slides": [
+    3,
+    32,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p037a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has endoscopy for chronic heartburn. There is one mucosal break in the lower esophagus. It is 9 mm long and stays on a single fold. What is the Los Angeles grade?",
+   "correct": "Grade B",
+   "wrong": [
+    {
+     "t": "Grade A",
+     "why": "The break must be shorter than 5 mm. His is 9 mm."
+    },
+    {
+     "t": "Grade C",
+     "why": "The breaks extend between several folds but involve less than 75% of the circumference."
+    },
+    {
+     "t": "Grade D",
+     "why": "The breaks involve 75% or more of the circumference."
+    }
+   ],
+   "why": "In the Los Angeles classification, first look at the length and then at the spread. A break that stays on one fold is grade A if it is shorter than 5 mm and grade B if it is longer. Grade B is the most common grade.",
+   "key": "LA: A under 5 mm; B over 5 mm on one fold; C joins folds, under 75%; D 75% or more.",
+   "slides": [
+    6,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p041a",
+    "sh-gastroenterology-15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman has endoscopy because of heartburn and painful swallowing. Several erosions run together across the tops of the mucosal folds and cover about half of the esophageal circumference. What is the Los Angeles grade?",
+   "correct": "Grade C",
+   "wrong": [
+    {
+     "t": "Grade A",
+     "why": "Grade A is a small break under 5 mm that stays on one fold."
+    },
+    {
+     "t": "Grade B",
+     "why": "Grade B is longer than 5 mm but does not cross between the folds."
+    },
+    {
+     "t": "Grade D",
+     "why": "Grade D also crosses the folds, but it covers at least 75% of the circumference."
+    }
+   ],
+   "why": "The erosions cross between several folds, so the grade is C or D. The circumference decides: she has about 50%, which is less than 75%, so it is grade C.",
+   "key": "Erosions joining folds: under 75% = grade C, 75% or more = grade D.",
+   "slides": [
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p041a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old man has heartburn, and endoscopy shows erosive esophagitis. Which drug gives the highest chance of healing the erosions after 8 weeks?",
+   "correct": "Esomeprazole",
+   "wrong": [
+    {
+     "t": "Famotidine",
+     "why": "H2 blockers heal fewer patients and work more slowly than PPIs."
+    },
+    {
+     "t": "Domperidone",
+     "why": "This prokinetic drug speeds up gastric emptying. It is only an add-on."
+    },
+    {
+     "t": "Sucralfate",
+     "why": "It coats the mucosa and may ease symptoms, but it does not reduce acid enough."
+    }
+   ],
+   "why": "Healing depends on how many hours per day the gastric pH stays above 4, because pepsin is most active below pH 4. PPIs achieve this best, so they beat H2 blockers and placebo for both healing and symptoms.",
+   "key": "GERD: PPI > H2 blocker > placebo, for healing and for symptom relief.",
+   "slides": [
+    39,
+    42,
+    43,
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p034f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man has taken omeprazole for heartburn for 3 years. In the last 2 months food has been sticking behind the breastbone, and he has lost 6 kg. Hemoglobin is 10.4 g/dL. What is the best next step?",
+   "correct": "Upper endoscopy",
+   "wrong": [
+    {
+     "t": "A double dose of omeprazole",
+     "why": "This is for persistent heartburn without alarm symptoms. Here it would delay the diagnosis."
+    },
+    {
+     "t": "Esophageal manometry",
+     "why": "This is done for motility disorders after endoscopy has excluded a structural lesion."
+    },
+    {
+     "t": "Ambulatory pH monitoring",
+     "why": "This proves reflux but cannot find a stricture or a cancer."
+    }
+   ],
+   "why": "Dysphagia, weight loss and anemia are alarm symptoms. In the algorithm, heartburn on a PPI with alarm symptoms goes straight to upper endoscopy. It can show a stricture, Barrett's esophagus or a cancer, and biopsies can be taken.",
+   "key": "GERD + alarm symptom (dysphagia, weight loss, bleeding, anemia, mass) = endoscopy now.",
+   "slides": [
+    34,
+    35,
+    58
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p037a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman still has heartburn after 6 weeks of omeprazole once daily. She takes the capsule at bedtime and often forgets it. She has no dysphagia, bleeding or weight loss. What is the best next step?",
+   "correct": "Correct the timing and adherence of the PPI",
+   "wrong": [
+    {
+     "t": "Refer her for a laparoscopic fundoplication",
+     "why": "Surgery is considered when good medical treatment fails or is not wanted. She has not had proper treatment yet."
+    },
+    {
+     "t": "Arrange upper endoscopy with biopsies",
+     "why": "This is for alarm symptoms or for failure after the PPI has been optimized."
+    },
+    {
+     "t": "Stop the PPI and start pH monitoring",
+     "why": "This comes later, if the symptoms continue on optimized treatment and endoscopy is normal."
+    }
+   ],
+   "why": "Before calling it PPI failure, optimize the treatment. Check compliance, give the dose before a meal, advise on lifestyle, then split or double the dose or change to another PPI. Investigations follow only if this does not work.",
+   "key": "PPI failure without alarm symptoms: first check adherence and timing (before a meal), then raise the dose.",
+   "slides": [
+    55,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old man has had heartburn for more than 15 years. Endoscopy shows salmon-colored mucosa extending 4 cm above the gastroesophageal junction, and biopsy shows intestinal metaplasia. Which cancer is he at increased risk of?",
+   "correct": "Esophageal adenocarcinoma",
+   "wrong": [
+    {
+     "t": "Squamous cell carcinoma",
+     "why": "This is linked to smoking and alcohol and grows from normal squamous epithelium."
+    },
+    {
+     "t": "Gastric MALT lymphoma",
+     "why": "This is linked to H. pylori infection of the stomach."
+    },
+    {
+     "t": "Gastrointestinal stromal tumor",
+     "why": "This grows from cells in the muscle layer and is not related to reflux."
+    }
+   ],
+   "why": "This is Barrett's esophagus: long acid exposure has changed the squamous lining into a columnar, intestinal type. It is found more often as the duration of reflux increases, and it can progress to adenocarcinoma. Endoscopy is the only reliable way to detect it.",
+   "key": "Long GERD, then Barrett's metaplasia, then dysplasia, then adenocarcinoma.",
+   "slides": [
+    22,
+    29,
+    30,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p038b-112"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman takes amlodipine, alendronate, aspirin and tetracycline. She has new heartburn. Which of her drugs worsens reflux by impairing the lower esophageal sphincter?",
+   "correct": "Amlodipine",
+   "wrong": [
+    {
+     "t": "Alendronate",
+     "why": "Bisphosphonates irritate and damage the mucosa directly. They do not relax the sphincter."
+    },
+    {
+     "t": "Aspirin",
+     "why": "Aspirin and other NSAIDs damage the mucosa directly."
+    },
+    {
+     "t": "Tetracycline",
+     "why": "This causes pill injury to the mucosa, especially when taken without water."
+    }
+   ],
+   "why": "Calcium channel blockers relax smooth muscle, so the pressure of the lower esophageal sphincter falls. Beta agonists, theophylline, anticholinergics, tricyclic antidepressants, progesterone and diazepam act in the same way. The other three drugs harm the lining itself.",
+   "key": "LES relaxers: calcium blockers, theophylline, beta agonists, anticholinergics, TCA, progesterone, diazepam.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man has severe regurgitation with a large hiatal hernia. A pH study is abnormal on the maximum PPI dose, and he does not want lifelong tablets. Which operation is most suitable?",
+   "correct": "Nissen fundoplication",
+   "wrong": [
+    {
+     "t": "Heller myotomy",
+     "why": "This cuts the sphincter muscle in achalasia. It would make reflux worse."
+    },
+    {
+     "t": "Billroth I gastrectomy",
+     "why": "This was used for complicated peptic ulcer disease."
+    },
+    {
+     "t": "Truncal vagotomy",
+     "why": "This reduces acid in peptic ulcer disease and does not repair the sphincter."
+    }
+   ],
+   "why": "He has several reasons for surgery: a large hiatal hernia, regurgitation, an abnormal pH test on the maximum PPI dose and his own wish to stop drugs. Fundoplication wraps the stomach around the lower esophagus and so restores the competence of the lower esophageal sphincter.",
+   "key": "Antireflux surgery = fundoplication (Nissen or Toupet); its aim is a competent LES.",
+   "slides": [
+    48,
+    49,
+    53,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p038b-110",
+    "b3-p038b-111"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man has heartburn mainly at night. He takes his PPI correctly before dinner. Which advice is most helpful for his night symptoms?",
+   "correct": "Raise the head of the bed and stop eating 3 hours before sleep",
+   "wrong": [
+    {
+     "t": "Sleep on the right side and take a light snack at bedtime",
+     "why": "The right side makes night reflux worse, and food before sleep stimulates acid."
+    },
+    {
+     "t": "Raise the foot of the bed and drink warm milk before sleep",
+     "why": "This position helps acid to flow up, and drinking late fills the stomach."
+    },
+    {
+     "t": "Lie flat on the back and have the main meal late in the day",
+     "why": "Lying flat removes the help of gravity, and a heavy late meal increases reflux."
+    }
+   ],
+   "why": "At night there is no help from gravity, and less saliva is swallowed. Raising the head of the bed, no meal for 3 hours before bedtime and avoiding the right side reduce reflux. If needed, split the PPI dose or add an H2 blocker at bedtime.",
+   "key": "Night GERD: head up, no food for 3 hours, not on the right side, PPI before dinner, add an H2 blocker at bedtime.",
+   "slides": [
+    53,
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has typical heartburn that improves with a PPI. Endoscopy is normal, but a pH study done off treatment shows abnormal acid exposure. What is the most likely diagnosis?",
+   "correct": "Non-erosive reflux disease",
+   "wrong": [
+    {
+     "t": "Functional heartburn",
+     "why": "Acid exposure is normal, and the symptoms are not related to reflux."
+    },
+    {
+     "t": "Reflux hypersensitivity",
+     "why": "Acid exposure is normal, but the symptoms occur at the time of reflux episodes."
+    },
+    {
+     "t": "Eosinophilic esophagitis",
+     "why": "This gives dysphagia and food impaction, and the endoscopy often shows rings or furrows."
+    }
+   ],
+   "why": "She has proven acid reflux without visible erosions, which is NERD. About 60% of patients with GERD belong to this group, and their symptoms are as strong as in erosive disease. So a normal endoscopy does not exclude GERD.",
+   "key": "Normal endoscopy + abnormal pH = NERD (60% of GERD). Normal pH = functional or hypersensitive.",
+   "slides": [
+    3,
+    4,
+    5,
+    58
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p037a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman has had a dry cough for 5 months, worse at night, with a hoarse voice in the morning. She has erosion of the back teeth. She does not smoke and takes no medicines. Chest X-ray and spirometry are normal, and inhalers did not help. What is the most likely cause?",
+   "correct": "Gastroesophageal reflux disease",
+   "wrong": [
+    {
+     "t": "Cough-variant bronchial asthma",
+     "why": "This can also cause a night cough with normal spirometry, but it improves with inhalers and does not affect the teeth."
+    },
+    {
+     "t": "Chronic obstructive bronchitis",
+     "why": "This needs a smoking or exposure history, and the spirometry shows obstruction."
+    },
+    {
+     "t": "Early interstitial lung disease",
+     "why": "This gives breathlessness, crackles and a restrictive pattern."
+    }
+   ],
+   "why": "Night cough, morning hoarseness and dental erosions are extra-esophageal signs of reflux. Heartburn may be absent: 43-75% of patients with reflux cough have no typical symptoms. A normal X-ray, normal spirometry and no effect of inhalers make lung disease unlikely.",
+   "key": "Chronic cough + hoarseness + dental erosions = think GERD, even without heartburn.",
+   "slides": [
+    12,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p037b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man still has regurgitation after meals on an optimized PPI. Baclofen is added to his treatment. How does this drug reduce reflux?",
+   "correct": "It inhibits transient relaxation of the sphincter",
+   "wrong": [
+    {
+     "t": "It increases the rate of gastric emptying",
+     "why": "This is the action of prokinetic drugs such as domperidone."
+    },
+    {
+     "t": "It blocks the histamine receptors on parietal cells",
+     "why": "This is the action of H2 receptor antagonists such as famotidine."
+    },
+    {
+     "t": "It forms a floating raft on the gastric contents",
+     "why": "This is the action of alginates such as Gaviscon."
+    }
+   ],
+   "why": "Most reflux episodes happen when the lower esophageal sphincter relaxes for a short time without a swallow, especially after meals. Baclofen, a GABA derivative, inhibits these transient relaxations and so reduces the number of reflux episodes.",
+   "key": "Baclofen = fewer transient LES relaxations. It is an add-on to a PPI, not first line.",
+   "slides": [
+    38,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

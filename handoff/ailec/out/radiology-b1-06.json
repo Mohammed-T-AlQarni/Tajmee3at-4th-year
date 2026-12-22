@@ -1,0 +1,518 @@
+{
+ "lecture_id": "radiology-b1-06",
+ "title": "Nuclear medicine",
+ "slide_count": 52,
+ "questions": [
+  {
+   "stem": "A 58-year-old woman is having a lung perfusion scan. She is injected with technetium-99m attached to macroaggregated albumin (MAA). A student asks what each part does. What is the role of the albumin in this tracer?",
+   "correct": "Non-radioactive carrier to the organ",
+   "wrong": [
+    {
+     "t": "Radioactive source of gamma rays",
+     "why": "This is the job of technetium-99m, the radioactive atom."
+    },
+    {
+     "t": "Iodinated contrast for the vessels",
+     "why": "Iodinated contrast is used in CT and angiography; it is not part of a radiopharmaceutical."
+    },
+    {
+     "t": "Detector that turns rays into light",
+     "why": "This is the crystal inside the gamma camera, not something injected."
+    }
+   ],
+   "why": "A radiopharmaceutical has two parts: a radioactive atom and a non-radioactive component (the pharmaceutical). Technetium-99m gives the signal. The albumin particles decide where it goes, here the lung vessels.",
+   "key": "Radiopharmaceutical = radioactive atom + non-radioactive component.",
+   "slides": [
+    11,
+    13,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p006-q14",
+    "pr-rad1-p008-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old man with thyroid cancer has a scan with radioactive iodine. Later the same department gives him a larger dose of radioactive iodine to destroy the remaining tumour. Which statement best describes the specialty that is looking after him?",
+   "correct": "It uses radioactive compounds to diagnose and treat",
+   "wrong": [
+    {
+     "t": "It uses external X-ray beams to diagnose and treat",
+     "why": "X-ray tubes outside the body are used in radiography, CT and external radiotherapy."
+    },
+    {
+     "t": "It uses magnetic fields to diagnose and treat disease",
+     "why": "Magnetic fields are used in MRI, which has no radioactive tracer."
+    },
+    {
+     "t": "It uses image-guided needles to diagnose and treat",
+     "why": "This describes interventional radiology."
+    }
+   ],
+   "why": "The same department gave a radioactive substance for imaging and then for therapy. Nuclear medicine uses radioactive compounds to assess body function and to diagnose and treat disease.",
+   "key": "Nuclear medicine = radioactive materials for both diagnosis and treatment.",
+   "slides": [
+    3,
+    4,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p007-q16",
+    "pr-rad1-p007-q19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man will have a bone scan and is worried about radiation. He had a chest X-ray last week and asks how the two tests differ. Where does the radiation come from during the bone scan?",
+   "correct": "From the tracer inside his body",
+   "wrong": [
+    {
+     "t": "From a tube in the gamma camera",
+     "why": "The gamma camera only detects radiation; it does not produce any."
+    },
+    {
+     "t": "From a tube behind the patient",
+     "why": "This is true for a PA chest X-ray, where an X-ray generator sends rays through the body."
+    },
+    {
+     "t": "From the crystal in the detector",
+     "why": "The crystal gives flashes of light when gamma rays reach it; it is not a radiation source."
+    }
+   ],
+   "why": "In X-ray imaging, radiation comes from a generator and is transmitted through the body, so it shows anatomy. In nuclear medicine, the tracer is inside the patient and emits radiation. The picture shows function.",
+   "key": "X-ray = transmitted from outside, anatomy. Nuclear medicine = emitted from inside, function.",
+   "slides": [
+    7,
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A department wants one radionuclide that can be attached to different carriers for bone, heart, lung, kidney and thyroid scans. It should emit gamma rays and have a half-life of about 6 hours. Which one fits?",
+   "correct": "Technetium-99m",
+   "wrong": [
+    {
+     "t": "Fluorine-18",
+     "why": "It is a positron emitter with a half-life of about 110 minutes, used for PET."
+    },
+    {
+     "t": "Iodine-131",
+     "why": "It is a beta emitter with a half-life of 8 days, used mainly for thyroid treatment."
+    },
+    {
+     "t": "Phosphorus-32",
+     "why": "It is a beta emitter with a half-life of 14 days, used for treatment and not for these scans."
+    }
+   ],
+   "why": "Technetium-99m emits gamma rays and has a 6-hour half-life. It can label many non-radioactive substances, so one radionuclide serves many organs. It is the most widely used radioisotope in nuclear medicine.",
+   "key": "Tc-99m: gamma, 6 hours, the workhorse of nuclear medicine.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man with known prostate cancer has new pain in his back and ribs. His PSA is rising. His doctor wants to look at the whole skeleton for spread of the disease. Which nuclear medicine study is the usual choice?",
+   "correct": "Whole-body bone scan",
+   "wrong": [
+    {
+     "t": "Renal DMSA scan",
+     "why": "DMSA shows the renal cortex and is used for renal scars."
+    },
+    {
+     "t": "Cardiac MUGA scan",
+     "why": "MUGA measures the ejection fraction of the heart."
+    },
+    {
+     "t": "Lung ventilation scan",
+     "why": "This is used with a perfusion scan for suspected pulmonary embolism."
+    }
+   ],
+   "why": "Prostate cancer often spreads to bone. A bone scan shows the entire skeleton in one study. Metastases appear as many dark spots of increased uptake, mainly in the spine, ribs and pelvis.",
+   "key": "Prostate (or breast) cancer + bone pain = bone scan.",
+   "slides": [
+    21,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p113a",
+    "pr-rad3-p037-q58"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman develops pleuritic chest pain and dyspnoea one week after delivery. The chest X-ray is normal. A lung scan shows several wedge-shaped perfusion defects in both lungs, while the ventilation images are normal. What is the most likely diagnosis?",
+   "correct": "Pulmonary embolism",
+   "wrong": [
+    {
+     "t": "Lobar pneumonia",
+     "why": "The consolidated lobe would show poor ventilation and an opacity on X-ray."
+    },
+    {
+     "t": "Bronchial asthma",
+     "why": "Asthma narrows the airways, so ventilation is abnormal too."
+    },
+    {
+     "t": "Pulmonary emphysema",
+     "why": "Destroyed lung gives matched defects: ventilation and perfusion are both reduced."
+    }
+   ],
+   "why": "The areas are ventilated but not perfused, so the problem is in the vessels. This V/Q mismatch is the pattern of pulmonary embolism. Airway and lung disease reduce ventilation as well.",
+   "key": "Perfusion defects + normal ventilation (mismatch) = pulmonary embolism.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p040-q28",
+    "pr-rad1-p014-q42"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman has weight loss, palpitations, bulging eyes and a smooth, diffusely enlarged thyroid. TSH is suppressed. A technetium thyroid scan is done to confirm the cause. Which pattern do you expect?",
+   "correct": "Even, increased uptake in both lobes",
+   "wrong": [
+    {
+     "t": "Very low uptake in the whole gland",
+     "why": "This is seen in thyroiditis, where stored hormone leaks out and new uptake is low."
+    },
+    {
+     "t": "One hot area with a silent gland",
+     "why": "This is an autonomous (toxic) nodule that suppresses the rest of the gland."
+    },
+    {
+     "t": "Patchy uptake with several hot areas",
+     "why": "This is the picture of a toxic multinodular goitre."
+    }
+   ],
+   "why": "Bulging eyes with a smooth diffuse goitre and thyrotoxicosis suggest Graves' disease. The whole gland is stimulated, so the scan shows strong and uniform uptake in both lobes.",
+   "key": "Graves' = diffuse high uptake on the thyroid scan.",
+   "slides": [
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p021e",
+    "b4-p017e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 42-year-old woman has palpitations, tremor and a painful, tender thyroid two weeks after a viral illness. Free T4 is high and TSH is low. The thyroid scan shows almost no tracer in the neck. What is the most likely cause?",
+   "correct": "Thyroiditis",
+   "wrong": [
+    {
+     "t": "Graves' disease",
+     "why": "The gland would take up a lot of tracer, evenly on both sides."
+    },
+    {
+     "t": "Autonomous nodule",
+     "why": "The scan would show one hot area, with little uptake in the rest of the gland."
+    },
+    {
+     "t": "Multinodular goitre",
+     "why": "A toxic multinodular goitre shows several patchy hot areas."
+    }
+   ],
+   "why": "Her hormone level is high, yet the gland takes up almost no tracer. The hormone is leaking from an inflamed gland and is not being newly made. This is thyroiditis.",
+   "key": "Thyrotoxicosis + absent uptake = thyroiditis.",
+   "slides": [
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p017e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old girl has had four urinary tract infections with fever. The paediatrician wants to know whether the infections have left scars in the renal cortex. Which study answers this question best?",
+   "correct": "DMSA renal scan",
+   "wrong": [
+    {
+     "t": "MUGA blood pool scan",
+     "why": "MUGA uses labelled red cells to measure the ejection fraction."
+    },
+    {
+     "t": "FDG PET-CT scan",
+     "why": "FDG shows glucose use and is excreted by the kidneys, so it is not used for renal scars."
+    },
+    {
+     "t": "Sulfur colloid scan",
+     "why": "Sulfur colloid shows the reticuloendothelial system, mainly the liver."
+    }
+   ],
+   "why": "DMSA is the tracer for renal cortex imaging. Scars appear as areas of reduced uptake in the outline of the kidney. It also gives the relative function of each kidney.",
+   "key": "Renal cortex and scars after UTI = DMSA.",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old woman with breast cancer is receiving doxorubicin. She has mild exertional dyspnoea. Her oncologist wants an accurate ejection fraction before the next cycle. Which nuclear medicine study is designed to measure it?",
+   "correct": "MUGA scan with labelled red cells",
+   "wrong": [
+    {
+     "t": "V/Q scan with labelled albumin",
+     "why": "This looks at lung perfusion and ventilation, for pulmonary embolism."
+    },
+    {
+     "t": "Bone scan with labelled phosphate",
+     "why": "This looks for bone metastases and gives no information about heart function."
+    },
+    {
+     "t": "DMSA scan of the renal cortex",
+     "why": "This looks for renal scars and relative kidney function."
+    }
+   ],
+   "why": "MUGA is a cardiac blood pool study in which red blood cells are labelled. It measures the ejection fraction. It is used in heart failure, cardiomyopathy and for the cardiotoxicity of chemotherapy.",
+   "key": "Ejection fraction during cardiotoxic chemotherapy = MUGA.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman with type 1 diabetes for 30 years has early fullness, bloating and vomiting of old food. Endoscopy shows no obstruction. After a radiolabelled meal, much of the activity is still in the stomach at 4 hours. What is the diagnosis?",
+   "correct": "Gastroparesis",
+   "wrong": [
+    {
+     "t": "Achalasia",
+     "why": "The tracer would stay in the oesophagus, not in the stomach."
+    },
+    {
+     "t": "Dumping syndrome",
+     "why": "Here the stomach empties too fast, the opposite of this result."
+    },
+    {
+     "t": "Peptic ulcer disease",
+     "why": "Endoscopy would show the ulcer, and an ulcer alone does not explain this scan."
+    }
+   ],
+   "why": "The gastric emptying study follows a radiolabelled meal over time. By 4 hours the stomach should be almost empty. Long retention with no obstruction means slow emptying, which is gastroparesis, common in long-standing diabetes.",
+   "key": "Labelled meal still in the stomach at 4 hours = gastroparesis.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman has primary hyperparathyroidism. On flat (planar) tracer images there is a faint spot low in the neck, but its exact position is not clear. The team performs SPECT-CT before surgery. What does SPECT-CT add?",
+   "correct": "Three-dimensional localisation of the spot",
+   "wrong": [
+    {
+     "t": "Direct measurement of the hormone level",
+     "why": "Parathyroid hormone is measured in blood, not by imaging."
+    },
+    {
+     "t": "Imaging that needs no radioactive tracer",
+     "why": "SPECT still depends on gamma rays from an injected tracer."
+    },
+    {
+     "t": "Detection of positrons instead of gamma rays",
+     "why": "Positron emitters such as F-18 are used in PET, not in SPECT."
+    }
+   ],
+   "why": "In SPECT a gamma camera rotates around the patient and gives axial, coronal and sagittal images. Adding CT shows the anatomy at the same place. This is useful when the exact position of the uptake matters, as in a parathyroid adenoma.",
+   "key": "SPECT = rotating gamma camera, 3 planes; add CT for exact anatomy.",
+   "slides": [
+    29,
+    30,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man has a new diagnosis of Hodgkin lymphoma in a cervical lymph node. Before treatment, the team wants to stage the disease in the whole body and later compare it with the response to chemotherapy. Which imaging is most suitable?",
+   "correct": "FDG PET-CT",
+   "wrong": [
+    {
+     "t": "Bone scan",
+     "why": "It shows bone turnover and would miss most nodal and soft-tissue disease."
+    },
+    {
+     "t": "MUGA scan",
+     "why": "It gives the ejection fraction, which may be needed for drug safety but not for staging."
+    },
+    {
+     "t": "Neck ultrasound",
+     "why": "It shows only the neck nodes and cannot stage the chest, abdomen or marrow."
+    }
+   ],
+   "why": "FDG PET-CT images the whole body and shows metabolically active disease. It is used for staging and for restaging after therapy. When treatment works, the hot nodes disappear on the next scan.",
+   "key": "Lymphoma staging and response = FDG PET-CT.",
+   "slides": [
+    41,
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p044-q61"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has an FDG PET-CT for suspected cancer. The scan report lists four areas of uptake. Which one is NOT part of the normal distribution of FDG and needs further work-up?",
+   "correct": "Focal uptake in the right lung",
+   "wrong": [
+    {
+     "t": "Intense uptake in the brain",
+     "why": "The brain uses glucose all the time and is always bright on FDG PET."
+    },
+    {
+     "t": "Intense uptake in the bladder",
+     "why": "FDG is excreted in urine, so activity in the kidneys and bladder is normal."
+    },
+    {
+     "t": "Uptake in the left ventricle",
+     "why": "The heart muscle has variable normal uptake, especially the left ventricle."
+    }
+   ],
+   "why": "Brain, liver, kidneys and bladder normally show FDG activity, and the heart, bowel, thyroid and muscles can vary. Lung is not on the list of normal sites. A focal hot spot in the lung suggests tumour or active inflammation.",
+   "key": "Normal FDG: brain, liver, kidneys, bladder (heart variable). Lung is not normal.",
+   "slides": [
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p033-q7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old smoker has a 2 cm lung nodule. After injection of 18F-FDG, the nodule is much brighter than the normal tissue around it. Which property of the tumour cells explains this finding?",
+   "correct": "Higher uptake of a glucose analogue",
+   "wrong": [
+    {
+     "t": "Higher uptake of a calcium analogue",
+     "why": "Bone-seeking tracers, not FDG, show bone turnover."
+    },
+    {
+     "t": "Higher density on X-ray transmission",
+     "why": "Density explains brightness on CT; PET shows emitted activity from the tracer."
+    },
+    {
+     "t": "Higher expression of iodine transport",
+     "why": "Iodine uptake is used in thyroid imaging and therapy."
+    }
+   ],
+   "why": "FDG is fluorine-18 attached to a glucose analogue. Metabolically active cells, such as cancer cells, take up more of it than normal cells. PET therefore shows metabolism, often before anatomy changes.",
+   "key": "FDG = radioactive glucose analogue; active (cancer) cells take more.",
+   "slides": [
+    36,
+    42,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old woman has had fever, fatigue and weight loss for 6 weeks. Cultures and CT are negative. FDG PET-CT shows smooth, linear increased activity along the walls of the aorta and the subclavian arteries. What is the most likely diagnosis?",
+   "correct": "Large vessel vasculitis",
+   "wrong": [
+    {
+     "t": "Infective endocarditis",
+     "why": "This affects the heart valves, and blood cultures are usually positive."
+    },
+    {
+     "t": "Metastatic lung cancer",
+     "why": "Metastases give separate focal hot spots, not a line along the vessel wall."
+    },
+    {
+     "t": "Hodgkin lymphoma",
+     "why": "Lymphoma shows uptake in enlarged lymph nodes, not in arterial walls."
+    }
+   ],
+   "why": "The uptake follows the walls of the aorta and its large branches, so the arterial wall is inflamed. This is large vessel vasculitis. FDG PET-CT is useful in fever of unknown origin because active inflammation also takes up FDG.",
+   "key": "FUO + FDG uptake along the aortic wall = large vessel vasculitis.",
+   "slides": [
+    41,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man has drug-resistant focal epilepsy and is being assessed for surgery. A brain perfusion tracer is injected during a seizure (ictal study). What finding would mark the place where the seizures start?",
+   "correct": "A focal area of increased perfusion",
+   "wrong": [
+    {
+     "t": "A focal area of absent perfusion",
+     "why": "Absent perfusion suggests an infarct, not an active seizure focus."
+    },
+    {
+     "t": "A global decrease in cortical perfusion",
+     "why": "This suggests a diffuse process and does not localise a focus."
+    },
+    {
+     "t": "A symmetrical loss in both parietal lobes",
+     "why": "This pattern is typical of Alzheimer's disease."
+    }
+   ],
+   "why": "During a seizure the neurons at the focus are very active and need more blood. An ictal perfusion scan therefore shows a hot area at the seizure focus. It can be fused with MRI to plan surgery.",
+   "key": "Ictal perfusion scan: seizure focus is hot.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p031-q33"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man has metastatic prostate cancer. A Ga-68 PSMA scan shows strong uptake in all his metastases. He is then treated with Lu-177 PSMA, which goes to the same targets. What is the name of this approach?",
+   "correct": "Theranostics",
+   "wrong": [
+    {
+     "t": "Brachytherapy",
+     "why": "Here a sealed source is placed inside or beside the tumour, not a drug in the blood."
+    },
+    {
+     "t": "Chemoembolisation",
+     "why": "This gives chemotherapy and embolic particles through a feeding artery."
+    },
+    {
+     "t": "Image fusion",
+     "why": "This only overlays two scans, such as PET and CT, and does not treat."
+    }
+   ],
+   "why": "The same target molecule (PSMA) is used twice with different radioactive atoms: Ga-68 to find the disease and Lu-177 to treat it. Combining diagnosis and therapy in this way is theranostics. It delivers radiation to tumour cells and spares healthy tissue.",
+   "key": "Same target, two radionuclides: one to see (Ga-68), one to treat (Lu-177) = theranostics.",
+   "slides": [
+    48,
+    49,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

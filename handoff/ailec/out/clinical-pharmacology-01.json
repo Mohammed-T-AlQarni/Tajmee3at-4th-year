@@ -1,0 +1,517 @@
+{
+ "lecture_id": "clinical-pharmacology-01",
+ "title": "Direct oral anticoagulants (DOACs)",
+ "slide_count": 52,
+ "questions": [
+  {
+   "stem": "A 60-year-old woman with a previous ischemic stroke is fed through a nasogastric tube. She is newly diagnosed with non-valvular atrial fibrillation. Her creatinine is 0.5 mg/dL and creatinine clearance is 112 mL/min. Which regimen is best to reduce her stroke risk?",
+   "correct": "Crushed apixaban 5 mg twice daily",
+   "wrong": [
+    {
+     "t": "Opened dabigatran 150 mg twice daily",
+     "why": "Dabigatran capsules must not be opened: bioavailability rises by about 75%, so it cannot go through the tube."
+    },
+    {
+     "t": "Crushed edoxaban 60 mg once daily",
+     "why": "It can go through the tube, but it is not recommended in NVAF when creatinine clearance is above 95 mL/min."
+    },
+    {
+     "t": "Crushed rivaroxaban 20 mg while fasting",
+     "why": "Rivaroxaban can go through the tube, but a 15 or 20 mg dose must be followed immediately by enteral feeding."
+    }
+   ],
+   "why": "Two clues decide this case: the nasogastric tube and the high creatinine clearance. The tube excludes dabigatran, and a clearance above 95 mL/min excludes edoxaban, because fast clearance lowers its level and strokes increase. Apixaban can be crushed, needs no food and has no upper clearance limit.",
+   "key": "NG tube: no dabigatran. NVAF with CrCl >95: no edoxaban. Both together: apixaban.",
+   "slides": [
+    14,
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-clinical-pharmacology-17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with non-valvular atrial fibrillation has an unstable INR and wants to change to a direct oral anticoagulant. Warfarin was stopped, and his INR today is 2.8. Renal function is normal. Which drug can be started today?",
+   "correct": "Rivaroxaban",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "It is started only when the INR is below 2.0."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "It is started when the INR is 2.5 or lower, so 2.8 is still too high."
+    },
+    {
+     "t": "Dabigatran",
+     "why": "It is started only when the INR is below 2.0."
+    }
+   ],
+   "why": "After warfarin is stopped, each DOAC has its own INR limit for starting. Rivaroxaban has the highest limit, below 3.0, so an INR of 2.8 is acceptable. The other three must wait for the INR to fall further.",
+   "key": "Warfarin to DOAC, READ: Rivaroxaban <3, Edoxaban ≤2.5, Apixaban <2, Dabigatran <2.",
+   "slides": [
+    40,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p243a",
+    "g4-p073b",
+    "sh-clinical-pharmacology-15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman takes warfarin for a previous pulmonary embolism. Her team decides to change her to edoxaban. Warfarin is stopped today, when her INR is 3.4, and the INR will be repeated daily. At which INR should edoxaban be started?",
+   "correct": "When INR is 2.5 or lower",
+   "wrong": [
+    {
+     "t": "When INR is below 3.0",
+     "why": "This is the limit for rivaroxaban, not edoxaban."
+    },
+    {
+     "t": "When INR is below 2.0",
+     "why": "This is the limit for apixaban and dabigatran."
+    },
+    {
+     "t": "When INR is 1.5 or lower",
+     "why": "No DOAC needs an INR this low; waiting leaves her without protection."
+    }
+   ],
+   "why": "The switch rule is to stop warfarin and follow the INR until it reaches the limit of the new drug. For edoxaban that limit is 2.5 or lower. Starting earlier adds two anticoagulant effects, and starting later leaves a gap with no protection.",
+   "key": "Warfarin to edoxaban: start at INR ≤2.5.",
+   "slides": [
+    42,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p250c",
+    "sh-clinical-pharmacology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old man with non-valvular atrial fibrillation stopped warfarin two days ago because he will change to apixaban. His INR this morning is 2.4. He has no bleeding, and his renal and liver tests are normal. What is the correct next step?",
+   "correct": "Wait and start apixaban once INR is below 2.0",
+   "wrong": [
+    {
+     "t": "Start apixaban today since INR is below 2.5",
+     "why": "The 2.5 limit belongs to edoxaban, not to apixaban."
+    },
+    {
+     "t": "Start apixaban today since INR is below 3.0",
+     "why": "The 3.0 limit belongs to rivaroxaban, not to apixaban."
+    },
+    {
+     "t": "Wait and start apixaban once INR is below 1.5",
+     "why": "This delay is not needed and leaves him at risk of stroke."
+    }
+   ],
+   "why": "His INR of 2.4 still shows a real warfarin effect. Apixaban is started only after the INR falls below 2.0, the same limit as dabigatran. Until then he only needs a repeat INR.",
+   "key": "Apixaban and dabigatran share the same start limit after warfarin: INR <2.0.",
+   "slides": [
+    41,
+    44,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p243a",
+    "b12-p250c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old man on dabigatran for atrial fibrillation must change to warfarin because of cost. His creatinine clearance is 40 mL/min. How should warfarin be started in relation to stopping dabigatran?",
+   "correct": "Two days before dabigatran is stopped",
+   "wrong": [
+    {
+     "t": "Three days before dabigatran is stopped",
+     "why": "This is for creatinine clearance of 50 mL/min or more."
+    },
+    {
+     "t": "One day before dabigatran is stopped",
+     "why": "This is for creatinine clearance of 15-30 mL/min."
+    },
+    {
+     "t": "Two days after dabigatran is stopped",
+     "why": "Warfarin starts slowly, so he would have no protection; two days after stopping is when the INR becomes reliable."
+    }
+   ],
+   "why": "Warfarin has a slow onset, so it must overlap with dabigatran. The length of the overlap depends on renal function, because dabigatran is 80% cleared by the kidney. With clearance of 30-50 mL/min, it stays longer in the body and two days of overlap are enough.",
+   "key": "Dabigatran to warfarin overlap: CrCl ≥50 = 3 days, 30-50 = 2 days, 15-30 = 1 day.",
+   "slides": [
+    38,
+    39
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old woman is admitted with a pulmonary embolism, her second thrombosis. Lupus anticoagulant, anticardiolipin and anti-beta-2-glycoprotein I antibodies are all positive on repeated tests. After initial heparin, which oral anticoagulant is most appropriate?",
+   "correct": "Warfarin",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "DOACs give more recurrent thrombosis than warfarin in triple-positive antiphospholipid syndrome."
+    },
+    {
+     "t": "Rivaroxaban",
+     "why": "It treats ordinary pulmonary embolism, but it is not recommended in triple-positive disease."
+    },
+    {
+     "t": "Dabigatran",
+     "why": "The warning covers all DOACs, including the thrombin inhibitor."
+    }
+   ],
+   "why": "All three antiphospholipid antibodies are positive, so this is triple-positive antiphospholipid syndrome. In this group DOACs had higher rates of recurrent thrombosis than vitamin K antagonists. Their use is not recommended, so warfarin is the oral drug of choice.",
+   "key": "Triple-positive antiphospholipid syndrome: warfarin, not a DOAC.",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-clinical-pharmacology-16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy with a central line develops a deep vein thrombosis of the arm. He has completed 6 days of low molecular weight heparin, and the team wants to continue with a direct oral anticoagulant. Which drug is approved for him?",
+   "correct": "Dabigatran",
+   "wrong": [
+    {
+     "t": "Edoxaban",
+     "why": "Its safety and effectiveness are not established in children."
+    },
+    {
+     "t": "Warfarin",
+     "why": "It is an oral vitamin K antagonist, not a direct oral anticoagulant."
+    },
+    {
+     "t": "Fondaparinux",
+     "why": "It is an injected factor Xa inhibitor, not an oral drug."
+    }
+   ],
+   "why": "The child has venous thrombosis and has already had at least 5 days of parenteral treatment. Dabigatran is approved for this situation in children from 3 months to under 12 years on the slide. Rivaroxaban is also approved under 18 years, but it is not offered here.",
+   "key": "Child with VTE after ≥5 days of parenteral drug: dabigatran (or rivaroxaban).",
+   "slides": [
+    9,
+    25,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252d-40",
+    "g4-p073a"
+   ],
+   "note": "The slides say apixaban is not established in children, and the past exam answer was dabigatran. The FDA approved apixaban for pediatric VTE in April 2025 (from birth, after at least 5 days of initial anticoagulant), so the slide is out of date. Dabigatran remains correct here."
+  },
+  {
+   "stem": "An 86-year-old man is recovering from a new deep vein thrombosis and is ready for long-term oral treatment. The clinical pharmacist checks the American Geriatrics Society Beers criteria. Which drug is listed as potentially inappropriate because of more gastrointestinal bleeding?",
+   "correct": "Dabigatran",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "It is not on this warning; the warning names dabigatran and rivaroxaban."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "General caution applies in the elderly, but the Beers warning does not name it."
+    },
+    {
+     "t": "Enoxaparin",
+     "why": "It is an injected heparin and is not part of this DOAC warning."
+    }
+   ],
+   "why": "The Beers criteria name dabigatran and rivaroxaban as potentially inappropriate for long-term treatment of VTE or atrial fibrillation at age 75 or more. The reason is a higher risk of gastrointestinal bleeding than with warfarin or the other DOACs. For dabigatran, dose reduction is also advised from age 80.",
+   "key": "Age ≥75: be careful with dabigatran and rivaroxaban because of GI bleeding.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 73-year-old man on dabigatran for atrial fibrillation is brought in with a perforated bowel. He needs emergency laparotomy within the hour, and his last dose was 3 hours ago. Thrombin time is very prolonged. Which agent should be given before surgery?",
+   "correct": "Idarucizumab",
+   "wrong": [
+    {
+     "t": "Andexanet alfa",
+     "why": "It binds the factor Xa inhibitors (rivaroxaban, apixaban, edoxaban) and does not act on dabigatran."
+    },
+    {
+     "t": "Protamine sulfate",
+     "why": "It neutralizes heparin, not direct thrombin inhibitors."
+    },
+    {
+     "t": "Vitamin K",
+     "why": "It reverses warfarin by restoring clotting factor synthesis; it has no effect on dabigatran."
+    }
+   ],
+   "why": "Dabigatran is a direct thrombin inhibitor, and its specific reversal agent is idarucizumab. It is used for emergency surgery or urgent procedures and for life-threatening or uncontrolled bleeding. This patient has a recent dose and cannot wait for the drug to clear.",
+   "key": "Dabigatran: idarucizumab. The '-xabans': andexanet alfa.",
+   "slides": [
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-clinical-pharmacology-18"
+   ],
+   "note": "US sales of andexanet alfa ended in December 2025, after an FDA safety warning about thrombotic events. The answer here (idarucizumab for dabigatran) is not changed."
+  },
+  {
+   "stem": "A 58-year-old woman has atrial fibrillation and a mechanical mitral valve. She takes warfarin with a stable INR but dislikes the frequent blood tests and food restrictions. She asks for a newer tablet. What is the best advice?",
+   "correct": "Continue warfarin with INR monitoring",
+   "wrong": [
+    {
+     "t": "Change to apixaban without INR tests",
+     "why": "Phase III DOAC trials excluded mechanical valves, and DOACs may be inferior for stroke prevention here."
+    },
+    {
+     "t": "Change to dabigatran with TT checks",
+     "why": "Dabigatran is a DOAC and should not be used with a mechanical valve, whatever test is followed."
+    },
+    {
+     "t": "Change to aspirin without INR tests",
+     "why": "An antiplatelet alone does not protect a mechanical valve from thrombosis."
+    }
+   ],
+   "why": "DOACs are approved for non-valvular atrial fibrillation only. A mechanical valve, or moderate to severe mitral stenosis, makes the fibrillation valvular. In a patient with a mechanical mitral valve, a vitamin K antagonist remains the treatment.",
+   "key": "Mechanical valve or moderate-severe mitral stenosis: warfarin, no DOAC.",
+   "slides": [
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p005c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man with cirrhosis develops non-valvular atrial fibrillation. Bilirubin is 2.5 mg/dL, albumin 3.0 g/dL and INR 1.5. He has mild ascites and no encephalopathy. Which oral anticoagulant is contraindicated at this level of liver disease?",
+   "correct": "Rivaroxaban",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "In Child-Pugh B it can be used with caution."
+    },
+    {
+     "t": "Warfarin",
+     "why": "It is not contraindicated in Child-Pugh B, but his raised baseline INR makes it harder to monitor."
+    },
+    {
+     "t": "Dabigatran",
+     "why": "Only 20% is cleared by the liver; it can be used with caution in Child-Pugh B."
+    }
+   ],
+   "why": "First calculate the Child-Pugh score: bilirubin 2, albumin 2, ascites 2, encephalopathy 1, INR 1. The total is 8, which is class B (7-9 points). Rivaroxaban exposure rises significantly in class B, so it is contraindicated, while the other DOACs need caution.",
+   "key": "Child-Pugh B: avoid rivaroxaban. Child-Pugh C: avoid all DOACs.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p243f"
+   ],
+   "note": "The slide lists edoxaban as \"caution\" in Child-Pugh B, but its FDA label does not recommend it in Child-Pugh B or C."
+  },
+  {
+   "stem": "Four patients with non-valvular atrial fibrillation are prescribed apixaban. The pharmacist reviews their age, weight and serum creatinine. Which patient needs a reduced dose of apixaban?",
+   "correct": "84 years, 58 kg, creatinine 1.0 mg/dL",
+   "wrong": [
+    {
+     "t": "77 years, 57 kg, creatinine 1.3 mg/dL",
+     "why": "Only one criterion is met, the weight of 60 kg or less."
+    },
+    {
+     "t": "83 years, 74 kg, creatinine 1.2 mg/dL",
+     "why": "Only one criterion is met, the age of 80 or more."
+    },
+    {
+     "t": "70 years, 82 kg, creatinine 1.9 mg/dL",
+     "why": "Only one criterion is met, the creatinine of 1.5 mg/dL or more."
+    }
+   ],
+   "why": "The apixaban dose in NVAF is reduced when two of three criteria are present: age 80 or more, weight 60 kg or less, creatinine 1.5 mg/dL or more. The 84-year-old who weighs 58 kg has two. The normal creatinine does not matter because two criteria are already met.",
+   "key": "Apixaban in NVAF: reduce the dose with 2 of 3: age ≥80, weight ≤60 kg, creatinine ≥1.5.",
+   "slides": [
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "An unconscious 70-year-old man is brought to the emergency room. His family says he takes 'a new blood thinner' but does not know the name. Thrombin time is extremely prolonged, aPTT is moderately prolonged and INR is only slightly raised. Anti-Xa activity is not detected. Which drug is most likely?",
+   "correct": "Dabigatran",
+   "wrong": [
+    {
+     "t": "Rivaroxaban",
+     "why": "It has the strongest effect on PT/INR and no effect on thrombin time."
+    },
+    {
+     "t": "Apixaban",
+     "why": "It raises anti-Xa activity and has little or no effect on aPTT."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "It raises anti-Xa activity and has no effect on thrombin time."
+    }
+   ],
+   "why": "Thrombin time measures the last step, fibrinogen to fibrin, which needs thrombin. Dabigatran blocks thrombin directly, so this test is very sensitive to it. The factor Xa inhibitors leave thrombin time normal and show up on anti-Xa tests instead.",
+   "key": "Very long thrombin time = dabigatran. Highest PT/INR effect among DOACs = rivaroxaban.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man takes apixaban for a recent pulmonary embolism. He is now diagnosed with pulmonary tuberculosis, and the plan includes rifampin for 6 months. What is the main concern if the two drugs are given together?",
+   "correct": "Lower apixaban level with new thrombosis",
+   "wrong": [
+    {
+     "t": "Higher apixaban level with major bleeding",
+     "why": "This happens with strong CYP3A4 and P-gp inhibitors such as ketoconazole or ritonavir."
+    },
+    {
+     "t": "Lower rifampin level with treatment failure",
+     "why": "Apixaban does not induce the metabolism of rifampin; the effect goes the other way."
+    },
+    {
+     "t": "Higher rifampin level with liver toxicity",
+     "why": "Apixaban does not inhibit the clearance of rifampin."
+    }
+   ],
+   "why": "Rifampin is a strong inducer of CYP3A4 and P-gp, and apixaban is a substrate of both. Induction clears apixaban faster, so its level falls and clots can return. The combination should be avoided.",
+   "key": "Rifampin, carbamazepine, phenytoin, St John's wort lower DOAC levels: avoid them together.",
+   "slides": [
+    48,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old man with end-stage renal disease on regular hemodialysis develops non-valvular atrial fibrillation. The team wants to use a direct oral anticoagulant for stroke prevention. Which one is the recommended exception in this group?",
+   "correct": "Apixaban",
+   "wrong": [
+    {
+     "t": "Dabigatran",
+     "why": "It is dialyzable, but 80% is cleared by the kidney, so its exposure rises the most."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "About half is cleared by the kidney, and it is not the recommended drug on dialysis."
+    },
+    {
+     "t": "Rivaroxaban",
+     "why": "About one third is cleared by the kidney, more than apixaban, and it is not the listed exception."
+    }
+   ],
+   "why": "DOAC use below a clearance of 30 mL/min is debated because these patients were excluded from the phase III trials. Apixaban is the exception for atrial fibrillation patients on hemodialysis. It has the lowest renal elimination of the group, about 25%.",
+   "key": "Least renal elimination = apixaban (25%). Most = dabigatran (80%).",
+   "slides": [
+    16,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman at 18 weeks of pregnancy has a proximal deep vein thrombosis of the left leg. Her renal function is normal, and there is no bleeding. Which anticoagulant is the drug of choice?",
+   "correct": "Enoxaparin",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "It is a good choice outside pregnancy, but pregnancy data for DOACs are insufficient."
+    },
+    {
+     "t": "Rivaroxaban",
+     "why": "DOACs are not recommended in pregnancy until more data are available."
+    },
+    {
+     "t": "Dabigatran",
+     "why": "The thrombin inhibitor is also a DOAC and is not recommended in pregnancy."
+    }
+   ],
+   "why": "The pregnancy changes the choice. Data on all DOACs in pregnant women are insufficient, so they are not recommended. Low molecular weight heparin, such as enoxaparin, is the drug of choice for both prevention and treatment when the kidneys are normal.",
+   "key": "VTE in pregnancy: low molecular weight heparin, no DOAC.",
+   "slides": [
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p047j",
+    "b4-p087a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man with a BMI of 47 kg/m² needs a highly lipophilic drug. The team is worried that the usual dose may not reach the expected plasma concentration. Which pharmacokinetic parameter is most affected by his obesity for this type of drug?",
+   "correct": "Distribution",
+   "wrong": [
+    {
+     "t": "Absorption",
+     "why": "Oral absorption changes little with obesity."
+    },
+    {
+     "t": "Metabolism",
+     "why": "Enzyme activity can change, but this is not the main effect for lipophilic drugs."
+    },
+    {
+     "t": "Elimination",
+     "why": "Renal blood flow and clearance do rise in obesity, but the volume effect is greatest for lipophilic drugs."
+    }
+   ],
+   "why": "Extra fat tissue gives lipophilic drugs a much larger space to enter, so the volume of distribution increases. Obesity also raises renal clearance, which can lower DOAC exposure. For a lipophilic drug the main change is in distribution.",
+   "key": "Obesity: volume of distribution rises, mainly for lipophilic drugs.",
+   "slides": [
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p244a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man had leg bypass surgery for symptomatic peripheral artery disease last week. He is in sinus rhythm and has no venous thrombosis. The team wants to add a DOAC approved to reduce major thrombotic vascular events in his condition. Which drug should be chosen?",
+   "correct": "Rivaroxaban",
+   "wrong": [
+    {
+     "t": "Apixaban",
+     "why": "It is approved for NVAF and VTE, but not for peripheral artery disease."
+    },
+    {
+     "t": "Dabigatran",
+     "why": "It is approved for NVAF and VTE, but not for arterial disease of the legs."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "It is approved only for NVAF and for treatment of DVT and PE."
+    }
+   ],
+   "why": "All four DOACs share approval for NVAF and VTE treatment, but this patient has neither. Rivaroxaban is the only one approved to reduce events in coronary and peripheral artery disease, including after leg revascularization. It also has the widest list of indications.",
+   "key": "Rivaroxaban is the only DOAC approved for CAD and PAD.",
+   "slides": [
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

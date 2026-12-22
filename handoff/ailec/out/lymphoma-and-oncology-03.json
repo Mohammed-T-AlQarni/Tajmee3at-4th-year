@@ -1,0 +1,451 @@
+{
+ "lecture_id": "lymphoma-and-oncology-03",
+ "title": "Lymphoma",
+ "slide_count": 61,
+ "questions": [
+  {
+   "stem": "A 34-year-old man has had enlarged nodes in both sides of the neck for 7 months, with fever and a weight loss of 11 kg. The largest node is 3 cm, rubbery and painless. HIV and tuberculosis tests are negative. What is the best next step?",
+   "correct": "Excisional biopsy of a cervical node",
+   "wrong": [
+    {
+     "t": "Fine-needle aspiration of a cervical node",
+     "why": "It gives cells without architecture, so it is usually not enough for a new lymphoma."
+    },
+    {
+     "t": "Two-week trial of oral corticosteroids",
+     "why": "Steroids before biopsy can shrink the tumour and hide the diagnosis."
+    },
+    {
+     "t": "PET-CT scan of the neck and whole body",
+     "why": "This is for staging, after tissue has proved the diagnosis."
+    }
+   ],
+   "why": "Persistent painless nodes with fever and weight loss suggest lymphoma. Tissue comes first. Excisional biopsy is preferred because it keeps the node architecture and gives enough material for immunohistochemistry, flow cytometry and genetics. Core biopsy is accepted when excision is not practical or safe.",
+   "key": "Suspected lymphoma: excisional node biopsy first; FNA alone is not enough; no steroids before biopsy.",
+   "slides": [
+    12,
+    29,
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p075e",
+    "b4-p077b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman has a painless supraclavicular node and a mediastinal mass. Excisional biopsy shows large cells with two nuclei and prominent nucleoli (owl-eye appearance), among many inflammatory cells. Which marker pattern do you expect on these large cells?",
+   "correct": "CD30 positive, often CD15 positive",
+   "wrong": [
+    {
+     "t": "CD45 positive and CD20 positive",
+     "why": "This fits nodular lymphocyte-predominant Hodgkin lymphoma or a B-cell NHL."
+    },
+    {
+     "t": "CD20 positive and BCL2 positive",
+     "why": "This fits follicular lymphoma, with a nodular pattern of small cells."
+    },
+    {
+     "t": "CD3 positive, often CD4 positive",
+     "why": "These are T-cell markers, seen in T-cell lymphoma."
+    }
+   ],
+   "why": "Large bilobed owl-eye cells in an inflammatory background are Reed-Sternberg cells, the hallmark of classical Hodgkin lymphoma. They typically express CD30 and often CD15. They come from germinal-center B cells but do not usually show CD45.",
+   "key": "Reed-Sternberg cell of classical Hodgkin: CD30+, CD15+ (often), CD45 negative.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p074e-28",
+    "b4-p075c",
+    "pr-path4-p082-q75"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man has painless rubbery nodes in the neck, axillae and groins. Biopsy confirms classical Hodgkin lymphoma. He has no other illness. What is the main first-line treatment?",
+   "correct": "Combination chemotherapy",
+   "wrong": [
+    {
+     "t": "Radiotherapy to all nodes",
+     "why": "Radiotherapy is added only in selected early-stage cases, to the involved site."
+    },
+    {
+     "t": "Surgical node clearance",
+     "why": "Surgery is used for the biopsy, not for treatment of lymphoma."
+    },
+    {
+     "t": "Observation with imaging",
+     "why": "This is for selected indolent lymphoma such as low-burden follicular type."
+    }
+   ],
+   "why": "He has nodes on both sides of the diaphragm, so this is advanced disease that needs systemic treatment. Most patients with Hodgkin lymphoma are treated with the aim of cure by combination systemic therapy. PET-CT during and after treatment checks the response.",
+   "key": "Hodgkin lymphoma: curative combination chemotherapy ± involved-site radiotherapy in early stage.",
+   "slides": [
+    36,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p075b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has Hodgkin lymphoma. PET-CT shows active nodes in the left neck, the mediastinum and the left groin. The spleen, liver and bone marrow are normal. She has drenching night sweats and fever of 38.6 °C. What is the Ann Arbor stage?",
+   "correct": "Stage IIIB",
+   "wrong": [
+    {
+     "t": "Stage IIIA",
+     "why": "The letter A means no B symptoms, but she has fever and night sweats."
+    },
+    {
+     "t": "Stage IIB",
+     "why": "Stage II needs all nodal regions on the same side of the diaphragm."
+    },
+    {
+     "t": "Stage IVB",
+     "why": "Stage IV needs diffuse extranodal disease, such as marrow or liver."
+    }
+   ],
+   "why": "The neck and mediastinum are above the diaphragm, and the groin is below. Nodes on both sides of the diaphragm mean stage III. Fever and drenching night sweats add the letter B.",
+   "key": "Ann Arbor: I one region, II same side, III both sides of the diaphragm, IV marrow/liver; B = B symptoms.",
+   "slides": [
+    23,
+    35,
+    36,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p070a",
+    "pr-rad4-p022-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man has newly diagnosed lymphoma. Six months ago he weighed 80 kg. He now has several complaints and wants to know which one counts as a B symptom. Which one is it?",
+   "correct": "Weight loss of 10 kg without dieting",
+   "wrong": [
+    {
+     "t": "Severe itching of the whole body",
+     "why": "Pruritus is common in Hodgkin lymphoma, but it is not a B symptom."
+    },
+    {
+     "t": "Pain in the nodes after alcohol",
+     "why": "This is a rare classic sign of Hodgkin lymphoma, not a B symptom."
+    },
+    {
+     "t": "Fatigue that limits daily work",
+     "why": "Fatigue is frequent but not specific and does not change the stage letter."
+    }
+   ],
+   "why": "The three B symptoms are unexplained fever above 38°C, drenching night sweats, and unintentional loss of more than 10% of body weight in 6 months. He lost 10 of 80 kg, which is 12.5%.",
+   "key": "B symptoms = fever > 38°C, drenching night sweats, > 10% weight loss in 6 months. NOT itching or fatigue.",
+   "slides": [
+    23,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p076a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man has classical Hodgkin lymphoma proven by excisional biopsy. He has a normal blood count and normal renal function. Which imaging test is best for baseline staging and for later assessment of response?",
+   "correct": "PET-CT",
+   "wrong": [
+    {
+     "t": "Contrast CT",
+     "why": "It shows size and position, and is used if PET-CT is not available."
+    },
+    {
+     "t": "Bone scan",
+     "why": "This looks for bone metastases of solid cancers, not for lymphoma."
+    },
+    {
+     "t": "Whole-body MRI",
+     "why": "This is not the standard staging test for Hodgkin lymphoma."
+    }
+   ],
+   "why": "PET-CT joins anatomy with FDG uptake, so it shows active disease in normal-sized nodes, spleen and marrow. It is used for baseline staging in most patients, and again during and at the end of treatment.",
+   "key": "FDG-avid lymphoma (Hodgkin, DLBCL): PET-CT for staging and response.",
+   "slides": [
+    34,
+    44,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p044-q61"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy has an abdominal mass that has doubled in size within a week. Biopsy shows sheets of medium-sized cells with many pale macrophages between them, giving a starry-sky pattern. Which genetic change drives this tumour?",
+   "correct": "MYC rearrangement",
+   "wrong": [
+    {
+     "t": "BCL2 rearrangement",
+     "why": "This is t(14;18), which is typical of follicular lymphoma."
+    },
+    {
+     "t": "Cyclin D1 (BCL1) change",
+     "why": "This is t(11;14), which is typical of mantle cell lymphoma."
+    },
+    {
+     "t": "BCR-ABL1 fusion",
+     "why": "This is t(9;22), found in chronic myeloid leukaemia."
+    }
+   ],
+   "why": "A very fast-growing abdominal mass with a starry-sky pattern is Burkitt lymphoma. It is a highly aggressive mature B-cell lymphoma driven by MYC. The pale macrophages are eating dead tumour cells.",
+   "key": "Burkitt = MYC + starry sky + very fast growth + very high tumour lysis risk.",
+   "slides": [
+    54,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path4-p041-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man has Burkitt lymphoma with a bulky abdominal mass. LDH and uric acid are high, and creatinine is still normal. Intensive chemotherapy will start tomorrow. Which measure is most important before the first dose?",
+   "correct": "IV hydration with a urate-lowering drug",
+   "wrong": [
+    {
+     "t": "Fluid restriction with a loop diuretic",
+     "why": "This reduces renal flow and makes urate deposits more likely."
+    },
+    {
+     "t": "Preventive IV calcium with potassium",
+     "why": "Potassium will rise after cell death; extra calcium can deposit with phosphate."
+    },
+    {
+     "t": "Radiotherapy to shrink the bulky mass",
+     "why": "Burkitt lymphoma needs prompt systemic treatment; this also causes cell death."
+    }
+   ],
+   "why": "Bulky, fast-growing and treatment-sensitive lymphoma has the highest risk of tumour lysis syndrome. High LDH and uric acid are warning signs. Prevention is hydration, urate-lowering therapy according to risk, and close monitoring of electrolytes and renal function.",
+   "key": "Before chemotherapy for Burkitt or bulky lymphoma: hydrate + lower urate + monitor.",
+   "slides": [
+    27,
+    38,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Twenty-four hours after the first chemotherapy for bulky diffuse large B-cell lymphoma, a 60-year-old man has muscle cramps and little urine. His creatinine has doubled. Tumour lysis syndrome is suspected. Which blood result supports this?",
+   "correct": "High phosphate with low calcium",
+   "wrong": [
+    {
+     "t": "Low phosphate with high calcium",
+     "why": "This pattern is seen in primary hyperparathyroidism."
+    },
+    {
+     "t": "Low potassium with high calcium",
+     "why": "Potassium rises, because dying cells release it."
+    },
+    {
+     "t": "Low uric acid with high sodium",
+     "why": "Uric acid rises from the breakdown of nucleic acids."
+    }
+   ],
+   "why": "Dying tumour cells release potassium, phosphate and nucleic acids, which become uric acid. Phosphate binds calcium, so calcium falls and causes cramps. Urate and phosphate crystals can cause acute kidney injury. This is a medical emergency.",
+   "key": "Tumour lysis: potassium, phosphate and uric acid UP; calcium DOWN.",
+   "slides": [
+    27,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman has small painless nodes in the neck and axillae that come and go. Biopsy shows low-grade follicular lymphoma, stage III. She feels well. Blood count, LDH and renal function are normal, and no node is bulky. What is the best management now?",
+   "correct": "Observation with regular follow-up",
+   "wrong": [
+    {
+     "t": "Immediate anti-CD20 chemotherapy",
+     "why": "This is for symptoms, bulky or progressive disease, organ threat or cytopenia."
+    },
+    {
+     "t": "Early autologous transplantation",
+     "why": "This is not a first step for low-burden indolent disease."
+    },
+    {
+     "t": "Radiotherapy to all node groups",
+     "why": "Radiotherapy can cure only selected localized disease, not stage III."
+    }
+   ],
+   "why": "Follicular lymphoma is indolent and often advanced at diagnosis. In a patient without symptoms and with low tumour burden, observation is appropriate. Treatment starts for symptoms, bulky or progressive disease, threatened organs or cytopenias from lymphoma.",
+   "key": "Asymptomatic, low-burden follicular lymphoma = watch and wait, even if stage III-IV.",
+   "slides": [
+    18,
+    57,
+    59
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p078b",
+    "b4-p068a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man with follicular lymphoma has been observed for 4 years. In 3 weeks, one axillary node has grown from 2 to 7 cm. He has new night sweats, and his LDH has doubled. What is the best next step?",
+   "correct": "New biopsy of the fast-growing node",
+   "wrong": [
+    {
+     "t": "Bone marrow biopsy for lymphoma cells",
+     "why": "Marrow involvement is common in follicular lymphoma and does not prove transformation."
+    },
+    {
+     "t": "Rituximab alone for the known disease",
+     "why": "Treatment must fit the new histology, which is not yet known."
+    },
+    {
+     "t": "Review of the first biopsy from 4 years ago",
+     "why": "The old tissue cannot show a change that happened now."
+    }
+   ],
+   "why": "Sudden growth of one node, new B symptoms and a rising LDH suggest transformation to an aggressive lymphoma, usually DLBCL. It must be proven by a new biopsy of the fastest-growing or most PET-active site.",
+   "key": "Follicular lymphoma + sudden growth or rising LDH = suspect transformation to DLBCL: biopsy again.",
+   "slides": [
+    32,
+    57,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p078c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman with stage IV follicular lymphoma is about to start her first treatment because of cytopenia. She asks what to expect in the long term. Which statement is the most accurate?",
+   "correct": "It often relapses, but survival can be long",
+   "wrong": [
+    {
+     "t": "It is usually cured by the first treatment",
+     "why": "Cure is the usual aim in Hodgkin lymphoma and DLBCL, not in advanced follicular lymphoma."
+    },
+    {
+     "t": "It is rapidly fatal, even with treatment",
+     "why": "This is an indolent disease that progresses over months to years."
+    },
+    {
+     "t": "It does not change to a more aggressive type",
+     "why": "It can transform, usually to diffuse large B-cell lymphoma."
+    }
+   ],
+   "why": "Advanced follicular lymphoma is treatable but usually not curable. The aim is long-term control. Relapse is common, but many patients live for many years. Only selected localized disease may be cured with radiotherapy.",
+   "key": "Follicular lymphoma: treatable, relapsing, generally not curable, long survival.",
+   "slides": [
+    18,
+    57,
+    59
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p067b",
+    "sh-lymphoma-and-oncology-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old man has a neck mass that grew to 8 cm in 4 weeks. Biopsy shows sheets of large B cells that replace the node. Staging is complete, and he is fit. What is the standard first-line treatment?",
+   "correct": "Chemotherapy with an anti-CD20 antibody",
+   "wrong": [
+    {
+     "t": "Observation until severe symptoms appear",
+     "why": "This is an aggressive lymphoma; without treatment it progresses quickly."
+    },
+    {
+     "t": "Complete surgical excision of the mass",
+     "why": "Surgery gives tissue but does not treat a systemic disease."
+    },
+    {
+     "t": "Autologous stem cell transplant at once",
+     "why": "This is considered in relapsed or refractory disease."
+    }
+   ],
+   "why": "This is diffuse large B-cell lymphoma, the most common aggressive B-cell lymphoma. The cells carry CD20, so first-line treatment is anti-CD20-based chemoimmunotherapy (for example rituximab with chemotherapy). It starts promptly, often with the aim of cure.",
+   "key": "DLBCL: aggressive but often curable; start anti-CD20 chemoimmunotherapy promptly.",
+   "slides": [
+    18,
+    50,
+    53
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has epigastric pain for months. Endoscopy shows a thick, ulcerated gastric area, and biopsy shows marginal-zone (MALT) lymphoma. Which infection should be looked for, because it is linked to this lymphoma?",
+   "correct": "Helicobacter pylori",
+   "wrong": [
+    {
+     "t": "Epstein-Barr virus",
+     "why": "EBV is linked to several lymphomas, such as Hodgkin and Burkitt lymphoma."
+    },
+    {
+     "t": "HTLV type 1 virus",
+     "why": "HTLV-1 is linked to adult T-cell leukaemia/lymphoma."
+    },
+    {
+     "t": "Cytomegalovirus",
+     "why": "CMV causes nodes that mimic lymphoma, not gastric marginal-zone lymphoma."
+    }
+   ],
+   "why": "Gastric marginal-zone lymphoma is linked to H. pylori, which keeps the lymphoid tissue of the stomach stimulated. It is important to find, because eradication can be part of the treatment in localized disease.",
+   "key": "Gastric MALT lymphoma = H. pylori; HTLV-1 = adult T-cell lymphoma.",
+   "slides": [
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p012-q37"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old student has had fever, sore throat and fatigue for 2 weeks. The cervical nodes on both sides are tender and mobile, and the spleen tip is palpable. The blood film shows 15% atypical lymphocytes. Which test should be done first?",
+   "correct": "Epstein-Barr virus serology",
+   "wrong": [
+    {
+     "t": "Excisional lymph node biopsy",
+     "why": "This is for persistent, firm, painless nodes without an infectious cause."
+    },
+    {
+     "t": "Bone marrow aspirate and biopsy",
+     "why": "There are no cytopenias or blasts, so it is not needed first."
+    },
+    {
+     "t": "PET-CT of the neck and trunk",
+     "why": "FDG uptake also occurs in infection, so it does not help here."
+    }
+   ],
+   "why": "Tender mobile nodes with sore throat, fever and atypical lymphocytes in a young person suggest infectious mononucleosis, a benign mimic of lymphoma. EBV serology confirms it. Nodes that persist, grow or become firm need a biopsy.",
+   "key": "Tender nodes + sore throat + atypical lymphocytes = EBV, not lymphoma: serology first.",
+   "slides": [
+    20,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p077c"
+   ],
+   "note": ""
+  }
+ ]
+}

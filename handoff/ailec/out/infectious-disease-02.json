@@ -1,0 +1,522 @@
+{
+ "lecture_id": "infectious-disease-02",
+ "title": "Tuberculosis (TB)",
+ "slide_count": 39,
+ "questions": [
+  {
+   "stem": "A 47-year-old man released from prison 2 months ago has 6 weeks of productive cough, night sweats, weight loss and blood in his sputum. Chest X-ray shows a cavity in the right upper lobe. What is the best first plan in the emergency department?",
+   "correct": "Negative-pressure room; sputum AFB stain, culture and PCR",
+   "wrong": [
+    {
+     "t": "Negative-pressure room; tuberculin skin test and IGRA",
+     "why": "The isolation is right, but skin test and IGRA cannot separate active from latent TB."
+    },
+    {
+     "t": "Droplet precautions; sputum AFB stain, culture and PCR",
+     "why": "The samples are right, but TB particles of 1-5 microns stay in the air, so airborne isolation is needed."
+    },
+    {
+     "t": "Standard precautions; sputum Gram stain and culture",
+     "why": "This would expose others, and the Gram stain does not show mycobacteria well."
+    }
+   ],
+   "why": "Prison stay, night sweats, haemoptysis and an upper lobe cavity suggest open pulmonary TB, the most contagious form. He needs airborne precautions in a single negative-pressure room. Sputum goes for AFB stain, culture and PCR.",
+   "key": "Suspected pulmonary TB = airborne isolation + sputum AFB stain, culture, PCR.",
+   "slides": [
+    5,
+    8,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p097b",
+    "sh-infectious-disease-11",
+    "sh-infectious-disease-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old domestic worker from Indonesia has 2 months of cough, fever and weight loss. IGRA is positive and chest X-ray shows left apical infiltrates. The team wants the gold standard test to confirm active pulmonary tuberculosis. Which test is this?",
+   "correct": "Sputum mycobacterial culture",
+   "wrong": [
+    {
+     "t": "Sputum Ziehl-Neelsen smear",
+     "why": "It is fast and useful, but it misses many cases and does not identify the species."
+    },
+    {
+     "t": "Tuberculin (Mantoux) skin test",
+     "why": "It shows TB infection at some time, not active disease."
+    },
+    {
+     "t": "High-resolution chest CT scan",
+     "why": "It shows the lung changes better but does not prove the organism."
+    }
+   ],
+   "why": "Culture is the gold standard for active TB. It is slow, about 3-6 weeks on Lowenstein-Jensen medium, so AFB stain and PCR are sent at the same time for a quick answer. A positive IGRA or skin test shows infection only.",
+   "key": "Active TB: culture = gold standard; AFB stain and PCR = quick; TST/IGRA = infection only.",
+   "slides": [
+    7,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p098a",
+    "b3-p098c",
+    "b12-p109b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman from India has a painless neck swelling for 3 months. Lymph node biopsy grows Mycobacterium tuberculosis. She has no cough, and her chest X-ray and sputum tests are normal. She is admitted for another reason. Which precautions does she need?",
+   "correct": "Standard precautions",
+   "wrong": [
+    {
+     "t": "Airborne precautions",
+     "why": "These are for pulmonary, cavitary or laryngeal TB, where bacilli are coughed into the air."
+    },
+    {
+     "t": "Droplet precautions",
+     "why": "These suit infections spread by large droplets. TB is not one of them."
+    },
+    {
+     "t": "Protective isolation",
+     "why": "This protects a patient with very low immunity from others. It is not for TB control."
+    }
+   ],
+   "why": "She has isolated TB lymphadenitis, the commonest extrapulmonary form. With no lung or laryngeal disease she does not spread bacilli in the air. Isolated lymph node, gut or CNS TB needs no isolation.",
+   "key": "Isolated extrapulmonary TB = standard precautions; lung or laryngeal TB = airborne.",
+   "slides": [
+    8,
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p097b",
+    "sh-infectious-disease-11"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old man with Crohn disease is due to start infliximab. He has no symptoms. IGRA is positive and chest X-ray is normal. What is the best plan?",
+   "correct": "Treat latent TB, then start infliximab after 2-4 weeks",
+   "wrong": [
+    {
+     "t": "Treat latent TB, then start infliximab after 9 months",
+     "why": "The preventive course continues, but the biologic does not have to wait until it ends."
+    },
+    {
+     "t": "Start infliximab now, then repeat IGRA after 3 months",
+     "why": "Anti-TNF drugs can reactivate and spread TB, so latent infection must be treated first."
+    },
+    {
+     "t": "Give four TB drugs, then start infliximab after 6 months",
+     "why": "Four drugs are for active TB. He has no symptoms and a normal X-ray."
+    }
+   ],
+   "why": "Positive IGRA with no symptoms and a normal X-ray means latent TB. Anti-TNF drugs raise the risk of reactivation and spread, so everyone is tested before starting. Latent TB is treated first, and the biologic can begin after 2-4 weeks of this treatment.",
+   "key": "Before anti-TNF: test for TB; if latent, treat 2-4 weeks, then start the biologic.",
+   "slides": [
+    30,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p097a",
+    "sh-infectious-disease-13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old nurse shared a flat with a friend who has smear-positive pulmonary TB. Her tuberculin skin test shows 16 mm induration. She feels well, chest X-ray is normal and HIV test is negative. Which treatment is recommended?",
+   "correct": "Isoniazid plus rifapentine for 3 months",
+   "wrong": [
+    {
+     "t": "Rifampin plus pyrazinamide for 2 months",
+     "why": "This is not one of the recommended latent TB regimens."
+    },
+    {
+     "t": "Isoniazid alone, once daily, for 3 months",
+     "why": "Isoniazid alone must be given for 9 months in this lecture."
+    },
+    {
+     "t": "Four first-line TB drugs for 6 months",
+     "why": "This is the treatment of active TB, and she has no sign of active disease."
+    }
+   ],
+   "why": "Positive skin test, no symptoms and a normal X-ray mean latent TB. The regimens are isoniazid plus rifapentine for 3 months, rifampin alone for 4 months, or isoniazid daily for 9 months.",
+   "key": "Latent TB: isoniazid + rifapentine 3 months, or rifampin 4 months, or isoniazid 9 months.",
+   "slides": [
+    20,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-infectious-disease-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man with HIV has a tuberculin skin test before starting preventive treatment. After 48 hours the induration measures 7 mm across the forearm. He has no symptoms and his chest X-ray is normal. How should the result be read?",
+   "correct": "Positive, because his cut-off is 5 mm",
+   "wrong": [
+    {
+     "t": "Negative, because his cut-off is 10 mm",
+     "why": "The 10 mm limit is for groups such as recent arrivals, drug injectors, prisoners and diabetics."
+    },
+    {
+     "t": "Negative, because his cut-off is 15 mm",
+     "why": "The 15 mm limit is for people with no TB risk factor."
+    },
+    {
+     "t": "Invalid, because he was read too early",
+     "why": "The test is read at 48-72 hours, so the timing was correct."
+    }
+   ],
+   "why": "The size that counts as positive depends on risk. Five mm is enough in HIV, recent contact with active TB, old fibrotic changes on X-ray, and organ transplant or other strong immunosuppression. So 7 mm is positive for him.",
+   "key": "TST positive: ≥5 mm HIV/contacts/immunosuppressed; ≥10 mm risk groups; ≥15 mm no risk.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man received BCG at birth. He needs screening for latent tuberculosis before a new job, but he is travelling tomorrow and cannot return to the clinic this week. He has no symptoms. Which test is most suitable?",
+   "correct": "Interferon-gamma release assay",
+   "wrong": [
+    {
+     "t": "Tuberculin skin test (Mantoux)",
+     "why": "It needs a second visit at 48-72 hours, and previous BCG can make it falsely positive."
+    },
+    {
+     "t": "Sputum AFB smear and culture",
+     "why": "These are for suspected active disease, not for a person without symptoms."
+    },
+    {
+     "t": "Sputum PCR (GeneXpert Ultra)",
+     "why": "It detects bacilli in active pulmonary TB, not latent infection."
+    }
+   ],
+   "why": "IGRA is preferred in two situations that he has: previous BCG vaccination and inability to come back for the reading. It needs only one blood sample.",
+   "key": "Prefer IGRA over TST after BCG or when the patient cannot return in 48-72 hours.",
+   "slides": [
+    18,
+    19,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p097a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man on long-term prednisolone has 5 weeks of fever and weight loss. Chest X-ray shows many tiny nodules spread through both lungs, like a snow storm. Tuberculin skin test is 0 mm. Bone marrow later shows acid-fast bacilli. How is the skin test best explained?",
+   "correct": "False negative from overwhelming disease",
+   "wrong": [
+    {
+     "t": "True negative, excluding tuberculosis",
+     "why": "Acid-fast bacilli and the X-ray pattern show that he has TB."
+    },
+    {
+     "t": "False negative from old BCG vaccination",
+     "why": "BCG can cause a false positive result, not a false negative one."
+    },
+    {
+     "t": "True negative, showing latent infection",
+     "why": "Latent infection gives a positive test with a normal X-ray and no symptoms."
+    }
+   ],
+   "why": "Diffuse small nodules in both lungs are typical of miliary TB, which spreads through the blood. The skin test can be falsely negative in overwhelming or miliary TB, severe immunosuppression, recent TB infection, recent viral illness and young children.",
+   "key": "Negative TST does not exclude TB, especially in miliary disease or low immunity.",
+   "slides": [
+    21,
+    24,
+    32,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman with pulmonary TB has finished 2 months of isoniazid, rifampin, pyrazinamide and ethambutol. She is better, and culture shows full sensitivity to all drugs. What is the next step?",
+   "correct": "Isoniazid and rifampin for 4 more months",
+   "wrong": [
+    {
+     "t": "Isoniazid and ethambutol for 4 more months",
+     "why": "Rifampin is one of the two main drugs and must stay in the second phase."
+    },
+    {
+     "t": "Rifampin and pyrazinamide for 4 more months",
+     "why": "Pyrazinamide is used only in the first 2 months."
+    },
+    {
+     "t": "The same four drugs for 4 more months",
+     "why": "With sensitive bacilli and good response, four drugs are needed only for the first 2 months."
+    }
+   ],
+   "why": "Active pulmonary TB is treated for at least 6 months: four drugs for 2 months, then two drugs for 4 months. The two drugs that continue are isoniazid and rifampin. Follow her monthly for liver injury and other side effects.",
+   "key": "Active TB: 4 drugs x 2 months, then isoniazid + rifampin x 4 months.",
+   "slides": [
+    25,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p098e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man in his second month of four-drug TB treatment wakes with a red, swollen, very painful big toe. Serum uric acid is 9.8 mg/dL (normal 3.5-7.2). Which drug is the most likely cause?",
+   "correct": "Pyrazinamide",
+   "wrong": [
+    {
+     "t": "Isoniazid",
+     "why": "Its typical problems are hepatitis, peripheral neuropathy and a lupus-like syndrome."
+    },
+    {
+     "t": "Ethambutol",
+     "why": "Its key toxicity is optic neuritis, with loss of visual acuity and colour vision."
+    },
+    {
+     "t": "Rifampin",
+     "why": "It causes hepatitis and orange body fluids."
+    }
+   ],
+   "why": "A hot big toe with high uric acid is acute gout. Pyrazinamide causes hyperuricaemia. It also causes hepatitis and stomach upset, and can make glucose control harder in diabetes.",
+   "key": "Pyrazinamide = hyperuricaemia and gout.",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p097c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman started four-drug TB treatment 4 days ago. She calls because her urine and tears are orange and her contact lenses are stained. She has no pain, fever, vomiting or jaundice. What is the best response?",
+   "correct": "Reassure her and continue all four drugs",
+   "wrong": [
+    {
+     "t": "Stop rifampin and check her bilirubin",
+     "why": "The colour comes from the drug itself. She has no symptoms of liver injury."
+    },
+    {
+     "t": "Stop isoniazid and give her pyridoxine",
+     "why": "Isoniazid does not colour body fluids. Pyridoxine is for prevention of neuropathy."
+    },
+    {
+     "t": "Stop pyrazinamide and check uric acid",
+     "why": "Pyrazinamide raises uric acid but does not turn fluids orange."
+    }
+   ],
+   "why": "Rifampin colours body fluids orange. This is harmless and expected, so treatment goes on. It is different from dark urine with jaundice, nausea or abdominal pain, which would suggest drug-induced liver injury.",
+   "key": "Orange urine, tears or sweat on TB treatment = rifampin, harmless, continue.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p040a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman on TB treatment for 7 weeks says that newspapers look blurred and that she confuses red and green. Liver enzymes are normal. Which drug should be stopped?",
+   "correct": "Ethambutol",
+   "wrong": [
+    {
+     "t": "Rifampin",
+     "why": "It colours body fluids and can injure the liver, but does not affect colour vision."
+    },
+    {
+     "t": "Pyrazinamide",
+     "why": "It causes hepatitis and high uric acid, not visual loss."
+    },
+    {
+     "t": "Isoniazid",
+     "why": "Its common nerve toxicity is numbness of the feet and hands, not red-green confusion."
+    }
+   ],
+   "why": "Blurred vision with loss of colour discrimination on TB treatment is optic neuritis from ethambutol. Visual acuity and colour vision are checked before and during treatment, and patients should report any change at once.",
+   "key": "Ethambutol = optic neuritis: check visual acuity and colour vision.",
+   "slides": [
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p097c",
+    "g1-p040a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman on first-line TB treatment for 4 months develops tiredness, joint pain and a facial rash over the cheeks. ANA is positive. She had none of these problems before treatment. Which drug is most likely responsible?",
+   "correct": "Isoniazid",
+   "wrong": [
+    {
+     "t": "Rifampin",
+     "why": "It can cause rash and hepatitis but is not the usual cause of this syndrome."
+    },
+    {
+     "t": "Pyrazinamide",
+     "why": "It can cause joint pain through high uric acid, but not a positive ANA with a cheek rash."
+    },
+    {
+     "t": "Ethambutol",
+     "why": "Its main toxicity is in the optic nerve."
+    }
+   ],
+   "why": "New joint pain, cheek rash and positive ANA during TB treatment suggest drug-induced lupus. Isoniazid is the first-line TB drug linked to a lupus-like syndrome. It also causes hepatitis and peripheral neuropathy.",
+   "key": "Isoniazid = hepatitis, neuropathy, lupus-like syndrome.",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p223c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man with diabetes and heavy alcohol use is about to start TB treatment that includes isoniazid. Which vitamin should be given with it to prevent numbness and burning in his feet?",
+   "correct": "Pyridoxine (B6)",
+   "wrong": [
+    {
+     "t": "Thiamine (B1)",
+     "why": "It is given in alcohol misuse to prevent Wernicke disease, but it does not prevent isoniazid neuropathy."
+    },
+    {
+     "t": "Cobalamin (B12)",
+     "why": "Its deficiency causes neuropathy, but isoniazid does not act through B12."
+    },
+    {
+     "t": "Folic acid (B9)",
+     "why": "It is used for megaloblastic anaemia and does not protect the nerves here."
+    }
+   ],
+   "why": "Isoniazid can cause peripheral neuropathy, and pyridoxine may prevent it. The risk is higher with alcoholism, diabetes, kidney disease, HIV and malnutrition. He has two of these risk factors.",
+   "key": "Isoniazid + risk factor (alcohol, DM, CKD, HIV, malnutrition) = add pyridoxine.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man in week 5 of four-drug TB treatment has nausea, vomiting and right-sided abdominal pain. His eyes are slightly yellow. ALT is 160 U/L (upper limit 40). What should be done?",
+   "correct": "Stop the TB drugs now because he has symptoms",
+   "wrong": [
+    {
+     "t": "Continue the TB drugs until ALT reaches 5 times normal",
+     "why": "The limit of 5 times normal is for patients without symptoms."
+    },
+    {
+     "t": "Stop only ethambutol because it injures the liver",
+     "why": "Ethambutol is the first-line drug that is least harmful to the liver."
+    },
+    {
+     "t": "Continue the TB drugs and repeat the ALT in a month",
+     "why": "Waiting with symptomatic liver injury can lead to liver failure."
+    }
+   ],
+   "why": "He has symptomatic drug-induced liver injury, with ALT 4 times the upper limit. Treatment is stopped when ALT is 3 times the limit with symptoms, or 5 times without symptoms. Isoniazid, rifampin and pyrazinamide are the usual causes.",
+   "key": "Stop TB drugs: ALT ≥3x with symptoms, or ≥5x without symptoms.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p098b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old woman is 16 weeks pregnant and has smear-positive, drug-sensitive pulmonary TB. HIV test is negative. A 9-month treatment plan is chosen for pregnancy. Which standard first-line drug is left out of this plan?",
+   "correct": "Pyrazinamide",
+   "wrong": [
+    {
+     "t": "Isoniazid",
+     "why": "It is used for the full 9 months, with pyridoxine."
+    },
+    {
+     "t": "Rifampin",
+     "why": "It is used for the full 9 months together with isoniazid."
+    },
+    {
+     "t": "Ethambutol",
+     "why": "It is given with the other two drugs for the first 2 months."
+    }
+   ],
+   "why": "TB in pregnancy harms both mother and baby, so it must be treated. The plan is isoniazid, rifampin and ethambutol for 2 months, then isoniazid and rifampin for 7 months. Leaving out pyrazinamide is the reason for the longer course.",
+   "key": "TB in pregnancy: no pyrazinamide, total 9 months.",
+   "slides": [
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide leaves pyrazinamide out. WHO usually gives pregnant women the standard 6-month regimen with pyrazinamide, and CDC now advises deciding case by case."
+  },
+  {
+   "stem": "A 37-year-old man has newly diagnosed pulmonary TB and HIV. His CD4 count is 30 cells/mm3. He has no meningitis. TB treatment is started today. When should antiretroviral therapy be started?",
+   "correct": "After 2 weeks of TB treatment",
+   "wrong": [
+    {
+     "t": "On the same day as TB treatment",
+     "why": "Starting both together raises the risk of immune reconstitution inflammatory syndrome (IRIS)."
+    },
+    {
+     "t": "After 8-12 weeks of TB treatment",
+     "why": "This is the lecture's timing when the CD4 count is above 50."
+    },
+    {
+     "t": "After finishing all TB treatment",
+     "why": "With a CD4 count of 30, waiting 6 months risks death from other infections."
+    }
+   ],
+   "why": "TB is treated first because recovering immunity can cause IRIS. The very low CD4 count makes long delay dangerous, so antiretrovirals start after 2 weeks when CD4 is below 50. In TB meningitis, wait 8 weeks whatever the count.",
+   "key": "TB + HIV: CD4 <50, start ART after 2 weeks; TB meningitis, wait 8 weeks.",
+   "slides": [
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "For CD4 above 50 the slide says 8-12 weeks. WHO now advises starting ART within 2 weeks of TB treatment at any CD4 count. In TB meningitis, WHO delays ART by at least 4 weeks and starts it within 8 weeks."
+  },
+  {
+   "stem": "A 42-year-old man with smear-positive pulmonary TB is in a negative-pressure room and wants to go home. Which situation shows that he is no longer contagious?",
+   "correct": "2 weeks of treatment, clinically better, 3 negative sputum samples",
+   "wrong": [
+    {
+     "t": "2 weeks of treatment, clinically better, 1 negative sputum sample",
+     "why": "One negative sample is not enough. Three samples taken 8 hours apart are needed."
+    },
+    {
+     "t": "2 days of treatment, clinically better, 3 negative sputum samples",
+     "why": "The treatment time is too short. At least 2 weeks are needed."
+    },
+    {
+     "t": "2 weeks of treatment, still febrile, 3 negative sputum samples",
+     "why": "Improvement in symptoms and signs is also required."
+    }
+   ],
+   "why": "Three conditions must be met together: 2 weeks of anti-TB treatment, clinical improvement, and three negative sputum samples. The samples are taken 8 hours apart and at least one is from the early morning.",
+   "key": "End TB isolation: 2 weeks of drugs + better + 3 negative sputums.",
+   "slides": [
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

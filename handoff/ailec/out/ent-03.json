@@ -1,0 +1,442 @@
+{
+ "lecture_id": "ent-03",
+ "title": "Common diseases of the pharynx",
+ "slide_count": 46,
+ "questions": [
+  {
+   "stem": "A 47-year-old man has a painless lump in the right upper neck for 2 months. He also has right nasal blockage, blood-stained nasal discharge and reduced hearing on the right. The right drum is dull with fluid behind it. He now sees double when looking to the right. What is the most likely diagnosis?",
+   "correct": "Nasopharyngeal carcinoma",
+   "wrong": [
+    {
+     "t": "Juvenile angiofibroma",
+     "why": "This benign vascular tumour affects adolescent boys and does not cause enlarged neck nodes."
+    },
+    {
+     "t": "Laryngeal carcinoma",
+     "why": "This starts with hoarseness or painful swallowing, not nasal blockage and an ear effusion."
+    },
+    {
+     "t": "Chronic sinusitis with polyps",
+     "why": "Polyps block the nose, usually on both sides, but do not give a neck mass or a VI nerve palsy."
+    }
+   ],
+   "why": "A neck node is the commonest presentation of nasopharyngeal cancer. The tumour also blocks the nose, bleeds, and closes the Eustachian tube, which gives a one-sided serous effusion. Double vision on looking to the right means a VI nerve palsy, the most common cranial nerve palsy in this cancer.",
+   "key": "Neck node + unilateral effusion + epistaxis (± VI palsy) = nasopharyngeal carcinoma.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p004a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man of Chinese origin has a mass in the fossa of Rosenmüller with enlarged nodes on both sides of the neck. Biopsy confirms nasopharyngeal carcinoma linked to Epstein-Barr virus. There are no distant metastases. What is the main treatment?",
+   "correct": "Radiotherapy with chemotherapy",
+   "wrong": [
+    {
+     "t": "Wide surgical resection of the mass",
+     "why": "Surgery has only a limited role because the nasopharynx is hard to reach and lies next to the skull base."
+    },
+    {
+     "t": "Endoscopic removal and antivirals",
+     "why": "EBV is a risk factor, but antiviral drugs do not treat the cancer."
+    },
+    {
+     "t": "Radical neck dissection on both sides",
+     "why": "Neck surgery alone leaves the primary tumour. It is used for nodes that remain after radiotherapy."
+    }
+   ],
+   "why": "Treatment depends on the stage, but this tumour is treated mainly with radiation, and chemotherapy is added in advanced disease such as spread to neck nodes. Risk factors are EBV, salted preserved fish (nitrosamines) and genetic predisposition.",
+   "key": "Nasopharyngeal cancer: radiotherapy ± chemotherapy; surgery has a small role.",
+   "slides": [
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p004a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man has had a sore throat for 5 days. He now has fever of 39.2 °C, drooling, a muffled voice and difficulty opening his mouth. The left side of the soft palate is swollen and the uvula is pushed to the right. What is the most appropriate management?",
+   "correct": "Abscess drainage and IV antibiotics",
+   "wrong": [
+    {
+     "t": "Oral penicillin and home follow-up",
+     "why": "This treats simple tonsillitis. Pus needs drainage, and he cannot swallow tablets."
+    },
+    {
+     "t": "Tonsillectomy after a CT of the neck",
+     "why": "Tonsillectomy is usually done later (interval) after repeated attacks, and the diagnosis is clinical."
+    },
+    {
+     "t": "IV steroids and nebulised adrenaline",
+     "why": "These are used in severe croup. They do not remove a collection of pus."
+    }
+   ],
+   "why": "Fever, trismus, a hot-potato voice and a uvula pushed to the other side mean peritonsillar abscess (quinsy). Give IV fluids, analgesia and IV antibiotics, and drain the pus by needle aspiration or incision and drainage.",
+   "key": "Quinsy = trismus + muffled voice + uvula deviated away: drain it and give IV antibiotics.",
+   "slides": [
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p004d",
+    "b3-p121a-20",
+    "sh-ent-06",
+    "sh-ent-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Pus is aspirated from a peritonsillar abscess in a 30-year-old woman who had untreated tonsillitis last week. The sample is sent for culture before antibiotics are started. Which result is most likely?",
+   "correct": "Mixed aerobic and anaerobic bacteria",
+   "wrong": [
+    {
+     "t": "Haemophilus influenzae type b alone",
+     "why": "This is the classic cause of acute epiglottitis in a child who is not vaccinated."
+    },
+    {
+     "t": "Pseudomonas aeruginosa growth alone",
+     "why": "This organism causes otitis externa, especially the malignant form in diabetics."
+    },
+    {
+     "t": "Parainfluenza virus with no bacteria",
+     "why": "This virus causes croup and does not form pus."
+    }
+   ],
+   "why": "Peritonsillar abscess is usually polymicrobial. Streptococcus pyogenes, Staphylococcus aureus and anaerobes are the usual members, most often growing together. For this reason the antibiotic must cover both aerobes and anaerobes.",
+   "key": "Deep neck and peritonsillar abscesses are polymicrobial: cover aerobes and anaerobes.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p116b-7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 12-year-old girl has fever, painful swallowing and tender nodes at the angle of the jaw. Both tonsils are swollen with yellow spots of pus at the crypt openings. The rapid antigen test for group A streptococcus is positive. She had anaphylaxis after penicillin last year. Which antibiotic is most suitable?",
+   "correct": "Clindamycin",
+   "wrong": [
+    {
+     "t": "Ampicillin",
+     "why": "This is a penicillin and could cause another anaphylactic reaction."
+    },
+    {
+     "t": "Co-amoxiclav",
+     "why": "It contains amoxicillin, a penicillin, so it is contraindicated after anaphylaxis."
+    },
+    {
+     "t": "Co-trimoxazole",
+     "why": "It is not reliable for clearing group A streptococcus from the throat."
+    }
+   ],
+   "why": "Pus spots at the crypt openings describe acute follicular tonsillitis, and the usual organism is haemolytic streptococcus. Penicillin is the drug of choice. Clindamycin is the alternative in a patient with penicillin allergy.",
+   "key": "Streptococcal tonsillitis: penicillin first, clindamycin if allergic.",
+   "slides": [
+    27,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ent-08",
+    "b3-p116b-8",
+    "b3-p116a-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy has had 7 documented attacks of bacterial tonsillitis in the past 12 months, each treated with antibiotics. He has missed many school days. He is well today, with no snoring and a normal voice. What is the best management now?",
+   "correct": "Offer elective tonsillectomy",
+   "wrong": [
+    {
+     "t": "Give long-term daily penicillin",
+     "why": "This does not replace surgery once the frequency criteria are met."
+    },
+    {
+     "t": "Wait until he has 10 attacks",
+     "why": "Seven attacks in one year already meets the criteria."
+    },
+    {
+     "t": "Offer adenoidectomy instead",
+     "why": "Adenoidectomy is for nasal obstruction, sleep apnoea or persistent ear effusion, not tonsillitis."
+    }
+   ],
+   "why": "Recurrent tonsillitis is an indication for tonsillectomy when there are 7 attacks in one year, 5 per year for 2 years, or 3 per year for 3 years. He meets the first rule. Other indications are sleep apnoea, more than one quinsy and suspicion of malignancy.",
+   "key": "Tonsillectomy rule: 7 in 1 year, 5/year for 2 years, 3/year for 3 years.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 4-year-old girl breathes through her mouth, snores and has a blocked-sounding voice. She has had fluid behind both drums for 4 months. Her face is long with an open mouth, the palatine tonsils are small, and the nose looks normal from the front. What is the most likely cause?",
+   "correct": "Adenoid hypertrophy",
+   "wrong": [
+    {
+     "t": "Laryngomalacia",
+     "why": "This causes inspiratory stridor in young infants and improves by about 2 years of age."
+    },
+    {
+     "t": "Allergic rhinitis",
+     "why": "This gives itching, sneezing and pale turbinates. Her nose looks normal from the front."
+    },
+    {
+     "t": "Nasal foreign body",
+     "why": "This causes foul discharge from one side only, not effusion in both ears."
+    }
+   ],
+   "why": "The adenoid grows physiologically until about 6 years of age. When large, it blocks the nasopharynx, which gives mouth breathing, snoring and a hyponasal voice. It also blocks the Eustachian tubes, which gives effusion. Nasopharyngoscopy or X-ray confirms it.",
+   "key": "Mouth breathing + snoring + hyponasal voice + bilateral effusion in a child = adenoids.",
+   "slides": [
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p121a-22"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old boy of normal weight and normal facial shape snores loudly and stops breathing for short periods at night. He is hyperactive, wets the bed and has fallen to a lower growth percentile. His tonsils almost touch in the midline. What is the treatment of choice?",
+   "correct": "Adenoidectomy and tonsillectomy",
+   "wrong": [
+    {
+     "t": "Nightly continuous positive pressure",
+     "why": "CPAP is the gold standard in adults. In children it is for those who cannot have surgery or who still have apnoea after it."
+    },
+    {
+     "t": "Oral appliance to advance the jaw",
+     "why": "This is an option for some adults with mild disease."
+    },
+    {
+     "t": "Weight loss with side sleeping",
+     "why": "He is not overweight. Lifestyle changes are first steps in adult sleep apnoea."
+    }
+   ],
+   "why": "In children, obstructive sleep apnoea is usually due to large tonsils and adenoids. It causes growth delay, bedwetting and behaviour problems. The diagnosis is mainly clinical, and the treatment is adenotonsillectomy.",
+   "key": "Child with sleep apnoea: remove tonsils and adenoids. Adult: CPAP.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p121c",
+    "b3-p122a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old girl with Down syndrome snores and has restless sleep. Her parents see pauses in her breathing. The tonsils are moderately enlarged. Her growth is on the usual curve for Down syndrome. What is the most appropriate next step before deciding on surgery?",
+   "correct": "Overnight polysomnography",
+   "wrong": [
+    {
+     "t": "Lateral neck X-ray only",
+     "why": "X-ray shows adenoid size but does not measure apnoea or its severity."
+    },
+    {
+     "t": "Diagnostic bronchoscopy",
+     "why": "This looks for foreign bodies or lower airway disease. It does not diagnose sleep apnoea."
+    },
+    {
+     "t": "Trial of oral penicillin",
+     "why": "There is no infection, and antibiotics do not shrink the tonsils enough to cure apnoea."
+    }
+   ],
+   "why": "In most children the diagnosis is clinical and no sleep study is needed. A sleep study is done in special groups: obesity, Down syndrome, craniofacial abnormality, neuromuscular disease, sickle cell disease and mucopolysaccharidosis. These children often have obstruction at several levels and higher surgical risk.",
+   "key": "Paediatric OSA is clinical, but Down syndrome, obesity or sickle cell disease need a sleep study.",
+   "slides": [
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p121c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old truck driver with a BMI of 36 kg/m² snores, wakes with headaches and falls asleep while driving. A sleep study shows severe obstructive sleep apnoea. Besides weight loss, what is the gold standard treatment?",
+   "correct": "Continuous positive airway pressure",
+   "wrong": [
+    {
+     "t": "Uvulopalatopharyngoplasty surgery",
+     "why": "Surgery is for patients who cannot tolerate CPAP, and it targets only one level of the obstruction."
+    },
+    {
+     "t": "Mandibular advancement appliance",
+     "why": "This can help mild cases but is less effective than CPAP in severe disease."
+    },
+    {
+     "t": "Home oxygen through a nasal cannula",
+     "why": "Oxygen does not open the collapsed airway, so the apnoea continues."
+    }
+   ],
+   "why": "Sleepiness, morning headache and snoring suggest obstructive sleep apnoea, and polysomnography confirmed it. In adults the obstruction is usually at several levels, and CPAP keeps the whole airway open. Untreated disease raises the risk of heart failure, stroke and road accidents.",
+   "key": "Adult OSA: diagnose with polysomnography, treat with CPAP + weight loss.",
+   "slides": [
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p122a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "During a throat examination, a student is asked about Waldeyer's ring, the circle of pharyngeal, tubal, palatine and lingual tonsils. In which parts of the pharynx does this lymphoid ring lie?",
+   "correct": "Nasopharynx and oropharynx",
+   "wrong": [
+    {
+     "t": "Oropharynx and hypopharynx",
+     "why": "The hypopharynx contains the pyriform sinuses, postcricoid area and posterior wall, not the tonsils of the ring."
+    },
+    {
+     "t": "Nasopharynx and hypopharynx",
+     "why": "The nasopharynx is correct, but the palatine and lingual tonsils lie in the oropharynx."
+    },
+    {
+     "t": "Hypopharynx and larynx inlet",
+     "why": "None of the tonsils of the ring is at this level."
+    }
+   ],
+   "why": "The pharyngeal tonsil (adenoid) and tubal tonsils are in the nasopharynx. The palatine tonsils and the lingual tonsils at the base of the tongue are in the oropharynx. Together they form a ring at the entrance of the airway and food passage.",
+   "key": "Waldeyer's ring = adenoid + tubal (nasopharynx) and palatine + lingual (oropharynx).",
+   "slides": [
+    8,
+    11,
+    12,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p006a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy choked while eating peanuts yesterday, then seemed well. Today he has cough and wheeze, and air entry is reduced on the right. Chest X-ray shows collapse of the right lower lobe and no visible object. His oxygen saturation is 95%. What is the best next step?",
+   "correct": "Rigid bronchoscopy under anaesthesia",
+   "wrong": [
+    {
+     "t": "Nebulised salbutamol and discharge",
+     "why": "A single wheeze after choking is not asthma. Treating it as asthma delays removal."
+    },
+    {
+     "t": "Oral antibiotics and repeat X-ray",
+     "why": "Infection may follow, but the peanut stays in the bronchus and the lung stays collapsed."
+    },
+    {
+     "t": "Heimlich manoeuvre in the clinic",
+     "why": "This is for complete obstruction with distress. He is stable, and it could move the peanut upwards."
+    }
+   ],
+   "why": "Choking followed by a symptom-free interval and then cough, wheeze and reduced air entry is typical of a bronchial foreign body. A peanut is radiolucent, so it is not seen on X-ray; collapse is the clue. Tracheal and bronchial foreign bodies are removed by rigid bronchoscopy under general anaesthesia.",
+   "key": "Choking + unilateral wheeze or collapse = rigid bronchoscopy, even if the X-ray shows no object.",
+   "slides": [
+    34,
+    35,
+    37,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p008b-21",
+    "sh-ent-19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 8-month-old girl suddenly stops making sounds while playing with small toys. She is awake but cannot cry or cough, and her lips are turning blue. What should be done immediately?",
+   "correct": "Back blows and chest compressions",
+   "wrong": [
+    {
+     "t": "Repeated abdominal (Heimlich) thrusts",
+     "why": "This is for older children and adults. In infants it can injure the liver."
+    },
+    {
+     "t": "Blind finger sweep inside the mouth",
+     "why": "This can push the object deeper. Remove an object only if it is seen."
+    },
+    {
+     "t": "Transfer for rigid bronchoscopy now",
+     "why": "She has complete obstruction and will not survive the delay. Bronchoscopy is for a stable child."
+    }
+   ],
+   "why": "No cry, no cough and cyanosis mean complete laryngeal obstruction. In an infant, give back blows between the shoulder blades with the head low, alternating with chest compressions. If this fails, try direct laryngoscopy and removal with Magill forceps, then an emergency airway.",
+   "key": "Choking infant: back blows + chest thrusts. Older child or adult: Heimlich.",
+   "slides": [
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p008b-21"
+   ],
+   "note": "The slide gives cycles of 4. Current AHA guidelines use cycles of 5 back blows and 5 chest thrusts in infants, and 5 back blows and 5 abdominal thrusts in children."
+  },
+  {
+   "stem": "A 2-year-old girl swallowed a small round object 2 hours ago. She is drooling and refuses food but breathes normally. X-ray shows a round density with a double rim in the upper oesophagus, typical of a disc battery. What is the best management?",
+   "correct": "Urgent endoscopic removal",
+   "wrong": [
+    {
+     "t": "Observation for 24 hours",
+     "why": "Observation suits a recent blunt object such as a coin. A battery can perforate within 8-12 hours."
+    },
+    {
+     "t": "Barium swallow, then review",
+     "why": "This delays removal, and barium is harmful if the oesophagus has perforated."
+    },
+    {
+     "t": "Induced vomiting at once",
+     "why": "Vomiting risks aspiration and a second burn, and it rarely removes the object."
+    }
+   ],
+   "why": "A disc battery in the oesophagus leaks alkali and causes liquefaction necrosis. Mucosal damage starts in 1 hour, muscle damage in 2-4 hours and perforation in 8-12 hours. It is therefore removed at once by oesophagoscopy under general anaesthesia.",
+   "key": "Disc battery in the oesophagus = emergency: burns in 1 h, perforation in 8-12 h.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old boy had his adenoids removed 6 weeks ago. Since then his speech sounds as if air escapes through his nose, and milk sometimes comes out of his nostrils when he drinks. He can breathe well through the nose. What is the most likely explanation?",
+   "correct": "Velopharyngeal insufficiency",
+   "wrong": [
+    {
+     "t": "Regrowth of the adenoid tissue",
+     "why": "Regrowth blocks the nose and gives a hyponasal voice, the opposite of his voice."
+    },
+    {
+     "t": "Vocal cord paralysis on one side",
+     "why": "This gives a weak, breathy, hoarse voice and choking on liquids, not nasal escape."
+    },
+    {
+     "t": "Retained foreign body in the nose",
+     "why": "This gives foul discharge and blockage on one side."
+    }
+   ],
+   "why": "The velopharynx is a sphincter that closes the nose from the mouth in speech and swallowing. If closure is incomplete, air and fluid escape through the nose, giving hypernasal speech and nasal regurgitation. It is a known complication of adenoidectomy and also occurs with cleft palate.",
+   "key": "Hypernasal voice + nasal regurgitation = velopharyngeal insufficiency (after adenoidectomy, cleft palate).",
+   "slides": [
+    10,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p116a-4"
+   ],
+   "note": ""
+  }
+ ]
+}

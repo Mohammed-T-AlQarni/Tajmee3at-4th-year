@@ -1,0 +1,436 @@
+{
+ "lecture_id": "neurology-02",
+ "title": "Peripheral neuropathy",
+ "slide_count": 39,
+ "questions": [
+  {
+   "stem": "A 27-year-old woman had diarrhoea 2 weeks ago. For 4 days she has had tingling in her feet and weakness that began in both legs and now affects her arms. Tone is low, knee and ankle reflexes are absent, and she has no sensory level. Bladder function is normal. What is the most likely diagnosis?",
+   "correct": "Guillain-Barré syndrome",
+   "wrong": [
+    {
+     "t": "Acute transverse myelitis",
+     "why": "A cord lesion gives a sensory level, sphincter problems and later brisk reflexes."
+    },
+    {
+     "t": "Generalised myasthenia",
+     "why": "Weakness in myasthenia is fatigable, with normal reflexes and no sensory symptoms."
+    },
+    {
+     "t": "Chronic (CIDP) neuropathy",
+     "why": "CIDP looks similar on nerve tests but progresses over months and can relapse."
+    }
+   ],
+   "why": "The weakness is acute, symmetrical and ascending, and the reflexes are lost. It started 1-3 weeks after an infection; Campylobacter jejuni diarrhoea is a classic trigger. This is GBS, an immune attack on nerves caused by molecular mimicry.",
+   "key": "Ascending symmetrical weakness + areflexia 1-3 weeks after an infection = GBS.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p011b",
+    "b3-p014c-40"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man with Guillain-Barré syndrome is admitted to the ward. He can lift his legs only slightly and says his cough feels weak. His oxygen saturation is 97% on room air. Which test should be repeated most often to guide his care?",
+   "correct": "Vital capacity and inspiratory force",
+   "wrong": [
+    {
+     "t": "Nerve conduction velocity studies",
+     "why": "These support the diagnosis but do not warn about breathing failure."
+    },
+    {
+     "t": "CSF protein and white cell count",
+     "why": "Raised protein supports GBS, but repeating it does not change immediate care."
+    },
+    {
+     "t": "Arterial oxygen saturation alone",
+     "why": "Saturation falls late in muscle weakness, so a normal value gives false security."
+    }
+   ],
+   "why": "GBS can progress to respiratory failure, and this is what kills patients early. Serial vital capacity and negative inspiratory force detect the decline before the oxygen level falls. A weak cough is already a warning sign.",
+   "key": "In GBS, watch the breathing: serial vital capacity and negative inspiratory force (NIF).",
+   "slides": [
+    34,
+    35,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p011c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man has rapidly ascending weakness for 3 days with absent reflexes. He is breathless when lying flat, and saliva is pooling in his mouth. His vital capacity has fallen from 30 to 16 mL/kg since this morning. What is the most important next step?",
+   "correct": "Transfer him to intensive care",
+   "wrong": [
+    {
+     "t": "Arrange nerve conduction studies",
+     "why": "These help to confirm the diagnosis but should wait until the airway and breathing are safe."
+    },
+    {
+     "t": "Start intravenous immunoglobulin",
+     "why": "He needs this too, but it takes days to work and does not protect his airway now."
+    },
+    {
+     "t": "Give high-dose methylprednisolone",
+     "why": "Corticosteroids are not effective in GBS."
+    }
+   ],
+   "why": "Falling vital capacity, rapid progression and bulbar signs are the features that need urgent escalation. He may need ventilation within hours. Specific treatment follows once he is in a safe place.",
+   "key": "GBS with falling VC, bulbar signs, fast progression or autonomic instability = ICU first.",
+   "slides": [
+    35,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p013a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman has had progressive leg and arm weakness with areflexia for 6 days. Nerve studies show conduction block. She can no longer walk alone, and her vital capacity is stable. What is the best specific treatment?",
+   "correct": "Plasma exchange or IVIg, one of the two",
+   "wrong": [
+    {
+     "t": "Plasma exchange followed by an IVIg course",
+     "why": "The two treatments are equally good, and they are not combined."
+    },
+    {
+     "t": "IVIg together with oral prednisolone daily",
+     "why": "Adding a corticosteroid gives no benefit in GBS."
+    },
+    {
+     "t": "High-dose IV methylprednisolone for 5 days",
+     "why": "This treats an MS relapse; steroids alone do not work in GBS."
+    }
+   ],
+   "why": "She has GBS and cannot walk, so she needs disease-modifying therapy. Either IVIg or plasma exchange within the first 2 weeks shortens the paralysis and makes it less severe. They are not used together, and steroids are not effective.",
+   "key": "GBS treatment = IVIg OR plasma exchange within 2 weeks. Never steroids, never both.",
+   "slides": [
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p011d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man with Guillain-Barré syndrome is about to receive intravenous immunoglobulin. Which blood test should be checked before the first dose to avoid a severe allergic reaction?",
+   "correct": "IgA level",
+   "wrong": [
+    {
+     "t": "IgE level",
+     "why": "High IgE is seen in atopy, but it does not predict a reaction to this treatment."
+    },
+    {
+     "t": "IgM level",
+     "why": "IgM is raised in some chronic neuropathies, but its level does not cause anaphylaxis to IVIg."
+    },
+    {
+     "t": "C3 level",
+     "why": "Complement is checked in lupus or glomerulonephritis, not before this infusion."
+    }
+   ],
+   "why": "Patients who lack IgA can form antibodies against it. The small amount of IgA in the IVIg product can then cause a severe allergic reaction. If IgA is deficient, plasma exchange is an alternative.",
+   "key": "Screen for IgA deficiency before IVIg.",
+   "slides": [
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has had ascending weakness and areflexia for 10 days. He is afebrile. A lumbar puncture is done. Which CSF result is most typical of his disease?",
+   "correct": "High protein with 3 white cells/mm³",
+   "wrong": [
+    {
+     "t": "High protein with 900 white cells/mm³",
+     "why": "A high cell count points to infection, for example bacterial meningitis if neutrophils dominate."
+    },
+    {
+     "t": "Normal protein with 90 white cells/mm³",
+     "why": "A lymphocytic CSF suggests viral infection, not GBS."
+    },
+    {
+     "t": "Normal protein with oligoclonal IgG bands",
+     "why": "Oligoclonal bands suggest multiple sclerosis, which gives brisk and not absent reflexes."
+    }
+   ],
+   "why": "GBS gives raised CSF protein with a normal cell count, called cytoalbuminologic dissociation. The protein often rises only after the first week, so an early lumbar puncture may be normal.",
+   "key": "GBS CSF = high protein + normal cells (cytoalbuminologic dissociation), often only after week 1.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p011c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman develops double vision and an unsteady gait one week after a chest infection. She cannot move her eyes fully in any direction. Finger-nose testing is clumsy, and all tendon reflexes are absent. Limb power is normal. Which antibody is most likely to be positive?",
+   "correct": "Anti-GQ1b",
+   "wrong": [
+    {
+     "t": "Anti-GM1",
+     "why": "This is linked with the motor axonal form (AMAN) after Campylobacter jejuni infection."
+    },
+    {
+     "t": "Anti-AChR",
+     "why": "This is the antibody of myasthenia gravis, where reflexes and coordination are normal."
+    },
+    {
+     "t": "Anti-AQP4",
+     "why": "This is found in neuromyelitis optica, which causes optic neuritis and myelitis."
+    }
+   ],
+   "why": "Ophthalmoplegia, ataxia and areflexia form the triad of Miller-Fisher syndrome, a variant of GBS. Anti-GQ1b is found in about 90% of these patients.",
+   "key": "Miller-Fisher = ophthalmoplegia + ataxia + areflexia = anti-GQ1b.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with poorly controlled type 2 diabetes has 6 weeks of severe pain in the front of his right thigh. The right quadriceps is wasted and very tender, and the right knee reflex is absent. The ankle reflexes and foot sensation are normal. What is the most likely diagnosis?",
+   "correct": "Diabetic amyotrophy",
+   "wrong": [
+    {
+     "t": "Distal polyneuropathy",
+     "why": "This is symmetrical, starts in the feet and is mainly sensory."
+    },
+    {
+     "t": "Acute painful neuropathy",
+     "why": "This gives burning pain in both feet and shins, and muscle wasting is not a feature."
+    },
+    {
+     "t": "Mononeuritis multiplex",
+     "why": "This is damage to several separate nerves in different sites, not one tender wasted thigh."
+    }
+   ],
+   "why": "Painful, asymmetrical, proximal wasting of the quadriceps with a lost knee reflex in an older diabetic man is diabetic amyotrophy (proximal radiculoplexus neuropathy). CSF protein is often raised. It usually improves with careful glucose control.",
+   "key": "Diabetic with painful wasted quadriceps + absent knee jerk = diabetic amyotrophy (proximal, asymmetrical, motor).",
+   "slides": [
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p014a-4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman with long-standing diabetes wakes with double vision and mild pain behind the right eye. The right eyelid droops, and the eye is turned down and out. Which additional finding best supports a microvascular diabetic cause?",
+   "correct": "A normal-sized right pupil that reacts to light",
+   "wrong": [
+    {
+     "t": "A dilated right pupil that does not react to light",
+     "why": "This suggests compression of the nerve from outside, for example by an aneurysm."
+    },
+    {
+     "t": "A small right pupil with dry skin on the face",
+     "why": "This is Horner syndrome, a sympathetic lesion, which does not turn the eye down and out."
+    },
+    {
+     "t": "An irregular right pupil that reacts to near only",
+     "why": "This is the Argyll Robertson pupil of neurosyphilis."
+    }
+   ],
+   "why": "She has a third nerve palsy. The fibres to the pupil run on the outside of the nerve and are spared when the small vessels inside it are blocked. Most diabetic mononeuropathies recover in 3-6 months.",
+   "key": "Diabetic third nerve palsy SPARES the pupil; a dilated fixed pupil suggests compression.",
+   "slides": [
+    17,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with type 2 diabetes for 15 years has numb feet and feels as if he is walking on cotton wool. He falls when he closes his eyes to wash his face. Vibration sense is lost to the ankles on both sides, and ankle reflexes are absent. What will nerve conduction studies mainly show?",
+   "correct": "Reduced amplitudes with mild slowing",
+   "wrong": [
+    {
+     "t": "Conduction block with marked slowing",
+     "why": "This is the demyelinating pattern, as in GBS (AIDP) or CIDP."
+    },
+    {
+     "t": "Normal amplitudes with long latency",
+     "why": "Prolonged latency with kept amplitude suggests damaged myelin, not lost axons."
+    },
+    {
+     "t": "Falling response on repeated stimuli",
+     "why": "This is seen in myasthenia gravis, a disease of the neuromuscular junction."
+    }
+   ],
+   "why": "He has distal symmetrical diabetic polyneuropathy with loss of vibration sense and proprioception. This is mainly an axonal, length-dependent neuropathy. Axon loss lowers the amplitudes, and velocity is only slightly slow because the fastest fibres are lost.",
+   "key": "Axonal (diabetes, toxic, nutritional) = low amplitude; demyelinating (GBS, CIDP, CMT1) = slow velocity, long latency, block.",
+   "slides": [
+    9,
+    19,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p014a-6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 42-year-old man with newly diagnosed diabetes started insulin 5 weeks ago, and his HbA1c fell quickly. He now has severe burning in both feet and shins, worse at night, and cannot bear the bed sheet on his legs. Power and muscle bulk are normal. What should he be told about this condition?",
+   "correct": "It usually settles in 3-12 months with good control",
+   "wrong": [
+    {
+     "t": "It means that the insulin must be stopped for good",
+     "why": "It can follow a fast improvement of glucose, but good control must continue."
+    },
+    {
+     "t": "It usually progresses to wasting of the leg muscles",
+     "why": "Muscle wasting is not a feature of this form; wasting suggests amyotrophy."
+    },
+    {
+     "t": "It is permanent and does not respond to any drugs",
+     "why": "The acute form usually remits, and pain can be treated with duloxetine or pregabalin."
+    }
+   ],
+   "why": "This is acute painful diabetic neuropathy. It may appear at diagnosis or after sudden improvement in glucose, such as after starting insulin. The acute form usually goes away on its own over 3-12 months if good control is kept.",
+   "key": "Burning feet at night soon after starting insulin = acute painful neuropathy: keep good control, it remits in 3-12 months.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p014c-41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old woman with diabetes for 20 years feels dizzy each time she stands up. Her blood pressure is 142/84 mmHg lying and 104/66 mmHg standing. She already rises slowly and wears compression stockings. She takes no antihypertensive drugs. Which drug is the most suitable?",
+   "correct": "Fludrocortisone",
+   "wrong": [
+    {
+     "t": "Duloxetine",
+     "why": "This treats neuropathic pain and does not raise the standing blood pressure."
+    },
+    {
+     "t": "Tetracycline",
+     "why": "This is used for diabetic diarrhoea due to bacterial overgrowth."
+    },
+    {
+     "t": "Amitriptyline",
+     "why": "It is used for neuropathic pain, and it can make postural hypotension worse."
+    }
+   ],
+   "why": "Postural hypotension in a long-standing diabetic patient is due to autonomic neuropathy. She has already tried conservative measures. The drugs for this problem are fludrocortisone and midodrine.",
+   "key": "Postural hypotension from diabetic autonomic neuropathy: conservative measures, then fludrocortisone or midodrine.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p014a-5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man with diabetes for 25 years has early fullness, repeated vomiting of undigested food, and watery diarrhoea at night. Upper endoscopy shows no ulcer or obstruction. His resting pulse is 104/min and does not change with breathing. What best explains his symptoms?",
+   "correct": "Autonomic neuropathy",
+   "wrong": [
+    {
+     "t": "Coeliac disease",
+     "why": "It can cause diarrhoea, but it does not explain gastroparesis and a fixed fast pulse."
+    },
+    {
+     "t": "Chronic pancreatitis",
+     "why": "It gives fatty stools and pain, but not a fixed resting tachycardia."
+    },
+    {
+     "t": "Diabetic amyotrophy",
+     "why": "This is a painful proximal motor neuropathy of the thigh."
+    }
+   ],
+   "why": "Gastroparesis causes vomiting of food, and nocturnal diarrhoea is typical of autonomic damage to the gut. Resting tachycardia with loss of sinus arrhythmia shows that the cardiac nerves are also involved. All these are autonomic neuropathy.",
+   "key": "Long-standing diabetes + vomiting + nocturnal diarrhoea + fixed resting tachycardia = autonomic neuropathy.",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p014d-51"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman with vasculitis suddenly developed a right wrist drop 3 weeks ago. Last week she developed a painful left foot drop, and today the little finger of her left hand is numb. The other limb areas are normal. Which pattern of neuropathy is this?",
+   "correct": "Mononeuritis multiplex",
+   "wrong": [
+    {
+     "t": "Distal polyneuropathy",
+     "why": "This is symmetrical and length-dependent, starting in both feet together."
+    },
+    {
+     "t": "Single mononeuropathy",
+     "why": "This affects only one nerve, such as the median nerve in carpal tunnel syndrome."
+    },
+    {
+     "t": "Autonomic neuropathy",
+     "why": "This affects blood pressure, gut, bladder and sweating, not separate limb nerves."
+    }
+   ],
+   "why": "The radial, peroneal and ulnar nerves are affected one after another at different sites. This asymmetrical, stepwise damage to several individual nerves is mononeuritis multiplex. Vasculitis and diabetes are important causes.",
+   "key": "Several separate nerves, asymmetrical and stepwise = mononeuritis multiplex: think vasculitis or diabetes.",
+   "slides": [
+    6,
+    7,
+    18,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p014d-52"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has been ventilated in intensive care for 3 weeks because of septic shock. Sedation was stopped, and he is awake, but he cannot move his limbs well or come off the ventilator. Reflexes are absent, and nerve studies show low amplitudes with normal velocity. What is the most likely diagnosis?",
+   "correct": "Critical-illness neuropathy",
+   "wrong": [
+    {
+     "t": "Guillain-Barré syndrome",
+     "why": "This is also acute, but it is usually demyelinating (slow velocity, block) and starts outside the ICU after an infection."
+    },
+    {
+     "t": "Hereditary neuropathy",
+     "why": "This progresses over years, as in Charcot-Marie-Tooth disease."
+    },
+    {
+     "t": "Uraemic polyneuropathy",
+     "why": "This is a chronic neuropathy that develops over months to 2 years."
+    }
+   ],
+   "why": "Only two causes are listed for acute neuropathy over days to weeks: GBS and critical-illness neuropathy. A long ICU stay with sepsis and an axonal pattern (low amplitudes, normal velocity) point to critical-illness neuropathy.",
+   "key": "Flaccid weakness and failure to wean after a long ICU stay = critical-illness (axonal) neuropathy.",
+   "slides": [
+    9,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p012c"
+   ],
+   "note": ""
+  }
+ ]
+}

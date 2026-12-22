@@ -1,0 +1,604 @@
+{
+ "lecture_id": "endocrinology-02",
+ "title": "Diabetes mellitus",
+ "slide_count": 65,
+ "questions": [
+  {
+   "stem": "A 41-year-old man with no symptoms has a routine check-up. His BMI is 31 and his father has diabetes. Fasting plasma glucose is 134 mg/dL. Which additional result confirms that he has diabetes?",
+   "correct": "Laboratory HbA1c of 6.8%",
+   "wrong": [
+    {
+     "t": "Laboratory HbA1c of 6.2%",
+     "why": "This is in the prediabetes range (5.7-6.4%), so it does not confirm diabetes."
+    },
+    {
+     "t": "Random glucose of 178 mg/dL",
+     "why": "Random glucose must be 200 mg/dL or more, and it counts only with classic symptoms."
+    },
+    {
+     "t": "2-hour OGTT of 185 mg/dL",
+     "why": "This is impaired glucose tolerance (140-199 mg/dL). Diabetes needs 200 mg/dL or more."
+    }
+   ],
+   "why": "His fasting glucose is above 126 mg/dL, but he has no symptoms, so one abnormal result is not enough. A second abnormal test is needed. An HbA1c of 6.5% or more is the only result here in the diabetes range.",
+   "key": "FPG ≥126, HbA1c ≥6.5% or 2-h OGTT ≥200; without symptoms, confirm with a second test.",
+   "slides": [
+    9,
+    10,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p012f",
+    "sh-endocrinology-01",
+    "b4-p011f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman had gestational diabetes 4 years ago and now feels well. Fasting plasma glucose is 95 mg/dL. Two hours after 75 g of oral glucose, her plasma glucose is 172 mg/dL. How should her result be classified?",
+   "correct": "Impaired glucose tolerance",
+   "wrong": [
+    {
+     "t": "Impaired fasting glucose",
+     "why": "This needs a fasting glucose of 100-125 mg/dL. Hers is 95."
+    },
+    {
+     "t": "Type 2 diabetes mellitus",
+     "why": "The 2-hour value must be 200 mg/dL or more for diabetes."
+    },
+    {
+     "t": "Normal glucose tolerance",
+     "why": "A normal 2-hour value is below 140 mg/dL."
+    }
+   ],
+   "why": "The fasting value is normal, but the 2-hour value lies between 140 and 199 mg/dL. This is impaired glucose tolerance, a form of prediabetes. After gestational diabetes she needs lifelong testing at least every 3 years, and with prediabetes she is tested every year.",
+   "key": "Prediabetes: HbA1c 5.7-6.4%, FPG 100-125 (IFG), 2-h OGTT 140-199 (IGT).",
+   "slides": [
+    8,
+    9
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p013f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 53-year-old man was diagnosed with type 2 diabetes last week. HbA1c is 8.1%, BP is 128/78 mmHg and serum creatinine is normal. He has no urinary symptoms. Which test should be done now to look for early kidney disease?",
+   "correct": "Urine albumin-to-creatinine ratio",
+   "wrong": [
+    {
+     "t": "Dipstick test for urine glucose",
+     "why": "Glucose in urine only reflects a high blood glucose. It does not show kidney damage."
+    },
+    {
+     "t": "Renal ultrasound with Doppler",
+     "why": "Imaging changes come late, so this is not a screening test for early disease."
+    },
+    {
+     "t": "Urine culture and sensitivity",
+     "why": "This is for suspected infection, and he has no urinary symptoms."
+    }
+   ],
+   "why": "Type 2 diabetes may be present for years before it is found, so kidney screening starts at diagnosis and is repeated every year. Albumin in the urine appears early, while creatinine is still normal.",
+   "key": "DKD screening = yearly urine albumin; type 2 from diagnosis, type 1 after 5 years.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p011e",
+    "b4-p015c",
+    "b4-p013c",
+    "b12-p176c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 17-year-old boy was diagnosed with type 1 diabetes 2 years ago and takes basal and mealtime insulin. His HbA1c is 7.2%, his BP is normal, and he feels well. When should yearly screening for diabetic kidney disease begin?",
+   "correct": "In 3 years, at 5 years of disease",
+   "wrong": [
+    {
+     "t": "Now, as he already has diabetes",
+     "why": "Screening at diagnosis is for type 2 diabetes, because its true onset is unknown."
+    },
+    {
+     "t": "In 8 years, at 10 years of disease",
+     "why": "This is too late. Early albuminuria could be missed for several years."
+    },
+    {
+     "t": "Later, when his BP becomes high",
+     "why": "High BP may come after the kidney is already damaged, so do not wait for it."
+    }
+   ],
+   "why": "Type 1 diabetes starts suddenly, so its duration is known. Microvascular damage needs years to develop, and screening starts 5 years after diagnosis, then every year. He has had it for 2 years, so 3 years remain.",
+   "key": "Type 1: screen after 5 years. Type 2: screen at diagnosis. Then yearly in both.",
+   "slides": [
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p013e",
+    "b12-p177b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with type 2 diabetes has BP of 146/88 mmHg on two visits. Urine albumin-to-creatinine ratio is 180 mg/g (normal <30) and eGFR is 74 mL/min. Serum potassium is normal. Which antihypertensive drug should be started?",
+   "correct": "Lisinopril",
+   "wrong": [
+    {
+     "t": "Amlodipine",
+     "why": "A calcium channel blocker can be chosen first only if there is no albuminuria or coronary artery disease."
+    },
+    {
+     "t": "Indapamide",
+     "why": "This diuretic is a good add-on, but alone it does not protect the kidney from albuminuria."
+    },
+    {
+     "t": "Bisoprolol",
+     "why": "Beta-blockers are not one of the first-line classes for diabetes, and it can mask hypoglycemia."
+    }
+   ],
+   "why": "She has diabetic kidney disease, shown by the albuminuria. In diabetes with albuminuria the first drug must be an ACE inhibitor, such as lisinopril, or an ARB. It lowers BP and slows the progression of kidney disease.",
+   "key": "Diabetes + hypertension + albuminuria = ACE inhibitor or ARB first.",
+   "slides": [
+    35,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p013b",
+    "b12-p252a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man with type 2 diabetes was admitted twice this year with heart failure. His ejection fraction is 55%, BMI is 29 and eGFR is 58 mL/min. HbA1c is 7.6% on metformin. Which drug should be added?",
+   "correct": "Empagliflozin",
+   "wrong": [
+    {
+     "t": "Pioglitazone",
+     "why": "It causes fluid retention and increases the risk of heart failure."
+    },
+    {
+     "t": "Saxagliptin",
+     "why": "DPP-4 inhibitors have no cardiac benefit and carry a heart failure risk."
+    },
+    {
+     "t": "Insulin glargine",
+     "why": "It lowers glucose, but it is neutral for the heart and causes weight gain and hypoglycemia."
+    }
+   ],
+   "why": "He has diabetes with heart failure. An SGLT2 inhibitor is recommended in heart failure with either reduced or preserved ejection fraction. It controls glucose and lowers the risk of another admission for heart failure.",
+   "key": "Type 2 diabetes + heart failure (any EF) = SGLT2 inhibitor; avoid pioglitazone.",
+   "slides": [
+    21,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p010b",
+    "b12-p245a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman with type 2 diabetes and ischemic heart disease has an eGFR of 22 mL/min/1.73 m². HbA1c is 8.7% on linagliptin, and she fears hypoglycemia. Which change is most suitable to improve her glucose control?",
+   "correct": "Replace linagliptin with dulaglutide",
+   "wrong": [
+    {
+     "t": "Replace linagliptin with metformin",
+     "why": "Metformin must not be used when eGFR is below 30 mL/min."
+    },
+    {
+     "t": "Replace linagliptin with glyburide",
+     "why": "Glyburide should be avoided in renal impairment because of severe hypoglycemia."
+    },
+    {
+     "t": "Replace linagliptin with dapagliflozin",
+     "why": "SGLT2 inhibitors protect the kidney, but they lower glucose poorly when eGFR is below 45."
+    }
+   ],
+   "why": "With an eGFR below 30, a GLP-1 receptor agonist is preferred for glucose control. It has a low risk of hypoglycemia, reduces cardiovascular events, and dulaglutide needs no renal dose change.",
+   "key": "Diabetes with eGFR <30: GLP-1 receptor agonist for glucose control; no metformin.",
+   "slides": [
+    20,
+    21,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p010b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man has type 2 diabetes with an HbA1c of 7.4%. He has started diet and exercise. BMI is 26, eGFR is 95 mL/min, and he has no heart or kidney disease. He wants a cheap tablet that does not cause hypoglycemia or weight gain. What is the best choice?",
+   "correct": "Metformin",
+   "wrong": [
+    {
+     "t": "Gliclazide",
+     "why": "Sulfonylureas are cheap and strong, but they cause hypoglycemia and weight gain."
+    },
+    {
+     "t": "Sitagliptin",
+     "why": "It is weight neutral with no hypoglycemia, but it is expensive and less effective."
+    },
+    {
+     "t": "Pioglitazone",
+     "why": "It is cheap without hypoglycemia, but it causes weight gain and edema."
+    }
+   ],
+   "why": "Without heart failure, kidney disease or ASCVD, the choice depends on efficacy, safety and cost. Metformin has high efficacy, no hypoglycemia, a neutral effect on weight and a low cost. Its main side effects are diarrhea and vitamin B12 deficiency.",
+   "key": "No comorbidity: metformin first. It lowers hepatic glucose output; watch GI upset and B12.",
+   "slides": [
+    20,
+    21,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p013a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman is newly diagnosed with type 2 diabetes. She has severe thirst and polyuria and has lost 7 kg in 6 weeks. HbA1c is 11.8% and random glucose is 370 mg/dL. Urine ketones are negative. What is the best initial glucose-lowering treatment?",
+   "correct": "Start insulin therapy now",
+   "wrong": [
+    {
+     "t": "Start metformin tablets alone",
+     "why": "This is right for mild hyperglycemia, but it is too weak when she is losing weight."
+    },
+    {
+     "t": "Start an SGLT2 inhibitor alone",
+     "why": "It has only intermediate efficacy, and with catabolism it raises the risk of DKA."
+    },
+    {
+     "t": "Start lifestyle changes for 3 months",
+     "why": "Waiting is unsafe with marked symptoms and glucose above 300 mg/dL."
+    }
+   ],
+   "why": "Unexpected weight loss shows catabolism, which means a serious lack of insulin. Insulin should be considered at any stage if there is catabolism, symptoms of hyperglycemia, HbA1c above 10% or glucose above 300 mg/dL. She has all four.",
+   "key": "Insulin first in type 2 if weight loss, marked symptoms, HbA1c >10% or glucose >300 mg/dL.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man has had type 2 diabetes for 2 years. He does not smoke, and he has no hypertension, family history or known atherosclerotic disease. LDL cholesterol is 92 mg/dL. In addition to lifestyle therapy, what should be given to lower his cardiovascular risk?",
+   "correct": "Moderate-intensity statin",
+   "wrong": [
+    {
+     "t": "High-intensity statin",
+     "why": "This is for age 40-75 with one or more extra ASCVD risk factors, which he lacks."
+    },
+    {
+     "t": "Ezetimibe monotherapy",
+     "why": "Ezetimibe is only added to a maximum tolerated statin in high-risk patients."
+    },
+    {
+     "t": "No lipid-lowering drug",
+     "why": "Diabetes at age 40-75 is enough reason for a statin, even if LDL looks acceptable."
+    }
+   ],
+   "why": "Any person with diabetes aged 40-75 gets a statin, whatever the LDL level. The number of risk factors decides the intensity. He has no extra risk factors, so moderate intensity such as atorvastatin 10-20 mg is enough.",
+   "key": "Diabetes age 40-75: moderate statin; add any ASCVD risk factor: high intensity, LDL <70.",
+   "slides": [
+    36,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p014a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman with type 2 diabetes for 14 years has burning pain in both soles, worse at night, and reduced vibration sense in the toes. HbA1c is 6.7%. She takes only insulin and vitamin B12 is normal. What is the best treatment for her pain?",
+   "correct": "Duloxetine",
+   "wrong": [
+    {
+     "t": "Prednisolone",
+     "why": "Steroids do not treat this neuropathy and would raise her glucose."
+    },
+    {
+     "t": "Ibuprofen",
+     "why": "Simple anti-inflammatory drugs work poorly for nerve pain and can harm the kidneys."
+    },
+    {
+     "t": "More insulin",
+     "why": "Tight control slows progression, but it does not reduce the pain. Her HbA1c is already good."
+    }
+   ],
+   "why": "Symmetrical burning that starts in the feet is distal symmetric polyneuropathy, the most common diabetic neuropathy. Good glucose control prevents worsening but does not relieve pain. Pregabalin and duloxetine are the main drugs.",
+   "key": "Painful diabetic neuropathy = pregabalin or duloxetine; glucose control does not relieve pain.",
+   "slides": [
+    48,
+    49,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p014c-41",
+    "b3-p019l-33",
+    "g4-p050a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man with diabetes for 25 years feels dizzy when he stands up. BP is 142/84 mmHg lying and 108/66 mmHg standing, with no rise in heart rate. He also vomits undigested food after meals. Which type of diabetic neuropathy explains this?",
+   "correct": "Autonomic neuropathy",
+   "wrong": [
+    {
+     "t": "Diabetic amyotrophy",
+     "why": "This is a proximal motor neuropathy with thigh pain and wasting."
+    },
+    {
+     "t": "Truncal radiculopathy",
+     "why": "This gives pain in a band around the chest or abdomen."
+    },
+    {
+     "t": "Acute sensory neuropathy",
+     "why": "This gives sudden severe pain in the feet, without effects on BP or stomach."
+    }
+   ],
+   "why": "A fall in BP on standing without a faster pulse means that the autonomic nerves to the vessels and heart are damaged. Vomiting old food suggests gastroparesis, which is also autonomic.",
+   "key": "Postural hypotension, gastroparesis or diabetic diarrhea = autonomic neuropathy.",
+   "slides": [
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p016a-137",
+    "b3-p014a-5",
+    "b3-p014d-51"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old man with type 1 diabetes for 22 years attends eye screening. He can still read well. Fundoscopy shows many blot hemorrhages, venous beading and new blood vessels on the optic disc, with no vitreous hemorrhage. In addition to glucose and BP control, what is the best treatment?",
+   "correct": "Retinal photocoagulation",
+   "wrong": [
+    {
+     "t": "Vitrectomy surgery",
+     "why": "This is for advanced eye disease, such as tractional retinal detachment."
+    },
+    {
+     "t": "Yearly fundoscopy only",
+     "why": "Observation is fine for a few microaneurysms, but new vessels can bleed and blind him."
+    },
+    {
+     "t": "Topical steroid drops",
+     "why": "These treat anterior eye inflammation and do not affect retinal new vessels."
+    }
+   ],
+   "why": "New vessels on the disc or retina mean proliferative retinopathy. These vessels can bleed into the vitreous, then scar and pull off the retina. Laser photocoagulation is used in severe proliferative disease before this happens.",
+   "key": "New vessels = proliferative retinopathy = laser. Advanced eye with traction = vitrectomy.",
+   "slides": [
+    42,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old woman with type 1 diabetes has vomiting and abdominal pain for one day. She is drowsy but answers questions. Glucose is 410 mg/dL, pH 7.21, HCO3 10 mmol/L and β-hydroxybutyrate 5.2 mmol/L (normal <0.6). How should her condition be classified?",
+   "correct": "Moderate DKA",
+   "wrong": [
+    {
+     "t": "Mild DKA",
+     "why": "This needs an alert patient with pH above 7.25 or HCO3 of 15-18 mmol/L."
+    },
+    {
+     "t": "Severe DKA",
+     "why": "This needs stupor or coma, pH below 7.0 or HCO3 below 10 mmol/L."
+    },
+    {
+     "t": "HHS",
+     "why": "In HHS there is no significant ketonemia or acidosis, and glucose is 600 mg/dL or more."
+    }
+   ],
+   "why": "High glucose, ketones and acidosis make the diagnosis of DKA. Her pH is between 7.0 and 7.25, her HCO3 is between 10 and 15, and she is only drowsy. All three fit moderate DKA, which needs a step-down unit.",
+   "key": "Severe DKA: pH <7.0, HCO3 <10, or stupor/coma. Go to ICU.",
+   "slides": [
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p011b",
+    "sh-endocrinology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man with type 1 diabetes stopped his insulin 3 days ago. He breathes deeply and his mouth is dry. BP is 92/58 mmHg and pulse 124/min. Glucose is 480 mg/dL, pH 7.10, Na 130 mmol/L, K 4.8 mmol/L, and ketones are strongly positive. What should be given first?",
+   "correct": "IV 0.9% saline at 15-20 mL/kg/h",
+   "wrong": [
+    {
+     "t": "IV 0.45% saline at 4-14 mL/kg/h",
+     "why": "This is for after the first hour, and only if sodium is normal or high."
+    },
+    {
+     "t": "IV regular insulin at 0.1 U/kg/h",
+     "why": "He needs it soon, but volume comes first because he is hypotensive."
+    },
+    {
+     "t": "IV sodium bicarbonate over 2 hours",
+     "why": "Bicarbonate is considered only when pH is below 7.0."
+    }
+   ],
+   "why": "He is in DKA with clear signs of volume depletion. The first step is to refill the circulation with normal saline during the first hour. Insulin infusion and potassium follow, and the missed insulin must be addressed.",
+   "key": "DKA order: normal saline first, check K, then insulin 0.1 U/kg/h, then treat the cause.",
+   "slides": [
+    57,
+    59,
+    60
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p011c",
+    "b4-p012a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman is admitted with DKA. After the first liter of saline she passes good amounts of urine. Glucose is 420 mg/dL, pH 7.15 and K 2.9 mmol/L (normal 3.5-5.0). The insulin infusion is ready. What is the next step?",
+   "correct": "Give IV potassium and hold insulin",
+   "wrong": [
+    {
+     "t": "Start insulin and hold potassium",
+     "why": "This is right when K is above 5.0. Here it could drop K to a fatal level."
+    },
+    {
+     "t": "Start both drugs at the same time",
+     "why": "This is right when K is 3.5-5.0. Hers is too low to allow insulin yet."
+    },
+    {
+     "t": "Give IV bicarbonate and hold insulin",
+     "why": "Her pH is above 7.0, and bicarbonate would push K even lower."
+    }
+   ],
+   "why": "Insulin moves potassium into the cells. With a K of 2.9 it could cause a dangerous arrhythmia. Potassium must first rise above 3.5 mmol/L, and good urine output means that it is safe to give it.",
+   "key": "DKA: K <3.5 give K first; 3.5-5.0 give both; >5.0 insulin only and recheck K.",
+   "slides": [
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p011c",
+    "b4-p012a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man is treated for DKA with saline, potassium and IV insulin. After 6 hours his glucose is 225 mg/dL, pH 7.22, HCO3 13 mmol/L, and ketones are still high. What is the best next step?",
+   "correct": "Add IV dextrose and continue insulin",
+   "wrong": [
+    {
+     "t": "Stop insulin and continue IV saline",
+     "why": "Glucose is better, but he still has ketoacidosis, which only insulin can clear."
+    },
+    {
+     "t": "Add IV bicarbonate and stop insulin",
+     "why": "Bicarbonate is only for pH below 7.0, and stopping insulin restarts ketone production."
+    },
+    {
+     "t": "Change to SC insulin and stop fluids",
+     "why": "This is done after DKA resolves, with 1-2 hours of overlap with IV insulin."
+    }
+   ],
+   "why": "Glucose always corrects before the acidosis. When it falls below 250 mg/dL, dextrose is added to prevent hypoglycemia. Insulin is reduced but goes on until pH, bicarbonate and anion gap are normal.",
+   "key": "DKA: glucose <250 = add dextrose. Stop IV insulin for closed gap, not for normal glucose.",
+   "slides": [
+    60,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p011c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old woman with type 2 diabetes has had pneumonia for one week and is now confused. She is very dry. Glucose is 980 mg/dL, Na 142 mmol/L, pH 7.36, HCO3 22 mmol/L, and urine ketones are only trace. What is the most likely diagnosis?",
+   "correct": "Hyperosmolar hyperglycemic state",
+   "wrong": [
+    {
+     "t": "Diabetic ketoacidosis",
+     "why": "This needs ketones of 2+ or more and pH below 7.3. She has neither."
+    },
+    {
+     "t": "Pneumonia with lactic acidosis",
+     "why": "Lactic acidosis would lower the pH and HCO3, which are normal here."
+    },
+    {
+     "t": "Hyponatremic encephalopathy",
+     "why": "Confusion fits, but her sodium is normal."
+    }
+   ],
+   "why": "Glucose is above 600 mg/dL and the calculated effective osmolality is about 338 mOsm/kg (above 300). There is no acidosis and almost no ketones. HHS develops over days, often with another illness, and commonly changes the mental state.",
+   "key": "HHS: glucose ≥600, osmolality >300, no acidosis, no significant ketones, confused older patient.",
+   "slides": [
+    53,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p012d",
+    "sh-endocrinology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old man with type 2 diabetes has nausea, abdominal pain and deep breathing. Two months ago his doctor added a new tablet. Glucose is 215 mg/dL, pH 7.19, HCO3 11 mmol/L, and blood ketones are high. Which drug most likely caused this?",
+   "correct": "Dapagliflozin",
+   "wrong": [
+    {
+     "t": "Metformin",
+     "why": "Its common problems are diarrhea and B12 deficiency. It does not cause ketosis."
+    },
+    {
+     "t": "Glibenclamide",
+     "why": "It raises insulin secretion, so its main danger is hypoglycemia."
+    },
+    {
+     "t": "Sitagliptin",
+     "why": "It is linked to pancreatitis and joint pain, but not to ketoacidosis."
+    }
+   ],
+   "why": "He has ketoacidosis with a glucose that is only slightly high. SGLT2 inhibitors cause glucose loss in the urine and are a known trigger of DKA. A modest glucose must not make you miss it, so check ketones.",
+   "key": "SGLT2 inhibitor + vomiting = check ketones, even if glucose is only mildly raised.",
+   "slides": [
+    21,
+    53,
+    55
+   ],
+   "tag": "similar",
+   "past": [
+    "f4-p070b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A mother finds her 20-year-old son, who has type 1 diabetes, sweating and unresponsive on the floor at home. He took his mealtime insulin but did not eat. His glucose meter reads 38 mg/dL. While she waits for the ambulance, what should she give him?",
+   "correct": "Glucagon",
+   "wrong": [
+    {
+     "t": "Glucose drink",
+     "why": "This is right for an awake patient. He could aspirate because he is unresponsive."
+    },
+    {
+     "t": "Basal insulin",
+     "why": "Any insulin would lower the glucose further and could kill him."
+    },
+    {
+     "t": "Correction dose",
+     "why": "This is extra rapid insulin for high glucose, the opposite of his problem."
+    }
+   ],
+   "why": "Sweating, loss of consciousness and glucose of 38 mg/dL mean severe hypoglycemia. He cannot swallow safely. Every person on insulin should have glucagon, and the family should know where it is and how to give it.",
+   "key": "Awake: oral sugar. Unconscious at home: glucagon. Prescribe it to everyone on insulin.",
+   "slides": [
+    18,
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-endocrinology-06"
+   ],
+   "note": ""
+  }
+ ]
+}

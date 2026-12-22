@@ -1,0 +1,417 @@
+{
+ "lecture_id": "lymphoma-and-oncology-01",
+ "title": "Multiple myeloma",
+ "slide_count": 27,
+ "questions": [
+  {
+   "stem": "A 61-year-old man has an abnormal protein found by chance and feels well. Serum M protein is 3.6 g/dL, urine Bence Jones protein is 600 mg/24 h and clonal marrow plasma cells are 25%. Hb, calcium and creatinine are normal. CT shows a punched-out area in the pelvis. Which finding proves that his myeloma is active and not smoldering?",
+   "correct": "Osteolytic pelvic lesion on CT",
+   "wrong": [
+    {
+     "t": "Serum M protein of 3.6 g/dL",
+     "why": "A level of 3 g/dL or more is part of the definition of smoldering myeloma."
+    },
+    {
+     "t": "Urine Bence Jones protein of 600 mg/24 h",
+     "why": "A level of 500 mg/24 h or more also fits smoldering myeloma."
+    },
+    {
+     "t": "Clonal marrow plasma cells of 25%",
+     "why": "The range 10-60% is found in both forms. Only 60% or more would be a defining event by itself."
+    }
+   ],
+   "why": "Smoldering myeloma can have a high M protein and 10-60% plasma cells, but it must have no myeloma-defining event and no amyloidosis. One osteolytic lesion on X-ray, CT or PET-CT is a defining event. He therefore has active myeloma although he has no symptoms.",
+   "key": "Smoldering vs active myeloma: the difference is a myeloma-defining event (or amyloidosis), not the size of the M protein.",
+   "slides": [
+    18,
+    19,
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p067a",
+    "sh-lymphoma-and-oncology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old woman has smoldering multiple myeloma. M protein is 3.2 g/dL and marrow plasma cells are 14%. Hb, calcium, creatinine and MRI are normal, the free light chain ratio is 9, and cytogenetics show no high-risk change. What is the recommended management?",
+   "correct": "Active surveillance",
+   "wrong": [
+    {
+     "t": "Lenalidomide therapy",
+     "why": "Drug therapy is for symptomatic disease. Early treatment may only be considered if the risk of progression is high."
+    },
+    {
+     "t": "Autologous cell transplant",
+     "why": "This follows induction in fit patients with active myeloma."
+    },
+    {
+     "t": "Radiation therapy",
+     "why": "This is the main treatment of a solitary plasmacytoma, a single local lesion."
+    }
+   ],
+   "why": "She has the plasma cell and M protein levels of myeloma, but no defining event. Watchful waiting with regular blood tests is recommended for standard-risk smoldering disease. Treatment starts when a defining event appears.",
+   "key": "Smoldering myeloma = watch. Symptomatic (active) myeloma = treat. High-risk smoldering: early treatment may help.",
+   "slides": [
+    16,
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p067a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man has tiredness, rib pain and repeated chest infections. Bone marrow shows 35% clonal plasma cells and X-rays show lytic lesions in the skull and ribs. Which blood result would be LEAST expected in this patient?",
+   "correct": "Low serum calcium",
+   "wrong": [
+    {
+     "t": "High serum creatinine",
+     "why": "Kidney failure is common in this disease, and creatinine above 2 mg/dL is a defining event."
+    },
+    {
+     "t": "Low hemoglobin",
+     "why": "Marrow replacement causes anemia, and Hb below 10 g/dL is a defining event."
+    },
+    {
+     "t": "High total protein",
+     "why": "The M protein raises total protein and globulin, usually with a low albumin."
+    }
+   ],
+   "why": "He has multiple myeloma. Bone destruction releases calcium into the blood, so hypercalcemia is typical and hypocalcemia is not. Remember the group CRAB: high calcium, renal failure, anemia and bone lesions.",
+   "key": "Myeloma = CRAB: hyperCalcemia, Renal failure, Anemia, Bone lesions. Hypocalcemia is not a feature.",
+   "slides": [
+    7,
+    22,
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p079a",
+    "sh-lymphoma-and-oncology-03",
+    "sh-lymphoma-and-oncology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old woman has back pain and fatigue. Hb is 9.3 g/dL, ESR 110 mm/h, total protein 10.4 g/dL and albumin 2.8 g/dL. You suspect a plasma cell disorder. Which test best confirms that a monoclonal protein is present?",
+   "correct": "Serum and urine immunofixation",
+   "wrong": [
+    {
+     "t": "Serum C-reactive protein level",
+     "why": "It is a routine marker of inflammation and is not specific for myeloma."
+    },
+    {
+     "t": "Serum beta2-microglobulin level",
+     "why": "This is part of the work-up after diagnosis and helps prognosis. It does not show that a protein is monoclonal."
+    },
+    {
+     "t": "Complete blood count with film",
+     "why": "This shows the anemia but cannot identify the abnormal protein."
+    }
+   ],
+   "why": "High total protein with low albumin means that globulins are high. Protein studies in serum and urine show the M protein, and immunofixation confirms it. CBC, ESR and CRP are routine tests that are abnormal in many diseases.",
+   "key": "Specific tests for myeloma: serum/urine monoclonal protein, free light chains, marrow. CBC, ESR and CRP are not specific.",
+   "slides": [
+    12,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p067b",
+    "sh-lymphoma-and-oncology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has back pain, constipation and confusion. Calcium is 13.4 mg/dL (normal 8.5-10.5) with a low PTH. Hb is 8.9 g/dL and creatinine 2.6 mg/dL. X-rays show punched-out lesions in the skull and spine. Urine contains Bence Jones protein. What is the most likely diagnosis?",
+   "correct": "Multiple myeloma",
+   "wrong": [
+    {
+     "t": "Primary hyperparathyroidism",
+     "why": "Calcium is high here too, but PTH would be high, and there is no Bence Jones protein."
+    },
+    {
+     "t": "Metastatic prostate cancer",
+     "why": "It also causes back pain, but the lesions are usually sclerotic and there is no light chain in urine."
+    },
+    {
+     "t": "Paget disease of bone",
+     "why": "The skull and spine can be affected, but calcium is usually normal and the lesions are mixed or sclerotic."
+    }
+   ],
+   "why": "All the CRAB features are present: high calcium, renal failure, anemia and lytic bone lesions. Bence Jones protein shows that clonal plasma cells are making light chains. PTH is low because the calcium comes from bone destruction.",
+   "key": "Older patient + lytic lesions + high calcium + anemia + kidney failure = multiple myeloma.",
+   "slides": [
+    5,
+    7,
+    14,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p009a-194",
+    "pr-rad4-p020-q18",
+    "sh-lymphoma-and-oncology-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man has a serum M protein found during tests for hypertension. Clonal marrow plasma cells are 65%. Hb is 13.9 g/dL, and calcium and creatinine are normal. Whole-body CT and MRI show no bone lesion. How should his disease be classified?",
+   "correct": "Active multiple myeloma",
+   "wrong": [
+    {
+     "t": "Smoldering multiple myeloma",
+     "why": "Here plasma cells are 10-60% with no defining event. His 65% is above this range."
+    },
+    {
+     "t": "Solitary plasmacytoma",
+     "why": "This is one biopsy-proven mass in bone or soft tissue. He has no lesion on imaging."
+    },
+    {
+     "t": "Monoclonal gammopathy (MGUS)",
+     "why": "This has a small M protein and few plasma cells, below the limits for myeloma."
+    }
+   ],
+   "why": "Some biomarkers count as myeloma-defining events even without organ damage. One is clonal plasma cells of 60% or more. Another is a free light chain ratio of 100 or more when kappa is involved. He needs treatment before complications appear.",
+   "key": "Marrow plasma cells ≥60% = active myeloma even when calcium, kidney, Hb and bones are normal.",
+   "slides": [
+    18,
+    20,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p067a",
+    "sh-lymphoma-and-oncology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old woman has a serum M protein of 1.1 g/dL found by chance. She has no symptoms. Clonal marrow plasma cells are 4%. Hb, calcium, creatinine and the skeletal survey are normal, and there is no Bence Jones protein. What is the most likely diagnosis?",
+   "correct": "Monoclonal gammopathy (MGUS)",
+   "wrong": [
+    {
+     "t": "Smoldering multiple myeloma",
+     "why": "This needs an M protein of 3 g/dL or more, or 10-60% clonal plasma cells."
+    },
+    {
+     "t": "Symptomatic multiple myeloma",
+     "why": "This needs at least 10% plasma cells or a plasmacytoma, plus a defining event."
+    },
+    {
+     "t": "Primary plasma cell leukemia",
+     "why": "This is the other end of the spectrum, a very aggressive disease with plasma cells in blood."
+    }
+   ],
+   "why": "Her M protein and plasma cells are below the smoldering limits, and she has no organ damage. This is monoclonal gammopathy of undetermined significance, the mildest disorder of the spectrum. It does not need treatment, but it can progress and is followed.",
+   "key": "Spectrum: MGUS → smoldering (M ≥3 g/dL or plasma cells 10-60%) → active myeloma → plasma cell leukemia.",
+   "slides": [
+    5,
+    16,
+    18,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p067a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has pain in one thoracic vertebra. Biopsy shows a mass of clonal plasma cells. Marrow from another site is normal, and PET/CT shows no other lesion. Hb, calcium and creatinine are normal. The spine is stable and he has no neurologic signs. What is the primary treatment?",
+   "correct": "Radiation therapy",
+   "wrong": [
+    {
+     "t": "Surgical resection",
+     "why": "Surgery is added only for structural instability or neurologic compromise. He has neither."
+    },
+    {
+     "t": "Active surveillance",
+     "why": "This is for MGUS or smoldering myeloma. A local painful plasma cell tumor should be treated."
+    },
+    {
+     "t": "Autologous transplant",
+     "why": "This belongs to the treatment of symptomatic multiple myeloma in fit patients."
+    }
+   ],
+   "why": "One biopsy-proven lesion without other bone disease or organ damage is a solitary plasmacytoma. It is a local disease, so it receives a local treatment, and radiation is the first choice. He must be followed because it may progress to myeloma.",
+   "key": "Solitary plasmacytoma = radiotherapy; surgery only for instability or neurologic compromise.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old woman with known multiple myeloma has had increasing thoracic back pain for one week. Since this morning both legs are weak, and she has lost sensation below the umbilicus. Which imaging study should be done urgently?",
+   "correct": "MRI of the spine",
+   "wrong": [
+    {
+     "t": "Spine radiography",
+     "why": "It can show lytic lesions or a fracture, but not the cord or early compression."
+    },
+    {
+     "t": "Skeletal survey",
+     "why": "It looks for lytic lesions in the skull, long bones and spine at diagnosis. It does not show the cord."
+    },
+    {
+     "t": "Whole-body PET",
+     "why": "It is useful together with MRI to map disease, but it is not the urgent test for the cord."
+    }
+   ],
+   "why": "Back pain, leg weakness and a sensory level mean spinal cord compression, an emergency in myeloma. It often follows a pathologic vertebral fracture. MRI shows thoracic and lumbar lesions, disease beside the spine and early cord compression.",
+   "key": "Myeloma + back pain + sensory level = cord compression: urgent MRI spine.",
+   "slides": [
+    7,
+    9,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man with multiple myeloma has numbness of both thumbs and index fingers at night. His tongue is large with teeth marks on its edges. Purple patches appeared around his eyes after coughing. Which complication explains these findings?",
+   "correct": "Light chain amyloidosis",
+   "wrong": [
+    {
+     "t": "Hyperviscosity syndrome",
+     "why": "This gives nosebleeds, blurred vision and confusion, but not a large tongue."
+    },
+    {
+     "t": "Severe thrombocytopenia",
+     "why": "It gives petechiae and purpura, but it does not explain the tongue or the hand symptoms."
+    },
+    {
+     "t": "Acquired hypothyroidism",
+     "why": "It can cause a large tongue and carpal tunnel syndrome, but not purpura after coughing."
+    }
+   ],
+   "why": "Light chains can form amyloid deposits in many tissues. Deposits in the tongue cause macroglossia, those in the wrist compress the median nerve, and fragile skin vessels bleed around the eyes. A shoulder pad sign and subcutaneous nodules are other clues.",
+   "key": "Myeloma + macroglossia + periorbital purpura + carpal tunnel = amyloidosis.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A fit 54-year-old man has newly diagnosed symptomatic multiple myeloma with anemia and lytic lesions. Heart, lung and kidney function are good. Which treatment plan is most appropriate?",
+   "correct": "Induction, then autologous transplant",
+   "wrong": [
+    {
+     "t": "Induction, then allogeneic transplant",
+     "why": "Allogeneic transplant is used in acute leukemia. In myeloma the patient's own cells are used."
+    },
+    {
+     "t": "Radiotherapy to all lytic lesions",
+     "why": "Radiation is the primary treatment only for a solitary plasmacytoma, not for systemic disease."
+    },
+    {
+     "t": "Surveillance until the disease grows",
+     "why": "This is right for smoldering disease. He already has defining events."
+    }
+   ],
+   "why": "New patients should be assessed for transplant eligibility. A young, fit patient first receives combination drugs that contain dexamethasone, usually with lenalidomide. High-dose chemotherapy with autologous stem cell support follows.",
+   "key": "Fit patient with active myeloma: induction → high-dose chemotherapy + autologous transplant → maintenance.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with multiple myeloma had induction therapy, then high-dose chemotherapy with autologous transplantation. Three months later she is in very good remission. Which drug is typically used now as maintenance therapy?",
+   "correct": "Low-dose lenalidomide",
+   "wrong": [
+    {
+     "t": "Belantamab mafodotin",
+     "why": "This antibody-drug conjugate against BCMA is for relapse after several earlier treatments."
+    },
+    {
+     "t": "High-dose melphalan",
+     "why": "This is given just before the transplant as conditioning. It is not a maintenance drug."
+    },
+    {
+     "t": "Ciltacabtagene autoleucel",
+     "why": "This is a CAR T-cell therapy for relapsed disease, not for a patient in remission."
+    }
+   ],
+   "why": "Myeloma nearly always relapses, so low-intensity treatment is continued to delay this. Lenalidomide is the typical choice, and bortezomib may also be used. BCMA-directed drugs are kept for later relapses.",
+   "key": "Myeloma maintenance after transplant = lenalidomide (or bortezomib).",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "For relapsed myeloma, CAR T-cell therapies are now approved after fewer prior treatments than the ≥4 written on the slide (FDA 2024). This does not change the answer about maintenance."
+  },
+  {
+   "stem": "A 69-year-old man with multiple myeloma has had nosebleeds, blurred vision, headache and drowsiness for three days. His fundus shows dilated veins with hemorrhages. Platelets are 190,000/µL, calcium is normal and M protein is 8.5 g/dL. Which test best explains his symptoms?",
+   "correct": "Serum viscosity",
+   "wrong": [
+    {
+     "t": "Free light chain ratio",
+     "why": "It helps in diagnosis and follow-up, but it does not explain bleeding and visual symptoms."
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "why": "It confirms the plasma cell number, but he already has the diagnosis."
+    },
+    {
+     "t": "Serum uric acid",
+     "why": "It may be high in rapidly growing disease and harms the kidney, not the eyes and brain."
+    }
+   ],
+   "why": "A very high M protein makes the blood thick and slow. This causes mucosal bleeding with a normal platelet count, retinal hemorrhages and neurologic symptoms. Serum viscosity is measured in patients with CNS symptoms, nosebleeds or a very high M protein.",
+   "key": "Myeloma + nosebleeds + visual or CNS symptoms + very high M protein = check serum viscosity.",
+   "slides": [
+    9,
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p067b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man has just been diagnosed with multiple myeloma. He asks how doctors can best predict the course of his disease. Hb is 9 g/dL, albumin 3.1 g/dL, and he has had a rib fracture. Which result is the most accurate guide to prognosis?",
+   "correct": "Marrow cytogenetics",
+   "wrong": [
+    {
+     "t": "Hemoglobin level",
+     "why": "Anemia is a defining event and shows marrow involvement, but it predicts outcome less well."
+    },
+    {
+     "t": "Number of fractures",
+     "why": "Fractures show active bone disease. They cause disability but do not define the biologic risk."
+    },
+    {
+     "t": "Serum albumin level",
+     "why": "Albumin is used in staging, but it is less accurate than the genetic changes of the tumor."
+    }
+   ],
+   "why": "Genetic changes in the plasma cells decide how aggressive the disease is. FISH on marrow looks for changes such as del(17p13), t(4;14), t(14;16) and 1q21 amplification. High-risk changes predict early relapse.",
+   "key": "Best prognostic guide in myeloma = bone marrow cytogenetics/FISH, e.g. del(17p), t(4;14).",
+   "slides": [
+    12,
+    13,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

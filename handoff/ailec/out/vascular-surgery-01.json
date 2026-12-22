@@ -1,0 +1,563 @@
+{
+ "lecture_id": "vascular-surgery-01",
+ "title": "Arterial occlusive disease",
+ "slide_count": 86,
+ "questions": [
+  {
+   "stem": "A 64-year-old woman with atrial fibrillation stopped her warfarin 10 days ago. Three hours ago she developed severe pain in a cold, pale left leg. No pulses are felt below the left groin; the right leg pulses are normal. Sensation is lost up to the ankle and toe movement is weak. Heparin has been given. What is the best next step?",
+   "correct": "Emergency surgical embolectomy",
+   "wrong": [
+    {
+     "t": "Slow catheter-directed thrombolysis",
+     "why": "It takes hours and suits limbs that can wait (category I or IIa); her limb has motor weakness."
+    },
+    {
+     "t": "Elective CT angiography next day",
+     "why": "Imaging is done only if time permits; category IIb allows no delay."
+    },
+    {
+     "t": "Primary above-knee amputation",
+     "why": "This is for category III, with complete paralysis and no venous Doppler signal."
+    }
+   ],
+   "why": "Atrial fibrillation without anticoagulation and normal pulses on the other side point to an embolus. Sensory loss beyond the toes with mild weakness is Rutherford IIb: the limb is immediately threatened but can be saved. It needs immediate revascularization, here by embolectomy.",
+   "key": "AF + sudden cold leg + weakness (IIb) = heparin and immediate embolectomy.",
+   "slides": [
+    44,
+    46,
+    47,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p084b",
+    "b4-p084c-27",
+    "sh-vascular-surgery-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man comes to the emergency department with sudden pain, pallor and absent pulses in his right foot for one hour. Acute limb ischemia is suspected. The vascular surgeon will arrive in 30 minutes. Which treatment should be started immediately?",
+   "correct": "Intravenous heparin",
+   "wrong": [
+    {
+     "t": "Oral clopidogrel loading",
+     "why": "Antiplatelets are for long-term care of chronic disease; they do not stop clot extension now."
+    },
+    {
+     "t": "Oral cilostazol",
+     "why": "It improves walking distance in stable claudication and has no role in an emergency."
+    },
+    {
+     "t": "Oral warfarin",
+     "why": "It takes days to work, so it cannot protect the limb now."
+    }
+   ],
+   "why": "In acute limb ischemia, IV heparin is given as soon as the diagnosis is suspected, with oxygen and analgesia. It stops the clot from growing while the limb is assessed. Rutherford category and revascularization come next.",
+   "key": "Suspected acute limb ischemia: IV heparin first, then assess and revascularize.",
+   "slides": [
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p084b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 77-year-old man is found at home after lying ill for 2 days. His left leg is cold and mottled. The foot has no feeling, the calf muscles are rigid and he cannot move the ankle or toes. Neither arterial nor venous Doppler signals are heard. What is the most appropriate management?",
+   "correct": "Primary amputation",
+   "wrong": [
+    {
+     "t": "Urgent embolectomy",
+     "why": "It is right for a salvageable limb (IIb); here muscle and nerve are already dead."
+    },
+    {
+     "t": "Bypass surgery",
+     "why": "Blood flow through dead muscle does not restore function and can harm the patient."
+    },
+    {
+     "t": "Heparin and wait",
+     "why": "Heparin alone does not deal with a dead limb, which can cause severe systemic illness."
+    }
+   ],
+   "why": "Anesthesia, paralysis with rigid muscles and loss of the venous signal mean Rutherford category III, which is irreversible damage. Category III is managed by primary amputation rather than revascularization. Paralysis is the late, ominous sign among the six Ps.",
+   "key": "Rutherford III: paralysis, rigor, no venous Doppler = amputation, not revascularization.",
+   "slides": [
+    45,
+    46,
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p084a",
+    "b12-p048e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man has had a painful, cool right foot for 5 hours. There is mild numbness of the toes only, and muscle power is normal. The arterial Doppler signal at the ankle is inaudible, but the venous signal is heard. Which Rutherford category of acute limb ischemia is this?",
+   "correct": "Category IIa, marginally threatened",
+   "wrong": [
+    {
+     "t": "Category I, viable and not threatened",
+     "why": "In category I there is no sensory loss and the arterial signal is audible."
+    },
+    {
+     "t": "Category IIb, immediately threatened",
+     "why": "This needs sensory loss beyond the toes with rest pain, and mild or moderate weakness."
+    },
+    {
+     "t": "Category III, irreversibly damaged",
+     "why": "This has profound anesthesia, paralysis and no venous signal."
+    }
+   ],
+   "why": "Sensory loss limited to the toes, no weakness, and a lost arterial signal with a present venous signal is category IIa. The limb can be saved if treated promptly, and there may be time for imaging. Any muscle weakness would move him to IIb, which cannot wait.",
+   "key": "IIa = toes numb, no weakness. IIb = weakness. III = paralysis and no venous signal.",
+   "slides": [
+    46,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old smoker has had left calf pain on walking for 3 years. Today the leg became suddenly painful and cool, but he can still move the foot. The left popliteal and foot pulses are absent. On the right side, the popliteal and foot pulses are also weak. He is in sinus rhythm. What is the most likely cause?",
+   "correct": "Thrombosis on an old arterial plaque",
+   "wrong": [
+    {
+     "t": "Embolus from a clot in the left atrium",
+     "why": "This is typical of atrial fibrillation, with no earlier claudication and normal pulses on the other side."
+    },
+    {
+     "t": "Extensive clot in the deep femoral veins",
+     "why": "A deep vein thrombosis gives a warm swollen leg, not a cool pulseless one."
+    },
+    {
+     "t": "High pressure in the calf compartments",
+     "why": "Compartment syndrome usually follows injury or revascularization and pulses are often still present."
+    }
+   ],
+   "why": "Past claudication and weak pulses on the other side show chronic arterial disease. An acute clot on an old plaque is in-situ thrombosis. It is often less severe than an embolus because collaterals have had time to form.",
+   "key": "Embolus: AF, other leg normal. In-situ thrombosis: old claudication, other leg abnormal.",
+   "slides": [
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p048a-5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old woman with a popliteal artery embolus is taken to the operating room. Through a small groin incision, the surgeon passes a thin catheter beyond the blockage, inflates the balloon at its tip and pulls it back. What is the purpose of this catheter?",
+   "correct": "To pull out clot material",
+   "wrong": [
+    {
+     "t": "To widen a fixed stenosis",
+     "why": "That is balloon angioplasty, used for atherosclerotic narrowing and done under X-ray."
+    },
+    {
+     "t": "To infuse a thrombolytic drug",
+     "why": "Thrombolysis uses an infusion catheter left within the clot, not a balloon pulled back."
+    },
+    {
+     "t": "To inject contrast for angiography",
+     "why": "An angiography catheter has no balloon for removing material."
+    }
+   ],
+   "why": "This is a Fogarty catheter, used in open embolectomy. It is passed through the clot with the balloon empty. The balloon is then inflated and withdrawn, bringing the clot out with it.",
+   "key": "Fogarty balloon catheter = removal of embolus or thrombus.",
+   "slides": [
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p083a",
+    "sh-vascular-surgery-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Six hours after a successful femoral embolectomy, a 66-year-old man has severe calf pain that is not relieved by morphine. The calf is tense and swollen, and there is tingling over the top of the foot. The foot is warm with palpable pulses. What is the most appropriate treatment?",
+   "correct": "Fasciotomy of the leg compartments",
+   "wrong": [
+    {
+     "t": "Repeat embolectomy of the femoral artery",
+     "why": "The foot is warm with good pulses, so the artery has not blocked again."
+    },
+    {
+     "t": "Higher heparin dose and leg elevation",
+     "why": "This suits vein thrombosis; it would delay the relief of pressure on nerve and muscle."
+    },
+    {
+     "t": "Duplex scan to look for vein thrombosis",
+     "why": "The clinical picture is enough, and waiting for a scan risks muscle death."
+    }
+   ],
+   "why": "After blood flow returns, the muscles swell inside a closed fascial space. The pressure stops blood reaching muscle and nerve even when the pulses are present. This is reperfusion compartment syndrome, and it is treated by fasciotomy.",
+   "key": "Tense painful calf after revascularization = compartment syndrome: fasciotomy.",
+   "slides": [
+    47,
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p049d-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old smoker has cramp in the right calf after walking 200 m. It goes away after 3 minutes of standing still. The right femoral pulse is normal, but the popliteal and foot pulses are weak. Thigh and buttock are free of pain. Which artery is most likely narrowed?",
+   "correct": "Superficial femoral artery",
+   "wrong": [
+    {
+     "t": "Common iliac artery",
+     "why": "This gives buttock or thigh pain, and the femoral pulse would be weak."
+    },
+    {
+     "t": "Infrarenal abdominal aorta",
+     "why": "This gives buttock and thigh pain on both sides with weak femoral pulses."
+    },
+    {
+     "t": "Common femoral artery",
+     "why": "This gives thigh pain as well, and the pulse in the groin would be weak."
+    }
+   ],
+   "why": "The site of claudication shows the level of the blockage. Calf pain points to the superficial femoral or popliteal artery. The normal femoral pulse with weak pulses below confirms that the disease lies in the thigh.",
+   "key": "Calf = SFA/popliteal; thigh = common femoral/iliac; buttock = aortoiliac.",
+   "slides": [
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p049a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man who smokes heavily has pain in both buttocks and thighs when he walks. It is relieved by rest. He also reports erectile dysfunction for one year. Both femoral pulses are absent. Where is the most likely site of arterial occlusion?",
+   "correct": "The aortic bifurcation",
+   "wrong": [
+    {
+     "t": "Both superficial femoral arteries",
+     "why": "This would give calf pain with normal femoral pulses."
+    },
+    {
+     "t": "Both popliteal arteries",
+     "why": "This would give calf or foot pain, with normal pulses in the groin."
+    },
+    {
+     "t": "Both internal iliac arteries",
+     "why": "This could cause erectile dysfunction, but the femoral pulses would remain."
+    }
+   ],
+   "why": "Bilateral proximal claudication, erectile dysfunction and absent femoral pulses form Leriche syndrome. The cause is chronic occlusion at the aortic bifurcation, usually from atherosclerosis. Erectile dysfunction comes from low flow in the internal iliac arteries.",
+   "key": "Leriche = buttock claudication + erectile dysfunction + absent femoral pulses (aortoiliac).",
+   "slides": [
+    29,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man on hemodialysis with long-standing diabetes has pain in his foot at night. The foot is cool and the pulses are not felt. His ankle-brachial index is 1.42. Which measurement would best show his true perfusion?",
+   "correct": "Toe-brachial index",
+   "wrong": [
+    {
+     "t": "Repeat ankle-brachial index",
+     "why": "It would be falsely high again, because the ankle arteries cannot be compressed."
+    },
+    {
+     "t": "Thigh-brachial index",
+     "why": "The larger arteries are also calcified, and it does not measure foot perfusion."
+    },
+    {
+     "t": "Bilateral arm pressures",
+     "why": "This finds arm artery disease and does not correct the ankle reading."
+    }
+   ],
+   "why": "Diabetes and renal failure cause medial (Mönckeberg) calcification. The rigid ankle arteries cannot be compressed by the cuff, so the index is falsely normal or high. In non-compressible vessels the toe-brachial index is used instead.",
+   "key": "Diabetes or CKD: ABI can be falsely high (medial calcification); use toe-brachial index.",
+   "slides": [
+    13,
+    15,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085c",
+    "b12-p048a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Four patients are seen in the vascular clinic. None has diabetes or renal disease, and their ankle arteries compress normally. One of them has an ankle-brachial index of 0.32 on the affected side. Which clinical picture best fits this value?",
+   "correct": "Forefoot pain at rest",
+   "wrong": [
+    {
+     "t": "Calf pain after 300 m",
+     "why": "Intermittent claudication fits an index of about 0.5-0.9."
+    },
+    {
+     "t": "Normal leg, no pain",
+     "why": "A normal limb has an index above 0.9."
+    },
+    {
+     "t": "Pain after exercise only",
+     "why": "This is also claudication, which fits 0.5-0.9; at 0.32 blood flow is too low even at rest."
+    }
+   ],
+   "why": "The lower the index, the worse the ischemia. Above 0.9 is normal, 0.5-0.9 fits claudication, below 0.4 fits rest pain, and below 0.15 fits gangrene. Rest pain means the limb is threatened and needs revascularization.",
+   "key": "ABI: above 0.9 normal, 0.5-0.9 claudication, below 0.4 rest pain, below 0.15 gangrene.",
+   "slides": [
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085d",
+    "g4-p047a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man has had left calf pain on walking for 4 months. He can walk 250 m. ABI is 0.7 and CT angiography shows a stenosis of the left superficial femoral artery. He smokes 20 cigarettes a day and has had no treatment yet. What is the best initial management?",
+   "correct": "Supervised exercise, aspirin, statin and stop smoking",
+   "wrong": [
+    {
+     "t": "Balloon angioplasty with stent to the femoral artery",
+     "why": "Revascularization is kept for lifestyle-limiting or refractory symptoms after medical therapy."
+    },
+    {
+     "t": "Aortobifemoral bypass with lifelong clopidogrel",
+     "why": "This is for extensive aortoiliac disease, not a femoral stenosis."
+    },
+    {
+     "t": "Intravenous heparin, then long-term oral warfarin",
+     "why": "Anticoagulation is for acute ischemia or embolism, not for stable claudication."
+    }
+   ],
+   "why": "He has stable intermittent claudication and has not tried medical treatment. Risk factor control, a structured walking program, an antiplatelet and a statin come first. Exercise can improve walking distance as much as revascularization, and most patients stay stable.",
+   "key": "New claudication: exercise, stop smoking, antiplatelet, statin. Intervene only if it fails.",
+   "slides": [
+    54,
+    77,
+    83
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085a",
+    "b12-p047d",
+    "b12-p049d-10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old smoker has had burning pain in his toes and forefoot every night for 5 weeks. He hangs the foot out of bed to get relief. There is a small dry ulcer on the tip of the second toe. ABI is 0.3. What is the cornerstone of his management?",
+   "correct": "Urgent revascularization of the leg",
+   "wrong": [
+    {
+     "t": "Supervised walking program for 12 weeks",
+     "why": "This is first-line for claudication; it is not enough when tissue is already being lost."
+    },
+    {
+     "t": "Major amputation below the knee",
+     "why": "This is reserved for limbs that cannot be saved or after failed revascularization."
+    },
+    {
+     "t": "Cilostazol with a review in 3 months",
+     "why": "It improves walking distance in claudication and does not treat rest pain or ulcers."
+    }
+   ],
+   "why": "Rest pain or tissue loss from arterial disease for more than 2 weeks is chronic limb-threatening ischemia (Fontaine III-IV). Without revascularization, the risk of major amputation and death is high. An endovascular procedure or bypass is needed, together with wound care.",
+   "key": "Rest pain, ulcer or gangrene over 2 weeks = CLTI: urgent revascularization.",
+   "slides": [
+    53,
+    55,
+    56
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p083b",
+    "g4-p047b",
+    "sh-vascular-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old man with severe claudication has not improved after 6 months of medical treatment. Duplex and CT angiography disagree about the femoral lesion. The surgeon wants the reference test, which would also allow treatment in the same session. Which test is this?",
+   "correct": "Digital subtraction angiography",
+   "wrong": [
+    {
+     "t": "Magnetic resonance angiography",
+     "why": "It is an alternative when contrast or renal function is a problem, but it does not allow treatment."
+    },
+    {
+     "t": "Repeat CT angiography with contrast",
+     "why": "It gives a good map for planning but is diagnostic only and can be limited by calcium."
+    },
+    {
+     "t": "Repeat arterial duplex ultrasound",
+     "why": "It is the first imaging test, but it is operator dependent and has already been done."
+    }
+   ],
+   "why": "Conventional angiography with digital subtraction is the gold standard for arterial imaging when intervention is needed. The catheter is already in the artery, so angioplasty can follow at once. It is invasive, so it is not used as a first test.",
+   "key": "Gold standard for arteries = conventional angiography (DSA): diagnosis and treatment together.",
+   "slides": [
+    31,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman with atrial fibrillation has had severe abdominal pain for 3 hours, with vomiting and one loose stool. She is crying with pain, but the abdomen is soft with little tenderness. Serum lactate is normal. What is the most appropriate next investigation?",
+   "correct": "CT angiography of the abdomen",
+   "wrong": [
+    {
+     "t": "Repeat serum lactate in 6 hours",
+     "why": "Lactate rises only after serious bowel damage, so waiting for it loses the bowel."
+    },
+    {
+     "t": "Colonoscopy with biopsies",
+     "why": "It is slow, may perforate ischemic bowel and does not show the mesenteric arteries."
+    },
+    {
+     "t": "Plain X-ray of the abdomen",
+     "why": "It is often normal early and cannot show the site of occlusion."
+    }
+   ],
+   "why": "Pain out of proportion to the examination in a patient with atrial fibrillation is acute mesenteric ischemia, most often from an embolus. CT angiography is the gold standard and shows the occlusion and the bowel wall. A normal lactate must not delay it.",
+   "key": "AF + pain out of proportion = acute mesenteric ischemia: CT angiography now.",
+   "slides": [
+    60,
+    61,
+    62
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old female smoker with coronary disease has lost 11 kg in 5 months. She has crampy central abdominal pain about 20 minutes after every meal and is now afraid to eat. Upper endoscopy is normal. Which test is the best screening investigation?",
+   "correct": "Mesenteric duplex ultrasound",
+   "wrong": [
+    {
+     "t": "Mesenteric catheter angiography",
+     "why": "It is invasive and is done when an intervention is planned."
+    },
+    {
+     "t": "Serum lactate with white cell count",
+     "why": "These rise late in acute mesenteric ischemia and are normal in chronic disease."
+    },
+    {
+     "t": "Abdominal X-ray with barium meal",
+     "why": "It shows the shape of the bowel, not the narrowing of its arteries."
+    }
+   ],
+   "why": "Pain after meals, fear of food and weight loss form the triad of intestinal angina. It is caused by atherosclerotic narrowing, usually of at least two of the three mesenteric arteries. Duplex is the screening test, and CT or MR angiography then maps the disease.",
+   "key": "Postprandial pain + food fear + weight loss = chronic mesenteric ischemia: duplex first.",
+   "slides": [
+    64,
+    65,
+    66
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 65-year-old man with hypertension lost vision in his right eye for 10 minutes, like a curtain coming down. He is now well. ECG shows sinus rhythm. A bruit is heard on the right side of the neck. Which imaging test should be done first for his neck arteries?",
+   "correct": "Carotid duplex ultrasound",
+   "wrong": [
+    {
+     "t": "Carotid catheter angiography",
+     "why": "It is invasive and kept for conflicting results or for an intervention."
+    },
+    {
+     "t": "CT angiography of the neck",
+     "why": "It gives detailed anatomy, but it is the next step after the non-invasive screening test."
+    },
+    {
+     "t": "MR angiography of the neck",
+     "why": "It is an alternative when contrast or radiation should be avoided."
+    }
+   ],
+   "why": "Short loss of vision in one eye is amaurosis fugax, caused by an embolus to the ophthalmic artery from the carotid on the same side. Duplex ultrasound is the first-line test because it is non-invasive and estimates the stenosis from flow velocity.",
+   "key": "Amaurosis fugax or TIA: carotid duplex first.",
+   "slides": [
+    69,
+    73
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-vascular-surgery-08",
+    "b12-p309c",
+    "pr-rad3-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man had weakness of his right arm and difficulty speaking for 40 minutes. He has recovered fully. Imaging shows an 82% stenosis of the left internal carotid artery. He is fit for surgery and has no previous neck operation. Aspirin and a statin are started. What is the best next step?",
+   "correct": "Carotid endarterectomy within 2 weeks",
+   "wrong": [
+    {
+     "t": "Carotid stenting after 6 months",
+     "why": "Stenting is preferred for high surgical risk, and waiting loses the period of highest benefit."
+    },
+    {
+     "t": "Medical treatment with yearly duplex",
+     "why": "This is suitable for stenosis below 50%, where surgery gives no benefit."
+    },
+    {
+     "t": "Carotid endarterectomy if stroke occurs",
+     "why": "The aim is to prevent the stroke; a TIA already makes the stenosis symptomatic."
+    }
+   ],
+   "why": "A TIA in the area of the left carotid makes this a symptomatic stenosis. With 70% or more, endarterectomy has a clear benefit over medical treatment alone. It is best done within 2 weeks of the event once the patient is stable.",
+   "key": "Symptomatic carotid stenosis 70% or more: endarterectomy within 2 weeks.",
+   "slides": [
+    69,
+    72,
+    74,
+    75
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman has claudication at 150 m despite exercise and not smoking. She takes aspirin, atorvastatin and ramipril. She also has heart failure with an ejection fraction of 35%. Which drug for claudication should be avoided in this patient?",
+   "correct": "Cilostazol",
+   "wrong": [
+    {
+     "t": "Clopidogrel",
+     "why": "It is an effective alternative to aspirin and is not contraindicated in heart failure."
+    },
+    {
+     "t": "Pentoxifylline",
+     "why": "It is less effective than cilostazol, but heart failure is not its listed contraindication."
+    },
+    {
+     "t": "Ezetimibe",
+     "why": "It can be added to a statin when LDL is above target and is safe in heart failure."
+    }
+   ],
+   "why": "Cilostazol 100 mg twice daily improves walking distance, but it is contraindicated in heart failure. Pentoxifylline is a weaker alternative. No drug replaces exercise, risk factor control, antiplatelets and statins.",
+   "key": "Cilostazol helps claudication but is contraindicated in heart failure.",
+   "slides": [
+    54,
+    83
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

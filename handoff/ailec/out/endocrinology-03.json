@@ -1,0 +1,472 @@
+{
+ "lecture_id": "endocrinology-03",
+ "title": "Hyperthyroidism and hypothyroidism",
+ "slide_count": 88,
+ "questions": [
+  {
+   "stem": "A 34-year-old woman has weight loss, heat intolerance and palpitations for 4 months. She has bulging eyes, a smooth diffuse goiter with a thrill, and thick waxy skin over the shins. TSH is <0.01 mIU/L (normal 0.4-4.0) and free T4 is high. Which antibody best confirms the diagnosis?",
+   "correct": "TSH receptor antibody",
+   "wrong": [
+    {
+     "t": "Thyroid peroxidase antibody",
+     "why": "It is the usual marker of Hashimoto disease. It can be positive in Graves but does not prove it."
+    },
+    {
+     "t": "Anti-thyroglobulin antibody",
+     "why": "It supports autoimmune hypothyroidism and is not specific for Graves disease."
+    },
+    {
+     "t": "Antineutrophil antibody",
+     "why": "ANCA may appear as a rare side effect of antithyroid drugs, not as the cause."
+    }
+   ],
+   "why": "Exophthalmos, diffuse goiter with a thrill and pretibial myxedema are typical of Graves disease. Antibodies bind the TSH receptor and drive the gland. This test has a sensitivity of 97% and a specificity of 99%.",
+   "key": "Graves = TSH receptor antibody + diffuse uptake; Hashimoto = anti-TPO.",
+   "slides": [
+    18,
+    21,
+    22,
+    25,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p027a-92",
+    "sh-endocrinology-13",
+    "b4-p018g"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman has palpitations and weight loss 3 months after delivery. Pulse is 110/min, the thyroid is not tender, and she has no eye signs. TSH is 0.02 mIU/L (normal 0.4-4.0) and free T4 is high. Radioiodine uptake over the neck is almost absent. What is the diagnosis?",
+   "correct": "Postpartum thyroiditis",
+   "wrong": [
+    {
+     "t": "Graves disease",
+     "why": "It is possible after delivery, but the uptake would be high and diffuse."
+    },
+    {
+     "t": "Toxic thyroid adenoma",
+     "why": "It shows one hot nodule with little uptake in the rest of the gland."
+    },
+    {
+     "t": "Subacute thyroiditis",
+     "why": "Uptake is also low, but de Quervain thyroiditis gives a painful, tender thyroid."
+    }
+   ],
+   "why": "Her thyroid hormones are high while uptake is nearly absent. The gland is not making extra hormone but is leaking what it had stored. A painless thyroid in the months after delivery points to postpartum thyroiditis.",
+   "key": "High T4 + LOW uptake: painless postpartum = postpartum thyroiditis; painful = subacute (de Quervain).",
+   "slides": [
+    18,
+    31,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p017c-26",
+    "b4-p024c-215",
+    "b4-p022c-23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman has weight loss and an irregular pulse. She has had a lumpy neck swelling for 15 years. TSH is suppressed and free T4 is high. The thyroid scan shows several areas of strong uptake in both lobes, with very little uptake between them. What is the diagnosis?",
+   "correct": "Toxic multinodular goiter",
+   "wrong": [
+    {
+     "t": "Diffuse toxic goiter (Graves)",
+     "why": "The scan would show even, increased uptake in the whole gland."
+    },
+    {
+     "t": "Solitary toxic adenoma",
+     "why": "There would be only one hot area, with the rest of the gland suppressed."
+    },
+    {
+     "t": "Painless thyroiditis",
+     "why": "The scan would show almost no uptake, and long-standing nodules would not be expected."
+    }
+   ],
+   "why": "Several hot nodules work by themselves and switch off TSH, so the normal tissue between them takes up little tracer. Toxic nodular goiter is the most common cause of hyperthyroidism in elderly people.",
+   "key": "Scan: diffuse = Graves; one hot spot = adenoma; many hot spots = toxic MNG; no uptake = thyroiditis.",
+   "slides": [
+    13,
+    28,
+    29,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p025c-62",
+    "b4-p024c-214"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old hospital worker has weight loss and tremor. She has no goiter and no eye signs. TSH is 0.05 mIU/L (normal 0.4-4.0), free T4 is high, and radioiodine uptake is very low. Her doctor suspects that she is secretly taking thyroxine tablets. Which test best supports this?",
+   "correct": "Low serum thyroglobulin",
+   "wrong": [
+    {
+     "t": "High serum thyroglobulin",
+     "why": "This is found in thyroiditis, where the damaged gland leaks its contents."
+    },
+    {
+     "t": "Low serum free T3",
+     "why": "T3 is not low in thyrotoxicosis, because T4 tablets are converted to T3."
+    },
+    {
+     "t": "High TSH receptor antibody",
+     "why": "This points to Graves disease, in which the uptake is high."
+    }
+   ],
+   "why": "Low uptake can mean thyroiditis or thyroid hormone taken from outside. Thyroglobulin separates the two. With tablets the gland is resting, so thyroglobulin is low, while in thyroiditis it is high.",
+   "key": "Low uptake: thyroglobulin high = thyroiditis, low = factitious (tablets).",
+   "slides": [
+    39,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p027a-91",
+    "sh-endocrinology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 43-year-old woman with untreated Graves disease had an appendectomy yesterday. She is now agitated and confused. Temperature is 40.3 °C, pulse is 154/min and irregular, and she has vomiting and diarrhea. Which treatment should be started first?",
+   "correct": "Propylthiouracil, propranolol and hydrocortisone",
+   "wrong": [
+    {
+     "t": "Potassium iodide, propranolol and hydrocortisone",
+     "why": "Iodine must wait until 1 hour after the antithyroid drug, or it can feed new hormone synthesis."
+    },
+    {
+     "t": "Propylthiouracil and propranolol without a steroid",
+     "why": "A steroid is needed to reduce T4-to-T3 conversion and protect against adrenal insufficiency."
+    },
+    {
+     "t": "Radioactive iodine, propranolol and hydrocortisone",
+     "why": "Radioactive iodine works over weeks and has no place in an emergency."
+    }
+   ],
+   "why": "Fever above 40 °C, fast atrial fibrillation, confusion and gut symptoms after surgery mean thyroid storm. PTU blocks synthesis and T4-to-T3 conversion, propranolol controls the heart, and hydrocortisone supports the adrenals. Iodine is added at least 1 hour later.",
+   "key": "Storm: PTU + propranolol + hydrocortisone, then iodine 1 hour AFTER PTU.",
+   "slides": [
+    46,
+    50,
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p019c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman with Graves disease is well controlled on methimazole. She has just found out that she is 6 weeks pregnant. TSH and free T4 are within the target range. What is the most appropriate change in her treatment?",
+   "correct": "Change to propylthiouracil",
+   "wrong": [
+    {
+     "t": "Continue methimazole",
+     "why": "It is the usual first choice, but it can cause birth defects in the first trimester."
+    },
+    {
+     "t": "Change to radioactive iodine",
+     "why": "It is contraindicated in pregnancy because it destroys the fetal thyroid."
+    },
+    {
+     "t": "Change to propranolol only",
+     "why": "It relieves symptoms but does not stop thyroid hormone production."
+    }
+   ],
+   "why": "Methimazole is preferred over PTU in most patients. The two exceptions are the first trimester of pregnancy and thyroid storm. She is at 6 weeks, when the fetal organs are forming.",
+   "key": "Methimazole for all, except first trimester and thyroid storm = PTU.",
+   "slides": [
+    46,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p021a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man started methimazole for Graves disease 5 weeks ago. He now has a temperature of 39.2 °C, a severe sore throat and mouth ulcers. His skin and eyes are not yellow. Which rare side effect must be excluded now?",
+   "correct": "Agranulocytosis",
+   "wrong": [
+    {
+     "t": "Hepatotoxicity",
+     "why": "This is also rare and serious, but it gives jaundice, dark urine and itching."
+    },
+    {
+     "t": "ANCA vasculitis",
+     "why": "This causes skin purpura, kidney or lung disease, not an isolated throat infection."
+    },
+    {
+     "t": "Drug-induced fever",
+     "why": "Simple fever is a minor effect, but it does not cause mouth ulcers."
+    }
+   ],
+   "why": "Fever with a sore throat in a patient on an antithyroid drug means a very low neutrophil count until proven otherwise. The drug is stopped and a blood count is taken at once. Common side effects are mild: itching, rash and joint pain.",
+   "key": "Antithyroid drug + fever + sore throat = stop it and check neutrophils. Commonest side effect = itch/rash.",
+   "slides": [
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p021a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old breastfeeding mother has thyrotoxicosis from painless thyroiditis. She has palpitations, tremor and a pulse of 116/min. Which drug is the best choice to relieve her symptoms?",
+   "correct": "Propranolol",
+   "wrong": [
+    {
+     "t": "Methimazole",
+     "why": "It blocks synthesis, but in thyroiditis the hormone is leaking out, not being made."
+    },
+    {
+     "t": "Hydrocortisone",
+     "why": "It is used in thyroid storm. She has no fever or confusion."
+    },
+    {
+     "t": "Levothyroxine",
+     "why": "It would add more hormone. It is needed only if she becomes hypothyroid later."
+    }
+   ],
+   "why": "Beta blockers are given to all patients with symptomatic thyrotoxicosis, especially with a pulse above 90/min. They control palpitations and tremor quickly. Propranolol is the preferred beta blocker for nursing mothers.",
+   "key": "Any symptomatic thyrotoxicosis: beta blocker. Thyroiditis: no antithyroid drugs.",
+   "slides": [
+    30,
+    39,
+    44,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p024c-215"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has new atrial fibrillation with a rate of 138/min. She has lost 6 kg in 3 months without dieting and her hands are warm and moist. ECG shows no ischemia. Which test should be done first to find the cause?",
+   "correct": "Serum TSH level",
+   "wrong": [
+    {
+     "t": "Thyroid uptake scan",
+     "why": "It finds the cause of hyperthyroidism, but only after blood tests confirm it."
+    },
+    {
+     "t": "Thyroid ultrasound",
+     "why": "It shows structure and blood flow, but not whether the hormones are high."
+    },
+    {
+     "t": "Serum thyroglobulin",
+     "why": "It helps to separate thyroiditis from factitious disease at a later stage."
+    }
+   ],
+   "why": "Atrial fibrillation with weight loss and warm moist hands suggests hyperthyroidism. TSH is the first and most sensitive test for any thyroid dysfunction. If it is low, free T4 and T3 are measured, and then the etiology is investigated.",
+   "key": "New AF = check TSH. Order: TSH, then free T4/T3, then antibodies or scan.",
+   "slides": [
+    17,
+    32,
+    33,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p018d",
+    "b4-p018c",
+    "b4-p027b-80"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman from Dammam has fatigue, heavy periods, constipation and cold intolerance. She has a firm painless goiter. TSH is 38 mIU/L (normal 0.4-4.0), free T4 is low, and anti-TPO antibodies are strongly positive. Which process is damaging her thyroid?",
+   "correct": "Lymphocytic infiltration with follicular destruction",
+   "wrong": [
+    {
+     "t": "Receptor stimulation with follicular hyperplasia",
+     "why": "This is Graves disease, which gives a low TSH and high free T4."
+    },
+    {
+     "t": "Granulomatous inflammation with thyroid tenderness",
+     "why": "This is subacute (de Quervain) thyroiditis, which is painful."
+    },
+    {
+     "t": "Dense fibrosis with invasion of neck structures",
+     "why": "This is the rare Riedel thyroiditis, a stony hard gland with pressure symptoms."
+    }
+   ],
+   "why": "High TSH with low free T4 is primary hypothyroidism, and high anti-TPO shows Hashimoto thyroiditis. T and B lymphocytes attack the gland and its cells die. It is the most common cause where iodine intake is adequate.",
+   "key": "Hashimoto = anti-TPO + lymphocytes; commonest cause in iodine-sufficient areas (worldwide: iodine deficiency).",
+   "slides": [
+    31,
+    55,
+    58,
+    59,
+    60
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p024c-79",
+    "b4-p019b",
+    "b4-p017c-25"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman feels well and has a routine blood test. TSH is 7.4 mIU/L (normal 0.4-4.0) and free T4 is 15 pmol/L (normal 10-22). Repeat tests after 2 months are the same. What is the correct interpretation?",
+   "correct": "Subclinical hypothyroidism",
+   "wrong": [
+    {
+     "t": "Overt primary hypothyroidism",
+     "why": "TSH is high here too, but free T4 must be low."
+    },
+    {
+     "t": "Secondary hypothyroidism",
+     "why": "Free T4 would be low, with a TSH that is low or normal."
+    },
+    {
+     "t": "Subclinical hyperthyroidism",
+     "why": "Free T4 is normal in this condition too, but TSH is low, not high."
+    }
+   ],
+   "why": "TSH is raised while free T4 is still normal. The pituitary is working harder to keep a weak thyroid going. This early stage is called subclinical, because hormone levels are still normal.",
+   "key": "High TSH + normal FT4 = subclinical hypothyroidism; high TSH + low FT4 = overt.",
+   "slides": [
+    64,
+    71
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man had pituitary radiotherapy 6 years ago. He now has fatigue, dry skin, constipation and weight gain. TSH is 1.6 mIU/L (normal 0.4-4.0) and free T4 is 6 pmol/L (normal 10-22). What is the diagnosis?",
+   "correct": "Secondary hypothyroidism",
+   "wrong": [
+    {
+     "t": "Primary hypothyroidism",
+     "why": "A failing thyroid would push TSH high, because the pituitary would respond."
+    },
+    {
+     "t": "Subclinical hypothyroidism",
+     "why": "This needs a high TSH with a normal free T4. His free T4 is low."
+    },
+    {
+     "t": "Normal thyroid function",
+     "why": "A normal TSH alone is misleading. With a low free T4 the TSH should be high."
+    }
+   ],
+   "why": "His free T4 is low, so a healthy pituitary would raise TSH. A normal TSH here is inappropriate and shows that the pituitary has failed. Screening with TSH alone would miss this patient.",
+   "key": "Low FT4 + low or normal TSH = central hypothyroidism. Look at the pituitary.",
+   "slides": [
+    6,
+    57,
+    65
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p021c",
+    "b4-p018c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man with stable angina has fatigue and cold intolerance. He weighs 80 kg. TSH is 26 mIU/L (normal 0.4-4.0) and free T4 is low. What is the best way to start his treatment?",
+   "correct": "Levothyroxine 25 mcg daily",
+   "wrong": [
+    {
+     "t": "Levothyroxine 125 mcg daily",
+     "why": "This is the full dose of 1.6 mcg/kg. It is right for a young healthy patient."
+    },
+    {
+     "t": "Levothyroxine 300 mcg IV once",
+     "why": "A large IV dose is only for myxedema coma, and he is awake and stable."
+    },
+    {
+     "t": "Liothyronine 25 mcg daily",
+     "why": "T3 acts fast and strains the heart. Levothyroxine is the standard drug."
+    }
+   ],
+   "why": "Thyroid hormone increases the work and oxygen need of the heart. In older or cardiac patients a full dose can bring on angina or arrhythmia. They start with 25-50 mcg daily, and the dose is raised slowly.",
+   "key": "Levothyroxine: young healthy 1.6 mcg/kg/day; old or cardiac 25-50 mcg/day.",
+   "slides": [
+    67
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old woman who lives alone is found unresponsive in winter. Temperature is 32.8 °C, pulse 42/min and respiratory rate 8/min. She has a puffy face, a large tongue and missing outer eyebrows. TSH is 96 mIU/L (normal 0.4-4.0). Blood was drawn for cortisol. Which drug treatment should be given now?",
+   "correct": "IV levothyroxine and IV hydrocortisone",
+   "wrong": [
+    {
+     "t": "IV levothyroxine without a steroid",
+     "why": "T4 can start an adrenal crisis if hidden adrenal insufficiency is also present."
+    },
+    {
+     "t": "Oral levothyroxine and IV hydrocortisone",
+     "why": "Oral drugs are poorly absorbed and unsafe in a comatose patient."
+    },
+    {
+     "t": "IV hydrocortisone, then T4 after cortisol result",
+     "why": "Waiting for the result delays the hormone that she needs to survive."
+    }
+   ],
+   "why": "Coma, hypothermia, slow pulse and hypoventilation with a very high TSH mean myxedema coma. IV levothyroxine is given with stress-dose glucocorticoids, without waiting for results. IV T3 can be added, together with ventilation, passive rewarming and dextrose.",
+   "key": "Myxedema coma = IV T4 (± IV T3) + IV hydrocortisone + supportive care.",
+   "slides": [
+    68,
+    69,
+    70,
+    86
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p017b",
+    "b4-p020b",
+    "b4-p021b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old woman has gained weight and feels cold and slow. Her voice is hoarse, her skin is dry and pulse is 52/min. Which other finding would you expect on examination?",
+   "correct": "Slow relaxation of the ankle jerk",
+   "wrong": [
+    {
+     "t": "Brisk reflexes with a fine tremor",
+     "why": "These come from excess thyroid hormone and high sympathetic activity."
+    },
+    {
+     "t": "Separation of nails from the nail bed",
+     "why": "This is onycholysis, a hand sign of hyperthyroidism."
+    },
+    {
+     "t": "Redness of warm and moist palms",
+     "why": "Palmar erythema is a sign of hyperthyroidism. Her palms would be cold and dry."
+    }
+   ],
+   "why": "Cold intolerance, weight gain, hoarseness, dry skin and bradycardia suggest hypothyroidism. Muscle contraction and relaxation become slow, which is seen best in the ankle reflex. Also look for macroglossia and loss of the outer third of the eyebrows.",
+   "key": "Hypothyroid: delayed relaxation of reflexes. Hyperthyroid: brisk reflexes, tremor, onycholysis.",
+   "slides": [
+    17,
+    18,
+    61,
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p019a",
+    "b4-p020a",
+    "b4-p018e"
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "lecture_id": "infectious-disease-05",
+ "title": "Brucella and Salmonella",
+ "slide_count": 71,
+ "questions": [
+  {
+   "stem": "A 44-year-old shepherd has 3 weeks of fever that comes and goes, night sweats, low back pain and a painful knee. He makes cheese from the raw milk of his goats. His spleen is just palpable. Which organism is most likely?",
+   "correct": "Brucella melitensis",
+   "wrong": [
+    {
+     "t": "Brucella abortus",
+     "why": "Its main hosts are cows and buffalo, not goats."
+    },
+    {
+     "t": "Brucella suis",
+     "why": "Its host is the pig. It is rare in the Middle East."
+    },
+    {
+     "t": "Salmonella Typhi",
+     "why": "It has no animal host, and back and joint pain are not the main picture."
+    }
+   ],
+   "why": "Undulant fever, sweats, back pain, joint pain and raw dairy products point to brucellosis. Goats, sheep and camels carry B. melitensis, the species of the Mediterranean and Middle East. It is also the most pathogenic species for humans.",
+   "key": "Raw goat or sheep milk + undulant fever + back pain = Brucella melitensis.",
+   "slides": [
+    2,
+    11,
+    13,
+    17,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p105a-44",
+    "b3-p106a-47",
+    "b3-p099d",
+    "sh-infectious-disease-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old veterinarian works only on a cattle farm. He helped remove several aborted calves without gloves. Four weeks later he has fever, sweating, headache and muscle pain. Blood culture grows a Brucella species. Which species is expected?",
+   "correct": "Brucella abortus",
+   "wrong": [
+    {
+     "t": "Brucella melitensis",
+     "why": "It is the usual species from goats, sheep and camels."
+    },
+    {
+     "t": "Brucella canis",
+     "why": "It comes from dogs, and human infection is uncommon."
+    },
+    {
+     "t": "Brucella suis",
+     "why": "It comes from pigs, with exposure in slaughterhouses or during pig farming."
+    }
+   ],
+   "why": "Each Brucella species has its preferred animal host, and cattle carry B. abortus. The bacteria entered through skin or mucous membranes during contact with infected tissue. The incubation period of 5 days to 3 months also fits.",
+   "key": "Cattle = B. abortus; goats, sheep, camels = B. melitensis; pigs = B. suis; dogs = B. canis.",
+   "slides": [
+    5,
+    11,
+    14,
+    17,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p099c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman drinks raw camel milk at weekends. She has had fever, chills and sweating for 10 days. Examination is normal except for a temperature of 38.6 C. Which test gives the most specific proof of the diagnosis?",
+   "correct": "Blood culture",
+   "wrong": [
+    {
+     "t": "Stool culture",
+     "why": "It is used for bacterial diarrhoea. Brucella is not looked for in stool."
+    },
+    {
+     "t": "Tube agglutination test",
+     "why": "It supports the diagnosis but shows antibodies, not the organism, and may be negative this early."
+    },
+    {
+     "t": "Serum IgM ELISA",
+     "why": "It is also an antibody test and less specific than growing the organism."
+    }
+   ],
+   "why": "Raw milk and undulating fever suggest brucellosis. Isolating the organism in blood culture is the most specific test. It is positive in only 17-85% of cases, so serology, PCR or bone marrow culture may also be needed.",
+   "key": "Suspected brucellosis: best test = blood culture (most specific).",
+   "slides": [
+    17,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p043a",
+    "sh-infectious-disease-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old farmer has had fever and joint pain for 3 weeks after drinking raw sheep milk. Two blood cultures show no growth. Which blood result best supports acute brucellosis?",
+   "correct": "Standard agglutination titre of 1:640",
+   "wrong": [
+    {
+     "t": "Standard agglutination titre of 1:40",
+     "why": "This is too low. A titre above 1:160 is needed."
+    },
+    {
+     "t": "Widal test with an O titre of 1:160",
+     "why": "The Widal test looks for antibodies to Salmonella Typhi."
+    },
+    {
+     "t": "Vi capsular antibody ELISA positive",
+     "why": "This test helps to find chronic typhoid carriers."
+    }
+   ],
+   "why": "A negative blood culture does not exclude brucellosis. The standard tube agglutination test becomes positive in the second to third week. A titre above 1:160 with a fitting illness supports the diagnosis.",
+   "key": "Brucella agglutination: positive from week 2-3, significant titre >1:160.",
+   "slides": [
+    29,
+    30,
+    63
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man has culture-proven brucellosis without spine, heart or brain involvement. His kidney function is normal. You want a highly effective regimen with a low risk of relapse. Which one should he receive?",
+   "correct": "Doxycycline 6 weeks + streptomycin 2-3 weeks",
+   "wrong": [
+    {
+     "t": "Doxycycline 6 weeks + rifampicin 6 weeks",
+     "why": "This oral regimen is convenient but appears less effective than one with an aminoglycoside."
+    },
+    {
+     "t": "Doxycycline 2 weeks + streptomycin 2-3 weeks",
+     "why": "Two weeks of doxycycline is too short for an intracellular organism and leads to relapse."
+    },
+    {
+     "t": "Ciprofloxacin 6 weeks as the only medicine",
+     "why": "One drug alone has a high relapse rate. Quinolones are only part of alternative combinations."
+    }
+   ],
+   "why": "Brucella lives inside cells, so treatment needs two drugs and a long course. Doxycycline for 6 weeks with an aminoglycoside gives the best results. The aminoglycoside can be streptomycin for 2-3 weeks or gentamicin for 1-2 weeks.",
+   "key": "Brucellosis: doxycycline 6 weeks + aminoglycoside (streptomycin 2-3 or gentamicin 1-2 weeks).",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p099b",
+    "sh-infectious-disease-10"
+   ],
+   "note": "CDC still lists oral doxycycline plus rifampin for at least 6 weeks as the usual regimen. The slide prefers doxycycline plus an aminoglycoside because it is more effective."
+  },
+  {
+   "stem": "A 27-year-old woman, 14 weeks pregnant, has brucellosis confirmed by blood culture after eating unpasteurised cheese. Which treatment is recommended for her?",
+   "correct": "Rifampin with or without TMP-SMX",
+   "wrong": [
+    {
+     "t": "Doxycycline plus IV gentamicin",
+     "why": "Doxycycline harms fetal teeth and bones, and gentamicin can damage fetal hearing."
+    },
+    {
+     "t": "Doxycycline plus oral rifampin",
+     "why": "Rifampin is suitable, but doxycycline should be avoided in pregnancy."
+    },
+    {
+     "t": "Streptomycin plus oral TMP-SMX",
+     "why": "Streptomycin can damage fetal hearing."
+    }
+   ],
+   "why": "The usual regimens contain doxycycline and an aminoglycoside, which are not suitable in pregnancy. The recommended treatment is rifampin alone or combined with trimethoprim-sulfamethoxazole.",
+   "key": "Brucellosis in pregnancy = rifampin +/- TMP-SMX, no doxycycline.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p099b"
+   ],
+   "note": "CDC advises not to use TMP-SMX after 36 weeks of pregnancy because of the risk of kernicterus in the baby."
+  },
+  {
+   "stem": "A 55-year-old butcher with untreated brucellosis for several months now has a new murmur, breathlessness and worsening fever. Echocardiography shows a vegetation on the aortic valve. Why is this complication so important?",
+   "correct": "It is the usual cause of death in brucellosis",
+   "wrong": [
+    {
+     "t": "It is the most common complication of brucellosis",
+     "why": "Bone and joint disease is the most common complication. Endocarditis is uncommon."
+    },
+    {
+     "t": "It is the earliest sign of acute brucellosis",
+     "why": "Acute disease starts with flu-like symptoms, not with valve disease."
+    },
+    {
+     "t": "It is the main reason for brucellosis relapse",
+     "why": "Relapse is related to survival inside cells and to short or weak treatment."
+    }
+   ],
+   "why": "The new murmur and the vegetation show Brucella endocarditis. It is rare but one of the most serious complications, and it is often the cause of death in fatal cases. Arthritis, spondylitis and epididymo-orchitis are more common but less dangerous.",
+   "key": "Brucellosis: commonest complication = bone and joint; deadliest = endocarditis.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p100d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A laboratory technician becomes ill after handling a culture without a safety cabinet. The organism grows slowly and is found surviving inside macrophages. The report says Brucella. How does this organism look on Gram stain?",
+   "correct": "Gram-negative coccobacilli",
+   "wrong": [
+    {
+     "t": "Gram-positive diplococci",
+     "why": "This describes Streptococcus pneumoniae."
+    },
+    {
+     "t": "Gram-negative diplococci",
+     "why": "This describes Neisseria species."
+    },
+    {
+     "t": "Gram-positive bacilli",
+     "why": "This describes organisms such as Listeria or Bacillus."
+    }
+   ],
+   "why": "Brucella is a small Gram-negative coccobacillus and a facultative intracellular organism. Living inside cells helps to explain relapse and the need for long treatment. It can spread by aerosol, so laboratory workers are a risk group.",
+   "key": "Brucella = Gram-negative coccobacillus, facultative intracellular, aerosol risk in the lab.",
+   "slides": [
+    3,
+    6,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p100a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old man returned from India 12 days ago. He has 9 days of rising fever, headache, abdominal pain and mild cough. There are a few faint salmon-coloured spots on his chest and abdomen, and his spleen is palpable. What is the most likely diagnosis?",
+   "correct": "Typhoid fever",
+   "wrong": [
+    {
+     "t": "Brucellosis",
+     "why": "It gives irregular fever with sweats and back or joint pain after raw dairy products, without rose spots."
+    },
+    {
+     "t": "Falciparum malaria",
+     "why": "It gives high fever with chills, anaemia and jaundice, but not salmon-coloured spots."
+    },
+    {
+     "t": "Dengue fever",
+     "why": "It gives severe muscle pain, a diffuse rash and low platelets, usually for about a week."
+    }
+   ],
+   "why": "Travel to an endemic area, rising fever, abdominal pain and rose spots are the classic picture of typhoid. Rose spots are faint macules on the trunk that appear in the second week.",
+   "key": "Traveller from India + stepwise fever + abdominal pain + rose spots = typhoid.",
+   "slides": [
+    38,
+    49,
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p101b",
+    "b3-p104a-19",
+    "sh-infectious-disease-05",
+    "sh-infectious-disease-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man is on day 5 of typhoid fever. His temperature has climbed a little higher every evening and is now 39.8 C. He is constipated and has no abdominal tenderness. Which additional sign fits this stage best?",
+   "correct": "Pulse slower than expected for the fever",
+   "wrong": [
+    {
+     "t": "Salmon-coloured spots over the abdomen",
+     "why": "Rose spots usually appear in the second week."
+    },
+    {
+     "t": "Rigid abdomen with loss of bowel sounds",
+     "why": "This suggests ileal perforation, usually in the third week."
+    },
+    {
+     "t": "Black stool with a fall in haemoglobin",
+     "why": "Intestinal bleeding is a complication of the third week."
+    }
+   ],
+   "why": "The first week of typhoid shows stepwise fever, relative bradycardia, chills and constipation more often than diarrhoea. The second week brings abdominal pain and rose spots. The third week brings bleeding, perforation and shock.",
+   "key": "Typhoid: week 1 stepwise fever and relative bradycardia; week 2 rose spots; week 3 bleeding, perforation.",
+   "slides": [
+    52,
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p101a",
+    "g1-p052a-17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman has had untreated typhoid fever for 18 days. She suddenly develops severe abdominal pain, a rigid abdomen and a heart rate of 130/min. Upright X-ray shows free air under the diaphragm. What is the best treatment?",
+   "correct": "IV antibiotics and urgent surgery",
+   "wrong": [
+    {
+     "t": "IV antibiotics and close observation",
+     "why": "Bowel contents are leaking into the abdomen. Antibiotics alone do not close the hole."
+    },
+    {
+     "t": "IV dexamethasone and antibiotics",
+     "why": "Dexamethasone is for severe illness such as delirium or shock, and does not treat perforation."
+    },
+    {
+     "t": "Urgent surgery without antibiotics",
+     "why": "Bacteraemia and peritonitis also need antibiotic treatment."
+    }
+   ],
+   "why": "In the third week, swollen Peyer patches can ulcerate and perforate, usually in the ileum. Free air with a rigid abdomen confirms perforation. It needs surgery in addition to antibiotics.",
+   "key": "Typhoid week 3 + rigid abdomen + free air = ileal perforation: surgery + antibiotics.",
+   "slides": [
+    54,
+    66
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p100b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old student from Pakistan has 8 days of rising fever, splenomegaly and rose spots. He has taken no antibiotics. Which investigation should be sent first to confirm the diagnosis?",
+   "correct": "Blood culture",
+   "wrong": [
+    {
+     "t": "Stool culture",
+     "why": "It is positive in only 30-40% of cases and is often negative when patients first present."
+    },
+    {
+     "t": "Widal test",
+     "why": "A positive result in people from endemic areas may only show an old infection."
+    },
+    {
+     "t": "Bone marrow culture",
+     "why": "It is the most sensitive test but is invasive, so it is kept for difficult cases."
+    }
+   ],
+   "why": "The picture is typical of typhoid. Blood culture is the usual first test to confirm it, although it is positive in only 40-60% of patients. Take it before antibiotics are given.",
+   "key": "Typhoid: first confirmatory test = blood culture; most sensitive = bone marrow culture.",
+   "slides": [
+    61,
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p045a",
+    "sh-infectious-disease-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man probably has typhoid fever. He took ciprofloxacin at home for 4 days before coming to hospital. Three blood cultures and a stool culture are negative, but fever continues. Which test has the highest sensitivity for the diagnosis?",
+   "correct": "Bone marrow culture",
+   "wrong": [
+    {
+     "t": "Urine culture",
+     "why": "It is positive in few patients and is less sensitive than blood culture."
+    },
+    {
+     "t": "Duodenal fluid culture",
+     "why": "It can grow the organism but is not the most sensitive test."
+    },
+    {
+     "t": "Repeat blood culture",
+     "why": "Its sensitivity is only 40-60%, and lower after antibiotics."
+    }
+   ],
+   "why": "Earlier antibiotics often make blood cultures negative. Bone marrow culture is the most sensitive routinely available test for typhoid, so it is useful when other cultures are negative and suspicion stays high.",
+   "key": "Typhoid suspected but blood culture negative = bone marrow culture.",
+   "slides": [
+    61,
+    62
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p045a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman has mild typhoid fever acquired in South Asia. Culture shows resistance to ciprofloxacin and to the older first-line drugs. She can take tablets and wants treatment at home. Which oral drug is most likely to work?",
+   "correct": "Azithromycin",
+   "wrong": [
+    {
+     "t": "Ofloxacin",
+     "why": "It is a fluoroquinolone, so resistance to ciprofloxacin applies to it too."
+    },
+    {
+     "t": "Amoxicillin",
+     "why": "It is an older drug with limited use because of multidrug resistance."
+    },
+    {
+     "t": "Chloramphenicol",
+     "why": "It is an older drug with limited use because of multidrug resistance."
+    }
+   ],
+   "why": "Fluoroquinolone resistance is a major problem, especially in Asia. Most typhoid and paratyphoid isolates remain sensitive to azithromycin, which can be given by mouth. Ceftriaxone is an option when injections are needed.",
+   "key": "Typhoid from Asia: suspect quinolone resistance; use azithromycin or ceftriaxone.",
+   "slides": [
+    64,
+    65
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p100f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man is admitted with high fever and suspected enteric fever. Blood cultures have been taken and the resident is choosing an antibiotic before the results. Which drug is the LEAST suitable for empirical treatment?",
+   "correct": "Vancomycin",
+   "wrong": [
+    {
+     "t": "Ceftriaxone",
+     "why": "It is a recommended drug for enteric fever and is useful in severe cases."
+    },
+    {
+     "t": "Azithromycin",
+     "why": "It is recommended, and most isolates are still sensitive to it."
+    },
+    {
+     "t": "Cefotaxime",
+     "why": "It is a third-generation cephalosporin on the list of suitable drugs."
+    }
+   ],
+   "why": "Salmonella Typhi is a Gram-negative rod. Vancomycin acts only on Gram-positive bacteria, so it would not work. Suitable choices are third-generation cephalosporins, azithromycin and, where strains are sensitive, fluoroquinolones.",
+   "key": "Salmonella is Gram-negative: vancomycin has no role in enteric fever.",
+   "slides": [
+    41,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p100f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man with culture-proven typhoid fever is receiving ceftriaxone. He becomes delirious and drowsy, and his blood pressure falls to 80/45 mmHg despite fluids. CT brain is normal and there is no abdominal rigidity. Which drug should be added?",
+   "correct": "Dexamethasone",
+   "wrong": [
+    {
+     "t": "Mannitol",
+     "why": "It lowers intracranial pressure. The brain CT is normal, and it could lower the blood pressure more."
+    },
+    {
+     "t": "Chloramphenicol",
+     "why": "It is an old drug limited by resistance and does not treat the severe systemic reaction."
+    },
+    {
+     "t": "Haloperidol",
+     "why": "It may calm agitation but does not treat severe typhoid."
+    }
+   ],
+   "why": "Delirium, reduced consciousness or shock marks severe systemic typhoid. Dexamethasone is recommended for these patients together with the antibiotic. Mild typhoid does not need steroids.",
+   "key": "Typhoid + delirium, stupor, coma or shock = add dexamethasone.",
+   "slides": [
+    56,
+    66
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman works as a cook and has gallstones. She had typhoid fever 15 months ago and now feels well. Her stool culture still grows Salmonella Typhi that is sensitive to ciprofloxacin. What is the best management?",
+   "correct": "Ciprofloxacin for 4 weeks",
+   "wrong": [
+    {
+     "t": "Ciprofloxacin for 1 week",
+     "why": "This is too short to clear chronic carriage from the biliary tract."
+    },
+    {
+     "t": "Ceftriaxone for 1 week",
+     "why": "This may treat acute typhoid but not chronic carriage."
+    },
+    {
+     "t": "Repeat culture in 6 months",
+     "why": "She is a source of infection for others, especially because she prepares food."
+    }
+   ],
+   "why": "Excretion for more than 12 months after the acute illness means chronic carriage. It is more common in women and in people with gallstones. Treatment is 4 weeks of a fluoroquinolone if the strain is sensitive.",
+   "key": "Salmonella in stool >12 months = chronic carrier: fluoroquinolone for 4 weeks.",
+   "slides": [
+    58,
+    59,
+    67
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man has fever, vomiting and diarrhoea 24 hours after eating undercooked eggs at a restaurant. Two friends who ate the same dish are also ill. He has no rose spots and has not travelled. Which organism is most likely?",
+   "correct": "Salmonella Enteritidis",
+   "wrong": [
+    {
+     "t": "Salmonella Typhi",
+     "why": "It has an incubation of 5-21 days and gives prolonged fever, not sudden gastroenteritis."
+    },
+    {
+     "t": "Salmonella Paratyphi",
+     "why": "It causes an illness like typhoid, but often milder, after a longer incubation."
+    },
+    {
+     "t": "Brucella melitensis",
+     "why": "It comes from raw dairy products and causes undulating fever, not a food poisoning outbreak."
+    }
+   ],
+   "why": "Rapid fever, vomiting and diarrhoea in people who shared a meal is salmonellosis. Nontyphoidal Salmonella such as S. Enteritidis lives in animals, including chickens, and mainly causes gastroenteritis. Typhoidal strains grow only in humans.",
+   "key": "Eggs or chicken + acute gastroenteritis = nontyphoidal Salmonella.",
+   "slides": [
+    39,
+    44,
+    45,
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p104c-62",
+    "b3-p045c-38"
+   ],
+   "note": ""
+  }
+ ]
+}

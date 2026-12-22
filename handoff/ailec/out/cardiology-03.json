@@ -1,0 +1,428 @@
+{
+ "lecture_id": "cardiology-03",
+ "title": "Congestive heart failure",
+ "slide_count": 25,
+ "questions": [
+  {
+   "stem": "A 67-year-old man with an old myocardial infarction has worsening dyspnoea and orthopnoea. He has pitting oedema of both legs and fine crackles at both lung bases. Heart rate is 108/min. Which extra finding do you most expect on auscultation of the heart?",
+   "correct": "Third heart sound",
+   "wrong": [
+    {
+     "t": "Mitral opening snap",
+     "why": "This is heard in mitral stenosis, not in a dilated failing ventricle."
+    },
+    {
+     "t": "Pericardial friction rub",
+     "why": "This is a sign of pericarditis, which gives sharp positional pain."
+    },
+    {
+     "t": "Early systolic click",
+     "why": "An ejection click comes from a stenotic aortic or pulmonary valve."
+    }
+   ],
+   "why": "Orthopnoea, basal crackles and leg oedema indicate congestive heart failure. Rapid filling of a dilated, failing ventricle produces an S3, sometimes with an S4. Murmurs of functional mitral and tricuspid regurgitation may also be heard.",
+   "key": "Heart failure on auscultation: S3 gallop, with or without functional MR/TR.",
+   "slides": [
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p259b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman with severe left ventricular failure has cold hands and a BP of 95/65 mmHg. Her radial pulse is regular, but strong and weak beats follow each other. What is this pulse called?",
+   "correct": "Pulsus alternans",
+   "wrong": [
+    {
+     "t": "Pulsus paradoxus",
+     "why": "Here the pulse becomes weaker during inspiration, as in cardiac tamponade."
+    },
+    {
+     "t": "Pulsus bigeminus",
+     "why": "Here a premature beat follows each normal beat, so the rhythm is not regular."
+    },
+    {
+     "t": "Pulsus parvus",
+     "why": "This is a small, slow-rising pulse typical of severe aortic stenosis."
+    }
+   ],
+   "why": "A regular rhythm with alternating strong and weak beats is pulsus alternans. It is a sign of severe left ventricular failure. Low pulse volume and cold extremities fit with low output.",
+   "key": "Regular rhythm, alternate strong and weak beats = pulsus alternans = severe LV failure.",
+   "slides": [
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p258c",
+    "b12-p279a-45"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man with ischaemic cardiomyopathy comes with 5 days of increasing leg swelling, orthopnoea and bibasal crackles. BP is 135/80 mmHg and oxygen saturation is 91%. Which drug will relieve his congestion most quickly?",
+   "correct": "Intravenous furosemide",
+   "wrong": [
+    {
+     "t": "Oral spironolactone",
+     "why": "It is a weak, slow diuretic, used for long-term treatment in addition to other drugs."
+    },
+    {
+     "t": "Oral bisoprolol",
+     "why": "It helps in stable failure, but it does not remove fluid and can worsen acute congestion."
+    },
+    {
+     "t": "Intravenous digoxin",
+     "why": "It is an option for rate control and symptoms, but it does not clear congestion quickly."
+    }
+   ],
+   "why": "His problem now is backward failure with fluid overload. A loop diuretic lowers preload and relieves congestion fast. Salt and fluid restriction are added, and the cause of decompensation is treated.",
+   "key": "Congested now? Loop diuretic first.",
+   "slides": [
+    9,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p258b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man with severe COPD has a raised JVP, a tender enlarged liver, ascites and leg oedema. You wonder if his left ventricle is also failing. Which finding would support additional left-sided failure?",
+   "correct": "Fine basal crepitations",
+   "wrong": [
+    {
+     "t": "Positive hepatojugular reflux",
+     "why": "This reflects high right-sided pressure, which he already has."
+    },
+    {
+     "t": "Oedema over the sacrum",
+     "why": "This is dependent oedema from systemic venous congestion, a right-sided sign."
+    },
+    {
+     "t": "Dilated neck veins",
+     "why": "A raised JVP is a sign of right-sided failure and does not tell about the left ventricle."
+    }
+   ],
+   "why": "Left ventricular failure congests the lungs, which gives fine crepitations at the bases. Right-sided failure congests the systemic veins: raised JVP, tender liver, ascites and oedema.",
+   "key": "Lungs wet = left failure. Neck veins, liver and legs = right failure.",
+   "slides": [
+    10,
+    4
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p258a",
+    "sh-cardiology-15",
+    "sh-cardiology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old woman has a raised JVP, hepatomegaly and leg oedema. The echocardiogram shows a dilated right ventricle with reduced function. Before looking further, which cause is the most frequent one for this condition?",
+   "correct": "Left-sided heart failure",
+   "wrong": [
+    {
+     "t": "Acute pulmonary embolism",
+     "why": "It is a recognised cause, but it is much less frequent than left heart disease."
+    },
+    {
+     "t": "Primary pulmonary hypertension",
+     "why": "It can cause right failure, but it is a rare disease."
+    },
+    {
+     "t": "Right ventricular infarction",
+     "why": "It can happen with inferior infarction, but it is not the leading cause."
+    }
+   ],
+   "why": "The right ventricle usually fails because of raised pressure passed back from the left heart, for example in left ventricular failure or mitral stenosis. Pulmonary hypertension and pulmonary embolism are other causes.",
+   "key": "The commonest cause of right heart failure is left heart disease.",
+   "slides": [
+    4
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p308b-39"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 65-year-old man with a very low ejection fraction complains of dizziness, muscle weakness and passing little urine. His hands and feet are cold. He sleeps flat, his lungs are clear and he has no oedema. What is the main cause of these symptoms?",
+   "correct": "Low forward cardiac output",
+   "wrong": [
+    {
+     "t": "High pulmonary venous pressure",
+     "why": "This would cause dyspnoea, orthopnoea and crackles, which he does not have."
+    },
+    {
+     "t": "High systemic venous pressure",
+     "why": "This would cause leg swelling, a large liver and ascites."
+    },
+    {
+     "t": "Low plasma oncotic pressure",
+     "why": "This would cause oedema in low-albumin states, which is not present."
+    }
+   ],
+   "why": "Dizziness, fatigue, weakness, oliguria and cold extremities are the picture of forward failure: organs do not get enough blood. Dyspnoea, orthopnoea and oedema are due to backward failure, that is congestion.",
+   "key": "Forward failure = cold and tired. Backward failure = wet and breathless.",
+   "slides": [
+    2,
+    8,
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man had stable heart failure for 2 years. Two weeks after moving to a new city he has severe orthopnoea and leg oedema. He has no fever. ECG shows sinus rhythm, haemoglobin is 14.2 g/dL and TSH is normal. He says he could not find a clinic to renew his prescriptions. What precipitated his decompensation?",
+   "correct": "Stopping his regular drugs",
+   "wrong": [
+    {
+     "t": "A silent chest infection",
+     "why": "Infection is a common trigger, but he has no fever, and the history gives another clear reason."
+    },
+    {
+     "t": "New atrial fibrillation",
+     "why": "AF is a classic trigger, but his ECG shows sinus rhythm."
+    },
+    {
+     "t": "Undiagnosed thyrotoxicosis",
+     "why": "It raises metabolic demand and can trigger failure, but his TSH is normal."
+    }
+   ],
+   "why": "When stable heart failure becomes worse, always look for a trigger. The common ones are diet, infection, anaemia, thyrotoxicosis, IV fluids, arrhythmia and stopping treatment. The history and normal tests leave treatment discontinuation.",
+   "key": "Decompensated HF: find the trigger - salt, infection, anaemia, thyroid, AF, fluids, missed drugs.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man with heart failure has a severely dilated left ventricle on echocardiography. The cardiologist explains that the ventricle has been exposed to chronic volume overload. Which disease in his history is the best explanation?",
+   "correct": "Aortic regurgitation",
+   "wrong": [
+    {
+     "t": "Aortic stenosis",
+     "why": "It obstructs outflow and gives pressure overload with concentric hypertrophy."
+    },
+    {
+     "t": "Aortic coarctation",
+     "why": "It raises the pressure that the left ventricle must pump against."
+    },
+    {
+     "t": "Systemic hypertension",
+     "why": "It is a cause of pressure overload, not of volume overload."
+    }
+   ],
+   "why": "In aortic regurgitation blood returns to the left ventricle in diastole, so it handles extra volume and dilates. Mitral regurgitation, VSD and ASD are other volume-overload causes. Aortic stenosis, hypertension and coarctation cause pressure overload.",
+   "key": "Volume overload: MR, AR, VSD, ASD. Pressure overload: AS, HTN, coarctation.",
+   "slides": [
+    3
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p271b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old woman with both COPD and hypertension comes to the emergency department with acute dyspnoea. Examination is not conclusive. Which blood test would help most to decide whether the dyspnoea is due to heart failure?",
+   "correct": "B-type natriuretic peptide",
+   "wrong": [
+    {
+     "t": "Cardiac troponin level",
+     "why": "It detects myocardial injury and helps to find a cause, but it does not identify heart failure itself."
+    },
+    {
+     "t": "Complete blood count",
+     "why": "It can show anaemia as a trigger, but it does not confirm heart failure."
+    },
+    {
+     "t": "Renal function tests",
+     "why": "They guide treatment and show organ effects, but they are not specific for heart failure."
+    }
+   ],
+   "why": "Natriuretic peptides are released when the heart chambers are stretched. A raised BNP supports heart failure as the cause of dyspnoea. The other tests are part of the work-up to look for causes and effects.",
+   "key": "Dyspnoea of unclear cause: BNP helps to separate heart failure from lung disease.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has new dyspnoea, orthopnoea and leg oedema. BNP is high and the ECG shows left ventricular hypertrophy. Which investigation should be done next to measure the ejection fraction and look at the valves?",
+   "correct": "Echocardiography",
+   "wrong": [
+    {
+     "t": "Coronary angiography",
+     "why": "It shows coronary stenoses; it is used later if ischaemia is suspected as the cause."
+    },
+    {
+     "t": "Myocardial perfusion scan",
+     "why": "It looks for ischaemia and is not the first test for valves and function."
+    },
+    {
+     "t": "Chest radiography",
+     "why": "It shows heart size and pulmonary congestion, but not the ejection fraction."
+    }
+   ],
+   "why": "Echocardiography shows ventricular size, ejection fraction and valve lesions at the bedside. It separates reduced from preserved ejection fraction and often shows the cause.",
+   "key": "Echo is the key imaging test in heart failure: EF, chambers and valves.",
+   "slides": [
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p308b-38",
+    "b12-p255a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old woman has severe dyspnoea and pink frothy sputum. Chest X-ray shows an enlarged heart, prominent upper-zone vessels, bilateral hazy shadowing around the hila and in the lower zones, and a line of fluid in the horizontal fissure. What is the most likely cause of this picture?",
+   "correct": "Congestive heart failure",
+   "wrong": [
+    {
+     "t": "Large pericardial effusion",
+     "why": "It gives a big globular heart, but the lung fields are usually clear."
+    },
+    {
+     "t": "Bilateral lobar pneumonia",
+     "why": "It gives dense consolidation with air bronchograms, usually with fever and a normal heart size."
+    },
+    {
+     "t": "Advanced emphysema",
+     "why": "It gives dark, over-inflated lungs with a narrow heart shadow."
+    }
+   ],
+   "why": "Cardiomegaly with vascular redistribution, perihilar haze and fissural fluid shows pulmonary oedema. With dyspnoea and frothy sputum the cause is left ventricular failure.",
+   "key": "Big heart + hazy hila + fluid in the fissures = pulmonary oedema from heart failure.",
+   "slides": [
+    12,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p032-q20"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man has slowly progressive left ventricular dysfunction. As renal blood flow falls, his body retains salt and water and constricts the arterioles to keep up the cardiac output. Which compensatory mechanism is responsible for this?",
+   "correct": "Renin-angiotensin-aldosterone activation",
+   "wrong": [
+    {
+     "t": "Release of atrial natriuretic peptide",
+     "why": "This hormone does the opposite: it promotes salt and water loss and vasodilatation."
+    },
+    {
+     "t": "Increased extraction of tissue oxygen",
+     "why": "This helps tissues to use the delivered oxygen, but it does not retain salt and water."
+    },
+    {
+     "t": "Hypertrophy of the left ventricular wall",
+     "why": "This increases contractile mass and is not the reason for fluid retention."
+    }
+   ],
+   "why": "Low renal perfusion activates the renin-angiotensin-aldosterone system. Angiotensin II constricts vessels, and aldosterone retains sodium and water. It helps at first, but later it increases congestion.",
+   "key": "RAAS keeps output up at first but causes congestion later; ANP opposes it.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old man with type 2 diabetes has just recovered from decompensated heart failure. His ejection fraction is 30% and eGFR is 70 mL/min. Which glucose-lowering drug class is also a recommended treatment for his heart failure?",
+   "correct": "SGLT2 inhibitors",
+   "wrong": [
+    {
+     "t": "Sulfonylureas",
+     "why": "They lower glucose and may cause hypoglycaemia and weight gain, with no heart failure benefit."
+    },
+    {
+     "t": "Thiazolidinediones",
+     "why": "They cause fluid retention and can worsen heart failure."
+    },
+    {
+     "t": "DPP-4 inhibitors",
+     "why": "They lower glucose modestly but are not a treatment for heart failure."
+    }
+   ],
+   "why": "SGLT2 inhibitors are part of modern heart failure treatment together with ARNI or ACE inhibitor, beta-blocker and spironolactone. In a diabetic patient they treat both diseases.",
+   "key": "Diabetes + heart failure: choose an SGLT2 inhibitor.",
+   "slides": [
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p245a",
+    "b4-p010b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old man in cardiogenic shock has an intra-aortic balloon pump inserted while he waits for surgery. Where does the balloon lie, and when is it inflated?",
+   "correct": "Descending aorta, inflated in diastole",
+   "wrong": [
+    {
+     "t": "Descending aorta, inflated in systole",
+     "why": "The place is right, but inflation in systole would block ejection from the left ventricle."
+    },
+    {
+     "t": "Ascending aorta, inflated in diastole",
+     "why": "The timing is right, but the balloon lies in the descending aorta."
+    },
+    {
+     "t": "Left ventricle, inflated in systole",
+     "why": "The balloon is not in the heart; an LVAD is the device connected to the left ventricle."
+    }
+   ],
+   "why": "The balloon is in the descending aorta. It inflates at the start of diastole, when the coronary arteries fill, and deflates at the start of systole, which makes ejection easier.",
+   "key": "IABP: descending aorta, inflates in diastole, deflates in systole.",
+   "slides": [
+    21,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man with end-stage dilated cardiomyopathy is waiting for a heart transplant. A mechanical pump is implanted that takes blood from the apex of the left ventricle and returns it to the ascending aorta. Which device has he received?",
+   "correct": "Left ventricular assist device",
+   "wrong": [
+    {
+     "t": "Intra-aortic balloon pump",
+     "why": "It is a balloon in the descending aorta and does not take blood from the ventricle."
+    },
+    {
+     "t": "Extracorporeal membrane oxygenator",
+     "why": "It takes blood outside the body and oxygenates it; it is a short-term support."
+    },
+    {
+     "t": "Cardiac resynchronisation device",
+     "why": "It is a pacemaker with several leads and does not pump blood."
+    }
+   ],
+   "why": "An LVAD connects the left ventricular apex to the aorta and pumps blood for the failing ventricle. It is an advanced measure for end-stage heart failure, often used as a bridge to transplantation.",
+   "key": "LVAD: from LV apex to aorta. ECMO adds oxygen. CRT only paces.",
+   "slides": [
+    22,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

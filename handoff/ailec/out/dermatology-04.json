@@ -1,0 +1,434 @@
+{
+ "lecture_id": "dermatology-04",
+ "title": "Pigmentary diseases",
+ "slide_count": 61,
+ "questions": [
+  {
+   "stem": "A 23-year-old man has slowly spreading, chalk-white, well-circumscribed patches around the mouth and on both hands. They do not itch or scale. A biopsy from a white patch is examined. Which epidermal finding is expected?",
+   "correct": "Complete absence of melanocytes",
+   "wrong": [
+    {
+     "t": "Melanocytes with low tyrosinase",
+     "why": "This is oculocutaneous albinism, which is present from birth."
+    },
+    {
+     "t": "Increased number of melanocytes",
+     "why": "This is found in lentigo simplex, a small brown macule."
+    },
+    {
+     "t": "Enlarged melanocytes with more melanin",
+     "why": "This follows inflammation and gives dark marks, not white patches."
+    }
+   ],
+   "why": "Acquired symmetrical chalk-white patches around orifices and on the hands are vitiligo. The colour is lost completely because the melanocytes themselves are gone. Biopsy is only needed sometimes, in early disease.",
+   "key": "Vitiligo = acquired, chalk white, melanocytes ABSENT.",
+   "slides": [
+    12,
+    14,
+    16,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p237a-1",
+    "sh-dermatology-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-month-old girl has had white hair, milky skin and pale blue-grey irises since birth. She has nystagmus and avoids light. Her parents are cousins with normal colouring. What is the underlying problem?",
+   "correct": "Normal melanocytes with defective tyrosinase",
+   "wrong": [
+    {
+     "t": "Immune destruction of normal melanocytes",
+     "why": "This is one theory of vitiligo, which is acquired and patchy."
+    },
+    {
+     "t": "Failed transfer of melanin after inflammation",
+     "why": "Inflammation would cause local pale areas, not a change of the whole body."
+    },
+    {
+     "t": "Absence of melanocytes in the epidermis",
+     "why": "This is the biopsy finding of vitiligo; in albinism the cells are present."
+    }
+   ],
+   "why": "White hair, pale eyes and nystagmus from birth mean oculocutaneous albinism, usually autosomal recessive. Melanocytes and melanosomes are normal. Melanin is low because tyrosinase, or another enzyme of melanin synthesis, is abnormal.",
+   "key": "Albinism = melanocytes PRESENT, tyrosinase defective, autosomal recessive, eyes involved.",
+   "slides": [
+    36,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p237a-2",
+    "sh-dermatology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old woman with vitiligo had an appendectomy six months ago. New white patches have now appeared exactly along the surgical scar. What is this called?",
+   "correct": "Koebner sign",
+   "wrong": [
+    {
+     "t": "Auspitz sign",
+     "why": "This is pinpoint bleeding when psoriatic scale is removed."
+    },
+    {
+     "t": "Darier sign",
+     "why": "This is a wheal that appears after rubbing a mast cell lesion."
+    },
+    {
+     "t": "Nikolsky sign",
+     "why": "This is skin that peels with light pressure, as in pemphigus."
+    }
+   ],
+   "why": "New lesions on previously normal skin after trauma are the Koebner phenomenon. Vitiligo prefers areas of friction and injury for this reason. Patients should avoid skin injury and wear loose clothing.",
+   "key": "Trauma then new lesions = Koebner phenomenon (vitiligo, psoriasis).",
+   "slides": [
+    17,
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman with generalized vitiligo feels well. You plan blood tests for associated autoimmune disease. Which test has the highest yield, because it looks for the strongest association?",
+   "correct": "Thyroid function tests",
+   "wrong": [
+    {
+     "t": "Serum vitamin B12 level",
+     "why": "It screens for pernicious anaemia, which is associated but less strongly."
+    },
+    {
+     "t": "Antinuclear antibody test",
+     "why": "It screens for lupus, which is a less common association."
+    },
+    {
+     "t": "Morning serum cortisol",
+     "why": "It screens for Addison disease, which is a rarer association."
+    }
+   ],
+   "why": "Vitiligo is linked to several autoimmune diseases. Autoimmune thyroid disease, especially Hashimoto thyroiditis, is the strongest association. Thyroid function is therefore checked, and ANA and B12 can also be done.",
+   "key": "Vitiligo: check the thyroid first.",
+   "slides": [
+    24,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man has vitiligo limited to two small patches on the cheek for four months. He asks for treatment to bring the colour back. Which is an appropriate first-line treatment?",
+   "correct": "Topical tacrolimus ointment",
+   "wrong": [
+    {
+     "t": "Topical monobenzyl hydroquinone",
+     "why": "It removes the remaining pigment and is for very extensive disease that failed treatment."
+    },
+    {
+     "t": "Topical calcipotriol alone",
+     "why": "Vitamin D derivatives are second line and work only in combination."
+    },
+    {
+     "t": "Topical ketoconazole cream",
+     "why": "It treats tinea versicolor, where the pale macules have fine scale."
+    }
+   ],
+   "why": "First-line options for limited vitiligo are topical corticosteroids, calcineurin inhibitors (tacrolimus, pimecrolimus) and topical ruxolitinib. Calcineurin inhibitors can be combined with phototherapy.",
+   "key": "Vitiligo first line: topical steroid, tacrolimus or ruxolitinib, with or without UVB.",
+   "slides": [
+    30,
+    31,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old dark-skinned woman has vitiligo over almost her whole body, with only a few brown areas left on her face. Topical treatment and two years of phototherapy have failed. She wants an even colour. What is the best option?",
+   "correct": "Depigmentation with 20% MBEH",
+   "wrong": [
+    {
+     "t": "Surgical grafting of the white skin",
+     "why": "Surgery is for stable or segmental vitiligo of a small area."
+    },
+    {
+     "t": "Triple cream with hydroquinone 4%",
+     "why": "This lightens melasma and is not the agent used to depigment vitiligo."
+    },
+    {
+     "t": "Excimer laser at 308 nm",
+     "why": "It aims at repigmentation of small areas, and phototherapy has already failed."
+    }
+   ],
+   "why": "Almost all pigment is lost and repigmentation has failed. The option is to remove the remaining colour with 20% monobenzyl ether of hydroquinone (MBEH). It is considered in severely affected dark-skinned people.",
+   "key": "Very extensive vitiligo that failed repigmentation = MBEH depigmentation.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 10-year-old boy has a chalk-white band on the right side of the chin and neck, which stops at the midline. It appeared within a few months and has been stable since. Which type of vitiligo is this?",
+   "correct": "Segmental vitiligo",
+   "wrong": [
+    {
+     "t": "Acrofacial vitiligo",
+     "why": "This is a generalized type, on the face and the ends of the limbs on both sides."
+    },
+    {
+     "t": "Universal vitiligo",
+     "why": "This affects almost the whole body surface."
+    },
+    {
+     "t": "Vulgaris vitiligo",
+     "why": "This is a generalized type, with scattered patches on both sides."
+    }
+   ],
+   "why": "A one-sided band that respects the midline is segmental vitiligo, a localized type. Acrofacial, vulgaris and universalis are generalized. When it is stable, segmental disease can be treated surgically.",
+   "key": "One side, stops at the midline = segmental vitiligo.",
+   "slides": [
+    18,
+    19,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old farmer with oculocutaneous albinism comes for follow-up. He asks what is the most important long-term measure to protect his health. What should you advise?",
+   "correct": "Lifelong strict sun protection",
+   "wrong": [
+    {
+     "t": "Regular narrowband UVB sessions",
+     "why": "UV treats vitiligo, but here it would increase the risk of skin cancer."
+    },
+    {
+     "t": "Daily oral tyrosine supplements",
+     "why": "The enzyme is defective, so more substrate does not restore the pigment."
+    },
+    {
+     "t": "Long-term topical tacrolimus use",
+     "why": "It is used in vitiligo and cannot correct an inherited enzyme defect."
+    }
+   ],
+   "why": "Without melanin the skin has no natural UV protection. These patients get squamous cell carcinoma, basal cell carcinoma and melanoma. There is no cure, so care depends on clothing, sunscreen of at least SPF 30 and UV sunglasses.",
+   "key": "Albinism: no cure; sun protection for life because of skin cancer risk.",
+   "slides": [
+    39,
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p237a-2",
+    "sh-dermatology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy with asthma has oval, slightly pale areas with fine scale on both cheeks. They are not itchy or red. His mother is worried about vitiligo. What is the best management?",
+   "correct": "Reassurance and moisturizer",
+   "wrong": [
+    {
+     "t": "Narrowband UVB phototherapy",
+     "why": "This is used for vitiligo, which is chalk-white with sharp borders and no scale."
+    },
+    {
+     "t": "Oral antifungal treatment",
+     "why": "There is no fungal infection; the fine scale here goes with atopy."
+    },
+    {
+     "t": "Thyroid function screening",
+     "why": "This is done in vitiligo because of its autoimmune associations."
+    }
+   ],
+   "why": "Pale, finely scaly, ill-defined oval areas on the cheeks of an atopic child are pityriasis alba. It is benign and usually clears by itself. A moisturizer helps the dryness, and mild hydrocortisone is only for redness or itch.",
+   "key": "Pityriasis alba: atopic child, benign, self-limited, moisturize and reassure.",
+   "slides": [
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p228c",
+    "b12-p228b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-year-old fair-skinned girl has many light brown macules, 1-3 mm wide, on the nose, cheeks and shoulders. They become darker every summer and fade in winter. What explains these lesions?",
+   "correct": "More melanin transferred to keratinocytes",
+   "wrong": [
+    {
+     "t": "More melanocytes in the basal layer",
+     "why": "This is the mechanism of lentigo simplex, which does not change with sun."
+    },
+    {
+     "t": "Melanin deposited deep in the dermis",
+     "why": "This is seen in dermal melasma, with larger darker patches."
+    },
+    {
+     "t": "Loss of melanocytes in nearby skin",
+     "why": "This is vitiligo, where the lesions are white and not brown."
+    }
+   ],
+   "why": "Small light brown macules that change with the season are freckles (ephelides). The number of melanocytes is not increased. There are more melanized melanosomes, and more of them pass to the keratinocytes.",
+   "key": "Freckle = more melanin, darkens with sun. Lentigo = more melanocytes, no change with sun.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old boy has a single brown macule, 3 mm wide, on the buttock since early childhood. Its colour does not change with the seasons. Biopsy shows a mild increase in normal melanocytes. What is the diagnosis?",
+   "correct": "Lentigo simplex",
+   "wrong": [
+    {
+     "t": "Ephelis (freckle)",
+     "why": "It appears on sun-exposed skin, darkens in summer and has a normal melanocyte number."
+    },
+    {
+     "t": "Epidermal melasma",
+     "why": "It forms larger patches on the face, mainly in adult women."
+    },
+    {
+     "t": "Dermal melasma",
+     "why": "It gives darker facial patches with pigment in the dermis."
+    }
+   ],
+   "why": "A brown macule on covered skin that began early in life and does not depend on sun is lentigo simplex. Its mechanism is a mild increase in the number of normal melanocytes.",
+   "key": "Lentigo simplex: any site, not sun related, increased number of melanocytes.",
+   "slides": [
+    47,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman has symmetrical tan patches with irregular borders on the cheeks, forehead and upper lip for eight months. She uses several medicines. Which one most likely contributed to this?",
+   "correct": "Combined oral contraceptive",
+   "wrong": [
+    {
+     "t": "Topical hydroquinone cream",
+     "why": "This lightens the skin and is a first-line treatment for this condition."
+    },
+    {
+     "t": "Topical tretinoin cream",
+     "why": "This is part of the triple combination used to treat this condition."
+    },
+    {
+     "t": "Oral iron supplement",
+     "why": "This is not one of the known contributing factors."
+    }
+   ],
+   "why": "Symmetrical tan facial patches in a young woman are melasma. High oestrogen from pregnancy or contraceptive pills is a main contributing factor. Others are UV light, genetics, thyroid autoimmunity and anti-epileptic drugs.",
+   "key": "Melasma triggers: sun, pregnancy, contraceptive pill, genes.",
+   "slides": [
+    50,
+    51,
+    54,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has brown patches on both cheeks. Under Wood lamp these areas look much darker and clearer than in room light. What does this finding tell you about her melasma?",
+   "correct": "The pigment is mainly epidermal",
+   "wrong": [
+    {
+     "t": "The pigment is mainly dermal",
+     "why": "Dermal pigment does not become clearer under Wood lamp."
+    },
+    {
+     "t": "The melanocytes are destroyed",
+     "why": "This is vitiligo, where white patches become brighter under the lamp."
+    },
+    {
+     "t": "The skin has bacterial porphyrin",
+     "why": "This gives coral-red fluorescence in erythrasma."
+    }
+   ],
+   "why": "Wood lamp shows the depth of pigment. In most melasma the pigment is in the epidermis, so the lamp accentuates it. Dermal melasma is darker to the eye and does not change under the lamp.",
+   "key": "Wood lamp: epidermal melasma is accentuated, dermal melasma is not.",
+   "slides": [
+    53,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman with melasma has used broad-spectrum SPF 50 sunscreen every day for three months with little improvement. She is not pregnant and takes no medicines. Which treatment should be started first?",
+   "correct": "Hydroquinone-based lightening cream",
+   "wrong": [
+    {
+     "t": "Fractional laser treatment sessions",
+     "why": "Lasers are adjunctive and need caution because they can darken the skin."
+    },
+    {
+     "t": "Superficial chemical peel sessions",
+     "why": "Peels are an adjunct after topical treatment, not the first step."
+    },
+    {
+     "t": "Topical tacrolimus twice each day",
+     "why": "This is a first-line treatment for vitiligo, not for melasma."
+    }
+   ],
+   "why": "Sun protection is the base of treatment, and she already does this. The first-line drugs are skin-lightening agents. Hydroquinone is used alone or as the triple cream with fluocinolone and tretinoin.",
+   "key": "Melasma: sunscreen + hydroquinone (triple cream). Peels and laser are only adjuncts.",
+   "slides": [
+    56,
+    57,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old dark-skinned man has flat brown marks on both cheeks, exactly where his acne spots healed two months ago. He has no active pustules. What is the mechanism of these marks?",
+   "correct": "Melanocyte overactivity after inflammation",
+   "wrong": [
+    {
+     "t": "Melanocyte loss after inflammation",
+     "why": "Loss of pigment cells would leave white marks and not brown ones."
+    },
+    {
+     "t": "Melanocyte excess present from childhood",
+     "why": "This describes lentigo simplex, which does not follow acne."
+    },
+    {
+     "t": "Melanocyte response to high oestrogen",
+     "why": "This contributes to melasma, mostly in women, as larger patches."
+    }
+   ],
+   "why": "Brown marks at sites of healed acne are postinflammatory hyperpigmentation. Inflammatory mediators make melanocytes larger and more active, so more melanin is made. The treatment is the same as for melasma.",
+   "key": "Dark marks after acne = postinflammatory hyperpigmentation, treated like melasma.",
+   "slides": [
+    59,
+    60
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-dermatology-20"
+   ],
+   "note": ""
+  }
+ ]
+}

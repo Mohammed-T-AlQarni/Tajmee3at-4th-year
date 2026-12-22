@@ -1,0 +1,334 @@
+"""Browser tests for the static site (Playwright + Chrome). Run: python3 tools/test_site.py"""
+import json, os, subprocess, sys, time
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, 'out/site')
+SHOTS = os.path.join(ROOT, 'out/test_shots'); os.makedirs(SHOTS, exist_ok=True)
+PORT = 8765
+srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(PORT), '-d', SITE], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(1.2)
+BASE = f'http://localhost:{PORT}/index.html'
+data = open(os.path.join(SITE, 'data/questions.js')).read()
+D = json.loads(data[data.index('=') + 1:].rstrip().rstrip(';'))
+hdata = open(os.path.join(SITE, 'data/health_questions.js')).read()
+HD = json.loads(hdata[hdata.index('=') + 1:].rstrip().rstrip(';'))
+NPAST = len(D['q']); D['q'] += HD['q']; D['u'] += HD['u']
+_pr = os.path.join(SITE, 'data/pathrad_questions.js')
+if os.path.exists(_pr):
+    _t = open(_pr).read(); PRD = json.loads(_t[_t.index('=') + 1:].rstrip().rstrip(';'))
+    D['q'] += PRD['q']; D['u'] += PRD['u']
+results = []
+def ok(name, cond, extra=''):
+    results.append((name, bool(cond), extra)); print(('PASS' if cond else 'FAIL'), name, extra)
+
+LET = 'ABCDEFGHIJ'
+BYR = {q['i']: q['r'] for q in D['q']}
+NORTHO = sum(1 for q in D['q'] if q['r'] == 'Orthopaedic Surgery')
+NUNIQ = sum(1 for q in D['q'] if not (q.get('au') or {}).get('dup'))
+try:
+    with sync_playwright() as p:
+        br = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        for w, h in [(320, 640), (390, 844), (1280, 900)]:
+            ctx = br.new_context(viewport={'width': w, 'height': h}); pg = ctx.new_page()
+            errs = []; pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('console', lambda m: m.type == 'error' and errs.append(m.text))
+            pg.goto(BASE); pg.wait_for_selector('.rc')
+            ok(f'{w}px home renders rotation cards', pg.locator('.rc').count() >= 25, str(pg.locator('.rc').count()))
+            ov = pg.evaluate('document.documentElement.scrollWidth - window.innerWidth')
+            ok(f'{w}px home has no horizontal overflow', ov <= 0, str(ov))
+            pg.screenshot(path=f'{SHOTS}/home_{w}.png', full_page=False)
+            pg.goto(BASE + '#r-cardiology'); pg.wait_for_selector('.opt')
+            ov = pg.evaluate('document.documentElement.scrollWidth - window.innerWidth')
+            ok(f'{w}px quiz has no horizontal overflow', ov <= 0, str(ov))
+            pg.locator('.opt').first.click()
+            ok(f'{w}px selecting does not grade', pg.locator('.fb').count() == 0)
+            pg.click('#check'); pg.wait_for_selector('.fb')
+            ok(f'{w}px check shows text feedback', pg.locator('.fb h3').inner_text().strip() in ('✓ Correct', '✗ Incorrect'))
+            pg.screenshot(path=f'{SHOTS}/quiz_{w}.png', full_page=True)
+            errs = [e for e in errs if 'ERR_TUNNEL' not in e and 'fonts.g' not in e]  # sandbox has no internet for Google Fonts
+            ok(f'{w}px no console errors', not errs, '; '.join(errs)[:200])
+            ctx.close()
+
+        # ---- persistence, keyboard, EMQ, figure, mistake flow (desktop) ----
+        ctx = br.new_context(viewport={'width': 1280, 'height': 900}); pg = ctx.new_page()
+        pg.goto(BASE + '#r-nephrology'); pg.wait_for_selector('.opt')
+        pg.keyboard.press('1'); pg.keyboard.press('Enter'); pg.wait_for_selector('.fb')
+        ok('keyboard 1 + Enter grades', True)
+        ok('explanation sections open by default', pg.locator('.fb details[open]').count() == 3)
+        first_id = pg.evaluate('JSON.parse(localStorage.getItem("clinical-rotations-block-1-2-v1")).answers')
+        ok('answer saved under the existing storage key', len(first_id) == 1)
+        pg.reload(); pg.wait_for_selector('.opt')
+        ok('answered question shows feedback after reload', pg.locator('.fb').count() == 1)
+        pg.keyboard.press('ArrowRight'); pg.wait_for_timeout(200)
+        ok('arrow key moves to next question', 'Question 2 of' in pg.inner_text('main'))
+
+        emq = next(q for q in D['q'] if q['t'] == 'EMQ' and q['r'] == 'Neurology')
+        pg.goto(BASE + '#r-neurology'); pg.wait_for_selector('.opt')
+        pg.select_option('#ftype', 'EMQ'); pg.wait_for_selector('.set')
+        ok('EMQ shows its option list heading and full list', pg.locator('.set').count() == 1 and pg.locator('.opt').count() >= 3)
+
+        figq = [q for q in D['q'] if q.get('fig')][0]
+        rot = figq['r']; lst = [q for q in D['q'] if q['r'] == rot]
+        import re
+        slug = re.sub(r'[^a-z0-9]+', '-', rot.lower().replace('&', 'and')).strip('-')
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#r-' + slug); pg.reload(); pg.wait_for_selector('.opt')
+        rk = pg.evaluate('window.RQC_RANK'); idx = sorted(rk[q['i']] for q in lst).index(rk[figq['i']]) + 1
+        pg.fill('#jmp', str(idx)); pg.click('#go'); pg.wait_for_selector('.fig img')
+        nat = pg.evaluate('document.querySelector(".fig img").complete && document.querySelector(".fig img").naturalWidth')
+        ok('figure loads with alt text', nat and pg.get_attribute('.fig img', 'alt'), str(nat))
+
+        # mistake flow
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#r-dermatology'); pg.reload(); pg.wait_for_selector('.opt')
+        rk = pg.evaluate('window.RQC_RANK'); q1 = min((q for q in D['q'] if q['r'] == 'Dermatology'), key=lambda q: rk[q['i']])
+        wrong = 0 if q1['a'] != 0 else 1
+        pg.locator('.opt').nth(wrong).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
+        ok('wrong answer counted as mistake', 'Review mistakes (1)' in pg.inner_text('#blocks'))
+        pg.goto(BASE + '#review'); pg.wait_for_selector('.opt')
+        ok('review shows a fresh attempt (no previous selection or feedback)',
+           pg.locator('.fb').count() == 0 and pg.locator('.opt[aria-checked=true]').count() == 0)
+        pg.locator('.opt').nth(wrong).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
+        pg.reload(); pg.wait_for_selector('.opt')
+        ok('wrong retry stays in the queue after reload', 'Review mistakes (1)' in pg.inner_text('#blocks') and pg.locator('.fb').count() == 0)
+        pg.locator('.opt').nth(q1['a']).click(); pg.click('#check'); pg.wait_for_selector('.fb:not(.no)')
+        ok('review shows Understood / Not yet buttons', pg.locator('#understood').count() == 1 and pg.locator('#notyet').count() == 1)
+        ok('correct answer stays until you choose', 'Review mistakes (1)' in pg.inner_text('#blocks'))
+        pg.click('#understood'); pg.wait_for_timeout(300)
+        ok('Understood removes it from the queue', 'Review mistakes (0)' in pg.inner_text('#blocks') and 'No mistakes to review' in pg.inner_text('main'))
+        pg.reload(); pg.wait_for_timeout(300)
+        ok('empty queue handled after reload', 'No mistakes to review' in pg.inner_text('main'))
+        st = pg.evaluate('JSON.parse(localStorage.getItem("clinical-rotations-block-1-2-v1"))')
+        ok('progress kept after correct retry', st['answers'][q1['i']]['ok'] is True and st['answers'][q1['i']]['n'] == 3)
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        ok('home progress reflects answered question', 'Dermatology' in pg.inner_text('main'))
+
+        # revised key: PDF's printed option shown in yellow after checking, even when answered correctly
+        kq = next(q for q in D['q'] if q['r'] == 'Orthopaedic Surgery' and (q.get('au') or {}).get('px'))
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#r-orthopaedic-surgery'); pg.reload(); pg.wait_for_selector('.opt')
+        rk = pg.evaluate('window.RQC_RANK'); kidx = sorted(rk[q['i']] for q in D['q'] if q['r'] == 'Orthopaedic Surgery').index(rk[kq['i']]) + 1
+        pg.fill('#jmp', str(kidx)); pg.click('#go'); pg.wait_for_timeout(200)
+        pg.locator('.opt').nth(kq['a']).click(); pg.click('#check'); pg.wait_for_selector('.fb')
+        ok('revised key: PDF option yellow after a correct answer', pg.locator('.opt.pdf').count() == len(kq['au']['px']) and 'PDF answer' in pg.inner_text('.opt.pdf'))
+        pg.screenshot(path='/tmp/pdf_390.png', full_page=False)
+        # repeats shown by default, scattered away from their originals; home toggle removes/restores them
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#r-orthopaedic-surgery'); pg.reload(); pg.wait_for_selector('.opt')
+        s1 = pg.inner_text('#stem'); pg.click('#next'); pg.wait_for_timeout(150); s2 = pg.inner_text('#stem')
+        ok('repeats included by default, not back to back', s1 != s2 and f'of {NORTHO}' in pg.inner_text('main'))
+        rank = pg.evaluate('window.RQC_RANK')
+        gaps = []
+        for q in D['q']:
+            dup = (q.get('au') or {}).get('dup')
+            if dup and dup in rank and q['i'] in rank and BYR.get(dup) == q['r']:
+                gaps.append(abs(rank[q['i']] - rank[dup]))
+        ok('no repeat sits next to its original (min gap > 1)', min(gaps) > 1, f'min gap {min(gaps)}, median {sorted(gaps)[len(gaps)//2]}')
+        pg.click('[data-block="3"]'); pg.wait_for_selector('.rc')
+        ok('block button inside a quiz returns to the main page', pg.evaluate('location.hash') == '#home' and pg.locator('.rc').count() >= 5)
+        pg.click('[data-block="all"]'); pg.wait_for_selector('.rc')
+        pg.goto(BASE + '#r-orthopaedic-surgery'); pg.wait_for_selector('.opt')
+        pg.click('#dupbtn'); pg.wait_for_selector('.rc')
+        ok('Delete duplicates inside a quiz returns to the main page', pg.evaluate('location.hash') == '#home')
+        pg.click('#dupbtn'); pg.wait_for_timeout(200)
+        pg.goto(BASE + '#home'); pg.wait_for_selector('#dupbtn')
+        pg.click('#dupbtn'); pg.wait_for_timeout(200)
+        ok('Delete duplicates hides repeats', str(NUNIQ) in pg.inner_text('#stats'))
+        pg.click('#dupbtn'); pg.wait_for_timeout(200)
+        ok('pressing again brings them back', str(len(D['q'])) in pg.inner_text('#stats'))
+        # Q key cycles options; Enter checks
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#r-orthopaedic-surgery'); pg.reload(); pg.wait_for_selector('.opt')
+        pg.locator('body').click(position={'x':5,'y':5})
+        pg.keyboard.press('q'); a1 = pg.get_attribute('.opt[data-i="0"]', 'aria-checked')
+        pg.keyboard.press('q'); pg.keyboard.press('q'); a3 = pg.get_attribute('.opt[data-i="2"]', 'aria-checked')
+        nopt = pg.locator('.opt').count()
+        for _ in range(nopt - 2): pg.keyboard.press('q')
+        wrap = pg.get_attribute('.opt[data-i="0"]', 'aria-checked')
+        ok('Q key moves A -> B -> C and wraps to A', a1 == 'true' and a3 == 'true' and wrap == 'true')
+        pg.keyboard.press('Enter'); pg.wait_for_timeout(150)
+        ok('Enter after Q checks the answer', pg.locator('.fb').count() == 1)
+        st1 = pg.inner_text('#stem'); pg.keyboard.press('Enter'); pg.wait_for_timeout(150)
+        ok('second Enter moves to the next question', pg.inner_text('#stem') != st1 and pg.locator('.fb').count() == 0)
+        # mark rotation as done
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#home'); pg.reload(); pg.wait_for_selector('.rc')
+        pg.goto(BASE + '#r-dermatology'); pg.wait_for_selector('.opt')
+        pg.goto(BASE + '#r-cardiology'); pg.wait_for_selector('.opt')
+        cq = pg.evaluate('RQC_DATA.q.find(q=>q.i===RQC_DATA.q.filter(x=>x.r==="Cardiology").sort((a,b)=>RQC_RANK[a.i]-RQC_RANK[b.i])[0].i)')
+        pg.locator('.opt').nth(cq['a']).click(); pg.click('#check'); pg.wait_for_selector('.fb')
+        pg.goto(BASE + '#r-dermatology'); pg.wait_for_selector('.opt')
+        dq = pg.evaluate('RQC_DATA.q.filter(x=>x.r==="Dermatology").sort((a,b)=>RQC_RANK[a.i]-RQC_RANK[b.i])[0]')
+        pg.locator('.opt').nth((dq['a'] + 1) % len(dq['o'])).click(); pg.click('#check'); pg.wait_for_selector('.fb')
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        ok('stats before done: 50% correct', '50%' in pg.inner_text('#stats'))
+        card = pg.locator('.rcw', has=pg.locator('h3', has_text='Dermatology')).first
+        card.locator('.donebtn').click(); pg.wait_for_selector('#modal')
+        ok('mark as done shows a confirmation explaining it', 'not raise or lower' in pg.inner_text('#modal'))
+        pg.click('#mcancel'); ok('cancel leaves rotation unchanged', pg.locator('.rcw.done').count() == 0)
+        card.locator('.donebtn').click(); pg.click('#mok'); pg.wait_for_timeout(200)
+        card = pg.locator('.rcw', has=pg.locator('h3', has_text='Dermatology')).first
+        nd = sum(1 for q in D['q'] if q['r'] == 'Dermatology')
+        ok('done rotation shows full and excluded from %', f'{nd} / {nd} done' in card.inner_text() and '100%' in pg.inner_text('#stats'))
+        ok('done questions count as answered', str(nd + 1) in pg.inner_text('#stats'))
+        pg.reload(); pg.wait_for_selector('.rc')
+        ok('done state is saved', pg.locator('.rcw.done').count() == 1)
+        pg.locator('.rcw.done .donebtn').click(); pg.wait_for_timeout(200)
+        ok('Undo done restores the rotation', pg.locator('.rcw.done').count() == 0 and '50%' in pg.inner_text('#stats'))
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        # block filter
+        pg.click('[data-block="4"]'); pg.wait_for_timeout(200)
+        txt = pg.inner_text('main')
+        ok('block 4 filter shows only block 4 rotations', 'Hematology' in txt and 'Cardiology' not in txt)
+        ok('no Block 1 filter button', pg.locator('[data-block="1"]').count() == 0)
+        pg.click('[data-block="1-2"]'); pg.wait_for_timeout(200)
+        ok('Blocks 1 & 2 filter', 'Cardiology' in pg.inner_text('main') and 'Hematology' not in pg.inner_text('main'))
+        pg.goto(BASE + '#unscored'); pg.wait_for_selector('.ulist')
+        ok('unscored list renders', pg.locator('.ulist .card').count() > 0)
+
+        # Not yet: comes back after ~10% of the remaining questions, even when correct
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#home'); pg.reload(); pg.wait_for_selector('.rc')
+        ids = sorted([q for q in D['q'] if q['r'] == 'Cardiology'], key=lambda q: rk[q['i']])[:31]
+        pg.evaluate('ids=>{const S=JSON.parse(localStorage.getItem("clinical-rotations-block-1-2-v1")||"{}");S.schema="rcq2";S.answers=S.answers||{};S.mistakes={};ids.forEach(i=>{S.mistakes[i]=1;S.answers[i]={sel:"A",ok:false,n:1,t:1};});localStorage.setItem("clinical-rotations-block-1-2-v1",JSON.stringify(S));}', [q['i'] for q in ids])
+        pg.goto(BASE + '#review'); pg.reload(); pg.wait_for_selector('.opt')
+        first_stem = pg.inner_text('#stem')
+        cq = next(q for q in ids if q['s'] == first_stem)
+        pg.locator('.opt').nth(cq['a']).click(); pg.keyboard.press('Enter'); pg.wait_for_selector('#notyet')
+        pg.click('#notyet'); pg.wait_for_timeout(300)
+        ok('Not yet keeps it in mistakes even when correct', 'Review mistakes (31)' in pg.inner_text('#blocks'))
+        seen = None
+        for k in range(1, 8):
+            if pg.inner_text('#stem') == first_stem: seen = k; break
+            pg.locator('.opt').first.click(); pg.keyboard.press('Enter'); pg.wait_for_selector('#notyet'); pg.keyboard.press('2'); pg.wait_for_timeout(150)
+        ok('Not yet question returns after ~10% of the rest (3 of 30)', seen == 4, str(seen))
+        ok('keyboard 2 = Understood removed the others', 'Review mistakes (28)' in pg.inner_text('#blocks'), pg.inner_text('#blocks')[-40:])
+
+        # keyboard focus visibility
+        pg.goto(BASE + '#home'); pg.keyboard.press('Tab'); pg.keyboard.press('Tab')
+        outline = pg.evaluate('getComputedStyle(document.activeElement).outlineStyle')
+        ok('visible focus outline on keyboard focus', outline != 'none', outline)
+
+        # ---- Health tab (its own block, golden) ----
+        nh = len(HD['q'])
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#home'); pg.reload(); pg.wait_for_selector('.rc')
+        chips = pg.locator('#blocks [data-block]').all_inner_texts()
+        ok('tabs in order, Health last', chips == ['All blocks', 'Blocks 1 & 2', 'Block 3', 'Block 4', 'Health'], str(chips))
+        ok('Health tab is soft gold', pg.evaluate('getComputedStyle(document.querySelector("[data-block=health]")).color') == 'rgb(211, 183, 124)')
+        ok('old big Health box is gone', pg.locator('#hbtn').count() == 0 and 'Click here for Health' not in pg.inner_text('body'))
+        ok('Health also under All blocks', 'Medical Ethics' in pg.locator('.rc h3').all_inner_texts())
+        pg.click('[data-block="3"]'); pg.wait_for_timeout(150)
+        ok('Health not mixed into Block 3', 'Medical Ethics' not in pg.locator('.rc h3').all_inner_texts())
+        pg.click('[data-block="health"]'); pg.wait_for_timeout(150)
+        names = pg.locator('.rc h3').all_inner_texts()
+        ok('Health tab shows only the two health rotations', sorted(names) == ['Medical Ethics', 'Occupational Medicine'] and pg.locator('.shb').count() == 0, str(names))
+        ok('Health count in stats', str(nh) in pg.inner_text('#stats'))
+        pg.goto(BASE + '#r-medical-ethics'); pg.wait_for_selector('.opt'); pg.locator('.opt').first.click(); pg.click('#check'); pg.wait_for_selector('.fb')
+        ok('Health question gives the file answer note', 'answer is the one given in the past-paper file' in pg.inner_text('.fb'))
+        pg.goto(BASE + '#home'); pg.click('[data-block="all"]'); pg.wait_for_selector('.rc')
+        pg.goto(BASE + '#r-medical-ethics'); pg.wait_for_selector('.opt')
+        ar = pg.evaluate('''(()=>{for(let k=0;k<200;k++){const s=document.getElementById('stem');if(/[\u0600-\u06ff]/.test(s.textContent))return getComputedStyle(s).direction;document.getElementById('next').click();}return 'none'})()''')
+        ok('Arabic stems are shown right-to-left', ar == 'rtl', ar)
+
+        # ---- new question is centred after scrolling down ----
+        for w, h in [(390, 700), (1280, 900)]:
+            c3 = br.new_context(viewport={'width': w, 'height': h}); p3 = c3.new_page()
+            p3.goto(BASE + '#r-nephrology'); p3.wait_for_selector('.opt')
+            for step in range(3):
+                p3.evaluate('window.scrollTo(0, document.body.scrollHeight)'); p3.wait_for_timeout(100)
+                p3.keyboard.press('1'); p3.keyboard.press('Enter'); p3.wait_for_selector('.fb')
+                p3.evaluate('window.scrollTo(0, document.body.scrollHeight)'); p3.wait_for_timeout(100)
+                p3.keyboard.press('Enter'); p3.wait_for_timeout(900)
+                g = p3.evaluate('''(()=>{const bar=document.getElementById('modebar').getBoundingClientRect().bottom;
+                  const st=document.getElementById('stem').getBoundingClientRect();const o=[...document.querySelectorAll('.opt')];
+                  const last=o[o.length-1].getBoundingClientRect();return {bar,st:st.top,last:last.bottom,vh:innerHeight,
+                  fits:(last.bottom-document.getElementById('qcard').getBoundingClientRect().top)<(innerHeight-bar)}})()''')
+                ok(f'{w}px question {step+2}: stem and options on screen after Enter', g['st'] >= g['bar'] - 1 and (g['last'] <= g['vh'] + 1 or not g['fits']), str(g))
+            p3.keyboard.press('ArrowRight'); p3.wait_for_timeout(900)
+            g = p3.evaluate("document.getElementById('stem').getBoundingClientRect().top >= document.getElementById('modebar').getBoundingClientRect().bottom - 1")
+            ok(f'{w}px arrow-key move also shows the question', g)
+            p3.screenshot(path=f'{SHOTS}/centered_{w}.png')
+            c3.close()
+
+        # ---- AI tab: block -> rotation -> lecture ----
+        LEC = json.loads((lambda x: x[x.index('=') + 1:].rstrip().rstrip(';'))(open(os.path.join(SITE, 'data/lecture_questions.js')).read()))
+        pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#home'); pg.reload(); pg.wait_for_selector('.rc')
+        ok('AI data is not loaded on the past page', pg.evaluate('typeof window.RQC_LEC') == 'undefined')
+        ok('AI tab in the old Health box place', pg.locator('#blocks > *').first.get_attribute('id') == 'aibtn')
+        bg0 = pg.evaluate('getComputedStyle(document.body).backgroundColor')
+        pg.click('#aibtn'); pg.wait_for_selector('body.ai .rc.big'); pg.wait_for_timeout(500)
+        ok('AI home shows two block choices', pg.locator('.rc.big h3').all_inner_texts() == ['Blocks 1 & 2', 'Blocks 3 & 4'])
+        ok('colours change in AI', pg.evaluate('getComputedStyle(document.body).backgroundColor') != bg0)
+        ok('AI count', str(len(LEC['q'])) in pg.inner_text('#stats'))
+        for b in ('12', '34'):
+            pg.goto(BASE + '#ai-b-' + b); pg.wait_for_selector('.qtop')
+            want = sorted({x['r'] for x in LEC['l'] if x['b'] == b})
+            ok(f'block {b} lists its rotations', sorted(pg.locator('.rc h3').all_inner_texts()) == want, f'{len(want)}')
+        lx = next(x for x in LEC['l'] if x['n']); rs = re.sub(r'[^a-z0-9]+', '-', lx['r'].lower().replace('&', 'and')).strip('-')
+        pg.goto(BASE + '#ai-r-' + rs); pg.wait_for_selector('.lec')
+        ok('rotation lists its lectures', pg.locator('.lec').count() == sum(x['r'] == lx['r'] for x in LEC['l']))
+        pg.click(f'a.lec[href="#ai-l-{lx["id"]}"]'); pg.wait_for_selector('.opt')
+        lq = [q for q in LEC['q'] if q['lid'] == lx['id']]
+        ok('lecture opens its own questions', f"of {lx['n']}" in pg.inner_text('main') and pg.inner_text('#stem') == lq[0]['s'])
+        pg.keyboard.press(str(lq[0]['a'] + 1)); pg.keyboard.press('Enter'); pg.wait_for_selector('.fb')
+        fb = pg.inner_text('.fb')
+        ok('feedback: correct, key point, wrong options, slide', '✓ Correct' in fb and 'Remember:' in fb and 'Why the others are wrong' in fb and 'slide' in fb and pg.locator('.whyn li').count() == 3)
+        pg.keyboard.press('Enter'); pg.wait_for_timeout(300)
+        ok('Enter goes to the next lecture question', 'Question 2 of' in pg.inner_text('main'))
+        pg.locator('.opt').nth((lq[1]['a'] + 1) % 4).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
+        pg.reload(); pg.wait_for_selector('.opt')
+        ok('lecture progress is saved', pg.locator('.fb.no').count() == 1 and '2 / ' in pg.inner_text('.filters') and 'Review mistakes (1)' in pg.inner_text('#blocks'))
+        pg.goto(BASE + '#ai-review'); pg.wait_for_selector('.opt'); ok('AI review has the lecture mistake', pg.inner_text('#stem') == lq[1]['s'])
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        ok('lecture answers stay out of past progress and review', pg.locator('.stat b').nth(1).inner_text() == '0' and 'Review mistakes (0)' in pg.inner_text('#blocks'))
+        pg.goto(BASE + '#ai-r-' + rs); pg.wait_for_selector('.lec'); pg.screenshot(path=f'{SHOTS}/ai_rot.png')
+        pg.click('a.go.past'); pg.wait_for_selector('body:not(.ai) .opt'); ok('link from lectures to past years', pg.evaluate('location.hash') == '#r-' + rs)
+        bad = [q['i'] for q in LEC['q'] if len(q['o']) != 4 or not 0 <= q['a'] < 4 or not q['w'] or sum(1 for x in q['wo'] if x) != 3 or q['wo'][q['a']]]
+        ok('every lecture question is complete', not bad, str(bad[:3]))
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        ok('every past card has a start button', pg.locator('.rcw:not(.only) .go.past').count() == pg.locator('.rcw:not(.only)').count() and 'Start past years' in pg.locator('.go.past').first.inner_text())
+
+        # ---- Shaikah MCQs ----
+        SH = json.loads((lambda s: s[s.index('=') + 1:].rstrip().rstrip(';'))(open(os.path.join(SITE, 'data/shaikah_questions.js')).read()))['q']
+        rots = sorted({q['pr'] for q in SH}); past = {q['r'] for q in D['q']}
+        ok("What's new box shown", 'V2' in pg.inner_text('#whatsnew') and 'Shaikah MCQs' in pg.inner_text('#whatsnew'))
+        ok('one violet box per rotation in her file', pg.locator('.shb').count() == len(rots), f"{pg.locator('.shb').count()} vs {len(rots)}")
+        ok('box outline is violet', pg.evaluate('getComputedStyle(document.querySelector(".shb")).borderTopColor') == 'rgb(138, 123, 189)' and pg.evaluate('getComputedStyle(document.querySelector(".shb")).backgroundColor') == 'rgba(0, 0, 0, 0)')
+        ok('box wording', all('Start Shaikah MCQs' in x for x in pg.locator('.shb').all_inner_texts()))
+        for r in rots:
+            c = pg.locator('.rcw', has=pg.locator('h3', has_text=re.compile('^' + re.escape(r) + r'(\s*NEW)?$')))
+            if c.count() != 1 or c.locator('.shb').count() != 1: ok('box sits under ' + r, False, str(c.count()))
+        ok('Internal Medicine is a Shaikah-only card', 'Internal Medicine' in pg.locator('.rcw.only h3').all_inner_texts() and pg.locator('.rcw.only').count() == 1)
+        ok('past count excludes Shaikah', str(len(D['q'])) in pg.inner_text('#stats') and f'0 / {len(SH)}' in pg.inner_text('#stats'))
+        before = pg.locator('.stat b').nth(1).inner_text()
+        pg.evaluate("S0=JSON.parse(localStorage.getItem('clinical-rotations-block-1-2-v1')||'{}')")
+        pg.locator('.rcw', has=pg.locator('h3', has_text='Cardiac Surgery')).locator('.shb').click(); pg.wait_for_selector('.opt')
+        n = sum(q['pr'] == 'Cardiac Surgery' for q in SH)
+        ok('Shaikah quiz opens with its own questions', f'of {n}' in pg.inner_text('main') and not pg.is_visible('#modebar') and 'Shaikah MCQs' in pg.inner_text('.qtop') and pg.locator('.bdg.shq').count() == 1)
+        ok('stem shown is the first point', pg.inner_text('#stem') == SH[0]['s'])
+        pg.locator('.opt').nth((SH[0]['a'] + 1) % 4).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
+        ok('feedback quotes her point', "From Shaikah's file" in pg.inner_text('.fb'))
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc')
+        ok('Shaikah answers stay out of past progress', pg.locator('.stat b').nth(1).inner_text() == before and f'1 / {len(SH)}' in pg.inner_text('#stats'))
+        ok('Shaikah mistakes go to review', 'Review mistakes (1)' in pg.inner_text('#blocks'))
+        pg.goto(BASE + '#review'); pg.wait_for_selector('.opt'); ok('review shows the Shaikah question', pg.inner_text('#stem') == SH[0]['s'])
+        gq = next(q for q in SH if q.get('gn') and q['pr'] == 'Anaesthesia'); k = [q['i'] for q in SH if q['pr'] == 'Anaesthesia'].index(gq['i']) + 1
+        pg.goto(BASE + '#r-shaikah-mcqs-anaesthesia'); pg.wait_for_selector('.opt'); pg.fill('#jmp', str(k)); pg.click('#go'); pg.wait_for_timeout(200)
+        pg.locator('.opt').nth(gq['a']).click(); pg.click('#check'); pg.wait_for_selector('.fb')
+        ok('her answer counts as correct and guideline note shows', '✓ Correct' in pg.inner_text('.fb') and 'Current guidelines:' in pg.inner_text('.fb .note'))
+        pg.wait_for_timeout(900); pg.screenshot(path=f'{SHOTS}/sh_quiz.png', full_page=True)
+        pg.goto(BASE + '#r-anaesthesia'); pg.wait_for_selector('.opt'); ok('past rotation has no Shaikah questions', f"of {sum(q['r'] == 'Anaesthesia' for q in D['q'])}" in pg.inner_text('main'))
+        # every Shaikah question renders and its key grades as correct
+        bad = pg.evaluate("RQC_SH.q.filter(q=>q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w||!q.pt||RQC_RANK[q.i]==null).length")
+        ok('every Shaikah question is complete', bad == 0)
+        pg.goto(BASE + '#home'); pg.wait_for_selector('.rc'); pg.screenshot(path=f'{SHOTS}/v2_home_1280.png', full_page=False)
+        pg.screenshot(path=f'{SHOTS}/v2_home_full.png', full_page=True)
+        for w in (320, 390):
+            c2 = br.new_context(viewport={'width': w, 'height': 844}); p2 = c2.new_page()
+            for name, h in (('home', '#home'), ('ai', '#ai'), ('airot', '#ai-r-' + rs), ('lecq', '#ai-l-' + lx['id']), ('shquiz', '#r-shaikah-mcqs-hematology')):
+                p2.goto(BASE + h); p2.wait_for_timeout(500)
+                if name in ('shquiz', 'lecq'): p2.locator('.opt').first.click(); p2.click('#check'); p2.wait_for_timeout(700)
+                ok(f'{w}px {name} has no horizontal overflow', p2.evaluate('document.documentElement.scrollWidth - window.innerWidth') <= 0)
+                p2.screenshot(path=f'{SHOTS}/v2_{name}_{w}.png')
+                if name == 'home': p2.evaluate("document.querySelector('.shb').scrollIntoView({block:'center'})"); p2.wait_for_timeout(200); p2.screenshot(path=f'{SHOTS}/v2_cards_{w}.png')
+            c2.close()
+        ctx.close(); br.close()
+finally:
+    srv.terminate()
+fails = [r for r in results if not r[1]]
+print(f'\n{len(results) - len(fails)}/{len(results)} passed')
+json.dump([{'test': n, 'pass': p, 'detail': e} for n, p, e in results], open(os.path.join(ROOT, 'out/test_results.json'), 'w'), indent=1)
+sys.exit(1 if fails else 0)

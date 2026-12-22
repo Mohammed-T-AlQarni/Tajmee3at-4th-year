@@ -1,0 +1,17 @@
+{
+ "checked": 15,
+ "blind_correct": 15,
+ "changed": [
+  {
+   "q": 10,
+   "problem": "Note named the American Academy of Ophthalmology, which could not be confirmed.",
+   "fix": "Note now cites only the ADA Standards of Care 2026 (checked)."
+  },
+  {
+   "q": 14,
+   "problem": "'Final vision' was too broad for the trial result.",
+   "fix": "Changed to 'final visual acuity'."
+  }
+ ],
+ "open": []
+}

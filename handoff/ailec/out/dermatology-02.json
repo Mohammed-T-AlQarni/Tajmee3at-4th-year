@@ -1,0 +1,544 @@
+{
+ "lecture_id": "dermatology-02",
+ "title": "Common skin infections",
+ "slide_count": 35,
+ "questions": [
+  {
+   "stem": "A 5-year-old boy has erosions around the mouth and chin covered with honey-coloured crusts. He is well and has no fever. Which organism is the most common cause of his condition?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "It can cause impetigo and gives ecthyma, but it is less common than staphylococcus."
+    },
+    {
+     "t": "Herpes simplex virus",
+     "why": "It gives painful grouped vesicles on a red base, not honey-coloured crusts."
+    },
+    {
+     "t": "Trichophyton rubrum",
+     "why": "This dermatophyte causes scaly ring-shaped plaques of tinea corporis."
+    }
+   ],
+   "why": "Erosions with honey-coloured crust in a child mean impetigo, the most common bacterial skin infection of childhood. About 70% of cases are due to S. aureus. Streptococci cause a smaller share.",
+   "key": "Honey-coloured crust = impetigo, mostly S. aureus.",
+   "slides": [
+    4,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p036a-11",
+    "sh-dermatology-06",
+    "b12-p240b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 4-year-old girl has three small honey-crusted erosions on one cheek. She has no fever and no lesions elsewhere. What is the most appropriate treatment?",
+   "correct": "Topical mupirocin",
+   "wrong": [
+    {
+     "t": "Oral cephalexin",
+     "why": "A first-generation cephalosporin is used when impetigo is widespread."
+    },
+    {
+     "t": "Topical acyclovir",
+     "why": "This treats herpes simplex, which gives grouped vesicles, not honey crusts."
+    },
+    {
+     "t": "IV ceftriaxone",
+     "why": "This is kept for complicated disease, not for a well child with few lesions."
+    }
+   ],
+   "why": "The disease is impetigo, and it is localized to one small area. Localized disease is treated with a topical antibiotic: mupirocin, retapamulin or fusidic acid. Oral treatment is for widespread lesions.",
+   "key": "Impetigo: localized = topical mupirocin; widespread = oral; complicated = IV.",
+   "slides": [
+    5
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p036a-11",
+    "sh-dermatology-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy had crusted leg lesions two weeks ago, and culture grew Streptococcus pyogenes. Which complication is he most at risk of now?",
+   "correct": "Glomerulonephritis",
+   "wrong": [
+    {
+     "t": "Rheumatic fever",
+     "why": "This follows streptococcal pharyngitis; the skin infection is not considered to carry this risk."
+    },
+    {
+     "t": "Scalded skin syndrome",
+     "why": "This is caused by exfoliative toxins of S. aureus, not by S. pyogenes."
+    },
+    {
+     "t": "Postherpetic neuralgia",
+     "why": "This is a complication of herpes zoster, a viral infection."
+    }
+   ],
+   "why": "Streptococcal impetigo can be followed by poststreptococcal glomerulonephritis, in about 5%. Rheumatic fever is linked with streptococcal throat infection instead. This difference is a common exam trap.",
+   "key": "Skin strep = glomerulonephritis. Throat strep = rheumatic fever (and also nephritis).",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man develops itchy red follicular pustules on the trunk and buttocks two days after using a hotel hot tub. He is otherwise well. Which organism is the most likely cause?",
+   "correct": "Pseudomonas aeruginosa",
+   "wrong": [
+    {
+     "t": "Staphylococcus aureus",
+     "why": "It is the most common cause of folliculitis overall, typically in the beard area."
+    },
+    {
+     "t": "Corynebacterium minutissimum",
+     "why": "It causes erythrasma, brown scaly patches in skin folds."
+    },
+    {
+     "t": "Malassezia globosa",
+     "why": "It causes tinea versicolor, with fine scaly macules on the upper trunk."
+    }
+   ],
+   "why": "Pustules centred on hair follicles mean folliculitis. The clue is the hot tub: poorly chlorinated warm water carries Pseudomonas. It usually resolves by itself, and ciprofloxacin is used if severe.",
+   "key": "Folliculitis: beard area = S. aureus; hot tub = Pseudomonas.",
+   "slides": [
+    7
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p036a-10",
+    "b12-p046b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with diabetes has a painful red swelling 5 cm wide on the back of the neck. Pus drains from several openings, and each opening is centred on a hair follicle. What is the most likely diagnosis?",
+   "correct": "Carbuncle",
+   "wrong": [
+    {
+     "t": "Furuncle",
+     "why": "This is a single infected follicle, about 1 cm wide, with one point of pus."
+    },
+    {
+     "t": "Folliculitis",
+     "why": "This gives small superficial pustules of about 1 mm around hairs."
+    },
+    {
+     "t": "Erysipelas",
+     "why": "This is a spreading red plaque with a sharp edge and no draining pus."
+    }
+   ],
+   "why": "Several joined furuncles with multiple draining sinuses form a carbuncle. It is deeper than a furuncle and prefers the thick skin of the posterior neck, back and thighs.",
+   "key": "Furuncle = one follicle. Carbuncle = group of furuncles with many draining sinuses.",
+   "slides": [
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man who injects drugs has a large forearm abscess, fever of 39.2°C and low blood pressure. Culture grows methicillin-resistant S. aureus. Which antibiotic is the best choice?",
+   "correct": "Vancomycin",
+   "wrong": [
+    {
+     "t": "Doxycycline",
+     "why": "It covers MRSA but is used for minor infection in a stable patient."
+    },
+    {
+     "t": "Cephalexin",
+     "why": "First-generation cephalosporins do not work against MRSA."
+    },
+    {
+     "t": "Dicloxacillin",
+     "why": "It resists staphylococcal β-lactamase, but MRSA is resistant to it."
+    }
+   ],
+   "why": "MRSA with fever and hypotension is a severe infection. Vancomycin is the best choice, with linezolid as another option. Doxycycline, minocycline or clindamycin are for minor MRSA infection.",
+   "key": "MRSA: minor = doxycycline or clindamycin; severe = vancomycin.",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p055a-2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 2-year-old girl has fever, irritability and very tender red skin. It began around the mouth, with radial fissures, and in the skin folds. After two days the skin looks wrinkled, with flaccid bullae and peeling. What is the most likely diagnosis?",
+   "correct": "Staphylococcal scalded skin syndrome",
+   "wrong": [
+    {
+     "t": "Staphylococcal toxic shock syndrome",
+     "why": "This affects mainly young adults and gives high fever with hypotension."
+    },
+    {
+     "t": "Streptococcal scarlet fever",
+     "why": "This gives a sandpaper-like rash with strawberry tongue after a sore throat."
+    },
+    {
+     "t": "Herpetic infection of eczema",
+     "why": "This gives clustered vesicles and erosions on skin with atopic dermatitis."
+    }
+   ],
+   "why": "The key features are skin tenderness, periorificial fissures, flaccid bullae and peeling in a young child. S. aureus toxins cause it. Young children lack neutralizing antibodies and clear the toxin slowly through the kidneys.",
+   "key": "SSSS: young child, tender red skin, perioral fissures, flaccid bullae; heals without scars.",
+   "slides": [
+    5,
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman has a fever of 39.5°C, vomiting, a diffuse red rash and blood pressure of 78/40 mmHg. She had nasal packing placed three days ago for epistaxis. What is the mechanism of her illness?",
+   "correct": "TSST-1 toxin causing immune activation",
+   "wrong": [
+    {
+     "t": "Exfoliative toxin causing skin cleavage",
+     "why": "This toxin causes bullous impetigo and scalded skin syndrome."
+    },
+    {
+     "t": "Pyrogenic toxin from infected tonsils",
+     "why": "This is the mechanism of scarlet fever after streptococcal pharyngitis."
+    },
+    {
+     "t": "Viral reactivation in sensory ganglia",
+     "why": "This explains recurrent herpes and zoster, which do not cause this picture."
+    }
+   ],
+   "why": "High fever, rash and hypotension in a young adult with nasal packing is nonmenstrual staphylococcal toxic shock syndrome. Certain S. aureus strains make TSST-1, which activates the immune response. Tampons cause the menstrual form.",
+   "key": "Fever + rash + hypotension + tampon or nasal packing = toxic shock syndrome (TSST-1).",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old woman has fever and a painful, burning, fiery-red plaque on the right leg. The border is raised and sharply defined, like a ridge. There is no pus. Which skin layer is mainly infected?",
+   "correct": "Upper to mid dermis",
+   "wrong": [
+    {
+     "t": "Subcutaneous fat",
+     "why": "The deeper dermis and fat are involved in cellulitis, which has a poorly defined edge."
+    },
+    {
+     "t": "Stratum corneum",
+     "why": "This is the site of superficial fungal infection such as tinea versicolor."
+    },
+    {
+     "t": "Hair follicle",
+     "why": "Infection here gives pustules or a furuncle, not a spreading plaque."
+    }
+   ],
+   "why": "A fiery-red plaque with a sharp ridge-like border is erysipelas. It is a more superficial variant of cellulitis, in the upper to mid dermis. Because it is superficial, the edge is clear.",
+   "key": "Erysipelas = upper dermis, sharp edge. Cellulitis = deep dermis and fat, vague edge.",
+   "slides": [
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p055a-3",
+    "b12-p230b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has a warm, tender, red swelling of the lower leg five days after knee surgery. The redness spreads diffusely, and its edge is difficult to define. There are no vesicles or fluctuance. What is the most likely diagnosis?",
+   "correct": "Cellulitis",
+   "wrong": [
+    {
+     "t": "Erysipelas",
+     "why": "It looks similar but has a sharp, raised, ridge-like border."
+    },
+    {
+     "t": "Erythrasma",
+     "why": "It is a brown scaly patch in skin folds that is not hot or tender."
+    },
+    {
+     "t": "Skin abscess",
+     "why": "It is a localized fluctuant collection of pus."
+    }
+   ],
+   "why": "Diffuse warm redness with a vague edge fits cellulitis. It is an acute spreading infection of the deeper dermis and nearby subcutaneous tissue. The missing sharp border argues against erysipelas.",
+   "key": "Diffuse red, hot, tender skin with an unclear edge = cellulitis.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p230b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy had a sore throat for two days. He now has flushed cheeks, a red tongue with prominent papillae and a rough papular rash that feels like sandpaper on the trunk. Which organism is responsible?",
+   "correct": "Group A β-haemolytic streptococcus",
+   "wrong": [
+    {
+     "t": "Toxin-producing Staphylococcus aureus",
+     "why": "It causes scalded skin and toxic shock, not this picture after pharyngitis."
+    },
+    {
+     "t": "Corynebacterium minutissimum",
+     "why": "It causes erythrasma of the skin folds."
+    },
+    {
+     "t": "Primary varicella-zoster virus",
+     "why": "It gives vesicles on a red base that later crust."
+    }
+   ],
+   "why": "Pharyngitis, then sandpaper rash and strawberry tongue, is scarlet fever. Group A streptococcus produces pyrogenic toxins A, B and C. Penicillin is the treatment of choice, and erythromycin is used in penicillin allergy.",
+   "key": "Sandpaper rash + strawberry tongue = scarlet fever = group A strep = penicillin.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p045b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old obese man has brown, finely scaly patches in both groins for five months, without symptoms. Under Wood lamp they show coral-red fluorescence. Which treatment is most suitable for this localized disease?",
+   "correct": "Topical erythromycin",
+   "wrong": [
+    {
+     "t": "Topical hydrocortisone",
+     "why": "It suits eczema or irritation of the folds and does not treat a bacterial infection."
+    },
+    {
+     "t": "Topical acyclovir",
+     "why": "It is an antiviral for herpes simplex and has no effect here."
+    },
+    {
+     "t": "Oral griseofulvin",
+     "why": "It treats tinea capitis and has no action against bacteria."
+    }
+   ],
+   "why": "Coral-red fluorescence means erythrasma, a bacterial infection by Corynebacterium minutissimum. The colour comes from coproporphyrin III. Localized disease is treated with topical clindamycin or erythromycin, or 20% aluminium chloride.",
+   "key": "Coral-red Wood lamp = erythrasma (C. minutissimum) = erythromycin or clindamycin.",
+   "slides": [
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p045a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy with atopic dermatitis has fever and is unwell. He has many painful, clustered vesicles and punched-out erosions on his face, over his eczema. What is the most appropriate initial treatment?",
+   "correct": "Intravenous acyclovir",
+   "wrong": [
+    {
+     "t": "Oral corticosteroids",
+     "why": "They reduce immunity and may worsen a spreading herpes infection."
+    },
+    {
+     "t": "Intravenous vancomycin",
+     "why": "It treats severe MRSA infection, but this presentation is viral."
+    },
+    {
+     "t": "Topical mupirocin",
+     "why": "It treats localized impetigo, which shows honey-coloured crusts."
+    }
+   ],
+   "why": "Clustered vesicles and erosions on eczematous skin in an ill child mean eczema herpeticum. This is a widespread and sometimes severe HSV infection. Antiviral treatment comes first, and it may need to be intravenous.",
+   "key": "Eczema herpeticum = HSV on atopic skin = acyclovir first.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p034a",
+    "sh-dermatology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman gets small grouped vesicles at the same place on her lower lip each summer after days at the beach. Where does the virus stay between attacks?",
+   "correct": "Sensory nerve ganglia",
+   "wrong": [
+    {
+     "t": "Basal keratinocytes",
+     "why": "The virus replicates in skin during an attack but does not remain latent there."
+    },
+    {
+     "t": "Anterior horn cells",
+     "why": "These are motor neurons, while this virus uses sensory nerves."
+    },
+    {
+     "t": "Regional lymph nodes",
+     "why": "They may be tender in primary infection but are not the latent site."
+    }
+   ],
+   "why": "Recurrent grouped vesicles on the lip are orolabial herpes, classically HSV-1. After the first infection the virus travels up the axon to the sensory ganglia and stays there (for the lip, the trigeminal ganglion). UV light, stress, fever and injury can reactivate it.",
+   "key": "HSV hides in sensory ganglia (dorsal root; trigeminal for the face); UV, stress and fever reactivate it.",
+   "slides": [
+    22,
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old girl has fever and tiredness, then an itchy rash that starts on the scalp and face and moves down to the trunk. There are vesicles on a red base, pustules and crusts at the same time. What is the most likely diagnosis?",
+   "correct": "Primary varicella",
+   "wrong": [
+    {
+     "t": "Herpes zoster",
+     "why": "The same virus causes it, but the vesicles stay in one dermatome."
+    },
+    {
+     "t": "Bullous impetigo",
+     "why": "It gives a few larger flaccid blisters, without this spread from head to body."
+    },
+    {
+     "t": "Eczema herpeticum",
+     "why": "It needs underlying atopic dermatitis, with lesions on the eczema areas."
+    }
+   ],
+   "why": "A prodrome followed by vesicles that spread from head to body is varicella. The vesicles look like dew drops on a rose petal, then become pustules and crusts. It is usually self-limited in healthy children.",
+   "key": "Varicella: head-to-body spread, dew drops on rose petal, vesicle to pustule to crust.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p239c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man has two days of burning pain and grouped vesicles on a red base, in a band on the left side of the chest. He is given valacyclovir. Besides faster healing, which benefit is expected from this drug?",
+   "correct": "Lower rate of postherpetic neuralgia",
+   "wrong": [
+    {
+     "t": "Permanent clearance of latent virus",
+     "why": "Antivirals stop replication but do not remove latent virus from the ganglia."
+    },
+    {
+     "t": "Lower rate of glomerulonephritis",
+     "why": "This is a complication of streptococcal infection, not of zoster."
+    },
+    {
+     "t": "Lower rate of bacterial folliculitis",
+     "why": "This is not a complication that antivirals are given to prevent."
+    }
+   ],
+   "why": "Painful grouped vesicles in one dermatome are herpes zoster, caused by VZV. Valacyclovir, famciclovir or acyclovir shorten the lesions and pain. They also lower the rate of postherpetic neuralgia.",
+   "key": "Zoster: treat with antivirals to shorten pain and reduce postherpetic neuralgia.",
+   "slides": [
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p230a"
+   ],
+   "note": "A 2014 Cochrane review found that oral acyclovir does not significantly reduce postherpetic neuralgia, and there was not enough evidence for the other antivirals. For the exam, keep the slide's answer."
+  },
+  {
+   "stem": "A 17-year-old boy has many pale, oval, finely scaly macules on the upper back and chest that became more visible in summer. What would a KOH preparation of the scale most likely show?",
+   "correct": "Short hyphae with clusters of spores",
+   "wrong": [
+    {
+     "t": "Gram-positive cocci in clusters",
+     "why": "This is S. aureus, which causes impetigo and folliculitis, not scaly macules."
+    },
+    {
+     "t": "Multinucleated giant epithelial cells",
+     "why": "These are seen on a smear of herpes vesicles, not in this scale."
+    },
+    {
+     "t": "Gram-negative rods in the follicles",
+     "why": "This suggests hot tub folliculitis due to Pseudomonas."
+    }
+   ],
+   "why": "Fine scaly pale macules on the upper trunk of a teenager in summer are tinea versicolor. The yeast Malassezia changes to its hyphal form. Hyphae and spores together look like spaghetti and meatballs.",
+   "key": "Tinea versicolor: Malassezia, spaghetti and meatballs on KOH; treat with azoles or selenium sulfide.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old boy has a round scaly patch of hair loss on the scalp with broken hairs. Culture grows Microsporum canis. What is the most appropriate main treatment?",
+   "correct": "Oral griseofulvin",
+   "wrong": [
+    {
+     "t": "Topical terbinafine",
+     "why": "A cream is enough for small tinea corporis, but not for infection of the scalp hair."
+    },
+    {
+     "t": "Oral cephalexin",
+     "why": "It is an antibiotic for bacterial infections such as widespread impetigo."
+    },
+    {
+     "t": "Topical ciclopirox",
+     "why": "It treats tinea versicolor and is not enough for scalp hair infection."
+    }
+   ],
+   "why": "Scaly hair loss with a positive fungal culture is tinea capitis. It needs systemic antifungal treatment, griseofulvin or terbinafine. Ketoconazole shampoo is only added to it.",
+   "key": "Tinea capitis = systemic antifungal. Tinea corporis and pedis = topical first.",
+   "slides": [
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p034c",
+    "sh-dermatology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old farmer has one itchy ring-shaped plaque on the forearm. Its edge is red, raised and scaly, and the centre is clearer. He has cared for calves recently. What is the best initial treatment?",
+   "correct": "Topical antifungal cream",
+   "wrong": [
+    {
+     "t": "Topical steroid ointment",
+     "why": "It suits nummular eczema or psoriasis and can make a fungal infection spread."
+    },
+    {
+     "t": "Oral antifungal tablets",
+     "why": "They are used when tinea corporis is widespread, not for one plaque."
+    },
+    {
+     "t": "Topical antibiotic cream",
+     "why": "It treats localized bacterial infection such as impetigo or erythrasma."
+    }
+   ],
+   "why": "An annular scaly plaque with an active edge and central clearing is tinea corporis. Animal contact is an important question in the history. One lesion is treated topically, and systemic treatment is for widespread disease.",
+   "key": "Ring with scaly edge and clear centre = tinea corporis = topical antifungal.",
+   "slides": [
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p034c",
+    "sh-dermatology-04"
+   ],
+   "note": ""
+  }
+ ]
+}

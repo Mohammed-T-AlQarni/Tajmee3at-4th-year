@@ -1,0 +1,623 @@
+{
+ "lecture_id": "pathology-b1-01",
+ "title": "CVS 1: Circulatory disturbance",
+ "slide_count": 98,
+ "questions": [
+  {
+   "stem": "A 59-year-old woman had breast cancer treated 2 years ago with wide excision, axillary clearance and radiotherapy on the left side. Her left arm is now firm, heavy and swollen from shoulder to hand. The other limbs are normal, serum albumin is normal and venous Doppler shows no clot. What is the mechanism of the swelling?",
+   "correct": "Impaired lymphatic drainage",
+   "wrong": [
+    {
+     "t": "Raised venous hydrostatic pressure",
+     "why": "This needs blocked venous return, for example a DVT, but her Doppler is clear."
+    },
+    {
+     "t": "Reduced plasma oncotic pressure",
+     "why": "This gives generalized edema with a low albumin; she has one swollen limb and a normal albumin."
+    },
+    {
+     "t": "Increased vascular permeability",
+     "why": "This is the mechanism in inflammation, allergy or trauma; there is no acute inflammation here."
+    }
+   ],
+   "why": "Surgery and irradiation of the axilla destroy the lymph nodes and vessels that drain the arm. Interstitial fluid cannot be cleared, so lymphedema develops in that limb only. Filariasis blocks lymphatics in the same way and causes elephantiasis of the legs and genitalia.",
+   "key": "One swollen arm after axillary surgery or irradiation = lymphatic obstruction (lymphedema).",
+   "slides": [
+    22,
+    23,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p003-q1",
+    "pr-path1-p016-q51"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man has been in bed for 3 weeks after a hip fracture. He has raised neck veins, an enlarged tender liver and pitting edema over the sacrum, but his ankles and eyelids look normal. Urine has no protein. What is the most likely cause of the edema?",
+   "correct": "Right-sided heart failure",
+   "wrong": [
+    {
+     "t": "Nephrotic syndrome",
+     "why": "This would show heavy proteinuria and often starts in loose tissue such as the eyelids."
+    },
+    {
+     "t": "Lymphatic obstruction",
+     "why": "This gives a localized swelling of the drained part and does not raise the neck veins."
+    },
+    {
+     "t": "Left-sided heart failure",
+     "why": "Failure of the left side alone congests the lungs and causes pulmonary edema, not a big liver and high neck veins."
+    }
+   ],
+   "why": "Raised neck veins and a tender liver show that venous blood is backing up in the systemic circulation. Edema of heart failure follows gravity: it is in the legs when the patient stands and over the sacrum when he lies down. This is called dependent edema.",
+   "key": "Bedridden + sacral edema + high neck veins = dependent edema of right-sided heart failure.",
+   "slides": [
+    7,
+    19,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p003-q2",
+    "pr-path1-p035-q17",
+    "pr-path1-p004-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy has puffy eyelids every morning and swollen legs. Urine shows 4+ protein, and serum albumin is 1.8 g/dL (normal 3.5-5.0). His heart and liver are normal. Which change is the main cause of fluid leaving his capillaries?",
+   "correct": "Fall in plasma oncotic pressure",
+   "wrong": [
+    {
+     "t": "Rise in capillary permeability",
+     "why": "This happens in inflammation and gives a protein-rich fluid; the boy has no inflammation."
+    },
+    {
+     "t": "Block of lymphatic drainage",
+     "why": "This gives localized lymphedema and does not explain protein in the urine."
+    },
+    {
+     "t": "Rise in venous outflow pressure",
+     "why": "This is the mechanism in heart failure or a DVT; his heart is normal."
+    }
+   ],
+   "why": "He has nephrotic syndrome: albumin is lost in the urine. Albumin makes up almost half of the plasma protein, so its loss lowers the oncotic pressure that holds water inside vessels. Renal edema often shows first in loose connective tissue such as the eyelids.",
+   "key": "Nephrotic syndrome: albumin lost in urine, low oncotic pressure, puffy eyelids first.",
+   "slides": [
+    20,
+    28,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p004-q7",
+    "pr-path1-p016-q52",
+    "pr-path1-p004-q6",
+    "pr-path1-p047-q4",
+    "pr-path1-p051-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man with cirrhosis and portal hypertension develops a tense abdomen with shifting dullness. His serum albumin is still 3.7 g/dL (normal 3.5-5.0), and he has no fever or abdominal tenderness. What is the main mechanism of his ascites?",
+   "correct": "Increased hydrostatic pressure",
+   "wrong": [
+    {
+     "t": "Decreased oncotic pressure",
+     "why": "This adds to the edema when a cirrhotic liver stops making albumin, but his albumin is still normal."
+    },
+    {
+     "t": "Increased vascular permeability",
+     "why": "This is seen with peritoneal inflammation; he has no fever or tenderness."
+    },
+    {
+     "t": "Obstructed lymphatic drainage",
+     "why": "This gives a milky chylous fluid and is not the usual mechanism in cirrhosis."
+    }
+   ],
+   "why": "The scarred liver blocks portal flow, so pressure rises in the portal venous bed and fluid is pushed into the peritoneum. The slide table puts ascites of liver cirrhosis under increased hydrostatic pressure (impaired venous return). Low albumin helps later, but the exam answer for the main cause of ascites is hydrostatic pressure.",
+   "key": "Ascites in cirrhosis: main cause = increased hydrostatic pressure; low albumin is an added factor.",
+   "slides": [
+    18,
+    20,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p003-q4",
+    "pr-path1-p023-q77"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman with known liver cirrhosis has a swollen abdomen. She has no fever or pain. A needle tap gives clear, straw-coloured fluid with protein 1.2 g/dL, specific gravity 1.008 and no neutrophils. How should this fluid be classified?",
+   "correct": "Transudate",
+   "wrong": [
+    {
+     "t": "Exudate",
+     "why": "An exudate is cloudy and protein-rich, with specific gravity above 1.012 and neutrophils present."
+    },
+    {
+     "t": "Chylous fluid",
+     "why": "Chylous fluid is milky because it contains lipids absorbed from the gut."
+    },
+    {
+     "t": "Hemorrhagic fluid",
+     "why": "A hemorrhagic fluid is blood-stained; this fluid is clear and straw-coloured."
+    }
+   ],
+   "why": "Low protein (below 2 g), specific gravity below 1.012, no neutrophils and a clear straw colour all describe a non-inflammatory fluid. It is pushed out by a pressure imbalance across normal vessels. An exudate leaks through abnormally permeable vessels in inflammation.",
+   "key": "Transudate = protein <2 g, SG <1.012, no neutrophils. Exudate = the opposite, from high permeability.",
+   "slides": [
+    31,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p004-q8",
+    "pr-path1-p016-q53",
+    "pr-path1-p022-q72"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man has a hot, bright red, swollen thumb around an infected nail fold. The red color of the skin is due to more oxygenated blood reaching the tissue. Which vascular event is directly responsible?",
+   "correct": "Active dilation of arterioles",
+   "wrong": [
+    {
+     "t": "Reduced outflow through veins",
+     "why": "This is passive congestion; the tissue would be blue-red from deoxygenated blood."
+    },
+    {
+     "t": "Escape of blood from capillaries",
+     "why": "This is hemorrhage, where blood lies outside the vessels."
+    },
+    {
+     "t": "Slowing of flow in venules",
+     "why": "Slow venous flow favours congestion and stasis, not bright red oxygenated tissue."
+    }
+   ],
+   "why": "Hyperemia is an active process: arterioles dilate and inflow increases, so the tissue turns red (erythema). It is pathological in acute inflammation and physiological in exercising muscle. Congestion is passive, comes from poor venous outflow and looks cyanotic.",
+   "key": "Hyperemia = active, arteriolar inflow, red. Congestion = passive, poor venous outflow, blue.",
+   "slides": [
+    4,
+    5,
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p006-q13",
+    "pr-path1-p041-q36",
+    "pr-path1-p050-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman with long-standing mitral stenosis dies of heart failure. Her lungs are firm and brown. Microscopy shows thick fibrotic alveolar septa, and the alveoli contain many macrophages filled with golden-brown granules. What are these granules?",
+   "correct": "Hemosiderin",
+   "wrong": [
+    {
+     "t": "Carbon pigment",
+     "why": "Inhaled carbon is black and is found in city dwellers and smokers; it does not follow mitral stenosis."
+    },
+    {
+     "t": "Lipofuscin",
+     "why": "Lipofuscin is a wear-and-tear pigment in old heart and liver cells, not in alveolar macrophages after bleeding."
+    },
+    {
+     "t": "Melanin",
+     "why": "Melanin is a brown-black pigment of melanocytes and has no link with lung congestion."
+    }
+   ],
+   "why": "Mitral stenosis causes chronic pulmonary congestion. Congested capillaries rupture, red cells enter the alveoli, and macrophages turn the hemoglobin into hemosiderin. These macrophages are the heart failure cells, and with septal fibrosis they give brown induration of the lung.",
+   "key": "Heart failure cells = hemosiderin-laden macrophages in chronic (left-sided) lung congestion.",
+   "slides": [
+    7,
+    10,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p006-q14",
+    "pr-path1-p041-q37",
+    "pr-path1-p043-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with severe chronic lung disease and right-sided heart failure dies. The cut surface of his liver is speckled, with many dark red-brown spots separated by tan areas. Which part of the liver lobule forms the dark spots?",
+   "correct": "Tissue around the central vein",
+   "wrong": [
+    {
+     "t": "Tissue around the portal tract",
+     "why": "Periportal tissue is far from the hepatic venous outflow, so it stays less congested and tan."
+    },
+    {
+     "t": "Middle zone of the lobule",
+     "why": "This zone is reached later; back-pressure from the hepatic vein acts first at the center."
+    },
+    {
+     "t": "Fibrous capsule of the liver",
+     "why": "The capsule covers the organ and does not form the pattern seen on the cut surface."
+    }
+   ],
+   "why": "Right heart failure sends back-pressure through the hepatic veins to the central veins. The centrilobular regions fill with blood and become red-brown, while the uncongested tissue around them stays tan. This pattern is the nutmeg liver of chronic passive congestion.",
+   "key": "Nutmeg liver = centrilobular congestion = chronic right-sided heart failure.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p049-q12",
+    "pr-path1-p004-q5",
+    "pr-path1-p043-q4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "During coronary angioplasty in a 57-year-old man, a balloon strips the endothelium from a short segment of artery. Which local change at this segment favours thrombus formation?",
+   "correct": "Less plasminogen activator release",
+   "wrong": [
+    {
+     "t": "More thrombomodulin on the surface",
+     "why": "Thrombomodulin sits on intact endothelium and activates protein C, which prevents clotting."
+    },
+    {
+     "t": "Less tissue factor exposure",
+     "why": "The opposite is true: injury exposes tissue factor and starts the extrinsic pathway."
+    },
+    {
+     "t": "More prostacyclin production",
+     "why": "Prostacyclin comes from healthy endothelium and stops platelets from aggregating."
+    }
+   ],
+   "why": "Healthy endothelium is anticoagulant. It releases t-PA for fibrinolysis, PGI2 and nitric oxide against platelets, and carries thrombomodulin. When it is injured these are lost locally, while collagen, vWF and tissue factor are exposed, so the site becomes procoagulant.",
+   "key": "Injured endothelium: t-PA, PGI2 and thrombomodulin lost; collagen, vWF and tissue factor exposed.",
+   "slides": [
+    36,
+    39,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p003-q3",
+    "pr-path1-p042-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman with rheumatic mitral stenosis has an enlarged left atrium and new atrial fibrillation. Echocardiography shows a clot in the left atrial appendage. Which factor is mainly responsible for the clot?",
+   "correct": "Stasis of blood",
+   "wrong": [
+    {
+     "t": "Turbulent flow",
+     "why": "Turbulence matters over ulcerated plaques and narrowed arteries; a fibrillating dilated atrium mainly holds still blood."
+    },
+    {
+     "t": "Endothelial injury",
+     "why": "This is the main factor over an ulcerated plaque or an infarct, not in a dilated atrium."
+    },
+    {
+     "t": "Hypercoagulability",
+     "why": "This is seen in factor V Leiden, cancer or APS; nothing here suggests it."
+    }
+   ],
+   "why": "A fibrillating, dilated atrium does not contract properly, so blood sits still in it. Stasis is one form of abnormal blood flow in the Virchow triad, and atrial fibrillation and bed rest are its classic examples. Pieces of this clot can embolize to the brain or legs.",
+   "key": "Virchow triad: atrial fibrillation or bed rest = stasis; ulcerated plaque = turbulence plus endothelial injury.",
+   "slides": [
+    35,
+    41,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p030-q2",
+    "pr-path1-p055-q42",
+    "pr-path1-p057-q50"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old woman has a second deep vein thrombosis during a long illness in bed. Her father had recurrent leg clots from the age of 25. Genetic testing shows a single-nucleotide change in the factor V gene. How does this mutation cause thrombosis?",
+   "correct": "Factor V resists cleavage by protein C",
+   "wrong": [
+    {
+     "t": "Factor V no longer binds antithrombin III",
+     "why": "Antithrombin inactivates thrombin, IXa and Xa; its deficiency is a separate, rare inherited cause."
+    },
+    {
+     "t": "Factor V is transcribed in excess",
+     "why": "Increased transcription is the effect of the prothrombin gene (G to A) mutation."
+    },
+    {
+     "t": "Factor V antibodies activate platelets",
+     "why": "Antibodies that activate platelets are the mechanism of heparin-induced thrombocytopenia."
+    }
+   ],
+   "why": "In factor V Leiden, activated protein C cannot cut and inactivate factor V, so an important brake on clotting is lost. It is autosomal dominant. Heterozygotes have about a 5-fold risk of venous thrombosis and homozygotes about a 50-fold risk, and an extra trigger such as bed rest or pregnancy often starts the clot.",
+   "key": "Young patient + recurrent DVT + family history: think factor V Leiden (protein C resistance).",
+   "slides": [
+    45,
+    46,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman with systemic lupus erythematosus has had three miscarriages and now has her second leg DVT. Her platelet count is 95 x 10^9/L (normal 150-400). Antibodies against which target best explain this picture?",
+   "correct": "β2-glycoprotein I",
+   "wrong": [
+    {
+     "t": "Double-stranded DNA",
+     "why": "These antibodies support the diagnosis of lupus, but they do not cause clots and miscarriages."
+    },
+    {
+     "t": "Heparin-PF4 complex",
+     "why": "These cause thrombosis with low platelets in patients who are receiving heparin; she is not."
+    },
+    {
+     "t": "Coagulation factor V",
+     "why": "The factor V problem in thrombophilia is a gene mutation, not an antibody, and it does not lower platelets."
+    }
+   ],
+   "why": "Recurrent thrombosis, repeated miscarriage and thrombocytopenia make antiphospholipid antibody syndrome. The antibodies target cardiolipin and β2-glycoprotein I. Because she has lupus it is the secondary form. The fetal loss comes from antibody interference with trophoblast growth, not from clots in the placenta.",
+   "key": "Clots + miscarriages + low platelets = APS; antibodies to cardiolipin and β2-glycoprotein I.",
+   "slides": [
+    52,
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p025-q83"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "At autopsy of a 63-year-old man, a mass is found in the aorta, attached to the wall. On section it shows pale layers of platelets and fibrin alternating with dark layers of red cells. What do these layers prove about the mass?",
+   "correct": "It formed in flowing blood before death",
+   "wrong": [
+    {
+     "t": "It formed in still blood after death",
+     "why": "Postmortem clots are bland and have no layers."
+    },
+    {
+     "t": "It travelled there from a distant vein",
+     "why": "Layers show how a clot was formed, not that it moved; this mass is attached to the wall."
+    },
+    {
+     "t": "It is being replaced by granulation tissue",
+     "why": "Organization shows ingrowing capillaries and fibroblasts, not layers of platelets and red cells."
+    }
+   ],
+   "why": "The alternating pale and dark layers are the lines of Zahn. They form only when platelets and fibrin settle from moving blood, so they show a thrombus made during life. A clot that forms after death has no lamination.",
+   "key": "Lines of Zahn = antemortem thrombus formed in flowing blood.",
+   "slides": [
+    55
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p006-q15",
+    "pr-path1-p041-q38"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man has had tender, cord-like superficial veins that appear in one leg, disappear, and then return in the other leg and an arm. He has lost 9 kg and has dull epigastric pain. Which underlying disease should be looked for first?",
+   "correct": "Pancreatic carcinoma",
+   "wrong": [
+    {
+     "t": "Buerger disease",
+     "why": "This affects limb arteries and veins of young heavy smokers and does not explain weight loss with epigastric pain."
+    },
+    {
+     "t": "Factor V Leiden",
+     "why": "This gives recurrent DVT from a young age and does not cause weight loss."
+    },
+    {
+     "t": "Varicose vein disease",
+     "why": "Clots in varicose veins stay in the same leg and do not move between limbs."
+    }
+   ],
+   "why": "Clots that come and go in different superficial veins are migratory thrombophlebitis, or Trousseau syndrome. Tumors release procoagulants that make the blood clot easily. It occurs with several visceral cancers, most of all cancer of the pancreas.",
+   "key": "Migratory thrombophlebitis (Trousseau) = tumor procoagulants, especially pancreatic cancer.",
+   "slides": [
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p041-q40",
+    "pr-path1-p049-q13",
+    "pr-path1-p056-q46",
+    "pr-path1-p044-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man has a fractured femur and pelvis. Two days later he becomes breathless and confused, with petechiae on the chest, Hb 8.1 g/dL and platelets 80 x 10^9/L. He dies. What would his pulmonary vessels most likely contain?",
+   "correct": "Clear vacuoles with blood-forming cells",
+   "wrong": [
+    {
+     "t": "Laminated swirls of squamous cells",
+     "why": "Fetal squames in lung arterioles are seen in amniotic fluid embolism after labor."
+    },
+    {
+     "t": "Frothy masses of coalesced gas bubbles",
+     "why": "This is air embolism, for example after chest wall injury or a vascular procedure."
+    },
+    {
+     "t": "Crystals of cholesterol with debris",
+     "why": "These come from an atheromatous plaque and lodge in systemic arteries of older patients."
+    }
+   ],
+   "why": "Breathlessness, confusion, anemia, low platelets and petechiae 1-3 days after a long bone fracture is fat embolism syndrome. Fatty marrow enters torn veins and travels to the lungs. Under the microscope the fat looks like empty vacuoles, mixed with hematopoietic cells.",
+   "key": "Long bone fracture + dyspnea + confusion + petechiae = fat (marrow) embolism.",
+   "slides": [
+    79,
+    80,
+    81
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p005-q11",
+    "pr-path1-p026-q86"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 34-year-old woman suddenly becomes breathless, blue and hypotensive minutes after a normal delivery. She then has a seizure and starts to bleed from the uterus and from all needle sites. What is the most likely diagnosis?",
+   "correct": "Amniotic fluid embolism",
+   "wrong": [
+    {
+     "t": "Pulmonary thromboembolism",
+     "why": "It can cause sudden dyspnea after delivery, but not a seizure with bleeding from every needle site."
+    },
+    {
+     "t": "Postpartum septic shock",
+     "why": "This needs an overwhelming infection with fever and develops over hours to days, not minutes."
+    },
+    {
+     "t": "Air embolism of the lung",
+     "why": "It can follow obstetric procedures, but generalized bleeding from DIC is not expected."
+    }
+   ],
+   "why": "Amniotic fluid enters the mother's veins through a tear in the placental membranes or uterine veins. The order is typical: sudden dyspnea, cyanosis and shock, then neurologic signs, then DIC. Lung arterioles contain fetal squames, hair and mucin, and mortality is up to 80%.",
+   "key": "Labor or just after + sudden dyspnea and shock, then seizure and DIC = amniotic fluid embolism.",
+   "slides": [
+    85,
+    86,
+    87
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p005-q9",
+    "pr-path1-p026-q84"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old scuba diver runs out of air at depth and swims quickly to the surface. Within an hour he has severe pain in his joints and abdomen and is short of breath. Which event caused his symptoms?",
+   "correct": "Dissolved nitrogen came out as bubbles",
+   "wrong": [
+    {
+     "t": "Marrow fat entered the torn veins",
+     "why": "Fat embolism needs a fracture, burn or soft tissue injury, and takes 1-3 days."
+    },
+    {
+     "t": "A leg vein clot moved to the lungs",
+     "why": "This explains dyspnea but not joint and abdominal pain right after a fast ascent."
+    },
+    {
+     "t": "Oxygen in the blood fell to low levels",
+     "why": "Low oxygen can cause fainting but does not give this delayed pain in the joints."
+    }
+   ],
+   "why": "High pressure under water dissolves extra nitrogen in blood and tissues. When pressure drops suddenly, the gas forms bubbles that block small vessels, causing pain in joints and limbs and respiratory distress. If gas emboli persist in bone, the chronic form is caisson disease, with ischemic necrosis of the femoral head, tibia and humerus.",
+   "key": "Fast ascent + joint pain + dyspnea = decompression sickness from nitrogen bubbles.",
+   "slides": [
+    82,
+    83,
+    84
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p043-q7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has a swollen, painful calf after a long flight. Two days later she suddenly cannot move her right arm or speak. CT shows a blocked left middle cerebral artery. Her carotid arteries and heart rhythm are normal. Which abnormality best explains the stroke?",
+   "correct": "Defect in the interatrial septum",
+   "wrong": [
+    {
+     "t": "Thrombus on a left ventricular scar",
+     "why": "This is a common source of systemic emboli, but it needs a previous infarct and would not explain the calf."
+    },
+    {
+     "t": "Ulcerated plaque in the aortic arch",
+     "why": "Atheroma can send cholesterol emboli, but she is young and has a source in the leg veins."
+    },
+    {
+     "t": "Saddle clot in the pulmonary trunk",
+     "why": "This is where a leg clot normally goes; it blocks the lungs and cannot reach the brain from there."
+    }
+   ],
+   "why": "The clot started in a leg vein but ended in a brain artery. It could only do this by passing from the right to the left side of the heart through a septal defect, so it missed the lungs. This is paradoxical embolism, and a ventricular septal defect can allow it too.",
+   "key": "DVT + arterial stroke = paradoxical embolism through an atrial or ventricular septal defect.",
+   "slides": [
+    75,
+    76
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man eats a meal with peanuts. Ten minutes later he has swollen lips, a widespread itchy rash and wheeze. Pulse is 130/min and BP is 70/40 mmHg. Which mechanism explains his low blood pressure?",
+   "correct": "Widespread dilated vessels",
+   "wrong": [
+    {
+     "t": "Loss of sympathetic tone",
+     "why": "This is neurogenic shock after spinal cord injury or too deep anesthesia, and there is no rash."
+    },
+    {
+     "t": "Failure of the heart pump",
+     "why": "This is cardiogenic shock from infarction, arrhythmia, tamponade or massive pulmonary embolism."
+    },
+    {
+     "t": "Loss of whole blood volume",
+     "why": "This is hypovolemic shock from bleeding or severe fluid loss; he has not lost blood."
+    }
+   ],
+   "why": "Swollen lips, rash and wheeze minutes after an allergen point to anaphylactic shock. It is an IgE-mediated hypersensitivity reaction. Released mediators dilate vessels throughout the body and make them leaky, so blood pressure falls quickly.",
+   "key": "Anaphylactic shock = IgE-mediated: systemic vasodilation + increased vascular permeability.",
+   "slides": [
+    95
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p005-q10",
+    "pr-path1-p026-q85"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Four patients are in shock on the same day. Which one has a low cardiac output caused by loss of circulating volume, and the best chance of survival with prompt treatment?",
+   "correct": "A 22-year-old with severe watery diarrhea",
+   "wrong": [
+    {
+     "t": "A 25-year-old with a high spinal cord injury",
+     "why": "This is neurogenic shock: volume is not lost but pools in dilated vessels."
+    },
+    {
+     "t": "A 64-year-old with a massive anterior infarct",
+     "why": "This is cardiogenic shock: the pump fails, and the outcome is much poorer."
+    },
+    {
+     "t": "A 58-year-old with E. coli in the blood",
+     "why": "This is septic shock: vessels dilate and blood pools, and the outcome is much poorer."
+    }
+   ],
+   "why": "Hypovolemic shock follows massive hemorrhage or fluid loss such as vomiting, diarrhea or severe burns. Low volume gives low cardiac output, hypotension and cell hypoxia. More than 90% of young healthy patients survive with proper management, while septic and cardiogenic shock do much worse.",
+   "key": "Bleeding, diarrhea or burns = hypovolemic shock; best prognosis if treated early.",
+   "slides": [
+    92,
+    94,
+    96,
+    97
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p005-q12",
+    "pr-path1-p026-q87"
+   ],
+   "note": ""
+  }
+ ]
+}

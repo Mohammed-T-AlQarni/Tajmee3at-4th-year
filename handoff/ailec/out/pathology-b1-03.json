@@ -1,0 +1,599 @@
+{
+ "lecture_id": "pathology-b1-03",
+ "title": "CVS 3: Pathology of the heart",
+ "slide_count": 103,
+ "questions": [
+  {
+   "stem": "A 78-year-old man with long-standing coronary atherosclerosis has a massive gastrointestinal bleed. His blood pressure stays at 70/40 mmHg for several hours and his troponin rises. The ECG shows no ST elevation. Which part of the left ventricular wall was damaged first?",
+   "correct": "Subendocardial zone",
+   "wrong": [
+    {
+     "t": "Subepicardial zone",
+     "why": "This layer lies next to the epicardial arteries, so it gets blood first and is the last to die."
+    },
+    {
+     "t": "Middle of the wall",
+     "why": "Injury reaches the mid-wall only later, when ischemia is severe and goes on for hours."
+    },
+    {
+     "t": "Full wall thickness",
+     "why": "A transmural infarct usually follows complete thrombotic occlusion of one artery and gives ST elevation."
+    }
+   ],
+   "why": "Low blood pressure reduces flow in every coronary artery at once. The subendocardium is the last area to receive blood from the epicardial vessels and it is also under high intramural pressure, so it dies first. The result is a circumferential, non-transmural infarct (NSTEMI).",
+   "key": "Subendocardium = last to be perfused, first to infarct.",
+   "slides": [
+    38,
+    44,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p007-q19",
+    "pr-path1-p017-q56",
+    "pr-path1-p027-q89"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man is admitted with an anterior ST-elevation infarct and dies suddenly on day 5. Histology of the infarct shows dead muscle fibres without nuclei that are breaking down. Few neutrophils remain. Which cell is now mainly removing the dead fibres?",
+   "correct": "Macrophages",
+   "wrong": [
+    {
+     "t": "Fibroblasts",
+     "why": "They lay down collagen for the scar, mainly after the second week."
+    },
+    {
+     "t": "Neutrophils",
+     "why": "They infiltrate during the first 12-72 hours and then fall in number."
+    },
+    {
+     "t": "Lymphocytes",
+     "why": "They are typical of viral myocarditis, not of clearing an infarct."
+    }
+   ],
+   "why": "The infarct is in the 3-7 day window. At this time invading macrophages digest the dead myocytes, which makes the centre soft and yellow. Neutrophils came earlier (12-72 hours) and granulation tissue takes over from 7-10 days.",
+   "key": "MI cells: neutrophils 1-3 days, macrophages 3-7 days, granulation tissue 7-10 days, scar after 2 weeks.",
+   "slides": [
+    42,
+    50,
+    51
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p011-q31",
+    "pr-path1-p025-q82"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old man dies 8 hours after the start of severe chest pain. At autopsy the heart looks normal to the naked eye. A slice is placed in triphenyl tetrazolium chloride (TTC). Most muscle turns red-brown, but one area stays pale. What explains the pale area?",
+   "correct": "Dead muscle has lost its enzyme activity",
+   "wrong": [
+    {
+     "t": "Scar tissue has replaced the dead muscle",
+     "why": "A fibrous scar needs weeks to form; 8 hours is far too early."
+    },
+    {
+     "t": "Neutrophils have digested the dead muscle",
+     "why": "Neutrophils only start to arrive at this time and do not explain the lack of colour."
+    },
+    {
+     "t": "Reperfusion has washed the stain away",
+     "why": "Reperfused infarcts look hemorrhagic, and the stain is added after death."
+    }
+   ],
+   "why": "Infarcts of 4-12 hours are usually not visible by eye. TTC is a substrate for lactate dehydrogenase: living muscle has the enzyme and turns red-brown. Dead muscle cannot change the substrate, so it stays pale.",
+   "key": "TTC: viable myocardium red-brown, infarct pale; useful at 4-12 hours when the eye sees nothing.",
+   "slides": [
+    41,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old woman is recovering from a large transmural infarct. On day 5 she suddenly collapses. The neck veins are distended, the heart sounds are very faint and blood pressure is 60/40 mmHg. Echocardiography shows blood around the heart. Which complication has occurred?",
+   "correct": "Rupture of the ventricular free wall",
+   "wrong": [
+    {
+     "t": "Rupture of the left papillary muscle",
+     "why": "This causes sudden mitral regurgitation with a new murmur and pulmonary edema, not blood around the heart."
+    },
+    {
+     "t": "Rupture of a ventricular aneurysm",
+     "why": "Aneurysms after infarction are late, have a scarred wall and do not rupture."
+    },
+    {
+     "t": "Infarction of the right ventricle",
+     "why": "It gives venous pooling and low blood pressure, but no blood in the pericardium."
+    }
+   ],
+   "why": "Distended neck veins, faint heart sounds and shock with blood around the heart mean cardiac tamponade. Free wall rupture happens mostly 3-7 days after infarction, when the dead muscle is soft and has been changed to weak granulation tissue.",
+   "key": "Day 3-7 after MI + tamponade = free wall rupture.",
+   "slides": [
+    57,
+    63
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Five weeks after a myocardial infarct, a 63-year-old man has fever and sharp chest pain that is worse when he lies flat. A friction rub is heard. Troponin is normal and there are no new Q waves. What is the mechanism of this complication?",
+   "correct": "Antibodies against damaged myocardium",
+   "wrong": [
+    {
+     "t": "Spread of inflammation from fresh necrosis",
+     "why": "This explains the early fibrinous pericarditis in the first days after a transmural infarct."
+    },
+    {
+     "t": "Leak of blood through a ruptured wall",
+     "why": "Free wall rupture occurs at 3-7 days and causes tamponade and collapse."
+    },
+    {
+     "t": "Bacterial seeding of the pericardium",
+     "why": "Purulent pericarditis would need a source of infection; it is not a usual result of infarction."
+    }
+   ],
+   "why": "Pericarditis that appears weeks after an infarct is Dressler syndrome. It is caused by antibodies formed against the damaged heart muscle. Early pericarditis (first days) is different: it reflects the inflammation of the infarct under the pericardium.",
+   "key": "Pericarditis after MI: days = underlying inflammation, weeks = Dressler (autoimmune).",
+   "slides": [
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old smoker has crushing chest pain at home and dies 30 minutes later, before the ambulance arrives. Autopsy shows severe coronary atherosclerosis with a fresh plaque rupture. The heart muscle looks normal. What was the most likely direct cause of death?",
+   "correct": "Ventricular fibrillation",
+   "wrong": [
+    {
+     "t": "Left ventricular rupture",
+     "why": "Rupture needs softened dead muscle and occurs at 3-7 days."
+    },
+    {
+     "t": "Acute mitral regurgitation",
+     "why": "Papillary muscle dysfunction is a later event and would not kill within 30 minutes in most cases."
+    },
+    {
+     "t": "Systemic mural embolism",
+     "why": "Mural thrombus needs time to form over an infarct or an aneurysm."
+    }
+   ],
+   "why": "Sudden cardiac death is most often due to coronary disease, and the mechanism is a fatal arrhythmia, not the muscle damage itself. The risk of ventricular fibrillation is greatest in the first hour after symptoms start.",
+   "key": "Death in the first hour of MI = arrhythmia (ventricular fibrillation).",
+   "slides": [
+    56,
+    58,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with an acute coronary occlusion has the artery opened 4 hours after the pain started. He dies the next day from another cause. The infarct is hemorrhagic, and the dead myocytes show dense pink transverse bands. What produced this appearance?",
+   "correct": "Reperfusion of irreversibly injured cells",
+   "wrong": [
+    {
+     "t": "Persistent occlusion of the same artery",
+     "why": "Without reperfusion the infarct is pale and shows ordinary coagulative necrosis."
+    },
+    {
+     "t": "Early replacement by granulation tissue",
+     "why": "Granulation tissue appears at about 7-10 days and contains new vessels and fibroblasts."
+    },
+    {
+     "t": "Fresh thrombosis of a second artery",
+     "why": "A new occlusion would make another pale infarct, not bands with hemorrhage."
+    }
+   ],
+   "why": "When blood returns to muscle cells that are already dead, the fibres contract strongly: contraction band necrosis. The tissue is hemorrhagic because the small vessels are injured and leaky. Free radicals formed within minutes of reperfusion add more damage.",
+   "key": "Hemorrhagic infarct + contraction bands = reperfusion injury.",
+   "slides": [
+    52,
+    53
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p011-q31"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old woman wakes at 5 am with squeezing chest pain that lasts 10 minutes. She can climb stairs without pain. The ECG shows ST elevation during the pain and is normal afterwards. Nitroglycerin works quickly. Coronary angiography shows no plaques. What is the cause of the pain?",
+   "correct": "Spasm of a coronary artery",
+   "wrong": [
+    {
+     "t": "Partial thrombus on a plaque",
+     "why": "This is unstable angina: pain with less and less exertion, and a disrupted plaque is present."
+    },
+    {
+     "t": "Fixed stenosis of over 70%",
+     "why": "This is stable angina, which comes with the same level of exertion and stops at rest."
+    },
+    {
+     "t": "Complete thrombotic occlusion",
+     "why": "This causes an infarct with persistent ECG changes and raised troponin."
+    }
+   ],
+   "why": "Pain at rest, not linked to exertion, with short-lived ST elevation and clean arteries is Prinzmetal (variant) angina. It is caused by intense vasospasm, so vasodilators relieve it promptly.",
+   "key": "Rest pain + transient ST elevation + no plaque = Prinzmetal (vasospasm).",
+   "slides": [
+    31,
+    32,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with untreated hypertension for 20 years has worsening breathlessness. Echocardiography shows an evenly thick left ventricular wall with a small cavity. Chest X-ray shows pulmonary edema. Which change in the myocytes explains the thick wall?",
+   "correct": "New sarcomeres added in parallel",
+   "wrong": [
+    {
+     "t": "New sarcomeres added in series",
+     "why": "This happens in volume overload, such as valve insufficiency, and makes the ventricle dilate."
+    },
+    {
+     "t": "New myocytes formed by cell division",
+     "why": "Adult myocytes cannot classically proliferate; they get larger, not more numerous."
+    },
+    {
+     "t": "New collagen between the fibres",
+     "why": "Fibrosis makes the wall stiff, but it is not the main cause of concentric thickening."
+    }
+   ],
+   "why": "Hypertension is a pressure overload. New sarcomeres are placed in parallel, so each myocyte becomes wider and the wall thickens concentrically. The stiff ventricle then fills poorly, and left-sided failure with pulmonary edema follows.",
+   "key": "Pressure overload = parallel, thick wall. Volume overload = series, dilated chamber.",
+   "slides": [
+    15,
+    16,
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p008-q22",
+    "pr-path1-p027-q88",
+    "pr-path1-p034-q14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old man who had two myocardial infarcts now has swollen ankles, ascites and a large tender liver. The cut surface of a liver with this condition shows dark red centres of lobules surrounded by paler tissue. Which circulatory problem causes this pattern?",
+   "correct": "Backward pressure from right heart failure",
+   "wrong": [
+    {
+     "t": "Low arterial flow from left heart failure",
+     "why": "Left-sided failure alone congests the lungs, not the liver."
+    },
+    {
+     "t": "Raised portal pressure from liver cirrhosis",
+     "why": "In primary cirrhosis the liver is nodular and usually small, not large and tender."
+    },
+    {
+     "t": "Clotting of the main portal vein branches",
+     "why": "Portal vein thrombosis raises pressure below the liver and does not congest the lobule centres."
+    }
+   ],
+   "why": "Edema, ascites and a tender liver after infarcts mean right-sided failure, most often secondary to left-sided failure. Blood pools in the hepatic veins, and the centrilobular areas become congested and atrophic: nutmeg liver. Later central fibrosis gives cardiac cirrhosis.",
+   "key": "Nutmeg liver = chronic passive congestion from right-sided heart failure.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p049-q12",
+    "pr-path1-p004-q5",
+    "pr-path1-p043-q4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old girl had a painful throat 3 weeks ago. She now has swollen knees that improve while the elbows become painful, a ring-shaped rash on the trunk and a new murmur. Blood cultures are negative. How is the heart damaged in this disease?",
+   "correct": "Antibodies cross-react with cardiac antigens",
+   "wrong": [
+    {
+     "t": "Bacteria multiply on the injured valves",
+     "why": "This is infective endocarditis; cultures are usually positive and the vegetations contain organisms."
+    },
+    {
+     "t": "Bacterial toxins directly kill the myocytes",
+     "why": "Streptococci and their toxins are not the direct cause of the heart lesions in rheumatic fever."
+    },
+    {
+     "t": "Immune complexes deposit on both valve sides",
+     "why": "This describes the endocarditis of systemic lupus erythematosus."
+    }
+   ],
+   "why": "Migratory arthritis, erythema marginatum and carditis weeks after pharyngitis fit the Jones criteria for rheumatic fever. Antibodies and T cells made against group A streptococci cross-react with heart antigens. The heart is not infected, so cultures are negative.",
+   "key": "Rheumatic fever = immune cross-reaction after group A streptococcal pharyngitis, not infection of the heart.",
+   "slides": [
+    76,
+    79
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p042-q1",
+    "pr-path1-p035-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 12-year-old boy dies of heart failure 4 weeks after a sore throat. The myocardium shows small foci of fibrinoid necrosis with mononuclear cells around them. Some large macrophages have a wavy, ribbon-like line of chromatin in the nucleus. What are these foci called?",
+   "correct": "Aschoff bodies",
+   "wrong": [
+    {
+     "t": "Caseating granulomas",
+     "why": "These belong to tuberculosis and have a cheesy centre with epithelioid and giant cells."
+    },
+    {
+     "t": "Contraction bands",
+     "why": "These are pink bands inside dead myocytes after reperfusion of an infarct."
+    },
+    {
+     "t": "Verrucae",
+     "why": "These are the small fibrin vegetations on the valve closure line, not lesions in the muscle."
+    }
+   ],
+   "why": "Foci of fibrinoid necrosis with mononuclear cells and Anitschkow cells (caterpillar chromatin) are Aschoff bodies. They are pathognomonic for acute rheumatic fever and can be found in all three layers of the heart.",
+   "key": "Aschoff body + Anitschkow (caterpillar) cells = acute rheumatic fever.",
+   "slides": [
+    77
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p036-q20",
+    "pr-path1-p050-q15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-year-old boy with acute rheumatic fever has a new mitral murmur. If the mitral valve could be seen now, how would its vegetations most likely look?",
+   "correct": "Tiny firm beads along the closure line",
+   "wrong": [
+    {
+     "t": "Large crumbly masses over the cusps",
+     "why": "This is infective endocarditis; the masses can spread onto the chordae and destroy the valve."
+    },
+    {
+     "t": "Flat plaques on the outflow surface",
+     "why": "Fibrous endocardial thickening is seen in carcinoid heart disease, without true vegetations."
+    },
+    {
+     "t": "Medium clumps on both leaflet sides",
+     "why": "This is Libman-Sacks endocarditis in systemic lupus erythematosus."
+    }
+   ],
+   "why": "In the acute phase the valve is inflamed and small warty fibrin vegetations (verrucae) sit in a row on the line of closure. They stay attached, so embolism is not typical. Later the inflammation heals by fibrosis.",
+   "key": "Rheumatic vegetations: small, warty, in a row on the line of closure.",
+   "slides": [
+    77,
+    92,
+    93
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p007-q20",
+    "pr-path1-p009-q24",
+    "pr-path1-p042-q3",
+    "pr-path1-p050-q18"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman has worsening breathlessness and atrial fibrillation. Her mitral valve is replaced. The removed valve is thick and fibrosed, the leaflets are fused at the commissures, and the opening is a narrow slit. The chordae are short and thick. Which illness most likely caused this?",
+   "correct": "Acute rheumatic fever in childhood",
+   "wrong": [
+    {
+     "t": "Myxomatous change of the mitral leaflets",
+     "why": "The leaflets would be large and floppy with long thin chordae, and they leak instead of being stenosed."
+    },
+    {
+     "t": "Subacute infection of the mitral valve",
+     "why": "Infection gives friable vegetations and valve damage, usually with regurgitation."
+    },
+    {
+     "t": "Calcium deposits in the mitral annulus",
+     "why": "This is a degenerative change of old age and does not fuse the commissures."
+    }
+   ],
+   "why": "A fibrosed valve with commissural fusion is the fish-mouth or buttonhole valve of chronic rheumatic heart disease. This disease is virtually the only cause of acquired mitral stenosis. The left atrium enlarges, which leads to atrial fibrillation and mural thrombi.",
+   "key": "Fish-mouth mitral valve = chronic rheumatic heart disease.",
+   "slides": [
+    76,
+    78,
+    80
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p058-q53",
+    "pr-path1-p060-q62"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman with old rheumatic mitral disease has had low-grade fever, tiredness and weight loss for 5 weeks. The illness began after a tooth extraction. Her murmur has changed, and small vegetations are seen on the valve. Which organism is most likely in the blood cultures?",
+   "correct": "Streptococcus viridans",
+   "wrong": [
+    {
+     "t": "Staphylococcus aureus",
+     "why": "It is highly virulent and causes a rapid illness with rigors, often on a normal valve."
+    },
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "Group A streptococci start rheumatic fever by an immune reaction; they rarely infect the valve."
+    },
+    {
+     "t": "Staphylococcus epidermidis",
+     "why": "It is a skin organism linked with prosthetic valves, not with teeth and native valves."
+    }
+   ],
+   "why": "The slow course, the abnormal valve and the dental source point to subacute endocarditis. Streptococcus viridans is of low virulence and causes 50-60% of these cases. The vegetations are smaller and destroy the valve less than in the acute form.",
+   "key": "Damaged valve + dental work + slow illness = subacute IE, Streptococcus viridans.",
+   "slides": [
+    83,
+    84,
+    85
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p008-q23",
+    "pr-path1-p010-q28",
+    "pr-path1-p010-q29",
+    "pr-path1-p034-q15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man who injects heroin has had high fever and rigors for 3 days. He had no heart disease before. Chest CT shows several small septic infarcts in both lungs. Which valve and organism are most likely?",
+   "correct": "Tricuspid valve, Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Mitral valve, Streptococcus viridans",
+     "why": "This is the pattern of subacute endocarditis on a damaged valve, with emboli to systemic organs."
+    },
+    {
+     "t": "Aortic valve, Enterococcus species",
+     "why": "Enterococci are of low virulence and usually infect an abnormal left-sided valve."
+    },
+    {
+     "t": "Tricuspid valve, Kingella species",
+     "why": "Kingella is a HASEK mouth commensal of low virulence, not the usual cause in drug injectors."
+    }
+   ],
+   "why": "In intravenous drug abusers, Staphylococcus aureus from the skin infects a normal valve, and right-sided valves are involved more often than left. The illness is acute and destructive. Large friable vegetations break off, and from the right heart they go to the lungs as septic emboli.",
+   "key": "IV drug abuse = Staphylococcus aureus on a right-sided normal valve, septic lung emboli.",
+   "slides": [
+    82,
+    84,
+    85
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p010-q30",
+    "pr-path1-p047-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old woman with advanced mucinous carcinoma of the pancreas suddenly has right-sided weakness. She has no fever, and three blood cultures are negative. Echocardiography shows 3 mm nodules on the mitral closure line. What are these nodules most likely made of?",
+   "correct": "Bland fibrin and platelets",
+   "wrong": [
+    {
+     "t": "Bacteria mixed with fibrin",
+     "why": "Infective endocarditis would give fever, positive cultures and larger destructive masses."
+    },
+    {
+     "t": "Metastatic mucinous cells",
+     "why": "Valve metastases are very rare; the cancer acts here by making the blood hypercoagulable."
+    },
+    {
+     "t": "Immune complexes and fibrin",
+     "why": "These are found in Libman-Sacks endocarditis in lupus, on either side of the leaflets."
+    }
+   ],
+   "why": "Cancer, especially mucinous adenocarcinoma, makes the blood hypercoagulable. Small sterile thrombi form loosely on the closure line without inflammation: non-bacterial thrombotic (marantic) endocarditis. They detach easily, and here one caused a stroke.",
+   "key": "Mucinous cancer + sterile small vegetations + stroke = NBTE (marantic endocarditis).",
+   "slides": [
+    89,
+    95
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path1-p060-q63"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman with a facial rash, joint pain and protein in the urine has a soft murmur. Echocardiography shows small sterile vegetations on the upper and lower surfaces of the mitral leaflets. The valve tissue is inflamed. What is the most likely diagnosis?",
+   "correct": "Libman-Sacks endocarditis",
+   "wrong": [
+    {
+     "t": "Marantic endocarditis",
+     "why": "Its vegetations sit on the closure line, without valve inflammation, in cancer or debilitating illness."
+    },
+    {
+     "t": "Rheumatic endocarditis",
+     "why": "Its vegetations form a row on the closure line only, after streptococcal pharyngitis."
+    },
+    {
+     "t": "Subacute endocarditis",
+     "why": "It is infective, so fever and positive cultures are expected."
+    }
+   ],
+   "why": "The rash, arthritis and kidney disease suggest systemic lupus erythematosus. Its endocarditis is caused by immune complex deposition. The clue is sterile vegetations on either or both sides of the leaflets with fibrinoid necrosis and inflammation.",
+   "key": "Vegetations on both sides of the leaflet in SLE = Libman-Sacks.",
+   "slides": [
+    90,
+    96
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p047-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 77-year-old man faints while climbing stairs. He also has chest pain on effort. A harsh systolic murmur is heard over the aortic area. Coronary angiography is normal, and the left ventricular wall is hypertrophied. Why does he have angina?",
+   "correct": "Thick muscle needs more blood than it gets",
+   "wrong": [
+    {
+     "t": "Emboli from the valve block the coronaries",
+     "why": "Coronary embolism is possible in endocarditis, but it causes an infarct, not repeated effort pain."
+    },
+    {
+     "t": "Leaking valve overfills the left ventricle",
+     "why": "This is aortic insufficiency, which gives a diastolic murmur and a dilated chamber."
+    },
+    {
+     "t": "Spasm of the coronaries on hard exertion",
+     "why": "Vasospastic angina typically comes at rest and is not related to effort."
+    }
+   ],
+   "why": "Calcific aortic stenosis is an age-related degeneration, usually seen after 70 years. The left ventricle hypertrophies to push blood through the narrow valve. When it decompensates, the patient has angina (hypertrophied muscle is poorly perfused), syncope or heart failure, with a risk of sudden death.",
+   "key": "Severe aortic stenosis: angina, syncope, heart failure.",
+   "slides": [
+    9,
+    66,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old healthy woman has a mid-systolic click on routine examination. Echocardiography shows both mitral leaflets bulging into the left atrium during systole. Which microscopic change is expected in these leaflets?",
+   "correct": "Thin fibrosa with expanded spongiosa",
+   "wrong": [
+    {
+     "t": "Fibrinoid necrosis with Aschoff bodies",
+     "why": "This is acute rheumatic carditis, which follows group A streptococcal pharyngitis."
+    },
+    {
+     "t": "Dense fibrosis with fused commissures",
+     "why": "This is chronic rheumatic disease, which makes the valve narrow, not floppy."
+    },
+    {
+     "t": "Calcium nodules without inflammation",
+     "why": "This is calcific degeneration, seen in the aortic valve or mitral annulus of old people."
+    }
+   ],
+   "why": "A mid-systolic click with ballooning leaflets is mitral valve prolapse. The fibrosa, which gives the leaflet its strength, becomes thin, and the spongiosa expands with myxomatous material. Most patients have no symptoms; about 3% get endocarditis, regurgitation, arrhythmia or emboli.",
+   "key": "Mid-systolic click = MVP: weak fibrosa, myxomatous spongiosa.",
+   "slides": [
+    74,
+    75
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

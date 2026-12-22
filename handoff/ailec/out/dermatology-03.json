@@ -1,0 +1,449 @@
+{
+ "lecture_id": "dermatology-03",
+ "title": "Eczema",
+ "slide_count": 36,
+ "questions": [
+  {
+   "stem": "A mother brings her 4-year-old son with a relapsing rash in the elbow and knee folds since he was 8 months old. His brother has asthma. Which feature is essential for the diagnosis of atopic dermatitis?",
+   "correct": "Persistent itching",
+   "wrong": [
+    {
+     "t": "Raised serum IgE",
+     "why": "It is found in about 80% of patients, so it supports the diagnosis but is not essential."
+    },
+    {
+     "t": "Keratosis pilaris",
+     "why": "It is only an associated feature, seen as rough follicular papules."
+    },
+    {
+     "t": "Pityriasis alba",
+     "why": "These pale facial macules are an associated feature, not a core one."
+    }
+   ],
+   "why": "Atopic dermatitis is a clinical diagnosis. Its core features are itching, a chronic relapsing course, onset in infancy, and personal or family atopy. Itching is the feature that must be there.",
+   "key": "No itch, no atopic dermatitis. High IgE is only supportive.",
+   "slides": [
+    4,
+    13,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p239d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old girl with allergic rhinitis has dry skin and mild thickening in the elbow folds. She has no oozing or active redness today. What is the most important daily measure to prevent flares?",
+   "correct": "Regular emollients",
+   "wrong": [
+    {
+     "t": "Topical steroids",
+     "why": "They treat active inflammation; continuous use on quiet skin brings side effects."
+    },
+    {
+     "t": "Topical antibiotics",
+     "why": "They are for proven infection, such as honey-coloured crusts."
+    },
+    {
+     "t": "Oral antihistamines",
+     "why": "They do not repair the skin barrier, which is the main problem."
+    }
+   ],
+   "why": "Atopic dermatitis starts with a weak epidermal barrier and dry skin. Emollients repair the barrier and are the base of care at every stage. She has no active inflammation, so nothing stronger is needed now.",
+   "key": "Atopic dermatitis: frequent moisturization every day, for every patient.",
+   "slides": [
+    6,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p236a",
+    "sh-dermatology-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old boy with known atopic dermatitis uses moisturizer every day. He now has itchy red patches in both knee folds covering a small area. There is no crust and no fever. What should be added?",
+   "correct": "Topical corticosteroid",
+   "wrong": [
+    {
+     "t": "Oral corticosteroid",
+     "why": "Systemic steroids should be avoided in atopic dermatitis."
+    },
+    {
+     "t": "Oral cyclosporin",
+     "why": "It is a systemic drug for severe cases that do not respond."
+    },
+    {
+     "t": "Topical antibiotic",
+     "why": "There is no crust or other sign of infection."
+    }
+   ],
+   "why": "This is a mild flare while he already uses emollients. Topical steroids are added for flares, and topical calcineurin inhibitors are the alternative. Systemic drugs are for severe disease.",
+   "key": "Mild to moderate atopic dermatitis: emollients + topical steroid for flares.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p034b",
+    "sh-dermatology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man has had severe atopic dermatitis over most of his body for years. Emollients, potent topical steroids and phototherapy have failed. Which systemic treatment is the most suitable?",
+   "correct": "Dupilumab injections",
+   "wrong": [
+    {
+     "t": "Prednisolone tablets",
+     "why": "Long-term systemic steroids should be avoided in atopic dermatitis."
+    },
+    {
+     "t": "Cephalexin capsules",
+     "why": "An antibiotic only helps when there is secondary bacterial infection."
+    },
+    {
+     "t": "Loratadine tablets",
+     "why": "An antihistamine may ease itch a little but does not control severe eczema."
+    }
+   ],
+   "why": "Severe disease that fails topical treatment and phototherapy needs a systemic drug. Options include biologics such as dupilumab, JAK inhibitors, or cyclosporin, azathioprine, MMF and methotrexate. Systemic steroids are avoided.",
+   "key": "Severe atopic dermatitis: biologic, JAK inhibitor or immunosuppressant; avoid systemic steroids.",
+   "slides": [
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p034b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 8-year-old boy with atopic dermatitis has pale areas on both cheeks. They have ill-defined edges and very fine scale, and they do not itch. Hairs inside them are of normal colour. What is the most likely diagnosis?",
+   "correct": "Pityriasis alba",
+   "wrong": [
+    {
+     "t": "Early vitiligo",
+     "why": "It gives completely white patches with sharp edges, and hairs may turn white."
+    },
+    {
+     "t": "Pityriasis versicolor",
+     "why": "It usually affects the upper trunk, with many small scaly macules in teenagers."
+    },
+    {
+     "t": "Tinea faciei",
+     "why": "It gives a red ring-shaped plaque with a scaly raised edge."
+    }
+   ],
+   "why": "Ill-defined, slightly scaly, hypopigmented (not white) macules on the face of an atopic child are pityriasis alba. It is one of the associated features of atopic dermatitis.",
+   "key": "Atopic child + ill-defined pale cheeks + fine scale = pityriasis alba.",
+   "slides": [
+    11,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p228c",
+    "b12-p228b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 2-year-old boy with atopic dermatitis has had fever for one day. Many small painful monomorphic vesicles and punched-out erosions appeared suddenly on his eczema areas. Which complication is most likely?",
+   "correct": "Eczema herpeticum",
+   "wrong": [
+    {
+     "t": "Staphylococcal impetigo",
+     "why": "It gives honey-coloured crusts rather than grouped vesicles with punched-out erosions."
+    },
+    {
+     "t": "Molluscum contagiosum",
+     "why": "It gives firm umbilicated papules without fever or sudden onset."
+    },
+    {
+     "t": "Atopic erythroderma",
+     "why": "It gives redness and scaling of almost the whole skin, not vesicles."
+    }
+   ],
+   "why": "Sudden fever with uniform vesicles and punched-out erosions over eczema is eczema herpeticum. It is a herpes simplex infection of atopic skin and needs antiviral treatment without delay. HSV can also reach the eye and cause corneal ulcers.",
+   "key": "Atopic child + fever + punched-out erosions = eczema herpeticum = antiviral now.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p034a",
+    "sh-dermatology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old girl with atopic dermatitis has 10 firm, pearly, dome-shaped papules on her trunk for six weeks. Each papule is 3 mm wide with a small central dimple. She has no fever. What is the most likely diagnosis?",
+   "correct": "Molluscum contagiosum",
+   "wrong": [
+    {
+     "t": "Eczema coxsackium",
+     "why": "It gives sudden widespread vesicles and erosions with a viral illness."
+    },
+    {
+     "t": "Keratosis pilaris",
+     "why": "It gives small rough follicular papules on the arms or cheeks, without a dimple."
+    },
+    {
+     "t": "Bacterial folliculitis",
+     "why": "It gives pustules around hairs, not firm pearly papules."
+    }
+   ],
+   "why": "Firm pearly papules with a central dimple (umbilicated) are molluscum contagiosum. This viral infection is one of the recognised complications of atopic dermatitis.",
+   "key": "Pearly umbilicated papules = molluscum contagiosum.",
+   "slides": [
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p235b-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A biopsy is taken from an acute oozing eczematous plaque on the arm of a 30-year-old woman. There is fluid between the keratinocytes, which are pushed apart, with lymphocytes in the dermis. What is this finding called?",
+   "correct": "Spongiosis",
+   "wrong": [
+    {
+     "t": "Parakeratosis",
+     "why": "This is retained nuclei in the stratum corneum, typical of psoriasis."
+    },
+    {
+     "t": "Acantholysis",
+     "why": "The cells lose their desmosomes and separate, as in pemphigus vulgaris."
+    },
+    {
+     "t": "Acanthosis",
+     "why": "This is thickening of the epidermis, seen in chronic rubbed lesions."
+    }
+   ],
+   "why": "Oedema between keratinocytes is spongiosis. It is the characteristic microscopic finding of eczema, and it explains the small vesicles and oozing in the acute stage.",
+   "key": "Eczema under the microscope = spongiosis.",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p037b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old woman has intensely itchy, well-demarcated redness and vesicles on both hands two days after applying black henna for a wedding. Previous henna caused no problem. Which test best confirms the cause?",
+   "correct": "Patch test",
+   "wrong": [
+    {
+     "t": "Skin prick test",
+     "why": "It detects immediate IgE reactions, but this reaction is delayed."
+    },
+    {
+     "t": "Serum total IgE",
+     "why": "It may be high in atopic dermatitis but does not identify a contact allergen."
+    },
+    {
+     "t": "KOH microscopy",
+     "why": "It looks for fungus in scaly lesions, which does not fit this case."
+    }
+   ],
+   "why": "An itchy eczematous rash limited to the area of contact, two days after exposure, is allergic contact dermatitis. Allergens are placed under patches on the back to show the delayed reaction. This identifies the exact allergen.",
+   "key": "Allergic contact dermatitis = patch test. Immediate allergy = prick test.",
+   "slides": [
+    26,
+    28,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p038a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old man develops an itchy vesicular rash below the navel, exactly where his new metal belt buckle touches the skin. He has worn similar buckles for years. Which mechanism explains the rash?",
+   "correct": "Delayed T-cell mediated hypersensitivity",
+   "wrong": [
+    {
+     "t": "Immediate IgE-mediated hypersensitivity",
+     "why": "This causes urticaria within minutes, not an eczematous rash."
+    },
+    {
+     "t": "Direct toxic damage of keratinocytes",
+     "why": "This is irritant dermatitis, which needs no earlier sensitization."
+    },
+    {
+     "t": "Immune complex deposition in vessels",
+     "why": "This mechanism causes vasculitis, not a rash limited to the contact area."
+    }
+   ],
+   "why": "Nickel in the buckle is a common contact allergen. Allergic contact dermatitis is a delayed, cell-mediated reaction. The person is first sensitized, and then T cells home to the skin where the allergen is present again.",
+   "key": "Allergic contact = delayed, T cells, needs sensitization. Irritant = direct damage.",
+   "slides": [
+    14,
+    26,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p228a",
+    "b12-p241a-61"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman has itchy red papules on both eyelids that started the day after she used a new eye shadow. Which is the most important step in her management?",
+   "correct": "Stop using the eye shadow",
+   "wrong": [
+    {
+     "t": "Start oral antihistamines",
+     "why": "They may ease itching a little, but the reaction continues with exposure."
+    },
+    {
+     "t": "Start topical ketoconazole",
+     "why": "It treats seborrheic dermatitis, which gives greasy scale."
+    },
+    {
+     "t": "Start oral corticosteroids",
+     "why": "They are kept for severe or airborne contact dermatitis."
+    }
+   ],
+   "why": "A rash limited to where a new cosmetic was applied is allergic contact dermatitis. The first and most important step is to end the exposure. A topical glucocorticoid is then added for inflammation.",
+   "key": "Contact dermatitis: remove the cause first, then topical steroid.",
+   "slides": [
+    28,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p228a",
+    "b12-p241a-61"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old cleaner has dry, cracked, red skin on both hands for months. It improves on holiday and returns when she works with detergents. Patch testing is negative. What is the most likely mechanism?",
+   "correct": "Cumulative direct damage to skin cells",
+   "wrong": [
+    {
+     "t": "Sensitized T cells homing to the skin",
+     "why": "This is allergic contact dermatitis, where the patch test is positive."
+    },
+    {
+     "t": "Immune response to Malassezia yeast",
+     "why": "This is linked to seborrheic dermatitis of the face and scalp."
+    },
+    {
+     "t": "Superficial infection by dermatophytes",
+     "why": "This gives scaly ring-shaped lesions and does not follow work exposure."
+    }
+   ],
+   "why": "Hand dermatitis with repeated detergent exposure and a negative patch test is irritant contact dermatitis. Repeated contact damages the skin cells directly, without any allergy. The hands are the most common site, and gloves are part of treatment.",
+   "key": "Irritant contact dermatitis: hands, repeated cleaning agents, direct damage, no allergy.",
+   "slides": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man with Parkinson disease has redness with greasy yellowish scale in the eyebrows, nasolabial folds and behind the ears. He also has heavy dandruff. What is the most likely diagnosis?",
+   "correct": "Seborrheic dermatitis",
+   "wrong": [
+    {
+     "t": "Plaque psoriasis",
+     "why": "It gives thick silvery scale on well-demarcated plaques, mostly on elbows and knees."
+    },
+    {
+     "t": "Atopic dermatitis",
+     "why": "It starts in infancy, itches a lot and prefers the flexures."
+    },
+    {
+     "t": "Acute cutaneous lupus",
+     "why": "It gives a malar rash that spares the nasolabial folds."
+    }
+   ],
+   "why": "Greasy yellow scale in areas with active sebaceous glands is seborrheic dermatitis. Common sites are the scalp, eyebrows, nasolabial folds and retroauricular skin. It is more frequent in Parkinson disease and HIV.",
+   "key": "Greasy yellow scale on eyebrows, nasolabial folds and scalp = seborrheic dermatitis.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p235a-1",
+    "b12-p235c-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 2-month-old boy has thick yellow-orange greasy scales and mild redness on the scalp. He feeds and sleeps well. Which treatment is most suitable?",
+   "correct": "Ketoconazole shampoo",
+   "wrong": [
+    {
+     "t": "Oral griseofulvin",
+     "why": "It treats tinea capitis, which gives patches of broken hair in older children."
+    },
+    {
+     "t": "Topical mupirocin",
+     "why": "It treats impetigo, where crusts are honey-coloured over erosions."
+    },
+    {
+     "t": "Oral cephalexin",
+     "why": "It treats widespread bacterial infection, and this infant is well."
+    }
+   ],
+   "why": "Yellow-orange greasy scale on the scalp of a well infant is cradle cap, the infant form of seborrheic dermatitis. It may be related to Malassezia yeast. Ketoconazole shampoo is the treatment for it.",
+   "key": "Cradle cap = infant seborrheic dermatitis = ketoconazole shampoo.",
+   "slides": [
+    32,
+    34,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-month-old girl has an acute weeping rash on the cheeks. Both parents have asthma. Which cytokines are mainly raised in the skin in this acute stage of her disease?",
+   "correct": "IL-4 and IL-13",
+   "wrong": [
+    {
+     "t": "IL-12 and IFN-γ",
+     "why": "These belong to the chronic stage of atopic dermatitis."
+    },
+    {
+     "t": "IL-17 and IL-23",
+     "why": "These drive psoriasis, which rarely looks like this in an infant."
+    },
+    {
+     "t": "IL-5 and GM-CSF",
+     "why": "These are raised in the chronic stage of the disease."
+    }
+   ],
+   "why": "A weeping facial rash in an infant with atopic parents is acute atopic dermatitis. IL-4 and IL-13 dominate the acute stage. They are the pathway blocked by dupilumab.",
+   "key": "Acute atopic dermatitis = IL-4 and IL-13. Chronic = IL-5, GM-CSF, IL-12, IFN-γ.",
+   "slides": [
+    7,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

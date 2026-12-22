@@ -1,0 +1,390 @@
+{
+ "lecture_id": "general-surgery-03",
+ "title": "Assessment of hydration in shock and types of IV hydration",
+ "slide_count": 18,
+ "questions": [
+  {
+   "stem": "A 24-year-old woman has had severe diarrhoea and vomiting for two days and has replaced her losses only with plain water. She is lethargic. BP is 88/58 mmHg, pulse 118/min, and skin turgor is poor. Which laboratory result do you expect?",
+   "correct": "Low serum sodium with low plasma osmolality",
+   "wrong": [
+    {
+     "t": "High serum sodium with high plasma osmolality",
+     "why": "This happens when more water than sodium is lost, as in sweating or water deprivation."
+    },
+    {
+     "t": "Normal serum sodium with normal plasma osmolality",
+     "why": "This is isonatremic dehydration, with equal losses. Drinking only water has diluted her sodium."
+    },
+    {
+     "t": "Low serum sodium with high plasma osmolality",
+     "why": "In this table sodium and osmolality move together. This mix needs another solute, such as very high glucose."
+    }
+   ],
+   "why": "She lost sodium and water but replaced only water, so sodium loss is greater than water loss. This is hyponatremic (hypotonic) dehydration with low volume. Shock, poor turgor and lethargy are common in this type.",
+   "key": "Sodium loss > water loss = hyponatremic dehydration: low Na, low osmolality, early shock.",
+   "slides": [
+    7,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p051b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-month-old boy has had fever and poor drinking for three days. He is very thirsty and irritable. His skin feels doughy and is not slow to return after a pinch. Blood pressure is normal. Which type of dehydration is most likely?",
+   "correct": "Hypernatremic dehydration",
+   "wrong": [
+    {
+     "t": "Hyponatremic dehydration",
+     "why": "This causes marked loss of turgor, lethargy or coma, and shock is common."
+    },
+    {
+     "t": "Isonatremic dehydration",
+     "why": "This is the most common type, but it causes moderate loss of turgor and no doughy skin."
+    },
+    {
+     "t": "Hypervolaemic hyponatremia",
+     "why": "This is fluid overload with oedema, not a dehydrated and thirsty child."
+    }
+   ],
+   "why": "Doughy skin, great thirst and marked irritability are the typical picture when Na is above 150 mmol/L. Water moves out of the cells into the ECF, so the circulation is protected. The child looks less ill than he really is, and shock is uncommon.",
+   "key": "Doughy skin + very irritable + very thirsty = hypernatremic dehydration (Na >150).",
+   "slides": [
+    7,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p010a-197"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old girl with gastroenteritis has a serum sodium of 122 mmol/L. She looks much more ill than expected from the amount of fluid she lost, with a weak pulse and drowsiness. Which fluid movement explains this?",
+   "correct": "Water moves from the ECF into the cells",
+   "wrong": [
+    {
+     "t": "Water moves from the cells into the ECF",
+     "why": "This happens in hypernatremic dehydration and protects the circulation, so the child looks less ill."
+    },
+    {
+     "t": "Water stays equal between the ECF and cells",
+     "why": "This is isonatremic dehydration, where there is no important change between compartments."
+    },
+    {
+     "t": "Water moves from the plasma to the ascites",
+     "why": "This is a third-space shift. It does not explain the effect of a low sodium level."
+    }
+   ],
+   "why": "When the sodium in the ECF is low, water goes to the side with more solute, which is inside the cells. The blood volume falls even more, so shock and clinical signs are marked. The brain cells also swell, which causes drowsiness, and seizures when Na is below 120.",
+   "key": "Low Na: water goes into cells, so less blood volume and more signs.",
+   "slides": [
+    7,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 78-year-old man with a serum sodium of 166 mmol/L gets a fast infusion of 5% dextrose. Six hours later the sodium is 146 mmol/L, and he has a seizure and becomes deeply drowsy. Which complication has occurred?",
+   "correct": "Acute cerebral oedema",
+   "wrong": [
+    {
+     "t": "Central pontine myelinolysis",
+     "why": "This follows a fast rise of a low sodium. Here a high sodium was lowered too fast."
+    },
+    {
+     "t": "Subdural haemorrhage",
+     "why": "There is no trauma or focal sign, and the timing fits the rapid sodium change."
+    },
+    {
+     "t": "Hypoglycaemic coma",
+     "why": "He received dextrose, so a low blood glucose is not expected."
+    }
+   ],
+   "why": "The brain cells had adapted to the high sodium. When sodium falls quickly, water rushes into them and the brain swells. The fall should be slower than 0.5 mEq/L per hour, but his sodium fell by more than 3 mEq/L per hour.",
+   "key": "High sodium lowered too fast = cerebral oedema. Keep the fall below 0.5 mEq/L per hour.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide writes \"less than 0.5 mEq/L\" without a time. It means per hour."
+  },
+  {
+   "stem": "A 40-year-old woman with a serum sodium of 108 mmol/L gets 3% saline. After 12 hours her sodium is 130 mmol/L and she is awake. Four days later she cannot move her limbs, speak or swallow. What caused this?",
+   "correct": "Sodium was raised too fast",
+   "wrong": [
+    {
+     "t": "Sodium was raised too slowly",
+     "why": "A slow rise is the safe way. The problem of delay would be ongoing brain swelling, not late paralysis."
+    },
+    {
+     "t": "Sodium was lowered too fast",
+     "why": "This causes cerebral oedema in hypernatremia. Her sodium went up, not down."
+    },
+    {
+     "t": "Potassium was raised too fast",
+     "why": "This causes cardiac arrhythmia. 3% saline contains only sodium and chloride."
+    }
+   ],
+   "why": "This is central pontine myelinolysis. A rapid rise in sodium pulls water out of brain cells and damages the myelin of the pons, and the paralysis appears some days later. The rise should be below 0.5 mEq/L per hour.",
+   "key": "Low sodium raised too fast = central pontine myelinolysis.",
+   "slides": [
+    10
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p051b"
+   ],
+   "note": "The slide gives only the hourly limit. Current guidance also limits the total rise in 24 hours (about 8 to 10 mmol/L)."
+  },
+  {
+   "stem": "A 30-year-old man has a stab wound to the thigh with heavy blood loss. BP is 80/50 mmHg and pulse 130/min. Bleeding is controlled by pressure and blood is being prepared. Which IV fluid should be started now?",
+   "correct": "Lactated Ringer's",
+   "wrong": [
+    {
+     "t": "5% dextrose in water",
+     "why": "The glucose is used up and leaves free water, which moves into the cells and not the vessels."
+    },
+    {
+     "t": "0.45% sodium chloride",
+     "why": "This is hypotonic. It leaves the vessels and can make the low pressure worse."
+    },
+    {
+     "t": "3% sodium chloride",
+     "why": "This is hypertonic. It is kept for severe brain swelling or severe low sodium, not routine shock."
+    }
+   ],
+   "why": "Isotonic crystalloids (Lactated Ringer's and 0.9% saline) stay in the extracellular space and expand the blood volume quickly. They are the standard first fluid in trauma, blood loss and sepsis.",
+   "key": "Shock = isotonic crystalloid first (Lactated Ringer's or 0.9% saline).",
+   "slides": [
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p046c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 65-year-old man has septic shock with a BP of 82/46 mmHg. A junior doctor orders two litres of 5% dextrose in water for resuscitation, and the senior stops the order. Why is this fluid a poor choice here?",
+   "correct": "It moves out of the vessels into the cells",
+   "wrong": [
+    {
+     "t": "It pulls water out of the cells too rapidly",
+     "why": "This describes hypertonic saline (3% or 5%), not dextrose in water."
+    },
+    {
+     "t": "It stays in the vessels and overloads the heart",
+     "why": "This describes a colloid better. Dextrose in water leaves the vessels very quickly."
+    },
+    {
+     "t": "It gives too much sodium and chloride load",
+     "why": "5% dextrose in water has no sodium or chloride. This is a concern with 0.9% saline."
+    }
+   ],
+   "why": "D5W behaves as a hypotonic fluid. After the glucose is metabolized only free water remains, and most of it enters the cells. The blood pressure can get worse and the cells swell, so it is never used for acute shock.",
+   "key": "D5W = free water. Good for water deficit, wrong for shock.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p046c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old marathon runner drank many litres of water. She has a seizure in the emergency room and her serum sodium is 111 mmol/L. Which IV fluid is indicated?",
+   "correct": "3% sodium chloride",
+   "wrong": [
+    {
+     "t": "0.9% sodium chloride",
+     "why": "This is right for volume loss, but it is too weak to treat a seizure from severe low sodium."
+    },
+    {
+     "t": "0.45% sodium chloride",
+     "why": "This is hypotonic. It adds free water and would increase the brain swelling."
+    },
+    {
+     "t": "5% dextrose in water",
+     "why": "This leaves only free water and would make the sodium even lower."
+    }
+   ],
+   "why": "Seizure and coma are expected when sodium is below 120 mmol/L, because the brain is swollen. Hypertonic saline draws water out of the cells into the blood. It is reserved for severe brain swelling or severe low sodium like this.",
+   "key": "Hypertonic saline has two uses: severe brain swelling and severe hyponatremia.",
+   "slides": [
+    10,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 7-month-old girl has had diarrhoea for two days. She is drowsy, with a weak and fast pulse, sunken eyes, no tears and a dry mouth. A skin pinch goes back slowly, capillary refill is 2 to 3 seconds, and urine is reduced. How do you grade her dehydration?",
+   "correct": "Moderate dehydration",
+   "wrong": [
+    {
+     "t": "No dehydration",
+     "why": "Sunken eyes, absent tears and a slow skin pinch are clear signs of dehydration."
+    },
+    {
+     "t": "Mild dehydration",
+     "why": "A mildly dehydrated infant is thirsty but alert, with normal pulse, tears and skin pinch."
+    },
+    {
+     "t": "Severe dehydration",
+     "why": "This has a limp or comatose infant, cold cyanotic limbs, refill above 3 seconds and no urine for hours."
+    }
+   ],
+   "why": "Drowsiness, a weak pulse, sunken eyes, absent tears, a pinch that returns slowly and reduced (not absent) urine all fit the moderate column. She does not have cold cyanotic limbs, an impalpable pulse or anuria, so it is not severe.",
+   "key": "Mild = alert and thirsty. Moderate = drowsy, sunken, less urine. Severe = limp, cold, no urine.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The WHO scale is different: a lethargic child with a weak pulse is already treated as severe dehydration (two severe signs). In real practice treat such an infant urgently. In the exam use the table of the lecture."
+  },
+  {
+   "stem": "A 58-year-old woman with sepsis received 2 litres of crystalloid but her BP is still 88/50 mmHg. You want to know at the bedside whether more fluid will improve her stroke volume. Which test is best?",
+   "correct": "Passive leg raise to 45 degrees",
+   "wrong": [
+    {
+     "t": "Capillary refill at the fingertip",
+     "why": "This shows poor perfusion, but it does not tell you if the heart will respond to more fluid."
+    },
+    {
+     "t": "Skin turgor on the back of the hand",
+     "why": "This is a static sign of dehydration. It does not test the response of the stroke volume."
+    },
+    {
+     "t": "Hourly urine volume by catheter",
+     "why": "This follows kidney perfusion over hours. It does not predict the effect of the next bolus."
+    }
+   ],
+   "why": "Raising the legs to 45 degrees moves the patient's own venous blood to the heart, like a small bolus that can be reversed. If stroke volume improves, she is likely to respond to fluid. A small fluid challenge is the other dynamic test.",
+   "key": "Will more fluid help? Use a dynamic test: passive leg raise or small fluid challenge.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man has been resuscitated after a road accident. His BP is now 122/76 mmHg and pulse 88/min. Which blood test should be repeated to see if the oxygen debt of his tissues has been cleared?",
+   "correct": "Serum lactate",
+   "wrong": [
+    {
+     "t": "Haemoglobin",
+     "why": "This follows blood loss, but it does not show if the cells are getting enough oxygen."
+    },
+    {
+     "t": "Serum creatinine",
+     "why": "This follows kidney function and changes late, over a day or more."
+    },
+    {
+     "t": "Serum sodium",
+     "why": "This shows the type of dehydration, not the state of cell oxygenation."
+    }
+   ],
+   "why": "Normal vital signs can hide tissue hypoperfusion. Cells without enough oxygen make lactate, so a falling lactate, together with a falling base deficit, shows that the oxygen debt is being cleared.",
+   "key": "Lactate and base deficit measure cellular oxygen debt, even when BP looks normal.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A surgeon asks for a \"plasma expander\": a fluid with large molecules that cannot easily cross membranes and so stays longer inside the blood vessels. Which of these fluids does he mean?",
+   "correct": "Albumin solution",
+   "wrong": [
+    {
+     "t": "Lactated Ringer's",
+     "why": "This is a crystalloid. Its small molecules pass easily from the blood into the tissues."
+    },
+    {
+     "t": "0.9% normal saline",
+     "why": "This is an isotonic crystalloid. It spreads through the whole extracellular space."
+    },
+    {
+     "t": "Plasma-Lyte solution",
+     "why": "The name sounds like plasma, but it is a balanced crystalloid made only of electrolytes."
+    }
+   ],
+   "why": "Colloids contain large molecules that stay in the vessels. The examples are albumin, hetastarch and dextran. Crystalloids (normal saline, D5W, Ringer's lactate) contain small dissolved molecules that leave the vessels easily.",
+   "key": "Colloids: albumin, hetastarch, dextran. The rest of the common bags are crystalloids.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Starch solutions such as hetastarch are no longer advised for resuscitation in sepsis (Surviving Sepsis Campaign 2021) because of kidney injury and higher mortality."
+  },
+  {
+   "stem": "A 50-year-old man received six litres of one IV fluid after bowel surgery. His serum chloride is now 118 mmol/L (normal 100-110). Which fluid was most likely used?",
+   "correct": "0.9% sodium chloride",
+   "wrong": [
+    {
+     "t": "Lactated Ringer's",
+     "why": "Its chloride is about 109 mEq/L, which is close to plasma, so chloride rises little."
+    },
+    {
+     "t": "5% dextrose in water",
+     "why": "It contains no chloride at all. In large amounts it lowers sodium instead."
+    },
+    {
+     "t": "Plasma-Lyte solution",
+     "why": "Its chloride is 98 mEq/L, close to plasma, so it does not cause this result."
+    }
+   ],
+   "why": "Normal saline has 154 mEq/L of sodium and 154 mEq/L of chloride, which is much higher than plasma chloride. Large volumes push the serum chloride up. Lactated Ringer's is nearer to plasma and also has potassium, calcium and a bicarbonate source.",
+   "key": "0.9% saline = 154 Na + 154 Cl and nothing else.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man weighs 70 kg. After three days without water his serum sodium is 160 mmol/L. Total body water in an adult man is 0.6 of the body weight. What is his estimated water deficit?",
+   "correct": "6 litres",
+   "wrong": [
+    {
+     "t": "3 litres",
+     "why": "This is half of the true value. It is what you get if you use a sodium of 150 mmol/L."
+    },
+    {
+     "t": "5 litres",
+     "why": "This uses a factor of 0.5, which is for an adult woman or an elderly man."
+    },
+    {
+     "t": "10 litres",
+     "why": "This uses the full body weight of 70 kg and forgets the factor of 0.6."
+    }
+   ],
+   "why": "Total body water = 70 x 0.6 = 42 litres. Water deficit = (Na - 140) / 140 x TBW = (160 - 140) / 140 x 42 = 6 litres. It must be replaced slowly, so that sodium does not fall faster than 0.5 mEq/L per hour.",
+   "key": "Water deficit = (Na - 140) / 140 x TBW. TBW = 0.6 x weight in men, 0.5 in women.",
+   "slides": [
+    12,
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

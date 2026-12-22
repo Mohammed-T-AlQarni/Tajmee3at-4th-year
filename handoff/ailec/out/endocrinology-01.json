@@ -1,0 +1,443 @@
+{
+ "lecture_id": "endocrinology-01",
+ "title": "Pituitary adenoma and hypopituitarism",
+ "slide_count": 44,
+ "questions": [
+  {
+   "stem": "A 27-year-old woman has not been able to conceive for 2 years. Her periods are irregular and she has noticed a milky discharge from both breasts. Pregnancy test is negative. Visual fields show loss of both temporal sides, and MRI shows a 17 mm sellar mass. What is the most likely diagnosis?",
+   "correct": "Lactotroph macroadenoma",
+   "wrong": [
+    {
+     "t": "Lactotroph microadenoma",
+     "why": "The hormone is right, but a microadenoma is smaller than 10 mm and does not reach the optic chiasm."
+    },
+    {
+     "t": "Gonadotroph macroadenoma",
+     "why": "This can disturb the periods, but it causes ovarian hyperstimulation, not milk discharge."
+    },
+    {
+     "t": "Somatotroph macroadenoma",
+     "why": "GH excess gives large hands, coarse face and prognathism, which she does not have."
+    }
+   ],
+   "why": "Irregular periods, infertility and galactorrhea are the classic picture of high prolactin in a woman before menopause. The mass is 17 mm, so it is a macroadenoma, and it presses upward on the chiasm.",
+   "key": "Galactorrhea + irregular menses + infertility = prolactinoma; 10 mm or more = macroadenoma.",
+   "slides": [
+    7,
+    13,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p028a",
+    "b4-p030a-158",
+    "b4-p029c-153"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman has had amenorrhea and galactorrhea for 8 months. Prolactin is 420 ng/mL (normal <25). MRI shows a 2.2 cm pituitary adenoma that does not touch the optic chiasm, and formal visual fields are normal. What is the most appropriate treatment?",
+   "correct": "Dopamine agonist",
+   "wrong": [
+    {
+     "t": "Transsphenoidal resection",
+     "why": "This is first line for other hypersecreting adenomas, but prolactinoma is the exception."
+    },
+    {
+     "t": "Somatostatin analogue",
+     "why": "This is the medical treatment for acromegaly, not for prolactinoma."
+    },
+    {
+     "t": "Pituitary irradiation",
+     "why": "This is kept for incomplete resection, failed surgery, or patients who cannot take other treatment."
+    }
+   ],
+   "why": "The high prolactin and the symptoms show that this adenoma is a prolactinoma. Prolactinomas are treated with drugs first, even when they are larger than 1 cm. She also has no visual problem that would push toward surgery.",
+   "key": "Hypersecreting pituitary tumors go to surgery EXCEPT prolactinoma: dopamine agonist first.",
+   "slides": [
+    28,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p029b",
+    "sh-endocrinology-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 51-year-old man with a known pituitary macroadenoma suddenly develops the worst headache of his life with repeated vomiting. He has double vision and cannot see objects at both sides. BP is 95/60 mmHg. MRI shows fresh blood inside the sellar mass. What is the diagnosis?",
+   "correct": "Pituitary apoplexy",
+   "wrong": [
+    {
+     "t": "Sheehan syndrome",
+     "why": "This is also a vascular cause of hypopituitarism, but it follows childbirth in women."
+    },
+    {
+     "t": "Subarachnoid hemorrhage",
+     "why": "The headache is similar, but here the blood is inside the adenoma, not in the subarachnoid space."
+    },
+    {
+     "t": "Pituitary metastasis",
+     "why": "This is rare, comes mostly from breast or lung cancer, and does not fit bleeding in a known adenoma."
+    }
+   ],
+   "why": "Sudden severe headache, vomiting, ocular palsy and visual field loss in a patient with an adenoma mean bleeding into the tumor. Low blood pressure fits with acute loss of ACTH.",
+   "key": "Adenoma + sudden severe headache + vomiting + visual loss or ocular palsy = apoplexy.",
+   "slides": [
+    22,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p028b",
+    "sh-endocrinology-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man has slowly worsening vision and hits objects at both sides when he walks. MRI shows a 2.8 cm pituitary mass compressing the optic chiasm. Prolactin, IGF-1, cortisol and thyroid tests are normal. What is the best treatment?",
+   "correct": "Transsphenoidal resection",
+   "wrong": [
+    {
+     "t": "Dopamine agonist therapy",
+     "why": "This is the choice for a prolactinoma, but his prolactin is normal."
+    },
+    {
+     "t": "Pituitary irradiation",
+     "why": "It is usually reserved for residual tumor or when surgery is contraindicated."
+    },
+    {
+     "t": "Repeat MRI in one year",
+     "why": "Watching is unsafe because the chiasm is already compressed and vision is failing."
+    }
+   ],
+   "why": "All hormone levels are normal, so this is a nonfunctional macroadenoma. A visual field deficit and a lesion pressing on the chiasm are both indications for surgery. Transsphenoidal resection is the mainstay.",
+   "key": "Visual field defect or chiasm compression from a non-prolactin adenoma = transsphenoidal surgery.",
+   "slides": [
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p029b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman with a pituitary macroadenoma develops double vision, drooping of the left eyelid and numbness over the left side of her face. Her visual fields are full. Into which structure has the tumor most likely extended?",
+   "correct": "Cavernous sinus",
+   "wrong": [
+    {
+     "t": "Optic chiasm",
+     "why": "Upward pressure here gives bitemporal hemianopia, but her visual fields are full."
+    },
+    {
+     "t": "Sphenoid sinus",
+     "why": "Inferior extension causes CSF rhinorrhea, not cranial nerve palsies."
+    },
+    {
+     "t": "Hypothalamus",
+     "why": "Involvement here causes diabetes insipidus and disturbed sleep or temperature."
+    }
+   ],
+   "why": "Diplopia, ptosis and facial numbness come from cranial nerves III, IV, VI and V. These nerves run through the cavernous sinus, which lies at the side of the pituitary, so the tumor has grown laterally.",
+   "key": "Upward = chiasm (bitemporal hemianopia); lateral = cavernous sinus (CN III, IV, V, VI palsies).",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p028d",
+    "b3-p138a",
+    "b3-p138b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man with a large nonfunctional pituitary adenoma has fatigue, anorexia and constipation. BP is 100/65 mmHg and he is fully alert. Cortisol at 8 a.m. is 2 µg/dL (normal 5-25) with low ACTH. Free T4 is low with a normal TSH. Which treatment should be started first?",
+   "correct": "Oral hydrocortisone",
+   "wrong": [
+    {
+     "t": "Oral levothyroxine",
+     "why": "He needs it, but only after cortisol is replaced. Giving T4 first can start an adrenal crisis."
+    },
+    {
+     "t": "IV hydrocortisone",
+     "why": "This route is for adrenal crisis, with shock or vomiting. He is stable and alert."
+    },
+    {
+     "t": "IV levothyroxine",
+     "why": "This is for myxedema coma. He is awake and has only mild symptoms."
+    }
+   ],
+   "why": "He has both secondary adrenal insufficiency and secondary hypothyroidism. Lack of cortisol is the dangerous one, because its severe form is vascular collapse and death. He is not in crisis, so oral replacement is enough, and levothyroxine follows.",
+   "key": "ACTH and TSH both low: replace cortisol BEFORE thyroxine.",
+   "slides": [
+    40,
+    42,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p024b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man reports that his ring and shoes no longer fit. He has a large jaw, widely spaced teeth and recent diabetes. His IGF-1 level is high for his age. Which test confirms the diagnosis?",
+   "correct": "GH during an oral glucose load",
+   "wrong": [
+    {
+     "t": "GH during an insulin tolerance test",
+     "why": "Insulin-induced hypoglycemia stimulates GH, so this test looks for GH deficiency."
+    },
+    {
+     "t": "Cortisol after low-dose dexamethasone",
+     "why": "This screens for Cushing disease, which gives striae and thin skin, not large hands."
+    },
+    {
+     "t": "GH in one random morning sample",
+     "why": "GH is released in pulses, so one random value cannot confirm acromegaly."
+    }
+   ],
+   "why": "Enlarged hands and feet, prognathism and diabetes suggest acromegaly. IGF-1 with GH is used for screening and the OGTT confirms it. In a healthy person glucose suppresses GH, but in acromegaly it does not.",
+   "key": "Acromegaly: IGF-1 to screen, OGTT (GH not suppressed) to confirm, then pituitary MRI.",
+   "slides": [
+    14,
+    15,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad4-p004-q6",
+    "b4-p029c-154",
+    "b4-p029b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old woman with acromegaly had transsphenoidal surgery 4 months ago. She still has sweating and headaches, and her IGF-1 remains high. MRI shows a small tumor remnant. Which drug class is the best medical therapy for her disease?",
+   "correct": "Somatostatin receptor analogues",
+   "wrong": [
+    {
+     "t": "Dopamine receptor agonists",
+     "why": "These are first line for prolactinoma, not the main drug for GH excess."
+    },
+    {
+     "t": "Glucocorticoid replacement drugs",
+     "why": "These treat ACTH deficiency and do nothing to lower GH."
+    },
+    {
+     "t": "Gonadotropin-releasing agonists",
+     "why": "These act on LH and FSH and are even listed as a cause of hypopituitarism."
+    }
+   ],
+   "why": "A high IGF-1 after surgery means that GH excess is still active. Somatostatin normally inhibits GH release, so its receptor analogues are the drugs given for acromegaly.",
+   "key": "Prolactinoma = dopamine agonist; acromegaly = surgery, then somatostatin analogue.",
+   "slides": [
+    14,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p030a-157"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman has palpitations, heat intolerance, a fine tremor and a goiter. She also has headaches. Free T4 is 34 pmol/L (normal 10-22) and TSH is 7.2 mIU/L (normal 0.4-4.0). What is the most likely cause?",
+   "correct": "Thyrotroph pituitary adenoma",
+   "wrong": [
+    {
+     "t": "Graves disease of the thyroid",
+     "why": "Free T4 is high here too, but TSH would be suppressed, not raised."
+    },
+    {
+     "t": "Toxic multinodular goiter",
+     "why": "The nodules work alone and switch off TSH, so TSH would be very low."
+    },
+    {
+     "t": "Hashimoto thyroiditis",
+     "why": "A high TSH fits, but the free T4 would be low and she would feel cold."
+    }
+   ],
+   "why": "She is clinically hyperthyroid with a high free T4, so TSH should be suppressed. A high TSH means that the pituitary is driving the thyroid. This points to the rare TSH-secreting adenoma, and MRI of the pituitary is needed.",
+   "key": "High free T4 with high or non-suppressed TSH = TSH-secreting pituitary adenoma.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p024c-78",
+    "b4-p022c-24",
+    "b4-p003c-95"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "One day after transsphenoidal removal of a pituitary adenoma, a 50-year-old woman is very thirsty and passes 6 liters of dilute urine in 24 hours. Her blood glucose is normal and serum sodium is 149 mmol/L (normal 135-145). What is the most likely cause?",
+   "correct": "Deficiency of ADH",
+   "wrong": [
+    {
+     "t": "Excess of ADH",
+     "why": "SIADH can also follow this surgery, but it gives low sodium and little, concentrated urine."
+    },
+    {
+     "t": "Deficiency of ACTH",
+     "why": "This causes low blood pressure and hyponatremia, not a large volume of dilute urine."
+    },
+    {
+     "t": "Excess of cortisol",
+     "why": "Cortisol falls after pituitary surgery. Excess would raise glucose, which is normal here."
+    }
+   ],
+   "why": "Large volumes of dilute urine, thirst and high sodium right after pituitary surgery mean diabetes insipidus. ADH comes from the posterior pituitary, and its loss is a common, usually transient complication.",
+   "key": "Polyuria + thirst + high Na after pituitary surgery = DI; low Na = SIADH.",
+   "slides": [
+    8,
+    29,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p022c-19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has reduced libido, erectile problems and low energy for one year. MRI shows a 2.4 cm nonfunctional pituitary adenoma, and prolactin is normal. Which hormone pattern do you expect?",
+   "correct": "Low testosterone with normal LH and FSH",
+   "wrong": [
+    {
+     "t": "Low testosterone with high LH and FSH",
+     "why": "This is primary hypogonadism, where the testis fails and the pituitary responds."
+    },
+    {
+     "t": "High testosterone with low LH and FSH",
+     "why": "This suggests testosterone taken from outside, which would not reduce his libido."
+    },
+    {
+     "t": "High testosterone with high LH and FSH",
+     "why": "This is a functioning gonadotroph adenoma, which can enlarge the testes."
+    }
+   ],
+   "why": "The adenoma damages the gonadotrophs, so the testes are not stimulated. In a central deficiency the target hormone is low, while the pituitary hormone is low or inappropriately normal.",
+   "key": "Central deficiency = low target hormone + low or 'normal' pituitary hormone; primary = high pituitary hormone.",
+   "slides": [
+    38,
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has a slowly growing nonfunctional pituitary macroadenoma. His doctor repeats the hormone tests every year to find early loss of function. Which pituitary cells are most commonly affected by such a mass?",
+   "correct": "Gonadotrophs",
+   "wrong": [
+    {
+     "t": "Corticotrophs",
+     "why": "These resist pressure well, so loss of ACTH usually means that most of the pituitary has failed."
+    },
+    {
+     "t": "Thyrotrophs",
+     "why": "These are also among the last cells to lose function."
+    },
+    {
+     "t": "Lactotrophs",
+     "why": "Prolactin deficiency is rare and needs complete destruction of the anterior pituitary."
+    }
+   ],
+   "why": "Pituitary cells do not fail at the same time under pressure. Gonadotrophs are hit most often, while corticotrophs and thyrotrophs are the most resistant. For this reason TSH or ACTH deficiency usually indicates panhypopituitarism.",
+   "key": "LH/FSH are lost most often; ACTH and TSH go last and suggest panhypopituitarism.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman has headaches and irregular periods. MRI shows a 3 cm cystic mass between the hypothalamus and the pituitary gland. Prolactin is 58 ng/mL (normal <25). Biopsy later shows no prolactin-producing cells. What best explains her high prolactin?",
+   "correct": "Deviation of the pituitary stalk",
+   "wrong": [
+    {
+     "t": "Invasion of the cavernous sinus",
+     "why": "This causes diplopia, ptosis and facial numbness, but it does not raise prolactin."
+    },
+    {
+     "t": "Compression of the optic chiasm",
+     "why": "This gives bitemporal visual loss and has no effect on prolactin."
+    },
+    {
+     "t": "Destruction of the anterior lobe",
+     "why": "This would lower prolactin and cause failure to lactate."
+    }
+   ],
+   "why": "Any mass that pushes the stalk can raise prolactin, even when it does not make prolactin itself. This is the stalk effect: dopamine from the hypothalamus no longer reaches the pituitary to inhibit the lactotrophs. The rise is usually mild.",
+   "key": "Mildly high prolactin + big non-prolactin mass = stalk effect.",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man had a pituitary macroadenoma removed one year ago. He has fatigue, more body fat and poor exercise capacity. Cortisol, thyroid and testosterone levels are normal on replacement. IGF-1 is at the lower end of normal. What is the best next test for growth hormone deficiency?",
+   "correct": "Insulin tolerance test",
+   "wrong": [
+    {
+     "t": "Oral glucose tolerance test",
+     "why": "This suppresses GH and is used to confirm GH excess in acromegaly."
+    },
+    {
+     "t": "Dexamethasone suppression test",
+     "why": "This looks for cortisol excess in suspected Cushing disease."
+    },
+    {
+     "t": "Repeat IGF-1 measurement",
+     "why": "A normal IGF-1 does not rule out GH deficiency, so repeating it does not help."
+    }
+   ],
+   "why": "Fatigue, more fat, less muscle and poor exercise capacity fit adult GH deficiency. A normal IGF-1 cannot exclude it. A stimulation test is needed, such as the insulin tolerance test or the glucagon test.",
+   "key": "GH excess: suppress with glucose. GH deficiency: stimulate with insulin or glucagon.",
+   "slides": [
+    39,
+    40,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man had transsphenoidal surgery for a 4.5 cm nonfunctional adenoma. MRI after 6 months shows a growing remnant in the cavernous sinus. He now has severe heart failure and is not fit for another operation. What is the most suitable treatment?",
+   "correct": "Pituitary irradiation",
+   "wrong": [
+    {
+     "t": "Transsphenoidal resection",
+     "why": "This is the usual first treatment, but he is not fit for more surgery."
+    },
+    {
+     "t": "Dopamine agonist therapy",
+     "why": "This shrinks prolactinomas, but his tumor is nonfunctional."
+    },
+    {
+     "t": "Levothyroxine replacement",
+     "why": "This replaces a missing hormone and does not control tumor growth."
+    }
+   ],
+   "why": "Irradiation is reserved for large tumors that were not fully removed and for patients who cannot have surgery. He has both reasons. He needs hormone follow-up, because hypopituitarism can appear slowly over years after radiation.",
+   "key": "Irradiation = residual tumor, unfit for surgery, or failure of surgery and drugs.",
+   "slides": [
+    30,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

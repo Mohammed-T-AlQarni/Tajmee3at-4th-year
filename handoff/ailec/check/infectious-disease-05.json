@@ -1,0 +1,17 @@
+{
+ "checked": 18,
+ "blind_correct": 18,
+ "changed": [
+  {
+   "q": 5,
+   "problem": "CDC usual regimen (doxycycline + rifampin) differs from the slide and was not mentioned",
+   "fix": "Added note after checking CDC page"
+  },
+  {
+   "q": 6,
+   "problem": "Note credited CDC with a first-trimester TMP-SMX warning that was not found",
+   "fix": "Note now gives only the CDC 36-week kernicterus warning"
+  }
+ ],
+ "open": []
+}

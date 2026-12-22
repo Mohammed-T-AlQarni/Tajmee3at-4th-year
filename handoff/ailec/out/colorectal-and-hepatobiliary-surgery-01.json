@@ -1,0 +1,586 @@
+{
+ "lecture_id": "colorectal-and-hepatobiliary-surgery-01",
+ "title": "Jaundice and cholelithiasis",
+ "slide_count": 68,
+ "questions": [
+  {
+   "stem": "A 45-year-old obese woman has had three attacks of right upper quadrant pain after fatty meals, each lasting about one hour and radiating to the right shoulder. She is now pain-free, afebrile and Murphy's sign is negative. Ultrasound shows gallstones, a thin gallbladder wall and a normal common bile duct. What is the most appropriate definitive treatment?",
+   "correct": "Elective laparoscopic cholecystectomy",
+   "wrong": [
+    {
+     "t": "Long-term ursodeoxycholic acid therapy",
+     "why": "Dissolution therapy is listed only as a temporary non-operative measure; it does not remove the diseased gallbladder."
+    },
+    {
+     "t": "ERCP with endoscopic sphincterotomy",
+     "why": "ERCP clears stones from the bile duct; her duct is normal and she has no jaundice."
+    },
+    {
+     "t": "Percutaneous drainage of gallbladder",
+     "why": "This is for an unstable patient with acute cholecystitis, not for simple biliary colic."
+    }
+   ],
+   "why": "Short attacks after fatty food, no fever and a negative Murphy's sign mean biliary colic. The gallbladder is not inflamed, so nothing urgent is needed. The lecture treats it with analgesia, avoiding fatty food (which releases CCK) and elective cholecystectomy; the laparoscopic route is the standard of care.",
+   "key": "Biliary colic = pain that resolves, no fever, negative Murphy: analgesia, low-fat diet, elective lap chole.",
+   "slides": [
+    15,
+    19,
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p075a-3",
+    "b12-p045a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has 20 hours of constant right upper quadrant pain radiating to the right scapula. Temperature is 38.1 °C. While the examiner's fingers press on the right upper quadrant she stops breathing in because of pain. WBC is 14,000/µL, bilirubin and lipase are normal. What is the most likely diagnosis?",
+   "correct": "Acute cholecystitis",
+   "wrong": [
+    {
+     "t": "Biliary colic",
+     "why": "Colic resolves within hours and gives no fever, raised WBC or Murphy's sign."
+    },
+    {
+     "t": "Ascending cholangitis",
+     "why": "Cholangitis is infection of the bile ducts and usually brings jaundice; her bilirubin is normal."
+    },
+    {
+     "t": "Gallstone pancreatitis",
+     "why": "Pancreatitis would give epigastric pain with raised amylase or lipase; her lipase is normal."
+    }
+   ],
+   "why": "Pain with arrest of inspiration during right upper quadrant pressure is Murphy's sign. A local sign, a systemic sign (fever, raised WBC) and a confirming image make the diagnosis of acute cholecystitis in the Tokyo criteria. Normal bilirubin and lipase speak against a duct stone or pancreatitis.",
+   "key": "Continuous RUQ pain + fever/leukocytosis + Murphy's sign = acute cholecystitis.",
+   "slides": [
+    21,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p075d",
+    "b12-p053b",
+    "b12-p055b-7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old healthy man has had acute calculous cholecystitis for 30 hours, confirmed by ultrasound. He is haemodynamically stable with normal bilirubin and creatinine. He is kept nil by mouth on IV fluids and broad-spectrum antibiotics. What is the best plan for his gallbladder?",
+   "correct": "Laparoscopic cholecystectomy within 72 hours",
+   "wrong": [
+    {
+     "t": "Laparoscopic cholecystectomy after 6 weeks",
+     "why": "Delayed (interval) surgery leaves him at risk of new attacks; he is fit and still inside the golden period."
+    },
+    {
+     "t": "Percutaneous cholecystostomy within 72 hours",
+     "why": "Cholecystostomy is for patients too unstable for surgery; he is young and stable."
+    },
+    {
+     "t": "Antibiotics alone, surgery only if pain recurs",
+     "why": "Antibiotics are supportive; a fit patient should have the gallbladder removed early."
+    }
+   ],
+   "why": "He is fit and only 30 hours into the attack. The lecture calls the first 72 hours the golden period for cholecystectomy, and the European and American recommendations it shows give the same limit. Laparoscopic removal is the standard of care.",
+   "key": "Fit patient with acute cholecystitis: early lap chole in the golden period, the first 72 hours.",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p043a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 84-year-old man with severe heart failure has acute calculous cholecystitis. After fluids and IV broad-spectrum antibiotics his blood pressure is 82/45 mmHg on norepinephrine and he is confused. Ultrasound shows a tense gallbladder and a normal common bile duct. What is the best way to control the source of infection now?",
+   "correct": "Percutaneous transhepatic cholecystostomy",
+   "wrong": [
+    {
+     "t": "Emergency laparoscopic cholecystectomy",
+     "why": "This is the choice for fit, stable patients; he has organ dysfunction and is unlikely to tolerate anaesthesia."
+    },
+    {
+     "t": "ERCP with sphincterotomy and biliary stent",
+     "why": "ERCP drains the common bile duct; his duct is normal and the infected organ is the gallbladder."
+    },
+    {
+     "t": "Open cholecystectomy with T-tube drainage",
+     "why": "A bigger operation with even higher risk, and a T-tube is used after bile duct exploration."
+    }
+   ],
+   "why": "Hypotension needing norepinephrine and reduced consciousness are organ dysfunction, so this is grade 3 (severe) cholecystitis. For unstable patients the lecture recommends a percutaneous transhepatic cholecystostomy guided by CT or ultrasound. It drains the pus without general anaesthesia.",
+   "key": "Acute cholecystitis + unstable or unfit patient = percutaneous cholecystostomy.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p043a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man known to have common bile duct stones presents with rigors, temperature 39.1 °C, right upper quadrant pain and yellow sclera. Murphy's sign is negative. ALP is high, total bilirubin is 5.2 mg/dL (mostly direct) and WBC is 17,000/µL. What is the most likely diagnosis?",
+   "correct": "Ascending cholangitis",
+   "wrong": [
+    {
+     "t": "Acute cholecystitis",
+     "why": "Inflammation is in the gallbladder, with a positive Murphy's sign; deep jaundice is not typical."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "why": "Transaminases would be the main rise, with malaise and loss of appetite, not rigors and high ALP."
+    },
+    {
+     "t": "Mirizzi syndrome",
+     "why": "A stone in the cystic duct compresses the common hepatic duct; here the stones are in the common bile duct with infection."
+    }
+   ],
+   "why": "Fever, right upper quadrant pain and jaundice together are Charcot's triad. The cause is an obstructed biliary tree, here by duct stones, with bacterial infection of the ducts. High ALP and direct bilirubin confirm the obstructive pattern.",
+   "key": "Charcot's triad = fever + RUQ pain + jaundice = ascending cholangitis.",
+   "slides": [
+    5,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p075c",
+    "b12-p054b",
+    "b3-p077a-71"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman is admitted with ascending cholangitis: fever, jaundice and right upper quadrant pain. A few hours later the registrar writes that she now has the complete Reynolds pentad. Which two new findings were added to her triad?",
+   "correct": "Hypotension and altered mental state",
+   "wrong": [
+    {
+     "t": "Palpable gallbladder and weight loss",
+     "why": "These point to malignant obstruction of the bile duct, not to septic cholangitis."
+    },
+    {
+     "t": "Leukocytosis and raised direct bilirubin",
+     "why": "Common in cholangitis, but laboratory results are not part of the pentad."
+    },
+    {
+     "t": "Pale stools and dark-coloured urine",
+     "why": "These are symptoms of any obstructive jaundice and do not show severity."
+    }
+   ],
+   "why": "Reynolds pentad is Charcot's triad plus shock (low blood pressure, tachycardia) and altered mental status. It means severe sepsis from the infected obstructed duct and needs urgent drainage.",
+   "key": "Reynolds pentad = Charcot's triad + shock + confusion.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p075c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has fever, jaundice and right upper quadrant pain. Ultrasound shows gallstones, a 12 mm common bile duct and a stone at its lower end. He has received IV fluids and antibiotics. What is the best next step in treatment?",
+   "correct": "ERCP with sphincterotomy and stone removal",
+   "wrong": [
+    {
+     "t": "Laparoscopic cholecystectomy within 72 hours",
+     "why": "This will be needed for the gallbladder stones, but it does not relieve the infected blocked duct first."
+    },
+    {
+     "t": "Percutaneous transhepatic cholecystostomy",
+     "why": "It drains the gallbladder in unstable cholecystitis; here the problem is the common bile duct."
+    },
+    {
+     "t": "Open duct exploration and T-tube drainage",
+     "why": "Surgery on the duct is kept for when the less invasive endoscopic route is not suitable or fails."
+    }
+   ],
+   "why": "This is ascending cholangitis caused by a common bile duct stone. Treatment is antibiotics plus relief of the obstruction. ERCP can both show the stone and cure it, by cutting the papilla and removing the stone with a balloon catheter.",
+   "key": "Cholangitis or CBD stone = antibiotics + ERCP; the gallbladder is removed afterwards.",
+   "slides": [
+    32,
+    34,
+    51,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p058d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man has six weeks of steadily increasing jaundice without attacks of pain, itching, poor appetite and 9 kg weight loss. A smooth, non-tender gallbladder is palpable below the right costal margin. What is the most likely cause of his jaundice?",
+   "correct": "Carcinoma of the head of pancreas",
+   "wrong": [
+    {
+     "t": "Stone in the common bile duct",
+     "why": "Stones give sudden, painful, fluctuating jaundice, and the scarred gallbladder is usually not palpable."
+    },
+    {
+     "t": "Mirizzi syndrome from a cystic stone",
+     "why": "This is also gallstone disease, with pain and a scarred gallbladder rather than painless progressive jaundice."
+    },
+    {
+     "t": "Infectious hepatitis with cholestasis",
+     "why": "Hepatitis jaundice comes and fades gradually and does not give an enlarged gallbladder."
+    }
+   ],
+   "why": "By Courvoisier's law, painless jaundice with a palpable gallbladder is unlikely to be due to gallstones. Malignancy obstructs quickly, while the gallbladder wall is still healthy and can stretch. Steady increase, itching and weight loss are the pattern of pancreatic head cancer.",
+   "key": "Painless progressive jaundice + palpable gallbladder = pancreatic head cancer until proven otherwise (Courvoisier).",
+   "slides": [
+    40,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p069e",
+    "b3-p039a-8",
+    "b3-p065a-11"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman with a ten-year history of gallstones becomes jaundiced from a stone in the common bile duct. Although the duct is completely blocked, her gallbladder cannot be felt. Which change best explains why the gallbladder has not enlarged?",
+   "correct": "Its wall is shrunken and fibrotic from old stones",
+   "wrong": [
+    {
+     "t": "Its bile drains through a fistula into the bowel",
+     "why": "A cholecystoenteric fistula is a rare complication and is not the basis of Courvoisier's law."
+    },
+    {
+     "t": "Its cystic duct is compressed by a pancreatic mass",
+     "why": "A pancreatic head cancer blocks the common bile duct and typically makes the gallbladder palpable."
+    },
+    {
+     "t": "Its mucosa stops concentrating the stored bile",
+     "why": "Loss of concentrating function does not prevent distension; the stiff wall does."
+    }
+   ],
+   "why": "Gallstones form over a long time and cause repeated inflammation. The gallbladder becomes small and fibrotic, so it cannot distend when the duct is blocked. A tumour obstructs over a shorter time, when the wall can still stretch.",
+   "key": "Stones = scarred, impalpable gallbladder; tumour = distensible, palpable gallbladder.",
+   "slides": [
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p069e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has two days of jaundice, dark urine, pale stools and upper abdominal pain. She is afebrile and stable. Blood tests show raised direct bilirubin and ALP. Which imaging test should be done first?",
+   "correct": "Ultrasound of the abdomen",
+   "wrong": [
+    {
+     "t": "Contrast CT of the abdomen",
+     "why": "CT is useful for a pancreatic mass or complications, but it is not the first test and can miss stones."
+    },
+    {
+     "t": "MRCP of the biliary tree",
+     "why": "MRCP gives detailed duct images and is done when ultrasound does not show the cause."
+    },
+    {
+     "t": "ERCP with cholangiography",
+     "why": "ERCP is invasive and is mainly therapeutic; it follows after imaging shows an obstructed duct."
+    }
+   ],
+   "why": "The picture is obstructive jaundice. Ultrasound is the first investigation: it shows gallstones and dilated intrahepatic or extrahepatic ducts, which separates obstructive from non-obstructive jaundice. It is quick and non-invasive.",
+   "key": "Obstructive jaundice: ultrasound first, then MRCP or CT for the cause, ERCP to treat.",
+   "slides": [
+    18,
+    32,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p074b",
+    "pr-rad3-p012-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman has obstructive jaundice without fever. Ultrasound shows gallbladder stones and a dilated common bile duct, but its lower end is hidden by bowel gas and no cause is seen. She is stable. Which non-invasive test is the best next step to show the duct?",
+   "correct": "Magnetic resonance cholangiopancreatography",
+   "wrong": [
+    {
+     "t": "Endoscopic retrograde cholangiopancreatography",
+     "why": "ERCP is invasive with risks such as pancreatitis; it is best used when treatment is needed."
+    },
+    {
+     "t": "Percutaneous transhepatic cholangiography",
+     "why": "This needs a needle through the liver and is reserved for when ERCP is not possible."
+    },
+    {
+     "t": "Plain X-ray of the kidneys, ureters and bladder",
+     "why": "Only about 15% of gallstones are radiopaque and the duct itself is not seen."
+    }
+   ],
+   "why": "Bowel gas often hides the distal common bile duct on ultrasound. The lecture's next step in that situation is MRCP, which gives high-resolution images of the biliary tree without contrast injection into the ducts.",
+   "key": "Distal CBD not seen on ultrasound = MRCP.",
+   "slides": [
+    18,
+    50
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p074b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man has fever and right upper quadrant pain, but his ultrasound is not conclusive. On a HIDA scan the tracer fills the common bile duct and duodenum within one hour, while the gallbladder is never seen. What does this result indicate?",
+   "correct": "Obstruction of the cystic duct",
+   "wrong": [
+    {
+     "t": "Obstruction of the ampulla",
+     "why": "Then the gallbladder and duct would fill, but the intestine would fill late or not at all."
+    },
+    {
+     "t": "Hepatic parenchymal disease",
+     "why": "This gives slow uptake of the tracer by the liver, not selective absence of the gallbladder."
+    },
+    {
+     "t": "Obstruction of the hepatic duct",
+     "why": "Tracer would not reach the common bile duct and duodenum normally."
+    }
+   ],
+   "why": "Tracer reached the duct and bowel, so the liver and main duct work. Only the gallbladder is missing, which means its cystic duct is blocked. The lecture gives this finding about 95% sensitivity and specificity for acute cholecystitis.",
+   "key": "HIDA: no gallbladder but duct and bowel filled = cystic duct obstruction = acute cholecystitis.",
+   "slides": [
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p004-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has complete obstruction of the common bile duct by a tumour. His skin is deep yellow and he complains of itching. Which urine and stool result is expected?",
+   "correct": "Urine bilirubin positive, urobilinogen absent, stool pale",
+   "wrong": [
+    {
+     "t": "Urine bilirubin negative, urobilinogen high, stool dark",
+     "why": "This is haemolytic jaundice: unconjugated bilirubin cannot enter urine and more pigment reaches the bowel."
+    },
+    {
+     "t": "Urine bilirubin positive, urobilinogen high, stool normal",
+     "why": "This is the hepatocellular pattern, where some bile still reaches the intestine."
+    },
+    {
+     "t": "Urine bilirubin negative, urobilinogen absent, stool pale",
+     "why": "Conjugated bilirubin is water-soluble, so in obstruction it does appear in the urine and makes it dark."
+    }
+   ],
+   "why": "Conjugated bilirubin cannot reach the bowel, so bacteria make no urobilinogen or stercobilinogen. Stool becomes pale and urinary urobilinogen disappears. The conjugated bilirubin goes back to the blood and is passed in urine, which turns dark.",
+   "key": "Obstructive jaundice: bilirubin in urine, no urobilinogen, pale stool, high ALP.",
+   "slides": [
+    41,
+    48,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man is tired and mildly jaundiced. Stools are normal in colour and there is no pain. Hb is 8.1 g/dL, reticulocytes are raised, total bilirubin is 4.0 mg/dL with direct bilirubin 0.2 mg/dL, and ALP and ALT are normal. Urine is negative for bilirubin. Which mechanism explains his jaundice?",
+   "correct": "Overproduction of bilirubin",
+   "wrong": [
+    {
+     "t": "Impaired uptake by the liver",
+     "why": "This is hepatic jaundice; anaemia with reticulocytosis points to red cell destruction."
+    },
+    {
+     "t": "Blocked flow in the bile duct",
+     "why": "Obstruction raises direct bilirubin and ALP, with dark urine and pale stool."
+    },
+    {
+     "t": "Damage to the hepatocytes",
+     "why": "Hepatocellular injury raises ALT and AST and gives bilirubin in the urine."
+    }
+   ],
+   "why": "Anaemia with a high reticulocyte count shows haemolysis. Red cell breakdown makes more unconjugated bilirubin than the liver can clear, so nearly all of the bilirubin is indirect. Liver enzymes stay normal and no bilirubin appears in urine: this is prehepatic jaundice.",
+   "key": "Anaemia + indirect bilirubin + normal liver enzymes = prehepatic (haemolytic) jaundice.",
+   "slides": [
+    36,
+    41,
+    43,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old woman with hereditary spherocytosis has an ultrasound for upper abdominal pain. It shows many small stones in the gallbladder. Which type of stone is most likely?",
+   "correct": "Black pigment stones",
+   "wrong": [
+    {
+     "t": "Brown pigment stones",
+     "why": "These form in the bile ducts with infection and stasis, and are more frequent in Asians."
+    },
+    {
+     "t": "Cholesterol stones",
+     "why": "These follow cholesterol supersaturation, as in obesity, pregnancy or rapid weight loss."
+    },
+    {
+     "t": "Mixed stones",
+     "why": "These hold 30-70% cholesterol and come from the same process as cholesterol stones."
+    }
+   ],
+   "why": "Haemolysis sends excess bilirubin into the bile, where it polymerises into calcium bilirubinate. This makes black pigment stones, found in the gallbladder. Cirrhosis is the other cause named in the lecture.",
+   "key": "Black stones = haemolysis or cirrhosis, in the gallbladder; brown stones = infection and stasis, in the ducts.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p020-q1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 80-year-old woman with long-standing gallstones has three days of vomiting, colicky pain and abdominal distension. She has no hernia and no surgical scar. Plain film shows dilated small bowel with fluid levels, gas in the common bile duct and a rounded opacity in the right lower abdomen. What is the most appropriate treatment?",
+   "correct": "Laparotomy with removal of the stone",
+   "wrong": [
+    {
+     "t": "ERCP with sphincterotomy of the papilla",
+     "why": "The stone is in the small bowel, not in the common bile duct, so ERCP cannot reach it."
+    },
+    {
+     "t": "Nasogastric suction and observation alone",
+     "why": "This suits simple adhesive obstruction; a large impacted stone needs to be taken out."
+    },
+    {
+     "t": "Emergency laparoscopic cholecystectomy",
+     "why": "Removing the gallbladder does not relieve the bowel obstruction, which is the urgent problem."
+    }
+   ],
+   "why": "This is gallstone ileus. A large stone eroded from the gallbladder into the duodenum and stuck in the terminal ileum. Gas in the bile duct, small bowel fluid levels and a visible stone are the clues. The lecture treats it by laparotomy and removal of the stone.",
+   "key": "Elderly + small bowel obstruction + air in the biliary tree = gallstone ileus: laparotomy and stone removal.",
+   "slides": [
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man has been ventilated in intensive care for 18 days after severe burns and receives parenteral nutrition. He develops fever and right upper quadrant tenderness. Ultrasound shows a distended gallbladder with a 6 mm wall and pericholecystic fluid, without stones or duct dilatation. What mainly causes this condition?",
+   "correct": "Ischaemia of the gallbladder wall",
+   "wrong": [
+    {
+     "t": "Impaction of a stone in the cystic duct",
+     "why": "That is acute calculous cholecystitis; no stones are seen and no duct is obstructed."
+    },
+    {
+     "t": "Reflux of pancreatic juice into the bile",
+     "why": "This is not the mechanism of gallbladder inflammation in a critically ill patient."
+    },
+    {
+     "t": "Infection rising from the bile ducts",
+     "why": "That is ascending cholangitis, with jaundice and an obstructed biliary tree."
+    }
+   ],
+   "why": "An inflamed gallbladder without stones or duct obstruction in a critically ill patient is acute acalculous cholecystitis. It is typical after burns, multiple trauma or long intensive care. The cause is thought to be ischaemia, so gangrene and death are more frequent than in the calculous form.",
+   "key": "ICU, burns or trauma + inflamed gallbladder without stones = acalculous cholecystitis (ischaemic).",
+   "slides": [
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old woman has right upper quadrant pain and obstructive jaundice. MRCP shows a large stone impacted in the Hartmann pouch. The common hepatic duct is narrowed from outside at the same level, the ducts above it are dilated, and the common bile duct below is normal and free of stones. What is the diagnosis?",
+   "correct": "Mirizzi syndrome",
+   "wrong": [
+    {
+     "t": "Choledocholithiasis",
+     "why": "This is a stone inside the common bile duct; here the duct contains no stone."
+    },
+    {
+     "t": "Klatskin tumour",
+     "why": "A hilar tumour narrows the duct from its wall; the cause here is an impacted gallbladder stone."
+    },
+    {
+     "t": "Sclerosing cholangitis",
+     "why": "It produces inflammatory strictures of the duct wall, not compression by a stone."
+    }
+   ],
+   "why": "The stone sits in the gallbladder neck but presses on the common hepatic duct from outside, giving obstructive jaundice. This is Mirizzi syndrome. It is often missed before surgery and then carries a high risk of bile duct injury, especially at laparoscopy.",
+   "key": "Stone in cystic duct or Hartmann pouch compressing the common hepatic duct = Mirizzi syndrome.",
+   "slides": [
+    5,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Four healthy adults have gallstones found by chance on ultrasound, and none has ever had symptoms. The surgeon advises prophylactic cholecystectomy for only one of them. Which finding best supports this decision?",
+   "correct": "A single gallstone 3.2 cm in diameter",
+   "wrong": [
+    {
+     "t": "Several gallstones 4 mm in diameter",
+     "why": "Small silent stones are common and more than 80% of carriers never have symptoms."
+    },
+    {
+     "t": "A family history of gallstone disease",
+     "why": "It is a risk factor for forming stones, not a reason to operate on silent ones."
+    },
+    {
+     "t": "An age of 62 years with type 2 diabetes",
+     "why": "Older age and diabetes raise the risk of forming stones but are not reasons to operate on silent ones."
+    }
+   ],
+   "why": "Most silent stones need no operation. The lecture lists exceptions: stones above 2.5 cm, porcelain gallbladder, congenital haemolytic anaemia, children, bariatric surgery and before transplantation.",
+   "key": "Silent stones are left alone, except when very large (>2.5 cm), with porcelain gallbladder, haemolytic anaemia, in children or before transplant.",
+   "slides": [
+    14,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Many textbooks use a cut-off of 3 cm instead of 2.5 cm; the stone in this question passes both limits."
+  },
+  {
+   "stem": "Six hours after ERCP with sphincterotomy for a duct stone, a 50-year-old woman has severe epigastric pain radiating to the back with vomiting. She is afebrile, there is no melaena, and CT shows no free air. Serum lipase is eight times normal. Which complication has occurred?",
+   "correct": "Acute pancreatitis",
+   "wrong": [
+    {
+     "t": "Duodenal perforation",
+     "why": "Perforation gives peritonism and free or retroperitoneal air, which CT did not show."
+    },
+    {
+     "t": "Acute cholangitis",
+     "why": "This follows when stones remain in the duct and gives fever with jaundice."
+    },
+    {
+     "t": "Papillary bleeding",
+     "why": "Bleeding from the sphincterotomy gives melaena or falling haemoglobin, not a high lipase."
+    }
+   ],
+   "why": "Epigastric pain to the back with a lipase more than three times normal is acute pancreatitis. It is the first complication of ERCP in the lecture's list, with bleeding, perforation and infection. The total rate of complications is about 3-5%.",
+   "key": "Epigastric pain to the back with high lipase after ERCP = post-ERCP pancreatitis.",
+   "slides": [
+    44,
+    66
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p054a",
+    "b3-p057d"
+   ],
+   "note": ""
+  }
+ ]
+}

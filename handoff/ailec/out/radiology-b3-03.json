@@ -1,0 +1,570 @@
+{
+ "lecture_id": "radiology-b3-03",
+ "title": "CNS imaging (part 1)",
+ "slide_count": 107,
+ "questions": [
+  {
+   "stem": "A baby girl born at 29 weeks is 3 days old and has a falling hemoglobin and is less active. The neonatal team wants to look at the ventricles at the bedside without radiation. Which feature of her age makes ultrasound of the brain possible?",
+   "correct": "Unfused gaps between the skull bones",
+   "wrong": [
+    {
+     "t": "Greater water content of the brain",
+     "why": "A newborn brain does hold more water, but sound still could not reach it through closed bone."
+    },
+    {
+     "t": "Thin and poorly mineralised skull bones",
+     "why": "Even thin bone reflects and blocks most of the sound. The probe is placed on a gap, not on bone."
+    },
+    {
+     "t": "Small distance from scalp to ventricles",
+     "why": "A short distance helps the picture, but the open window is what lets the sound in."
+    }
+   ],
+   "why": "The clue is a preterm newborn. Her fontanelles are still open, and the probe is placed on them. Bone blocks sound, so the open fontanelle works as an acoustic window. Ultrasound is also portable and has no radiation.",
+   "key": "Open fontanelle = acoustic window for neonatal brain ultrasound.",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p005-q11",
+    "pr-rad3-p007-q17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man has a brain scan for seizures. On the axial slice the skull vault is a black line, the fluid in the lateral ventricles is black, and the cortex is darker than the white matter under it. Which study is this?",
+   "correct": "T1-weighted MRI",
+   "wrong": [
+    {
+     "t": "T2-weighted MRI",
+     "why": "On T2 the ventricular fluid is white and grey matter is brighter than white matter."
+    },
+    {
+     "t": "Non-contrast CT",
+     "why": "On CT the fluid is also black, but the skull is white and grey matter is lighter than white matter."
+    },
+    {
+     "t": "CT in a bone window",
+     "why": "A bone window shows a white skull and almost no difference between brain tissues."
+    }
+   ],
+   "why": "Black bone means this is MRI, not CT. Black CSF means T1. On T1 the grey matter is darker than the white matter, like the real colours of the brain, and the difference is clearer than on CT.",
+   "key": "T1: CSF black, grey matter darker than white matter, bone black.",
+   "slides": [
+    41,
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p008-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man with headache has a smooth extra-axial cyst in the left middle cranial fossa. The radiologist writes that its content behaves exactly like cerebrospinal fluid on MRI. How should the cyst look on the T1 and T2 images?",
+   "correct": "Dark on T1 and bright on T2",
+   "wrong": [
+    {
+     "t": "Bright on T1 and dark on T2",
+     "why": "This is the reverse pattern. Simple fluid is never bright on T1."
+    },
+    {
+     "t": "Bright on both T1 and T2",
+     "why": "Bright on T1 suggests fat, some blood products or protein, not CSF."
+    },
+    {
+     "t": "Dark on both T1 and T2",
+     "why": "Bone and air are dark on both. Water becomes white on T2."
+    }
+   ],
+   "why": "CSF is black on T1 and white on T2. A lesion that follows CSF must do the same on every sequence. This is how a simple CSF cyst, such as an arachnoid cyst, is recognised.",
+   "key": "T2 = Water is White (the two Ws).",
+   "slides": [
+    53,
+    54
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p010-q12",
+    "pr-rad3-p015-q1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman is booked for MRI after CT showed a mass in the left frontal lobe. She is worried about radiation and asks how the machine makes its pictures. Which explanation is correct?",
+   "correct": "A strong magnet lines up protons, and radio waves then excite them",
+   "wrong": [
+    {
+     "t": "A rotating X-ray tube and detectors measure how dense each tissue is",
+     "why": "This describes CT, which uses X-rays all around the patient."
+    },
+    {
+     "t": "A probe sends sound waves and records the echoes from each tissue",
+     "why": "This describes ultrasound."
+    },
+    {
+     "t": "A small dose of radiotracer is injected and its gamma rays are counted",
+     "why": "This describes nuclear medicine, which gives function but poor anatomy."
+    }
+   ],
+   "why": "MRI uses no X-rays. The field aligns the protons, radiofrequency pulses disturb them, and the energy they give back makes the image. The signal depends on the number of protons in the tissue.",
+   "key": "MRI = magnetic field + radiofrequency pulses acting on protons, no ionizing radiation.",
+   "slides": [
+    49,
+    51,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p012-q7",
+    "pr-rad3-p028-q20",
+    "pr-rad3-p029-q25"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with lung cancer has new confusion. His CT is unclear, so MRI of the brain is requested. The MRI technician goes through his history before the scan. Which item is most likely to stop the scan from going ahead?",
+   "correct": "A cardiac pacemaker",
+   "wrong": [
+    {
+     "t": "Allergy to iodine contrast",
+     "why": "MRI does not use iodinated contrast. This matters for CT and angiography."
+    },
+    {
+     "t": "Three CT scans this month",
+     "why": "MRI has no ionizing radiation, so earlier X-ray dose is not a problem."
+    },
+    {
+     "t": "Recent chest radiotherapy",
+     "why": "Radiotherapy has no interaction with the magnet or the radio waves."
+    }
+   ],
+   "why": "Implanted devices are the main contraindication to MRI, because the magnetic field and radio waves can move, heat or disturb them. Claustrophobia is the other common problem.",
+   "key": "Before MRI ask about implants (pacemaker) and claustrophobia.",
+   "slides": [
+    49
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p028-q22"
+   ],
+   "note": "Some modern pacemakers are labelled MR-conditional and can be scanned under set conditions. For the exam, a pacemaker is the contraindication."
+  },
+  {
+   "stem": "A 52-year-old woman arrives 2 hours after the most severe headache of her life, which began suddenly while she was cooking. She is awake, with neck stiffness and no focal weakness. Which imaging test should be done first?",
+   "correct": "CT head without IV contrast",
+   "wrong": [
+    {
+     "t": "CT head with IV contrast",
+     "why": "White contrast in the vessels can hide or imitate fresh blood. It is usually not appropriate here."
+    },
+    {
+     "t": "MRI head without IV contrast",
+     "why": "MRI takes longer and is less available. It is not the first test for a sudden severe headache."
+    },
+    {
+     "t": "MRA head without IV contrast",
+     "why": "MRA shows vessels but is not the first step. Bleeding must be looked for first."
+    }
+   ],
+   "why": "A sudden worst-ever headache means bleeding until proved otherwise. Fresh blood is bright on plain CT, and CT is fast and easy to get. The ACR criteria rate non-contrast CT as the usually appropriate first test.",
+   "key": "Sudden severe headache: non-contrast CT head first.",
+   "slides": [
+    31,
+    32,
+    95
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p008-q1",
+    "pr-rad3-p028-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man fell from a ladder and was unconscious for 5 minutes. His GCS is now 14, he has vomited twice, and there is a large scalp swelling. His pupils are equal and reactive. Which imaging is most appropriate?",
+   "correct": "CT head without IV contrast",
+   "wrong": [
+    {
+     "t": "Skull X-ray, AP and lateral",
+     "why": "An X-ray can miss the fracture and shows nothing of the brain. It is not indicated for skull fractures."
+    },
+    {
+     "t": "MRI head without IV contrast",
+     "why": "MRI is slow and is usually not appropriate as the first test in acute head trauma."
+    },
+    {
+     "t": "CT head with IV contrast",
+     "why": "Contrast adds nothing in the first scan and can make fresh blood harder to see."
+    }
+   ],
+   "why": "A blow strong enough to break the skull needs CT, because CT shows both bone and bleeding. The ACR gives the same answer for mild, moderate and severe acute head injury.",
+   "key": "Acute head trauma that needs imaging: plain CT, not skull X-ray.",
+   "slides": [
+    7,
+    99,
+    100
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p029-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has had throbbing one-sided headaches for 3 months, with nausea and dislike of light. Each attack starts with zigzag lines in her vision and ends within a day. Her neurological examination and optic discs are normal. Which imaging does she need now?",
+   "correct": "No imaging at this stage",
+   "wrong": [
+    {
+     "t": "CT head without contrast",
+     "why": "CT is for a sudden severe headache or red flags. She has neither, so it only adds radiation."
+    },
+    {
+     "t": "MRI head without contrast",
+     "why": "MRI is right when a headache has new features or red flags. A typical migraine with a normal examination has a very low yield."
+    },
+    {
+     "t": "MR angiography of the head",
+     "why": "MRA is for suspected vessel disease, which nothing in this history suggests."
+    }
+   ],
+   "why": "This is a classic migraine with a normal examination. The ACR criteria rate every imaging test as usually not appropriate in this setting. Red flags such as cancer, pregnancy, low immunity, age over 50 or a deficit would change the answer.",
+   "key": "Typical migraine or tension headache + normal examination = no imaging.",
+   "slides": [
+    96,
+    97
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p008-q1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with diabetes has 10 days of increasing neck pain, with no injury. His temperature is 38.8 °C, CRP is 180 mg/L (normal <5), and he has tingling in his right arm. Spinal infection is suspected. Which initial study is best?",
+   "correct": "MRI cervical spine without and with contrast",
+   "wrong": [
+    {
+     "t": "X-ray cervical spine, AP and lateral views",
+     "why": "X-ray is the first test for simple neck pain without red flags. Early infection is easily missed."
+    },
+    {
+     "t": "CT cervical spine without IV contrast",
+     "why": "Plain CT shows bone well, but it is weak for the disc, epidural space and cord."
+    },
+    {
+     "t": "Whole-body bone scan with SPECT of neck",
+     "why": "A bone scan is usually not appropriate as the first test and gives poor anatomical detail."
+    }
+   ],
+   "why": "Fever, high CRP and diabetes are red flags. MRI shows the disc, the marrow, the epidural space and the cord, and contrast outlines an abscess. The ACR rates MRI without and with contrast as the usually appropriate test.",
+   "key": "Neck pain: no red flags = X-ray; suspected infection = MRI without and with contrast.",
+   "slides": [
+    103,
+    105
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old driver has neck pain after a car crash. The lateral cervical spine X-ray shows normal alignment. The soft tissue in front of C3 is as wide as the C3 vertebral body itself. What does this finding most likely mean?",
+   "correct": "Bleeding from a hidden vertebral fracture",
+   "wrong": [
+    {
+     "t": "Normal width of soft tissue at this level",
+     "why": "Up to one full vertebral body width is normal only below C4. Above C4 the limit is about one third."
+    },
+    {
+     "t": "Swelling of the disc after sudden bending",
+     "why": "The disc is not directly seen on X-ray and does not lie in front of the vertebral body."
+    },
+    {
+     "t": "Air that tracked in from a torn trachea",
+     "why": "Air would be black on the film. It would not look like thick soft tissue."
+    }
+   ],
+   "why": "Above C4 the prevertebral soft tissue should be no more than one third of the vertebral body width. Here it is three times too wide. After trauma this means a prevertebral hematoma, which may be the only sign of a fracture.",
+   "key": "Prevertebral tissue: above C4 up to 1/3 of the body width, below C4 up to one full width.",
+   "slides": [
+    12,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad3-p019-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man hits his forehead in a fall and cannot turn his neck. An open-mouth X-ray shows a dark line across the base of the bony peg that stands between the two lateral masses of the atlas. Which vertebra is fractured?",
+   "correct": "C2",
+   "wrong": [
+    {
+     "t": "C1",
+     "why": "C1 is the atlas. It forms the ring and the lateral masses on each side of the peg."
+    },
+    {
+     "t": "C3",
+     "why": "C3 is a typical vertebra. It has no peg and does not show on the open-mouth view."
+    },
+    {
+     "t": "C7",
+     "why": "C7 is the vertebra prominens, known by its long spinous process, and is seen on the lateral view."
+    }
+   ],
+   "why": "The peg is the odontoid process (dens), and it belongs to C2. The open-mouth view is made to show it. The spaces between the peg and the lateral masses of C1 should be equal on both sides.",
+   "key": "Odontoid peg = C2, seen best on the open-mouth view.",
+   "slides": [
+    11,
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p029-q23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man has had low back pain running down the left leg to the sole for 8 weeks. The left ankle reflex is absent. Treatment has not helped, and surgery is being considered. Which test best shows whether a disc is pressing on the nerve root?",
+   "correct": "MRI of the lumbar spine",
+   "wrong": [
+    {
+     "t": "X-ray of the lumbar spine",
+     "why": "X-ray shows bones and disc spaces only. The disc and the nerve cannot be seen directly."
+    },
+    {
+     "t": "CT of the lumbar spine",
+     "why": "CT is best for fractures and bone detail. The disc and nerve roots are shown less clearly."
+    },
+    {
+     "t": "Bone scan of the spine",
+     "why": "A bone scan finds active bone lesions such as metastases, not nerve compression."
+    }
+   ],
+   "why": "Leg pain with a lost ankle reflex points to compression of the S1 root. MRI shows the disc, the root and the thecal sac directly, without radiation. X-ray only shows the space where the disc lies.",
+   "key": "Suspected disc herniation with nerve compression = MRI.",
+   "slides": [
+    13,
+    49,
+    57,
+    85
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p012-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "MRI of a 39-year-old woman with sciatica shows L4-L5 disc material passing back into the canal. On the axial image the displaced part measures 11 mm across, but it joins the parent disc by a neck only 5 mm wide. How should this disc be reported?",
+   "correct": "Extrusion",
+   "wrong": [
+    {
+     "t": "Protrusion",
+     "why": "In a protrusion the base is the widest part. Here the displaced part is wider than the base."
+    },
+    {
+     "t": "Diffuse bulge",
+     "why": "A bulge is a wide, even extension around the edge of the disc, without a narrow neck."
+    },
+    {
+     "t": "Spondylolisthesis",
+     "why": "This is slipping of one vertebra on another, not displaced disc material."
+    }
+   ],
+   "why": "Compare the displaced part with its base. If the displaced part is wider than the base, it is an extrusion (mushroom shape). If the base is wider, it is a protrusion.",
+   "key": "Head wider than neck = extrusion; base wider = protrusion.",
+   "slides": [
+    90
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man has pain in one leg when walking. MRI shows worn, enlarged facet joints with a thick flavum ligament and a mild disc bulge. The nerve is squeezed just below the disc level, before it reaches the opening between the pedicles. Where is the compression?",
+   "correct": "Lateral recess",
+   "wrong": [
+    {
+     "t": "Disc level",
+     "why": "This is the most common site, usually from a herniated disc. Here the narrowing lies lower."
+    },
+    {
+     "t": "Neural foramen",
+     "why": "The foramen is the opening between two pedicles. The nerve has not reached it yet."
+    },
+    {
+     "t": "Extraforaminal zone",
+     "why": "This lies outside the foramen, is uncommon, and comes from a far lateral disc."
+    }
+   ],
+   "why": "After the disc level the root runs down and outwards through the lateral recess. Facet arthrosis with flavum ligament thickening and disc bulging is the usual cause of narrowing there.",
+   "key": "Facet arthrosis + thick flavum ligament + disc bulge = lateral recess stenosis.",
+   "slides": [
+    84,
+    86,
+    87
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad3-p012-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has a small bright area in the left thalamus on non-contrast CT. The radiologist places a cursor on it and reads +78 Hounsfield units. Which material best fits this number?",
+   "correct": "Fresh blood",
+   "wrong": [
+    {
+     "t": "Grey matter",
+     "why": "Grey matter measures about +30 to +40, so it looks less bright than this area."
+    },
+    {
+     "t": "Spinal fluid",
+     "why": "CSF is close to water, about 0, and looks black."
+    },
+    {
+     "t": "Fatty tissue",
+     "why": "Fat is negative, about -30 to -70, and looks darker than CSF."
+    }
+   ],
+   "why": "Hounsfield units measure density. Acute hemorrhage lies between about +65 and +95, clearly above brain tissue. Bone is far higher, near +1000, and air is -1000.",
+   "key": "HU: air -1000, fat negative, water 0, brain 20-40, blood 65-95, bone +1000.",
+   "slides": [
+    42,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p030-q28"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has a subarachnoid hemorrhage on CT. The CT angiogram is not clear, but an aneurysm is still strongly suspected. The team wants the reference test for the cerebral vessels, which would also allow treatment in the same session. Which test should be chosen?",
+   "correct": "Digital subtraction angiography",
+   "wrong": [
+    {
+     "t": "MR angiography of the brain",
+     "why": "MRA is non-invasive and useful for screening, but it is not the gold standard and cannot treat."
+    },
+    {
+     "t": "Transcranial Doppler ultrasound",
+     "why": "Doppler measures flow speed. It does not show the detailed shape of an aneurysm."
+    },
+    {
+     "t": "Radionuclide brain perfusion scan",
+     "why": "A perfusion scan shows function and blood supply to tissue, with poor anatomy."
+    }
+   ],
+   "why": "Catheter angiography is the gold standard for cerebral vessels. A catheter goes from the femoral artery to the neck arteries and iodinated contrast is injected. It is invasive, but it can be both diagnostic and therapeutic.",
+   "key": "Gold standard for cerebral vessels = catheter (digital subtraction) angiography.",
+   "slides": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old smoker had 10 minutes of weakness in his right hand yesterday and is now normal. A bruit is heard over the left side of his neck. His doctor wants a non-invasive first test to look for plaque and measure blood flow. Which test is best?",
+   "correct": "Duplex ultrasound of the carotid arteries",
+   "wrong": [
+    {
+     "t": "Catheter angiography of the neck arteries",
+     "why": "This is the most detailed vessel study, but it is invasive and is not a first test."
+    },
+    {
+     "t": "CT angiography of the head and neck",
+     "why": "CTA shows stenosis well, but it needs iodinated contrast and radiation. It usually follows a positive ultrasound."
+    },
+    {
+     "t": "MR angiography of the neck arteries",
+     "why": "MRA is a second-line test. It is slower, costs more and is less available."
+    }
+   ],
+   "why": "A short attack plus a neck bruit suggests carotid stenosis. Grey-scale ultrasound shows the site and type of plaque. Color and spectral Doppler show where flow is abnormal, without radiation or contrast.",
+   "key": "First-line, non-invasive test for the carotid arteries = duplex ultrasound.",
+   "slides": [
+    28,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p003-q3"
+   ],
+   "note": "In an acute stroke or TIA pathway many centres now go directly to CT angiography. For a non-invasive first-line test the exam answer is duplex ultrasound."
+  },
+  {
+   "stem": "A 22-year-old man has a large bright collection over the right hemisphere on CT after an assault. The right cingulate gyrus and the septum pellucidum are pushed 9 mm to the left, under the midline dural fold. Which type of herniation is this?",
+   "correct": "Subfalcine",
+   "wrong": [
+    {
+     "t": "Uncal",
+     "why": "In uncal herniation the medial temporal lobe moves over the tentorial edge and presses on the midbrain."
+    },
+    {
+     "t": "Tonsillar",
+     "why": "In tonsillar herniation the cerebellar tonsils go down through the foramen magnum."
+    },
+    {
+     "t": "Transcranial",
+     "why": "In transcranial herniation the brain leaves through a defect in the skull."
+    }
+   ],
+   "why": "The midline fold is the falx cerebri. When one hemisphere is pushed under it, the CT shows midline shift, which is subfalcine herniation. It tells you that the mass effect is dangerous.",
+   "key": "Midline shift = subfalcine herniation.",
+   "slides": [
+    72,
+    73
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p014-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old motorcyclist hits a wall at high speed. He has a sore abdomen, a broken femur and midline tenderness over C5. He is stable, with a collar on. Which imaging is the best first choice to look for a fracture of his cervical spine?",
+   "correct": "CT of the cervical spine",
+   "wrong": [
+    {
+     "t": "MRI of the cervical spine",
+     "why": "MRI is best for the cord, discs and ligaments. It is slow and comes after CT if there is a deficit."
+    },
+    {
+     "t": "X-ray of the cervical spine",
+     "why": "X-ray can miss fractures and may not show the lower neck. In major trauma CT is preferred."
+    },
+    {
+     "t": "Myelography of the cervical spine",
+     "why": "Myelography is a rare study for the canal when MRI is not possible. It is not a trauma test."
+    }
+   ],
+   "why": "CT is the modality of choice in blunt polytrauma. It is fast, widely available and shows bone in fine detail. The other injured areas can be scanned at the same visit.",
+   "key": "Blunt polytrauma, suspected spinal fracture: CT first.",
+   "slides": [
+    32,
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p011-q4"
+   ],
+   "note": ""
+  }
+ ]
+}

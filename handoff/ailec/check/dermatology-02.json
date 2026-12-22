@@ -1,0 +1,22 @@
+{
+ "checked": 19,
+ "blind_correct": 19,
+ "changed": [
+  {
+   "q": 14,
+   "problem": "Lip herpes is latent in the trigeminal ganglion, not a dorsal root ganglion.",
+   "fix": "Answer changed to \"Sensory nerve ganglia\"; explanation and key adjusted."
+  },
+  {
+   "q": 16,
+   "problem": "Note covered only acyclovir, while the case uses valacyclovir.",
+   "fix": "Checked with the 2014 Cochrane review; added that evidence for other antivirals was not enough."
+  }
+ ],
+ "open": [
+  {
+   "q": 16,
+   "doubt": "Slide says antivirals lower postherpetic neuralgia; the Cochrane review does not support this. Kept for the exam with a note."
+  }
+ ]
+}

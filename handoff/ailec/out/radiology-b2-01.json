@@ -1,0 +1,607 @@
+{
+ "lecture_id": "radiology-b2-01",
+ "title": "Genitourinary imaging (part 1)",
+ "slide_count": 131,
+ "questions": [
+  {
+   "stem": "A 32-year-old man comes to the emergency department with sudden severe left flank pain that moves to the groin, vomiting and microscopic hematuria. He has no fever and his creatinine is normal. Which imaging test is best to confirm the diagnosis?",
+   "correct": "CT KUB without contrast",
+   "wrong": [
+    {
+     "t": "CT abdomen with IV contrast",
+     "why": "Contrast fills the collecting system and can hide a stone. Contrast is added for a mass, trauma or infection."
+    },
+    {
+     "t": "Plain X-ray KUB film",
+     "why": "It is cheap and quick, but it shows only the radio-opaque stones (about 70%), so a normal film does not exclude a stone."
+    },
+    {
+     "t": "Intravenous urogram (IVU)",
+     "why": "It needs contrast, takes longer and has largely been replaced by CT."
+    }
+   ],
+   "why": "Colicky loin-to-groin pain with hematuria points to a urinary stone. CT KUB is the modality of choice: it is fast, needs no contrast, and shows the stone together with any dilatation above it. In the ACR table for acute flank pain, CT without contrast has the highest rating.",
+   "key": "Suspected urinary stone: the modality of choice is non-contrast CT KUB.",
+   "slides": [
+    21,
+    61,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p009-q19",
+    "pr-rad2-p012-q29",
+    "pr-rad2-p006-q10",
+    "pr-rad2-p037-q20"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with gout has right renal colic. The KUB radiograph shows no opacity, but CT KUB shows a 9 mm stone in the right renal pelvis with mild dilatation of the calyces. Which stone type best explains the normal radiograph?",
+   "correct": "Uric acid stone",
+   "wrong": [
+    {
+     "t": "Calcium oxalate stone",
+     "why": "This is clearly radiopaque, so a 9 mm stone should appear white on KUB."
+    },
+    {
+     "t": "Calcium phosphate stone",
+     "why": "Calcium phosphate is also in the radiopaque group and should be seen on KUB."
+    },
+    {
+     "t": "Struvite stone",
+     "why": "Magnesium ammonium phosphate is poorly radiopaque, so it is usually faint rather than invisible. It is linked with infection, not gout."
+    }
+   ],
+   "why": "The stone is seen on CT but not on the plain film, so it is radiolucent. Uric acid, ammonium urate and xanthine stones are in the radiolucent group, and gout supports uric acid. Calcium stones are the classic radiopaque ones.",
+   "key": "Calcium stones are radiopaque on KUB; uric acid and xanthine stones are radiolucent.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p005-q9"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with long-standing poor urine flow has suprapubic pain and hematuria. KUB shows a 4 cm round, smooth, dense opacity in the midline of the pelvis. On ultrasound it is a bright focus with posterior shadowing that moves when he turns on his side. What is the diagnosis?",
+   "correct": "Urinary bladder stone",
+   "wrong": [
+    {
+     "t": "Distal ureteric stone",
+     "why": "It would lie to one side along the line of the ureter, be much smaller, and would not roll freely when the patient turns."
+    },
+    {
+     "t": "Pelvic vein phlebolith",
+     "why": "Phleboliths are small, round, often multiple opacities at the sides of the pelvis and do not move with position."
+    },
+    {
+     "t": "Bladder wall tumor",
+     "why": "TCC is a soft tissue mass fixed to the wall. It does not give a dense opacity with shadowing that moves."
+    }
+   ],
+   "why": "A dense round opacity in the midline of the pelvis lies over the bladder. On ultrasound a stone is echogenic with an acoustic shadow, and movement with position proves that it is free inside the bladder.",
+   "key": "Large dense midline pelvic opacity that moves and casts a shadow on US = bladder stone.",
+   "slides": [
+    22,
+    23,
+    38,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p024-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman has an intravenous urogram for recurrent urinary infections. The 15-minute film shows a rounded dilatation of the lower end of the left ureter at the bladder, filled with contrast and surrounded by a thin lucent line. What is the most likely diagnosis?",
+   "correct": "Ureterocele",
+   "wrong": [
+    {
+     "t": "Vesicoureteric reflux",
+     "why": "Reflux is contrast passing back up from the bladder. It is shown by MCUG, not by a thin lucent ring at the lower ureter."
+    },
+    {
+     "t": "Bladder carcinoma",
+     "why": "It gives a mass-like filling defect outlined by contrast, not a contrast-filled bulge with a thin lucent wall."
+    },
+    {
+     "t": "Duplicated ureter",
+     "why": "Duplication shows two collecting systems on the same side; the lower end need not be dilated."
+    }
+   ],
+   "why": "The dilated lower ureter bulges into the bladder, and its thin wall makes a lucent line around the contrast. This picture is called the cobra head sign and it means ureterocele.",
+   "key": "Cobra head sign on IVU = ureterocele.",
+   "slides": [
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old healthy woman has two days of fever, right flank pain and dysuria. She has costovertebral angle tenderness, stable vital signs, and no diabetes, stones or previous renal surgery. Urinalysis shows pyuria. Antibiotics are started. What is the most appropriate imaging plan now?",
+   "correct": "No imaging at this stage",
+   "wrong": [
+    {
+     "t": "Renal ultrasound today",
+     "why": "Doppler US is rated usually not appropriate for initial imaging in an uncomplicated patient."
+    },
+    {
+     "t": "CT with IV contrast today",
+     "why": "This is the best test in complicated cases, such as diabetes, stones or no response to treatment."
+    },
+    {
+     "t": "Tc-99m DMSA scan today",
+     "why": "DMSA shows scars and pyelonephritis mainly in children; it is not a first test in a healthy adult."
+    }
+   ],
+   "why": "She has acute pyelonephritis with no risk factor, so it is uncomplicated. In these patients imaging is usually not needed, and every procedure in the ACR table is rated usually not appropriate. Imaging is needed if she fails to improve or has a risk factor.",
+   "key": "Uncomplicated acute pyelonephritis: treat, no imaging needed.",
+   "slides": [
+    67,
+    70
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p005-q7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman with poorly controlled diabetes was admitted with acute pyelonephritis. After four days of suitable antibiotics she still has a fever of 39.1 °C and left flank pain. Her creatinine is normal and she has no allergies. Which imaging test is most appropriate now?",
+   "correct": "CT abdomen and pelvis with IV contrast",
+   "wrong": [
+    {
+     "t": "Plain abdominal and pelvic X-ray (KUB)",
+     "why": "KUB is rated usually not appropriate here because it does not show the parenchyma or an abscess well."
+    },
+    {
+     "t": "Micturating cystourethrography (MCUG)",
+     "why": "It looks for reflux and urethral abnormalities; it does not look for complications in the kidney."
+    },
+    {
+     "t": "Intravenous urography with delayed films",
+     "why": "IVU is also rated usually not appropriate. It shows the collecting system, not an abscess."
+    }
+   ],
+   "why": "Diabetes and no response to treatment make this complicated pyelonephritis, so an abscess or gas must be looked for. CT with IV contrast is rated usually appropriate because infected and non-enhancing areas stand out.",
+   "key": "Pyelonephritis with diabetes, stones or no response: CT with IV contrast.",
+   "slides": [
+    61,
+    68,
+    71
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p005-q7"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old diabetic woman is confused, with a temperature of 39.4 °C, blood pressure 85/50 mmHg and right flank tenderness. CT shows a destroyed right kidney with multiple black pockets of air density in the parenchyma and around the kidney. What is the most likely diagnosis?",
+   "correct": "Emphysematous pyelonephritis",
+   "wrong": [
+    {
+     "t": "Xanthogranulomatous pyelonephritis",
+     "why": "This is a chronic, slow infection with low-density masses and usually a staghorn stone, not gas in a septic patient."
+    },
+    {
+     "t": "Uncomplicated acute pyelonephritis",
+     "why": "It may show patchy poor enhancement, but there is no gas in the kidney tissue."
+    },
+    {
+     "t": "Renal abscess with perinephric spread",
+     "why": "An abscess is a low-density fluid collection with an enhancing rim; widespread gas with a destroyed kidney goes beyond this."
+    }
+   ],
+   "why": "Gas inside the kidney in a septic diabetic patient is the key. This is a life-threatening infection in which gas is produced in the kidney. When more than one third is destroyed with no fluid collection it is type I.",
+   "key": "Gas in the renal parenchyma + sepsis in a diabetic = emphysematous pyelonephritis.",
+   "slides": [
+    72,
+    73,
+    74
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p038-q22"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman has six months of dull left flank pain, weight loss and low-grade fever. CT shows an enlarged left kidney with a branching stone in the renal pelvis and several rounded low-density areas arranged around it like the pads of an animal's foot. What is the most likely diagnosis?",
+   "correct": "Xanthogranulomatous pyelonephritis",
+   "wrong": [
+    {
+     "t": "Emphysematous pyelonephritis",
+     "why": "This is an acute severe infection and CT shows gas in the kidney."
+    },
+    {
+     "t": "Autosomal dominant polycystic kidney",
+     "why": "It gives many cysts, usually in both kidneys, not low-density masses around a staghorn stone on one side."
+    },
+    {
+     "t": "Pelviureteric junction obstruction",
+     "why": "The dilated calyces join a dilated renal pelvis. It is a narrowing at the junction and does not explain the staghorn stone, fever and weight loss."
+    }
+   ],
+   "why": "A slow chronic infection, a large kidney, a staghorn stone and low-density masses around it give the bear paw appearance. The masses are made of lipid-laden macrophages that replace the renal tissue.",
+   "key": "Enlarged kidney + staghorn stone + bear paw on CT = xanthogranulomatous pyelonephritis.",
+   "slides": [
+    75,
+    76
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p038-q22"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has an ultrasound for mild upper abdominal discomfort. The right kidney has a 3 cm round lesion that is completely black, with a sharp smooth wall, a bright band behind it and no flow on color Doppler. What is the most appropriate next step?",
+   "correct": "Reassurance and routine check-ups",
+   "wrong": [
+    {
+     "t": "Contrast-enhanced CT of the kidneys",
+     "why": "This is the next step for a solid mass, not for a lesion with all the features of a simple cyst."
+    },
+    {
+     "t": "Ultrasound-guided core biopsy",
+     "why": "A simple cyst is benign and does not need tissue diagnosis."
+    },
+    {
+     "t": "Surgical excision of the lesion",
+     "why": "Excision is for Bosniak III and IV lesions."
+    }
+   ],
+   "why": "Anechoic, sharply marginated, smooth wall, enhanced through transmission and no vascularity describe a simple renal cyst, the most common focal renal lesion. It is benign, so the patient can go home and have regular check-ups.",
+   "key": "Anechoic + thin smooth wall + posterior enhancement + no flow = simple cyst; no further work-up.",
+   "slides": [
+    43,
+    45,
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p034-q11",
+    "pr-rad2-p012-q28",
+    "pr-rad2-p018-q10-2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman has a contrast CT for another reason. A left renal cyst has water attenuation and a hairline-thin wall. It has no septa, no calcification, no solid component and no enhancement. Which Bosniak category is this?",
+   "correct": "Category I",
+   "wrong": [
+    {
+     "t": "Category II",
+     "why": "Category II has a few hairline-thin septa, fine calcification, or a small uniform high-attenuation lesion under 3 cm."
+    },
+    {
+     "t": "Category IIF",
+     "why": "Category IIF has multiple hairline septa or minimal thickening without measurable enhancement, and needs follow-up."
+    },
+    {
+     "t": "Category III",
+     "why": "Category III has thickened walls or septa with measurable enhancement."
+    }
+   ],
+   "why": "Hairline-thin wall, water density and nothing else inside the cyst is the definition of Bosniak I, a simple cyst. The risk of cancer is about 0%, so it can be ignored.",
+   "key": "Bosniak I = simple cyst: hairline wall, no septa, no calcification, no solid part, no enhancement.",
+   "slides": [
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p014-q34",
+    "pr-rad2-p006-q11",
+    "pr-rad2-p008-q17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has a 4 cm cystic lesion in the left kidney. CT shows multiple hairline-thin septa and minimal smooth thickening of the wall. There is no measurable enhancement and no soft tissue component. What is the recommended management?",
+   "correct": "Follow-up imaging of the lesion",
+   "wrong": [
+    {
+     "t": "No further imaging is needed",
+     "why": "This is right for categories I and II, which are ignored. Multiple septa with minimal thickening need more care."
+    },
+    {
+     "t": "Surgical excision of the lesion",
+     "why": "Excision is for categories III and IV, which show measurable enhancement or enhancing soft tissue."
+    },
+    {
+     "t": "Percutaneous drainage of the lesion",
+     "why": "Drainage is for a collection such as an abscess, not for a cyst found on CT without infection."
+    }
+   ],
+   "why": "Multiple hairline septa and minimal wall thickening without measurable enhancement fit Bosniak IIF. The letter F stands for follow-up, and about 5% of these lesions are malignant.",
+   "key": "Bosniak I and II: ignore; IIF: follow; III and IV: excise.",
+   "slides": [
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p014-q34",
+    "pr-rad2-p008-q17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man has painless hematuria. Ultrasound shows a 5 cm echogenic mass at the lower pole of the left kidney with internal flow on color Doppler. His renal function is normal and he has no allergies. What is the best next imaging step?",
+   "correct": "Contrast-enhanced CT scan",
+   "wrong": [
+    {
+     "t": "Repeat ultrasound in one year",
+     "why": "Regular check-ups are enough for a simple cyst, but this mass is solid with blood flow."
+    },
+    {
+     "t": "Non-contrast CT KUB scan",
+     "why": "CT without contrast is for stones. It cannot show enhancement, which is needed for a mass."
+    },
+    {
+     "t": "Tc-99m DMSA renal scan",
+     "why": "DMSA is used for scarring and pyelonephritis; it does not characterize or stage a mass."
+    }
+   ],
+   "why": "An echogenic mass with vascularity is solid, not a cyst, so renal cell carcinoma must be excluded. A solid mass on ultrasound needs contrast-enhanced CT to characterize it and to stage it.",
+   "key": "US of a renal mass: cyst = reassure, solid = contrast-enhanced CT.",
+   "slides": [
+    47,
+    48,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p034-q11"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man with hypertension has fullness in both flanks. His father had renal failure at the age of 50. Ultrasound shows very large kidneys, each about 19 cm long, with many anechoic lesions of different sizes replacing the parenchyma. What is the most likely diagnosis?",
+   "correct": "Autosomal dominant polycystic kidney disease",
+   "wrong": [
+    {
+     "t": "Autosomal recessive polycystic kidney disease",
+     "why": "This form presents in infants and children, with large echogenic kidneys and very small cysts."
+    },
+    {
+     "t": "Bilateral pelviureteric junction obstruction",
+     "why": "The black areas would be dilated calyces that connect with a dilated renal pelvis."
+    },
+    {
+     "t": "Multiple simple cysts of the aging kidney",
+     "why": "These are few, seen at older ages, and the kidney size and family history would be normal."
+    }
+   ],
+   "why": "Bilateral large kidneys full of cysts, an adult patient and an affected father point to the dominant form. The recessive form is the pediatric one.",
+   "key": "Adult + both kidneys enlarged with many cysts = ADPKD; the recessive form is pediatric.",
+   "slides": [
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p009-q20"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-year-old boy has had severe right scrotal pain for three hours. It started suddenly during sleep, with no trauma. The testis is high and very tender. Which imaging test should be done first?",
+   "correct": "Duplex Doppler ultrasound of the scrotum",
+   "wrong": [
+    {
+     "t": "MRI of the pelvis without contrast",
+     "why": "This is rated usually not appropriate for acute scrotal pain; it is also slow."
+    },
+    {
+     "t": "CT of the pelvis with IV contrast",
+     "why": "CT gives radiation to the gonads and does not show testicular blood flow well."
+    },
+    {
+     "t": "Nuclear medicine scan of the scrotum",
+     "why": "It can show perfusion, but it is rated usually not appropriate because of radiation and delay."
+    }
+   ],
+   "why": "Sudden scrotal pain at night in a teenager suggests testicular torsion. Doppler ultrasound shows whether blood reaches the testis, uses no radiation and is rated usually appropriate as the initial test. Imaging must not delay surgery when torsion is clinically clear.",
+   "key": "Acute scrotal pain: first imaging is Doppler ultrasound.",
+   "slides": [
+    51,
+    52,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p034-q10",
+    "pr-rad2-p005-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man has two days of gradually increasing left scrotal pain with fever and dysuria. Doppler ultrasound shows a swollen heterogeneous left epididymis with markedly increased color flow, increased flow in the testis and a small fluid collection around it. What is the most likely diagnosis?",
+   "correct": "Epididymo-orchitis",
+   "wrong": [
+    {
+     "t": "Testicular torsion",
+     "why": "Torsion starts suddenly and color flow in the testis is reduced or absent, not increased."
+    },
+    {
+     "t": "Varicocele",
+     "why": "This shows dilated winding veins along the spermatic cord, without fever or a swollen epididymis."
+    },
+    {
+     "t": "Seminoma",
+     "why": "Seminoma shows solid masses inside the testis, usually painless, sometimes with microlithiasis."
+    }
+   ],
+   "why": "Gradual pain with fever and dysuria suggests infection, and Doppler confirms it with increased flow in the epididymis and testis. The small fluid collection is a reactive hydrocele. Flow is the key difference from torsion.",
+   "key": "Acute scrotum on Doppler: increased flow = epididymo-orchitis, reduced flow = torsion.",
+   "slides": [
+    53,
+    55,
+    56
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p037-q21",
+    "pr-rad2-p034-q10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 2-year-old girl has had three febrile urinary tract infections in the past year. Ultrasound shows mild dilatation of the left ureter. Which study should be done to look for the suspected cause?",
+   "correct": "Micturating cystourethrography",
+   "wrong": [
+    {
+     "t": "Ascending (retrograde) urethrography",
+     "why": "This shows the urethra only and is used for a urethral stricture or trauma, mostly in males."
+    },
+    {
+     "t": "Intravenous urography with contrast",
+     "why": "It shows the collecting system after excretion, and it should be avoided in infants. It does not show backward flow on voiding."
+    },
+    {
+     "t": "CT KUB without IV contrast",
+     "why": "This is the test for stones; it gives radiation and cannot show reflux."
+    }
+   ],
+   "why": "Recurrent UTI in a small child suggests vesicoureteric reflux. In MCUG the bladder is filled with contrast through a catheter, and films during filling and voiding show whether contrast goes back up the ureter.",
+   "key": "Child with recurrent UTI: MCUG to look for vesicoureteric reflux.",
+   "slides": [
+    103,
+    104,
+    105,
+    106
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p017-q8-1",
+    "pr-rad2-p017-q8-2",
+    "pr-rad2-p026-q7",
+    "pr-rad2-p026-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-week-old boy has a weak urine stream and a palpable bladder. Ultrasound shows bilateral hydronephrosis and hydroureter, a thick bladder wall and a dilated posterior urethra that gives a keyhole shape. Which test is the gold standard to confirm the diagnosis?",
+   "correct": "Micturating cystourethrography",
+   "wrong": [
+    {
+     "t": "Tc-99m DMSA renal scan",
+     "why": "DMSA shows scars and pyelonephritis in the kidney; it does not show the urethra."
+    },
+    {
+     "t": "Tc-99m MAG3 renal scan",
+     "why": "MAG3 shows if a dilated system is obstructed and gives split function, but it does not show the valve."
+    },
+    {
+     "t": "Magnetic resonance urography",
+     "why": "MRU shows the anatomy of the upper tract well, but the urethra must be seen during voiding."
+    }
+   ],
+   "why": "A male infant with bilateral dilatation, a thick bladder and the keyhole appearance has posterior urethral valve. MCUG is the gold standard: it shows a long dilated posterior urethra and a linear lucent band at the valve.",
+   "key": "Male infant + keyhole bladder on US = posterior urethral valve; confirm with MCUG.",
+   "slides": [
+    107,
+    108
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p026-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man is stable after a car accident. He has a pelvic fracture, gross hematuria and suprapubic pain. The urethra is shown to be intact and a catheter is passed. Which imaging test is most suitable for a suspected bladder injury?",
+   "correct": "CT cystography",
+   "wrong": [
+    {
+     "t": "Pelvic ultrasound",
+     "why": "Rated usually not appropriate; it may show free fluid but not the site of a bladder leak."
+    },
+    {
+     "t": "Pelvic MRI",
+     "why": "MRI is slow and is rated usually not appropriate for suspected lower urinary tract trauma."
+    },
+    {
+     "t": "Intravenous urography",
+     "why": "Excreted contrast does not distend the bladder enough, so a leak is easily missed."
+    }
+   ],
+   "why": "Pelvic fracture with gross hematuria suggests bladder injury. The bladder has to be filled with contrast to show a leak, so CT cystography or fluoroscopic retrograde cystography is the appropriate study.",
+   "key": "Suspected bladder injury: CT cystography (bladder filled with contrast).",
+   "slides": [
+    92,
+    95,
+    96
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p014-q35",
+    "pr-rad2-p008-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man with a full bladder is hit in the lower abdomen. CT cystography shows a defect at the bladder dome, with contrast flowing between the loops of small bowel. Which type of bladder injury is this?",
+   "correct": "Intraperitoneal rupture",
+   "wrong": [
+    {
+     "t": "Extraperitoneal rupture",
+     "why": "Contrast stays in the space in front of and beside the bladder (molar tooth sign) and does not outline bowel."
+    },
+    {
+     "t": "Interstitial bladder injury",
+     "why": "Contrast enters the bladder wall but does not leave it."
+    },
+    {
+     "t": "Bladder wall contusion",
+     "why": "The wall is thickened, but there is no contrast in the wall or outside the bladder."
+    }
+   ],
+   "why": "The dome is the part of the bladder covered by peritoneum. When it tears, contrast goes into the peritoneal cavity and surrounds the bowel loops. This type is the one that needs urgent surgical repair.",
+   "key": "Contrast around bowel loops = intraperitoneal rupture; molar tooth shape = extraperitoneal rupture.",
+   "slides": [
+    96,
+    109,
+    110
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p008-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man falls astride a metal bar and has blood at the urethral meatus. Ascending urethrography shows contrast leaking around the bulbar urethra, and no contrast reaches the bladder. How should this injury be described?",
+   "correct": "Complete urethral tear",
+   "wrong": [
+    {
+     "t": "Partial urethral tear",
+     "why": "In a partial tear contrast leaks out, but some of it still enters the bladder."
+    },
+    {
+     "t": "Urethral stricture",
+     "why": "A stricture is a narrowed segment, without leakage outside the urethra."
+    },
+    {
+     "t": "Bladder neck rupture",
+     "why": "The leak would be from the bladder into the space around it, after contrast had filled the bladder."
+    }
+   ],
+   "why": "Blood at the meatus after trauma needs an ascending urethrogram. Leakage shows a tear, and the absence of contrast in the bladder means the urethra has lost its continuity.",
+   "key": "Urethrogram: leak + contrast in bladder = partial tear; leak + empty bladder = complete tear.",
+   "slides": [
+    112,
+    113,
+    114
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

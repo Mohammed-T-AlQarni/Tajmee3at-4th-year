@@ -1,0 +1,603 @@
+{
+ "lecture_id": "pulmonology-01",
+ "title": "Obstructive lung diseases (COPD, asthma, bronchiectasis)",
+ "slide_count": 106,
+ "questions": [
+  {
+   "stem": "A 63-year-old man with 40 pack-years has 2 years of progressive dyspnoea and morning cough. Chest X-ray shows flat diaphragms. Before any inhaler, his FEV1/FVC is 0.62. What is the next step to confirm COPD?",
+   "correct": "Repeat spirometry after a bronchodilator",
+   "wrong": [
+    {
+     "t": "Measure lung volumes and gas transfer",
+     "why": "These describe hyperinflation and gas exchange after the diagnosis; they do not confirm COPD."
+    },
+    {
+     "t": "Arrange high-resolution CT of the chest",
+     "why": "CT can show emphysema, but COPD is not diagnosed on imaging. HRCT is the test for bronchiectasis or ILD."
+    },
+    {
+     "t": "Check serum alpha-1 antitrypsin level",
+     "why": "This looks for a genetic cause and is done once in every COPD patient, but it does not make the diagnosis."
+    }
+   ],
+   "why": "A smoker with slow, persistent dyspnoea probably has COPD, but his low ratio was measured before treatment. COPD needs a ratio that stays below 0.70 after a bronchodilator. If it rises to 0.70 or more, he needs follow-up and a repeat test instead.",
+   "key": "COPD = symptoms + post-bronchodilator FEV1/FVC below 0.70. Only spirometry confirms it.",
+   "slides": [
+    16,
+    18,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p112e",
+    "b12-p124a-16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old woman with COPD stops for breath after about 100 metres on level ground. Post-bronchodilator spirometry shows FEV1/FVC 0.54 and FEV1 42% of predicted. What is her GOLD grade of airflow obstruction?",
+   "correct": "GOLD 3, severe",
+   "wrong": [
+    {
+     "t": "GOLD 1, mild",
+     "why": "GOLD 1 needs an FEV1 of 80% predicted or more."
+    },
+    {
+     "t": "GOLD 2, moderate",
+     "why": "GOLD 2 is FEV1 50-79% predicted; hers is below 50%."
+    },
+    {
+     "t": "GOLD 4, very severe",
+     "why": "GOLD 4 is FEV1 below 30% predicted."
+    }
+   ],
+   "why": "The grade depends only on post-bronchodilator FEV1 percent predicted, once the ratio is below 0.70. An FEV1 of 42% falls in the 30-49% band. Her walking distance gives the mMRC grade (here 3), which is used for the A/B/E group and not for the GOLD number.",
+   "key": "GOLD grade by FEV1: 1 is 80 or more, 2 is 50-79, 3 is 30-49, 4 is below 30 (% predicted).",
+   "slides": [
+    21,
+    22,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p112g",
+    "b12-p146a-72",
+    "b12-p146a-73",
+    "b12-p146a-74"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man with confirmed COPD uses only salbutamol. He walks slower than friends of his age because of breathlessness (mMRC 2). He had no exacerbations last year, and blood eosinophils are 90 cells/µL. What is the best maintenance treatment?",
+   "correct": "A LABA plus LAMA inhaler",
+   "wrong": [
+    {
+     "t": "A LABA plus ICS inhaler",
+     "why": "He has no exacerbations and eosinophils are below 100, which is a point against using an ICS."
+    },
+    {
+     "t": "An ICS inhaler on its own",
+     "why": "ICS is never given alone in COPD; that idea comes from asthma."
+    },
+    {
+     "t": "Regular four-times-daily SABA",
+     "why": "Short-acting drugs are for relief; he needs long-acting maintenance treatment."
+    }
+   ],
+   "why": "mMRC 2 with no exacerbations puts him in group B. Initial treatment for group B is two long-acting bronchodilators together. One bronchodilator is enough only for group A.",
+   "key": "Group A: one bronchodilator. Group B: LABA + LAMA. Group E: LABA + LAMA, plus ICS if eosinophils are 300 or more.",
+   "slides": [
+    24,
+    28,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-pulmonology-02"
+   ],
+   "note": "Exam tip: older questions give 'add a LABA' for a patient still symptomatic on a SABA. GOLD 2026 starts group B on LABA + LAMA together."
+  },
+  {
+   "stem": "A 58-year-old man with newly diagnosed COPD has little daily breathlessness (mMRC 1, CAAT 7). Eight months ago he needed one course of prednisolone and antibiotics at home for a flare. He was not admitted. Using GOLD 2026, which group is he in?",
+   "correct": "Group E",
+   "wrong": [
+    {
+     "t": "Group A",
+     "why": "His symptoms are low, but group A also requires no moderate or severe exacerbation in the last year."
+    },
+    {
+     "t": "Group B",
+     "why": "Group B is mMRC 2 or more, or CAAT 10 or more, with no exacerbation in the last year."
+    },
+    {
+     "t": "Group D",
+     "why": "Group D belonged to the old ABCD tool; groups C and D were merged into E."
+    }
+   ],
+   "why": "A flare treated with oral steroids and antibiotics is a moderate exacerbation. In GOLD 2026 one moderate or severe exacerbation in the previous year is enough for group E, whatever the symptom score.",
+   "key": "GOLD 2026: one moderate OR severe exacerbation in the past year = group E.",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "GOLD 2023-2025 needed two moderate exacerbations, or one that led to admission, for group E."
+  },
+  {
+   "stem": "A 70-year-old ex-smoker with stable COPD has ankle oedema, raised JVP and a palpable liver. Resting blood gas on air: PaO2 57 mmHg, PaCO2 43 mmHg. Haematocrit is 58%. His inhalers are optimal. What should be added?",
+   "correct": "Long-term oxygen therapy",
+   "wrong": [
+    {
+     "t": "Home non-invasive ventilation",
+     "why": "This is for stable COPD with marked hypercapnia; his PaCO2 is normal."
+    },
+    {
+     "t": "Long-term oral azithromycin",
+     "why": "This prevents exacerbations, mainly in former smokers; it does not correct hypoxaemia."
+    },
+    {
+     "t": "Lung volume reduction surgery",
+     "why": "This helps upper lobe emphysema with low exercise capacity; it is not a treatment for hypoxaemia."
+    }
+   ],
+   "why": "PaO2 of 55 mmHg or less is an indication by itself. Between 55 and 60 mmHg, oxygen is given if there is pulmonary hypertension, right heart failure or haematocrit above 55%. He has signs of cor pulmonale and erythrocytosis, so he qualifies.",
+   "key": "LTOT: PaO2 55 or less, or 55-60 with cor pulmonale/pulmonary hypertension or haematocrit above 55%.",
+   "slides": [
+    12,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p114c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old man still smokes 20 cigarettes a day. He has mild COPD with FEV1 82% predicted, no exacerbations, SpO2 97% on air and normal PaCO2. Which intervention is most likely to reduce his risk of death?",
+   "correct": "Stopping smoking completely",
+   "wrong": [
+    {
+     "t": "Home oxygen 15 hours a day",
+     "why": "Oxygen improves survival only in severe resting hypoxaemia; his saturation is normal."
+    },
+    {
+     "t": "Home nightly mask ventilation",
+     "why": "Non-invasive ventilation lowers mortality in stable COPD with marked hypercapnia, which he does not have."
+    },
+    {
+     "t": "Lung volume reduction surgery",
+     "why": "The survival benefit is in upper lobe emphysema with low exercise capacity, not in mild disease."
+    }
+   ],
+   "why": "All four can lower mortality in COPD, but each one has its own type of patient. Smoking cessation is the one shown to help people with few or mild symptoms, and it is essential for every smoker with COPD.",
+   "key": "Survival benefit in COPD: smoking cessation for all smokers, LTOT only if hypoxaemic, NIV only if hypercapnic.",
+   "slides": [
+    35,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p115a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old man with severe COPD and previous carbon dioxide retention arrives with an exacerbation. SpO2 is 81% on air and he is alert. Controlled oxygen is started. Which target oxygen saturation is most appropriate?",
+   "correct": "88-92%",
+   "wrong": [
+    {
+     "t": "84-87%",
+     "why": "This is too low and leaves him hypoxaemic."
+    },
+    {
+     "t": "93-95%",
+     "why": "The upper limit of 95% is used in acute asthma; here it risks carbon dioxide retention."
+    },
+    {
+     "t": "96-98%",
+     "why": "Normal saturation is unsafe in a patient who retains carbon dioxide."
+    }
+   ],
+   "why": "He is known to retain carbon dioxide, so too much oxygen can worsen hypercapnia. The target of 88-92% treats dangerous hypoxaemia while limiting this risk. Blood gases should be repeated after any change in support.",
+   "key": "COPD at risk of CO2 retention: aim for SpO2 88-92%.",
+   "slides": [
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p112a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old woman with a COPD exacerbation is tired and using accessory muscles after nebulised salbutamol and ipratropium, prednisolone and controlled oxygen. Blood gas: pH 7.27, PaCO2 70 mmHg, PaO2 58 mmHg. She is awake and cooperative. What is the best next step?",
+   "correct": "Non-invasive ventilation",
+   "wrong": [
+    {
+     "t": "High flow nasal oxygen",
+     "why": "This is the first mode for hypoxaemic failure without hypercapnia, or when NIV is not tolerated."
+    },
+    {
+     "t": "Intubation and ventilation",
+     "why": "This is for NIV failure, coma or haemodynamic instability; she is awake and stable."
+    },
+    {
+     "t": "Higher oxygen mask flow",
+     "why": "More oxygen can raise her PaCO2 further and does not rest the respiratory muscles."
+    }
+   ],
+   "why": "pH 7.35 or less with PaCO2 of 45 mmHg or more is respiratory acidosis, which is an indication for NIV in COPD. NIV improves gas exchange, reduces the work of breathing and the need for intubation, and improves survival.",
+   "key": "COPD exacerbation with pH 7.35 or less and PaCO2 45 or more after initial treatment = NIV.",
+   "slides": [
+    45,
+    46,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p112a",
+    "b12-p121c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with COPD is admitted with 3 days of worse breathlessness. He receives nebulised bronchodilators and oral prednisolone. Which of his findings is the best reason to add a 5-day antibiotic course?",
+   "correct": "Sputum that has turned thick and green",
+   "wrong": [
+    {
+     "t": "Blood eosinophils of 340 cells per µL",
+     "why": "Raised eosinophils support steroid use, not antibiotics."
+    },
+    {
+     "t": "Oxygen saturation of 89% on room air",
+     "why": "This guides oxygen therapy and place of care, not antibiotic use."
+    },
+    {
+     "t": "Expiratory wheeze over both lung fields",
+     "why": "Wheeze shows airflow obstruction and is treated with bronchodilators."
+    }
+   ],
+   "why": "Many exacerbations are viral, so antibiotics are not given to everyone. They are indicated when sputum becomes purulent, when a previous sputum culture was positive, or when ventilation is needed.",
+   "key": "Antibiotics in COPD exacerbation: purulent sputum, positive culture, or need for ventilation. Give for 5 days.",
+   "slides": [
+    39,
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p114b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old smoker has had stable COPD for 9 years. At follow-up his spirometry is unchanged, but the angle between his nails and nail folds is lost and the fingertips are swollen. What is the most likely explanation for this new sign?",
+   "correct": "An underlying lung cancer",
+   "wrong": [
+    {
+     "t": "Long-standing COPD itself",
+     "why": "COPD does not cause clubbing, however long it has been present."
+    },
+    {
+     "t": "Secondary polycythaemia",
+     "why": "This causes a plethoric face in advanced COPD, not nail changes."
+    },
+    {
+     "t": "Chronic carbon dioxide rise",
+     "why": "Hypercapnia causes warm hands and a flapping tremor, not clubbing."
+    }
+   ],
+   "why": "The sign described is finger clubbing. It is not a feature of COPD, so a smoker with COPD and clubbing needs a search for another disease. The main ones are lung cancer, bronchiectasis and interstitial lung disease.",
+   "key": "Clubbing in a COPD patient is not from COPD. Look for lung cancer first.",
+   "slides": [
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p114d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A thin 71-year-old man with 55 pack-years breathes through pursed lips. He has a barrel chest, hyperresonance, loss of liver dullness and very quiet breath sounds. Total lung capacity is raised. Which structural change best explains his disease?",
+   "correct": "Airspace enlargement with alveolar wall destruction",
+   "wrong": [
+    {
+     "t": "Thick bronchial walls with mucus filling the lumen",
+     "why": "This describes chronic bronchitis, an airway disease with daily productive cough."
+    },
+    {
+     "t": "Permanent dilatation of the medium-sized bronchi",
+     "why": "This is bronchiectasis, with large volumes of purulent sputum and coarse crackles."
+    },
+    {
+     "t": "Smooth muscle spasm with eosinophilic infiltration",
+     "why": "This is asthma, with variable symptoms and usually marked reversibility."
+    }
+   ],
+   "why": "Pursed lips, weight loss, barrel chest and hyperresonance point to emphysema with hyperinflation. Emphysema is a pathological term: permanent enlargement of airspaces beyond the terminal bronchioles, with wall destruction and no obvious fibrosis.",
+   "key": "Emphysema = alveoli destroyed (pathological term). Chronic bronchitis = productive cough 3 months in each of 2 years (clinical term).",
+   "slides": [
+    11,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p106b",
+    "b12-p109a-2",
+    "sh-pulmonology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old woman with eczema has had chest tightness and dry cough for 5 months. It wakes her at night and comes after exercise. Today she feels well, and spirometry is normal with no bronchodilator change. What is the best next step?",
+   "correct": "Record peak flow variability at home",
+   "wrong": [
+    {
+     "t": "Exclude asthma and treat for reflux",
+     "why": "A normal test between attacks does not exclude asthma, and her story is typical."
+    },
+    {
+     "t": "Request high-resolution CT of the chest",
+     "why": "CT looks for bronchiectasis or ILD and does not show variable airflow limitation."
+    },
+    {
+     "t": "Give inhaled salbutamol to use alone",
+     "why": "The diagnosis is not documented yet, and SABA alone is no longer advised in asthma."
+    }
+   ],
+   "why": "Asthma needs a typical symptom pattern plus proof of variable expiratory airflow. Lung function can be normal between episodes, so the test must be repeated or variability shown. Diurnal peak flow variation above 20% supports asthma.",
+   "key": "Normal spirometry between attacks does not exclude asthma. Show variability: FEV1 up 12% and 200 mL, or peak flow variation above 20%.",
+   "slides": [
+    54,
+    60,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p106a",
+    "sh-pulmonology-01"
+   ],
+   "note": "The 20% limit is the slide value. GINA 2025 uses a lower limit for adults: average daily peak flow variability above 10% over 2 weeks. The answer does not change."
+  },
+  {
+   "stem": "A 25-year-old man with asthma has used only a salbutamol inhaler for 2 years. He needs it four times a week, mostly near cats and with cold-weather running. Lung function is near normal. Which change is recommended?",
+   "correct": "Switch to as-needed ICS-formoterol",
+   "wrong": [
+    {
+     "t": "Continue salbutamol with a spacer",
+     "why": "SABA alone raises the risk of severe exacerbation and death, even in mild asthma."
+    },
+    {
+     "t": "Add a daily montelukast tablet",
+     "why": "This add-on does not replace ICS and carries a neuropsychiatric warning."
+    },
+    {
+     "t": "Add a twice-daily salmeterol inhaler",
+     "why": "A LABA is never prescribed in asthma without an inhaled corticosteroid."
+    }
+   ],
+   "why": "He is treated with a short-acting beta agonist alone, which is no longer accepted at any step. For mild asthma the preferred choice (GINA Track 1, Steps 1 and 2) is low dose ICS-formoterol taken when needed, with no regular dose.",
+   "key": "Every asthma patient needs an ICS. No SABA alone at any step.",
+   "slides": [
+    64,
+    66,
+    70
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p114a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman uses as-needed budesonide-formoterol for asthma. Over 2 months she has symptoms on most days and wakes twice a week. Her inhaler technique and adherence are good. What is the preferred step up?",
+   "correct": "Daily plus as-needed budesonide-formoterol",
+   "wrong": [
+    {
+     "t": "Daily plus as-needed fluticasone-salmeterol",
+     "why": "Salmeterol has a slow onset and must not be used as a reliever."
+    },
+    {
+     "t": "Daily tiotropium plus as-needed budesonide-formoterol",
+     "why": "A LAMA is a later add-on, at Step 5 or as an option at Step 4."
+    },
+    {
+     "t": "Daily budesonide plus as-needed salbutamol inhaler",
+     "why": "This is Track 2, Step 2. It is not the preferred track and is too weak for Step 3 symptoms."
+    }
+   ],
+   "why": "Symptoms on most days and night waking mean Step 3. In Track 1 the same inhaler becomes both maintenance and reliever, called MART. This works because formoterol starts quickly, unlike salmeterol and vilanterol.",
+   "key": "MART = low dose ICS-formoterol daily AND as needed. Only formoterol can be the reliever LABA.",
+   "slides": [
+    66,
+    68,
+    70
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p114a",
+    "b12-p145a-48"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman has severe acute asthma. She speaks in single words. Respiratory rate is 34/min, pulse 126/min, and there is loud wheeze. Blood gas shows PaCO2 43 mmHg (normal 35-45). Which finding marks this attack as life-threatening?",
+   "correct": "PaCO2 of 43 mmHg",
+   "wrong": [
+    {
+     "t": "Pulse of 126/min",
+     "why": "A pulse above 120 is a sign of a severe attack; bradycardia is the life-threatening one."
+    },
+    {
+     "t": "Speaking in single words",
+     "why": "This shows a severe attack; drowsiness or confusion would be life-threatening."
+    },
+    {
+     "t": "Loud wheeze on auscultation",
+     "why": "Wheeze means air is still moving; a silent chest is the dangerous sign."
+    }
+   ],
+   "why": "A patient breathing 34 times a minute should have a low PaCO2. A normal or rising value means she is tiring and ventilation is failing. She needs critical care review.",
+   "key": "In acute asthma a 'normal' PaCO2 is a danger sign. Others: silent chest, drowsiness, exhaustion, bradycardia, hypotension.",
+   "slides": [
+    60,
+    77,
+    78
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p115e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man with severe acute asthma has had three doses of salbutamol with ipratropium, oral prednisolone 50 mg, and oxygen for SpO2 90%. He is alert but still speaks only words. Which drug should be added now?",
+   "correct": "Intravenous magnesium sulphate",
+   "wrong": [
+    {
+     "t": "Nebulised magnesium sulphate",
+     "why": "The nebulised route is not recommended in acute severe asthma."
+    },
+    {
+     "t": "Intravenous hydrocortisone",
+     "why": "This is no faster than oral prednisolone; use it only if he cannot swallow or absorb."
+    },
+    {
+     "t": "Inhaled salmeterol by spacer",
+     "why": "Salmeterol has a slow onset and has no role as a reliever in an attack."
+    }
+   ],
+   "why": "He has not responded to the first-line steps: SABA, ipratropium, systemic steroid and oxygen. The next drug is a single slow intravenous infusion of magnesium sulphate. If he becomes exhausted or drowsy he needs mechanical ventilation.",
+   "key": "Severe asthma not responding to SABA + ipratropium + steroid: one slow IV infusion of magnesium sulphate.",
+   "slides": [
+    79
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old non-smoker has coughed up a cupful of foul green sputum every morning for 5 years, with several chest infections a year and occasional haemoptysis. He has clubbing and coarse basal crackles that shift with coughing. Which test confirms the diagnosis?",
+   "correct": "High-resolution CT of the chest",
+   "wrong": [
+    {
+     "t": "Plain chest X-ray, two views",
+     "why": "It is often abnormal, with tram lines, but it cannot confirm or exclude the disease."
+    },
+    {
+     "t": "Sputum culture and sensitivity",
+     "why": "This finds the organism and guides antibiotics, but does not show dilated bronchi."
+    },
+    {
+     "t": "Spirometry with reversibility",
+     "why": "It usually shows obstruction and helps to assess severity, but it is not specific."
+    }
+   ],
+   "why": "Daily large-volume purulent sputum, clubbing and coarse crackles suggest bronchiectasis, a permanent dilatation of medium-sized bronchi. HRCT is the gold standard. It shows a bronchus wider than the artery beside it (signet ring) and loss of tapering.",
+   "key": "Bronchiectasis: copious foul sputum + clubbing + coarse crackles. Confirm with HRCT: signet ring, no tapering.",
+   "slides": [
+    85,
+    92,
+    93,
+    96
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p113b",
+    "b12-p123a-1",
+    "b12-p127a-43",
+    "sh-pulmonology-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man with a BMI of 16 has had thick sputum and chest infections since childhood, and his stools are greasy. HRCT shows diffuse bronchiectasis, worst in the upper lobes. Heart and abdominal organs are on their normal sides. Which test should identify the cause?",
+   "correct": "Sweat chloride measurement",
+   "wrong": [
+    {
+     "t": "Serum immunoglobulin levels",
+     "why": "Immune deficiency causes diffuse bronchiectasis but does not explain fat malabsorption."
+    },
+    {
+     "t": "Aspergillus-specific IgE",
+     "why": "ABPA causes central bronchiectasis in a patient with asthma or cystic fibrosis."
+    },
+    {
+     "t": "Nasal cilia function study",
+     "why": "Ciliary dyskinesia causes sinusitis, otitis and often situs inversus, not greasy stools."
+    }
+   ],
+   "why": "Upper lobe bronchiectasis with poor weight and greasy stools suggests cystic fibrosis with pancreatic insufficiency. It is confirmed by sweat chloride testing and CFTR genotyping.",
+   "key": "Young + low BMI + thick sputum + malabsorption = cystic fibrosis: sweat chloride (above 60 mmol/L) and CFTR gene test.",
+   "slides": [
+    89,
+    96
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-pulmonology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with post-infectious bronchiectasis had four exacerbations this year. She does daily airway clearance, attends rehabilitation and uses nebulised hypertonic saline. Sputum grows Haemophilus influenzae. She has no asthma or COPD. Which treatment should be added?",
+   "correct": "Long-term oral macrolide",
+   "wrong": [
+    {
+     "t": "Long-term inhaled steroid",
+     "why": "ICS is used in bronchiectasis only when asthma or COPD coexists."
+    },
+    {
+     "t": "Nebulised human DNase",
+     "why": "This is recommended against in bronchiectasis that is not due to cystic fibrosis."
+    },
+    {
+     "t": "Long-term oral atorvastatin",
+     "why": "This is recommended against, as it does not prevent exacerbations."
+    }
+   ],
+   "why": "She has two or more exacerbations a year in spite of good airway clearance and a mucoactive agent. The next step is a long-term macrolide, a long-term inhaled antibiotic (especially with Pseudomonas) or brensocatib.",
+   "key": "Bronchiectasis with 2 or more exacerbations a year: long-term macrolide or inhaled antibiotic. No DNase, no statin.",
+   "slides": [
+    100,
+    102
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has bronchiectasis in one segment of the left lower lobe after childhood pneumonia. The rest of both lungs is normal on HRCT. He still has frequent exacerbations and haemoptysis despite full medical treatment. Which surgical plan is most suitable?",
+   "correct": "Resection of the affected segment",
+   "wrong": [
+    {
+     "t": "Removal of the whole left lung",
+     "why": "Pneumonectomy removes healthy lung without need; disease is limited to one segment."
+    },
+    {
+     "t": "Transplantation of both lungs",
+     "why": "Transplant is for diffuse end-stage lung disease, not for one localised segment."
+    },
+    {
+     "t": "Removal of both lower lobes",
+     "why": "The right lung is normal, so there is nothing to gain from operating on it."
+    }
+   ],
+   "why": "Surgery is considered when disease is localised and refractory to medical care. The aim is to remove only the bronchiectatic segment and to save as much healthy lung as possible.",
+   "key": "Localised refractory bronchiectasis: anatomical resection limited to the affected segment.",
+   "slides": [
+    100,
+    102
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p112b",
+    "f2-p046a"
+   ],
+   "note": ""
+  }
+ ]
+}

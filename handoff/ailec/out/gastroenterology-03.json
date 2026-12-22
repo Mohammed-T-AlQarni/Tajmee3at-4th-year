@@ -1,0 +1,448 @@
+{
+ "lecture_id": "gastroenterology-03",
+ "title": "Peptic ulcer disease (PUD)",
+ "slide_count": 73,
+ "questions": [
+  {
+   "stem": "A 34-year-old man has a 1 cm ulcer in the anterior wall of the duodenal cap on endoscopy. He has never used aspirin or other painkillers, and he does not smoke. What is the most likely underlying cause?",
+   "correct": "Helicobacter pylori infection",
+   "wrong": [
+    {
+     "t": "Gastrin-secreting tumor",
+     "why": "Zollinger-Ellison syndrome causes only about 1% of duodenal ulcers. Think of it with multiple, recurrent or post-bulbar ulcers and diarrhea."
+    },
+    {
+     "t": "Hidden use of aspirin or NSAIDs",
+     "why": "NSAIDs cause only about 5% of duodenal ulcers, and he denies taking them."
+    },
+    {
+     "t": "Severe physiological stress",
+     "why": "Stress ulcers occur in very ill patients, for example after burns, head injury or in the ICU."
+    }
+   ],
+   "why": "H. pylori causes about 92% of duodenal ulcers and about 70% of gastric ulcers. The organism breaks down urea to ammonia with its urease, which lets it survive in gastric acid. NSAIDs are the second cause and are more important in gastric ulcer (about 25%).",
+   "key": "H. pylori is the most common cause of both duodenal and gastric ulcer. NSAIDs come second.",
+   "slides": [
+    12,
+    16,
+    24,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p035c",
+    "b3-p036b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has had burning epigastric pain on and off for 6 months. It comes when he is hungry, wakes him at 2 a.m. and goes away when he eats or takes an antacid. His weight is stable. What is the most likely diagnosis?",
+   "correct": "Duodenal ulcer",
+   "wrong": [
+    {
+     "t": "Gastric ulcer",
+     "why": "Eating may bring on the pain, and patients often have anorexia and weight loss. It is also commoner in late middle age."
+    },
+    {
+     "t": "Reflux esophagitis",
+     "why": "This is retrosternal burning that gets worse after meals and on lying down."
+    },
+    {
+     "t": "Chronic pancreatitis",
+     "why": "This pain goes to the back and gets worse after eating."
+    }
+   ],
+   "why": "Hunger pain, pain that wakes the patient at night, and relief by food or antacids are the classic pattern of a duodenal ulcer. It typically comes in episodes. The peak age is 30-50 years, mainly in men.",
+   "key": "Duodenal ulcer: pain relieved by food, night pain. Gastric ulcer: pain brought on by food, weight loss.",
+   "slides": [
+    15,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p040a-77",
+    "b3-p036c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old woman who takes ibuprofen every day has epigastric pain soon after eating, poor appetite and a 4 kg weight loss. A benign gastric ulcer is suspected. In which part of the stomach is it most likely to be found?",
+   "correct": "The antrum",
+   "wrong": [
+    {
+     "t": "The fundus",
+     "why": "This is acid-secreting mucosa. Benign ulcers are rare here."
+    },
+    {
+     "t": "The subcardial region",
+     "why": "Peptic ulcers are rarely found here. An ulcer at this site needs careful biopsy for cancer."
+    },
+    {
+     "t": "The upper body",
+     "why": "The body contains many parietal cells, and peptic ulcers are rarely found in it."
+    }
+   ],
+   "why": "Most gastric ulcers occur in mucosa that does not secrete acid, which means the antrum, or at its border with the acid-secreting mucosa. NSAIDs raise the risk of gastric ulcer three to four times. Duodenal ulcers are usually in the first part (the cap).",
+   "key": "Gastric ulcer = antrum or prepyloric; duodenal ulcer = duodenal cap.",
+   "slides": [
+    4,
+    19,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man on daily diclofenac for back pain has had epigastric pain and nausea for 4 weeks. He has epigastric tenderness, and his hemoglobin is 11.2 g/dL. Which test is best to confirm peptic ulcer disease?",
+   "correct": "Upper GI endoscopy",
+   "wrong": [
+    {
+     "t": "Barium meal study",
+     "why": "It can show an ulcer crater, but it misses small ulcers and does not allow biopsy or treatment."
+    },
+    {
+     "t": "Urea breath test",
+     "why": "It shows H. pylori infection. A positive result does not prove that an ulcer is present."
+    },
+    {
+     "t": "Abdominal ultrasound",
+     "why": "It is good for gallstones and the liver, but it does not show the gastric mucosa."
+    }
+   ],
+   "why": "Endoscopy is recommended to confirm peptic ulcer disease because it is both diagnostic and therapeutic. The ulcer is seen directly, biopsies can be taken for H. pylori and cancer, and a bleeding vessel can be treated.",
+   "key": "Best test to confirm PUD = upper GI endoscopy. The breath test finds only the bacterium.",
+   "slides": [
+    38,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p036a",
+    "b3-p036e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman has a duodenal ulcer, and the rapid urease test is positive. She has no drug allergies and has never been treated for this infection. Which treatment is most appropriate?",
+   "correct": "Omeprazole, amoxicillin and clarithromycin",
+   "wrong": [
+    {
+     "t": "Omeprazole, amoxicillin and sucralfate",
+     "why": "This has only one antibiotic. Two are needed, because cure rates with one are low."
+    },
+    {
+     "t": "Omeprazole alone in a double dose",
+     "why": "This can heal the ulcer, but the infection stays and the ulcer usually comes back."
+    },
+    {
+     "t": "Famotidine, bismuth and an antacid",
+     "why": "Bismuth has some activity against H. pylori, but it is not enough without antibiotics."
+    }
+   ],
+   "why": "An ulcer with H. pylori needs eradication, not only acid suppression. Standard triple therapy is a PPI plus two antibiotics, usually amoxicillin 1 g and clarithromycin 500 mg twice daily. After eradication, ulcer recurrence falls from about 60% to about 2%.",
+   "key": "H. pylori ulcer = PPI + amoxicillin + clarithromycin. Eradication prevents recurrence.",
+   "slides": [
+    55,
+    56,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p036d",
+    "b3-p036f"
+   ],
+   "note": "The slide gives 1 week of triple therapy and warns about rising resistance. The ACG 2024 guideline prefers 14 days of optimized bismuth quadruple therapy as the first choice. Clarithromycin triple therapy is still the exam answer here."
+  },
+  {
+   "stem": "A 41-year-old man has a gastric ulcer with a positive H. pylori test. Five years ago he had anaphylaxis after taking amoxicillin. Which of these regimens is the most suitable for him?",
+   "correct": "PPI, clarithromycin and metronidazole",
+   "wrong": [
+    {
+     "t": "PPI, clarithromycin and ampicillin",
+     "why": "Ampicillin is also a penicillin and can cause another anaphylactic reaction."
+    },
+    {
+     "t": "PPI, amoxicillin and metronidazole",
+     "why": "This is a recognized regimen, but it contains amoxicillin."
+    },
+    {
+     "t": "PPI and clarithromycin as dual therapy",
+     "why": "One antibiotic is not enough and encourages resistance."
+    }
+   ],
+   "why": "The three classic regimens combine a PPI with two of these: amoxicillin, clarithromycin and metronidazole. A patient with a penicillin allergy receives the pair without amoxicillin, which is clarithromycin with metronidazole.",
+   "key": "Penicillin allergy: replace amoxicillin with metronidazole.",
+   "slides": [
+    57
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p036d"
+   ],
+   "note": "The ACG 2024 guideline prefers bismuth quadruple therapy, which also contains no penicillin."
+  },
+  {
+   "stem": "A 29-year-old woman with rheumatoid arthritis takes naproxen and has had a gastric ulcer. She tells you that she is trying to become pregnant. Which ulcer drug must be avoided?",
+   "correct": "Misoprostol",
+   "wrong": [
+    {
+     "t": "Sucralfate",
+     "why": "It acts locally on the ulcer and is hardly absorbed. It does not cause abortion."
+    },
+    {
+     "t": "Famotidine",
+     "why": "This H2 blocker does not stimulate the uterus."
+    },
+    {
+     "t": "Omeprazole",
+     "why": "This PPI does not stimulate the uterus and is used in pregnancy when needed."
+    }
+   ],
+   "why": "Misoprostol is a prostaglandin analogue. It protects the stomach from NSAIDs, but prostaglandins also make the uterus contract, so it can cause abortion. Diarrhea is its other important side effect.",
+   "key": "Misoprostol = prevents NSAID ulcers, but causes diarrhea and abortion. Never in pregnancy.",
+   "slides": [
+    49,
+    50
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p035e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old woman has taken high-dose ibuprofen for 3 months for knee pain. Endoscopy shows a gastric ulcer, and tests for H. pylori are negative. Which mechanism best explains her ulcer?",
+   "correct": "Loss of prostaglandins that maintain mucus and bicarbonate",
+   "wrong": [
+    {
+     "t": "Excess gastrin that increases the number of parietal cells",
+     "why": "This is Zollinger-Ellison syndrome, which causes only 1-3% of ulcers."
+    },
+    {
+     "t": "Production of ammonia that damages the surface epithelium",
+     "why": "This is how urease-producing H. pylori works, and her tests are negative."
+    },
+    {
+     "t": "Increased vagal activity that raises the basal acid output",
+     "why": "This belongs to Cushing's ulcers after head injury, not to NSAID use."
+    }
+   ],
+   "why": "Prostaglandins keep up mucus, bicarbonate, mucosal blood flow and epithelial renewal, and they also reduce acid. NSAIDs block their production, so the defense becomes weak and normal acid can make an ulcer.",
+   "key": "NSAID ulcer = less prostaglandin = weaker mucosal defense.",
+   "slides": [
+    12,
+    13,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p035g"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man is in the ICU after a road accident with severe head trauma. On day 3 there is blood in the nasogastric tube. Endoscopy shows acute ulcers in the stomach. What are these ulcers called?",
+   "correct": "Cushing's ulcers",
+   "wrong": [
+    {
+     "t": "Curling's ulcers",
+     "why": "These acute ulcers occur in patients with severe burns."
+    },
+    {
+     "t": "Forrest III ulcers",
+     "why": "This is an endoscopic grade for an ulcer with a clean base, not a cause."
+    },
+    {
+     "t": "Marjolin's ulcers",
+     "why": "This is a skin cancer that grows in an old burn scar or chronic wound."
+    }
+   ],
+   "why": "Acute ulcers after head trauma are Cushing's ulcers. They are linked to increased gastrin and gastric acid. Curling's ulcers follow severe burns. Prophylaxis with antisecretory drugs or sucralfate lowers the rate of stress ulcers in the ICU.",
+   "key": "Cushing = head (cushion for the head). Curling = burns (curling iron).",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p089a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has taken ketoprofen for 2 weeks for a toothache. He suddenly develops severe epigastric pain that spreads over the whole abdomen within 2 hours. He lies still with a rigid, tender abdomen. Pulse is 118/min. What is the most likely diagnosis?",
+   "correct": "Perforated duodenal ulcer",
+   "wrong": [
+    {
+     "t": "Penetrating gastric ulcer",
+     "why": "Penetration into the pancreas gives constant pain going to the back, without sudden generalized rigidity."
+    },
+    {
+     "t": "Gastric outlet obstruction",
+     "why": "This gives repeated vomiting of old food and visible peristalsis, not peritonitis."
+    },
+    {
+     "t": "Acute gallstone pancreatitis",
+     "why": "The pain goes to the back and eases on leaning forward. Board-like rigidity at the onset is unusual."
+    }
+   ],
+   "why": "Sudden severe epigastric pain in an NSAID user that quickly becomes generalized with rigidity means that an ulcer has perforated and caused peritonitis. Perforation, bleeding, penetration and obstruction are the main complications of PUD. Perforation still needs surgery.",
+   "key": "NSAID + sudden epigastric pain + rigid abdomen = perforated peptic ulcer.",
+   "slides": [
+    62,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p054c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man has endoscopy for melena. A gastric ulcer is seen that is not actively bleeding. Which appearance of the ulcer carries the highest risk of rebleeding?",
+   "correct": "A visible vessel in the ulcer base",
+   "wrong": [
+    {
+     "t": "A clot that adheres to the base",
+     "why": "This is Forrest IIb, with a risk of about 22%."
+    },
+    {
+     "t": "A flat pigmented spot in the base",
+     "why": "This is Forrest IIc, with a risk of about 10%."
+    },
+    {
+     "t": "A clean base with white exudate",
+     "why": "This is Forrest III, with a risk of only about 5%."
+    }
+   ],
+   "why": "A non-bleeding visible vessel is Forrest IIa. Without endoscopic treatment about 43% of these ulcers bleed again, so they need therapy such as epinephrine injection with a heater probe or clips. Only active bleeding (Forrest I, about 55%) is worse.",
+   "key": "Rebleeding risk: active bleeding 55% > visible vessel 43% > clot 22% > flat spot 10% > clean base 5%.",
+   "slides": [
+    68,
+    69,
+    70
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with a bleeding duodenal ulcer receives a high-dose IV proton pump inhibitor. What is the main reason for keeping her gastric pH above 6 during the first days?",
+   "correct": "To keep platelet plugs from breaking down",
+   "wrong": [
+    {
+     "t": "To kill Helicobacter pylori in the mucus",
+     "why": "Acid suppression alone does not kill the bacterium. Antibiotics are needed."
+    },
+    {
+     "t": "To lower the blood flow to the ulcer base",
+     "why": "This is an effect of vasoconstrictors such as epinephrine, not of acid suppression."
+    },
+    {
+     "t": "To speed up the emptying of the stomach",
+     "why": "PPIs have no prokinetic effect."
+    }
+   ],
+   "why": "Clotting works poorly in acid. At pH 6 most platelet aggregates dissolve within minutes, at pH 5.4 aggregation stops, and at pH 4 pepsin digests the fibrin clot. High-dose PPI keeps the pH high, so the clot on the ulcer stays in place.",
+   "key": "Bleeding ulcer: PPI keeps pH above 6, so platelets aggregate and the clot is stable.",
+   "slides": [
+    65,
+    66,
+    67
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p033c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has mild dyspepsia without weight loss, anemia or vomiting. You want to test her for H. pylori without endoscopy. Which test is suitable to detect an active infection?",
+   "correct": "Stool antigen test",
+   "wrong": [
+    {
+     "t": "Rapid urease test",
+     "why": "This needs a gastric biopsy taken at endoscopy."
+    },
+    {
+     "t": "Mucosal histology",
+     "why": "This also needs a biopsy taken at endoscopy."
+    },
+    {
+     "t": "Gastric biopsy culture",
+     "why": "This is invasive too. It is used mainly to test antibiotic sensitivity."
+    }
+   ],
+   "why": "H. pylori tests are divided into invasive (rapid urease test, histology, culture, PCR on biopsy) and non-invasive (urea breath test, stool antigen, serology). Stool antigen and the breath test show a current infection. Serology can stay positive after cure.",
+   "key": "Non-invasive H. pylori tests: urea breath test, stool antigen, serology. The rapid urease test needs a biopsy.",
+   "slides": [
+    29,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p036f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old man takes warfarin and had a bleeding ulcer 2 years ago. He now needs daily naproxen for severe arthritis, because other treatments failed. He has no abdominal symptoms. What is the best plan for his stomach?",
+   "correct": "Start a proton pump inhibitor on the first day",
+   "wrong": [
+    {
+     "t": "Start a proton pump inhibitor when pain appears",
+     "why": "Most patients with NSAID complications have no warning symptoms, so waiting is unsafe."
+    },
+    {
+     "t": "Give an antacid only on days with dyspepsia",
+     "why": "Occasional antacids do not prevent NSAID ulcers or bleeding."
+    },
+    {
+     "t": "Repeat the upper endoscopy every six months",
+     "why": "Endoscopy finds ulcers but does not prevent them."
+    }
+   ],
+   "why": "He has several risk factors: age over 60, a previous ulcer bleed, an anticoagulant and daily NSAID use. These patients should receive prophylaxis. More than half of NSAID-associated GI events come without earlier symptoms.",
+   "key": "Give ulcer prophylaxis with an NSAID if: age over 60, past ulcer or bleed, steroids, anticoagulants, serious illness.",
+   "slides": [
+    61,
+    71,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man with chronic dyspepsia has H. pylori infection. He asks why he should be treated when his symptoms are mild. Untreated infection increases the risk of which malignancy?",
+   "correct": "Gastric MALT lymphoma",
+   "wrong": [
+    {
+     "t": "Esophageal adenocarcinoma",
+     "why": "This is linked to long-standing reflux and Barrett's esophagus, not to H. pylori."
+    },
+    {
+     "t": "Pancreatic adenocarcinoma",
+     "why": "The main links are smoking, chronic pancreatitis and family history."
+    },
+    {
+     "t": "Hepatocellular carcinoma",
+     "why": "This is linked to cirrhosis and to hepatitis B and C."
+    }
+   ],
+   "why": "H. pylori can cause gastritis, atrophic gastritis, gastric and duodenal ulcers, gastric cancer and MALT lymphoma. This is one reason to treat the infection when it is found.",
+   "key": "H. pylori: gastritis, ulcers, gastric cancer and MALT lymphoma.",
+   "slides": [
+    31,
+    63
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p039b-24"
+   ],
+   "note": ""
+  }
+ ]
+}

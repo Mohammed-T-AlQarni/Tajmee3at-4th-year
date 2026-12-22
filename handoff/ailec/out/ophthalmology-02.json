@@ -1,0 +1,430 @@
+{
+ "lecture_id": "ophthalmology-02",
+ "title": "Ophthalmology history and examination",
+ "slide_count": 97,
+ "questions": [
+  {
+   "stem": "A 60-year-old smoker has a mass at the top of the right lung. His right upper lid droops by about 2 mm and his right pupil is smaller than the left, more clearly in dim light. Loss of nerve supply to which muscle explains the lid finding?",
+   "correct": "Müller muscle",
+   "wrong": [
+    {
+     "t": "Levator muscle",
+     "why": "It is supplied by the third nerve; its paralysis gives a marked ptosis, not a mild one with a small pupil."
+    },
+    {
+     "t": "Orbicularis oculi",
+     "why": "It closes the lids and is supplied by the seventh nerve; its weakness leaves the eye open."
+    },
+    {
+     "t": "Superior rectus",
+     "why": "It moves the eyeball up and does not raise the lid."
+    }
+   ],
+   "why": "Mild ptosis with miosis on the same side is Horner syndrome, caused by loss of the sympathetic supply. The Müller muscle is supplied by sympathetic nerves and gives only about 2 mm of lid elevation. The pupil is small because the dilator pupillae is also sympathetic.",
+   "key": "Horner = sympathetic loss: mild ptosis (Müller muscle) + miosis (dilator pupillae).",
+   "slides": [
+    6,
+    11,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p129a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man has vertical double vision after a head injury, worst when he walks down stairs. When his right eye is turned towards the nose, it cannot move down. Which muscle is weak?",
+   "correct": "Right superior oblique",
+   "wrong": [
+    {
+     "t": "Right inferior rectus",
+     "why": "It lowers the eye mainly when the eye is turned outwards, not towards the nose."
+    },
+    {
+     "t": "Right inferior oblique",
+     "why": "It elevates the eye; its weakness shows on looking up and in."
+    },
+    {
+     "t": "Right superior rectus",
+     "why": "It elevates the eye and is supplied by the third nerve."
+    }
+   ],
+   "why": "The superior oblique is tested by asking the patient to look down with the eye turned towards the nose. It is the only extraocular muscle supplied by the trochlear nerve. The lecture lists its actions as depression, abduction and intorsion.",
+   "key": "Trochlear nerve (IV) = superior oblique: trouble looking down and in, for example on stairs.",
+   "slides": [
+    25,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old diabetic man wakes with horizontal double vision that is worse when he looks to the left. His left eye turns slightly inwards and cannot move outwards past the midline. Both pupils and lids are normal. Which nerve is affected?",
+   "correct": "Abducent nerve",
+   "wrong": [
+    {
+     "t": "Trochlear nerve",
+     "why": "It supplies the superior oblique and gives vertical, not horizontal, double vision."
+    },
+    {
+     "t": "Oculomotor nerve",
+     "why": "It supplies the medial rectus; its palsy leaves the eye turned out, often with ptosis."
+    },
+    {
+     "t": "Trigeminal nerve",
+     "why": "It carries sensation of the cornea and lid and moves no eye muscle."
+    }
+   ],
+   "why": "Failure of the left eye to move outwards means a weak left lateral rectus. This muscle is supplied by the abducent nerve and its only action is abduction. The medial rectus is then unopposed, so the eye turns in.",
+   "key": "Cannot abduct + eye turned in = lateral rectus, abducent nerve (VI).",
+   "slides": [
+    25,
+    39,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-ophthalmology-09",
+    "b3-p138b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old woman has mildly reduced vision in one eye. In dim light, both pupils are round and equal, and each one constricts when a pen light shines on it. Which part of the pupil examination will best show a mild optic nerve lesion on one side?",
+   "correct": "Swinging light test",
+   "wrong": [
+    {
+     "t": "Direct light response",
+     "why": "A mildly damaged nerve may still give constriction, so this step alone can look normal."
+    },
+    {
+     "t": "Accommodation response",
+     "why": "It tests constriction with a near object, not the difference between the two optic nerves."
+    },
+    {
+     "t": "Consensual light response",
+     "why": "It checks the opposite pupil once; it does not compare the two eyes with each other."
+    }
+   ],
+   "why": "Swinging the light from one eye to the other compares the two optic nerves directly. When the light reaches the affected eye, both pupils receive a weaker signal and dilate instead of constrict. This finding is a relative afferent pupillary defect (RAPD).",
+   "key": "Pupil test for optic nerve disease = swinging light test, looking for RAPD.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man has blurred vision in one eye. When a light is moved from his right eye to his left eye, both pupils dilate. When it is moved back to the right eye, both pupils constrict. Where is the lesion?",
+   "correct": "Left optic nerve",
+   "wrong": [
+    {
+     "t": "Right optic nerve",
+     "why": "Both pupils constrict when the light is on the right eye, so this nerve carries a good signal."
+    },
+    {
+     "t": "Left oculomotor nerve",
+     "why": "This would give a fixed large left pupil, while the right pupil would still react to light in either eye."
+    },
+    {
+     "t": "Left sympathetic nerves",
+     "why": "This gives a small left pupil that still constricts to light."
+    }
+   ],
+   "why": "Dilatation when light falls on the left eye is paradoxical and means a left RAPD. The left optic nerve sends less light signal to the brain, so both pupils relax. The motor pathway is intact, because both pupils constrict well when the right eye is lit.",
+   "key": "RAPD: the pupils dilate when light shines on the eye with the diseased optic nerve.",
+   "slides": [
+    31,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p129c",
+    "b3-p133c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 4-year-old girl is examined for a possible squint. When the left eye is covered, the right eye moves outwards to look at the target. When the right eye is covered, the left eye does not move. What does she have?",
+   "correct": "Right esotropia",
+   "wrong": [
+    {
+     "t": "Right exotropia",
+     "why": "The right eye would sit turned out and would move inwards to look at the target."
+    },
+    {
+     "t": "Right esophoria",
+     "why": "A phoria is hidden while both eyes are open and shows only when that same eye is covered and uncovered."
+    },
+    {
+     "t": "Right hypertropia",
+     "why": "The right eye would sit too high and would move downwards to look at the target."
+    }
+   ],
+   "why": "In the cover test we cover the straight eye and watch the other eye. Movement of the uncovered eye to fix the target means a tropia. This eye moved outwards, so it was turned in before, which is esotropia.",
+   "key": "Cover one eye, watch the other: it moves out = esotropia, moves in = exotropia.",
+   "slides": [
+    41,
+    42,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman woke with weakness of the left side of the face. She cannot close her left eye, and the lower part of the cornea is dry. Which muscle has failed, and which nerve supplies it?",
+   "correct": "Orbicularis oculi, facial nerve",
+   "wrong": [
+    {
+     "t": "Levator muscle, oculomotor nerve",
+     "why": "This muscle opens the upper lid; its failure causes ptosis, not an open eye."
+    },
+    {
+     "t": "Orbicularis oculi, trigeminal nerve",
+     "why": "The muscle is correct, but the fifth nerve gives sensation (V1), not lid closure."
+    },
+    {
+     "t": "Müller muscle, sympathetic nerves",
+     "why": "This muscle helps to keep the lid open; its failure gives a mild ptosis."
+    }
+   ],
+   "why": "Facial weakness with an eye that cannot close is Bell's palsy with lagophthalmos. The orbicularis oculi is the sphincter muscle that closes the eyelids. It is supplied by the seventh nerve, while V1 supplies the sensation.",
+   "key": "VII closes the eye (orbicularis), III opens it (levator), sympathetic adds 2 mm (Müller).",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 6-week-old boy has had a watery, sticky left eye since birth. The conjunctiva is white and the cornea is clear and of normal size. Pressing over the lacrimal sac brings back mucus from the punctum. Where is the blockage most likely?",
+   "correct": "Valve of Hasner",
+   "wrong": [
+    {
+     "t": "Upper punctum",
+     "why": "Mucus comes back through the punctum, so it is open."
+    },
+    {
+     "t": "Common canaliculus",
+     "why": "It lies before the sac; a block here would stop the sac contents from coming back."
+    },
+    {
+     "t": "Valve of Rosenmuller",
+     "why": "It is the flap at the entry to the sac that prevents reflux of tears; it is not the usual blocked site."
+    }
+   ],
+   "why": "Watering from birth with a quiet eye and reflux from the sac suggests congenital nasolacrimal duct obstruction. The most common site is the lower end of the duct, at the valve of Hasner. The duct opens there into the inferior nasal meatus.",
+   "key": "Congenital nasolacrimal duct obstruction: block at the valve of Hasner, inferior meatus.",
+   "slides": [
+    3
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has burning eyes that are worse in air conditioning. His tears evaporate quickly because the outer oily layer of the tear film is poor. Which structures produce this layer?",
+   "correct": "Meibomian glands",
+   "wrong": [
+    {
+     "t": "Lacrimal glands",
+     "why": "They produce the middle aqueous layer and reflex tears."
+    },
+    {
+     "t": "Conjunctival goblet cells",
+     "why": "They produce the inner mucin layer, which lies on the cornea."
+    },
+    {
+     "t": "Small conjunctival glands",
+     "why": "They give the basic tear secretion, not the oily layer."
+    }
+   ],
+   "why": "The tear film has three layers. The outer lipid layer comes from the Meibomian glands in the lids and slows evaporation. The aqueous layer comes from the lacrimal glands and the mucin from the goblet cells.",
+   "key": "Tear film: lipid = Meibomian, aqueous = lacrimal, mucin = goblet cells.",
+   "slides": [
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 32-year-old man with mouth and genital ulcers has a painful red eye and photophobia. You suspect inflammation of the iris and examine him at the slit lamp. Which finding supports this diagnosis?",
+   "correct": "Specks and haze in the anterior chamber",
+   "wrong": [
+    {
+     "t": "Follicles and watery discharge of the lids",
+     "why": "This is viral conjunctivitis, which does not usually cause strong photophobia."
+    },
+    {
+     "t": "Green staining of the corneal surface",
+     "why": "This shows loss of corneal epithelium, for example in an abrasion."
+    },
+    {
+     "t": "Spoke-like opacities in the lens cortex",
+     "why": "This is a cortical cataract, which is painless and gives no redness."
+    }
+   ],
+   "why": "The specks are cells: they look like dust in the light of a projector in a dark room. The haze of the beam itself is flare. Together they mean anterior uveitis, which is common in Behcet disease.",
+   "key": "Cells (dust specks) + flare (haze in the beam) = anterior uveitis.",
+   "slides": [
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p007a",
+    "b3-p136a-6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman was scratched in the eye by her baby. A drop of fluorescein is placed and the slit lamp is ready. Which setting of the slit lamp will make the corneal epithelial defect stand out?",
+   "correct": "Cobalt blue filter",
+   "wrong": [
+    {
+     "t": "Narrow white slit",
+     "why": "It gives a section of the cornea and the chamber depth, but the dye does not glow."
+    },
+    {
+     "t": "Wide white slit",
+     "why": "It gives a general view of the surface; a small epithelial defect is easy to miss."
+    },
+    {
+     "t": "Highest magnification",
+     "why": "It enlarges details, but without blue light the stained area does not stand out."
+    }
+   ],
+   "why": "Fluorescein collects where the epithelium is missing and glows bright green in blue light. The cobalt blue filter is one of the three useful features of the slit lamp. The other two are magnification and three-dimensional information.",
+   "key": "Fluorescein + cobalt blue light = shows corneal epithelial defects in green.",
+   "slides": [
+    47,
+    50
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man comes for eye pressure screening. He is very afraid of anything touching his eye and refuses anaesthetic drops. Which method can measure his pressure without contact with the cornea?",
+   "correct": "Air-puff tonometer",
+   "wrong": [
+    {
+     "t": "Goldmann tonometer",
+     "why": "It is an applanation method: a prism flattens the cornea by touching it."
+    },
+    {
+     "t": "Perkins tonometer",
+     "why": "It is also applanation with contact, listed together with the Goldmann."
+    },
+    {
+     "t": "Schiotz tonometer",
+     "why": "It is an indentation method: it rests on the cornea and presses it."
+    }
+   ],
+   "why": "The non-contact methods in the lecture are the air-puff tonometer and the ocular response analyzer. They use air, so no drops are needed. Goldmann and Perkins touch the cornea by applanation, and Schiotz by indentation.",
+   "key": "Applanation: Goldmann, Perkins. Indentation: Schiotz. No contact: air-puff.",
+   "slides": [
+    59
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-ophthalmology-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A student uses the direct ophthalmoscope on a patient's right eye. The pupils have not been dilated and the room is dark. Which technique is correct?",
+   "correct": "Right eye, right hand, smallest aperture",
+   "wrong": [
+    {
+     "t": "Left eye, left hand, smallest aperture",
+     "why": "The aperture is right, but the left eye and hand are used for the patient's left eye."
+    },
+    {
+     "t": "Right eye, right hand, largest aperture",
+     "why": "The largest aperture is for a dilated pupil."
+    },
+    {
+     "t": "Left eye, right hand, largest aperture",
+     "why": "The examiner's eye and hand must match the patient's side, and the pupil is not dilated."
+    }
+   ],
+   "why": "The examiner uses the same side as the patient: right eye and right hand for the right eye. The smallest aperture is used for an undilated eye and the largest for a dilated eye. The red reflex is found from a distance and followed in towards the nose.",
+   "key": "Direct ophthalmoscope: right-right-right; small aperture for a small pupil.",
+   "slides": [
+    61
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man has a tiny retinal scar in the right eye, about 3 mm to the temporal side of the optic disc and level with it. The rest of the retina is normal. What will he lose in this eye?",
+   "correct": "Sharp central vision",
+   "wrong": [
+    {
+     "t": "Vision in dim light",
+     "why": "This depends on the rods, which are in the peripheral retina."
+    },
+    {
+     "t": "Upper outer side vision",
+     "why": "This needs damage in the periphery of the retina, away from the macula."
+    },
+    {
+     "t": "Pupil response to light",
+     "why": "A tiny scar leaves most of the retina and the whole optic nerve working."
+    }
+   ],
+   "why": "The optic disc is 1.5 mm wide and the fovea lies about 2 disc diameters to its temporal side, so about 3 mm away. The scar is therefore on the fovea. The fovea contains only cones and gives the central and sharpest vision.",
+   "key": "Fovea: 2 disc diameters temporal to the disc, only cones, sharpest vision.",
+   "slides": [
+    19,
+    20,
+    63
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 22-year-old man wants refractive surgery and asks which part of the eye bends the light most. Which structure provides most of the refractive power of the eye?",
+   "correct": "Cornea",
+   "wrong": [
+    {
+     "t": "Lens",
+     "why": "It gives only about 15 dioptres; its special role is changing focus for near objects."
+    },
+    {
+     "t": "Vitreous",
+     "why": "It is a clear gel that fills the space between the lens and the retina."
+    },
+    {
+     "t": "Aqueous",
+     "why": "It fills the anterior and posterior chambers and is made by the ciliary body."
+    }
+   ],
+   "why": "The cornea is protective, transparent and gives most of the refractive power of the eye. The lens adds about 15 dioptres. This is why a change in the corneal curvature can correct a refractive error.",
+   "key": "Cornea = most of the refractive power; lens = about 15 D plus accommodation.",
+   "slides": [
+    9,
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

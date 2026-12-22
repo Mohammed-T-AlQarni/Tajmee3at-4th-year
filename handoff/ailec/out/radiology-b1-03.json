@@ -1,0 +1,493 @@
+{
+ "lecture_id": "radiology-b1-03",
+ "title": "CVS imaging (part 1)",
+ "slide_count": 59,
+ "questions": [
+  {
+   "stem": "A 59-year-old man with long-standing hypertension has a PA chest X-ray. The first bump on the left side of the mediastinum measures 43 mm from the edge of the tracheal air column (normal <35 mm). The lungs are clear. Which structure is enlarged?",
+   "correct": "Aortic arch",
+   "wrong": [
+    {
+     "t": "Pulmonary trunk",
+     "why": "This is the second bump, just below the aortic knob on the left border."
+    },
+    {
+     "t": "Left atrium",
+     "why": "Its appendage forms a short segment below the pulmonary artery and is normally flat."
+    },
+    {
+     "t": "Vena cava",
+     "why": "The superior vena cava lies on the right border of the mediastinum."
+    }
+   ],
+   "why": "The first bump on the left is the aortic knob, which is the end of the arch seen from the front. It should measure less than 35 mm. It becomes larger with raised pressure (as in this patient), raised flow or disease of the aortic wall.",
+   "key": "Left border from top: aortic knob, main pulmonary artery, left atrial appendage, left ventricle.",
+   "slides": [
+    13,
+    36,
+    37
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p005-q10",
+    "pr-rad1-p009-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man has a routine PA chest X-ray, which is normal. A student traces the smooth convex line of the right heart border, from the superior vena cava down to the diaphragm. Which chamber forms this border?",
+   "correct": "Right atrium",
+   "wrong": [
+    {
+     "t": "Right ventricle",
+     "why": "It lies in front, behind the sternum, and does not form a border on the PA view."
+    },
+    {
+     "t": "Left atrium",
+     "why": "It lies at the back; it can add a second line on the right only when it is enlarged."
+    },
+    {
+     "t": "Left ventricle",
+     "why": "It forms the lower left border and the apex."
+    }
+   ],
+   "why": "On a normal PA film the right border is made by the superior vena cava above and the right atrium below, with a small part of the inferior vena cava at the diaphragm. The aortic knob is on the left side.",
+   "key": "Right heart border = SVC, right atrium, IVC. Aortic knob is never part of it.",
+   "slides": [
+    11,
+    19,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p005-q10",
+    "pr-rad1-p009-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old woman has swollen legs. On her erect PA chest X-ray, taken in full inspiration, the widest part of the heart measures 17 cm and the widest inner part of the chest measures 29 cm. What does this measurement show?",
+   "correct": "The heart is enlarged",
+   "wrong": [
+    {
+     "t": "The heart size is normal",
+     "why": "A normal ratio on a PA film is below 50%; here it is about 59%."
+    },
+    {
+     "t": "The heart is unusually small",
+     "why": "A small heart gives a low ratio, as in severe emphysema."
+    },
+    {
+     "t": "The view does not allow a measure",
+     "why": "An erect PA film in full inspiration is the correct view for this ratio."
+    }
+   ],
+   "why": "The cardiothoracic ratio is the heart width divided by the chest width: 17/29 is about 0.59. In an adult it should be less than 50% on a PA film. It is the first thing to check when you read a chest X-ray for heart disease.",
+   "key": "Cardiothoracic ratio on PA film: normal <50%.",
+   "slides": [
+    3,
+    30,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p019-q58"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman has a diastolic murmur at the apex and mild breathlessness. Echocardiography shows early mitral stenosis with a large left atrium. Her PA chest X-ray shows a normal cardiothoracic ratio. What is the best explanation?",
+   "correct": "A wide heart needs a large ventricle",
+   "wrong": [
+    {
+     "t": "The left atrium is not in contact with lung",
+     "why": "The atrium touches the lung, and its enlargement can give a double right border."
+    },
+    {
+     "t": "The heart shrinks when the inflow is low",
+     "why": "The heart does not become smaller; the ventricles just stay normal in size."
+    },
+    {
+     "t": "The X-ray was taken in an expiration phase",
+     "why": "Expiration makes the heart look larger, not normal."
+    }
+   ],
+   "why": "The heart shadow becomes wide mostly when a ventricle enlarges. Isolated enlargement of an atrium does not change the ratio much. This is why the heart usually looks normal in size in early mitral stenosis, although the left atrium is big.",
+   "key": "Early mitral stenosis: big left atrium, normal heart size.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Four patients have chronic valve disease of similar severity, and their heart muscle has not failed yet. Which patient is expected to have the largest heart on a PA chest X-ray?",
+   "correct": "A man with aortic regurgitation",
+   "wrong": [
+    {
+     "t": "A man with aortic valve stenosis",
+     "why": "The ventricle thickens first, so the heart is usually normal in size until it fails."
+    },
+    {
+     "t": "A woman with pulmonic stenosis",
+     "why": "This is also a pressure overload, which causes hypertrophy before dilatation."
+    },
+    {
+     "t": "A woman with mitral stenosis",
+     "why": "The left atrium enlarges, but the ventricles and the ratio usually stay normal."
+    }
+   ],
+   "why": "Volume overload makes chambers much larger than pressure overload. A leaking valve sends blood back, so the left ventricle dilates. Stenotic valves make the ventricle thick, and the heart looks enlarged only when it decompensates.",
+   "key": "Regurgitation (volume) = big heart. Stenosis (pressure) = thick wall, normal size at first.",
+   "slides": [
+    31,
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman has breathlessness on effort. On her PA chest X-ray a line is drawn from the apex of the left ventricle to the aortic knob. The bump just below the knob bulges beyond this line. The central vessels are large and the outer lung vessels are thin. What is the most likely cause?",
+   "correct": "Raised pulmonary artery pressure",
+   "wrong": [
+    {
+     "t": "Narrowing of the pulmonary artery",
+     "why": "A small pulmonary artery lies more than 15 mm inside the line, as in tetralogy of Fallot."
+    },
+    {
+     "t": "Enlargement of the left ventricle",
+     "why": "This pushes the line outward, so the pulmonary artery lies far from it."
+    },
+    {
+     "t": "Widening of the aortic knob",
+     "why": "A large knob also pushes the line away; it does not make the second bump bulge."
+    }
+   ],
+   "why": "The second bump is the main pulmonary artery. Normally it touches the tangent line or lies up to 15 mm inside it. It projects beyond the line when pressure or flow is raised. Thin outer vessels show that pressure is the cause, as in pulmonary arterial hypertension.",
+   "key": "Main pulmonary artery beyond the tangent = raised pressure or flow.",
+   "slides": [
+    38,
+    39,
+    40,
+    41,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p003-q2",
+    "pr-rad1-p004-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy becomes blue when he cries and then squats. On his chest X-ray the left heart border is hollow just below the aortic knob. The main pulmonary artery lies 26 mm inside the line from the knob to the apex (normal 0-15 mm). Which diagnosis fits best?",
+   "correct": "Tetralogy of Fallot",
+   "wrong": [
+    {
+     "t": "Atrial septal defect",
+     "why": "More blood flows to the lungs, so the main pulmonary artery bulges."
+    },
+    {
+     "t": "Aortic regurgitation",
+     "why": "The left ventricle enlarges and pushes the line away, but the child would not be cyanosed."
+    },
+    {
+     "t": "Pulmonary hypertension",
+     "why": "Raised pressure makes the main pulmonary artery project beyond the line."
+    }
+   ],
+   "why": "A distance of more than 15 mm means that the pulmonary artery is small, or that a big ventricle or aortic knob pushes the line away. In a cyanotic child the artery itself is small. Tetralogy of Fallot and truncus arteriosus are the two examples in the slides.",
+   "key": "Hollow pulmonary artery segment + cyanosis = tetralogy of Fallot (or truncus).",
+   "slides": [
+    39,
+    40,
+    42,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman with kidney failure has increasing breathlessness and faint heart sounds. Her PA chest X-ray shows a very wide heart with smooth, sagging sides and a narrow top. The lung vessels look normal. What is the most likely diagnosis?",
+   "correct": "Pericardial effusion",
+   "wrong": [
+    {
+     "t": "Dilated cardiomyopathy",
+     "why": "It also gives a large heart, but the normal heart shape is kept."
+    },
+    {
+     "t": "Aortic valve stenosis",
+     "why": "The heart is usually normal in size until the ventricle fails."
+    },
+    {
+     "t": "Pulmonary hypertension",
+     "why": "It gives large central pulmonary arteries and thin outer vessels."
+    }
+   ],
+   "why": "A flask-shaped heart with normal lung vessels suggests fluid around the heart. The main differentials for a large heart with normal vascularity are effusion, cardiomyopathy and volume overload. Shape is the clue: flask in effusion, normal shape in cardiomyopathy.",
+   "key": "Flask (water-bottle) heart + normal lung vessels = pericardial effusion.",
+   "slides": [
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p022-q67",
+    "pr-rad1-p033-q21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man has breathlessness and a loud systolic murmur. The doctor wants to see the valve, measure the contractility of the ventricle and estimate the cardiac output, without any radiation. Which test should be requested?",
+   "correct": "Echocardiography",
+   "wrong": [
+    {
+     "t": "Coronary CT angiography",
+     "why": "It shows the coronary arteries well but uses radiation and contrast."
+    },
+    {
+     "t": "Cardiac catheterization",
+     "why": "It is invasive and uses radiation and contrast; it is mainly for coronary disease."
+    },
+    {
+     "t": "Myocardial SPECT scan",
+     "why": "It shows perfusion and viability, uses a radioactive tracer and does not show the valves."
+    }
+   ],
+   "why": "Echocardiography is ultrasound of the heart. It shows the valves and the structures inside the heart and gives function, such as contractility and cardiac output. Its weak points are the time and the experience that it needs.",
+   "key": "Valves and ventricular function without radiation = echocardiography.",
+   "slides": [
+    2,
+    4
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p007-q18",
+    "pr-rad1-p008-q23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man had an infarct last year and now has chest pain on effort. Before planning a bypass, the team wants to know if the weak area of muscle is still viable and if the ischemia is reversible. Which test answers this question best?",
+   "correct": "Rest and stress SPECT",
+   "wrong": [
+    {
+     "t": "Coronary calcium CT",
+     "why": "It measures calcified plaque in the arteries, not the state of the muscle."
+    },
+    {
+     "t": "PA and lateral X-ray",
+     "why": "It shows heart size and lung changes only."
+    },
+    {
+     "t": "Catheter angiography",
+     "why": "It shows the coronary lumen but not if the muscle is alive."
+    }
+   ],
+   "why": "Nuclear perfusion scans use a tracer that gives gamma rays. A defect that appears on stress and fills in at rest is reversible ischemia; a fixed defect suggests scar. Nuclear tests show mostly function, while CT and angiography show mostly anatomy.",
+   "key": "Viability and reversible ischemia = rest and stress nuclear perfusion (SPECT).",
+   "slides": [
+    2,
+    8,
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man has atypical chest pain and a low to moderate risk of coronary disease. The doctor wants to exclude coronary narrowing without an arterial puncture and also see plaques in the vessel wall. Which test is most suitable?",
+   "correct": "ECG-gated cardiac CT",
+   "wrong": [
+    {
+     "t": "Cardiac catheterization",
+     "why": "It is invasive; it is preferred when an intervention such as stenting is expected."
+    },
+    {
+     "t": "Resting echocardiogram",
+     "why": "It shows wall motion and valves but not the coronary lumen or wall."
+    },
+    {
+     "t": "Plain chest radiograph",
+     "why": "It can show heart size, but it does not show the coronary arteries."
+    }
+   ],
+   "why": "Cardiac CT is non-invasive and good for screening coronary disease. It shows both the lumen and lesions of the wall. The scan is timed with the ECG to avoid blur from heart movement. Its price is radiation and iodinated contrast.",
+   "key": "Non-invasive look at coronary lumen and wall = ECG-gated cardiac CT.",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 13-year-old girl had surgery for a complex congenital heart disease. She now needs a detailed study of the heart muscle, the chambers and the great vessels, without ionizing radiation. Echocardiography was not enough. What is a known drawback of the best next test?",
+   "correct": "Long scan time and high cost",
+   "wrong": [
+    {
+     "t": "High dose of ionizing radiation",
+     "why": "This is a drawback of CT, nuclear tests and catheterization, not of MRI."
+    },
+    {
+     "t": "Need for an arterial puncture",
+     "why": "This belongs to cardiac catheterization."
+    },
+    {
+     "t": "Poor view of the heart muscle",
+     "why": "MRI shows the myocardium, pericardium and intracardiac lesions very well."
+    }
+   ],
+   "why": "Cardiac MRI is the best test here: it is non-invasive and assesses complex congenital disease, myocardium and pericardium. It is slow and expensive, and it needs special equipment with ECG and respiratory gating.",
+   "key": "Cardiac MRI: best for complex congenital disease and myocardium; slow and expensive.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man had weakness of the right hand for 20 minutes yesterday. A bruit is heard on the left side of the neck. Which imaging test should be used first to estimate the degree of narrowing of the neck artery?",
+   "correct": "Colour Doppler ultrasound",
+   "wrong": [
+    {
+     "t": "Catheter angiography",
+     "why": "It is invasive and is kept for unclear cases or for treatment."
+    },
+    {
+     "t": "Contrast-enhanced MRA",
+     "why": "It is non-invasive but slower, more expensive and sensitive to movement."
+    },
+    {
+     "t": "CT angiography",
+     "why": "It gives a good roadmap but needs contrast and radiation; it often comes after ultrasound."
+    }
+   ],
+   "why": "Doppler ultrasound is non-invasive, real time and can be done at the bedside. It shows the wall and lumen and also measures flow speed, which gives the degree of carotid stenosis. Its weak points are that it depends on the operator and gives no full roadmap.",
+   "key": "Carotid stenosis: first test is Doppler ultrasound.",
+   "slides": [
+    51,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman has a painful swollen left calf and thigh 5 days after hip surgery. During the ultrasound, the common femoral artery and vein are seen side by side. When the probe is pressed down, the vein keeps its round shape. What does this finding mean?",
+   "correct": "The vein is filled with thrombus",
+   "wrong": [
+    {
+     "t": "The vein has a normal wall",
+     "why": "A normal vein flattens completely when the probe is pressed."
+    },
+    {
+     "t": "The valves are incompetent",
+     "why": "This is shown by reverse flow on Doppler, not by failure to flatten."
+    },
+    {
+     "t": "The artery is compressing it",
+     "why": "The artery lies beside the vein; it does not hold the vein open."
+    }
+   ],
+   "why": "Ultrasound with colour Doppler is the modality of choice for deep vein thrombosis. A healthy vein has low pressure and collapses under the probe. A vein that does not collapse contains a clot.",
+   "key": "DVT on ultrasound = a vein that cannot be compressed.",
+   "slides": [
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old man with diabetes and long-term dialysis has a cold foot and rest pain. A plain X-ray shows the leg arteries as dense white tubes. The team is thinking about CT angiography. Why may CT angiography be difficult to read in this patient?",
+   "correct": "Wall calcium hides the vessel lumen",
+   "wrong": [
+    {
+     "t": "Slow blood flow gives no signal at all",
+     "why": "Loss of signal from slow flow is a problem of some MRA methods, not of CTA."
+    },
+    {
+     "t": "The scan covers a short segment only",
+     "why": "Multislice CTA can cover long arterial segments, from aorta to feet."
+    },
+    {
+     "t": "The images cannot show the outer wall",
+     "why": "CTA does show structures outside the lumen; this is one of its advantages."
+    }
+   ],
+   "why": "CT angiography is non-invasive, gives an excellent roadmap and shows tissue outside the lumen. It is poor when calcification is extensive because calcium is as bright as contrast. It also needs a large volume of contrast and gives no flow data.",
+   "key": "CTA weak points: heavy calcification, large contrast volume, no hemodynamics.",
+   "slides": [
+    53,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman needs a study of her renal arteries. The doctor wants MR angiography that also gives information about the speed and direction of blood flow, without injecting contrast. Which technique should be used?",
+   "correct": "Phase contrast MRA",
+   "wrong": [
+    {
+     "t": "Time of flight MRA",
+     "why": "It also needs no contrast, but it shows mainly anatomy."
+    },
+    {
+     "t": "Gadolinium-enhanced MRA",
+     "why": "It shows anatomy in more detail but needs an injection."
+    },
+    {
+     "t": "Multislice CTA",
+     "why": "It uses X-rays and iodinated contrast and gives no flow data."
+    }
+   ],
+   "why": "There are two MRA methods without contrast: time of flight and phase contrast. Phase contrast is the one that gives hemodynamic data. All MRA methods are sensitive to movement, take a long time and are limited by metal stents.",
+   "key": "MRA with flow data = phase contrast.",
+   "slides": [
+    56,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has a pulsating abdominal mass. He has a fast helical scan of the abdomen after a large volume of contrast is injected into an arm vein. The computer builds 3D pictures of the aorta and iliac arteries. What is this study called?",
+   "correct": "CT angiography",
+   "wrong": [
+    {
+     "t": "CT venography",
+     "why": "The images are timed for the veins, for example to look for a venous clot."
+    },
+    {
+     "t": "MR angiography",
+     "why": "It uses a magnetic field and radio waves, not a helical X-ray scan."
+    },
+    {
+     "t": "DSA of the aorta",
+     "why": "A catheter is placed in the artery under fluoroscopy, and contrast is injected directly."
+    }
+   ],
+   "why": "CTA uses helical, multislice CT with a fast injection of contrast into a vein, timed for the arteries. It covers long segments such as the aorta to the feet, and the data are reconstructed in 3D. It shows the size and shape of an abdominal aortic aneurysm.",
+   "key": "Helical CT + IV contrast timed to the arteries + 3D reconstruction = CTA.",
+   "slides": [
+    50,
+    53,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p018-q55"
+   ],
+   "note": ""
+  }
+ ]
+}

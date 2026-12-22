@@ -1,0 +1,392 @@
+{
+ "lecture_id": "infectious-disease-04",
+ "title": "Respiratory viruses: COVID-19",
+ "slide_count": 63,
+ "questions": [
+  {
+   "stem": "A 54-year-old man has 6 days of fever, dry cough and increasing breathlessness. His brother has COVID-19. Chest CT shows bilateral peripheral ground-glass opacities. CRP is 60 mg/L. Which test confirms the diagnosis?",
+   "correct": "SARS-CoV-2 RT-PCR on respiratory samples",
+   "wrong": [
+    {
+     "t": "SARS-CoV-2 IgG antibodies in serum",
+     "why": "Antibodies appear later and show past infection or vaccination, not the present illness."
+    },
+    {
+     "t": "Repeat high-resolution CT of the chest",
+     "why": "CT shows a typical pattern but cannot prove which virus is the cause."
+    },
+    {
+     "t": "Bacterial culture of respiratory samples",
+     "why": "It looks for bacteria. SARS-CoV-2 is found by detecting its RNA."
+    }
+   ],
+   "why": "Fever, dry cough, breathlessness, a sick contact and bilateral ground-glass changes strongly suggest COVID-19. Laboratory confirmation needs a positive RT-PCR on upper or lower respiratory samples. CRP and imaging only support the diagnosis.",
+   "key": "COVID-19 is confirmed by RT-PCR, not by CT, X-ray or CRP.",
+   "slides": [
+    11,
+    12,
+    24,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p110a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 77-year-old woman with PCR-confirmed COVID-19 was admitted yesterday. Today she has ARDS and needs invasive mechanical ventilation. Her blood pressure is 110/70 mmHg. How is the severity of her disease classified?",
+   "correct": "Critical",
+   "wrong": [
+    {
+     "t": "Severe",
+     "why": "Severe means pneumonia with fast breathing, low saturation or respiratory distress, but without ARDS or ventilation."
+    },
+    {
+     "t": "Moderate",
+     "why": "Moderate disease in this protocol has symptoms without pneumonia or need for oxygen."
+    },
+    {
+     "t": "Mild",
+     "why": "Mild disease has symptoms such as fever only, with no need for oxygen."
+    }
+   ],
+   "why": "COVID-19 is critical when there is ARDS, respiratory failure requiring ventilation, sepsis or septic shock. She has two of these. Normal blood pressure does not lower the category, because one criterion is enough.",
+   "key": "COVID-19 + ARDS, ventilation, sepsis or septic shock = critical.",
+   "slides": [
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p096b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man with confirmed COVID-19 has fever, cough and breathlessness. Respiratory rate is 34/min and oxygen saturation is 87% on room air. Blood pressure is 128/76 mmHg. He improves on nasal oxygen and does not need ventilation. Which severity category fits him?",
+   "correct": "Severe",
+   "wrong": [
+    {
+     "t": "Critical",
+     "why": "This needs ARDS, ventilation, sepsis or septic shock. He has none of them."
+    },
+    {
+     "t": "Mild to moderate",
+     "why": "These patients have no pneumonia and do not need oxygen."
+    },
+    {
+     "t": "Asymptomatic",
+     "why": "He has fever, cough and breathlessness."
+    }
+   ],
+   "why": "He has signs of pneumonia together with a respiratory rate above 30/min and saturation below 90% on room air. Either one is enough for severe disease. He is not critical because he has no ARDS, ventilation or shock.",
+   "key": "Severe COVID-19: pneumonia + RR >30, or SpO2 <90% on room air, or severe distress.",
+   "slides": [
+    52
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p096b"
+   ],
+   "note": "The 90% limit is from the Saudi MoH protocol and WHO. NIH guidelines used SpO2 below 94%."
+  },
+  {
+   "stem": "A 69-year-old woman with diabetes and COPD has had fever, sore throat and cough for 2 days. COVID-19 PCR is positive. Oxygen saturation is 97% on room air and her chest is clear. Kidney and liver function are normal. Which treatment is most suitable at home?",
+   "correct": "Nirmatrelvir-ritonavir for 5 days",
+   "wrong": [
+    {
+     "t": "Oral dexamethasone for 10 days",
+     "why": "Steroids are for patients who need oxygen. She does not need it."
+    },
+    {
+     "t": "Tocilizumab as one IV infusion",
+     "why": "It is for rapid respiratory worsening in hospital, together with dexamethasone."
+    },
+    {
+     "t": "Oral oseltamivir for 5 days",
+     "why": "It acts on influenza neuraminidase and has no effect on SARS-CoV-2."
+    }
+   ],
+   "why": "She has mild disease, but age over 65, diabetes and COPD put her at high risk of progression. For such patients outside hospital, nirmatrelvir with ritonavir (Paxlovid) is considered, taken twice daily for 5 days.",
+   "key": "Mild COVID-19 + high risk, not in hospital = nirmatrelvir/ritonavir for 5 days.",
+   "slides": [
+    53,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with hypertension and high cholesterol has mild COVID-19 confirmed today. You plan to give nirmatrelvir with ritonavir for 5 days. Which of his regular medicines is the greatest concern for a drug interaction?",
+   "correct": "Simvastatin",
+   "wrong": [
+    {
+     "t": "Paracetamol",
+     "why": "It can be used for fever and has no important interaction with ritonavir."
+    },
+    {
+     "t": "Lisinopril",
+     "why": "It is not broken down by the liver enzymes that ritonavir blocks."
+    },
+    {
+     "t": "Metformin",
+     "why": "It is cleared by the kidneys, so ritonavir does not have this effect on it."
+    }
+   ],
+   "why": "Paxlovid has significant drug interactions, and statins are the example to remember. Ritonavir blocks the liver enzyme that breaks down simvastatin, so its level rises and muscle damage can follow. Stop the statin during the course.",
+   "key": "Before Paxlovid: check drug interactions, especially statins; also liver and kidney function.",
+   "slides": [
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man is admitted with COVID-19 pneumonia. Oxygen saturation is 86% on room air and 94% with 4 L/min of oxygen. He is stable and his kidney function is normal. Which drug treatment is recommended?",
+   "correct": "Remdesivir and dexamethasone",
+   "wrong": [
+    {
+     "t": "Remdesivir and tocilizumab",
+     "why": "Tocilizumab is added for rapid worsening, and it is given together with a steroid."
+    },
+    {
+     "t": "Oseltamivir and dexamethasone",
+     "why": "Oseltamivir treats influenza and does not act on SARS-CoV-2."
+    },
+    {
+     "t": "Paxlovid and tocilizumab",
+     "why": "Paxlovid is for mild disease outside hospital in high-risk patients."
+    }
+   ],
+   "why": "Low saturation with pneumonia makes this severe COVID-19. Intravenous remdesivir is started as early as possible. Systemic corticosteroids are given to all patients who need supplemental oxygen, for up to 10 days.",
+   "key": "COVID-19 needing oxygen = IV remdesivir + dexamethasone.",
+   "slides": [
+    52,
+    56,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man with COVID-19 pneumonia is receiving dexamethasone and remdesivir. Over 12 hours his oxygen need rises from 4 L/min to high-flow oxygen. CRP is 180 mg/L and there is no sign of bacterial infection. Which drug should be considered now?",
+   "correct": "Tocilizumab, single IV dose",
+   "wrong": [
+    {
+     "t": "Nirmatrelvir, oral for 5 days",
+     "why": "It is for early mild disease in high-risk patients outside hospital."
+    },
+    {
+     "t": "Rituximab, single IV dose",
+     "why": "It removes B cells and is not a treatment for COVID-19."
+    },
+    {
+     "t": "Zanamivir, inhaled for 5 days",
+     "why": "It is an influenza drug and can cause bronchospasm."
+    }
+   ],
+   "why": "Rapid respiratory worsening with high inflammatory markers suggests a strong cytokine response. The protocol advises considering one intravenous dose of tocilizumab together with dexamethasone.",
+   "key": "Rapid worsening on steroids in COVID-19 = consider tocilizumab with dexamethasone.",
+   "slides": [
+    54,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Four patients are admitted with COVID-19 on the same day. You want to find the one at high risk of developing cytokine storm. Which admission blood result meets the criteria?",
+   "correct": "Ferritin of 900 ug/L",
+   "wrong": [
+    {
+     "t": "CRP of 40 mg/L",
+     "why": "The limit for high risk is CRP above 75 mg/L."
+    },
+    {
+     "t": "LDH of 200 U/L",
+     "why": "The limit for high risk is LDH above 250."
+    },
+    {
+     "t": "White cells of 9 x10^9/L",
+     "why": "This is a normal white cell count and is not one of the criteria."
+    }
+   ],
+   "why": "One or more of three results marks high risk of cytokine storm: ferritin above 600 ug/L at presentation, LDH above 250, or CRP above 75 mg/L. Only the ferritin result is above its limit here.",
+   "key": "Cytokine storm risk: ferritin >600, LDH >250 or CRP >75.",
+   "slides": [
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A nurse leaves the room of a patient with COVID-19. She is wearing a gown, gloves, eye protection and an N95 respirator. Which item should she remove first?",
+   "correct": "Gloves",
+   "wrong": [
+    {
+     "t": "Gown",
+     "why": "It is the second item, removed after the gloves."
+    },
+    {
+     "t": "Eye protection",
+     "why": "It is removed after the gown and after hand hygiene."
+    },
+    {
+     "t": "N95 respirator",
+     "why": "It is the last item to be removed, followed by hand hygiene again."
+    }
+   ],
+   "why": "Gloves are the most contaminated item, so they come off first. The order is gloves, gown, hand hygiene, eye protection, mask or N95, then hand hygiene again. When putting equipment on, the gloves go on last.",
+   "key": "Removing PPE: gloves, gown, hand hygiene, eye protection, mask, hand hygiene.",
+   "slides": [
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man with suspected COVID-19 is about to be intubated in the emergency department. Which protection should the team use?",
+   "correct": "Airborne and contact precautions with an N95 respirator",
+   "wrong": [
+    {
+     "t": "Droplet and contact precautions with a surgical mask",
+     "why": "This is enough for routine care, but intubation produces aerosols."
+    },
+    {
+     "t": "Standard precautions only, until the PCR is positive",
+     "why": "Additional precautions start as soon as COVID-19 is suspected, without waiting for the PCR."
+    },
+    {
+     "t": "Protective isolation in a positive-pressure room",
+     "why": "Positive pressure would push the virus out to other areas."
+    }
+   ],
+   "why": "Droplet and contact precautions apply to all suspected cases, with airborne precautions added when needed. Intubation creates aerosols, so use a negative-pressure room if possible, N95, gown, gloves and eye protection.",
+   "key": "Suspected COVID-19: droplet + contact; add airborne (N95) for aerosol procedures.",
+   "slides": [
+    31,
+    39,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old camel owner from central Saudi Arabia has fever, cough and rapidly worsening breathlessness. Chest X-ray shows bilateral pneumonia and his creatinine is rising. SARS-CoV-2 and influenza PCR are negative. Which coronavirus is most likely?",
+   "correct": "MERS-CoV",
+   "wrong": [
+    {
+     "t": "SARS-CoV",
+     "why": "It appeared in China in 2002-2003 and is linked to bats and civet cats."
+    },
+    {
+     "t": "SARS-CoV-2",
+     "why": "His PCR is negative, and this virus is linked to human contact rather than camels."
+    },
+    {
+     "t": "HCoV-229E",
+     "why": "It is a common cold coronavirus that rarely causes severe pneumonia."
+    }
+   ],
+   "why": "Contact with dromedary camels in Saudi Arabia is the key clue. MERS-CoV was first identified there in 2012 and passes from camels to humans. It can cause severe pneumonia, respiratory failure and kidney failure.",
+   "key": "Camel contact + severe pneumonia + renal failure = MERS-CoV.",
+   "slides": [
+    3,
+    6,
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Researchers design a vaccine that produces antibodies against the coronavirus protein responsible for attaching to the host cell receptor and fusing with the cell membrane. This protein gives the virus its crown-like appearance. Which protein is it?",
+   "correct": "Spike (S)",
+   "wrong": [
+    {
+     "t": "Nucleocapsid (N)",
+     "why": "It surrounds the RNA genome inside the virus."
+    },
+    {
+     "t": "Membrane (M)",
+     "why": "It helps give the virus its shape but does not bind the receptor."
+    },
+    {
+     "t": "Envelope (E)",
+     "why": "It is a small protein involved in assembly of the virus."
+    }
+   ],
+   "why": "The spike protein stands out from the surface like a crown. Its receptor-binding domain attaches to the host cell, then the protein changes shape and fuses the two membranes. This makes it the main vaccine target.",
+   "key": "Coronavirus spike protein = receptor binding and membrane fusion.",
+   "slides": [
+    4,
+    5,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "During an outbreak of a new coronavirus, the basic reproduction number (R0) is first estimated as 2.2. After masks and isolation are introduced, the reproduction number falls to 0.8. What does this change mean?",
+   "correct": "The outbreak will gradually shrink",
+   "wrong": [
+    {
+     "t": "The outbreak will grow more slowly",
+     "why": "It would still grow only if the number were above 1."
+    },
+    {
+     "t": "The outbreak will stay at a stable size",
+     "why": "This happens when the number is equal to 1."
+    },
+    {
+     "t": "The outbreak will kill fewer patients",
+     "why": "This number measures spread, not how deadly the disease is."
+    }
+   ],
+   "why": "R0 is the average number of people infected by one patient. An epidemic grows while the number is above 1. At 0.8 each patient infects fewer than one other person, so new cases fall.",
+   "key": "Reproduction number >1 = epidemic grows; <1 = epidemic declines.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old previously healthy man has severe ARDS from MERS-CoV. Despite optimal mechanical ventilation, his oxygen level stays dangerously low for 24 hours. Which rescue treatment was linked to lower mortality in such patients in Saudi Arabia?",
+   "correct": "Extracorporeal membrane oxygenation",
+   "wrong": [
+    {
+     "t": "High-flow nasal cannula oxygen",
+     "why": "It gives less support than the ventilator he is already on."
+    },
+    {
+     "t": "Continuous renal replacement therapy",
+     "why": "It treats kidney failure and does not correct refractory hypoxaemia."
+    },
+    {
+     "t": "Non-invasive positive pressure ventilation",
+     "why": "It is a step before intubation, not a rescue after ventilation fails."
+    }
+   ],
+   "why": "Hypoxaemia that continues despite full ventilation is refractory. ECMO oxygenates the blood outside the body. In Saudi patients with MERS it was associated with lower in-hospital mortality (65% versus 100%), and experienced centres have better results.",
+   "key": "Refractory hypoxaemia in coronavirus ARDS = ECMO as rescue, in an experienced centre.",
+   "slides": [
+    59,
+    61,
+    62
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

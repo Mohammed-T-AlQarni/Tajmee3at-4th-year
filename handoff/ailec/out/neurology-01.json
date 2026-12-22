@@ -1,0 +1,441 @@
+{
+ "lecture_id": "neurology-01",
+ "title": "Migraine and approach to headache",
+ "slide_count": 37,
+ "questions": [
+  {
+   "stem": "A 26-year-old woman has had repeated right-sided pounding headaches for 5 years. Each one lasts 8-12 hours, comes with nausea and dislike of light, and gets worse when she climbs stairs. She has no warning symptoms, and her examination is normal. What is the most likely diagnosis?",
+   "correct": "Migraine without aura",
+   "wrong": [
+    {
+     "t": "Tension-type headache",
+     "why": "This is usually a bilateral, pressing, milder pain without vomiting and it does not worsen with activity."
+    },
+    {
+     "t": "Chronic cluster headache",
+     "why": "Cluster attacks last only 30-90 minutes, are orbital, and come with tearing and nasal symptoms."
+    },
+    {
+     "t": "Paroxysmal hemicrania",
+     "why": "Attacks last only 10-30 minutes and happen more than 5 times a day."
+    }
+   ],
+   "why": "The attack lasts between 4 hours and 3 days. It is one-sided, throbbing and worse with movement, and she has nausea and photophobia. The examination is normal, so the migraine criteria are met. No focal symptoms come before the pain, so there is no aura.",
+   "key": "Migraine = 4-72 h + two of (unilateral, throbbing, moderate-severe, worse with movement) + nausea/vomiting or photo/phonophobia.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p114a",
+    "sh-neurology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man has woken every night for 8 days with severe pain around his left eye. Each attack lasts about an hour, with a red watering left eye and a blocked left nostril. He is in the emergency room during an attack. What is the best treatment to stop this attack?",
+   "correct": "High-flow oxygen by face mask",
+   "wrong": [
+    {
+     "t": "Oral verapamil three times daily",
+     "why": "Verapamil prevents further attacks in the cluster; it does not stop the present one."
+    },
+    {
+     "t": "Oral lithium carbonate at night",
+     "why": "Lithium is a preventive drug for cluster headache, not an acute treatment."
+    },
+    {
+     "t": "Oral indometacin with meals",
+     "why": "Indometacin is the answer for paroxysmal hemicrania, where attacks are 10-30 minutes and more than 5 a day."
+    }
+   ],
+   "why": "One-sided orbital pain for 30-90 minutes with tearing, redness and nasal congestion, repeating nightly, is cluster headache. The acute treatments are high-flow oxygen and subcutaneous sumatriptan. Calcium channel blockers and lithium are for prevention.",
+   "key": "Cluster headache: ACUTE = high-flow O2 or SC sumatriptan; PREVENTION = verapamil or lithium.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p003a",
+    "sh-neurology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has had bouts of severe right orbital pain every October for 4 years. This bout began last week, with one 60-minute attack each night, tearing and drooping of the right eyelid. Oxygen stops each attack. Which drug should be started to prevent further attacks?",
+   "correct": "Verapamil",
+   "wrong": [
+    {
+     "t": "Propranolol",
+     "why": "Beta-blockers prevent migraine, a common wrong label for these patients, but not cluster headache."
+    },
+    {
+     "t": "Sumatriptan",
+     "why": "Given subcutaneously, it stops an attack that has already started; it is not the preventive drug."
+    },
+    {
+     "t": "Carbamazepine",
+     "why": "This is the first drug for trigeminal neuralgia, where the pain is electric and lasts only seconds."
+    }
+   ],
+   "why": "Attacks grouped in time, at the same season each year, with ipsilateral autonomic signs are typical of cluster headache. The lecture gives calcium channel blockers (verapamil) and lithium for prophylaxis. Oxygen is already treating his acute attacks.",
+   "key": "Preventive drug of choice in cluster headache = verapamil (a calcium channel blocker).",
+   "slides": [
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p003a",
+    "sh-neurology-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has severe left-sided pain around the eye with tearing and a runny nose. Attacks last about 15 minutes and occur 8-10 times every day, at any hour, without any headache-free season. Which drug is she most likely to respond to?",
+   "correct": "Indometacin",
+   "wrong": [
+    {
+     "t": "Verapamil",
+     "why": "Verapamil prevents cluster headache, which has longer attacks (30-90 min), fewer per day, and grouped in periods."
+    },
+    {
+     "t": "Lamotrigine",
+     "why": "Lamotrigine is an alternative drug in trigeminal neuralgia, where there are no marked autonomic signs."
+    },
+    {
+     "t": "Sumatriptan",
+     "why": "Sumatriptan is for acute migraine or cluster attacks; it does not prevent these very frequent short attacks."
+    }
+   ],
+   "why": "Short attacks of 10-30 minutes, more than 5 a day, with autonomic signs and no clustering point to paroxysmal hemicrania. It is more common in women, while cluster headache is more common in men. Its key feature is the response to indometacin.",
+   "key": "Many short attacks daily (10-30 min, >5/day) in a woman = paroxysmal hemicrania = indometacin.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p003a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has had a constant headache for 6 weeks that is slowly getting worse. It is most severe on waking and comes with vomiting. He has mild weakness of the right arm. He had no headaches before. What is the most appropriate next step?",
+   "correct": "Arrange brain imaging",
+   "wrong": [
+    {
+     "t": "Start daily propranolol",
+     "why": "This treats migraine, but new headache with focal signs must not be labelled as a primary headache."
+    },
+    {
+     "t": "Prescribe oral triptans",
+     "why": "Triptans are for acute migraine; here they would only delay the diagnosis of a secondary cause."
+    },
+    {
+     "t": "Perform a lumbar puncture",
+     "why": "With possible raised pressure from a mass this is dangerous before imaging."
+    }
+   ],
+   "why": "This is a subacute, progressive headache with several red flags: age around 50, morning headache with vomiting, and a focal deficit. These suggest a space-occupying lesion. When red flags are present, a secondary headache is suspected and imaging is needed.",
+   "key": "New, progressive morning headache + vomiting + focal signs = secondary headache until imaging proves otherwise.",
+   "slides": [
+    6,
+    8,
+    10,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p003b",
+    "sh-neurology-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman has a sudden, severe headache that reached its peak in less than one minute while she was lifting a box. She says it is the worst headache of her life. She has vomited twice and is slightly drowsy. Which diagnosis must be excluded first?",
+   "correct": "Subarachnoid haemorrhage",
+   "wrong": [
+    {
+     "t": "Cerebral venous thrombosis",
+     "why": "This is a life-threatening cause too, but the headache usually builds up over days."
+    },
+    {
+     "t": "Primary cough headache",
+     "why": "This is a benign, short headache with coughing; drowsiness does not fit."
+    },
+    {
+     "t": "Acute migraine attack",
+     "why": "Migraine builds up gradually over minutes to hours and does not peak in under one minute."
+    }
+   ],
+   "why": "Headache that starts in less than one minute and is the worst of the patient's life is the classic red flag for SAH. Vomiting and altered consciousness make a serious cause more likely. Intracranial haemorrhage is on the list of life-threatening causes of acute headache.",
+   "key": "Sudden (<1 minute), worst headache of life = subarachnoid haemorrhage until proven otherwise.",
+   "slides": [
+    7,
+    8,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old woman has a new headache over the right temple for 3 weeks. Her jaw hurts when she chews meat, and her scalp is painful when she combs her hair. The right temporal artery is tender with a weak pulse. Which first blood test best supports the likely diagnosis?",
+   "correct": "ESR",
+   "wrong": [
+    {
+     "t": "ANA",
+     "why": "ANA is a screening test for lupus and related diseases, not for this large-vessel vasculitis."
+    },
+    {
+     "t": "TSH",
+     "why": "Thyroid disease does not cause jaw claudication or a tender temporal artery."
+    },
+    {
+     "t": "INR",
+     "why": "INR helps before procedures or in anticoagulated patients; it does not point to the cause of this headache."
+    }
+   ],
+   "why": "New headache over the age of 50, jaw claudication and a tender temporal artery with reduced pulsation suggest giant cell arteritis. In patients over 50 with a new headache the ESR should be checked to look for it.",
+   "key": "New headache after age 50 + jaw claudication = giant cell arteritis: check the ESR.",
+   "slides": [
+    6,
+    7,
+    8,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p123a-39",
+    "sh-neurology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old overweight woman has daily headache and brief episodes of blurred vision when she bends. Fundoscopy shows bilateral florid papilloedema, and she has a left sixth nerve palsy. Brain imaging is normal, and CSF opening pressure is 38 cmH2O (normal <20). If untreated, what is she most at risk of?",
+   "correct": "Progressive loss of peripheral visual fields",
+   "wrong": [
+    {
+     "t": "Rupture of an intracranial aneurysm",
+     "why": "This causes subarachnoid haemorrhage with a sudden headache; high CSF pressure here is idiopathic."
+    },
+    {
+     "t": "Irreversible third nerve palsy with ptosis",
+     "why": "The sixth nerve is the one affected by high pressure in this condition, and it is not the main danger."
+    },
+    {
+     "t": "Permanent hemiparesis from brain infarction",
+     "why": "No vessel is blocked in idiopathic intracranial hypertension, so stroke is not the expected harm."
+    }
+   ],
+   "why": "A young overweight woman with headache, visual obscurations, papilloedema and very high CSF pressure has idiopathic intracranial hypertension. Long-standing severe papilloedema damages the optic nerve and the peripheral fields are lost.",
+   "key": "Idiopathic intracranial hypertension: young overweight woman, papilloedema, high CSF pressure - the danger is vision loss.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old hypertensive man has sudden electric shock-like pains in the right lower jaw. Each lasts a few seconds and is repeated many times a day. Between attacks he is well, and his neurological examination is normal. What is the best first drug?",
+   "correct": "Carbamazepine",
+   "wrong": [
+    {
+     "t": "Amitriptyline",
+     "why": "This is used for migraine prevention, not as the first choice for this electric facial pain."
+    },
+    {
+     "t": "Prednisolone",
+     "why": "This would be right for giant cell arteritis, where the pain is constant with jaw claudication."
+    },
+    {
+     "t": "Indometacin",
+     "why": "This helps paroxysmal hemicrania, where attacks last 10-30 minutes around the eye with tearing."
+    }
+   ],
+   "why": "Knife-like or electric pain lasting seconds in the V3 area in a patient in the sixth or seventh decade is trigeminal neuralgia. Hypertension is the main risk factor listed. Carbamazepine 600-1200 mg daily is the first treatment.",
+   "key": "Electric facial pain for seconds in V2/V3 = trigeminal neuralgia = carbamazepine. In a young patient think of MS.",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman sees shimmering zigzag lines that slowly move across her vision for 15 minutes. After this she develops a left-sided throbbing headache with vomiting. Which process explains her visual symptoms?",
+   "correct": "A slow wave of cortical depolarisation from the occipital lobe",
+   "wrong": [
+    {
+     "t": "Constriction of the ophthalmic artery with retinal ischaemia",
+     "why": "This would give monocular loss of vision, as in retinal migraine, not moving zigzag lines."
+    },
+    {
+     "t": "Compression of the trigeminal nerve root close to the pons",
+     "why": "This is the usual cause of trigeminal neuralgia and gives facial pain, not visual symptoms."
+    },
+    {
+     "t": "Release of CGRP from trigeminal fibres around dural vessels",
+     "why": "This explains the pain phase of migraine; the aura comes from the cortex."
+    }
+   ],
+   "why": "Zigzag lines (fortification spectra) that develop over 5-20 minutes before the headache are a visual aura. Aura is caused by cortical spreading depression, a wave of depolarisation followed by reduced activity that moves forward from the occipital region. CGRP and the trigeminal system then cause the headache.",
+   "key": "Aura = cortical spreading depression; headache = trigeminovascular activation with CGRP release.",
+   "slides": [
+    18,
+    19,
+    25,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p123a-40"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old teacher has migraine attacks 5-6 times a month and has missed work often. Triptans help each attack, but she wants fewer attacks. She has mild hypertension and no asthma. Which of the following is the most suitable drug to add?",
+   "correct": "Propranolol",
+   "wrong": [
+    {
+     "t": "Zolmitriptan",
+     "why": "This is another triptan; it treats a single attack and does not reduce the number of attacks."
+    },
+    {
+     "t": "Ubrogepant",
+     "why": "This CGRP receptor antagonist is taken to treat an acute attack."
+    },
+    {
+     "t": "Ergotamine",
+     "why": "Ergots are acute drugs only, and regular use is not a preventive treatment."
+    }
+   ],
+   "why": "She has more than 1-2 attacks a month and they affect her quality of life, so prophylaxis is indicated. Beta-blockers are one of the preventive choices, together with anticonvulsants, tricyclics, candesartan, botulinum toxin and CGRP antibodies. Her hypertension makes a beta-blocker a good choice.",
+   "key": "Give migraine prophylaxis when attacks are >1-2 per month and affect life: beta-blocker, tricyclic, anticonvulsant, candesartan.",
+   "slides": [
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p123a-40",
+    "g1-p123a-41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old woman has typical right-sided pounding headaches with nausea and photophobia, twice a month. They are made worse by activity and prevent her from working. Paracetamol and aspirin taken early have not helped. Her examination is normal. What is the best next treatment for the acute attacks?",
+   "correct": "Sumatriptan",
+   "wrong": [
+    {
+     "t": "Topiramate",
+     "why": "An anticonvulsant is taken daily to prevent attacks; it does not relieve a present one."
+    },
+    {
+     "t": "Candesartan",
+     "why": "This is one of the preventive drugs, not an acute treatment."
+    },
+    {
+     "t": "Erenumab",
+     "why": "This CGRP monoclonal antibody is given for prevention, not to stop an attack."
+    }
+   ],
+   "why": "This is migraine without aura that has failed simple analgesics. The next acute step is a triptan, which can be given by several routes. The other drugs are all used for prophylaxis.",
+   "key": "Acute migraine: analgesic + antiemetic first, then a triptan. Do not confuse with the daily preventive drugs.",
+   "slides": [
+    33,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman reports headache on about 20 days each month for the last 5 months. On 10 of these days the pain is one-sided and throbbing, with nausea and photophobia. She takes no regular analgesics. Examination and fundoscopy are normal. Which diagnosis fits best?",
+   "correct": "Chronic migraine",
+   "wrong": [
+    {
+     "t": "Status migrainosus",
+     "why": "This is one single attack that lasts longer than 72 hours, not many headache days per month."
+    },
+    {
+     "t": "Episodic migraine",
+     "why": "This term is for fewer than 15 headache days per month."
+    },
+    {
+     "t": "Cluster headache",
+     "why": "Cluster attacks last 30-90 minutes around the eye with tearing or nasal symptoms."
+    }
+   ],
+   "why": "Headache on 15 or more days a month for more than 3 months, with migraine features on at least 8 of those days, is chronic migraine. She has 20 days, of which 10 are migrainous, for 5 months.",
+   "key": "Chronic migraine = headache >=15 days/month for >3 months, with migraine features on >=8 days/month.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p123a-41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman with known migraine without aura has had her usual unilateral throbbing headache with vomiting for 4 days without a break. She is alert, afebrile and has no focal signs. Brain MRI is normal. What is the name of this complication?",
+   "correct": "Status migrainosus",
+   "wrong": [
+    {
+     "t": "Migrainous infarction",
+     "why": "Here an aura lasts more than one hour and imaging shows an infarct in the matching area."
+    },
+    {
+     "t": "Chronic migraine",
+     "why": "This is counted by headache days per month (15 or more) over more than 3 months."
+    },
+    {
+     "t": "Prolonged migraine aura",
+     "why": "Here it is the aura, not the pain, that continues, for one week or more."
+    }
+   ],
+   "why": "A migraine attack normally ends within 72 hours. An attack that continues beyond 72 hours is called status migrainosus. She has no aura, and her MRI shows no infarction.",
+   "key": "Migraine attack lasting >72 hours = status migrainosus.",
+   "slides": [
+    23,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 22-year-old woman has attacks of throbbing headache with nausea and photophobia that fully meet the migraine criteria. She has had them for 3 years with no change. She has no red flags, and her neurological examination and fundoscopy are normal. She asks which test will confirm migraine. What is the best answer?",
+   "correct": "No test is needed; the diagnosis comes from the history",
+   "wrong": [
+    {
+     "t": "CT brain is needed to confirm that this is a primary headache",
+     "why": "CT is for older patients with new headache or patients with red flags."
+    },
+    {
+     "t": "MRI brain is needed because the attacks began before age 40",
+     "why": "Onset before 40 is typical of migraine (90%), so it is not a reason to scan."
+    },
+    {
+     "t": "Lumbar puncture is needed to measure the opening pressure",
+     "why": "This is for suspected raised or low CSF pressure or infection; her fundi are normal and she is well."
+    }
+   ],
+   "why": "Primary headaches are diagnosed from the history. Investigations, including brain imaging, do not help to confirm them. Neuroimaging is only for patients whose history or examination suggests a secondary cause.",
+   "key": "Typical migraine + normal examination + no red flags = no imaging.",
+   "slides": [
+    6,
+    10,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "lecture_id": "neurology-04",
+ "title": "Epilepsy",
+ "slide_count": 85,
+ "questions": [
+  {
+   "stem": "Four adults are seen in the seizure clinic. All of them have normal examinations between events. Based on the information given, which one meets the definition of epilepsy?",
+   "correct": "Two unprovoked seizures that were 3 days apart",
+   "wrong": [
+    {
+     "t": "Two seizures on one day with sodium of 112 mmol/L",
+     "why": "These are provoked by severe hyponatraemia, so they do not count as epilepsy."
+    },
+    {
+     "t": "One unprovoked seizure with a 40% recurrence risk",
+     "why": "One seizure is enough only if the 10-year recurrence risk is at least 60%."
+    },
+    {
+     "t": "Three seizures during the first week after head injury",
+     "why": "Seizures within 7 days of an acute brain insult are provoked seizures."
+    }
+   ],
+   "why": "Epilepsy is diagnosed when there are at least two unprovoked (or reflex) seizures more than 24 hours apart. It is also diagnosed after one unprovoked seizure with a recurrence risk of at least 60% over 10 years, or when there is an epilepsy syndrome. Seizures caused by an acute insult or metabolic problem are provoked.",
+   "key": "Epilepsy = 2 unprovoked seizures >24 h apart, OR 1 with >=60% 10-year risk, OR an epilepsy syndrome.",
+   "slides": [
+    5,
+    24,
+    25,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p018b",
+    "b3-p019l-31"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man had his first unprovoked tonic-clonic seizure 5 months ago and was not treated. Yesterday he had a second one, also unprovoked. His family asks about the chance of more seizures if he is not treated. What is the best estimate?",
+   "correct": "About 73%",
+   "wrong": [
+    {
+     "t": "About 40%",
+     "why": "The risk after a FIRST unprovoked seizure in adults is 31-56% over 2-5 years."
+    },
+    {
+     "t": "About 25%",
+     "why": "This is the recurrence rate given for status epilepticus."
+    },
+    {
+     "t": "About 98%",
+     "why": "The risk never reaches this level; even after a third seizure it is about 76%."
+    }
+   ],
+   "why": "After a first unprovoked seizure the risk of another is 31-56%. After the second it jumps to 73%, and after the third it is 76%. This jump is why two unprovoked seizures define epilepsy and why treatment is started.",
+   "key": "Recurrence risk: after 1st seizure 31-56%, after 2nd 73%, after 3rd 76%.",
+   "slides": [
+    27,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p017c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old student stands for a long time in a hot room. He feels dizzy, turns pale and falls limply. His friend sees a few irregular arm jerks for 10 seconds. He opens his eyes after 20 seconds and knows immediately where he is. What is the most likely diagnosis?",
+   "correct": "Vasovagal syncope",
+   "wrong": [
+    {
+     "t": "Atonic seizure",
+     "why": "This is a sudden loss of tone without a prodrome or trigger, mainly in patients with known epilepsy."
+    },
+    {
+     "t": "Myoclonic seizure",
+     "why": "Myoclonic seizures are brief shock-like jerks, usually with awareness and soon after waking."
+    },
+    {
+     "t": "Tonic-clonic seizure",
+     "why": "This lasts 1-2 minutes with rhythmic jerks, cyanosis and postictal confusion of 2-30 minutes."
+    }
+   ],
+   "why": "The trigger, pallor, limp fall, loss of consciousness under 30 seconds and immediate recovery all point to syncope. Brief irregular jerks are common in syncope and must not be taken as epilepsy.",
+   "key": "Pale + <30 s + quick full recovery = syncope. Cyanotic + 1-2 min + long confusion = tonic-clonic seizure.",
+   "slides": [
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p123b-43",
+    "b3-p017d",
+    "sh-neurology-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman with fibromyalgia has weekly attacks of whole-body shaking that do not respond to three antiseizure drugs. One starts in the waiting room with side-to-side head movements. It continues for 12 minutes, and she then talks normally at once. Video-EEG during the attack is normal. What is the best management?",
+   "correct": "Refer her for psychotherapy",
+   "wrong": [
+    {
+     "t": "Add a fourth antiseizure drug",
+     "why": "The attacks are not epileptic, so more drugs only add side effects."
+    },
+    {
+     "t": "Start intravenous lorazepam",
+     "why": "This is for status epilepticus; here the EEG shows no seizure activity."
+    },
+    {
+     "t": "Refer her for epilepsy surgery",
+     "why": "Surgery is considered for drug-resistant focal epilepsy, not for non-epileptic events."
+    }
+   ],
+   "why": "An attack in the waiting room, long duration, immediate clear recovery and a history of fibromyalgia favour psychogenic non-epileptic seizures. A normal EEG during the event confirms it. These patients need psychiatry and neuropsychology care with education and psychotherapy.",
+   "key": "Attack in the clinic + rapid recovery + fibromyalgia/chronic pain + normal ictal EEG = psychogenic non-epileptic seizure.",
+   "slides": [
+    49,
+    51,
+    72
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p019m-36"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman has repeated attacks. Each begins with a rising feeling from the stomach, strong fear, and a sense that she has lived this moment before. Once this was followed by a tonic-clonic seizure. In which lobe do her seizures most likely start?",
+   "correct": "Temporal lobe",
+   "wrong": [
+    {
+     "t": "Frontal lobe",
+     "why": "This gives motor activity, forced eye deviation and speech arrest, often at night."
+    },
+    {
+     "t": "Parietal lobe",
+     "why": "This gives tingling or other sensory symptoms in the opposite side of the body."
+    },
+    {
+     "t": "Occipital lobe",
+     "why": "This gives simple visual symptoms such as flashes and colours."
+    }
+   ],
+   "why": "Epigastric aura, déjà vu and exaggerated emotions such as fear are the classic features of temporal lobe seizures. An aura is a small focal seizure, so it tells us where the attack begins. Mesial temporal sclerosis is a common MRI finding in these patients.",
+   "key": "Rising epigastric feeling + déjà vu + fear = temporal lobe epilepsy.",
+   "slides": [
+    43,
+    44,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p019m-34",
+    "b3-p019n-53"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has episodes in which he stops talking, stares, chews and picks at his shirt for about 90 seconds. He does not answer during the episode, does not fall, and is confused for 10 minutes afterwards. How is this seizure best classified?",
+   "correct": "Focal impaired consciousness seizure",
+   "wrong": [
+    {
+     "t": "Focal preserved consciousness seizure",
+     "why": "He would then be able to respond and remember the event."
+    },
+    {
+     "t": "Generalized typical absence seizure",
+     "why": "Absence is short (seconds), begins in childhood and has no postictal confusion."
+    },
+    {
+     "t": "Generalized myoclonic seizure",
+     "why": "This gives sudden brief jerks of the limbs, not staring with chewing."
+    }
+   ],
+   "why": "Chewing, lip movements and picking at clothes are automatisms, and he does not respond during the event. This is a focal seizure with impaired consciousness, called complex partial seizure in the old classification. It usually starts in the temporal lobe.",
+   "key": "Staring + automatisms + postictal confusion = focal impaired consciousness (old name: complex partial) seizure.",
+   "slides": [
+    13,
+    17,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p017b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man has brief attacks, mainly during sleep. His wife sees his head and eyes forced to the left, with his left arm stretched and violent movements of the legs. Each attack lasts 30 seconds. Where do these seizures most likely begin?",
+   "correct": "Right frontal lobe",
+   "wrong": [
+    {
+     "t": "Left occipital lobe",
+     "why": "This would give flashes or colours in the right visual field first."
+    },
+    {
+     "t": "Right temporal lobe",
+     "why": "This would begin with déjà vu, fear or an epigastric feeling, followed by automatisms."
+    },
+    {
+     "t": "Left parietal lobe",
+     "why": "This would begin with tingling on the right side of the body."
+    }
+   ],
+   "why": "Strong motor activity and forced eye deviation are the features of frontal lobe seizures, and they often happen in sleep. The head and eyes turn away from the side of the seizure, so turning to the left suggests the right frontal lobe.",
+   "key": "Forced head/eye deviation + strong motor activity, often at night = frontal lobe; the eyes turn AWAY from the focus.",
+   "slides": [
+    20,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p019n-54"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman feels tingling that starts in her right hand and spreads up the arm for 20 seconds. She then loses consciousness and has stiffening and rhythmic jerking of all four limbs. How should this seizure be classified?",
+   "correct": "Focal to bilateral tonic-clonic seizure",
+   "wrong": [
+    {
+     "t": "Generalized onset tonic-clonic seizure",
+     "why": "This starts in both hemispheres together, without a one-sided warning."
+    },
+    {
+     "t": "Focal preserved consciousness seizure",
+     "why": "This describes only the first part; she then lost consciousness and convulsed."
+    },
+    {
+     "t": "Unknown onset tonic-clonic seizure",
+     "why": "The onset is known, because she clearly describes the first symptom."
+    }
+   ],
+   "why": "The tingling in the right hand is a focal sensory onset in the left parietal lobe. The discharge then spreads to both hemispheres and causes a convulsion. The start decides the class, so it is focal to bilateral tonic-clonic.",
+   "key": "Classify by the ONSET: focal warning, then convulsion = focal to bilateral tonic-clonic (tingling = parietal).",
+   "slides": [
+    10,
+    11,
+    13,
+    20,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p018e-1",
+    "b3-p019m-35"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 16-year-old boy has had sudden jerks of both arms after waking for several months, and he often drops his toothbrush. After a night of little sleep he had a generalised tonic-clonic seizure. Examination and MRI are normal. What will his EEG most likely show?",
+   "correct": "Generalised 3-6 Hz polyspike and wave discharges",
+   "wrong": [
+    {
+     "t": "Repetitive sharp waves over the left temporal area",
+     "why": "This fits focal temporal lobe epilepsy with automatisms or déjà vu."
+    },
+    {
+     "t": "Generalised slow waves with no epileptic discharges",
+     "why": "This suggests encephalopathy, not a primary epilepsy syndrome in a well teenager."
+    },
+    {
+     "t": "Centrotemporal spikes that increase during sleep",
+     "why": "This is benign rolandic epilepsy, with face and speech symptoms in a younger child."
+    }
+   ],
+   "why": "Morning myoclonic jerks in a teenager, then a tonic-clonic seizure after sleep loss, is juvenile myoclonic epilepsy. The EEG shows generalised spike, polyspike and slow wave discharges at 3-6 Hz. Sleep deprivation is a well-known precipitant.",
+   "key": "Teenager + morning jerks + dropping things + GTC after sleep loss = JME; EEG shows generalised polyspike-wave.",
+   "slides": [
+    19,
+    23,
+    35,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p016c",
+    "b3-p017e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man has early-morning myoclonic jerks and two generalised tonic-clonic seizures. His EEG shows generalised polyspike-wave discharges. He is otherwise healthy. Which drug is the most suitable first choice?",
+   "correct": "Valproate",
+   "wrong": [
+    {
+     "t": "Carbamazepine",
+     "why": "It is for focal epilepsy and can make myoclonic seizures worse."
+    },
+    {
+     "t": "Gabapentin",
+     "why": "It is on the list only for focal epilepsy and can worsen myoclonus."
+    },
+    {
+     "t": "Oxcarbazepine",
+     "why": "It is related to carbamazepine and is for focal seizures only."
+    }
+   ],
+   "why": "He has a generalised epilepsy (juvenile myoclonic epilepsy). The first choices for new generalised epilepsy are valproate, lamotrigine and topiramate. The drug must match the epilepsy type, because the wrong one can make seizures worse.",
+   "key": "Generalised epilepsy/JME: valproate (in men). Avoid carbamazepine: it worsens myoclonus.",
+   "slides": [
+    33,
+    53,
+    57
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p018d"
+   ],
+   "note": "The table in the lecture is from 2009. NICE (NG217) still lists valproate first for myoclonic seizures in boys and men, but levetiracetam for girls and women who can have children. UK safety rules now also say not to start valproate in anyone under 55, male or female, unless two specialists agree that nothing else is suitable."
+  },
+  {
+   "stem": "A 45-year-old man has had three focal seizures with impaired consciousness in 2 months. MRI shows an old small left temporal scar. He takes no regular medicines, and his sodium, liver tests and blood count are normal. Which drug is an established first choice?",
+   "correct": "Carbamazepine",
+   "wrong": [
+    {
+     "t": "Ethosuximide",
+     "why": "This is for absence seizures and does not control focal seizures."
+    },
+    {
+     "t": "Clobazam",
+     "why": "This is an add-on drug for refractory epilepsy, not the first drug."
+    },
+    {
+     "t": "Phenobarbital",
+     "why": "An older sedating drug that is not among the preferred first choices."
+    }
+   ],
+   "why": "This is new-onset focal epilepsy with a structural cause. The preferred first drugs include carbamazepine, lamotrigine, levetiracetam and oxcarbazepine. Treatment should begin with one drug at a slowly increasing dose.",
+   "key": "New focal epilepsy: carbamazepine, lamotrigine or levetiracetam as a SINGLE drug first.",
+   "slides": [
+    54,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p018a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman with epilepsy still has monthly seizures after good trials of two suitable antiseizure drugs. She asks how common this is. About what proportion of people with epilepsy have seizures that are at least partly resistant to drugs?",
+   "correct": "30%",
+   "wrong": [
+    {
+     "t": "5%",
+     "why": "About 5% is the share of the whole population who have a single seizure in their life."
+    },
+    {
+     "t": "10%",
+     "why": "This is too low; it is close to the share of status epilepticus caused by anoxia."
+    },
+    {
+     "t": "70%",
+     "why": "This is the share whose epilepsy is well controlled with drugs."
+    }
+   ],
+   "why": "Around 70% of patients are well controlled and may have long remissions. The remaining 30% are at least partly resistant to drugs, and this is called intractable or pharmacoresistant epilepsy.",
+   "key": "70% controlled, 30% drug-resistant.",
+   "slides": [
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p018c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old man with epilepsy is brought by ambulance after 15 minutes of continuous convulsions. His airway is supported, oxygen is running, and an IV line is in place. Finger-stick glucose is 6.1 mmol/L. Which drug should be given first?",
+   "correct": "IV lorazepam",
+   "wrong": [
+    {
+     "t": "IV phenytoin",
+     "why": "This is second-line treatment, given after a benzodiazepine."
+    },
+    {
+     "t": "IV propofol",
+     "why": "This is an anaesthetic for refractory status and needs intubation."
+    },
+    {
+     "t": "IV thiamine",
+     "why": "It is given before dextrose when the glucose is low; his glucose is normal."
+    }
+   ],
+   "why": "Seizure activity for more than 5 minutes is status epilepticus and must be treated at once. After stabilisation, a benzodiazepine is the initial therapy of choice: lorazepam 4 mg IV, repeated once if needed.",
+   "key": "Seizure >5 minutes = status epilepticus: ABC + glucose, then benzodiazepine (IV lorazepam) first.",
+   "slides": [
+    62,
+    76,
+    79,
+    80
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p123b-42",
+    "b3-p019l-30",
+    "sh-neurology-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman is still convulsing 25 minutes after arrival despite two full doses of IV lorazepam. Her oxygen saturation is 96% with a face mask, and her glucose is normal. What is the most appropriate next drug treatment?",
+   "correct": "IV fosphenytoin loading dose",
+   "wrong": [
+    {
+     "t": "A third dose of IV lorazepam",
+     "why": "More benzodiazepine adds breathing depression with little benefit; move to the second line."
+    },
+    {
+     "t": "Pentobarbital infusion",
+     "why": "Anaesthetic coma is for seizures that also fail the second-line drug."
+    },
+    {
+     "t": "Oral levetiracetam tablets",
+     "why": "Drugs in status must be given IV; IV levetiracetam would be acceptable."
+    }
+   ],
+   "why": "She is in the 20-40 minute phase, and first-line treatment has failed. A single IV loading dose of a second-line drug is now needed: fosphenytoin (20 mg PE/kg), valproate or levetiracetam. If this fails, she has refractory status and needs anaesthetic infusions in the ICU.",
+   "key": "Status steps: benzodiazepine x2, then IV fosphenytoin/valproate/levetiracetam, then midazolam/propofol/pentobarbital infusion.",
+   "slides": [
+    62,
+    74,
+    76,
+    79,
+    80
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p123b-42"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-year-old boy with known epilepsy is admitted in status epilepticus. He is afebrile, with no head injury. CT and electrolytes are normal. What is the most likely cause to look for first?",
+   "correct": "Low levels of his antiseizure drug",
+   "wrong": [
+    {
+     "t": "A new ischaemic stroke in the cortex",
+     "why": "Stroke causes about 22% of status, mostly in older adults, and is less likely here."
+    },
+    {
+     "t": "Hypoglycaemia from poor food intake",
+     "why": "Metabolic causes account for only about 10%, and his blood tests are normal."
+    },
+    {
+     "t": "Viral infection of the temporal lobes",
+     "why": "Encephalitis usually gives fever and behaviour change before the seizures."
+    }
+   ],
+   "why": "In a patient with known epilepsy, low blood concentration of antiseizure drugs is the leading cause of status epilepticus (34%). Missed doses or a recent drug change are the usual reasons. Drug levels should be measured, and adherence should be asked about.",
+   "key": "Commonest cause of status epilepticus = low antiseizure drug levels (missed or changed medication).",
+   "slides": [
+    43,
+    46,
+    65,
+    66
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurology-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Four patients are in intensive care with convulsive status epilepticus that lasted 40 minutes. All have received the same treatment. Which underlying cause carries the highest risk of death?",
+   "correct": "Anoxic brain injury after cardiac arrest",
+   "wrong": [
+    {
+     "t": "Low drug levels in long-standing epilepsy",
+     "why": "This is the commonest cause, and its outcome is usually good."
+    },
+    {
+     "t": "Withdrawal after heavy alcohol use",
+     "why": "This is a reversible cause with a much better outlook."
+    },
+    {
+     "t": "Previous head trauma with cortical scarring",
+     "why": "A remote cause has a lower risk than an acute anoxic injury."
+    }
+   ],
+   "why": "The mortality of status epilepticus is about 22% overall. The cause is a main factor, and cerebral anoxia is particularly bad. Myoclonic status within 24 hours of circulatory arrest has a mortality of up to 86%. Older age and seizures over one hour also make the outlook worse.",
+   "key": "Worst prognosis in status epilepticus = anoxic brain injury (also old age and duration >1 hour).",
+   "slides": [
+    82
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p017f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman had a tonic-clonic status that stopped after IV lorazepam and fosphenytoin. After 40 minutes she is still unresponsive. You see small jerks of the eyes and slight twitching of one shoulder. Glucose, sodium and head CT are normal. Which test is needed now?",
+   "correct": "EEG",
+   "wrong": [
+    {
+     "t": "MRI",
+     "why": "MRI can look for the cause later, but it does not show ongoing seizure activity."
+    },
+    {
+     "t": "ECG",
+     "why": "An ECG is done in all seizure patients, but it does not explain these movements."
+    },
+    {
+     "t": "EMG",
+     "why": "EMG studies muscle and nerve disease, not seizures."
+    }
+   ],
+   "why": "A patient who does not wake within 20-30 minutes after the convulsions stop may have subtle, non-convulsive status. Eye jerks and shoulder twitching are typical clues. EEG, ideally continuous, is the only way to show it and to guide treatment.",
+   "key": "Not awake 20-30 minutes after convulsions stop = suspect non-convulsive status: get an EEG.",
+   "slides": [
+    69,
+    70,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman with type 1 diabetes and autoimmune thyroid disease develops frequent short jerks of the left face and hand. Her family has noticed memory and behaviour changes for 3 months. MRI and routine CSF are normal, and two antiseizure drugs have failed. Which test is most likely to show the cause?",
+   "correct": "Serum GAD65 antibodies",
+   "wrong": [
+    {
+     "t": "Serum pyridoxine levels",
+     "why": "Pyridoxine-dependent epilepsy is a rare metabolic cause that begins in infancy."
+    },
+    {
+     "t": "Serum copper studies",
+     "why": "Wilson disease mainly gives movement and liver problems in younger patients."
+    },
+    {
+     "t": "Serum HSV antibodies",
+     "why": "Herpes encephalitis is acute, with fever and abnormal CSF, over days not months."
+    }
+   ],
+   "why": "Several autoimmune diseases together with new seizures, behaviour change and poor drug response suggest immune epilepsy. GAD65 antibodies are linked with type 1 diabetes and are listed among the immune causes, with anti-NMDA receptor antibodies and thyroid-related encephalopathy.",
+   "key": "New resistant seizures + behaviour change + other autoimmune disease = autoimmune epilepsy: check antibodies (GAD65, NMDA).",
+   "slides": [
+    36,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p017g"
+   ],
+   "note": ""
+  }
+ ]
+}

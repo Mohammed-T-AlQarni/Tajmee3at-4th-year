@@ -1,0 +1,437 @@
+{
+ "lecture_id": "infectious-disease-01",
+ "title": "HIV/AIDS",
+ "slide_count": 24,
+ "questions": [
+  {
+   "stem": "A 24-year-old man has 4 days of fever, sore throat, a generalised rash and enlarged neck nodes. He had unprotected sex with a new partner 2 weeks ago. The combined HIV p24 antigen and antibody screening test is negative. Which test is best now?",
+   "correct": "HIV RNA (viral load)",
+   "wrong": [
+    {
+     "t": "HIV antibody ELISA",
+     "why": "Antibodies are the last marker to appear, at about day 24, so this would probably be negative again."
+    },
+    {
+     "t": "CD4 T-cell count",
+     "why": "It shows how damaged the immune system is, but it does not prove HIV infection."
+    },
+    {
+     "t": "HIV Western blot",
+     "why": "It also looks for antibodies, so it misses very early infection."
+    }
+   ],
+   "why": "The flu-like illness 2 weeks after exposure suggests acute retroviral syndrome. The combined screening test can miss this early phase. HIV RNA is the first marker to appear in the blood, so it is the best test when acute HIV is suspected and the screen is negative.",
+   "key": "Suspected acute HIV + negative screening test = send HIV RNA.",
+   "slides": [
+    5,
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p102b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man has fever, joint pain, headache, sore throat and a rash. HIV RNA is strongly positive and HIV antibodies are still negative. He had one unprotected contact and wants to know when it most likely happened. When was he probably infected?",
+   "correct": "2-4 weeks ago",
+   "wrong": [
+    {
+     "t": "2-4 days ago",
+     "why": "This is too early. The virus is still in the eclipse period and he would have no symptoms."
+    },
+    {
+     "t": "2-4 months ago",
+     "why": "By this time antibodies are positive and the acute illness has usually passed."
+    },
+    {
+     "t": "2-4 years ago",
+     "why": "This fits the silent phase, when CD4 cells fall slowly and antibodies are positive."
+    }
+   ],
+   "why": "A flu-like illness with high HIV RNA and no antibodies is acute retroviral syndrome. It appears 2-4 weeks after exposure and looks like a common cold or flu, so it is easy to miss.",
+   "key": "Acute retroviral syndrome = flu-like illness 2-4 weeks after exposure.",
+   "slides": [
+    13,
+    18,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p103c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman asks how HIV gets into her immune cells. You explain that the gp120 glycoprotein on the surface of the virus must first attach to a molecule on the T-helper cell. Which molecule does gp120 bind first?",
+   "correct": "CD4 receptor",
+   "wrong": [
+    {
+     "t": "CCR5 receptor",
+     "why": "This is a co-receptor. It is used in the second step, after gp120 has attached and changed shape."
+    },
+    {
+     "t": "CD8 receptor",
+     "why": "This marks cytotoxic T cells, which are not the main target of HIV."
+    },
+    {
+     "t": "CXCR4 receptor",
+     "why": "This is the other co-receptor, also used only after the first attachment."
+    }
+   ],
+   "why": "HIV infects T-helper lymphocytes because they carry CD4. gp120 attaches to CD4, changes shape, then binds a co-receptor (CCR5 or CXCR4). After that, gp41 fuses the virus with the cell membrane.",
+   "key": "gp120 binds CD4 first, then CCR5 or CXCR4; gp41 does the fusion.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p103e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman has just been diagnosed with HIV and has not started treatment. She lives with her husband and her 3-month-old baby, and she is worried about infecting her family. Which activity does NOT transmit the virus?",
+   "correct": "Drinking from the same cup",
+   "wrong": [
+    {
+     "t": "Breastfeeding her baby",
+     "why": "Breast milk is a recognised route from mother to child."
+    },
+    {
+     "t": "Having unprotected sex",
+     "why": "Semen, vaginal fluid and rectal fluid all carry the virus."
+    },
+    {
+     "t": "Sharing injection needles",
+     "why": "Blood on shared needles is an efficient route of transmission."
+    }
+   ],
+   "why": "HIV spreads through blood, sexual fluids, amniotic fluid and breast milk. Saliva is not a route, so sharing cups or food at home is safe. She still needs advice about sex, breastfeeding and blood contact.",
+   "key": "HIV spreads by blood, sexual fluids, pregnancy and breast milk, not by saliva.",
+   "slides": [
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p103d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man attends a sexual health clinic. In the last month he had several types of sexual contact without condoms with a partner who has untreated HIV. Which type of contact gave him the highest risk of infection?",
+   "correct": "Receptive anal sex",
+   "wrong": [
+    {
+     "t": "Insertive anal sex",
+     "why": "It carries a real risk, but lower than that of the receptive partner."
+    },
+    {
+     "t": "Insertive vaginal sex",
+     "why": "Transmission is possible, but the risk per act is much lower."
+    },
+    {
+     "t": "Receptive oral sex",
+     "why": "The risk is very low compared with anal or vaginal sex."
+    }
+   ],
+   "why": "All unprotected sexual contact with body fluids can transmit HIV, but the risk is not equal. Receptive anal sex has the highest sexual risk. This helps you decide who most needs preventive measures.",
+   "key": "Highest-risk sexual exposure for HIV = receptive anal sex.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man with untreated HIV had shingles last year and now has oral thrush without pain on swallowing. His CD4 count is 240 cells/mm3, CD4 percentage 11% and viral load 90,000 copies/mL. Which of these findings puts him in the AIDS stage?",
+   "correct": "CD4 percentage of 11%",
+   "wrong": [
+    {
+     "t": "CD4 count of 240 cells",
+     "why": "The count must be below 200 cells/mm3 to define AIDS."
+    },
+    {
+     "t": "Oral thrush on examination",
+     "why": "Oropharyngeal candidiasis appears below 500. Oesophageal candidiasis would define AIDS."
+    },
+    {
+     "t": "High viral load in blood",
+     "why": "Viral load is used to follow treatment, not to define AIDS."
+    }
+   ],
+   "why": "AIDS is present if any one of three criteria is met: CD4 count below 200, CD4 below 14% of lymphocytes, or an AIDS-defining illness at any CD4 count. His count is above 200, but 11% is below the 14% limit.",
+   "key": "AIDS = CD4 <200, or CD4% <14, or an AIDS-defining illness at any count.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old man with HIV who stopped his treatment has 3 weeks of pain behind the breastbone when he swallows. There are white plaques on his pharynx. His CD4 count is 130 cells/mm3. What is the most likely cause of his symptoms?",
+   "correct": "Oesophageal candidiasis",
+   "wrong": [
+    {
+     "t": "Herpes simplex oesophagitis",
+     "why": "It causes painful ulcers rather than white plaques."
+    },
+    {
+     "t": "Cytomegalovirus oesophagitis",
+     "why": "It causes ulcers and usually appears at much lower CD4 counts."
+    },
+    {
+     "t": "Oesophageal Kaposi sarcoma",
+     "why": "It gives purple vascular lesions, not white plaques."
+    }
+   ],
+   "why": "Painful swallowing with white plaques in an HIV patient points to Candida. Thrush limited to the mouth and throat can appear when CD4 is below 500. Spread to the oesophagus appears below 200 and means AIDS.",
+   "key": "HIV + painful swallowing + white plaques = oesophageal candidiasis (CD4 <200).",
+   "slides": [
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p102a",
+    "b3-p105a-48",
+    "b3-p107b-45"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old homeless man who injects drugs has 6 months of weight loss, then 2 weeks of dry cough and breathlessness. His oxygen level drops when he walks. Chest X-ray shows diffuse bilateral interstitial shadowing. HIV test is positive with a CD4 count of 90 cells/mm3. What is the most likely lung infection?",
+   "correct": "Pneumocystis jirovecii pneumonia",
+   "wrong": [
+    {
+     "t": "Streptococcus pneumoniae pneumonia",
+     "why": "It has a sudden onset with productive cough and usually lobar consolidation."
+    },
+    {
+     "t": "Reactivated pulmonary tuberculosis",
+     "why": "It usually gives productive cough or haemoptysis with apical or cavitary changes."
+    },
+    {
+     "t": "Non-typhoid Salmonella pneumonia",
+     "why": "Salmonella in HIV causes mainly gut or blood infection, not this lung picture."
+    }
+   ],
+   "why": "Dry cough, breathlessness on effort and diffuse bilateral shadowing in a patient with a CD4 count below 200 are typical of Pneumocystis pneumonia. His weight loss and drug use are clues to long-standing, undiagnosed HIV.",
+   "key": "HIV + CD4 <200 + dry cough + diffuse bilateral shadowing = Pneumocystis pneumonia.",
+   "slides": [
+    3,
+    7,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p103a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman with HIV has 2 weeks of headache, fever and increasing confusion. Her last CD4 count was 45 cells/mm3. She has mild neck stiffness and no focal weakness. MRI brain shows no mass, and CSF shows round yeast cells with thick capsules. What is the diagnosis?",
+   "correct": "Cryptococcal meningitis",
+   "wrong": [
+    {
+     "t": "Cerebral toxoplasmosis",
+     "why": "It is a parasite that causes ring-enhancing brain lesions, often with focal signs."
+    },
+    {
+     "t": "Tuberculous meningitis",
+     "why": "It is also possible in HIV, but CSF would show acid-fast bacilli, not encapsulated yeast."
+    },
+    {
+     "t": "HIV-associated dementia",
+     "why": "It causes slow cognitive decline without fever, neck stiffness or yeast in the CSF."
+    }
+   ],
+   "why": "Subacute headache, fever and confusion at a very low CD4 count suggest an opportunistic brain infection. Encapsulated yeast in the CSF is Cryptococcus. This infection appears when CD4 is below 100.",
+   "key": "HIV + CD4 <100 + headache, fever, confusion = think cryptococcal meningitis.",
+   "slides": [
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p107b-41",
+    "b3-p006a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man with untreated HIV has fever, a first seizure and right arm weakness. MRI brain shows several ring-enhancing lesions, and Toxoplasma gondii is confirmed. Which CD4 count (cells/mm3) best fits this infection?",
+   "correct": "60",
+   "wrong": [
+    {
+     "t": "240",
+     "why": "This is above the AIDS level. Toxoplasma brain disease appears at much lower counts."
+    },
+    {
+     "t": "420",
+     "why": "At this level expect TB, shingles or oral thrush rather than brain toxoplasmosis."
+    },
+    {
+     "t": "650",
+     "why": "This is near normal, and opportunistic infections are not expected."
+    }
+   ],
+   "why": "Each opportunistic infection appears below its own CD4 level. Cerebral toxoplasmosis belongs to the group seen below 100, together with cryptococcal meningitis and progressive multifocal leucoencephalopathy.",
+   "key": "Cerebral toxoplasmosis = ring-enhancing lesions with CD4 <100.",
+   "slides": [
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p103a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman with HIV feels well at her clinic visit. Her CD4 count is 310 cells/mm3 and she has not started treatment. She asks which infections she could get at her present level of immunity. Which one is already expected at this CD4 count?",
+   "correct": "Pulmonary tuberculosis",
+   "wrong": [
+    {
+     "t": "Pneumocystis pneumonia",
+     "why": "This is expected once the CD4 count falls below 200."
+    },
+    {
+     "t": "Cerebral toxoplasmosis",
+     "why": "This is expected once the CD4 count falls below 100."
+    },
+    {
+     "t": "Disseminated MAC infection",
+     "why": "This is expected at very low counts, below 100 and mostly below 50."
+    }
+   ],
+   "why": "Opportunistic disease begins when CD4 is below 500. At 200-500, expect tuberculosis, bacterial pneumonia, shingles and oral thrush. Pneumocystis, Toxoplasma and MAC need lower counts, which is why their prevention is not needed at 310.",
+   "key": "CD4 200-500: TB, bacterial pneumonia, shingles, oral thrush. PCP comes <200.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p101e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man was infected with HIV 5 years ago and has never taken treatment. He has no symptoms and his examination is normal. Which laboratory pattern is expected in this phase?",
+   "correct": "CD4 slowly falling, antibodies positive",
+   "wrong": [
+    {
+     "t": "CD4 slowly falling, antibodies negative",
+     "why": "Antibodies appear at about 3-4 weeks and remain, so they are positive at 5 years."
+    },
+    {
+     "t": "CD4 below 200, antibodies positive",
+     "why": "This is the AIDS stage, when opportunistic illness is expected."
+    },
+    {
+     "t": "CD4 near normal, antibodies negative",
+     "why": "This is the pattern of the first days after infection."
+    }
+   ],
+   "why": "After the acute illness the patient enters a silent phase that lasts years. CD4 cells fall slowly and antibodies stay high. The viral load has come down from its early peak to a lower steady level, so it is not very high in this phase.",
+   "key": "Silent HIV phase: years long, CD4 slowly falls, antibodies positive, viral load lower than the peak.",
+   "slides": [
+    13,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p103b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old man is newly diagnosed with HIV. He has no symptoms and his CD4 count is 610 cells/mm3. He asks about treatment. What is the best advice?",
+   "correct": "Start combined drugs now; they control HIV without curing it",
+   "wrong": [
+    {
+     "t": "Start combined drugs now; they clear HIV within about a year",
+     "why": "The virus stays in the body as integrated DNA. Treatment controls it but does not remove it."
+    },
+    {
+     "t": "Start combined drugs later, once CD4 falls below 200 cells",
+     "why": "Waiting lets the immune system fail and lets him pass the virus to others."
+    },
+    {
+     "t": "Start a single drug now and add others if viral load rises",
+     "why": "One drug alone does not block the different viral steps. A combination is needed."
+    }
+   ],
+   "why": "HIV treatment is a combination that hits different steps of the viral cycle. It is not a cure, but with good adherence life expectancy can be normal. Early identification and control of the infection also protect partners.",
+   "key": "HIV: combination therapy for everyone at diagnosis. Controllable, not curable.",
+   "slides": [
+    21,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p101c",
+    "b3-p102e",
+    "sh-infectious-disease-15"
+   ],
+   "note": "The slides do not state the start time. WHO guidelines recommend antiretroviral therapy for all people with HIV as soon as possible after diagnosis, whatever the CD4 count, and past exams ask this."
+  },
+  {
+   "stem": "A 29-year-old man has several new partners each month and does not use condoms regularly. His HIV RNA and antibody tests are negative, and his last contact was 6 weeks ago. Besides safe-sex education, what should be offered to prevent HIV?",
+   "correct": "Pre-exposure prophylaxis",
+   "wrong": [
+    {
+     "t": "Post-exposure prophylaxis",
+     "why": "It is given soon after one specific exposure, not for continuing risk."
+    },
+    {
+     "t": "Pre-exposure vaccination",
+     "why": "There is no available HIV vaccine."
+    },
+    {
+     "t": "Combined antiviral therapy",
+     "why": "Full treatment is for people who are infected. His tests are negative."
+    }
+   ],
+   "why": "He is HIV-negative but at continuing high risk. The lecture advises finding such people and offering education on safe sexual practices plus pre-exposure prophylaxis. Finding and controlling HIV in infected people is the other half of prevention.",
+   "key": "HIV-negative but high risk = education + pre-exposure prophylaxis (PrEP).",
+   "slides": [
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A new antiretroviral drug is tested in HIV-infected cells. In treated cells the virus attaches and enters normally, but its RNA is never copied into double-stranded DNA. Which viral enzyme does the drug block?",
+   "correct": "Reverse transcriptase",
+   "wrong": [
+    {
+     "t": "Viral integrase",
+     "why": "It works one step later, inserting the viral DNA into the host genome."
+    },
+    {
+     "t": "Viral protease",
+     "why": "It works at the end, cutting polyproteins so that the new virus matures."
+    },
+    {
+     "t": "RNA polymerase II",
+     "why": "This is a host enzyme that copies the proviral DNA into viral RNA."
+    }
+   ],
+   "why": "HIV belongs to the Retroviridae, which carry reverse transcriptase to turn RNA into DNA. The DNA then enters the nucleus and is inserted by integrase. Blocking different steps together is the basis of combination therapy.",
+   "key": "Reverse transcriptase: RNA to DNA. Integrase: DNA into host genome. Protease: maturation.",
+   "slides": [
+    9,
+    12,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

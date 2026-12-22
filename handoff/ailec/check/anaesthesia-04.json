@@ -1,0 +1,22 @@
+{
+ "checked": 20,
+ "blind_correct": 19,
+ "changed": [
+  {
+   "q": 2,
+   "problem": "Explanation implied IM adrenaline for cardiac arrest",
+   "fix": "Now says IM dose is for anaphylaxis"
+  },
+  {
+   "q": 15,
+   "problem": "27 ml (4.5 mg/kg) is correct in many references, so two answers were defensible",
+   "fix": "Replaced by 15 ml (2.5 mg/kg); 18 ml is now best under either limit; note updated"
+  }
+ ],
+ "open": [
+  {
+   "q": 15,
+   "doubt": "The slide's plain lidocaine limit (3 mg/kg) is lower than the commonly taught 4.5 mg/kg; the note tells students."
+  }
+ ]
+}

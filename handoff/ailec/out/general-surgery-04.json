@@ -1,0 +1,407 @@
+{
+ "lecture_id": "general-surgery-04",
+ "title": "Cellulitis and necrotizing fasciitis",
+ "slide_count": 72,
+ "questions": [
+  {
+   "stem": "A 55-year-old woman scratched her left leg four days ago. The leg is now warm, swollen and painful, with stretched shiny skin and redness that fades gradually into normal skin. Temperature is 38.4 C and the groin nodes are tender. There is no pus. What is the diagnosis?",
+   "correct": "Cellulitis",
+   "wrong": [
+    {
+     "t": "Erysipelas",
+     "why": "This is more superficial, so its border is raised and sharply demarcated. Here the redness fades gradually."
+    },
+    {
+     "t": "Skin abscess",
+     "why": "This is a localized collection of pus with fluctuation. Here the infection is spreading, with no pus."
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "why": "This also gives one swollen leg, but it does not explain the scratch, the tender nodes and the spreading redness."
+    }
+   ],
+   "why": "Cellulitis is a non-suppurative spreading infection of the subcutaneous tissue that starts from a break in the skin. Warm, swollen, shiny skin with fever and enlarged tender regional nodes is the typical picture, and the diagnosis is made clinically.",
+   "key": "Cellulitis: spreading, no pus, unclear border. Erysipelas: raised, sharp border.",
+   "slides": [
+    31,
+    33,
+    37,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p230b",
+    "b12-p048g-1",
+    "b12-p048h-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old man has cellulitis of the forearm and needs an intravenous antibiotic. Two years ago he had anaphylaxis after an injection of penicillin. Which drug is the best choice?",
+   "correct": "Clindamycin",
+   "wrong": [
+    {
+     "t": "Ampicillin",
+     "why": "This is also a penicillin, so it can cause anaphylaxis again."
+    },
+    {
+     "t": "Flucloxacillin",
+     "why": "It covers staphylococci well, but it is a penicillin and is dangerous for him."
+    },
+    {
+     "t": "Gentamicin",
+     "why": "It is safe in penicillin allergy, but it is weak against streptococci, the main target here."
+    }
+   ],
+   "why": "Cellulitis is usually caused by S. aureus and beta-hemolytic streptococci. The usual drugs are cefazolin, cefuroxime or ceftriaxone. When the patient is allergic to penicillin, use clindamycin or vancomycin.",
+   "key": "Cellulitis: cefazolin. Penicillin allergy: clindamycin or vancomycin.",
+   "slides": [
+    35,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old diabetic woman had cellulitis of the leg for a week and did not take treatment. She is now confused, with temperature 39.3 C, BP 80/42 mmHg, pulse 128/min and warm skin. The leg is red without blisters, crepitus or severe pain. Which type of shock has developed?",
+   "correct": "Septic shock",
+   "wrong": [
+    {
+     "t": "Hypovolaemic shock",
+     "why": "There is no bleeding or large fluid loss, and the skin would be cold and pale."
+    },
+    {
+     "t": "Anaphylactic shock",
+     "why": "This comes minutes after a trigger, with urticaria or wheeze, not after a week of infection."
+    },
+    {
+     "t": "Cardiogenic shock",
+     "why": "This has cold limbs and lung congestion, usually after a heart attack."
+    }
+   ],
+   "why": "Untreated cellulitis can lead to abscess, necrotizing fasciitis, and sepsis followed by septic shock. Fever, confusion, low BP and warm skin with a known source of infection fit septic shock.",
+   "key": "Complications of cellulitis: abscess, necrotizing fasciitis, sepsis then septic shock.",
+   "slides": [
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p009a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old man is admitted with cellulitis of the calf and starts intravenous cefazolin. Which simple step at the bedside is best to show tomorrow if the treatment is working?",
+   "correct": "Mark the edge of the redness on the skin",
+   "wrong": [
+    {
+     "t": "Measure the calf circumference every day",
+     "why": "Swelling changes with leg position and elevation, so it does not show the spread of infection well."
+    },
+    {
+     "t": "Take a new swab from the skin every day",
+     "why": "There is no pus, and a skin swab grows normal flora. It does not show the response."
+    },
+    {
+     "t": "Repeat the ultrasound of the calf every day",
+     "why": "This is useful if an abscess is suspected, but not for daily follow-up of simple cellulitis."
+    }
+   ],
+   "why": "Outline the area of erythema when treatment starts. If the redness moves beyond the line, the treatment is failing or the infection is deeper. Also rest and elevate the leg, and control the blood sugar if the patient is diabetic.",
+   "key": "Cellulitis care: antibiotic, elevation, sugar control, and a line around the redness.",
+   "slides": [
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old diabetic man cut his leg six days ago. The skin is only slightly red, but he screams with pain when it is touched lightly. Temperature is 39.1 C and pulse 126/min, and the redness has doubled in three hours. What is the most likely diagnosis?",
+   "correct": "Necrotizing fasciitis",
+   "wrong": [
+    {
+     "t": "Severe cellulitis",
+     "why": "The pain of cellulitis matches what you see on the skin, and it does not spread this fast."
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "why": "This does not cause high fever, toxicity or redness that spreads in hours."
+    },
+    {
+     "t": "Acute erysipelas",
+     "why": "This has an obvious bright red raised plaque with a sharp edge, not mild skin changes."
+    }
+   ],
+   "why": "Severe pain out of proportion to the skin findings is the main clue of early (stage I) necrotizing fasciitis, because the damage is deep in the fascia. Diabetes, a recent wound, systemic toxicity and very rapid spread all support it.",
+   "key": "Pain out of proportion + toxic patient + fast spread = necrotizing fasciitis.",
+   "slides": [
+    53,
+    55,
+    57,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-general-surgery-16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has a painful swollen thigh with purple bullae and crepitus. Temperature is 39.4 C and BP 92/55 mmHg. IV fluids and oxygen have been started. What is the best next step?",
+   "correct": "Broad-spectrum antibiotics and urgent debridement",
+   "wrong": [
+    {
+     "t": "Broad-spectrum antibiotics and urgent MRI scan",
+     "why": "MRI shows the extent, but the diagnosis is already clear, and waiting for a scan increases mortality."
+    },
+    {
+     "t": "Broad-spectrum antibiotics and hyperbaric oxygen",
+     "why": "Hyperbaric oxygen is only an addition, and it starts after the first surgical debridement."
+    },
+    {
+     "t": "Broad-spectrum antibiotics and small-incision drainage",
+     "why": "Drainage treats an abscess. Here dead fascia must be widely removed until viable tissue is reached."
+    }
+   ],
+   "why": "Bullae, crepitus and shock mean advanced necrotizing fasciitis. The key treatment is early and aggressive surgical debridement of all dead tissue, with immediate broad-spectrum antibiotics and supportive care. Antibiotics alone cannot reach tissue with thrombosed vessels.",
+   "key": "Necrotizing fasciitis: resuscitate + broad antibiotics + early aggressive debridement.",
+   "slides": [
+    65,
+    66,
+    67,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p032c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with poorly controlled diabetes has severe pain, swelling and black patches on the scrotum and perineum. The discharge has a very foul smell. What will the tissue culture most likely grow?",
+   "correct": "Mixed aerobes and anaerobes",
+   "wrong": [
+    {
+     "t": "Clostridium perfringens alone",
+     "why": "This single organism causes gas gangrene of muscle (type III), usually after deep trauma."
+    },
+    {
+     "t": "Streptococcus pyogenes alone",
+     "why": "This causes type II disease, often in a limb, without a foul smell."
+    },
+    {
+     "t": "Pseudomonas aeruginosa alone",
+     "why": "This can be one organism in immunocompromised patients, but it is not the usual single cause."
+    }
+   ],
+   "why": "Necrotizing fasciitis of the scrotum and perineum is Fournier's gangrene. It is a polymicrobial (type I) infection with aerobes and anaerobes such as Bacteroides and Peptostreptococcus. The foul smell strongly suggests anaerobes.",
+   "key": "Fournier's gangrene = scrotum/perineum + polymicrobial (type I).",
+   "slides": [
+    4,
+    5,
+    53,
+    56,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p032b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy has had chickenpox for five days. He now has rapidly spreading necrosis of the thigh. There is no gas on X-ray, and blood culture grows group A streptococcus. Which medicine used for his fever may have predisposed him to this infection?",
+   "correct": "Ibuprofen",
+   "wrong": [
+    {
+     "t": "Paracetamol",
+     "why": "This is the safer choice for fever in chickenpox and is not linked to this infection."
+    },
+    {
+     "t": "Amoxicillin",
+     "why": "This is an antibiotic that kills group A streptococcus, so it does not predispose to it."
+    },
+    {
+     "t": "Chlorpheniramine",
+     "why": "This is an antihistamine for itching. It has no known link to necrotizing infection."
+    }
+   ],
+   "why": "This is type II (group A streptococcal) necrotizing fasciitis, the \"flesh-eating\" infection, in which gas is usually not evident. Varicella infection and the use of NSAIDs such as ibuprofen are its predisposing factors.",
+   "key": "Type II = group A strep, no gas. Predisposed by varicella and NSAIDs.",
+   "slides": [
+    55,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old farmer had a deep crush injury of the leg two days ago. The leg is tense and very painful, with brown discharge and crepitus. X-ray shows gas between the muscle fibres. Which organism is the usual cause?",
+   "correct": "Clostridium perfringens",
+   "wrong": [
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "This causes type II disease, where gas is usually not evident."
+    },
+    {
+     "t": "Staphylococcus aureus",
+     "why": "This causes abscess, furuncle and cellulitis. It does not typically make gas inside muscle."
+    },
+    {
+     "t": "Vibrio vulnificus",
+     "why": "This follows contamination of a minor wound with salt water, not a farm crush injury."
+    }
+   ],
+   "why": "Gas inside skeletal muscle after trauma is gas gangrene, or clostridial myonecrosis, which is type III. It is usually caused by Clostridium perfringens and may follow recent surgery or trauma.",
+   "key": "Muscle + gas + crepitus after trauma = Clostridium perfringens (type III).",
+   "slides": [
+    56,
+    59
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p055a-4"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man develops gas gangrene of the thigh with no wound, injection or recent surgery. He survives after debridement. Which hidden disease should be looked for now?",
+   "correct": "Colon cancer",
+   "wrong": [
+    {
+     "t": "Lung cancer",
+     "why": "It has no typical link with clostridial infection, because these bacteria live in the bowel."
+    },
+    {
+     "t": "Prostate cancer",
+     "why": "It is common at this age but is not linked with spontaneous gas gangrene."
+    },
+    {
+     "t": "Gastric cancer",
+     "why": "This is also a tumour of the gut, but the known link is with the colon, where clostridia live."
+    }
+   ],
+   "why": "Gas gangrene without trauma is called spontaneous, and it is associated with colon cancer or leukemia. A tumour in the colon breaks the mucosa and lets clostridia enter the blood.",
+   "key": "Spontaneous gas gangrene: look for colon cancer or leukemia.",
+   "slides": [
+    59
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p055a-4"
+   ],
+   "note": "The slide names Clostridium perfringens for gas gangrene in general. The spontaneous form linked to colon cancer is classically caused by Clostridium septicum."
+  },
+  {
+   "stem": "A 50-year-old fisherman cut his hand on a shell in the sea. Twelve hours later the hand and forearm are very painful and swollen, with bullae and signs of sepsis. Which organism should the antibiotics cover in particular?",
+   "correct": "Vibrio species",
+   "wrong": [
+    {
+     "t": "Klebsiella species",
+     "why": "This is a gram-negative cause of some abscesses, but it is not linked to sea water."
+    },
+    {
+     "t": "Bacteroides species",
+     "why": "This is an anaerobe of the bowel, seen in mixed infections of the perineum and abdomen."
+    },
+    {
+     "t": "Enterococcus species",
+     "why": "This is found in complicated or immunocompromised cases, not after a sea injury."
+    }
+   ],
+   "why": "This is saltwater necrotizing fasciitis: a minor skin wound contaminated with salt water that contains a Vibrio species. It progresses very fast, so debridement and antibiotics are both urgent.",
+   "key": "Small wound + sea water + fast necrosis = Vibrio.",
+   "slides": [
+    57,
+    71
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man had very severe leg pain yesterday from a spreading infection. Today he says the pain is gone. The skin is dusky and numb, with blood-filled bullae and crepitus. What best explains the loss of pain?",
+   "correct": "Progress to late-stage tissue necrosis",
+   "wrong": [
+    {
+     "t": "Good response to the intravenous antibiotics",
+     "why": "New bullae, crepitus and dusky skin show that he is getting worse, not better."
+    },
+    {
+     "t": "Progress of a diabetic peripheral neuropathy",
+     "why": "Neuropathy develops over years. It does not remove pain in one day."
+    },
+    {
+     "t": "Good effect of the regular pain medication",
+     "why": "Drugs do not cause numb, dusky skin with blood-filled bullae."
+    }
+   ],
+   "why": "Skin anesthesia, haemorrhagic bullae, crepitus and dusky necrosis are the features of stage III (late) necrotizing fasciitis. The pain stops because the skin nerves have died. This is a danger sign.",
+   "key": "Stage I: pain and tenderness. Stage II: serous bullae. Stage III: numb, crepitus, gangrene.",
+   "slides": [
+    61
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman may have necrotizing fasciitis of the arm. WBC is 24 x10^9/L, sodium is 129 mmol/L, and X-ray shows no gas. Her condition is getting worse. What gives the definitive diagnosis?",
+   "correct": "Surgical exploration showing dead tissue",
+   "wrong": [
+    {
+     "t": "CT scan showing gas in the soft tissue",
+     "why": "CT helps to find the site and extent, but it is not the definitive test, and she cannot wait."
+    },
+    {
+     "t": "Blood culture growing group A streptococcus",
+     "why": "This takes days. It shows the organism, but not that the fascia is necrotic."
+    },
+    {
+     "t": "Repeat X-ray showing gas in the soft tissue",
+     "why": "Gas is seen on X-ray in less than 50% of cases, so its absence does not exclude the disease."
+    }
+   ],
+   "why": "The definitive diagnosis is made by surgical exploration that shows necrotic tissue. High WBC and sodium below 135 mmol/L support the suspicion, but no blood test or image should delay the operation.",
+   "key": "The operating room makes the diagnosis. A normal X-ray does not exclude it.",
+   "slides": [
+    63,
+    64
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old man has had his first debridement for necrotizing fasciitis of the leg. All tissue that looked dead was removed down to bleeding tissue. How should the wound be managed now?",
+   "correct": "Leave it open and repeat the debridement as needed",
+   "wrong": [
+    {
+     "t": "Close it over a drain and give antibiotics",
+     "why": "Closing the skin traps infection and hides new necrosis. The wound must be kept open."
+    },
+    {
+     "t": "Cover it with an early skin graft in the same session",
+     "why": "A graft fails on an infected bed. It is done later, when the infection has stopped."
+    },
+    {
+     "t": "Leave it open and explore again only if fever returns",
+     "why": "Re-evaluation is planned and frequent. Waiting for fever means the necrosis has already spread."
+    }
+   ],
+   "why": "After wide excision and good irrigation, the wound is kept open. Debridement and evaluation are repeated frequently until the infection has been arrested, because necrosis often continues after the first operation.",
+   "key": "One debridement is rarely enough: keep it open, look again and again.",
+   "slides": [
+    66
+   ],
+   "tag": "similar",
+   "past": [
+    "f1-p032c"
+   ],
+   "note": ""
+  }
+ ]
+}

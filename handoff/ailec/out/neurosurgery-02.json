@@ -1,0 +1,418 @@
+{
+ "lecture_id": "neurosurgery-02",
+ "title": "Spine",
+ "slide_count": 27,
+ "questions": [
+  {
+   "stem": "A 45-year-old man with chronic back pain has two days of severe low back pain and trouble passing urine. Both legs are weak, more on the left, ankle reflexes are absent, sensation is reduced over the perineum and there is no anal tone. What is the most likely diagnosis?",
+   "correct": "Cauda equina syndrome",
+   "wrong": [
+    {
+     "t": "Conus medullaris syndrome",
+     "why": "Conus lesions are sudden and symmetrical, and reflexes are brisk below the level."
+    },
+    {
+     "t": "Lumbar spinal stenosis",
+     "why": "Stenosis gives leg pain on walking that eases on sitting; it does not usually abolish anal tone."
+    },
+    {
+     "t": "Single L5 radiculopathy",
+     "why": "One root gives pain and weakness in one leg only and spares the bladder and anus."
+    }
+   ],
+   "why": "Saddle sensory loss, bladder trouble and absent anal tone mean the sacral roots are compressed. Asymmetrical weakness with absent reflexes is a lower motor neuron picture, which fits the cauda equina. In the lecture case the cause is a large lumbar disc.",
+   "key": "Back pain + saddle numbness + urinary trouble + lax anus = cauda equina syndrome.",
+   "slides": [
+    15,
+    20,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-neurosurgery-15",
+    "b12-p060b-1",
+    "b12-p086a-49"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "The MRI of a 41-year-old woman with saddle paraesthesia, urinary retention since this morning and weak legs shows a huge L4-L5 disc prolapse filling the canal. Which treatment is most appropriate now?",
+   "correct": "Urgent surgery to remove the disc",
+   "wrong": [
+    {
+     "t": "Epidural injection and early review",
+     "why": "Injections are for persistent radicular pain without red flags; they do not free compressed sacral roots."
+    },
+    {
+     "t": "Pregabalin and physiotherapy at home",
+     "why": "This suits simple radiculopathy; here sphincter function may be lost for good."
+    },
+    {
+     "t": "NSAIDs, opioids and strict bed rest",
+     "why": "Pain relief alone leaves the roots compressed; this is conservative care for simple back pain."
+    }
+   ],
+   "why": "The patient has cauda equina syndrome from a large disc. Saddle anaesthesia, micturition difficulty and progressive deficit are red flags, so conservative steps are not suitable. The roots must be decompressed urgently by laminectomy and discectomy.",
+   "key": "Cauda equina = emergency MRI and urgent surgical decompression, not conservative treatment.",
+   "slides": [
+    15,
+    21,
+    22,
+    24
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-neurosurgery-15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man suddenly loses power in both feet equally after a fall. Knee jerks are normal but ankle jerks are brisk, numbness around the anus is symmetrical, and urinary and fecal incontinence began at the same time. Low back pain is marked, without leg pain. Where is the lesion?",
+   "correct": "Conus medullaris",
+   "wrong": [
+    {
+     "t": "Cauda equina",
+     "why": "Cauda equina lesions are usually gradual and asymmetrical, with radicular pain and absent reflexes."
+    },
+    {
+     "t": "Cervical cord",
+     "why": "A cervical lesion would also involve the arms."
+    },
+    {
+     "t": "L5 nerve root",
+     "why": "A root lesion affects one leg, is painful and does not cause incontinence."
+    }
+   ],
+   "why": "Sudden onset, symmetrical weakness and numbness, brisk reflexes below the level and early loss of both sphincters point to the conus. The conus is the end of the spinal cord, so upper motor neuron signs can appear. The cauda equina is made of roots only, so reflexes there are lost.",
+   "key": "Conus: sudden, symmetrical, brisk reflexes, early sphincters. Cauda: gradual, asymmetrical, areflexia, radicular pain.",
+   "slides": [
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p027e",
+    "b12-p068c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man has had low back pain for three weeks. Which point in his history is a red flag that needs further investigation?",
+   "correct": "Long-term oral prednisolone use",
+   "wrong": [
+    {
+     "t": "Pain that is relieved by lying flat",
+     "why": "Relief with rest is typical of mechanical back pain."
+    },
+    {
+     "t": "Pain that began after gardening",
+     "why": "Pain after bending or lifting suggests a simple muscular strain."
+    },
+    {
+     "t": "Similar pain two years earlier",
+     "why": "Simple mechanical back pain often comes back; recurrence alone is not a red flag."
+    }
+   ],
+   "why": "Red flags are points in the history or examination linked to serious spinal disease. Systemic steroids, weight loss and previous cancer are the three on which all experts agreed (100%). Steroids raise the risk of fracture and infection.",
+   "key": "100% agreed red flags: weight loss, previous cancer, systemic steroids.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p026e",
+    "b3-p029a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old office worker has had low back pain for five days after moving boxes. There is no trauma, fever or weight loss. Power, sensation, reflexes and sphincters are normal, and he moves with some stiffness. What is the most appropriate management?",
+   "correct": "Physiotherapy with an NSAID",
+   "wrong": [
+    {
+     "t": "Lumbar MRI, then review",
+     "why": "Imaging is for red flags or a neurological deficit, and he has neither."
+    },
+    {
+     "t": "Epidural steroid injection",
+     "why": "Injections come later, mainly for radicular pain that does not respond to medication."
+    },
+    {
+     "t": "Referral for discectomy",
+     "why": "Surgery is for proven compression with failed conservative care or a serious deficit."
+    }
+   ],
+   "why": "He has mechanical back pain with no red flags and a normal examination. Treatment starts with conservative care: physiotherapy and simple pain relief such as NSAIDs. He should keep active.",
+   "key": "Back pain with no red flags and normal neurology: conservative care first, no imaging.",
+   "slides": [
+    14,
+    15,
+    16,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p027c",
+    "g2-p017a",
+    "sh-neurosurgery-18"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old man has aching in both buttocks and thighs that spreads down the legs on walking. It eases within minutes when he sits, and he can ride a bicycle for an hour without pain. Foot pulses are normal. What is the most likely cause?",
+   "correct": "Lumbar canal stenosis",
+   "wrong": [
+    {
+     "t": "Femoral artery stenosis",
+     "why": "Vascular claudication starts distally, is worse on cycling, eases on standing and has weak pulses."
+    },
+    {
+     "t": "Hip joint osteoarthritis",
+     "why": "Hip arthritis gives groin pain with movement, and long cycling would not be free of pain."
+    },
+    {
+     "t": "Diabetic polyneuropathy",
+     "why": "Neuropathy gives distal numbness or burning, mostly at rest and at night."
+    }
+   ],
+   "why": "Pain that goes from proximal to distal, eases on sitting and is absent on cycling is neurogenic claudication. Bending the spine forward opens the canal, so posture matters. Normal pulses are against arterial disease.",
+   "key": "Neurogenic claudication: proximal to distal, better sitting or bending, cycling painless, normal pulses.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old smoker has leg pain on walking. The doctor is not sure whether the origin is the spine or the arteries. Which finding would favour an arterial cause?",
+   "correct": "Pain that eases on standing still",
+   "wrong": [
+    {
+     "t": "Pain that is less when walking uphill",
+     "why": "Uphill walking bends the spine forward, which helps neurogenic claudication."
+    },
+    {
+     "t": "Pain that is worse on leaning back",
+     "why": "Extension (lordosis) narrows the canal and makes neurogenic pain worse."
+    },
+    {
+     "t": "Pain that starts in the buttocks first",
+     "why": "Pain spreading from proximal to distal favours a neurogenic cause."
+    }
+   ],
+   "why": "In vascular claudication the muscle recovers as soon as walking stops, even while standing. In neurogenic claudication the patient must sit or lie down to flex the spine. Weak pulses, hair loss and dystrophic skin also support arterial disease.",
+   "key": "Relief by just standing = vascular; needs to sit or bend = neurogenic.",
+   "slides": [
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p047c",
+    "b4-p084e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old man had a nephrectomy for renal cell carcinoma. He now has constant mid-back pain and progressive weakness of both legs (3/5). MRI shows one collapsed lower thoracic vertebra with a soft tissue mass pressing on the cord; the discs are preserved. What is the most likely diagnosis?",
+   "correct": "Spinal metastasis",
+   "wrong": [
+    {
+     "t": "Tuberculous spondylitis",
+     "why": "Infection typically destroys the disc and the two end plates next to it, often with an abscess."
+    },
+    {
+     "t": "Osteoporotic collapse",
+     "why": "An osteoporotic fracture collapses the bone but does not form a soft tissue mass."
+    },
+    {
+     "t": "Thoracic disc prolapse",
+     "why": "A prolapse arises from the disc and does not destroy the vertebral body."
+    }
+   ],
+   "why": "Previous cancer and age over 55 are red flags. A destroyed vertebral body with a soft tissue mass and preserved discs in a patient with renal cancer means a metastasis. Progressive leg weakness shows that it is compressing the spinal cord.",
+   "key": "Back pain + past cancer + progressive weakness = metastatic cord compression until proven otherwise.",
+   "slides": [
+    14,
+    15,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p092-q118"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old driver who recently arrived from a country with much tuberculosis has two months of back pain, night sweats and progressive leg weakness. MRI shows destruction of two adjacent thoracic vertebrae and the disc between them, with an epidural collection. What is the most likely diagnosis?",
+   "correct": "Tuberculous spondylodiscitis",
+   "wrong": [
+    {
+     "t": "Metastatic vertebral disease",
+     "why": "Metastases usually spare the disc and occur in patients with a known or suspected cancer."
+    },
+    {
+     "t": "Ankylosing spondylitis",
+     "why": "This causes morning stiffness that improves with exercise, not a destroyed disc with a collection."
+    },
+    {
+     "t": "Acute osteoporotic fracture",
+     "why": "An insufficiency fracture is unusual at 38 and does not produce an epidural collection."
+    }
+   ],
+   "why": "A disc destroyed together with the vertebrae on both sides means infection, and the epidural collection explains the weakness. The slow course, night sweats and origin from an endemic area favour tuberculosis (Pott disease).",
+   "key": "Disc destroyed + adjacent end plates = infection; disc spared = tumour.",
+   "slides": [
+    16,
+    17,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path2-p004-q5"
+   ],
+   "note": "The slide shows this case only as a discussion picture without a written answer. In Saudi Arabia brucella spondylodiscitis is an important alternative, especially after raw milk."
+  },
+  {
+   "stem": "A 27-year-old man is thrown from a car in a roll-over crash. Both legs have power 2/5. CT shows a burst fracture of L1, with loss of body height and bone fragments pushed back into the spinal canal. After resuscitation, what is the most appropriate definitive treatment?",
+   "correct": "Surgical decompression and fixation",
+   "wrong": [
+    {
+     "t": "Nerve block and early mobilization",
+     "why": "A nerve block only treats pain; moving a patient with an unstable fracture can worsen the deficit."
+    },
+    {
+     "t": "Epidural injection with a soft brace",
+     "why": "An epidural injection treats radicular pain and has no place in an unstable fracture."
+    },
+    {
+     "t": "Bed rest, opioids and physiotherapy",
+     "why": "Conservative care may suit a stable fracture without deficit; he has bone in the canal and weakness."
+    }
+   ],
+   "why": "Violent trauma with a widespread neurological deficit is a red flag. The retropulsed bone compresses the neural tissue and the vertebra is unstable. He needs surgery to free the canal and to stabilize the spine with screws and rods.",
+   "key": "Burst fracture + bone in canal + deficit = decompress and fix.",
+   "slides": [
+    1,
+    15,
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p028b",
+    "b3-p028d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman has burning, electric pain running from the back down the lateral leg to the foot, with tingling. Power and sphincters are normal. Ibuprofen has helped little. Which drug is best added for this type of pain?",
+   "correct": "Pregabalin",
+   "wrong": [
+    {
+     "t": "Chlorzoxazone",
+     "why": "This muscle relaxant, given with paracetamol, is for muscle spasm, not nerve pain."
+    },
+    {
+     "t": "Diclofenac",
+     "why": "This is another NSAID, for mechanical pain; ibuprofen has already failed."
+    },
+    {
+     "t": "Tramadol",
+     "why": "Opioids are listed for general pain; the drugs of choice for radiculopathy are gabapentin and pregabalin."
+    }
+   ],
+   "why": "Burning, shooting pain with tingling along one root is neuropathic (radiculopathy). The lecture lists gabapentin or pregabalin for this type of pain. NSAIDs and opioids are for ordinary pain and chlorzoxazone is for spasm.",
+   "key": "Match drug to pain: NSAID/opioid = pain, gabapentin/pregabalin = nerve pain, paracetamol + chlorzoxazone = spasm.",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man wakes with neck pain and tight, tender neck muscles. There is no numbness and power is normal. X-ray shows only loss of the normal cervical lordosis. Which medication is directed at the cause of his pain?",
+   "correct": "Paracetamol with chlorzoxazone",
+   "wrong": [
+    {
+     "t": "Pregabalin or gabapentin",
+     "why": "These treat neuropathic pain; he has no numbness, tingling or radiation."
+    },
+    {
+     "t": "Oral prednisolone course",
+     "why": "Systemic steroids are not a listed treatment for muscle spasm."
+    },
+    {
+     "t": "Cervical epidural injection",
+     "why": "Injections are for resistant radicular pain, not for simple muscle spasm."
+    }
+   ],
+   "why": "Tight, tender muscles and a straightened cervical spine without neurological signs mean muscle spasm. The lecture treats this with a muscle relaxant combination, paracetamol plus chlorzoxazone. The normal cervical curve is a lordosis of 20-40 degrees.",
+   "key": "Loss of cervical lordosis + no neurology = muscle spasm: give a muscle relaxant.",
+   "slides": [
+    4,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p026d-24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man has leg pain from a lumbar disc prolapse. The surgeon explains that the soft centre of the disc has pushed out through a tear in its outer ring and presses on the root. Which structure has torn?",
+   "correct": "Annulus fibrosus",
+   "wrong": [
+    {
+     "t": "Nucleus pulposus",
+     "why": "The nucleus is the soft centre that comes out; it is not the outer ring."
+    },
+    {
+     "t": "Ligamentum flavum",
+     "why": "This ligament joins the laminae behind the canal; it thickens in stenosis."
+    },
+    {
+     "t": "Supraspinous ligament",
+     "why": "This ligament joins the tips of the spinous processes, far from the disc."
+    }
+   ],
+   "why": "The disc has two parts: the nucleus pulposus in the centre and the annulus fibrosus around it. In a prolapse the nucleus passes through a tear in the annulus and pinches the nearby nerve root.",
+   "key": "Disc prolapse = nucleus pulposus through a torn annulus fibrosus.",
+   "slides": [
+    8,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman with neurogenic claudication has an MRI showing a narrow lumbar canal. Besides facet hypertrophy and a bulging disc, a thickened ligament is pressing on the canal from behind. Which ligament is it?",
+   "correct": "Ligamentum flavum",
+   "wrong": [
+    {
+     "t": "Posterior longitudinal",
+     "why": "This runs behind the vertebral bodies, so it lies in front of the canal contents."
+    },
+    {
+     "t": "Anterior longitudinal",
+     "why": "This lies on the front of the vertebral bodies, away from the canal."
+    },
+    {
+     "t": "Interspinous",
+     "why": "This lies between the spinous processes, outside the canal."
+    }
+   ],
+   "why": "The ligamentum flavum connects the laminae and forms part of the back wall of the canal. In spinal stenosis it thickens and, with facet hypertrophy and disc bulging, narrows the canal.",
+   "key": "Stenosis = thick ligamentum flavum (behind) + facet hypertrophy + disc bulge (front).",
+   "slides": [
+    8,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

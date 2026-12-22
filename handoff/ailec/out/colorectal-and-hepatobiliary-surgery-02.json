@@ -1,0 +1,412 @@
+{
+ "lecture_id": "colorectal-and-hepatobiliary-surgery-02",
+ "title": "Small and large bowel obstruction",
+ "slide_count": 21,
+ "questions": [
+  {
+   "stem": "A 34-year-old woman had an open appendicectomy six years ago. She now has 30 hours of colicky central abdominal pain, repeated bilious vomiting and no passage of flatus. The abdomen is distended with a scar in the right iliac fossa, hernial orifices are empty and bowel sounds are hyperactive. What is the most likely cause?",
+   "correct": "Peritoneal adhesions",
+   "wrong": [
+    {
+     "t": "Obstructed groin hernia",
+     "why": "A hernia is the next common cause, but her hernial orifices are empty."
+    },
+    {
+     "t": "Carcinoma of the colon",
+     "why": "Cancer mainly causes large bowel obstruction in older patients with a change in bowel habit."
+    },
+    {
+     "t": "Crohn's disease stricture",
+     "why": "This needs a history of diarrhoea, weight loss or known Crohn's disease; she has a surgical scar instead."
+    }
+   ],
+   "why": "Colicky pain, vomiting, distension and no flatus describe small bowel obstruction. A previous abdominal operation makes adhesions the first cause to think of. They are extrinsic bands, the A in the ABC of intestinal obstruction (Adhesions, Bulge, Cancer).",
+   "key": "Small bowel obstruction + old laparotomy scar = adhesions.",
+   "slides": [
+    4,
+    11,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p082d",
+    "b3-p086a-98",
+    "b3-p084c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old man who had a laparotomy for trauma three years ago has two days of vomiting, colicky pain and distension. Pulse is 88/min, temperature is 37.0 °C, and the abdomen is soft without guarding. X-ray confirms small bowel obstruction. What is the best initial management?",
+   "correct": "IV fluids with nasogastric decompression",
+   "wrong": [
+    {
+     "t": "Emergency laparotomy with adhesiolysis",
+     "why": "Surgery is for failed conservative treatment or signs of strangulation; he has neither."
+    },
+    {
+     "t": "Flexible sigmoidoscopy with a rectal tube",
+     "why": "This decompresses an uncomplicated sigmoid volvulus, not a small bowel obstruction."
+    },
+    {
+     "t": "Oral laxatives with a high-fibre diet",
+     "why": "Stimulating a mechanically blocked bowel is harmful; he should take nothing by mouth."
+    }
+   ],
+   "why": "This is adhesive small bowel obstruction without fever, tachycardia or peritonism, so it is simple, not strangulated. Treatment begins with fluid resuscitation, a nasogastric tube to empty the stomach and a Foley catheter to follow urine output. Surgery follows if this fails.",
+   "key": "Simple adhesive obstruction = 'drip and suck' first; operate if it fails or strangulates.",
+   "slides": [
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p084a",
+    "b3-p085b-36"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman with simple adhesive small bowel obstruction is admitted for conservative treatment. She is afebrile, the abdomen is soft and CT shows normally enhancing bowel. Which of the following is NOT routinely indicated for her at this stage?",
+   "correct": "Broad-spectrum antibiotics",
+   "wrong": [
+    {
+     "t": "Nasogastric tube drainage",
+     "why": "The stomach should be emptied continuously to remove air and fluid and to lower the risk of aspiration."
+    },
+    {
+     "t": "Intravenous fluid replacement",
+     "why": "Vomiting and fluid held in the bowel cause volume depletion, so fluids are the first step."
+    },
+    {
+     "t": "Foley catheter insertion",
+     "why": "Urine output is the guide to whether resuscitation is adequate."
+    }
+   ],
+   "why": "The lecture reserves broad-spectrum antibiotics for patients in whom bowel ischaemia is a concern and surgery is planned. She has no fever or peritonism and her bowel is well perfused on CT. Fluids, a nasogastric tube and a urinary catheter are the standard conservative measures.",
+   "key": "In bowel obstruction, antibiotics only if ischaemia is suspected and surgery is planned.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man is on nasogastric suction and IV fluids for adhesive small bowel obstruction. After 24 hours his pain becomes constant. Temperature is 38.7 °C, pulse 124/min, and the abdomen is rigid with rebound tenderness. WBC is 21,000/µL. What is the most appropriate next step?",
+   "correct": "Give antibiotics and operate urgently",
+   "wrong": [
+    {
+     "t": "Continue suction for another 48 hours",
+     "why": "Waiting is safe only in simple obstruction; a rigid abdomen means ischaemia or perforation."
+    },
+    {
+     "t": "Repeat plain films in the morning",
+     "why": "Imaging must not delay surgery when clear signs of peritonitis have appeared."
+    },
+    {
+     "t": "Add antibiotics and keep observing",
+     "why": "Antibiotics alone do not treat dead bowel; they are given to cover the operation."
+    }
+   ],
+   "why": "Constant pain, fever, tachycardia, high WBC and rigidity show that simple obstruction has become strangulated. High pressure in the bowel wall stops the blood flow, which leads to ischaemia and necrosis. This is failure of conservative treatment, and here antibiotics are indicated because surgery is planned.",
+   "key": "Obstruction + rigid abdomen or fever = strangulation or perforation: resuscitate, antibiotics, emergency laparotomy.",
+   "slides": [
+    13,
+    15,
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p052c",
+    "b3-p083e",
+    "sh-colorectal-and-hepatobiliary-surgery-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old woman has colicky abdominal pain, vomiting and obstipation. Supine and erect abdominal X-rays are taken. Which finding best supports small bowel obstruction?",
+   "correct": "Small bowel loops over 3 cm with air-fluid levels",
+   "wrong": [
+    {
+     "t": "Small bowel loops over 1 cm with gas in rectum",
+     "why": "Loops of 1 cm are normal in width; the limit for dilated small bowel is 3 cm."
+    },
+    {
+     "t": "Colon dilated to the rectum without any cut-off",
+     "why": "This suggests colonic pseudo-obstruction, a functional problem of the large bowel."
+    },
+    {
+     "t": "Single large inverted U-shaped loop from the pelvis",
+     "why": "This is the coffee-bean picture of a sigmoid volvulus, a large bowel obstruction."
+    }
+   ],
+   "why": "The erect film shows air-fluid levels, often in a step-ladder pattern, and the supine film shows loops wider than 3 cm. The lecture names these as the most specific X-ray findings of small bowel obstruction.",
+   "key": "Small bowel obstruction on X-ray: loops >3 cm + air-fluid levels on the erect film.",
+   "slides": [
+    16,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p013-q8",
+    "b3-p083a"
+   ],
+   "note": "The slide says 'triad' but lists only two findings; the third in surgical textbooks is little gas in the colon."
+  },
+  {
+   "stem": "A 57-year-old man has vomiting, distension and colicky pain ten days after an open colectomy. CT shows fluid-filled proximal ileum 4.5 cm wide which narrows suddenly at one point, with collapsed ileum beyond it. What does this CT appearance indicate?",
+   "correct": "Mechanical small bowel obstruction",
+   "wrong": [
+    {
+     "t": "Postoperative paralytic ileus",
+     "why": "In ileus the whole bowel is dilated, without one point where the calibre changes."
+    },
+    {
+     "t": "Colonic pseudo-obstruction",
+     "why": "This dilates the large bowel without a mechanical block; here the ileum is affected."
+    },
+    {
+     "t": "Acute mesenteric ischaemia alone",
+     "why": "Ischaemia may follow obstruction, but a sudden change in calibre shows a physical block."
+    }
+   ],
+   "why": "The place where dilated bowel suddenly becomes collapsed bowel is the transition point. It proves a mechanical block and shows the site. Separating mechanical obstruction from ileus is the first goal of the diagnostic work-up.",
+   "key": "CT transition point (dilated then collapsed bowel) = mechanical obstruction, not ileus.",
+   "slides": [
+    15,
+    16,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p044a",
+    "b3-p033d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man has had looser, then harder stools for four months with occasional blood. For two days he has passed neither stool nor flatus. The abdomen is grossly distended, and X-ray shows dilated colon as far as the sigmoid. He has had no previous surgery. What is the most common cause of this type of obstruction?",
+   "correct": "Colorectal malignancy",
+   "wrong": [
+    {
+     "t": "Diverticular stricture",
+     "why": "Diverticular disease is second, at about 20% of large bowel obstructions."
+    },
+    {
+     "t": "Sigmoid volvulus",
+     "why": "Volvulus is a known cause but less frequent; it is sudden and gives a coffee-bean loop on X-ray."
+    },
+    {
+     "t": "Peritoneal adhesions",
+     "why": "Adhesions are the leading cause in the small bowel and rarely block the colon."
+    }
+   ],
+   "why": "Absolute constipation, marked distension and a dilated colon mean large bowel obstruction. About 60% of dynamic large bowel obstruction is due to malignancy. His age, the change in bowel habit and the blood in the stool fit this.",
+   "key": "Large bowel obstruction: cancer about 60%, diverticular disease 20%, then volvulus.",
+   "slides": [
+    3
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p086a-100"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 79-year-old thin woman with no previous surgery has one day of colicky pain, bilious vomiting and distension. A 3 cm lump below the right inguinal ligament is tense, very tender, cannot be reduced and has no cough impulse. Pulse is 112/min. What is the most likely diagnosis?",
+   "correct": "Strangulated femoral hernia",
+   "wrong": [
+    {
+     "t": "Adhesive bowel obstruction",
+     "why": "She has no scar, and adhesions do not explain a tense tender groin lump."
+    },
+    {
+     "t": "Reducible inguinal hernia",
+     "why": "A reducible hernia goes back with pressure and has a cough impulse."
+    },
+    {
+     "t": "Gallstone ileus of the ileum",
+     "why": "It can obstruct elderly women, but it shows gas in the biliary tree and no groin lump."
+    }
+   ],
+   "why": "Hernias (the B for Bulge) are a main extrinsic cause of small bowel obstruction. An irreducible, tense, tender lump with no cough impulse means that the trapped bowel is losing its blood supply. She needs urgent surgery, not a trial of conservative treatment.",
+   "key": "In every bowel obstruction examine the hernial orifices; tense + tender + irreducible + no cough impulse = strangulated.",
+   "slides": [
+    4,
+    11,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p086a-99",
+    "sh-colorectal-and-hepatobiliary-surgery-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man has early small bowel obstruction from an adhesion band. His pain comes in waves every few minutes and disappears completely between them. Which change in the bowel explains this type of pain?",
+   "correct": "Increased peristalsis against the blockage",
+   "wrong": [
+    {
+     "t": "Reduced blood flow in the bowel wall",
+     "why": "Ischaemia comes later and gives constant severe pain, not waves."
+    },
+    {
+     "t": "Loss of contractions above the blockage",
+     "why": "Motility falls only late in the process, when pain and bowel sounds decrease."
+    },
+    {
+     "t": "Inflammation of the parietal peritoneum",
+     "why": "Peritonitis gives constant localised pain that is worse with movement."
+    }
+   ],
+   "why": "Gas and fluid collect above the block. The intestine first contracts harder to push its contents through, and this gives colicky pain and hyperactive bowel sounds. As distension continues, contractions become fewer.",
+   "key": "Colic in obstruction = strong peristalsis; constant pain = think ischaemia.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p053c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman with previous gastric surgery has six hours of frequent, profuse vomiting and cramping upper abdominal pain. Her abdomen is flat and not distended. Contrast CT confirms a complete mechanical obstruction. Where is the block most likely to be?",
+   "correct": "Proximal jejunum",
+   "wrong": [
+    {
+     "t": "Terminal ileum",
+     "why": "Distal ileal obstruction gives the most marked distension of the small bowel."
+    },
+    {
+     "t": "Ileocaecal valve",
+     "why": "A block here fills the whole small bowel, so distension would be obvious."
+    },
+    {
+     "t": "Sigmoid colon",
+     "why": "Colonic obstruction gives early absolute constipation and large distension, with late vomiting."
+    }
+   ],
+   "why": "In a high obstruction only a short length of bowel can fill, and vomiting empties it. Distension may therefore be absent. The lower the block in the small bowel, the greater the distension.",
+   "key": "Proximal obstruction = early vomiting, little distension; distal obstruction = marked distension.",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A patient with untreated complete small bowel obstruction develops necrosis of a loop above the block. Which event leads directly to the loss of blood supply in the wall of the distended loop?",
+   "correct": "Rise of pressure inside the bowel wall",
+   "wrong": [
+    {
+     "t": "Formation of a clot in the main mesenteric artery",
+     "why": "This is primary mesenteric ischaemia, not the usual consequence of distension."
+    },
+    {
+     "t": "Fall in cardiac output from fluid loss",
+     "why": "Volume depletion occurs, but the local cause of necrosis is pressure in the wall."
+    },
+    {
+     "t": "Spasm of vessels due to bacterial toxins",
+     "why": "Bacteria may cross the damaged wall later; they do not start the ischaemia."
+    }
+   ],
+   "why": "Trapped gas and fluid distend the bowel, and pressure rises first in the lumen and then in the wall. When intramural pressure is high enough, blood cannot pass through the small vessels. Ischaemia and then necrosis follow.",
+   "key": "Distension raises intramural pressure, which stops microvascular flow and causes ischaemia and necrosis.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has had complete small bowel obstruction for three days with persistent vomiting. Mucous membranes are dry and he has passed little urine. The abdomen is soft. Which laboratory pattern is expected?",
+   "correct": "High haematocrit and mild leukocytosis",
+   "wrong": [
+    {
+     "t": "Low haematocrit and mild leukocytosis",
+     "why": "Haematocrit falls with bleeding or after fluids; loss of plasma water concentrates the blood."
+    },
+    {
+     "t": "Normal haematocrit and severe leukopenia",
+     "why": "WBC is usually slightly raised; severe leukopenia would suggest overwhelming sepsis."
+    },
+    {
+     "t": "Low haematocrit and normal electrolytes",
+     "why": "Vomiting and third-space losses disturb electrolytes, and dehydration raises the haematocrit."
+    }
+   ],
+   "why": "Vomiting and fluid trapped in the bowel reduce the circulating volume. The blood becomes concentrated and electrolytes are disturbed. A mild rise in WBC is common even without strangulation.",
+   "key": "Bowel obstruction labs: haemoconcentration, electrolyte disturbance, mild leukocytosis.",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man with long-standing diarrhoea and weight loss has recurrent small bowel obstruction. At surgery a segment of terminal ileum is thick, with fat wrapping and a tight inflammatory narrowing. In relation to the bowel wall, how is this cause of obstruction classified?",
+   "correct": "Intramural",
+   "wrong": [
+    {
+     "t": "Intraluminal",
+     "why": "These lesions lie free in the lumen, such as gallstones, foreign bodies or meconium."
+    },
+    {
+     "t": "Extrinsic",
+     "why": "These press from outside, such as adhesions, hernias or carcinomatosis."
+    },
+    {
+     "t": "Functional",
+     "why": "Functional obstruction (ileus) has no physical narrowing of the bowel."
+    }
+   ],
+   "why": "Thick wall, fat wrapping and a terminal ileal stricture are typical of Crohn's disease. The narrowing comes from the wall itself, so it is intramural, like a tumour of the bowel.",
+   "key": "Intraluminal = gallstone, foreign body; intramural = tumour, Crohn's stricture; extrinsic = adhesions, hernia.",
+   "slides": [
+    4,
+    10,
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p070-q68"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 18-month-old boy has attacks of screaming with his legs drawn up, vomiting and distension. At operation, one segment of ileum is found to have telescoped into the next segment of bowel, pulling its mesentery with it. What is the diagnosis?",
+   "correct": "Intussusception",
+   "wrong": [
+    {
+     "t": "Midgut volvulus",
+     "why": "In volvulus the bowel twists around its mesentery; it does not slide inside itself."
+    },
+    {
+     "t": "Internal hernia",
+     "why": "Here a loop passes through an opening in the mesentery or peritoneum."
+    },
+    {
+     "t": "Meckel's diverticulum",
+     "why": "This is an outpouching of the ileum; it can be a lead point but is not the telescoping itself."
+    }
+   ],
+   "why": "Invagination of one bowel segment into the next, together with its mesentery, is intussusception. It blocks the lumen and can cut off the blood supply. It is the letter I in the mnemonic GIVES BAD CRAMPS.",
+   "key": "Bowel telescoping into the next segment = intussusception.",
+   "slides": [
+    8,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p073a"
+   ],
+   "note": ""
+  }
+ ]
+}

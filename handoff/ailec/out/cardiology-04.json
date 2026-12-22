@@ -1,0 +1,409 @@
+{
+ "lecture_id": "cardiology-04",
+ "title": "Coronary artery disease (CAD)",
+ "slide_count": 36,
+ "questions": [
+  {
+   "stem": "A 63-year-old man could walk through the whole market without symptoms last year. Now he gets central chest tightness after about 80 metres on flat ground or after one flight of stairs. He has no pain at rest. What is his Canadian Cardiovascular Society angina class?",
+   "correct": "Class III",
+   "wrong": [
+    {
+     "t": "Class I",
+     "why": "In class I angina occurs only with strenuous activity."
+    },
+    {
+     "t": "Class II",
+     "why": "In class II there is mild limitation, with pain on walking uphill or climbing stairs rapidly."
+    },
+    {
+     "t": "Class IV",
+     "why": "In class IV angina occurs at rest or with any level of exercise."
+    }
+   ],
+   "why": "Angina after 50-100 metres on the flat or one flight of stairs means marked limitation of activity. This is class III. He is comfortable at rest, so it is not class IV.",
+   "key": "CCS: I strenuous, II uphill or fast stairs, III 50-100 m or one flight, IV rest.",
+   "slides": [
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p255c",
+    "b12-p276c-19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old smoker had chest tightness only on climbing hills for 6 months. In the last 10 days it has come at rest and now lasts 15 minutes. ECG shows T-wave inversion in V4-V6. Two troponin tests are normal. What is the diagnosis?",
+   "correct": "Unstable angina",
+   "wrong": [
+    {
+     "t": "NSTEMI",
+     "why": "The ECG can look the same, but troponin must be raised."
+    },
+    {
+     "t": "Stable angina",
+     "why": "This was true before; pain at rest and a rapid change in pattern mean it is no longer stable."
+    },
+    {
+     "t": "Vasospastic angina",
+     "why": "Pain occurs at rest too, but the ECG typically shows ST elevation during the pain."
+    }
+   ],
+   "why": "Angina that appears at rest or progresses quickly is an acute coronary syndrome. The ECG in unstable angina can be normal or show T inversion or ST depression. Normal troponin separates it from NSTEMI.",
+   "key": "Unstable angina and NSTEMI look alike; troponin separates them.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p260a",
+    "b12-p260b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman has 2 hours of heavy chest pain at rest. ECG shows ST depression in the lateral leads. Troponin is clearly raised. Which coronary and myocardial changes best explain her condition?",
+   "correct": "Partial occlusion with subendocardial infarct",
+   "wrong": [
+    {
+     "t": "Partial occlusion without any infarct",
+     "why": "This is unstable angina, in which troponin stays normal."
+    },
+    {
+     "t": "Complete occlusion with transmural infarct",
+     "why": "This is STEMI, which shows ST elevation or hyperacute T waves."
+    },
+    {
+     "t": "Coronary spasm without any plaque rupture",
+     "why": "This is vasospastic angina, with transient ST elevation during pain."
+    }
+   ],
+   "why": "ST depression with raised troponin is NSTEMI. A ruptured plaque with thrombus partly blocks the vessel, and the subendocardial muscle infarcts. In STEMI the vessel is completely blocked and the infarct is transmural.",
+   "key": "NSTEMI: partial occlusion, subendocardial. STEMI: complete occlusion, transmural.",
+   "slides": [
+    28,
+    15
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p273b",
+    "b12-p261b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old woman is woken by chest pain in the early morning several times a month. She has no pain on exertion. During one attack the ECG shows ST elevation, which returns to normal when the pain goes after 10 minutes. Troponin is normal. What is the most likely diagnosis?",
+   "correct": "Vasospastic angina",
+   "wrong": [
+    {
+     "t": "Inferior STEMI",
+     "why": "The ST elevation would not disappear in minutes, and troponin would rise."
+    },
+    {
+     "t": "Microvascular angina",
+     "why": "This is brought on by exercise and does not typically cause transient ST elevation."
+    },
+    {
+     "t": "Classical stable angina",
+     "why": "This comes with exertion or emotion and is relieved by rest."
+    }
+   ],
+   "why": "Vasospastic (Prinzmetal's) angina occurs without provocation, usually at rest, because of coronary artery spasm. ST elevation during the pain is characteristic. Smoking and vasoconstrictor drugs are common triggers.",
+   "key": "Rest pain + transient ST elevation + normal troponin = Prinzmetal's angina.",
+   "slides": [
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p260b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has typical chest tightness each time she walks quickly, and the exercise ECG is positive. Coronary angiography shows normal arteries. She is still very troubled by the pain. Which type of angina does she most likely have?",
+   "correct": "Microvascular angina",
+   "wrong": [
+    {
+     "t": "Vasospastic angina",
+     "why": "It occurs mostly at rest and without provocation, not on each effort."
+    },
+    {
+     "t": "Refractory angina",
+     "why": "This means severe coronary disease that cannot be revascularised or controlled."
+    },
+    {
+     "t": "Unstable angina",
+     "why": "This is due to plaque rupture and comes at rest or gets worse rapidly."
+    }
+   ],
+   "why": "Exercise-induced angina with unobstructed coronary arteries suggests microvascular angina. The small vessels do not dilate properly under stress. The prognosis is good, but symptoms are often difficult to treat.",
+   "key": "Exertional angina with normal coronaries = microvascular angina, good prognosis.",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man gets the same chest tightness each time he climbs two flights of stairs. It goes away within 3 minutes of rest. A stress test is positive. Which coronary change is the most likely cause of his symptoms?",
+   "correct": "A fixed plaque that limits flow on effort",
+   "wrong": [
+    {
+     "t": "A ruptured plaque with a fresh thrombus",
+     "why": "This causes acute coronary syndrome, with rest pain or a rapidly changing pattern."
+    },
+    {
+     "t": "A spasm of an artery that contains no plaque",
+     "why": "This is vasospastic angina, which usually occurs at rest."
+    },
+    {
+     "t": "An embolus lodged in a coronary branch",
+     "why": "This causes sudden ischaemia or infarction, not reproducible effort pain."
+    }
+   ],
+   "why": "Predictable pain with effort that settles with rest is stable angina. A stable atherosclerotic plaque narrows the lumen. Flow is enough at rest but not when myocardial oxygen demand increases.",
+   "key": "Stable angina = fixed plaque + increased demand. ACS = plaque rupture + thrombus.",
+   "slides": [
+    15,
+    21,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p307c",
+    "sh-cardiology-10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old man with effort angina has coronary angiography. The report describes a stenosis that reduces the luminal diameter of one artery by 50%. About how much of the cross-sectional area of the lumen has been lost at this point?",
+   "correct": "About 70%",
+   "wrong": [
+    {
+     "t": "About 25%",
+     "why": "This is roughly the area that remains open, not the area that is lost."
+    },
+    {
+     "t": "About 50%",
+     "why": "This is the loss of diameter; area falls faster than diameter because it depends on the radius squared."
+    },
+    {
+     "t": "About 90%",
+     "why": "This would need a much tighter stenosis, with a diameter loss of about 70%."
+    }
+   ],
+   "why": "Area depends on the square of the radius, so halving the diameter removes about 70% of the area. The lecture calls this a haemodynamically significant stenosis. The distal arterioles are already maximally dilated, so any extra oxygen demand causes ischaemia.",
+   "key": "Significant stenosis: 50% loss of diameter = about 70% loss of area.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p260d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man dies in a car accident. At autopsy, flat yellow lines are seen on the inner surface of his coronary arteries. Under the microscope they consist of lipid-laden foam cells. Which cells took up the oxidised lipoproteins to become foam cells?",
+   "correct": "Macrophages",
+   "wrong": [
+    {
+     "t": "Platelets",
+     "why": "They stick to exposed collagen later, when the plaque surface is damaged."
+    },
+    {
+     "t": "Endothelial cells",
+     "why": "Their dysfunction lets lipoproteins enter the wall, but they do not form these foam cells."
+    },
+    {
+     "t": "T lymphocytes",
+     "why": "They take part in the inflammation but do not ingest lipoproteins."
+    }
+   ],
+   "why": "The flat yellow lines are fatty streaks, the first visible lesion of atherosclerosis. After endothelial dysfunction, oxidised lipoproteins enter the wall. Macrophages take them up and become foam cells.",
+   "key": "Fatty streak = macrophages full of oxidised LDL (foam cells).",
+   "slides": [
+    8,
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man dies of an acute myocardial infarction. The pathologist finds thrombus inside a large lipid-rich plaque that continues into the lumen of the artery. Which event most likely started this thrombus?",
+   "correct": "Tear of the fibrous cap of the plaque",
+   "wrong": [
+    {
+     "t": "Loss of surface endothelium only",
+     "why": "This is superficial injury; the thrombus then sticks to the plaque surface, not inside it."
+    },
+    {
+     "t": "Slow growth of smooth muscle layers",
+     "why": "This makes a stable plaque that narrows the lumen slowly without thrombosis."
+    },
+    {
+     "t": "Spasm of the arterial wall at the plaque",
+     "why": "Spasm narrows the lumen for a short time but does not put thrombus inside a plaque."
+    }
+   ],
+   "why": "In deep endothelial fissuring the cap tears and blood enters the plaque. The lipid core contains tissue factor and collagen and is highly thrombogenic. Thrombus forms inside the plaque and may then extend into the lumen.",
+   "key": "Deep fissure: thrombus inside the plaque. Superficial injury: thrombus on its surface.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p307c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man wants to lower his risk of a heart attack. His BMI is 32 kg/m², LDL is high, he does not exercise, and his father had a myocardial infarction at the age of 45. Which of his risk factors cannot be modified?",
+   "correct": "His family history",
+   "wrong": [
+    {
+     "t": "His lipid profile",
+     "why": "Dyslipidaemia is modifiable with diet and drugs such as statins."
+    },
+    {
+     "t": "His body weight",
+     "why": "Obesity is a modifiable risk factor."
+    },
+    {
+     "t": "His inactivity",
+     "why": "Physical inactivity is modifiable, and exercise reduces the risk."
+    }
+   ],
+   "why": "Non-modifiable risk factors are age, sex and family history of premature cardiovascular disease. Hypertension, diabetes, obesity, smoking, inactivity and dyslipidaemia are modifiable.",
+   "key": "Non-modifiable: age, sex, family history. All the others can be treated.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p260e",
+    "b12-p260c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man has chest tightness on effort. His carotid pulse rises slowly. There is an ejection systolic murmur at the right second intercostal space that is also heard in the neck. Which cause of his angina must be looked for with echocardiography?",
+   "correct": "Aortic stenosis",
+   "wrong": [
+    {
+     "t": "Mitral regurgitation",
+     "why": "It causes a pansystolic apical murmur and does not give a slow-rising pulse."
+    },
+    {
+     "t": "Aortic regurgitation",
+     "why": "It causes an early diastolic murmur and a collapsing pulse."
+    },
+    {
+     "t": "Hypertrophic cardiomyopathy",
+     "why": "It has a jerky pulse, and the murmur does not usually spread to the neck."
+    }
+   ],
+   "why": "Angina can come from increased demand of a hypertrophied left ventricle, not only from coronary plaques. A slow-rising carotid pulse and an ejection systolic murmur radiating to the neck are the signs of aortic stenosis.",
+   "key": "In every patient with angina, listen for aortic stenosis.",
+   "slides": [
+    34,
+    3
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p256c",
+    "b12-p281b-77",
+    "b12-p269d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman with very heavy periods has had chest tightness on walking for one month. She has pale conjunctivae and haemoglobin is 6.4 g/dL (normal 12-16). Coronary CT angiography is normal. What is the main mechanism of her myocardial ischaemia?",
+   "correct": "Reduced oxygen content of the blood",
+   "wrong": [
+    {
+     "t": "Reduced diameter of the coronary lumen",
+     "why": "This is the mechanism in atheroma, thrombosis or spasm, but her arteries are normal."
+    },
+    {
+     "t": "Increased mass of the left ventricle",
+     "why": "Hypertrophy raises demand in aortic stenosis or hypertension, which she does not have."
+    },
+    {
+     "t": "Inflammation of the coronary arteries",
+     "why": "Coronary arteritis occurs in diseases such as SLE and narrows the vessel."
+    }
+   ],
+   "why": "Ischaemia is an imbalance between oxygen supply and demand. In severe anaemia the coronary flow is normal, but the blood carries too little oxygen. Carboxyhaemoglobinaemia acts in the same way.",
+   "key": "Angina without coronary disease: check for anaemia, thyrotoxicosis and aortic stenosis.",
+   "slides": [
+    2,
+    3,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old healthy man asks how much he should exercise to prevent cardiovascular disease. He prefers brisk walking, which is moderate activity. What is the minimum recommended amount per week?",
+   "correct": "150 minutes",
+   "wrong": [
+    {
+     "t": "60 minutes",
+     "why": "This is below the recommended amount for either moderate or vigorous activity."
+    },
+    {
+     "t": "75 minutes",
+     "why": "This is the minimum for vigorous activity, not for moderate activity."
+    },
+    {
+     "t": "300 minutes",
+     "why": "This is more than the minimum that is recommended."
+    }
+   ],
+   "why": "For primary prevention, at least 150 minutes per week of moderate activity is recommended. If the activity is vigorous, 75 minutes per week is enough. Diet, no tobacco and BP below 130/80 mmHg are added.",
+   "key": "Exercise per week: 150 minutes moderate or 75 minutes vigorous.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p270c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man with stable effort angina is examined in the clinic when he has no pain. BP is 138/84 mmHg, and there are no murmurs and no signs of heart failure. Which added sound may occasionally be heard in such a patient?",
+   "correct": "Fourth heart sound",
+   "wrong": [
+    {
+     "t": "Third heart sound",
+     "why": "This suggests a dilated failing ventricle, and he has no signs of heart failure."
+    },
+    {
+     "t": "Mitral opening snap",
+     "why": "This is a sign of mitral stenosis."
+    },
+    {
+     "t": "Pericardial rub",
+     "why": "This is a sign of pericarditis, which causes sharp positional pain."
+    }
+   ],
+   "why": "The examination in stable angina is usually normal, so the diagnosis depends on the history. Occasionally a fourth heart sound is heard, because the atrium contracts against a stiff ventricle.",
+   "key": "Angina: normal examination, sometimes S4. The diagnosis is made from the history.",
+   "slides": [
+    32,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p306c"
+   ],
+   "note": ""
+  }
+ ]
+}

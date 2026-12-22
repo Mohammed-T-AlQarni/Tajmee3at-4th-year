@@ -1,0 +1,473 @@
+{
+ "lecture_id": "radiology-b2-02",
+ "title": "Genitourinary imaging (part 2)",
+ "slide_count": 49,
+ "questions": [
+  {
+   "stem": "A 26-year-old married woman has sudden severe right lower abdominal pain with vomiting for three hours. She has no fever, her white cell count is normal and her pregnancy test is negative. The right adnexa is very tender, and ovarian torsion is suspected. Which imaging test is best?",
+   "correct": "Transvaginal ultrasound with Doppler",
+   "wrong": [
+    {
+     "t": "Transabdominal ultrasound without Doppler",
+     "why": "It needs a full bladder as an acoustic window, gives less detail of the ovary and does not show blood flow."
+    },
+    {
+     "t": "Contrast CT of abdomen and pelvis",
+     "why": "CT gives radiation and poor ovarian detail; it suits appendicitis better than torsion."
+    },
+    {
+     "t": "Hysterosalpingography under fluoroscopy",
+     "why": "HSG shows the uterine cavity and tubes for infertility. It has no role in acute pain."
+    }
+   ],
+   "why": "Ultrasound is the first modality for gynecological problems. The transvaginal probe lies close to the ovary and needs no acoustic window, and Doppler adds information about blood flow. This is why it is preferred in suspected torsion.",
+   "key": "Suspected ovarian torsion: transvaginal ultrasound with Doppler.",
+   "slides": [
+    4,
+    5,
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p038-q23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 17-year-old girl has repeated attacks of severe right iliac fossa pain. Ultrasound shows a 7 cm swollen right ovary with peripheral follicles and a twisted vascular pedicle that looks like a whirlpool. The left ovary is 3 cm. Doppler still shows some flow in the right ovary. How should the Doppler result be interpreted?",
+   "correct": "Torsion is still likely because the ovary has a dual blood supply",
+   "wrong": [
+    {
+     "t": "Torsion is excluded because arterial flow is still present in the ovary",
+     "why": "Normal flow does not rule out torsion, especially when it is intermittent."
+    },
+    {
+     "t": "Torsion is unlikely because it makes the ovary small and dark",
+     "why": "The opposite is true: the twisted ovary is swollen and usually larger than 4 cm."
+    },
+    {
+     "t": "Appendicitis is more likely because the pain is on the right",
+     "why": "The swollen ovary and the whirlpool sign show that the problem is in the adnexa."
+    }
+   ],
+   "why": "A large edematous ovary (over 4 cm), different from the other side, and the whirlpool sign point to torsion. Flow can be preserved because blood comes from both the ovarian and the uterine arteries. Normal, symmetric ovaries make torsion unlikely; normal Doppler does not.",
+   "key": "Normal Doppler flow does not exclude ovarian torsion (dual supply: ovarian + uterine arteries).",
+   "slides": [
+    37,
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p038-q23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman with secondary infertility comes for hysterosalpingography. When the speculum is placed, thick foul-smelling yellow discharge is seen, and the cervix is very tender to touch. What should be done next?",
+   "correct": "Cancel the procedure and treat the infection",
+   "wrong": [
+    {
+     "t": "Do the procedure, then prescribe antibiotics",
+     "why": "Injecting contrast can push the infection up to the tubes and peritoneum. Treatment after the test is too late."
+    },
+    {
+     "t": "Do the procedure with a smaller contrast volume",
+     "why": "A smaller volume can still carry infection upward; active infection means the test is not done."
+    },
+    {
+     "t": "Give one antibiotic dose and do the procedure",
+     "why": "One dose does not clear an active infection, so the risk of spread remains."
+    }
+   ],
+   "why": "Foul discharge with a tender cervix means active pelvic infection. This is one of the situations in which HSG should not be done, together with pregnancy and active vaginal bleeding. The test can be booked again after treatment.",
+   "key": "HSG is not done in active pelvic infection, active vaginal bleeding or pregnancy.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p038-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman with infertility arrives for hysterosalpingography. She has regular 28-day cycles, does not use contraception, and her last period started 19 days ago. She has no pain, fever or bleeding. What is the most appropriate action?",
+   "correct": "Rebook within 10 days of her next period",
+   "wrong": [
+    {
+     "t": "Perform the test today as it was planned",
+     "why": "On day 19 she may already have conceived, and the embryo would be exposed to radiation."
+    },
+    {
+     "t": "Rebook for the last week of this cycle",
+     "why": "This is still after ovulation, so an early pregnancy is even more likely to be missed."
+    },
+    {
+     "t": "Perform it today if a urine test is negative",
+     "why": "On day 19 a urine test can be negative in a very early pregnancy, so it is not enough."
+    }
+   ],
+   "why": "The 10-day rule says that HSG should not be done when more than 10-12 days have passed since the start of the last period. Before ovulation, pregnancy is very unlikely. The limit can be stretched to 13-15 days only if cycles are longer than 28 days.",
+   "key": "HSG timing: within the first 10-12 days after the start of menses.",
+   "slides": [
+    12,
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p038-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has been trying to conceive for two years. Her hormone tests, pelvic ultrasound and her husband's semen analysis are normal. She had pelvic inflammatory disease at the age of 20. Which test is most suitable to check whether her fallopian tubes are open?",
+   "correct": "Hysterosalpingography",
+   "wrong": [
+    {
+     "t": "CT of the pelvis",
+     "why": "CT gives radiation and poor soft tissue detail in the true pelvis, and does not show whether the tubes are open."
+    },
+    {
+     "t": "Transabdominal ultrasound",
+     "why": "Normal tubes are not usually visible on routine ultrasound, so it does not test patency."
+    },
+    {
+     "t": "Pelvic angiography",
+     "why": "Angiography shows blood vessels; it is used for example before embolization of fibroids."
+    }
+   ],
+   "why": "In HSG contrast is injected through the cervix and fills the uterine cavity and tubes. Free spill of contrast into the peritoneum shows that the tubes are patent. Old pelvic infection makes tubal blockage likely here.",
+   "key": "HSG: main uses are tubal patency and Asherman syndrome in infertility.",
+   "slides": [
+    10,
+    11,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-rad2-p038-q24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman had two miscarriages in the second trimester. She is not pregnant now. Her doctor suspects that she was born with an abnormally shaped uterus. Which imaging test should be done first?",
+   "correct": "Pelvic ultrasound",
+   "wrong": [
+    {
+     "t": "Pelvic MRI",
+     "why": "MRI is the best test to define the anomaly, but it is costly, less available and is used after ultrasound."
+    },
+    {
+     "t": "Hysterosalpingography",
+     "why": "It uses radiation, shows only the cavity, and for anomalies it has been replaced by US and MRI."
+    },
+    {
+     "t": "Pelvic CT",
+     "why": "CT has radiation and poor soft tissue detail in the true pelvis because of the surrounding bones."
+    }
+   ],
+   "why": "The question asks for the first test. Ultrasound is the first modality for all obstetric and gynecological problems: it has no radiation, is cheap and is easy to get. MRI follows to define the anomaly.",
+   "key": "Uterine anomaly: first test = ultrasound, best test = MRI.",
+   "slides": [
+    4,
+    8,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p039-q26"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 28-year-old woman with recurrent pregnancy loss has an ultrasound that suggests two uterine cavities. The images are not clear enough to see the outer contour of the fundus, and surgery is being considered. Which test is best to define the type of anomaly?",
+   "correct": "MRI of the pelvis",
+   "wrong": [
+    {
+     "t": "CT of the pelvis",
+     "why": "Nearby bone causes beam-hardening artifacts, which reduce soft tissue detail in the true pelvis."
+    },
+    {
+     "t": "Hysterosalpingography",
+     "why": "It shows the two cavities but cannot show the external contour of the uterus."
+    },
+    {
+     "t": "Repeat transabdominal US",
+     "why": "It has already been inconclusive, and the abdominal route gives less detail."
+    }
+   ],
+   "why": "The outer fundal contour separates the types of anomaly, so soft tissue detail is needed. MRI is the investigation of choice for congenital uterine anomalies and the problem-solving tool when ultrasound is inconclusive.",
+   "key": "US unclear or uterine anomaly needs mapping: MRI. HSG cannot show the outer contour.",
+   "slides": [
+    7,
+    8,
+    9,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p039-q26"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old woman has had three miscarriages. Hysterosalpingography shows two widely separated uterine horns that join above a single cervix. MRI shows a deep cleft in the outer surface of the fundus. Which uterine anomaly is this?",
+   "correct": "Bicornuate uterus",
+   "wrong": [
+    {
+     "t": "Septate uterus",
+     "why": "The cavity is divided by a septum, but the outer surface of the fundus stays smooth and convex. This is the most common type."
+    },
+    {
+     "t": "Uterus didelphys",
+     "why": "The two halves are fully separate, each with its own cervix."
+    },
+    {
+     "t": "Arcuate uterus",
+     "why": "There is only a slight inward bulge at the top of the cavity, and the outer contour is normal."
+    }
+   ],
+   "why": "HSG alone cannot separate a bicornuate from a septate uterus, because both show two horns. The deep outer cleft on MRI proves partial failure of fusion, so it is bicornuate. One cervix makes didelphys unlikely.",
+   "key": "Two horns + outer fundal cleft + one cervix = bicornuate; smooth outer fundus = septate.",
+   "slides": [
+    14,
+    46,
+    47,
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad2-p041-q32b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman has sudden pelvic pain and light vaginal bleeding. Her last period was seven weeks ago and her beta-hCG is positive. Her blood pressure is 118/74 mmHg. Which imaging test is most appropriate first?",
+   "correct": "Ultrasound of the pelvis",
+   "wrong": [
+    {
+     "t": "Contrast CT of the pelvis",
+     "why": "CT with contrast is rated usually not appropriate in pregnancy because of ionizing radiation."
+    },
+    {
+     "t": "MRI with gadolinium contrast",
+     "why": "MRI without and with contrast is rated usually not appropriate; MRI without contrast is only a second choice."
+    },
+    {
+     "t": "Hysterosalpingography",
+     "why": "Pregnancy is a contraindication to HSG."
+    }
+   ],
+   "why": "Pelvic pain with a positive beta-hCG needs ultrasound: transabdominal, transvaginal and Doppler are all rated usually appropriate. It uses no radiation and can show whether the pregnancy is inside the uterus.",
+   "key": "Pelvic pain + positive beta-hCG: ultrasound first; avoid CT and HSG.",
+   "slides": [
+    4,
+    21,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p032-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old woman with a positive pregnancy test has right pelvic pain. Transvaginal ultrasound shows no sac in the uterus. Beside the right ovary there is a small ring-shaped structure with a thick bright wall, and Doppler shows flow all around its edge. What is the most likely diagnosis?",
+   "correct": "Ectopic pregnancy",
+   "wrong": [
+    {
+     "t": "Ovarian torsion",
+     "why": "Torsion gives a large swollen ovary with a twisted pedicle, not a separate ring in the adnexa."
+    },
+    {
+     "t": "Hemorrhagic cyst",
+     "why": "It can have flow in its wall, but it lies inside the ovary and has lace-like echoes within it."
+    },
+    {
+     "t": "Mature cystic teratoma",
+     "why": "It is an echogenic mass with fat, hair or teeth, and does not explain the positive test with an empty uterus."
+    }
+   ],
+   "why": "A positive pregnancy test, an empty uterus and an adnexal ring outside the ovary point to a pregnancy outside the uterus. The peripheral color flow comes from the trophoblast. Ectopic pregnancy is the first condition to think of in a pregnant woman with acute pain.",
+   "key": "Positive beta-hCG + empty uterus + adnexal ring with peripheral flow = ectopic pregnancy.",
+   "slides": [
+    23,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old woman has mild left pelvic pain in the middle of her cycle. Her pregnancy test is negative. Ultrasound shows a 4 cm thin-walled left ovarian cyst with a fine net of thin lines inside and a bright band behind it. Doppler shows flow only in the wall. What is the most likely diagnosis?",
+   "correct": "Hemorrhagic cyst",
+   "wrong": [
+    {
+     "t": "Endometrioma",
+     "why": "The typical picture is even ground-glass echoes filling the cyst, usually with cyclic pain, not a fine net."
+    },
+    {
+     "t": "Dermoid cyst",
+     "why": "It is an echogenic mass that weakens the sound behind it, rather than a cyst with a bright band behind it."
+    },
+    {
+     "t": "Ovarian carcinoma",
+     "why": "A malignant cyst has solid nodules or thick septa with internal blood flow."
+    }
+   ],
+   "why": "Fine net-like (lace-like, reticular) echoes come from fibrin strands in clotted blood. A thin wall, posterior enhancement, no internal flow and flow around the wall complete the picture of a hemorrhagic cyst.",
+   "key": "Lace-like echoes + thin wall + no internal flow = hemorrhagic cyst.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has painful periods and pain during intercourse for two years. Ultrasound shows a 5 cm one-chambered ovarian cyst, filled with even low-level echoes and with enhancement behind it. There is no internal flow. What is the most likely diagnosis?",
+   "correct": "Endometrioma",
+   "wrong": [
+    {
+     "t": "Hemorrhagic cyst",
+     "why": "It has lace-like strands or a retracting clot and usually causes short acute pain."
+    },
+    {
+     "t": "Simple ovarian cyst",
+     "why": "A simple cyst is completely anechoic, with no internal echoes."
+    },
+    {
+     "t": "Dermoid cyst",
+     "why": "It contains fat, hair or calcification and causes attenuation behind it."
+    }
+   ],
+   "why": "Painful periods and dyspareunia suggest endometriosis. A unilocular cyst with homogeneous ground-glass echoes from old blood is the classic appearance, although it is seen in only about half of the cases.",
+   "key": "Unilocular cyst with homogeneous ground-glass echoes = endometrioma.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old obese woman has periods every two to three months. Ultrasound shows both ovaries with a volume of 14 mL. Each ovary has more than 20 small follicles of 3-8 mm arranged along the edge, around a bright central stroma. Which condition do these findings suggest?",
+   "correct": "Polycystic ovaries",
+   "wrong": [
+    {
+     "t": "Theca lutein cysts",
+     "why": "These are large cysts in both ovaries caused by very high hCG levels, not small follicles of equal size."
+    },
+    {
+     "t": "Ovarian torsion",
+     "why": "The swollen ovary may have peripheral follicles, but it is on one side and presents with acute pain."
+    },
+    {
+     "t": "Normal ovulating ovaries",
+     "why": "Normal ovaries have fewer follicles, a volume under 10 mL and one dominant follicle."
+    }
+   ],
+   "why": "Twenty or more follicles of 2-9 mm, placed at the periphery like a string of pearls, a volume over 10 mL and bright stroma are the ultrasound features. Obesity and oligomenorrhea fit the clinical syndrome.",
+   "key": "PCO on US: 20 or more follicles of 2-9 mm, string of pearls, volume over 10 mL.",
+   "slides": [
+    30,
+    31,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old woman, 11 years after menopause, has vaginal bleeding for two weeks. She takes no hormones. Transvaginal ultrasound shows a diffusely thick, irregular endometrium measuring 24 mm. Which diagnosis must be considered first?",
+   "correct": "Endometrial carcinoma",
+   "wrong": [
+    {
+     "t": "Endometrial atrophy",
+     "why": "It is a common cause of bleeding after menopause, but the endometrium is thin, below 5 mm."
+    },
+    {
+     "t": "Submucosal fibroid",
+     "why": "It is a well-defined round mass that pushes into the cavity, not a diffuse irregular thickening."
+    },
+    {
+     "t": "Uterine adenomyosis",
+     "why": "It affects the myometrium in women who still menstruate and makes the uterus bulky."
+    }
+   ],
+   "why": "After menopause the endometrium is typically less than 5 mm thick. A thickness of 24 mm with bleeding strongly suggests endometrial cancer, and a tissue sample is needed.",
+   "key": "Postmenopausal bleeding with endometrium of 5 mm or more: exclude endometrial cancer.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman notices a slowly growing lower abdominal swelling. Ultrasound shows a 9 cm echogenic left adnexal mass that hides the structures behind it and has a bright nodule on its wall. A pelvic X-ray shows a small tooth-like density on the left. What is the most likely diagnosis?",
+   "correct": "Dermoid cyst",
+   "wrong": [
+    {
+     "t": "Endometrioma",
+     "why": "This is a cyst with ground-glass echoes and enhancement behind it, without teeth or a bright nodule."
+    },
+    {
+     "t": "Hemorrhagic cyst",
+     "why": "It has lace-like echoes, goes away in weeks and contains no calcification."
+    },
+    {
+     "t": "Pedunculated fibroid",
+     "why": "It can calcify, but it is a solid hypoechoic mass from the uterus and does not contain teeth."
+    }
+   ],
+   "why": "The mass contains sebum, hair and teeth, because it comes from several germ cell layers. The echogenic surface that hides deep structures is the tip of the iceberg sign, and the bright wall nodule is the Rokitansky nodule.",
+   "key": "Fat, hair or tooth in an adnexal mass = dermoid (tip of the iceberg sign, Rokitansky nodule).",
+   "slides": [
+    39,
+    40,
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has heavy periods, headache and palpitations. Her hemoglobin is 7.8 g/dL. MRI shows an enlarged uterus with several round, sharply defined masses in the myometrium that are dark on T2-weighted images. What is the most likely diagnosis?",
+   "correct": "Uterine fibroids",
+   "wrong": [
+    {
+     "t": "Diffuse adenomyosis",
+     "why": "It gives an ill-defined thick junctional zone, not several sharply defined round masses."
+    },
+    {
+     "t": "Endometrial polyps",
+     "why": "Polyps lie inside the cavity and arise from the endometrium, not in the myometrium."
+    },
+    {
+     "t": "Endometrial carcinoma",
+     "why": "It thickens the endometrium first and typically affects women after menopause."
+    }
+   ],
+   "why": "Multiple well-defined, T2-dark masses in the myometrium are typical fibroids. They cause menorrhagia, and the resulting anemia explains the headache and palpitations.",
+   "key": "Well-defined T2-dark myometrial masses + menorrhagia = fibroids.",
+   "slides": [
+    8,
+    43,
+    44,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

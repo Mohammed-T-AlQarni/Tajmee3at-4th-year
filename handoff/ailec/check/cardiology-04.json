@@ -1,0 +1,17 @@
+{
+ "checked": 14,
+ "blind_correct": 13,
+ "changed": [
+  {
+   "q": 7,
+   "problem": "asked the diameter threshold for significant stenosis: slide says 50%, but 70% (offered as wrong) is common in practice, so two options were defensible",
+   "fix": "now asks the area lost with a 50% diameter stenosis (slide: about 70%); guideline note removed"
+  }
+ ],
+ "open": [
+  {
+   "q": 4,
+   "doubt": "The explanation repeats the slide's statement that vasospastic angina is more frequent in women; many sources say men. It does not affect the answer."
+  }
+ ]
+}

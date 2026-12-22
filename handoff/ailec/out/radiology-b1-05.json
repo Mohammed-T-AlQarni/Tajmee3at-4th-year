@@ -1,0 +1,543 @@
+{
+ "lecture_id": "radiology-b1-05",
+ "title": "Interventional radiology",
+ "slide_count": 63,
+ "questions": [
+  {
+   "stem": "A 41-year-old woman has heavy periods and pelvic pressure. MRI shows several large uterine fibroids. Medical treatment has failed. She refuses hysterectomy and asks for a less invasive treatment that keeps her uterus. Which procedure fits best?",
+   "correct": "Uterine artery embolisation",
+   "wrong": [
+    {
+     "t": "Ovarian vein embolisation",
+     "why": "This blocks a refluxing ovarian vein; it does not cut off the blood supply of fibroids."
+    },
+    {
+     "t": "Radiofrequency nerve ablation",
+     "why": "Destroying a nerve may help pain, but it does not treat a uterus full of large fibroids."
+    },
+    {
+     "t": "Transarterial chemoembolisation",
+     "why": "This delivers chemotherapy plus embolic particles to a malignant tumour, mainly in the liver."
+    }
+   ],
+   "why": "The clues are symptomatic fibroids and a wish to avoid hysterectomy. Uterine artery embolisation is a minimally invasive, image-guided option. It is less radical than surgery and leaves the uterus in place.",
+   "key": "Fibroids + wants to keep the uterus = uterine artery embolisation (UAE).",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p004-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman had a catheter passed from her groin into both uterine arteries and small particles were injected. Three months later her fibroids are smaller and her periods are lighter. How did this treatment shrink the fibroids?",
+   "correct": "Selective block of their arterial supply",
+   "wrong": [
+    {
+     "t": "Thermal destruction of the endometrium",
+     "why": "This is endometrial ablation; UAE does not heat or destroy the lining of the uterus."
+    },
+    {
+     "t": "Suppression of ovarian hormone release",
+     "why": "This is how GnRH analogues shrink fibroids; particles in the uterine artery do not act on hormones."
+    },
+    {
+     "t": "Mechanical removal of the fibroid tissue",
+     "why": "This is myomectomy; in UAE the fibroid stays in place and shrinks."
+    }
+   ],
+   "why": "Particles were injected into the uterine arteries, so the mechanism is vascular. UAE treats leiomyomas by selectively blocking the blood vessels that feed them. Without blood flow, the fibroid shrinks.",
+   "key": "UAE = selective embolisation of the arteries feeding the fibroid.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man has a pelvic fracture after a car crash. CT angiography shows contrast leaking from a branch of the internal iliac artery. The interventional radiologist places coils in this branch. What is the purpose of this step?",
+   "correct": "To occlude the injured vessel on purpose",
+   "wrong": [
+    {
+     "t": "To widen the lumen of the injured vessel",
+     "why": "Widening a vessel is the aim of angioplasty and would make this bleeding worse."
+    },
+    {
+     "t": "To dissolve clot inside the injured vessel",
+     "why": "Clot dissolving is thrombolysis, which is dangerous in a bleeding trauma patient."
+    },
+    {
+     "t": "To improve the contrast in the next images",
+     "why": "Coils are a treatment; contrast medium, not coils, improves the images."
+    }
+   ],
+   "why": "The leak of contrast means active arterial bleeding. Coils are embolic material. Embolisation blocks a vessel intentionally to control a disease process, here bleeding from a traumatic arterial injury.",
+   "key": "Embolisation = intentional vessel occlusion, for example to stop bleeding.",
+   "slides": [
+    18,
+    19,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p006-q15",
+    "pr-rad1-p008-q20",
+    "b12-p010b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man has bleeding from a branch of the superior mesenteric artery. The team prepares materials to block the vessel through a catheter. Which item on the tray is NOT an embolic agent?",
+   "correct": "Aspirin solution",
+   "wrong": [
+    {
+     "t": "Gelfoam particles",
+     "why": "Gelfoam is a common particulate embolic agent."
+    },
+    {
+     "t": "Detachable coils",
+     "why": "Coils are a standard embolic device that makes the vessel clot."
+    },
+    {
+     "t": "Onyx copolymer",
+     "why": "Onyx (ethylene vinyl alcohol copolymer) is a liquid embolic agent that hardens in the vessel."
+    }
+   ],
+   "why": "Embolic agents block flow. The usual ones are coils, plugs, particles such as gelfoam and PVA, and liquids such as Onyx, glue and alcohol. Aspirin is an antiplatelet drug, so it does the opposite: it reduces clotting.",
+   "key": "Embolic agents: coils, plugs, gelfoam, PVA particles, glue, Onyx, alcohol. Aspirin is not one.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p007-q17",
+    "pr-rad1-p008-q22"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old smoker has right buttock and thigh pain on walking. Angiography shows a short atherosclerotic narrowing of the right common iliac artery. A wire is passed across the narrowing and a balloon is inflated to widen it. What is this technique called?",
+   "correct": "Angioplasty",
+   "wrong": [
+    {
+     "t": "Atherectomy",
+     "why": "Atherectomy removes the plaque itself; here the plaque is only pushed aside by a balloon."
+    },
+    {
+     "t": "Embolisation",
+     "why": "Embolisation closes a vessel, but here the aim is to open it."
+    },
+    {
+     "t": "Thrombectomy",
+     "why": "Thrombectomy removes a clot from a blocked vessel, not an atherosclerotic narrowing."
+    }
+   ],
+   "why": "Balloon dilatation of an atherosclerotic vessel is angioplasty. It is used mainly in coronary and peripheral vascular disease. A metal stent can then be placed to hold the lumen open.",
+   "key": "Balloon opens = angioplasty; metal mesh holds open = stenting; plaque removed = atherectomy.",
+   "slides": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p274a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman has sudden left-sided weakness. CT angiography shows a clot blocking the right middle cerebral artery. A device is passed from the groin, traps the clot and pulls it out, and the artery fills again. Which procedure was done?",
+   "correct": "Thrombectomy",
+   "wrong": [
+    {
+     "t": "Atherectomy",
+     "why": "This cuts out atherosclerotic plaque; the problem here was a clot."
+    },
+    {
+     "t": "Angioplasty",
+     "why": "This stretches a narrowed artery with a balloon and does not take the clot out."
+    },
+    {
+     "t": "Embolisation",
+     "why": "This blocks a vessel on purpose, which would make the ischaemia worse."
+    }
+   ],
+   "why": "The device removed a clot from a blocked artery and flow returned. That is thrombectomy: removal of a thrombus or embolus to re-establish blood flow.",
+   "key": "Remove the clot, restore the flow = thrombectomy.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has a sudden severe headache. Catheter angiography shows a round outpouching from an intracranial artery with a narrow neck. The team chooses to treat it from inside the vessel. What should be placed in the outpouching?",
+   "correct": "Prothrombotic metal coils",
+   "wrong": [
+    {
+     "t": "A self-expanding filter",
+     "why": "A filter is placed in the inferior vena cava to protect the lungs from emboli."
+    },
+    {
+     "t": "Drug-loaded microspheres",
+     "why": "These are used in chemoembolisation of tumours such as liver cancer."
+    },
+    {
+     "t": "Injectable bone cement",
+     "why": "Cement is used in vertebroplasty to stabilise a fractured vertebra."
+    }
+   ],
+   "why": "The angiogram describes a cerebral aneurysm. In coil embolisation, coils are released inside the aneurysm. They cause clotting and seal it off from the circulation.",
+   "key": "Brain aneurysm treated from inside = coils that clot and seal the sac.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old hypertensive smoker has a 5.8 cm infrarenal abdominal aortic aneurysm with suitable anatomy. He has severe COPD. Through both groins, a stent graft is opened inside the aorta and extends into both iliac arteries. What is this procedure?",
+   "correct": "EVAR",
+   "wrong": [
+    {
+     "t": "TEVAR",
+     "why": "This is the same idea in the thoracic aorta, not below the renal arteries."
+    },
+    {
+     "t": "TAVI",
+     "why": "This replaces a stenotic aortic valve through a catheter; it does not treat an aneurysm."
+    },
+    {
+     "t": "TIPS",
+     "why": "This stent joins the portal and hepatic veins to treat portal hypertension."
+    }
+   ],
+   "why": "The aneurysm is in the abdominal aorta and it was repaired from inside the vessel. This is endovascular aortic aneurysm repair (EVAR). The stent may go down into the iliac arteries, depending on how far the aneurysm extends.",
+   "key": "Abdominal aortic aneurysm + stent graft through the groin = EVAR.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p049d-13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has a large aneurysm of the descending aorta that starts just after the left subclavian artery. The surgeon and the radiologist decide on a stent graft placed through the femoral artery. Which procedure is planned?",
+   "correct": "Thoracic endovascular repair",
+   "wrong": [
+    {
+     "t": "Abdominal endovascular repair",
+     "why": "EVAR is for an abdominal aortic aneurysm, and this one is in the chest."
+    },
+    {
+     "t": "Coil embolisation of the sac",
+     "why": "Coils are used for small sacs, often in the brain; the aorta must stay open to flow."
+    },
+    {
+     "t": "Balloon dilatation of the aorta",
+     "why": "Balloon dilatation opens a narrowed vessel; an aneurysm is already too wide."
+    }
+   ],
+   "why": "The disease is in the descending thoracic aorta, beyond the left subclavian artery. A stent graft placed there from the groin is thoracic endovascular aortic repair (TEVAR). It gives the blood a new channel and excludes the aneurysm.",
+   "key": "Descending thoracic aorta = TEVAR; abdominal aorta = EVAR.",
+   "slides": [
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p007a-1",
+    "b12-p255b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old woman had a deep vein thrombosis and cannot take anticoagulants because of a recent brain bleed. An abdominal X-ray later shows a thin metal umbrella-like device just to the right of the lumbar spine. What is the purpose of this device?",
+   "correct": "To lower the risk of massive pulmonary embolism",
+   "wrong": [
+    {
+     "t": "To keep a narrowed inferior vena cava open",
+     "why": "That would be a venous stent, a tube of metal mesh, not an umbrella shape."
+    },
+    {
+     "t": "To carry portal blood away from the liver",
+     "why": "That is a TIPS stent, which lies within the liver."
+    },
+    {
+     "t": "To stop bleeding from an injured lumbar artery",
+     "why": "Bleeding arteries are closed with coils, gelfoam or glue."
+    }
+   ],
+   "why": "An umbrella-like device in the position of the inferior vena cava is an IVC filter. It stops large emboli from the legs from reaching the lungs. It is used when anticoagulation is contraindicated or fails.",
+   "key": "Umbrella-like device right of the lumbar spine = IVC filter, prevents massive PE.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p047h",
+    "b4-p086e"
+   ],
+   "note": "The slide text says the filter breaks large emboli into smaller pieces. Its main action is to trap them, as the figure on the next slide says (prevents passage of large emboli to the lungs)."
+  },
+  {
+   "stem": "A 55-year-old man with cirrhosis has repeated bleeding from oesophageal varices despite endoscopic treatment. A radiologist enters the right internal jugular vein and places a metal stent inside the liver. Which two vessels does this stent connect?",
+   "correct": "Portal vein and hepatic vein",
+   "wrong": [
+    {
+     "t": "Hepatic artery and portal vein",
+     "why": "An artery-to-portal connection would raise portal pressure further."
+    },
+    {
+     "t": "Splenic vein and left renal vein",
+     "why": "This is a surgical (splenorenal) shunt outside the liver."
+    },
+    {
+     "t": "Hepatic artery and hepatic vein",
+     "why": "This would be an arteriovenous fistula and would not lower portal pressure."
+    }
+   ],
+   "why": "The case describes TIPS, a transjugular intrahepatic portosystemic shunt, for portal hypertension. The stent joins the portal vein to a hepatic vein. Portal blood then bypasses the liver and the portal pressure falls.",
+   "key": "TIPS = metal stent from portal vein to hepatic vein, for portal hypertension.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man with cirrhosis has a 7 cm hepatocellular carcinoma that cannot be removed. A catheter is placed in the branch of the hepatic artery that feeds the tumour. Doxorubicin mixed with small particles is injected. Which treatment is this?",
+   "correct": "Transcatheter chemoembolisation",
+   "wrong": [
+    {
+     "t": "Radiofrequency tumour ablation",
+     "why": "RFA uses a probe pushed into the tumour and heat, not a drug in the artery."
+    },
+    {
+     "t": "Transhepatic biliary drainage",
+     "why": "This enters the bile ducts to relieve obstruction; it does not treat the tumour through its artery."
+    },
+    {
+     "t": "Portosystemic shunt insertion",
+     "why": "TIPS joins two veins to reduce portal pressure and gives no chemotherapy."
+    }
+   ],
+   "why": "Two things happen together: the tumour's blood supply is blocked and chemotherapy is given directly into it. This is TACE, used for example in liver malignancies.",
+   "key": "TACE = chemotherapy + embolisation through the artery feeding the tumour.",
+   "slides": [
+    29,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman has a single 2 cm liver metastasis and is not fit for surgery. Under CT guidance a probe is placed into the lesion and radiofrequency waves are applied. How does this treatment destroy the tumour?",
+   "correct": "It raises the temperature around the probe",
+   "wrong": [
+    {
+     "t": "It freezes the tissue around the probe",
+     "why": "Freezing is cryoablation, a different ablation method."
+    },
+    {
+     "t": "It blocks the artery feeding the tumour",
+     "why": "That is embolisation, done through a catheter in the artery."
+    },
+    {
+     "t": "It releases chemotherapy into the lesion",
+     "why": "Local chemotherapy with embolisation is TACE."
+    }
+   ],
+   "why": "In radiofrequency ablation, the waves heat the tissue near the probe. The heat kills the tumour in a targeted way. It is used in tumours of the lung, liver, kidney, breast and bone.",
+   "key": "RFA = probe in the tumour + radiofrequency waves = death by heat.",
+   "slides": [
+    46,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A doctor is placing a femoral arterial catheter with the Seldinger technique. The needle is in the artery and the guidewire has been passed through the needle into the lumen. What is the next step?",
+   "correct": "Remove the needle and leave the wire",
+   "wrong": [
+    {
+     "t": "Remove the wire and leave the needle",
+     "why": "This loses the track into the vessel; the wire must stay to guide the catheter."
+    },
+    {
+     "t": "Slide the catheter in over the needle",
+     "why": "The catheter goes over the guidewire, after the needle is out."
+    },
+    {
+     "t": "Inflate a balloon through the needle",
+     "why": "A balloon is used later, on a catheter, if a narrowing needs angioplasty."
+    }
+   ],
+   "why": "The order is needle, wire, needle out, catheter. The guidewire keeps the path into the vessel while the needle is removed. The catheter then slides over the wire.",
+   "key": "Seldinger: needle in, wire in, needle out, catheter over the wire.",
+   "slides": [
+    4,
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old man has painless jaundice from a mass in the head of the pancreas. ERCP has failed. Ultrasound shows dilated bile ducts inside the liver. Which image-guided procedure can both show the obstruction and relieve it with a stent?",
+   "correct": "Percutaneous transhepatic cholangiography",
+   "wrong": [
+    {
+     "t": "Transjugular intrahepatic portosystemic shunt",
+     "why": "TIPS stents a channel between two veins; it does not drain bile."
+    },
+    {
+     "t": "Transcatheter arterial chemoembolisation",
+     "why": "This treats a liver tumour through its artery and does not open the bile duct."
+    },
+    {
+     "t": "Percutaneous radiological gastrostomy tube",
+     "why": "This tube enters the stomach for feeding or decompression, not the biliary tree."
+    }
+   ],
+   "why": "The problem is biliary obstruction with dilated ducts. In PTC, a needle and wire pass through the liver into the bile ducts. It shows the level of the block and allows dilatation, a stent or a drain in the same session.",
+   "key": "Obstructed bile ducts and ERCP failed = PTC with stent or drain.",
+   "slides": [
+    53,
+    54,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has fever, left flank pain and a stone at the left pelviureteric junction. Ultrasound shows a dilated renal pelvis. The urologist cannot pass a stent from below. Which image-guided procedure will relieve the obstruction quickly?",
+   "correct": "Percutaneous nephrostomy",
+   "wrong": [
+    {
+     "t": "Percutaneous nephrolithotomy",
+     "why": "PCNL breaks and removes the stone, but it is not the quick drainage needed in an infected, blocked kidney."
+    },
+    {
+     "t": "Percutaneous jejunostomy",
+     "why": "This is a feeding tube into the small bowel."
+    },
+    {
+     "t": "Percutaneous vertebroplasty",
+     "why": "This injects cement into a fractured vertebra."
+    }
+   ],
+   "why": "Fever with a blocked, dilated kidney needs urgent drainage. A nephrostomy tube goes through the skin into the renal collecting system. It relieves a pyeloureteral obstruction and can also drain a renal abscess.",
+   "key": "Blocked infected kidney = drain first (nephrostomy); PCNL later for the stone.",
+   "slides": [
+    56,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man has repeated kidney stones. A plain abdominal X-ray shows a thin tube that runs from the right renal area down to the bladder, with a curl at each end. Which device is this?",
+   "correct": "JJ ureteric stent",
+   "wrong": [
+    {
+     "t": "Nephrostomy drain",
+     "why": "It has one curl in the kidney and its other end comes out through the skin."
+    },
+    {
+     "t": "Common bile duct stent",
+     "why": "It lies in the right upper abdomen towards the duodenum and does not reach the pelvis."
+    },
+    {
+     "t": "Vena cava filter",
+     "why": "It is a short umbrella-like device beside the lumbar spine."
+    }
+   ],
+   "why": "A tube with a curl at both ends (double pigtail) between the renal pelvis and the bladder is a JJ stent. It keeps the ureter open and helps in the management of urinary stones.",
+   "key": "Double pigtail from renal pelvis to bladder = JJ stent.",
+   "slides": [
+    56,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 78-year-old woman with osteoporosis has severe back pain that does not settle with analgesia. MRI shows a recent compression fracture of L1 with no nerve compression. Which interventional procedure can stabilise the bone and reduce her pain?",
+   "correct": "Vertebroplasty with bone cement",
+   "wrong": [
+    {
+     "t": "Nerve root injection with steroid",
+     "why": "This helps pain from an irritated nerve root but does not stabilise the vertebra."
+    },
+    {
+     "t": "Radiofrequency ablation of bone",
+     "why": "Ablation destroys a bone tumour; she has an osteoporotic fracture."
+    },
+    {
+     "t": "Percutaneous drain in the bone",
+     "why": "Drains are for fluid collections, and there is no collection here."
+    }
+   ],
+   "why": "She has a painful vertebral compression fracture. In vertebroplasty, bone cement is injected into the vertebral body to stabilise the fracture and relieve pain. It is also used for painful bone tumours of the spine.",
+   "key": "Painful compression fracture = vertebroplasty (cement into the vertebra).",
+   "slides": [
+    59
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 76-year-old man has a 3-day history of abdominal distension and constipation. CT shows an obstructing cancer of the sigmoid colon with large liver metastases. The tumour is not resectable. What is the role of a metal colonic stent in this patient?",
+   "correct": "Palliative relief of the obstruction",
+   "wrong": [
+    {
+     "t": "Curative treatment of the tumour",
+     "why": "A stent only opens the lumen; it does not remove or kill the cancer."
+    },
+    {
+     "t": "Long-term access for enteral feeding",
+     "why": "Feeding access is given by a gastrostomy or jejunostomy tube."
+    },
+    {
+     "t": "Closure of a tumour-related fistula",
+     "why": "Fistula closure is a use of oesophageal stents in tracheo-oesophageal fistula."
+    }
+   ],
+   "why": "The cancer cannot be resected and the bowel is blocked. A colonic stent passed through the rectum opens the lumen and is a palliative option. In other patients it is used for a short time to decompress an acute obstruction.",
+   "key": "Colonic stent: temporary decompression, or palliation if the cancer is unresectable.",
+   "slides": [
+    49,
+    50
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

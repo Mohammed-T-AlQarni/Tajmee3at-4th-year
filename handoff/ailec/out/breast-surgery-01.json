@@ -1,0 +1,581 @@
+{
+ "lecture_id": "breast-surgery-01",
+ "title": "Malignant breast disease: presentation and management",
+ "slide_count": 49,
+ "questions": [
+  {
+   "stem": "A 41-year-old woman has had a lump in her left breast for 2 months. There is a firm 3 cm mass, and the skin over it is thick and pitted like an orange peel. The right breast is normal on examination. What is the best next step?",
+   "correct": "Diagnostic mammogram of both breasts",
+   "wrong": [
+    {
+     "t": "Diagnostic mammogram of the left breast",
+     "why": "The other breast must also be imaged, for comparison and to find a second cancer."
+    },
+    {
+     "t": "Core needle biopsy of the left breast",
+     "why": "Biopsy is needed, but imaging comes first in the triple assessment."
+    },
+    {
+     "t": "Magnetic resonance imaging of both breasts",
+     "why": "MRI is for selected cases such as an occult primary, not the first test for a lump."
+    }
+   ],
+   "why": "Skin like orange peel with a mass is suspicious for cancer. Triple assessment goes in order: clinical, radiological, then pathological. Clinical assessment is done, so imaging is next, and both breasts are examined.",
+   "key": "Suspicious lump: examination, then BILATERAL diagnostic mammogram (with ultrasound), then core biopsy.",
+   "slides": [
+    7,
+    9,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p093a",
+    "sh-breast-surgery-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman has a hard 2 cm breast mass. Mammogram and ultrasound are suspicious. She paid for a breast MRI, and the report says the mass is typical of cancer. She asks to start treatment today. What does she need first?",
+   "correct": "Core needle biopsy",
+   "wrong": [
+    {
+     "t": "Whole-body PET-CT scan",
+     "why": "This is a staging test for locally advanced disease, after cancer is proven."
+    },
+    {
+     "t": "Wide excision of the mass",
+     "why": "Definitive surgery is planned only after a tissue diagnosis."
+    },
+    {
+     "t": "A second MRI in 3 months",
+     "why": "A repeat scan loses time and still gives no tissue diagnosis."
+    }
+   ],
+   "why": "The pathological part of the triple assessment is missing. MRI does not remove the need for a biopsy, even when it looks typical. Core biopsy gives the diagnosis and the ER, PR and HER2 results that guide treatment.",
+   "key": "No breast cancer treatment without tissue: core biopsy is the definitive part of triple assessment.",
+   "slides": [
+    7,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p005a",
+    "g4-p005d",
+    "sh-breast-surgery-01",
+    "sh-breast-surgery-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman has a diagnostic mammogram for a hard breast lump. The radiologist is asked which finding would be the most specific sign of an invasive cancer. Which one is it?",
+   "correct": "Spiculated, high-density mass",
+   "wrong": [
+    {
+     "t": "Grouped microcalcifications",
+     "why": "These are suspicious and typical of DCIS, but are less specific for invasive cancer."
+    },
+    {
+     "t": "Round, fat-containing mass",
+     "why": "A well-defined mass with fat is a benign pattern."
+    },
+    {
+     "t": "Coarse \"popcorn\" calcification",
+     "why": "Large coarse calcification is typical of an old fibroadenoma."
+    }
+   ],
+   "why": "Dense masses and grouped microcalcifications are both suspicious on mammogram. The most specific sign is a spiculated, high-density mass: nearly 90% of these are invasive cancer.",
+   "key": "Spiculated high-density mass = most specific mammogram sign, about 90% invasive cancer.",
+   "slides": [
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p095b",
+    "b4-p096a",
+    "b4-p097b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has a 1.5 cm breast lump. Targeted ultrasound is done before deciding on biopsy. Which finding would make cancer most likely?",
+   "correct": "A mass that is taller than wide",
+   "wrong": [
+    {
+     "t": "A mass that is wider than tall",
+     "why": "This parallel shape is a benign feature, as in a fibroadenoma."
+    },
+    {
+     "t": "Posterior acoustic enhancement",
+     "why": "This is seen behind fluid, as in a simple cyst. Cancer gives acoustic shadowing."
+    },
+    {
+     "t": "A thin and smooth outer capsule",
+     "why": "A smooth regular outline is benign. Cancer has spiculated or angular margins."
+    }
+   ],
+   "why": "Suspicious ultrasound features are a taller-than-wide shape, spiculated, microlobulated or angular margins, duct extension, a dark (hypoechoic) mass, calcification and acoustic shadowing. A cancer grows across tissue planes, so it becomes tall.",
+   "key": "Ultrasound: taller than wide + shadowing = malignant; wider than tall = benign.",
+   "slides": [
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p097a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old woman has a biopsy that shows lobular carcinoma in situ (LCIS) in the left breast. She asks what this means for her future. Which statement is correct?",
+   "correct": "Later cancer may occur in either breast",
+   "wrong": [
+    {
+     "t": "Later cancer occurs only at the same site",
+     "why": "This would fit a true precursor lesion. LCIS is a risk marker for both breasts."
+    },
+    {
+     "t": "It has already invaded the breast stroma",
+     "why": "In situ means the epithelial basement membrane is not breached."
+    },
+    {
+     "t": "It does not change her future cancer risk",
+     "why": "It is a marker of risk; at least 20% later develop invasive cancer."
+    }
+   ],
+   "why": "LCIS is often multifocal and bilateral. It is a risk indicator rather than a precursor lesion, so a cancer that develops later can be in either breast. At least 20% of patients with in situ disease develop invasive cancer.",
+   "key": "LCIS = non-invasive risk marker for BOTH breasts.",
+   "slides": [
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-breast-surgery-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 53-year-old woman without symptoms has a screening mammogram that shows a group of small pleomorphic microcalcifications. Biopsy shows malignant cells that fill the ducts. The basement membrane is intact. What is the diagnosis?",
+   "correct": "Ductal carcinoma in situ",
+   "wrong": [
+    {
+     "t": "Lobular carcinoma in situ",
+     "why": "LCIS cells fill the lobules, and it is often multifocal and bilateral."
+    },
+    {
+     "t": "Invasive ductal carcinoma",
+     "why": "Invasive cancer has broken through the basement membrane."
+    },
+    {
+     "t": "Invasive lobular carcinoma",
+     "why": "This invades the stroma, often with cells in single file."
+    }
+   ],
+   "why": "Malignant cells inside the ducts with an intact basement membrane are DCIS, stage 0 (Tis N0 M0). It is found more often now because of screening, and makes up over 20% of screen-detected cancers.",
+   "key": "Cancer cells in ducts + intact basement membrane = DCIS (stage 0).",
+   "slides": [
+    14,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-breast-surgery-13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 43-year-old woman asks about her risk of breast cancer. Her mother and her sister both had it. Her BMI is 32, her first period was at age 11, and she had her first child at 34. Which factor worries you most?",
+   "correct": "Her two affected relatives",
+   "wrong": [
+    {
+     "t": "Her high body mass index",
+     "why": "Obesity is a risk factor, but its effect is smaller than that of close family history."
+    },
+    {
+     "t": "Her early first period",
+     "why": "Early menarche raises the risk only modestly."
+    },
+    {
+     "t": "Her late first pregnancy",
+     "why": "This is a risk factor, but it is weaker than two first-degree relatives."
+    }
+   ],
+   "why": "All four are risk factors. One affected first-degree relative raises the risk about 2 times, and two raise it about 3 times. It also suggests an inherited mutation such as BRCA1 or BRCA2.",
+   "key": "First-degree relatives: one = 2-fold risk, two = 3-fold risk.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p003a",
+    "sh-breast-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old BRCA1 carrier has a 1.8 cm breast cancer. Biopsy of a palpable axillary node is positive, with no distant spread. She refuses any radiotherapy and is very worried about recurrence. Which operation is best?",
+   "correct": "Modified radical mastectomy",
+   "wrong": [
+    {
+     "t": "Classic radical mastectomy",
+     "why": "This also removes the pectoral muscles and is obsolete."
+    },
+    {
+     "t": "Lumpectomy and node dissection",
+     "why": "Breast conservation needs radiotherapy, which she refuses."
+    },
+    {
+     "t": "Simple mastectomy alone",
+     "why": "This leaves the axilla untreated although a node is positive."
+    }
+   ],
+   "why": "Breast-conserving therapy means wide excision followed by radiotherapy, so it is not suitable for her. BRCA1 also raises the risk of another cancer in the breast. With a positive node, the whole breast and axillary levels 1 and 2 are removed, and the pectoral muscles are spared.",
+   "key": "No radiotherapy = no breast conservation. MRM = breast + axillary levels 1-2, pectoral muscles spared.",
+   "slides": [
+    26,
+    28,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p003b",
+    "sh-breast-surgery-07"
+   ],
+   "note": "Involved axillary nodes are also an indication for radiotherapy after mastectomy (slide 38), so the team should still discuss it with her."
+  },
+  {
+   "stem": "A 48-year-old woman has a 2.5 cm invasive ductal carcinoma. Immunohistochemistry shows ER negative, PR negative and HER2 strongly positive. Which drug is directed at her tumor type?",
+   "correct": "Trastuzumab",
+   "wrong": [
+    {
+     "t": "Letrozole",
+     "why": "An aromatase inhibitor works only in hormone receptor-positive cancer."
+    },
+    {
+     "t": "Tamoxifen",
+     "why": "This SERM needs a hormone receptor-positive tumor."
+    },
+    {
+     "t": "Goserelin",
+     "why": "This stops ovarian estrogen production and helps only receptor-positive tumors."
+    }
+   ],
+   "why": "The tumor overexpresses HER2. Trastuzumab (Herceptin) is a monoclonal antibody against HER2 and improves disease-free and overall survival. Hormonal drugs do not help because ER and PR are negative.",
+   "key": "HER2 positive = trastuzumab; ER/PR positive = hormonal therapy.",
+   "slides": [
+    15,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "g4-p005c",
+    "g4-p006a",
+    "sh-breast-surgery-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman with regular periods had surgery and radiotherapy for a small breast cancer. The tumor was ER positive, PR positive and HER2 negative. Which drug is recommended to reduce the risk of recurrence?",
+   "correct": "Tamoxifen",
+   "wrong": [
+    {
+     "t": "Letrozole",
+     "why": "Aromatase inhibitors are for postmenopausal women; her ovaries still make estrogen."
+    },
+    {
+     "t": "Trastuzumab",
+     "why": "This needs HER2 overexpression, and her tumor is HER2 negative."
+    },
+    {
+     "t": "Anastrozole",
+     "why": "This is also an aromatase inhibitor, so it suits a postmenopausal woman."
+    }
+   ],
+   "why": "The tumor is hormone receptor positive, so she benefits from adjuvant hormonal therapy for 5-10 years. She is premenopausal, so the drug is tamoxifen, a selective estrogen receptor modulator (SERM). Letrozole is used after menopause.",
+   "key": "ER+ premenopausal = tamoxifen; ER+ postmenopausal = letrozole; duration 5-10 years.",
+   "slides": [
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p005c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman has a 3 cm breast cancer. The report shows ER negative, PR negative and HER2 negative. She has no distant spread. Which systemic treatment should she receive?",
+   "correct": "Cytotoxic chemotherapy",
+   "wrong": [
+    {
+     "t": "Tamoxifen for 5-10 years",
+     "why": "There is no hormone receptor for the drug to block."
+    },
+    {
+     "t": "Trastuzumab infusions",
+     "why": "This works only when HER2 is overexpressed."
+    },
+    {
+     "t": "An aromatase inhibitor",
+     "why": "This lowers estrogen, which does not drive this tumor."
+    }
+   ],
+   "why": "This is triple-negative (basal-like) breast cancer. It has no hormone receptor or HER2 target, so chemotherapy is the systemic treatment. It is usually high grade and has the poorest prognosis of the subtypes.",
+   "key": "Triple negative = chemotherapy; worst prognosis of the molecular subtypes.",
+   "slides": [
+    15,
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p006a",
+    "g4-p005c"
+   ],
+   "note": "The slide calls chemotherapy the only systemic option. Guidelines (ASCO 2022) now add pembrolizumab (immunotherapy) to chemotherapy before surgery in stage II-III triple-negative cancer."
+  },
+  {
+   "stem": "A 42-year-old woman has a rapidly enlarging, red and swollen right breast that did not improve after 2 weeks of antibiotics. Biopsy confirms inflammatory breast cancer. After neoadjuvant treatment, which operation is contraindicated?",
+   "correct": "Skin-sparing mastectomy",
+   "wrong": [
+    {
+     "t": "Modified radical mastectomy",
+     "why": "This removes the skin and axillary nodes, and is the suitable operation here."
+    },
+    {
+     "t": "Axillary node dissection",
+     "why": "The axilla is treated as part of the modified radical mastectomy."
+    },
+    {
+     "t": "Total removal of the breast",
+     "why": "Mastectomy is indicated in inflammatory cancer, as long as the skin is removed too."
+    }
+   ],
+   "why": "A red, swollen breast that does not respond to antibiotics is inflammatory cancer until proven otherwise. The cancer involves the skin, so leaving the skin leaves tumor. Mastectomy with removal of the skin is needed.",
+   "key": "Red breast not better with antibiotics = inflammatory cancer; never leave the skin behind.",
+   "slides": [
+    13,
+    29,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "g4-p007a-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman has a hard 2 cm axillary lymph node. Core biopsy of the node shows adenocarcinoma of breast origin. Breast examination, mammogram and breast ultrasound are all normal. Which test is best to find the primary tumor?",
+   "correct": "Magnetic resonance imaging of the breast",
+   "wrong": [
+    {
+     "t": "Repeat mammogram with magnified views",
+     "why": "The mammogram is already normal; MRI is more sensitive for a hidden cancer."
+    },
+    {
+     "t": "Computed tomography of the chest wall",
+     "why": "CT is used for staging and shows small breast tumors poorly."
+    },
+    {
+     "t": "Isotope bone scan of the whole body",
+     "why": "This looks for bone metastases, not for the primary tumor."
+    }
+   ],
+   "why": "An axillary metastasis with a normal mammogram and ultrasound is an occult primary breast cancer. This is a clear indication for breast MRI. Others are multifocal disease, the extent of cancer, the opposite breast, Paget disease of the nipple and screening of high-risk women.",
+   "key": "Positive axillary node + normal mammogram and ultrasound = breast MRI.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old woman with a 1.7 cm breast cancer and no palpable nodes has breast-conserving surgery and sentinel node biopsy. One of three sentinel nodes contains cancer. Whole-breast radiotherapy is planned. What should be done for the axilla?",
+   "correct": "No further axillary surgery",
+   "wrong": [
+    {
+     "t": "Completion axillary dissection",
+     "why": "After breast conservation this is for 3 or more positive nodes or matted nodes."
+    },
+    {
+     "t": "Repeat sentinel node biopsy",
+     "why": "The sentinel nodes have been removed and give the needed answer."
+    },
+    {
+     "t": "Conversion to mastectomy",
+     "why": "A positive node is not a reason to remove a breast with clear margins."
+    }
+   ],
+   "why": "She has a T1 tumor, breast conservation and planned whole-breast radiotherapy (ACOSOG Z0011 criteria). With only 1-2 positive sentinel nodes, no more axillary surgery is needed. After mastectomy, macrometastasis in the sentinel node leads to completion dissection in this algorithm.",
+   "key": "Breast conservation + radiotherapy: 1-2 positive sentinel nodes = stop; 3 or more = axillary dissection.",
+   "slides": [
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 51-year-old woman has a 2 cm invasive breast cancer. A firm node is palpable in the same axilla, and axillary ultrasound shows a thick, suspicious cortex. What is the best next step for the axilla?",
+   "correct": "Image-guided needle biopsy",
+   "wrong": [
+    {
+     "t": "Sentinel lymph node biopsy",
+     "why": "This is for a clinically negative axilla, or after a negative needle biopsy."
+    },
+    {
+     "t": "Axillary lymph node dissection",
+     "why": "Dissection is done only after cancer in the node is proven."
+    },
+    {
+     "t": "Radiotherapy to the axilla",
+     "why": "Treatment should not start before the node is proven positive."
+    }
+   ],
+   "why": "A palpable, suspicious node must be proven before choosing the operation. Do ultrasound-guided FNA or core biopsy. If positive, plan axillary dissection or neoadjuvant chemotherapy; if negative, do a sentinel node biopsy.",
+   "key": "Palpable node: needle biopsy first. Positive = dissection or neoadjuvant; negative = sentinel node biopsy.",
+   "slides": [
+    35,
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Two weeks after mastectomy with axillary dissection, a 60-year-old woman has numbness on the medial side of her upper arm. Shoulder power is normal and the scapula lies flat when she pushes against a wall. Which nerve was injured?",
+   "correct": "Intercostobrachial nerve",
+   "wrong": [
+    {
+     "t": "Long thoracic nerve",
+     "why": "This supplies serratus anterior; injury causes winging of the scapula."
+    },
+    {
+     "t": "Thoracodorsal nerve",
+     "why": "This supplies latissimus dorsi; injury causes weakness of the shoulder and upper arm."
+    },
+    {
+     "t": "Medial pectoral nerve",
+     "why": "This is a motor nerve to the pectoral muscles and gives no arm numbness."
+    }
+   ],
+   "why": "The problem is only sensory and on the medial arm. The intercostobrachial nerve (from the 2nd intercostal nerve) crosses the axilla and is injured during dissection. Other complications are lymphedema and major vessel injury.",
+   "key": "Axillary dissection: numb medial arm = intercostobrachial; winged scapula = long thoracic; shoulder weakness = thoracodorsal.",
+   "slides": [
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman has a new 1.6 cm breast cancer with no palpable nodes. She has localized pain in the lower back, and her alkaline phosphatase is raised. Liver enzymes are normal and she has no cough. Which staging test is indicated?",
+   "correct": "Bone scan",
+   "wrong": [
+    {
+     "t": "Chest CT scan",
+     "why": "This is for lung symptoms such as cough or hemoptysis."
+    },
+    {
+     "t": "Abdominal CT",
+     "why": "This is for abdominal pain, abnormal liver tests or an abnormal examination."
+    },
+    {
+     "t": "Brain MRI",
+     "why": "There are no neurological symptoms to suggest brain metastases."
+    }
+   ],
+   "why": "In early breast cancer, tests for metastases are directed by symptoms. Localized bone pain or a raised ALP needs a bone scan. In locally advanced disease (stage IIIA or more), CT of chest, abdomen and pelvis or PET-CT is done for all.",
+   "key": "Early cancer: symptom-directed tests. Bone pain or high ALP = bone scan.",
+   "slides": [
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old woman has a 3.5 cm invasive breast cancer that does not involve the skin or chest wall. Two axillary lymph nodes contain metastases. Staging finds no distant disease. What is the TNM anatomical stage?",
+   "correct": "Stage IIB",
+   "wrong": [
+    {
+     "t": "Stage IIA",
+     "why": "This is T1 N1 or T2 N0, so a smaller tumor or negative nodes."
+    },
+    {
+     "t": "Stage IIIA",
+     "why": "This needs N2 (4-9 nodes), or T3 with N1."
+    },
+    {
+     "t": "Stage IIIB",
+     "why": "This needs a T4 tumor that involves the skin or chest wall."
+    }
+   ],
+   "why": "The tumor is more than 2 cm and up to 5 cm, so it is T2. One to three positive axillary nodes is N1. T2 N1 M0 is stage IIB, which is still treated as early-stage disease; T3 N0 is also IIB but is counted as locally advanced.",
+   "key": "T2 = over 2 to 5 cm; N1 = 1-3 nodes; T2N1M0 = stage IIB.",
+   "slides": [
+    19,
+    20,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman with a 6 cm breast cancer and positive axillary nodes received neoadjuvant chemotherapy. Now no mass can be felt, and mammogram and MRI show no remaining tumor. What is the best next step?",
+   "correct": "Surgery to the breast and axilla",
+   "wrong": [
+    {
+     "t": "Radiotherapy without any surgery",
+     "why": "Radiotherapy is added to surgery and does not replace it."
+    },
+    {
+     "t": "Regular follow-up with yearly MRI",
+     "why": "Imaging cannot exclude microscopic tumor, so follow-up alone is not safe."
+    },
+    {
+     "t": "Two more cycles of chemotherapy",
+     "why": "The planned course has worked; more cycles only delay the operation."
+    }
+   ],
+   "why": "She had locally advanced disease, so systemic treatment came first to shrink the tumor and control micrometastases. All patients should have surgery afterwards, even with a complete clinical or radiological response.",
+   "key": "Complete response to neoadjuvant therapy still needs surgery.",
+   "slides": [
+    43,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has a 2.5 cm invasive breast cancer. It is ER positive and grade 2, and her aunt had breast cancer. Three axillary nodes contain metastases. Which finding most strongly suggests a worse prognosis?",
+   "correct": "The involved axillary nodes",
+   "wrong": [
+    {
+     "t": "The positive ER status",
+     "why": "Receptor-positive tumors respond to hormonal therapy and have a better outlook."
+    },
+    {
+     "t": "The affected family member",
+     "why": "Family history matters mainly for risk; it is a weaker factor for outcome."
+    },
+    {
+     "t": "The grade 2 histology",
+     "why": "Intermediate grade has less effect than spread to the nodes; grade 3 is worse."
+    }
+   ],
+   "why": "Nodal status leads the list of tumor prognostic factors, followed by size, grade, vascular invasion and receptors. In the survival figures, 5-year survival falls from 98% for local disease to about 84% when nodes are involved.",
+   "key": "Axillary node status is the most important prognostic factor in non-metastatic breast cancer.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p093d"
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "lecture_id": "ophthalmology-01",
+ "title": "Refraction and instruments",
+ "slide_count": 43,
+ "questions": [
+  {
+   "stem": "A 13-year-old boy squeezes his eyes to read the board from the back of the class. He reads his phone without difficulty. Unaided vision is 6/36 in both eyes. When he looks at a distant object without glasses, where does the light focus?",
+   "correct": "In front of the retina",
+   "wrong": [
+    {
+     "t": "Behind the retina",
+     "why": "This is hypermetropia, where the eyeball is too small and near work is the main problem."
+    },
+    {
+     "t": "Exactly on the retina",
+     "why": "This is an eye with no refractive error, which would see the board clearly."
+    },
+    {
+     "t": "At several separate points",
+     "why": "This describes astigmatism, which distorts the image at every distance, not only far away."
+    }
+   ],
+   "why": "Blurred distance vision, clear near vision and squeezing of the eyes point to myopia. The cornea is too curved or the eyeball is too long, so the light comes to a focus before it reaches the retina. The image on the retina itself is therefore not sharp.",
+   "key": "Myopia: long eye or steep cornea, focus in front of the retina, distance vision is poor.",
+   "slides": [
+    10,
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p130d",
+    "sh-ophthalmology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old driver cannot read road signs at night. The auto refractometer prints S -3.25, C 0.00 for each eye. The eye is otherwise healthy and she wants glasses. Which lens should be prescribed?",
+   "correct": "Minus (concave) lens",
+   "wrong": [
+    {
+     "t": "Plus (convex) lens",
+     "why": "It is for hypermetropia; it would move the focus even further forward in this eye."
+    },
+    {
+     "t": "Cylindrical (toric) lens",
+     "why": "It corrects astigmatism, but her cylinder value is zero."
+    },
+    {
+     "t": "Bifocal (near-add) lens",
+     "why": "It helps when near focus is lost with age; she is 23 and her problem is distance."
+    }
+   ],
+   "why": "The spherical value is negative and distance vision is poor, so she has myopia. A minus lens spreads the light and moves the focus back onto the retina. Contact lenses and refractive surgery are the other choices in the lecture.",
+   "key": "Myopia = minus lens; hypermetropia = plus lens; astigmatism = cylinder.",
+   "slides": [
+    13,
+    16,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p129e",
+    "b3-p130c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old student has gradual blurring of vision in both eyes with no pain. Vision is 6/24 in each eye. When he looks through a pinhole, he reads 6/6 with each eye. What is the most likely cause of his poor vision?",
+   "correct": "Uncorrected refractive error",
+   "wrong": [
+    {
+     "t": "Bilateral optic neuritis",
+     "why": "The optic nerve signal is damaged, so a sharper image from a pinhole does not restore vision."
+    },
+    {
+     "t": "Macular scarring",
+     "why": "The central retina cannot use the image, so the pinhole does not help and may make vision worse."
+    },
+    {
+     "t": "Bilateral dense amblyopia",
+     "why": "The visual pathway has not developed well, so vision stays poor even with a clear image."
+    }
+   ],
+   "why": "The key clue is the full improvement with the pinhole. A pinhole lets only the central undeviated rays reach the retina and increases the depth of focus. If this gives normal vision, the retina and optic nerve work well and the problem is in the focusing of light.",
+   "key": "Vision improves with pinhole = refractive (optical) problem, for example myopia.",
+   "slides": [
+    6
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p004a",
+    "sh-ophthalmology-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man has S -8.00 in both eyes and forgot his glasses. Vision is 6/60 and improves only to 6/24 with a pinhole. With his glasses last month he read 6/6. The eye examination is unchanged. What best explains the limited pinhole result?",
+   "correct": "Pinhole corrects only about 3 D of error",
+   "wrong": [
+    {
+     "t": "Pinhole works only in hypermetropic eyes",
+     "why": "It helps any refractive error, including myopia, because it increases depth of focus."
+    },
+    {
+     "t": "Pinhole blocks the undeviated central rays",
+     "why": "It does the opposite: it keeps the central rays and blocks the peripheral ones."
+    },
+    {
+     "t": "Pinhole improvement excludes a refractive error",
+     "why": "Improvement supports a refractive error; it does not exclude it."
+    }
+   ],
+   "why": "He is known to see 6/6 with glasses, so retina and nerve are fine. The pinhole improves vision by increasing the depth of focus, but it can correct only up to about 3 dioptres. His error is 8 dioptres, so some blur remains.",
+   "key": "Pinhole: corrects up to about 3 D, by increasing depth of focus.",
+   "slides": [
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p004a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old accountant always had perfect vision. For six months she has held her papers at arm's length because she cannot read at 40 cm. Distance vision is 6/6 in both eyes. What is the cause of her symptom?",
+   "correct": "Reduced focusing ability of the lens",
+   "wrong": [
+    {
+     "t": "Increased length of the eyeball",
+     "why": "This causes myopia, with poor distance vision and good near vision."
+    },
+    {
+     "t": "Irregular curvature of the cornea",
+     "why": "This causes astigmatism, with distorted vision at any distance."
+    },
+    {
+     "t": "Progressive clouding of the lens",
+     "why": "This is cataract; it would lower the distance vision too, but hers is 6/6."
+    }
+   ],
+   "why": "New difficulty with near work in the early to mid-40s, with normal distance vision, is presbyopia. The lens slowly loses its ability to focus on near objects. The patient cannot read at 40 cm and moves the page further away; reading glasses help.",
+   "key": "Mid-40s + holds the book at arm's length = presbyopia: reading glasses.",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p139b-62",
+    "sh-ophthalmology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old tailor gets headache and tired eyes when stitching. Vision blurs when she looks from near work to the distance and back. Refraction is S +3.50 in both eyes, with no cylinder. What is the usual cause of this refractive error?",
+   "correct": "An eyeball smaller than normal",
+   "wrong": [
+    {
+     "t": "An eyeball longer than normal",
+     "why": "This puts the focus in front of the retina and causes myopia, with a minus reading."
+    },
+    {
+     "t": "A cornea more curved than normal",
+     "why": "Too much corneal power causes myopia, not a plus refraction."
+    },
+    {
+     "t": "A lens stiffer than normal for age",
+     "why": "Loss of focusing with age is presbyopia, which appears in the 40s."
+    }
+   ],
+   "why": "Eye strain with near work and a plus refraction mean hypermetropia. The eyeball is usually smaller than normal, so light would focus behind the retina. Plus lenses, contact lenses or refractive surgery correct it.",
+   "key": "Hypermetropia: small eye, focus behind the retina, plus lens.",
+   "slides": [
+    14,
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p129d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 21-year-old woman says that letters look hazy, with a shadow beside each one, at any distance. The shadow stays when either eye is covered. Refraction shows S 0.00, C -2.50 at axis 180. Which refractive error does she have?",
+   "correct": "Astigmatism",
+   "wrong": [
+    {
+     "t": "Myopia",
+     "why": "Distance vision alone would be blurred, and the sphere would be negative."
+    },
+    {
+     "t": "Presbyopia",
+     "why": "It starts in the 40s and affects only near vision."
+    },
+    {
+     "t": "Hypermetropia",
+     "why": "The sphere would be positive, and symptoms come mainly with near work."
+    }
+   ],
+   "why": "The shadow around the image is single diplopia: it stays with one eye covered, so it is not a true double vision. Blur at all distances and a cylinder value mean astigmatism. It comes from an irregular curvature of the cornea or a more oval eyeball.",
+   "key": "Shadowed, distorted image at any distance + cylinder value = astigmatism.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p130b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man with raised eye pressure needs a visual field test. The team wants a computer-controlled map that can be repeated every year and compared for early loss. Which test is most suitable?",
+   "correct": "Humphrey perimetry",
+   "wrong": [
+    {
+     "t": "Goldmann tonometry",
+     "why": "It measures the eye pressure, not the field; the Goldmann perimeter is a different device."
+    },
+    {
+     "t": "Confrontation testing",
+     "why": "It is the simplest bedside check, comparing the examiner's field with the patient's, but gives no computer map."
+    },
+    {
+     "t": "Ishihara plate testing",
+     "why": "It tests colour vision and gives no map of the field."
+    }
+   ],
+   "why": "Follow-up of glaucoma needs a visual field record that can be compared over time. The Humphrey perimeter is the automatic perimetry in the lecture. Confrontation is only a simple bedside comparison with the examiner's own field.",
+   "key": "Glaucoma visual field = Humphrey (automated) perimetry.",
+   "slides": [
+    30,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "At the slit lamp, a drop of fluorescein and anaesthetic is put in the eye. A small prism with blue light touches the cornea, and the doctor turns a dial until the inner edges of two green half-circles just touch. What is being measured?",
+   "correct": "Intraocular pressure",
+   "wrong": [
+    {
+     "t": "Corneal thickness",
+     "why": "It is not read from green half-circles; the dial here is turned to a pressure reading."
+    },
+    {
+     "t": "Corneal curvature",
+     "why": "This is assessed for astigmatism and keratoconus, without a prism pressing on the cornea."
+    },
+    {
+     "t": "Anterior chamber depth",
+     "why": "It is judged with the slit beam alone, with no contact."
+    }
+   ],
+   "why": "The two green half-circles seen through the prism belong to the applanation tonometer. When their inner edges just touch, the reading on the dial is the correct eye pressure. The normal range in the lecture is 9 to 21 mmHg.",
+   "key": "Applanation tonometer = eye pressure; end point is inner edges of the rings just touching.",
+   "slides": [
+    39,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-07"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A doctor wears a light source on the head and holds a 20 D lens in front of the eye of a lying patient to see the fundus. How does the image appear with this method?",
+   "correct": "Inverted, magnified about 5 times",
+   "wrong": [
+    {
+     "t": "Upright, magnified about 5 times",
+     "why": "The magnification fits this method, but the hand-held lens turns the image upside down."
+    },
+    {
+     "t": "Inverted, magnified about 15 times",
+     "why": "About 15 times belongs to the direct ophthalmoscope, whose image is not inverted."
+    },
+    {
+     "t": "Upright, magnified about 15 times",
+     "why": "This is the direct ophthalmoscope, a small instrument held close to the eye."
+    }
+   ],
+   "why": "A head-mounted light and a hand-held 20 D lens describe indirect ophthalmoscopy. It gives an inverted, reversed image with low magnification of about 5 times. The direct ophthalmoscope gives an upright image of about 15 times.",
+   "key": "Direct: upright, 15x. Indirect: inverted, 5x, needs a hand-held lens.",
+   "slides": [
+    34,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p130e"
+   ],
+   "note": "The slide gives 5 times for the indirect method. Many textbooks give about 3 times with a 20 D lens. Use 5 times for this lecture; the exam idea (indirect = lower magnification, inverted) does not change."
+  },
+  {
+   "stem": "A 17-year-old boy has a vision test for a driving licence. His right eye is recorded as 6/12. His father asks what this number means. Which explanation is correct?",
+   "correct": "He sees at 6 m what a normal eye sees at 12 m",
+   "wrong": [
+    {
+     "t": "He sees at 12 m what a normal eye sees at 6 m",
+     "why": "This reverses the numbers and would mean better than normal vision."
+    },
+    {
+     "t": "He sees 6 of the 12 letters shown on the test chart",
+     "why": "The numbers are distances, not a count of letters."
+    },
+    {
+     "t": "He sees clearly up to 6 m but not as far as 12 m",
+     "why": "It is not a range of clear sight; it compares him with a normal eye."
+    }
+   ],
+   "why": "The first number is the test distance, 6 metres. The second is the distance at which a person with normal vision could read the same line. His vision is therefore worse than 6/6, which equals 20/20 or 1.0.",
+   "key": "6/12: patient at 6 m reads what a normal eye reads at 12 m. 6/6 = 20/20 = 1.0.",
+   "slides": [
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old girl with severe speech delay comes for a vision check. She hears and follows instructions but cannot name letters. What is the best way to measure her visual acuity?",
+   "correct": "Letter matching game",
+   "wrong": [
+    {
+     "t": "Letter naming chart",
+     "why": "She cannot name the letters, so the result would falsely suggest poor vision."
+    },
+    {
+     "t": "Ishihara plate naming",
+     "why": "This tests colour vision, and she would also need to speak the numbers."
+    },
+    {
+     "t": "Phoropter refinement",
+     "why": "This is for choosing glasses and needs spoken answers about which lens is clearer."
+    }
+   ],
+   "why": "She understands the task but cannot speak. A matching game is advised for patients who cannot speak, children younger than 3, children with special needs, and patients with low vision. She points to the letter that looks the same, and no words are needed.",
+   "key": "Cannot speak or younger than 3: test vision with a matching game.",
+   "slides": [
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 2-year-old boy is brought because his older brothers all have high hypermetropia. He does not cooperate with any questions. Which method can find out his refractive error?",
+   "correct": "Retinoscopy",
+   "wrong": [
+    {
+     "t": "Phoropter testing",
+     "why": "The patient must say which lens gives a clearer image."
+    },
+    {
+     "t": "Trial lens testing",
+     "why": "This is also subjective: lenses are changed until the patient reports the best vision."
+    },
+    {
+     "t": "Snellen chart testing",
+     "why": "It measures visual acuity, needs answers, and does not give a refraction."
+    }
+   ],
+   "why": "Refraction can be objective or subjective. Objective refraction depends on the examiner, using the retinoscope or auto refraction. A small child who cannot answer needs an objective method, because the examiner reads the light reflex from the eye.",
+   "key": "Objective refraction = retinoscope or autorefraction; subjective = patient's answers.",
+   "slides": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old man asks for a spare pair of glasses. He has no prescription paper, but he brought the glasses that he sees well with. Which instrument reads the power of these glasses?",
+   "correct": "Lensometer",
+   "wrong": [
+    {
+     "t": "Phoropter",
+     "why": "It holds many test lenses in front of the patient for subjective refraction."
+    },
+    {
+     "t": "Retinoscope",
+     "why": "It measures the refractive error of the eye, not the power of a pair of glasses."
+    },
+    {
+     "t": "Tonometer",
+     "why": "It measures the pressure inside the eye."
+    }
+   ],
+   "why": "The question is about the glasses, not the eye. The glasses are placed in the lensometer, and it prints sphere, cylinder and axis for the right and left lens. The auto refractometer prints similar values, but from the eye.",
+   "key": "Lensometer = power of the glasses; auto refractometer = error of the eye.",
+   "slides": [
+    25,
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A colour fundus photo of one eye shows a bright round optic disc on the right side of the picture and the darker macula on the left side. Which eye is this, and why?",
+   "correct": "Right eye, because the disc is nasal",
+   "wrong": [
+    {
+     "t": "Left eye, because the disc is nasal",
+     "why": "The reason is correct, but in a left eye the disc appears on the left side of the picture."
+    },
+    {
+     "t": "Left eye, because the disc is temporal",
+     "why": "The disc is never temporal to the macula in a normal eye."
+    },
+    {
+     "t": "Right eye, because the disc is temporal",
+     "why": "The eye is correct, but the disc is on the nasal side of the macula."
+    }
+   ],
+   "why": "The optic disc is on the nasal side of the macula. We look at the photo as if we are facing the patient, so the nose is on the right side of the picture for a right eye. A disc on the right side therefore means a right eye.",
+   "key": "Find the disc: it points to the nose. Disc on the right side of the photo = right eye.",
+   "slides": [
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

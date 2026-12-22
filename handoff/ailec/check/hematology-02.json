@@ -1,0 +1,12 @@
+{
+ "checked": 19,
+ "blind_correct": 19,
+ "changed": [
+  {
+   "q": 5,
+   "problem": "Fibrinogen in g/L without a normal range, while the slides use mg/dL.",
+   "fix": "Added (normal 2-4)."
+  }
+ ],
+ "open": []
+}

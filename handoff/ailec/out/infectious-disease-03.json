@@ -1,0 +1,395 @@
+{
+ "lecture_id": "infectious-disease-03",
+ "title": "Respiratory viruses: influenza",
+ "slide_count": 37,
+ "questions": [
+  {
+   "stem": "A 68-year-old man with diabetes and heart failure comes for a routine visit in October. He was in hospital with influenza last winter. He asks what is the best way to avoid influenza this season. What do you recommend?",
+   "correct": "Influenza vaccine this season and every year",
+   "wrong": [
+    {
+     "t": "Influenza vaccine this season and every 5 years",
+     "why": "Protection lasts only about one year and the virus changes, so 5 years is far too long."
+    },
+    {
+     "t": "Oseltamivir once daily through the whole winter",
+     "why": "Antiviral prophylaxis is short, for example 7 days after exposure. It does not replace the vaccine."
+    },
+    {
+     "t": "No vaccine, because past infection protects him",
+     "why": "The surface antigens change every season, so last year's infection does not protect him."
+    }
+   ],
+   "why": "Age over 65, diabetes and heart disease each put him in a high-risk group. Routine yearly vaccination is recommended for these groups and is the best prevention. Hand washing and covering the mouth are helpful additions.",
+   "key": "High-risk group + influenza prevention = yearly vaccination.",
+   "slides": [
+    26,
+    27,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p036a",
+    "sh-infectious-disease-16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "In January, an 82-year-old woman in a care home suddenly develops fever, shivering, severe headache, aching limbs and a dry cough. Three other residents became ill in the same way over the last 2 days. What is the most likely diagnosis?",
+   "correct": "Seasonal influenza",
+   "wrong": [
+    {
+     "t": "Pulmonary tuberculosis",
+     "why": "It develops over weeks with productive cough, night sweats and weight loss."
+    },
+    {
+     "t": "Common cold",
+     "why": "It starts gradually with runny nose, usually without high fever or severe aching."
+    },
+    {
+     "t": "Pneumococcal pneumonia",
+     "why": "It gives productive cough and focal chest signs, and does not spread to several people within 2 days."
+    }
+   ],
+   "why": "Abrupt fever with shivering, limb aches, headache and dry cough is typical of influenza. The incubation period is only 1-3 days, so it spreads quickly in crowded places such as care homes and schools.",
+   "key": "Abrupt fever + myalgia + dry cough + cluster of cases = influenza (incubation 1-3 days).",
+   "slides": [
+    9,
+    10,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p126b-41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man was recovering from influenza. On day 7 his fever returns with yellow sputum and right-sided chest pain. Chest X-ray shows right lower lobe consolidation. Which bacterium is the most common cause of this complication?",
+   "correct": "Streptococcus pneumoniae",
+   "wrong": [
+    {
+     "t": "Staphylococcus aureus",
+     "why": "It is a rarer cause of pneumonia after influenza, but more serious, with mortality up to 20%."
+    },
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "It causes atypical pneumonia with dry cough and is not the typical bacterium after influenza."
+    },
+    {
+     "t": "Klebsiella pneumoniae",
+     "why": "It is linked to alcohol misuse and hospital infection, not typically to influenza."
+    }
+   ],
+   "why": "Improvement followed by new fever, purulent sputum and lobar consolidation means secondary bacterial pneumonia. This is common after influenza, mainly from Streptococcus pneumoniae and Haemophilus influenzae.",
+   "key": "Pneumonia after flu: commonest S. pneumoniae and H. influenzae; rarer but deadlier S. aureus.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p107b-44"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man has severe muscle pain and weakness 5 days after the start of influenza A. His urine is dark. Creatinine is 4.8 mg/dL (normal 0.7-1.3). Urine dipstick shows large blood, but microscopy shows no red cells. Which complication of influenza explains this?",
+   "correct": "Rhabdomyolysis",
+   "wrong": [
+    {
+     "t": "Glomerulonephritis",
+     "why": "Microscopy would show many red cells and red cell casts."
+    },
+    {
+     "t": "Septic shock",
+     "why": "He would have low blood pressure, and this would not explain a positive dipstick without red cells."
+    },
+    {
+     "t": "Haemolytic anaemia",
+     "why": "It can give dark urine, but not severe muscle pain and weakness."
+    }
+   ],
+   "why": "Muscle pain, weakness and a dipstick positive for blood without red cells point to myoglobin from damaged muscle. Influenza can cause myositis and rhabdomyolysis, and rhabdomyolysis can lead to acute renal failure.",
+   "key": "Influenza + severe myalgia + dark urine + no RBC = rhabdomyolysis with AKI.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p006a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman, 30 weeks pregnant, has had fever, dry cough and body aches since yesterday during the influenza season. She was vaccinated 2 months ago. Oxygen saturation is 98% and her chest is clear. What is the best management?",
+   "correct": "Start oseltamivir now",
+   "wrong": [
+    {
+     "t": "Start oseltamivir if she worsens",
+     "why": "Pregnancy is a high-risk condition, so treatment should not wait for severe illness."
+    },
+    {
+     "t": "Give paracetamol and observe",
+     "why": "This is enough for a healthy low-risk adult, but not for a pregnant woman."
+    },
+    {
+     "t": "Repeat the influenza vaccine",
+     "why": "The vaccine prevents infection and has no role in treating it."
+    }
+   ],
+   "why": "Pregnant women, and women up to 2 weeks after delivery, are at high risk of complications. Antivirals should start as soon as possible in suspected or confirmed influenza, whatever the vaccination history.",
+   "key": "Suspected flu + pregnancy (or 2 weeks postpartum) = antiviral now, even if vaccinated.",
+   "slides": [
+    14,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man is admitted with 5 days of fever, cough and worsening breathlessness during an influenza outbreak. He is hypoxic, with bilateral infiltrates on chest X-ray. An influenza PCR has been sent. When should an antiviral be started?",
+   "correct": "Immediately, before the PCR result",
+   "wrong": [
+    {
+     "t": "Only after a positive PCR result",
+     "why": "Waiting delays treatment. Empirical therapy is started while the result is pending."
+    },
+    {
+     "t": "Not at all, as 48 hours have passed",
+     "why": "Hospitalised patients are treated whatever the duration of illness."
+    },
+    {
+     "t": "Only if he needs intensive care",
+     "why": "Admission to hospital with influenza is already enough reason to treat."
+    }
+   ],
+   "why": "For any patient admitted with suspected influenza, take the test and start empirical antiviral treatment at the same time. The usual idea of early treatment does not exclude those who are admitted late.",
+   "key": "Admitted with suspected flu = test + start antiviral now, whatever the duration.",
+   "slides": [
+    16,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old healthy student has had 4 days of fever, sore throat, body aches and dry cough during the influenza season. She is improving. Her oxygen saturation is 99% and her chest is clear. She has no chronic disease and is not pregnant. What is the best next step?",
+   "correct": "Clinical diagnosis and symptomatic care at home",
+   "wrong": [
+    {
+     "t": "Influenza PCR test, then oseltamivir if positive",
+     "why": "A test is needed only if the result will change management. She is low-risk and improving."
+    },
+    {
+     "t": "Empirical oseltamivir for 5 days without testing",
+     "why": "This is for admitted, severe, progressive or high-risk patients. She is in none of these groups."
+    },
+    {
+     "t": "Chest X-ray and antibiotics for bacterial cover",
+     "why": "She has no sign of pneumonia, and antibiotics do not act on viruses."
+    }
+   ],
+   "why": "Most influenza is diagnosed clinically. Testing is useful for admitted patients or when the result will change treatment. A healthy young adult with mild, improving illness can go home without a test or an antiviral.",
+   "key": "Mild flu in a low-risk outpatient = clinical diagnosis, home care, no test needed.",
+   "slides": [
+    15,
+    16,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman with severe asthma has confirmed influenza A. A colleague suggests an inhaled neuraminidase inhibitor. Which drug should she avoid because it can cause bronchospasm?",
+   "correct": "Zanamivir",
+   "wrong": [
+    {
+     "t": "Oseltamivir",
+     "why": "It is taken by mouth. Its usual side effects are nausea, vomiting and headache."
+    },
+    {
+     "t": "Peramivir",
+     "why": "It is given as an intravenous infusion, with diarrhoea as the main side effect."
+    },
+    {
+     "t": "Remdesivir",
+     "why": "It is an intravenous drug for COVID-19, not an inhaled influenza drug."
+    }
+   ],
+   "why": "Zanamivir is the inhaled neuraminidase inhibitor. It is not recommended in people with asthma or COPD because of the risk of bronchospasm. Oral oseltamivir is the usual choice for her.",
+   "key": "Asthma or COPD: avoid inhaled zanamivir, use oseltamivir.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 64-year-old man is intubated for severe respiratory failure during the influenza season. His nasopharyngeal influenza PCR is negative, but influenza is still strongly suspected. Which sample should be tested next?",
+   "correct": "Endotracheal aspirate",
+   "wrong": [
+    {
+     "t": "Repeat throat swab",
+     "why": "Throat swabs are less sensitive than nasopharyngeal samples and can miss lower lung infection."
+    },
+    {
+     "t": "Paired blood serum",
+     "why": "Antibody rise takes weeks and does not help urgent decisions."
+    },
+    {
+     "t": "Pleural fluid sample",
+     "why": "Influenza is looked for in respiratory secretions, not in pleural fluid."
+    }
+   ],
+   "why": "In a ventilated patient the virus may be present only in the lower airways. Endotracheal aspirate or bronchoalveolar lavage should be tested, even when the upper respiratory sample is negative.",
+   "key": "Ventilated + suspected flu + negative nasopharyngeal test = test lower airway sample.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with COPD has fever, myalgia and cough for 1 day. A rapid influenza antigen test is negative, but several people at his home have influenza. Which test on a nasopharyngeal swab is the best to confirm or exclude influenza quickly?",
+   "correct": "RT-PCR assay",
+   "wrong": [
+    {
+     "t": "Repeat antigen test",
+     "why": "It has low to moderate sensitivity, so a second negative result would still not exclude influenza."
+    },
+    {
+     "t": "Viral tissue culture",
+     "why": "It is accurate but takes 3-10 days, which is too slow for treatment decisions."
+    },
+    {
+     "t": "Immunofluorescence",
+     "why": "It also detects antigen and has only moderate sensitivity."
+    }
+   ],
+   "why": "Rapid antigen tests are quick but miss many cases. Molecular tests such as RT-PCR have high sensitivity and high specificity, with results within hours. A nasopharyngeal sample gives better detection than other upper airway samples.",
+   "key": "Negative rapid flu antigen does not exclude flu: use RT-PCR on a nasopharyngeal swab.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Public health doctors study a new respiratory virus that is spreading between continents. They compare it with past influenza pandemics, which came from new combinations of haemagglutinin and neuraminidase. Which influenza virus is the only type known to have caused pandemics?",
+   "correct": "Influenza A virus",
+   "wrong": [
+    {
+     "t": "Influenza B virus",
+     "why": "It causes seasonal epidemics and has lineages (Victoria, Yamagata), not subtypes."
+    },
+    {
+     "t": "Influenza C virus",
+     "why": "It causes mild illness and has never caused a pandemic."
+    },
+    {
+     "t": "Parainfluenza virus",
+     "why": "It is a different virus, known as a cause of croup in children."
+    }
+   ],
+   "why": "Influenza A is divided into subtypes by its two surface proteins, haemagglutinin and neuraminidase, for example H1N1 and H3N2. Only type A has caused pandemics, such as A(H1N1)pdm09 in 2009.",
+   "key": "Pandemic flu = type A (HA/NA subtypes). Type B = lineages only.",
+   "slides": [
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old nurse needs the yearly influenza vaccine. As a teenager she had facial swelling and breathing difficulty after eating eggs and needed epinephrine. She has had no reaction to any vaccine. What is the best advice?",
+   "correct": "Give any suitable flu vaccine in a supervised medical setting",
+   "wrong": [
+    {
+     "t": "Avoid all flu vaccines and give oseltamivir if she is exposed",
+     "why": "Even severe egg allergy is not a reason to refuse the vaccine."
+    },
+    {
+     "t": "Give the flu vaccine only after a negative egg skin test",
+     "why": "Skin testing before vaccination is not needed."
+    },
+    {
+     "t": "Give half of the flu vaccine dose now and the rest next month",
+     "why": "Split doses are not recommended for egg allergy."
+    }
+   ],
+   "why": "People with egg allergy can have any flu vaccine that suits their age and health. If the past reaction was only hives, no special step is needed. After a severe reaction like hers, the vaccine is given in a medical setting with supervision.",
+   "key": "Egg allergy is not a contraindication to flu vaccine; severe reaction = supervised setting.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide shows the 2016-2018 CDC advice. Since the 2023-24 season, CDC no longer asks for extra supervision, even after a severe egg reaction."
+  },
+  {
+   "stem": "A 40-year-old farm worker has high fever, cough, breathlessness and watery diarrhoea. Many chickens on his farm died last week. Chest X-ray shows rapidly progressing bilateral pneumonia. Which infection is most likely?",
+   "correct": "Avian influenza A (H5N1)",
+   "wrong": [
+    {
+     "t": "Seasonal influenza A (H3N2)",
+     "why": "It spreads from person to person and is not linked to dead poultry. Diarrhoea is unusual in adults."
+    },
+    {
+     "t": "Swine influenza A (H1N2)",
+     "why": "It is acquired from pigs, not from chickens."
+    },
+    {
+     "t": "Influenza B (Victoria)",
+     "why": "It is a human seasonal virus with no link to birds."
+    }
+   ],
+   "why": "Contact with sick or dead poultry is the key clue. H5N1 can progress quickly to severe pneumonia and ARDS, and diarrhoea occurs in about 70% of cases. It does not spread easily between humans.",
+   "key": "Dead poultry + severe pneumonia + diarrhoea = avian influenza H5N1.",
+   "slides": [
+    10,
+    34,
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old woman on chemotherapy could not be vaccinated this year. Her husband was diagnosed with influenza yesterday. She has no symptoms. The team decides to give her oseltamivir to prevent infection. Which adult dose is correct for prophylaxis?",
+   "correct": "75 mg once daily for 7 days",
+   "wrong": [
+    {
+     "t": "75 mg twice daily for 5 days",
+     "why": "This is the treatment dose for a person who already has influenza."
+    },
+    {
+     "t": "75 mg twice daily for 7 days",
+     "why": "Twice-daily dosing is for treatment, not for prevention."
+    },
+    {
+     "t": "150 mg once daily for 5 days",
+     "why": "This is not a recommended oseltamivir regimen."
+    }
+   ],
+   "why": "Oseltamivir has two regimens for adults. Prevention after exposure uses 75 mg once a day for 7 days. Treatment uses 75 mg twice a day for 5 days.",
+   "key": "Oseltamivir 75 mg: prevention once daily x 7 days; treatment twice daily x 5 days.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

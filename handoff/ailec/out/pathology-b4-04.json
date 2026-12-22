@@ -1,0 +1,616 @@
+{
+ "lecture_id": "pathology-b4-04",
+ "title": "Pituitary, Thyroid and Parathyroid Glands",
+ "slide_count": 58,
+ "questions": [
+  {
+   "stem": "A 27-year-old woman has milky discharge from both breasts for 5 months. She is not pregnant and takes no drugs. Prolactin is 190 ng/mL (normal below 25), and MRI shows a 7 mm pituitary nodule. Which other problem is most expected in this patient?",
+   "correct": "Infertility with absent periods",
+   "wrong": [
+    {
+     "t": "Broad hands and separated teeth",
+     "why": "These are signs of acromegaly, caused by a growth hormone-producing adenoma."
+    },
+    {
+     "t": "Purple striae and central obesity",
+     "why": "These are signs of cortisol excess from an ACTH-producing (corticotroph) adenoma."
+    },
+    {
+     "t": "Heat intolerance and hand tremor",
+     "why": "These suggest thyrotoxicosis. A TSH-secreting adenoma can do this, but it is rare."
+    }
+   ],
+   "why": "Galactorrhea with high prolactin and a small pituitary nodule indicates prolactinoma, the most common functioning pituitary tumor. Excess prolactin suppresses gonadotropins, which causes amenorrhea, infertility and low libido.",
+   "key": "Prolactinoma: galactorrhea + amenorrhea + infertility, because gonadotropins are suppressed.",
+   "slides": [
+    8,
+    11
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p007-q16",
+    "pr-path4-p015-q52"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman has weight gain, abdominal striae, facial hair and new diabetes. She takes no medicines. Morning cortisol and ACTH are both high: ACTH 110 pg/mL (normal 10-60). MRI shows a 6 mm nodule in the sella. What is the cause of her condition?",
+   "correct": "Pituitary corticotroph adenoma",
+   "wrong": [
+    {
+     "t": "Cortisol-secreting adrenal adenoma",
+     "why": "It causes the same appearance, but high cortisol from the adrenal would suppress ACTH."
+    },
+    {
+     "t": "Long-term use of steroid tablets",
+     "why": "This is excluded by the history, and external steroids lower ACTH."
+    },
+    {
+     "t": "Growth hormone pituitary adenoma",
+     "why": "It can also cause diabetes, but it enlarges the jaw, hands and feet and does not raise cortisol."
+    }
+   ],
+   "why": "High cortisol with high ACTH and a small pituitary nodule is Cushing disease, caused by a corticotroph adenoma. Most of these tumors are microadenomas (below 1 cm). Skin pigmentation may appear because MSH is increased too.",
+   "key": "Cushing disease = pituitary ACTH adenoma, usually a microadenoma.",
+   "slides": [
+    6,
+    8,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p004-q6",
+    "pr-path4-p039-q133"
+   ],
+   "note": "The slide uses 'Cushing syndrome' only for non-pituitary causes. In general use, Cushing syndrome means any cortisol excess, and Cushing disease is its pituitary form."
+  },
+  {
+   "stem": "A 46-year-old man says that his ring and shoes no longer fit. His jaw protrudes, his teeth have become separated, and he has hypertension and diabetes. MRI shows a 1.4 cm pituitary mass. If the same tumor had developed before puberty, what would it have caused?",
+   "correct": "Gigantism with long arms and legs",
+   "wrong": [
+    {
+     "t": "Short stature with a large tongue",
+     "why": "This describes congenital hypothyroidism, in which skeletal growth is impaired."
+    },
+    {
+     "t": "Obesity with thin arms and legs",
+     "why": "This is the body shape of cortisol excess, from an ACTH or adrenal tumor."
+    },
+    {
+     "t": "Precocious puberty with acne",
+     "why": "This points to excess sex hormones and not to excess growth hormone."
+    }
+   ],
+   "why": "Prognathism, separated teeth and large hands and feet in an adult are acromegaly from a growth hormone-producing adenoma. The same hormone before puberty causes a general increase in body size with disproportionately long limbs, called gigantism.",
+   "key": "Growth hormone adenoma: gigantism before puberty, acromegaly in adults.",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p049-q9"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman had severe bleeding and shock during delivery. Since then she could not breastfeed, her periods have not returned, and she has fatigue and cold intolerance. The cause is ischemic necrosis of the gland. Which hormone is most likely to remain normal?",
+   "correct": "Antidiuretic hormone",
+   "wrong": [
+    {
+     "t": "Thyroid-stimulating hormone",
+     "why": "It comes from the anterior lobe, and her cold intolerance suggests that it is low."
+    },
+    {
+     "t": "Luteinizing hormone",
+     "why": "It is a gonadotropin of the anterior lobe, and absent periods suggest that it is low."
+    },
+    {
+     "t": "Prolactin (milk hormone)",
+     "why": "It is produced in the anterior lobe, and failure to breastfeed suggests that it is low."
+    }
+   ],
+   "why": "This is Sheehan syndrome. The anterior pituitary enlarges in pregnancy, so severe bleeding or low blood pressure causes its infarction. The posterior pituitary is usually spared, and it releases antidiuretic hormone and oxytocin.",
+   "key": "Sheehan syndrome: the anterior pituitary dies, the posterior is usually spared.",
+   "slides": [
+    16,
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man had surgery for a pituitary tumor yesterday. He now passes 7 L of urine per day and is very thirsty. Blood glucose is 5.2 mmol/L (normal 3.9-5.5), sodium 150 mmol/L (normal 135-145), and the urine is very dilute. What is the mechanism?",
+   "correct": "Lack of ADH, so the collecting tubules keep less water",
+   "wrong": [
+    {
+     "t": "Excess ADH, so the collecting tubules keep more water",
+     "why": "Excess ADH would give little, concentrated urine and a low blood sodium."
+    },
+    {
+     "t": "Lack of insulin, so glucose pulls water into the urine",
+     "why": "Diabetes mellitus also causes polyuria, but his blood glucose is normal."
+    },
+    {
+     "t": "Excess cortisol, so the kidney tubules lose more water",
+     "why": "Cortisol excess gives obesity, striae and high glucose, not sudden dilute polyuria after surgery."
+    }
+   ],
+   "why": "Large volumes of dilute urine with high sodium and normal glucose, after pituitary surgery, indicate central diabetes insipidus. ADH normally increases water reabsorption in the collecting tubules. Causes are trauma, surgery, inflammation and tumors.",
+   "key": "Polyuria + dilute urine + high sodium after pituitary surgery = central diabetes insipidus (low ADH).",
+   "slides": [
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p022c-19"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman has palpitations and weight loss despite good appetite. Free T4 is 48 pmol/L (normal 10-22) and TSH is below 0.01 mIU/L (normal 0.4-4). The gland is diffusely enlarged, and histology shows tall crowded cells with small papillae and pale colloid with scalloped edges. What drives this disease?",
+   "correct": "Antibodies that stimulate the TSH receptor",
+   "wrong": [
+    {
+     "t": "T-cells that destroy the thyroid follicles",
+     "why": "Autoimmune destruction is Hashimoto thyroiditis, with atrophic follicles and usually high TSH."
+    },
+    {
+     "t": "A pituitary tumor that secretes excess TSH",
+     "why": "This is secondary hyperthyroidism, a rare cause, and TSH would not be suppressed."
+    },
+    {
+     "t": "Follicle damage that releases stored hormone",
+     "why": "This happens in thyroiditis. The gland is not overactive, so hyperplasia is not seen."
+    }
+   ],
+   "why": "High T4 with suppressed TSH, a diffuse goiter and hyperplastic columnar cells with scalloped colloid are Graves disease. Autoantibodies act on the TSH receptor without feedback control. Radioactive iodine uptake is increased and diffuse.",
+   "key": "Graves = anti-TSH receptor antibodies → high T4, low TSH, diffuse high iodine uptake.",
+   "slides": [
+    27,
+    28,
+    29,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p037-q125",
+    "b4-p017d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Two women have weight loss, heat intolerance, tachycardia, high T4 and low TSH. One has Graves disease and the other has a toxic multinodular goiter. Which finding would be seen only in the woman with Graves disease?",
+   "correct": "Exophthalmos",
+   "wrong": [
+    {
+     "t": "Lid lag",
+     "why": "It is caused by sympathetic overstimulation of the levator palpebrae, so any thyrotoxicosis can produce it."
+    },
+    {
+     "t": "Hand tremor",
+     "why": "It is a general sign of excess thyroid hormone, whatever the cause."
+    },
+    {
+     "t": "Arrhythmias",
+     "why": "Palpitations and arrhythmias are effects of high T3 and T4 on the heart in all types."
+    }
+   ],
+   "why": "High thyroid hormones from any cause give stare, lid lag, tremor and tachycardia. True exophthalmos comes from autoimmune inflammation and tissue expansion in the orbit, so on the slides it is seen only in Graves disease. Pretibial myxedema is the skin equivalent.",
+   "key": "Lid lag = any thyrotoxicosis. Exophthalmos = Graves disease.",
+   "slides": [
+    25,
+    26,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p043-q7",
+    "pr-path4-p029-q99",
+    "pr-path4-p007-q17",
+    "pr-path4-p050-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman has weight gain, constipation and cold intolerance. The thyroid is diffusely enlarged and painless. TSH is 18 mIU/L (normal 0.4-4). Biopsy shows lymphoid follicles with germinal centers, atrophic thyroid follicles and large cells with granular pink cytoplasm. What is the diagnosis?",
+   "correct": "Hashimoto thyroiditis",
+   "wrong": [
+    {
+     "t": "Riedel thyroiditis",
+     "why": "It shows dense fibrosis that extends into neck tissues, and the gland is stony hard."
+    },
+    {
+     "t": "De Quervain thyroiditis",
+     "why": "It is painful, often follows a respiratory illness, and shows granulomas."
+    },
+    {
+     "t": "Diffuse nontoxic goiter",
+     "why": "It is not inflammatory. The follicles are filled with abundant colloid and there are no germinal centers."
+    }
+   ],
+   "why": "The patient is hypothyroid with a painless diffuse goiter. The biopsy shows lymphocytes with germinal centers and Hürthle cells, which are follicular cells with granular eosinophilic cytoplasm. This is autoimmune Hashimoto thyroiditis, which also raises the risk of thyroid B-cell lymphoma.",
+   "key": "Painless goiter + high TSH + germinal centers + Hürthle cells = Hashimoto thyroiditis.",
+   "slides": [
+    31,
+    32,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p030-q102",
+    "pr-path4-p006-q15",
+    "pr-path4-p050-q12",
+    "pr-path4-p069-q34",
+    "pr-path4-p071-q41"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old woman had a cold 3 weeks ago. Now she has fever and a tender swollen thyroid with pain on swallowing. T4 is slightly high and TSH is low. What would a biopsy of the thyroid most likely show?",
+   "correct": "Granulomas with giant cells",
+   "wrong": [
+    {
+     "t": "Dense fibrosis into neck muscle",
+     "why": "This is Riedel thyroiditis, which is hard, not tender, and not preceded by acute inflammation."
+    },
+    {
+     "t": "Germinal centers and Hürthle cells",
+     "why": "This is Hashimoto thyroiditis, a painless disease that usually leads to hypothyroidism."
+    },
+    {
+     "t": "Tall cells with scalloped colloid",
+     "why": "This is Graves disease, in which the enlarged gland is not painful."
+    }
+   ],
+   "why": "Painful thyroid enlargement with fever after a respiratory illness is subacute granulomatous (de Quervain) thyroiditis. Damaged follicles release stored hormone, so thyrotoxicosis is transient. The disease usually resolves by itself in weeks to months.",
+   "key": "Painful thyroid after a viral illness = de Quervain thyroiditis = granulomas.",
+   "slides": [
+    24,
+    33,
+    35,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p067-q30"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman has slowly increasing difficulty in breathing. The thyroid is stony hard, irregular, fixed to the neck tissues and not tender. Biopsy shows wide bands of collagen that replace the gland and extend into nearby muscle, with no malignant cells. What is the diagnosis?",
+   "correct": "Riedel thyroiditis",
+   "wrong": [
+    {
+     "t": "Anaplastic carcinoma",
+     "why": "It is also hard and fixed, but it grows rapidly and biopsy shows pleomorphic giant and spindle cells."
+    },
+    {
+     "t": "Hashimoto thyroiditis",
+     "why": "It may have some fibrosis, but lymphocytes with germinal centers dominate and the neck tissues are not involved."
+    },
+    {
+     "t": "Multinodular goiter",
+     "why": "It can compress the airway, but it shows nodules of variable size separated by fibrosis."
+    }
+   ],
+   "why": "A stony hard gland that binds the soft tissues of the neck (iron collar), with extensive fibrosis and no cancer cells, is Riedel thyroiditis. It is rare, of unknown cause, and it can produce severe dyspnea.",
+   "key": "Stony hard, painless, fibrosis beyond the thyroid = Riedel thyroiditis (iron collar).",
+   "slides": [
+    33,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p070-q38"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman from a mountain village with low iodine intake has a large irregular neck mass for years, with mild dysphagia. T4 is normal. The gland has nodules of different sizes with hemorrhage and calcification. Which process explains the growth of this gland?",
+   "correct": "Persistent TSH stimulation of follicles",
+   "wrong": [
+    {
+     "t": "Autoantibody stimulation of the TSH receptor",
+     "why": "This is Graves disease, which gives a diffuse, symmetrical gland with thyrotoxicosis."
+    },
+    {
+     "t": "Clonal growth of malignant follicular cells",
+     "why": "A goiter is non-neoplastic. It is hyperplasia of the follicular cells, not a clonal tumor."
+    },
+    {
+     "t": "Autoimmune attack on the follicular cells",
+     "why": "This is Hashimoto thyroiditis, which shows a lymphocytic infiltrate and high TSH."
+    }
+   ],
+   "why": "Low iodine reduces thyroid hormone production, so TSH rises and the follicular cells undergo hypertrophy and hyperplasia. Repeated stimulation and involution change a diffuse goiter into an irregular nodular one. Size may cause dysphagia or airway obstruction.",
+   "key": "Goiter = hyperplasia from TSH stimulation; repeated cycles make it multinodular.",
+   "slides": [
+    23,
+    38,
+    39,
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p069-q36",
+    "pr-path4-p068-q33"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman who received neck radiation at age 9 has a painless thyroid mass and an enlarged cervical node. FNA suggests the most common thyroid cancer. Which microscopic finding is most characteristic of it?",
+   "correct": "Clear nuclei with grooves and inclusions",
+   "wrong": [
+    {
+     "t": "Pink amyloid between nests of cells",
+     "why": "Stromal amyloid belongs to medullary carcinoma, which comes from C cells."
+    },
+    {
+     "t": "Uniform follicles invading a vessel",
+     "why": "Vascular invasion by a follicular tumor defines follicular carcinoma, which spreads by blood."
+    },
+    {
+     "t": "Giant and spindle cells with mitoses",
+     "why": "This is anaplastic carcinoma, an aggressive tumor of older adults."
+    }
+   ],
+   "why": "Papillary carcinoma makes up 75-85% of thyroid cancers, is linked to radiation in the first two decades, and often reaches cervical nodes. Its nuclei are optically clear (Orphan Annie eyes) with grooves and cytoplasmic inclusions. Psammoma bodies may be present.",
+   "key": "Papillary carcinoma: Orphan Annie nuclei, grooves, inclusions, psammoma bodies; radiation; nodes.",
+   "slides": [
+    42,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p006-q13",
+    "pr-path4-p013-q40",
+    "pr-path4-p050-q11",
+    "sh-endocrine-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has a solitary 3 cm encapsulated thyroid nodule. FNA shows uniform cells forming small follicles. The lobe is removed. Which finding in the specimen would change the diagnosis from adenoma to carcinoma?",
+   "correct": "Tumor cells passing through the capsule",
+   "wrong": [
+    {
+     "t": "Tumor pressing on the nearby thyroid",
+     "why": "A benign adenoma also compresses the adjacent thyroid tissue as it grows."
+    },
+    {
+     "t": "Tumor follicles that contain colloid",
+     "why": "Colloid-containing follicles are normal in adenoma, so they do not indicate malignancy."
+    },
+    {
+     "t": "Tumor forming a single round nodule",
+     "why": "Both adenoma and follicular carcinoma often present as one solitary nodule."
+    }
+   ],
+   "why": "Follicular adenoma and follicular carcinoma can look the same under the microscope. The diagnosis of carcinoma needs capsular and/or vascular invasion, so the whole capsule must be examined after excision. Past exams also asked about its gene, which is RAS (not on these slides).",
+   "key": "Follicular carcinoma = follicular tumor + capsular or vascular invasion.",
+   "slides": [
+    43,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p029-q100",
+    "pr-path4-p006-q14",
+    "pr-path4-p050-q10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man had a thyroid lobectomy. The report describes a follicular tumor with invasion of several capsular blood vessels and normal-looking round nuclei. Which site of metastasis is most likely in this patient?",
+   "correct": "Lung or bone",
+   "wrong": [
+    {
+     "t": "Neck lymph nodes",
+     "why": "This is typical of papillary carcinoma, with nodal metastases in about 50%. They are less common in this tumor."
+    },
+    {
+     "t": "Adrenal medulla",
+     "why": "An adrenal medullary tumor with thyroid cancer suggests MEN2 with medullary carcinoma, not a metastasis."
+    },
+    {
+     "t": "Pituitary gland",
+     "why": "The pituitary is affected in MEN1 by a separate adenoma, not by spread of thyroid cancer."
+    }
+   ],
+   "why": "Vascular invasion in a tumor with follicles and no papillary-type nuclei is follicular carcinoma. It spreads mainly through the blood to lung and bone, while papillary carcinoma spreads mainly through lymphatics.",
+   "key": "Follicular → blood (lung, bone). Papillary → lymph nodes.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p068-q31",
+    "pr-path4-p070-q39"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man has a neck mass with hoarseness. His brother had an adrenal tumor. Biopsy shows nests and trabeculae of polygonal to spindle cells, with pink stromal material that stains with Congo red. Which substance is most likely to be raised in his blood?",
+   "correct": "Calcitonin",
+   "wrong": [
+    {
+     "t": "Thyroxine",
+     "why": "T4 is made by follicular cells. This tumor does not come from follicular cells."
+    },
+    {
+     "t": "Gastrin",
+     "why": "Gastrin is raised in gastrinoma, which is part of MEN1 and not of MEN2."
+    },
+    {
+     "t": "Prolactin",
+     "why": "Prolactin is raised in a pituitary adenoma, which belongs to MEN1."
+    }
+   ],
+   "why": "Nests of cells with amyloid in the stroma are medullary thyroid carcinoma. It is a neuroendocrine tumor of the C cells, which secrete calcitonin. It can be sporadic or familial. The adrenal tumor of the brother suggests MEN2 with pheochromocytoma.",
+   "key": "Medullary carcinoma: C cells, calcitonin, amyloid, MEN2.",
+   "slides": [
+    22,
+    42,
+    46,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p009-q26",
+    "pr-path4-p050-q14",
+    "pr-path4-p068-q32",
+    "sh-endocrine-surgery-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 76-year-old man has a neck mass that doubled in size in 4 weeks. He has stridor and cannot swallow solid food. The mass is fixed. Biopsy shows bizarre giant cells and spindle cells with many mitoses. What is the diagnosis?",
+   "correct": "Anaplastic carcinoma",
+   "wrong": [
+    {
+     "t": "Medullary carcinoma",
+     "why": "It may contain spindle cells, but they are regular, lie in nests and are associated with amyloid."
+    },
+    {
+     "t": "Papillary carcinoma",
+     "why": "It grows slowly and has a good prognosis, with 10-year survival of about 85%."
+    },
+    {
+     "t": "Riedel thyroiditis",
+     "why": "It also gives a hard fixed gland with dyspnea, but it is slow and shows collagen without malignant cells."
+    }
+   ],
+   "why": "An old patient with a very rapidly growing mass that invades the airway and esophagus, and highly pleomorphic giant and spindle cells, has anaplastic carcinoma. It makes up less than 5% of thyroid cancers, spreads early and has a poor prognosis.",
+   "key": "Elderly + rapid growth + giant and spindle cells = anaplastic carcinoma.",
+   "slides": [
+    42,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old woman has a thyroid nodule found by chance. T4 and TSH are normal. Which finding makes the nodule more likely to be neoplastic and needs further evaluation?",
+   "correct": "Reduced uptake (cold) on the iodine scan",
+   "wrong": [
+    {
+     "t": "Increased uptake (hot) on the iodine scan",
+     "why": "Hot nodules make hormone and are usually benign."
+    },
+    {
+     "t": "Several other nodules in the same gland",
+     "why": "Multiple nodules favor multinodular goiter, which is hyperplasia and not a neoplasm."
+    },
+    {
+     "t": "Female patient in her fourth or fifth decade",
+     "why": "Goiter and other benign nodules are also very common in women, so sex does not point to a neoplasm."
+    }
+   ],
+   "why": "A cold nodule does not take up iodine, which means that its cells do not work like normal thyroid. It needs evaluation, although it does not automatically mean cancer. Clinical findings, imaging and tissue results are assessed together.",
+   "key": "Cold nodule → evaluate for a neoplasm. Hot nodule → usually benign.",
+   "slides": [
+    48
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p071-q40"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 54-year-old man has surgery for high calcium. One parathyroid gland is large, firm and stuck to nearby muscle. Histology shows chief cells with some large nuclei and occasional mitoses. Which finding proves that the tumor is malignant?",
+   "correct": "Invasion of adjacent tissue",
+   "wrong": [
+    {
+     "t": "Presence of cellular atypia",
+     "why": "Large or irregular nuclei can also occur in benign endocrine tumors, so they are not proof."
+    },
+    {
+     "t": "Increased number of mitoses",
+     "why": "Mitoses may raise suspicion, but they are not the valid criterion on the slides."
+    },
+    {
+     "t": "Predominance of chief cells",
+     "why": "Adenoma, hyperplasia and carcinoma are all composed mainly of chief cells."
+    }
+   ],
+   "why": "The slides give only two valid criteria for parathyroid carcinoma: invasion of surrounding tissue and metastasis. A hard gland adherent to its surroundings during surgery is a clue, and the tumor is usually heavier than an adenoma (5-10 g or more).",
+   "key": "Parathyroid carcinoma is proved only by local invasion or metastasis.",
+   "slides": [
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path4-p012-q39"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman has kidney stones and bone pain. Calcium is 2.95 mmol/L (normal 2.1-2.6), phosphate 0.6 mmol/L (normal 0.8-1.5) and PTH 16 pmol/L (normal 1.6-6.9). At surgery one gland is a soft tan 2 g nodule and the other three are small. What is the diagnosis?",
+   "correct": "Parathyroid adenoma",
+   "wrong": [
+    {
+     "t": "Parathyroid hyperplasia",
+     "why": "It usually enlarges several glands, but here the other three are small."
+    },
+    {
+     "t": "Parathyroid carcinoma",
+     "why": "It is hard, adherent and usually heavier than 5 g. It causes only about 1% of cases."
+    },
+    {
+     "t": "Secondary hyperparathyroidism",
+     "why": "It follows renal failure or vitamin D deficiency. Calcium is low or normal and all glands enlarge."
+    }
+   ],
+   "why": "High calcium with high PTH and low phosphate is primary hyperparathyroidism. An adenoma causes 80-90% of cases and nearly always affects a single gland. The other glands shrink because high calcium inhibits them.",
+   "key": "One big gland + three small glands = adenoma, the commonest cause of primary hyperparathyroidism.",
+   "slides": [
+    50,
+    51,
+    52,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p005e",
+    "b4-p007b",
+    "b4-p009a-196"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A newborn has repeated seizures and spasm of the hands on day 3. Echocardiography shows a major heart defect, and chest X-ray shows no thymic shadow. Calcium is 1.5 mmol/L (normal 2.0-2.7) and PTH is very low. What is the cause of the low calcium?",
+   "correct": "Congenital absence of the parathyroid glands",
+   "wrong": [
+    {
+     "t": "Autoimmune damage of the parathyroid glands",
+     "why": "This idiopathic type causes hypoparathyroidism later in life and does not explain the heart and thymus."
+    },
+    {
+     "t": "Vitamin D deficiency with high demand for calcium",
+     "why": "This lowers calcium but stimulates PTH, giving secondary hyperparathyroidism."
+    },
+    {
+     "t": "Kidney failure with retention of phosphate",
+     "why": "This is the commonest cause of secondary hyperparathyroidism, so PTH would be high."
+    }
+   ],
+   "why": "Low calcium with low PTH is hypoparathyroidism. The slides list three causes: surgical removal, congenital absence (usually with thymic aplasia and a heart defect) and idiopathic autoimmune disease. Low calcium makes nerves and muscles irritable, with tetany and seizures.",
+   "key": "No thymus + heart defect + low calcium in a newborn = congenital absence of parathyroids.",
+   "slides": [
+    51,
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

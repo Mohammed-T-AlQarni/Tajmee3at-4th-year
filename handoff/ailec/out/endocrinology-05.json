@@ -1,0 +1,565 @@
+{
+ "lecture_id": "endocrinology-05",
+ "title": "Cushing syndrome and adrenal insufficiency",
+ "slide_count": 69,
+ "questions": [
+  {
+   "stem": "A 26-year-old woman has had fatigue, poor appetite and salt craving for 6 months, and she has lost 8 kg. She feels dizzy when she stands. Her palmar creases and gums are dark. Sodium is 127 mEq/L and potassium 5.8 mEq/L. Which morning hormone pattern is expected?",
+   "correct": "Low cortisol with high ACTH",
+   "wrong": [
+    {
+     "t": "Low cortisol with low ACTH",
+     "why": "This is secondary or tertiary adrenal insufficiency. The skin is pale and potassium is normal."
+    },
+    {
+     "t": "High cortisol with low ACTH",
+     "why": "This is a cortisol-secreting adrenal tumour. It causes weight gain and hypertension."
+    },
+    {
+     "t": "High cortisol with high ACTH",
+     "why": "This is ACTH-dependent Cushing syndrome. The skin can be dark, but weight and BP usually rise."
+    }
+   ],
+   "why": "Dark palmar creases and gums, postural dizziness, low sodium and high potassium mean primary adrenal insufficiency (Addison disease). The adrenal cortex fails, so cortisol and aldosterone fall. The pituitary responds by making more ACTH.",
+   "key": "Addison disease: cortisol low, aldosterone low, ACTH high, K high, Na low, dark skin.",
+   "slides": [
+    7,
+    31,
+    36,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p031d-33",
+    "b4-p022c-22",
+    "pr-path4-p006-q12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man comes to the clinic with 5 months of tiredness, weight loss and darkening of his knuckles and elbows. BP is 102/64 mmHg lying and 84/50 mmHg standing. He is not acutely ill. Which test should be done first?",
+   "correct": "Serum cortisol at 8 AM",
+   "wrong": [
+    {
+     "t": "Serum aldosterone level",
+     "why": "It helps later to separate primary from secondary disease, after the diagnosis is made."
+    },
+    {
+     "t": "CT scan of the adrenals",
+     "why": "Imaging looks for the cause. It is done after adrenal insufficiency is proven."
+    },
+    {
+     "t": "Late-night salivary cortisol",
+     "why": "This tests for Cushing syndrome, where the normal night fall in cortisol is lost."
+    }
+   ],
+   "why": "Suspected chronic adrenal insufficiency starts with an 8-9 AM cortisol. A value of 3 mcg/dL or less confirms it, and 18 mcg/dL or more excludes it. Values in between need the 250 mcg ACTH stimulation test. ACTH and aldosterone then show the level of the problem.",
+   "key": "Suspected adrenal insufficiency: 8 AM cortisol first, then the 250 mcg ACTH stimulation test.",
+   "slides": [
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p028a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman with known Addison disease has had vomiting and diarrhoea for 2 days. She is confused. BP is 74/40 mmHg, pulse 128/min, sodium 121 mEq/L, potassium 6.3 mEq/L and glucose 58 mg/dL. Which treatment should be given immediately?",
+   "correct": "IV isotonic saline and IV hydrocortisone",
+   "wrong": [
+    {
+     "t": "IV isotonic saline and oral fludrocortisone",
+     "why": "Fludrocortisone takes days to act and is not needed acutely. She still lacks glucocorticoid."
+    },
+    {
+     "t": "IV hypertonic saline and IV hydrocortisone",
+     "why": "Her sodium is corrected quickly by cortisol and volume. Hypertonic saline is not part of the treatment."
+    },
+    {
+     "t": "IV 5% dextrose alone and IV hydrocortisone",
+     "why": "Dextrose without saline does not restore volume and can lower the sodium more."
+    }
+   ],
+   "why": "Vomiting has precipitated an adrenal crisis. Give 2-3 litres of isotonic saline (with 5% dextrose if glucose is low) and hydrocortisone 100 mg IV, and do not wait for laboratory results. Hydrocortisone is preferred because it also has mineralocorticoid activity.",
+   "key": "Adrenal crisis: isotonic saline + hydrocortisone 100 mg IV at once. Fludrocortisone comes later.",
+   "slides": [
+    27,
+    28,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p028c",
+    "b4-p031b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man with a large pituitary tumour has fatigue, weight loss and episodes of hypoglycaemia. His 8 AM cortisol is 2 mcg/dL. Which finding would point to his condition rather than to Addison disease?",
+   "correct": "Normal serum potassium",
+   "wrong": [
+    {
+     "t": "Low serum sodium level",
+     "why": "Low sodium occurs in both types, because low cortisol increases vasopressin."
+    },
+    {
+     "t": "Dark palmar creases",
+     "why": "This needs high ACTH and MSH, so it belongs to Addison disease."
+    },
+    {
+     "t": "Craving for salty food",
+     "why": "This is due to loss of aldosterone in primary disease."
+    }
+   ],
+   "why": "The pituitary tumour lowers ACTH and causes secondary adrenal insufficiency. Aldosterone is controlled by renin and angiotensin, so it stays normal and potassium does not rise. There is no hyperpigmentation, because ACTH is low. Hypoglycaemia is more common in the secondary type. High potassium is found in up to 40% of patients with Addison disease.",
+   "key": "Secondary AI: no dark skin, no hyperkalaemia, more hypoglycaemia. Low sodium occurs in both.",
+   "slides": [
+    7,
+    27,
+    33,
+    37,
+    38
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p031d-33",
+    "g3-p024b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman has taken prednisolone 20 mg daily for 2 years for polymyalgia. She ran out of tablets 4 days ago. She now has weakness, nausea and a BP of 86/54 mmHg. Her skin is not dark, and potassium is 4.2 mEq/L. What is the cause of her adrenal insufficiency?",
+   "correct": "Suppression of the hypothalamic-pituitary axis",
+   "wrong": [
+    {
+     "t": "Autoimmune destruction of the adrenal cortex",
+     "why": "This gives dark skin and high potassium, and it is not linked to stopping a drug."
+    },
+    {
+     "t": "Bilateral haemorrhage into the adrenal glands",
+     "why": "This is primary failure. It follows sepsis or anticoagulants, and potassium rises."
+    },
+    {
+     "t": "Drug inhibition of adrenal steroid synthesis",
+     "why": "This happens with ketoconazole, etomidate or metyrapone, not with prednisolone."
+    }
+   ],
+   "why": "Long use of high-dose glucocorticoid suppresses CRH and ACTH. When it is stopped suddenly, the adrenal glands cannot respond. This is tertiary adrenal insufficiency, and chronic steroid treatment is its most common cause. Aldosterone is normal, so potassium is normal.",
+   "key": "Sudden stop of long-term steroids = tertiary adrenal insufficiency. Always taper.",
+   "slides": [
+    25,
+    28,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path4-p028-q97"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man had chronic candidiasis of the mouth and nails as a child. At 12 years he developed hypoparathyroidism. He now has fatigue, dark skin and low morning cortisol. His parents are cousins, and a sister has the same illness. Which gene is most likely mutated?",
+   "correct": "AIRE on chromosome 21",
+   "wrong": [
+    {
+     "t": "NOD2 on chromosome 16",
+     "why": "NOD2 is linked to Crohn's disease, not to polyglandular failure."
+    },
+    {
+     "t": "MEN1 on chromosome 11",
+     "why": "MEN1 gives tumours of the parathyroid, pituitary and pancreas, with overactive glands."
+    },
+    {
+     "t": "RET on chromosome 10",
+     "why": "RET mutations cause MEN2, with medullary thyroid cancer and phaeochromocytoma."
+    }
+   ],
+   "why": "Mucocutaneous candidiasis, then hypoparathyroidism, then adrenal insufficiency is polyglandular autoimmune syndrome type 1. It is a rare autosomal recessive disease of the AIRE gene. Type 2 is more common, is polygenic, affects mainly women, and combines Addison disease with thyroid disease and type 1 diabetes.",
+   "key": "PAS 1 = candidiasis + hypoparathyroidism + Addison (AIRE). PAS 2 = Addison + thyroid + type 1 DM.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man was treated for pulmonary disease with night sweats many years ago but did not finish his tablets. He now has weight loss, dark skin and hypotension. Cortisol is low and ACTH is high. 21-hydroxylase antibodies are negative. CT shows calcified adrenal glands on both sides. What is the most likely cause?",
+   "correct": "Tuberculous adrenalitis",
+   "wrong": [
+    {
+     "t": "Autoimmune adrenalitis",
+     "why": "Antibodies are present in up to 86% of patients, and the glands are small without calcification."
+    },
+    {
+     "t": "Metastatic infiltration",
+     "why": "This comes from lung, breast, stomach, colon or melanoma and gives large masses."
+    },
+    {
+     "t": "Meningococcal haemorrhage",
+     "why": "This is a sudden shock with purpura, not a slow illness over months."
+    }
+   ],
+   "why": "Past lung infection with incomplete treatment and calcified adrenals point to tuberculosis. TB reaches the adrenals through the blood and destroys them slowly. Adrenal antibodies are absent, and calcification is seen in about 50% of patients.",
+   "key": "Addison + adrenal calcification + negative antibodies = tuberculosis.",
+   "slides": [
+    14,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path4-p028-q97"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 17-year-old boy has had fever and headache for 12 hours. He now has a rapidly spreading purpuric rash and a BP of 60/30 mmHg that does not respond to fluids. Sodium is 124 mEq/L and potassium 6.1 mEq/L. Blood culture grows Gram-negative diplococci. What has most likely happened to his adrenal glands?",
+   "correct": "Bilateral haemorrhagic infarction",
+   "wrong": [
+    {
+     "t": "Bilateral autoimmune atrophy",
+     "why": "Autoimmune destruction takes months to years and is not caused by sepsis."
+    },
+    {
+     "t": "Bilateral granulomatous damage",
+     "why": "This is caused by TB or fungi, with slow loss of adrenal function."
+    },
+    {
+     "t": "Bilateral cortical hyperplasia",
+     "why": "This results from high ACTH in Cushing disease and gives excess cortisol."
+    }
+   ],
+   "why": "Meningococcal sepsis with purpura, shock, low sodium and high potassium is Waterhouse-Friderichsen syndrome. Bleeding destroys both adrenal glands and causes acute adrenal failure. Other causes of adrenal haemorrhage are anticoagulants and antiphospholipid syndrome.",
+   "key": "Meningococcaemia + purpura + shock = Waterhouse-Friderichsen (bilateral adrenal haemorrhage).",
+   "slides": [
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman with Addison disease is stable on hydrocortisone and fludrocortisone. Three weeks after she starts treatment for latent TB, she becomes tired, nauseated and hypotensive. She takes all her tablets correctly. Which effect of rifampin explains this?",
+   "correct": "Faster breakdown of cortisol by the liver",
+   "wrong": [
+    {
+     "t": "Direct inhibition of cortisol synthesis",
+     "why": "This is the action of ketoconazole, metyrapone and etomidate."
+    },
+    {
+     "t": "Suppression of ACTH from the pituitary",
+     "why": "This follows long-term steroids, opiates or progestins. It does not matter in primary disease."
+    },
+    {
+     "t": "Destruction of the remaining adrenal cortex",
+     "why": "Rifampin is not toxic to the adrenal gland. Mitotane is the drug that destroys it."
+    }
+   ],
+   "why": "Rifampin induces hepatic enzymes, so hydrocortisone is metabolised faster and her usual dose is no longer enough. Phenytoin, barbiturates and mitotane do the same. The glucocorticoid dose must be increased when these drugs are started.",
+   "key": "Rifampin, phenytoin, barbiturates speed up cortisol metabolism. Ketoconazole, etomidate, metyrapone block synthesis.",
+   "slides": [
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man with Addison disease takes hydrocortisone 20 mg and fludrocortisone 0.1 mg daily. He phones because he has a flu-like illness with a temperature of 38.4 °C. He is drinking well and does not vomit. What should he do with his treatment?",
+   "correct": "Take 2-3 times his hydrocortisone for 3 days",
+   "wrong": [
+    {
+     "t": "Take 2-3 times his fludrocortisone for 3 days",
+     "why": "The mineralocorticoid dose stays the same. It is the glucocorticoid need that rises with stress."
+    },
+    {
+     "t": "Continue both drugs at the usual dose for now",
+     "why": "The body normally makes more cortisol in illness. Without an increase he risks a crisis."
+    },
+    {
+     "t": "Stop both drugs until the fever has resolved",
+     "why": "Stopping treatment during an illness causes adrenal crisis."
+    }
+   ],
+   "why": "For a minor illness the glucocorticoid dose is increased 2-3 times for 3 days, called the 3 x 3 rule. Fludrocortisone is not changed. If he starts to vomit, he needs injected hydrocortisone and hospital care.",
+   "key": "Sick-day rule: glucocorticoid x 2-3 for 3 days, same fludrocortisone. Vomiting = injection.",
+   "slides": [
+    28,
+    42,
+    43,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has taken hydrocortisone 20 mg daily for primary adrenal insufficiency for 3 months. Her energy is better, but she still has postural dizziness and salt craving. BP is 96/60 mmHg, potassium 5.6 mEq/L, and plasma renin activity is very high. What is the best change?",
+   "correct": "Add fludrocortisone",
+   "wrong": [
+    {
+     "t": "Double the hydrocortisone",
+     "why": "Her glucocorticoid symptoms are controlled. A higher dose risks Cushing features."
+    },
+    {
+     "t": "Change to dexamethasone",
+     "why": "Dexamethasone has no mineralocorticoid activity, so this would make her worse."
+    },
+    {
+     "t": "Add DHEA replacement",
+     "why": "DHEA is for women with low mood or well-being after optimal replacement."
+    }
+   ],
+   "why": "Postural symptoms, salt craving, high potassium and high renin mean that aldosterone is not replaced. Most patients with primary adrenal insufficiency need fludrocortisone. The dose is adjusted to bring renin to the upper normal range.",
+   "key": "Primary AI needs glucocorticoid + fludrocortisone. Monitor fludrocortisone with plasma renin.",
+   "slides": [
+    41,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman with newly diagnosed Addison disease asks why her elbows, knuckles and old scars have become darker. Which mechanism explains the change in her skin?",
+   "correct": "More pro-opiomelanocortin, so more MSH",
+   "wrong": [
+    {
+     "t": "More renin release, so more angiotensin",
+     "why": "Renin is high in Addison disease because aldosterone is low, but it does not colour the skin."
+    },
+    {
+     "t": "More adrenal androgens, so more melanin",
+     "why": "Adrenal androgens are low in Addison disease, and they cause acne and hair, not pigment."
+    },
+    {
+     "t": "More iron absorption, so more haemosiderin",
+     "why": "This is haemochromatosis, which gives bronze skin with diabetes and joint pain."
+    }
+   ],
+   "why": "Low cortisol removes the negative feedback, so the pituitary makes more pro-opiomelanocortin. This is cut into ACTH and melanocyte-stimulating hormone. MSH increases melanin, mostly in sun-exposed skin, pressure areas and palmar creases.",
+   "key": "Low cortisol → more POMC → ACTH + MSH → dark skin. It does not occur in secondary AI.",
+   "slides": [
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p047-q75",
+    "pr-path4-p032-q109"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 43-year-old man who drinks alcohol daily has severe obesity, hypertension and low mood. His 24-hour urinary free cortisol is slightly raised. The doctor thinks this is physiologic hypercortisolism. Which finding on examination would instead suggest true Cushing syndrome?",
+   "correct": "Weakness when climbing stairs",
+   "wrong": [
+    {
+     "t": "Fat mainly around the waist",
+     "why": "Central obesity is also common in simple obesity and alcoholism."
+    },
+    {
+     "t": "Blood pressure of 158/96 mmHg",
+     "why": "Hypertension is frequent in obese patients and is not specific."
+    },
+    {
+     "t": "Low mood with poor sleep",
+     "why": "Depression is itself a cause of pseudo-Cushing syndrome."
+    }
+   ],
+   "why": "Obesity, depression and alcoholism can raise cortisol mildly, which is called pseudo-Cushing syndrome. These patients seldom have the skin or muscle signs. Proximal muscle weakness, easy bruising, thin skin and wide purple striae point to true Cushing syndrome.",
+   "key": "Signs that suggest true Cushing: proximal weakness, easy bruising, thin skin, wide purple striae, plethora.",
+   "slides": [
+    52,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p031c",
+    "g3-p027c",
+    "b4-p031e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 37-year-old woman has a round red face, wide purple striae and new diabetes. She takes no steroid tablets, creams or inhalers. Which test is most suitable to screen her for Cushing syndrome?",
+   "correct": "24-hour urinary free cortisol",
+   "wrong": [
+    {
+     "t": "Random morning serum cortisol",
+     "why": "Cortisol changes during the day and with stress, and a morning value overlaps with normal."
+    },
+    {
+     "t": "Morning plasma ACTH level",
+     "why": "ACTH shows the cause. It is measured only after high cortisol is proven."
+    },
+    {
+     "t": "MRI of the pituitary gland",
+     "why": "Small pituitary lesions are common in healthy people. Imaging is done after the biochemical tests."
+    }
+   ],
+   "why": "The order is suspect, screen, confirm, localise, treat. The screening tests are 24-hour urinary free cortisol, late-night salivary cortisol (each at least twice) and the 1 mg overnight dexamethasone suppression test. Exogenous steroids must be excluded first.",
+   "key": "Screen for Cushing: 24-h UFC, late-night salivary cortisol or 1 mg DST. Never random cortisol.",
+   "slides": [
+    59,
+    60,
+    61,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p032a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man has typical features of Cushing syndrome. Two 24-hour urinary free cortisol tests are 4 times the upper limit, and cortisol after 1 mg of dexamethasone overnight is 14 mcg/dL (normal <1.8). What is the next step to find the cause?",
+   "correct": "Measure the plasma ACTH",
+   "wrong": [
+    {
+     "t": "Do a CT of the adrenals",
+     "why": "This is the next step only if ACTH is low."
+    },
+    {
+     "t": "Do an MRI of the pituitary",
+     "why": "This is done when ACTH is normal or high and the source seems to be the pituitary."
+    },
+    {
+     "t": "Repeat the 1 mg DST",
+     "why": "High cortisol is already proven with two different tests."
+    }
+   ],
+   "why": "Hypercortisolism is confirmed, so the next question is whether it depends on ACTH. A low ACTH means an adrenal source, and the next test is adrenal CT or MRI. A normal or high ACTH means a pituitary or ectopic source, and a high-dose dexamethasone test follows.",
+   "key": "After cortisol excess is proven: ACTH. Low = adrenal imaging. Normal or high = high-dose DST.",
+   "slides": [
+    62
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p032a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has confirmed Cushing syndrome. Plasma ACTH is 78 pg/mL (normal 10-60). After high-dose dexamethasone (8 mg overnight), her morning cortisol falls to 20% of the baseline. Which test should be done next?",
+   "correct": "MRI of the pituitary",
+   "wrong": [
+    {
+     "t": "CT scan of the chest",
+     "why": "This looks for an ectopic ACTH tumour, when high-dose dexamethasone does not suppress cortisol."
+    },
+    {
+     "t": "CT scan of the adrenals",
+     "why": "This is for ACTH-independent disease with a low ACTH."
+    },
+    {
+     "t": "Somatostatin receptor scan",
+     "why": "This looks for an ectopic neuroendocrine tumour, when high-dose dexamethasone does not suppress cortisol."
+    }
+   ],
+   "why": "High ACTH means ACTH-dependent disease. A pituitary adenoma keeps some negative feedback, so cortisol falls with high-dose dexamethasone. This points to Cushing disease, and the next step is pituitary MRI. If the MRI shows no tumour, petrosal sinus sampling is used.",
+   "key": "High ACTH + suppression with high-dose DST = Cushing disease → pituitary MRI.",
+   "slides": [
+    50,
+    62
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p024a-49",
+    "b4-p029c-155"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old heavy smoker has had muscle weakness, dark skin and an 11 kg weight loss for 2 months. BP is 176/102 mmHg and glucose is 260 mg/dL. Urinary free cortisol and ACTH are both very high. Cortisol does not fall after high-dose dexamethasone. What is the most likely source?",
+   "correct": "Small-cell carcinoma of the lung",
+   "wrong": [
+    {
+     "t": "Microadenoma of the pituitary",
+     "why": "This usually suppresses with high-dose dexamethasone, and patients gain weight slowly."
+    },
+    {
+     "t": "Adenoma of the adrenal cortex",
+     "why": "An adrenal adenoma makes cortisol by itself, so ACTH is low and the skin is not dark."
+    },
+    {
+     "t": "Carcinoma of the adrenal cortex",
+     "why": "It can cause weight loss, but ACTH is suppressed because the disease is ACTH-independent."
+    }
+   ],
+   "why": "Very high ACTH without suppression by high-dose dexamethasone means ectopic ACTH. Weight loss instead of weight gain suggests a malignant tumour, and high ACTH darkens the skin. In a heavy smoker, small-cell lung carcinoma is the likely source.",
+   "key": "Smoker + weight loss + dark skin + very high ACTH, no suppression = ectopic ACTH (small-cell lung cancer).",
+   "slides": [
+    50,
+    53,
+    62
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p025a-7",
+    "b4-p024a-49"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman has Cushing disease. MRI shows a 7 mm pituitary adenoma, and there is no invasion of the cavernous sinus. She is fit for surgery. What is the treatment of choice?",
+   "correct": "Trans-sphenoidal removal of the adenoma",
+   "wrong": [
+    {
+     "t": "Bilateral removal of the adrenal glands",
+     "why": "This is a definitive cure for failed treatment, but it needs lifelong steroid replacement."
+    },
+    {
+     "t": "Radiotherapy to the pituitary adenoma",
+     "why": "Its effect is slow. It is used when surgery fails or the tumour cannot be removed."
+    },
+    {
+     "t": "Long-term cabergoline or pasireotide",
+     "why": "These normalise cortisol in only 20-40% and are used when surgery is not possible or fails."
+    }
+   ],
+   "why": "The first choice for Cushing disease is trans-sphenoidal removal of the tumour. It aims to cure the disease and keep the other pituitary hormones. Medical therapy, irradiation and bilateral adrenalectomy are for delayed, contraindicated or failed surgery.",
+   "key": "Cushing disease: trans-sphenoidal surgery first. The other options are for failure or contraindication.",
+   "slides": [
+    64,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b4-p029c-155"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman with severe eczema has gained weight over 8 months. She has a round face, thin skin and purple striae. She takes no tablets. Her 8 AM cortisol is 1.5 mcg/dL and plasma ACTH is undetectable. What is the most likely cause?",
+   "correct": "Use of a potent steroid cream",
+   "wrong": [
+    {
+     "t": "Cortisol-secreting adrenal adenoma",
+     "why": "ACTH is low here too, but the patient's own cortisol would be high."
+    },
+    {
+     "t": "ACTH-secreting pituitary adenoma",
+     "why": "Both ACTH and cortisol would be normal or high."
+    },
+    {
+     "t": "Autoimmune adrenalitis",
+     "why": "Low cortisol fits, but ACTH would be high and she would lose weight."
+    }
+   ],
+   "why": "She looks cushingoid, but her own cortisol and ACTH are both low. This means that an external glucocorticoid is acting on the tissues and suppressing her axis. Iatrogenic steroid use is the most common cause of Cushing syndrome. Tablets, creams, inhalers and injections must all be asked about.",
+   "key": "Cushingoid look + low cortisol + low ACTH = exogenous steroid, the commonest cause.",
+   "slides": [
+    25,
+    48,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path4-p004-q6"
+   ],
+   "note": ""
+  }
+ ]
+}

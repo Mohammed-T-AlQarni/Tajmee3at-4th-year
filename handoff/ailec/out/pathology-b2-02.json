@@ -1,0 +1,616 @@
+{
+ "lecture_id": "pathology-b2-02",
+ "title": "Bone and joint 2: Arthritis and neoplastic diseases of bone",
+ "slide_count": 86,
+ "questions": [
+  {
+   "stem": "A 16-year-old boy wakes every night with shin pain that disappears within half an hour of taking aspirin. X-ray of the tibia shows a round 1.2-cm radiolucent focus in the cortex with dense sclerosis around it. Why does aspirin relieve this pain so well?",
+   "correct": "The lesion's osteoblasts release prostaglandin E2",
+   "wrong": [
+    {
+     "t": "The nidus is a small abscess filled with neutrophils",
+     "why": "A bone abscess can look similar, but it needs antibiotics; aspirin does not make its pain vanish each night."
+    },
+    {
+     "t": "The osteoclasts of the lesion are driven by RANKL",
+     "why": "RANKL-driven osteoclasts belong to giant cell tumor, which responds to denosumab."
+    },
+    {
+     "t": "The urate crystals attract and activate leukocytes",
+     "why": "Crystal inflammation is gout, a joint disease of older adults, not a cortical focus in a teenager."
+    }
+   ],
+   "why": "Night pain relieved by aspirin, age 10-20 and a radiolucent nidus under 2 cm in the cortex of a long bone are typical of osteoid osteoma. Its osteoblasts release prostaglandin E2, and aspirin blocks prostaglandin production.",
+   "key": "Osteoid osteoma: < 2 cm, cortex, night pain, aspirin works (prostaglandin E2).",
+   "slides": [
+    17,
+    18,
+    21,
+    84
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p022-q73",
+    "pr-path2-p094-q124"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 18-year-old man has had dull, constant back pain for five months. Aspirin does not help. CT shows a 3.5-cm lesion in the posterior part of a lumbar vertebra with almost no reactive bone. Biopsy shows woven bone trabeculae rimmed by bland osteoblasts in vascular loose stroma. What is the diagnosis?",
+   "correct": "Osteoblastoma",
+   "wrong": [
+    {
+     "t": "Osteoid osteoma",
+     "why": "The microscopic picture is identical, but it is under 2 cm, cortical, sclerotic and relieved by aspirin."
+    },
+    {
+     "t": "Osteosarcoma",
+     "why": "This would show pleomorphic osteoblasts with abnormal mitoses that make lace-like osteoid."
+    },
+    {
+     "t": "Osteochondroma",
+     "why": "This is a bony outgrowth with a cartilage cap, near the growth plate of a long bone."
+    }
+   ],
+   "why": "Histology alone cannot separate osteoblastoma from osteoid osteoma. Size over 2 cm, axial skeleton, dull pain without response to aspirin and little bone reaction decide for osteoblastoma.",
+   "key": "Same histology: < 2 cm + aspirin + long bone = osteoid osteoma; > 2 cm + spine + no aspirin effect = osteoblastoma.",
+   "slides": [
+    21,
+    19,
+    20,
+    51
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p022-q73"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-year-old boy has an enlarging painful mass above the knee. X-ray shows a metaphyseal lesion with bone spicules radiating into the soft tissue and a triangle of raised periosteum at its edge. Which microscopic finding would confirm the diagnosis?",
+   "correct": "Lace-like osteoid made directly by pleomorphic cells",
+   "wrong": [
+    {
+     "t": "Sheets of small round cells rich in glycogen",
+     "why": "This is Ewing sarcoma, usually in the diaphysis with onion-skin periosteal reaction."
+    },
+    {
+     "t": "Atypical cartilage that surrounds normal trabeculae",
+     "why": "This is chondrosarcoma, typically in adults over 40 years in the pelvis or proximal bones."
+    },
+    {
+     "t": "Giant cells spread evenly among oval mononuclear cells",
+     "why": "This is giant cell tumor, seen at 20-40 years in the epiphysis with a soap-bubble look."
+    }
+   ],
+   "why": "A metaphyseal knee tumor in a teenager with sunburst spicules and Codman triangle suggests osteosarcoma. The diagnostic feature is new bone formed directly by malignant osteoblasts, typically fine and lace-like.",
+   "key": "Osteosarcoma = malignant cells that make osteoid; metaphysis; sunburst and Codman triangle.",
+   "slides": [
+    27,
+    25,
+    22,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p089-q108",
+    "pr-path2-p047-q1",
+    "pr-path2-p090-q110",
+    "pr-path2-p094-q126"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Biopsy of a destructive lesion of the proximal humerus in a 17-year-old boy confirms conventional osteosarcoma. Before treatment is planned, the team looks for early spread. Which organ is the most important to examine?",
+   "correct": "Lungs",
+   "wrong": [
+    {
+     "t": "Liver",
+     "why": "The liver is a typical site for gastrointestinal cancers and is not the usual first site here."
+    },
+    {
+     "t": "Brain",
+     "why": "Brain spread is uncommon and usually comes after lung metastases."
+    },
+    {
+     "t": "Lymph nodes",
+     "why": "Lymphatic spread of osteosarcoma is rare and late."
+    }
+   ],
+   "why": "Osteosarcoma spreads early through the blood, first of all to the lungs. This matters because 5-year survival is about 60-70% in localized disease and only about 20-30% once it has metastasized.",
+   "key": "Osteosarcoma: early hematogenous spread to the lungs; lymph nodes rare and late.",
+   "slides": [
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p090-q110",
+    "pr-path2-p095-q128"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 13-year-old girl was treated for bilateral retinoblastoma in infancy and carries a germline RB1 mutation. Her parents ask about later cancers. Which primary bone tumor is most closely linked with this mutation?",
+   "correct": "Osteosarcoma",
+   "wrong": [
+    {
+     "t": "Chondrosarcoma",
+     "why": "It mostly affects adults over 40; the secondary form arises in an enchondroma or osteochondroma."
+    },
+    {
+     "t": "Ewing sarcoma",
+     "why": "It is defined by the t(11;22) translocation with EWSR1-FLI1 fusion, not by RB1."
+    },
+    {
+     "t": "Giant cell tumor",
+     "why": "It is a locally aggressive tumor driven by RANKL-expressing osteoblast precursors."
+    }
+   ],
+   "why": "Germline mutations of RB1 and TP53 are fundamental in the pathogenesis of osteosarcoma. A carrier therefore has a higher risk, and new bone pain needs prompt imaging.",
+   "key": "RB1 or TP53 germline mutation → osteosarcoma.",
+   "slides": [
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 12-year-old boy has several hard, painless lumps around both knees and the shoulders. His father has the same. X-ray shows mushroom-shaped outgrowths from the metaphyses, continuous with the cortex. Which gene is most likely mutated?",
+   "correct": "EXT1",
+   "wrong": [
+    {
+     "t": "FLI1",
+     "why": "This is the fusion partner of EWSR1 in Ewing sarcoma, a malignant round-cell tumor."
+    },
+    {
+     "t": "APC",
+     "why": "This causes Gardner syndrome with osteomas of the skull, colorectal adenomas and skin tumors."
+    },
+    {
+     "t": "RB1",
+     "why": "Germline RB1 mutation predisposes to osteosarcoma and retinoblastoma."
+    }
+   ],
+   "why": "Multiple metaphyseal outgrowths in father and son indicate multiple hereditary exostoses (osteochondromas), an autosomal dominant disease. Loss of function of EXT1 or EXT2 disturbs heparan sulfate synthesis, which normal bone growth needs.",
+   "key": "Multiple osteochondromas = autosomal dominant, EXT1/EXT2 loss of function.",
+   "slides": [
+    31,
+    30,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p022-q72",
+    "pr-path2-p093-q122",
+    "pr-path2-p015-q40"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old man has known multiple exostoses since childhood. One pelvic lesion, unchanged for 20 years, has grown for six months and become painful. X-ray shows a large mass with spotty calcification. Which malignant change is most likely?",
+   "correct": "Chondrosarcoma",
+   "wrong": [
+    {
+     "t": "Osteosarcoma",
+     "why": "It follows Paget disease, bone infarct or irradiation, not a cartilage-capped lesion."
+    },
+    {
+     "t": "Ewing sarcoma",
+     "why": "It arises new in children and adolescents and does not develop from an old benign lesion."
+    },
+    {
+     "t": "Metastatic carcinoma",
+     "why": "It usually comes with a known or hidden primary cancer and several lesions, not from an old exostosis."
+    }
+   ],
+   "why": "Osteochondroma stops growing when the growth plates close, so new growth and pain in an adult are warning signs. It rarely becomes malignant, more often when multiple, and the tumor is then a chondrosarcoma. Focal calcification is an important radiological sign.",
+   "key": "Osteochondroma grows again in adult life → think chondrosarcoma, not osteosarcoma.",
+   "slides": [
+    30,
+    32,
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p092-q119"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman has deep pelvic pain. The resected iliac tumor is lobulated, translucent and bluish-gray with gelatinous areas. The pathologist is unsure between a benign chondroma and a low-grade malignant cartilage tumor. Which microscopic finding supports malignancy?",
+   "correct": "Cartilage that fills marrow and traps bone trabeculae",
+   "wrong": [
+    {
+     "t": "Cartilage that is covered by an ordered bony stalk",
+     "why": "A cartilage cap on a bony stalk describes osteochondroma, a benign lesion."
+    },
+    {
+     "t": "Osteoid trabeculae that are lined by bland osteoblasts",
+     "why": "This is seen in osteoid osteoma and osteoblastoma, which are bone-forming tumors."
+    },
+    {
+     "t": "Lamellar bone that contains haversian-like canals",
+     "why": "This is osteoma, a benign tumor of mature compact bone in the skull or face."
+    }
+   ],
+   "why": "Low-grade chondrosarcoma can look almost like a chondroma. Invasion is the clue: the cartilage infiltrates the marrow space and entraps normal trabeculae. Clinical and radiological features also help and may be even more important.",
+   "key": "Chondrosarcoma: > 40 years, pelvis, bluish lobulated mass, infiltrates and traps trabeculae.",
+   "slides": [
+    37,
+    38,
+    35,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "An 11-year-old boy has a painful swelling of the mid-thigh. X-ray shows a lytic lesion of the femoral diaphysis with parallel layers of periosteal bone. Molecular testing finds a t(11;22) translocation. Which gene fuses with EWSR1 in this tumor?",
+   "correct": "FLI1",
+   "wrong": [
+    {
+     "t": "EXT1",
+     "why": "EXT1 loss of function causes hereditary multiple osteochondromas."
+    },
+    {
+     "t": "TP53",
+     "why": "Germline TP53 mutation predisposes to osteosarcoma, without this translocation."
+    },
+    {
+     "t": "RB1",
+     "why": "RB1 is a tumor suppressor lost in retinoblastoma and osteosarcoma, not a fusion partner here."
+    }
+   ],
+   "why": "A diaphyseal lytic tumor with onion-skin periosteal reaction in a child is Ewing sarcoma. Most cases carry t(11;22), which joins EWSR1 on chromosome 22 to FLI1 on chromosome 11.",
+   "key": "Ewing sarcoma = t(11;22) = EWSR1-FLI1.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p015-q41",
+    "pr-path2-p094-q125",
+    "pr-path2-p091-q115"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy has arm pain, fever of 38.4 °C, high ESR and leukocytosis. X-ray shows a permeative lytic lesion of the humeral shaft. He was started on antibiotics for osteomyelitis without benefit. Which biopsy finding would change the diagnosis to a tumor?",
+   "correct": "Sheets of uniform round cells with PAS-positive cytoplasm",
+   "wrong": [
+    {
+     "t": "Sheets of neutrophils with fragments of necrotic bone",
+     "why": "This confirms acute pyogenic osteomyelitis, the diagnosis that was first suspected."
+    },
+    {
+     "t": "Granulomas with giant cells and acid-fast organisms",
+     "why": "This is tuberculous osteomyelitis, an infection and not a tumor."
+    },
+    {
+     "t": "Marrow fibrosis with many plasma cells and lymphocytes",
+     "why": "This is chronic osteomyelitis, often with a sequestrum and a draining sinus."
+    }
+   ],
+   "why": "Ewing sarcoma can present with fever, leukocytosis and high ESR and so mimic osteomyelitis. The biopsy shows small round cells, slightly larger than lymphocytes, with scant cytoplasm rich in glycogen, which stains with PAS.",
+   "key": "Ewing sarcoma mimics osteomyelitis: biopsy shows small round blue cells, PAS positive.",
+   "slides": [
+    41,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p090-q112",
+    "pr-path2-p091-q116"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has pain and swelling at the knee. X-ray shows an expanding soap-bubble lesion of the proximal tibia reaching the joint surface. The red-brown tissue contains many osteoclast-like giant cells among oval mononuclear cells. Why can denosumab help in this tumor?",
+   "correct": "Its neoplastic mononuclear cells express much RANKL",
+   "wrong": [
+    {
+     "t": "Its neoplastic giant cells produce high levels of OPG",
+     "why": "The giant cells are reactive, not neoplastic, and OPG would reduce osteoclasts."
+    },
+    {
+     "t": "Its malignant osteoblasts lay down lace-like osteoid",
+     "why": "This describes osteosarcoma, which is treated with chemotherapy and surgery."
+    },
+    {
+     "t": "Its osteoblasts release a great deal of prostaglandin E2",
+     "why": "This describes osteoid osteoma, for which aspirin works."
+    }
+   ],
+   "why": "Woman of 20-40 years, epiphyseal soap-bubble lesion and many giant cells are giant cell tumor of bone. The true tumor cells are osteoblast-lineage mononuclear cells with high RANKL. They recruit osteoclasts, and denosumab blocks RANKL.",
+   "key": "Giant cell tumor: the mononuclear cells are the tumor; RANKL makes the giant cells; denosumab blocks it.",
+   "slides": [
+    47,
+    48,
+    45,
+    46
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p093-q123"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 72-year-old man has low back pain for two months. X-ray shows several dense, sclerotic areas in the lumbar vertebrae and pelvis, with no lytic lesions. Which primary cancer is the most likely source?",
+   "correct": "Prostate cancer",
+   "wrong": [
+    {
+     "t": "Kidney cancer",
+     "why": "Renal cell carcinoma typically gives purely lytic bone metastases."
+    },
+    {
+     "t": "Thyroid cancer",
+     "why": "Thyroid cancer spreads to bone less often and its deposits are usually lytic."
+    },
+    {
+     "t": "Breast cancer",
+     "why": "It is the usual source in women, and its deposits here are described as lytic."
+    }
+   ],
+   "why": "Several lesions of the axial skeleton in an older patient are metastases until proven otherwise; they are far more common than primary bone tumors. Purely blastic (sclerotic) lesions in a man point to prostatic adenocarcinoma.",
+   "key": "Bone metastasis: prostate = blastic; kidney and breast = lytic. Metastasis is far more common than primary tumor.",
+   "slides": [
+    50,
+    49
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p092-q118"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man has three slowly growing, bony-hard lumps on the skull and jaw. Biopsy of one shows dense mature lamellar bone. He also has several benign skin tumors, and his mother died of colon cancer at 42. Which investigation is most important now?",
+   "correct": "Colonoscopy",
+   "wrong": [
+    {
+     "t": "Isotope bone scan",
+     "why": "The lumps are benign osteomas; mapping them does not address the cancer risk."
+    },
+    {
+     "t": "Serum PTH level",
+     "why": "High PTH causes brown tumors, which are lytic and not dense masses."
+    },
+    {
+     "t": "Chest CT scan",
+     "why": "Osteomas do not metastasize, so staging of the lungs has no role."
+    }
+   ],
+   "why": "Multiple osteomas with benign skin tumors suggest Gardner syndrome, a subtype of familial adenomatous polyposis caused by APC mutation. Patients have multiple colorectal adenomas, so the colon must be examined.",
+   "key": "Multiple osteomas + skin tumors + colon polyps = Gardner syndrome (APC, autosomal dominant).",
+   "slides": [
+    12,
+    13,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has had symmetrical swelling and long morning stiffness of the metacarpophalangeal and proximal interphalangeal joints for eight months. Synovial biopsy shows villous hyperplasia, lymphoid follicles and granulation tissue growing over eroded cartilage. What starts this process?",
+   "correct": "Loss of self-tolerance with lymphocyte activation",
+   "wrong": [
+    {
+     "t": "Age-related imbalance of cartilage turnover",
+     "why": "This is primary osteoarthritis, with little inflammation and no lymphoid follicles."
+    },
+    {
+     "t": "Urate precipitation with complement activation",
+     "why": "This is gout, which starts suddenly, usually in the first metatarsophalangeal joint."
+    },
+    {
+     "t": "Bacterial seeding with a neutrophilic reaction",
+     "why": "This is septic arthritis, usually one hot joint with fever and pus."
+    }
+   ],
+   "why": "Symmetrical disease of the small joints with proliferative synovitis and pannus is rheumatoid arthritis. In a person with susceptibility genes and environmental triggers, self-tolerance fails and activated T and B cells attack the joint.",
+   "key": "RA = autoimmune, symmetrical MCP/PIP, proliferative synovitis, pannus erodes cartilage.",
+   "slides": [
+    60,
+    59,
+    62,
+    64
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p089-q109",
+    "pr-path2-p092-q117",
+    "pr-path2-p047-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman with long-standing deforming arthritis of the hands has a firm, painless 2-cm lump over the extensor surface of the forearm. Excision is performed. What will microscopy most likely show?",
+   "correct": "Fibrinoid necrosis with palisaded histiocytes",
+   "wrong": [
+    {
+     "t": "Amorphous crystals with foreign-body giant cells",
+     "why": "This is a gouty tophus: urate deposits with granulomatous inflammation, often on ears and fingers."
+    },
+    {
+     "t": "Caseous necrosis with Langhans giant cells",
+     "why": "This is a tuberculous granuloma, not linked with deforming hand arthritis."
+    },
+    {
+     "t": "Cartilage outgrowths with later ossification",
+     "why": "This is an osteophyte at a joint margin, as in osteoarthritis."
+    }
+   ],
+   "why": "A subcutaneous lump on the extensor forearm in a patient with deforming hand arthritis is a rheumatoid nodule. It has a center of fibrinoid necrosis with a rim of palisaded histiocytes, lymphocytes and plasma cells.",
+   "key": "Rheumatoid nodule = fibrinoid necrosis + palisading histiocytes. Tophus = urate + giant cells.",
+   "slides": [
+    66
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p091-q114",
+    "pr-path2-p095-q130",
+    "pr-path2-p003-q3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old obese woman has a total knee replacement after years of pain on walking. The removed joint surface has lost most of its cartilage; the bare bone is thick, smooth and shiny like ivory, with small cysts beneath it. What is this ivory-like change called?",
+   "correct": "Eburnation",
+   "wrong": [
+    {
+     "t": "Ankylosis",
+     "why": "This is fusion of the joint by fibrous tissue or bone, as in late rheumatoid arthritis."
+    },
+    {
+     "t": "Pannus",
+     "why": "This is inflamed synovial granulation tissue that erodes cartilage in rheumatoid arthritis."
+    },
+    {
+     "t": "Tophus",
+     "why": "This is a chalky white urate deposit in chronic gout."
+    }
+   ],
+   "why": "The case is osteoarthritis of a weight-bearing joint with obesity as risk factor. When cartilage is lost, the exposed subchondral bone becomes sclerotic and polished. Synovial fluid leaking through defects forms subchondral cysts.",
+   "key": "Osteoarthritis: cartilage loss, eburnation, subchondral cysts, osteophytes; no pannus.",
+   "slides": [
+    71,
+    70,
+    68
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p004-q4",
+    "pr-path2-p019-q64",
+    "pr-path2-p090-q111"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old retired tailor has hand pain that is worse after work and better with rest. There are hard, bony swellings at the distal interphalangeal joints. ESR is normal. What are these swellings?",
+   "correct": "Osteophytes at the articular margins",
+   "wrong": [
+    {
+     "t": "Nodules with central fibrinoid necrosis",
+     "why": "Rheumatoid nodules are firm, subcutaneous and lie on the extensor forearm; RA usually spares the distal joints."
+    },
+    {
+     "t": "Deposits of urate in the soft tissues",
+     "why": "Tophi can occur on fingers, but follow repeated gout attacks and are chalky, not bony."
+    },
+    {
+     "t": "Folds of thickened inflamed synovium",
+     "why": "Synovial thickening feels soft and occurs in RA, at the proximal joints, with a raised ESR."
+    }
+   ],
+   "why": "Pain with use that improves with rest is typical of osteoarthritis. Heberden nodes are small osteophytes at the distal interphalangeal joints; at the proximal joints they are called Bouchard nodes.",
+   "key": "Heberden = distal (DIP), Bouchard = proximal (PIP); both are osteophytes of osteoarthritis.",
+   "slides": [
+    73,
+    70,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p031-q98",
+    "pr-path2-p091-q113",
+    "pr-path2-p095-q131"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man wakes at night with severe pain in the big toe. The first metatarsophalangeal joint is red, hot and very tender. Joint fluid has many neutrophils and a negative Gram stain. What will polarized light microscopy most likely show?",
+   "correct": "Needle-shaped crystals with negative birefringence",
+   "wrong": [
+    {
+     "t": "Rhomboid crystals with weakly positive birefringence",
+     "why": "These are calcium pyrophosphate crystals of pseudogout, usually in the knee of an older patient."
+    },
+    {
+     "t": "Needle-shaped crystals with positive birefringence",
+     "why": "The shape is right, but urate crystals are negatively birefringent."
+    },
+    {
+     "t": "Rhomboid crystals with strongly negative birefringence",
+     "why": "Neither gout nor pseudogout has this combination; urate crystals are needles."
+    }
+   ],
+   "why": "Sudden night attack in the first metatarsophalangeal joint (podagra) is acute gout. The crystals are monosodium urate: needle-shaped and negatively birefringent under polarized light.",
+   "key": "Gout = needle-shaped, negatively birefringent urate crystals.",
+   "slides": [
+    83,
+    75,
+    80
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p089-q107",
+    "pr-path2-p003-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man with acute leukemia develops a red, swollen, extremely painful big toe five days after starting chemotherapy. His kidney function was normal before treatment, and he takes no diuretics. What is the main reason for the high uric acid?",
+   "correct": "Increased turnover of nucleic acids",
+   "wrong": [
+    {
+     "t": "Reduced renal excretion of urate",
+     "why": "This is the mechanism in chronic renal disease and with diuretics, which he does not have."
+    },
+    {
+     "t": "Inborn error of purine metabolism",
+     "why": "This gives primary gout, without relation to cancer treatment."
+    },
+    {
+     "t": "Long-term excess of dietary purine",
+     "why": "Diet may contribute to gout but does not explain an attack within days of chemotherapy."
+    }
+   ],
+   "why": "Leukemia and its treatment destroy many cells. Their nucleic acids are broken down to uric acid, which causes secondary gout by overproduction.",
+   "key": "Secondary gout: overproduction (leukemia, chemotherapy) or reduced excretion (kidney disease, diuretics).",
+   "slides": [
+    78,
+    77
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p003-q2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man with diabetes has a hot, swollen knee and a temperature of 38.9 °C since yesterday. He cannot move the joint. Aspirated fluid is cloudy with many neutrophils; no crystals are seen. What is the most likely diagnosis?",
+   "correct": "Septic arthritis",
+   "wrong": [
+    {
+     "t": "Gouty arthritis",
+     "why": "It also gives a hot joint with neutrophils, but urate crystals should be present in the fluid."
+    },
+    {
+     "t": "Tuberculous arthritis",
+     "why": "It develops slowly over months, with granulomas in the synovium."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "It is chronic, symmetrical and starts in the small joints of the hands."
+    }
+   ],
+   "why": "Sudden pain in one joint with fever, restricted movement and neutrophil-rich fluid without crystals is bacterial until proven otherwise. Staphylococcus, Streptococcus and E. coli are the common organisms, usually arriving by the bloodstream.",
+   "key": "One hot joint + fever + neutrophils + no crystals = septic (suppurative) arthritis.",
+   "slides": [
+    58,
+    57
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p003-q1"
+   ],
+   "note": ""
+  }
+ ]
+}

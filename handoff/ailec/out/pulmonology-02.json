@@ -1,0 +1,444 @@
+{
+ "lecture_id": "pulmonology-02",
+ "title": "Obstructive sleep apnea (OSA)",
+ "slide_count": 30,
+ "questions": [
+  {
+   "stem": "A 59-year-old taxi driver dozes at red lights and had a minor crash last month. He wakes at night choking, and his wife hears loud snoring that stops and then restarts with a gasp. What is the underlying mechanism of his disorder?",
+   "correct": "Repeated collapse of the upper airway in sleep",
+   "wrong": [
+    {
+     "t": "Repeated loss of brainstem drive during sleep",
+     "why": "This is central sleep apnea: breathing effort stops, and loud snoring with gasping is not typical."
+    },
+    {
+     "t": "Sudden loss of muscle tone with strong emotion",
+     "why": "This is cataplexy in narcolepsy, which happens while awake and does not cause choking."
+    },
+    {
+     "t": "Constant spasm of the small airways overnight",
+     "why": "This suggests nocturnal asthma, with cough and wheeze rather than witnessed pauses."
+    }
+   ],
+   "why": "Loud snoring, witnessed pauses, waking with choking and daytime sleepiness are the classic picture of OSA. The upper airway collapses again and again in sleep, and each arousal opens it. Traffic accidents are a known complication.",
+   "key": "OSA = repetitive upper airway collapse in sleep: snoring + witnessed apneas + daytime sleepiness.",
+   "slides": [
+    6,
+    9,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p106c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman has daytime naps, loud snoring and poor concentration. BMI is 38 kg/m², waist 112 cm, neck 43 cm (17 inches) and blood pressure 146/92 mmHg. Which of these measurements is the strongest predictor of OSA?",
+   "correct": "Neck circumference",
+   "wrong": [
+    {
+     "t": "Waist circumference",
+     "why": "Central obesity is more linked with metabolic disease and obesity hypoventilation."
+    },
+    {
+     "t": "Body mass index",
+     "why": "Obesity is a major risk factor, but fat around the neck predicts airway collapse better."
+    },
+    {
+     "t": "Blood pressure",
+     "why": "High blood pressure is an associated condition and a complication, not the best predictor."
+    }
+   ],
+   "why": "Fat around the neck narrows the upper airway directly. A large neck means more than 17 inches in men and more than 16 inches in women, so her value of 17 inches is high.",
+   "key": "Best single measurement for OSA: neck circumference, above 17 in (men) or 16 in (women).",
+   "slides": [
+    10,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p104c",
+    "sh-pulmonology-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man with proven OSA asks why he developed it. He weighs 124 kg (BMI 40), smokes five cigarettes a day, has seasonal nasal congestion, and his father snores. Which is the most important risk factor to treat?",
+   "correct": "Obesity",
+   "wrong": [
+    {
+     "t": "Smoking",
+     "why": "Smoking is a risk factor and should stop, but it contributes less than severe obesity."
+    },
+    {
+     "t": "Allergic rhinitis",
+     "why": "Nasal congestion can add to the problem but is a minor factor."
+    },
+    {
+     "t": "Heredity",
+     "why": "A family history raises risk, but it cannot be changed."
+    }
+   ],
+   "why": "All four are linked with OSA, but obesity is the most common and most important risk factor in adults. It is also modifiable, so weight loss is part of treatment for every obese patient.",
+   "key": "Most common risk factor for adult OSA = obesity. In treatment, always advise weight loss.",
+   "slides": [
+    8,
+    12,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p107a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man snores loudly, feels tired and is treated for hypertension. His wife has seen him stop breathing. His STOP-Bang score is 6. Which investigation is the gold standard to confirm the diagnosis?",
+   "correct": "Overnight polysomnography",
+   "wrong": [
+    {
+     "t": "Overnight pulse oximetry",
+     "why": "It may show repeated dips in saturation, but it does not record airflow, effort or sleep stage."
+    },
+    {
+     "t": "Epworth sleepiness scale",
+     "why": "This questionnaire measures sleepiness; it screens patients and cannot confirm OSA."
+    },
+    {
+     "t": "Morning arterial blood gas",
+     "why": "This looks for daytime hypercapnia in obesity hypoventilation, not for apneas."
+    }
+   ],
+   "why": "A STOP-Bang score of 3 or more is sensitive but not specific, so a high score needs a sleep study. Polysomnography records EEG, eye movements, muscle tone, airflow, breathing effort and oxygen saturation together.",
+   "key": "STOP-Bang and Epworth screen. Polysomnography confirms.",
+   "slides": [
+    10,
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p116c"
+   ],
+   "note": "Guidelines (AASM) also accept home sleep apnea testing in uncomplicated adults with a high chance of moderate to severe OSA. Polysomnography is still the gold standard."
+  },
+  {
+   "stem": "A 48-year-old man has a sleep study. He spent 8 hours in bed and slept for 6 hours. The report lists 45 apneas, 75 hypopneas and 60 respiratory effort-related arousals. What are his apnea-hypopnea index (AHI) and severity?",
+   "correct": "AHI 20/h, moderate",
+   "wrong": [
+    {
+     "t": "AHI 7.5/h, mild",
+     "why": "This counts only the apneas; hypopneas must be added."
+    },
+    {
+     "t": "AHI 15/h, moderate",
+     "why": "This divides by time in bed; the correct figure is total sleep time."
+    },
+    {
+     "t": "AHI 30/h, severe",
+     "why": "This adds the RERAs, which are not part of the AHI."
+    }
+   ],
+   "why": "AHI is apneas plus hypopneas divided by hours of sleep: (45 + 75) / 6 = 20 per hour. RERAs and time awake in bed are left out. Mild is 5-14, moderate 15-29 and severe 30 or more.",
+   "key": "AHI = (apneas + hypopneas) / hours of SLEEP. Mild 5-14, moderate 15-29, severe 30 or more.",
+   "slides": [
+    7,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "During a sleep study, a 44-year-old woman has an event lasting 14 seconds. Airflow falls by 45% but does not stop, and oxygen saturation drops from 95% to 91%. How should this event be scored?",
+   "correct": "Hypopnea",
+   "wrong": [
+    {
+     "t": "Obstructive apnea",
+     "why": "An apnea needs complete stop of airflow for at least 10 seconds."
+    },
+    {
+     "t": "RERA event",
+     "why": "A RERA has an airflow fall of less than 30% that ends in arousal and does not meet hypopnea criteria."
+    },
+    {
+     "t": "Central apnea",
+     "why": "Airflow would be absent together with chest and abdominal effort."
+    }
+   ],
+   "why": "A hypopnea is a partial fall in airflow of at least 30%, lasting at least 10 seconds, with a 3% drop in oxygen saturation. She has all three.",
+   "key": "Apnea = no airflow for 10 s or more. Hypopnea = airflow down 30% or more for 10 s with 3% desaturation.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man has polysomnography. For 25 seconds the airflow trace is flat, while the chest and abdominal belts keep moving with growing effort. Saturation falls to 84%, then he snorts and airflow returns. Which event is shown?",
+   "correct": "Obstructive apnea",
+   "wrong": [
+    {
+     "t": "Central apnea",
+     "why": "In central apnea the chest and abdominal belts are also flat because there is no effort."
+    },
+    {
+     "t": "Obstructive hypopnea",
+     "why": "In hypopnea airflow is reduced but still present."
+    },
+    {
+     "t": "Periodic hypoventilation",
+     "why": "Hypoventilation gives a long, sustained fall in saturation without a sudden stop in airflow."
+    }
+   ],
+   "why": "Airflow is absent for more than 10 seconds, so this is an apnea. The effort continues and increases, which means the patient is trying to breathe against a closed upper airway. The arousal and snort open it again.",
+   "key": "No airflow + effort present = obstructive. No airflow + no effort = central.",
+   "slides": [
+    7,
+    15,
+    16,
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p106c",
+    "b12-p116c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man with BMI 36 and marked daytime sleepiness has an AHI of 46/h on polysomnography. His awake PaCO2 is 39 mmHg. He has already been advised to lose weight. What is the most appropriate treatment now?",
+   "correct": "Continuous positive airway pressure",
+   "wrong": [
+    {
+     "t": "Mandibular advancement device",
+     "why": "An oral device is an alternative for milder disease or if CPAP is not tolerated."
+    },
+    {
+     "t": "Bilevel positive airway pressure",
+     "why": "This is mainly for patients who also hypoventilate; his awake PaCO2 is normal."
+    },
+    {
+     "t": "Night-time oxygen by nasal cannula",
+     "why": "Oxygen may lift the saturation, but the airway still collapses and sleep stays broken."
+    }
+   ],
+   "why": "An AHI of 30 or more is severe OSA, and he has symptoms. CPAP keeps the upper airway open through the night and is the main treatment, together with weight loss.",
+   "key": "Symptomatic moderate or severe OSA: CPAP plus weight loss. Oral device (MAD) if mild or CPAP not tolerated.",
+   "slides": [
+    18,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 46-year-old woman with BMI 44 snores, gasps at night and is breathless after walking one block. Lungs are clear and spirometry shows no obstruction. Awake blood gas on air: pH 7.36, PaCO2 54 mmHg, bicarbonate 31 mEq/L, PaO2 63 mmHg. What is the diagnosis?",
+   "correct": "Obesity hypoventilation syndrome",
+   "wrong": [
+    {
+     "t": "Obstructive sleep apnea by itself",
+     "why": "OSA is probably present too, but alone it does not cause a high awake PaCO2."
+    },
+    {
+     "t": "Interstitial fibrosis of the lung",
+     "why": "Early ILD gives a low or normal PaCO2, with crackles and an abnormal HRCT."
+    },
+    {
+     "t": "Chronic obstructive lung disease",
+     "why": "COPD can raise PaCO2, but her spirometry shows no obstruction."
+    }
+   ],
+   "why": "She is obese and has awake PaCO2 above 45 mmHg with no other cause. That defines obesity hypoventilation syndrome. The high bicarbonate shows that the hypercapnia is chronic. About 90% of these patients also have OSA.",
+   "key": "OHS = BMI 30 or more + AWAKE PaCO2 above 45 mmHg + no other cause. 90% also have OSA.",
+   "slides": [
+    23,
+    24,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p109a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old man with BMI 37 has nocturnal choking, snoring and an AHI of 24/h. The clinic wants a simple blood test to decide whether obesity hypoventilation is also likely. Which result makes it unlikely?",
+   "correct": "Serum bicarbonate of 24 mEq/L",
+   "wrong": [
+    {
+     "t": "Hematocrit reading of 56%",
+     "why": "Polycythemia comes from chronic hypoxemia and makes hypoventilation more likely."
+    },
+    {
+     "t": "Normal TSH of 2 mIU/L",
+     "why": "This excludes hypothyroidism, one other cause of hypoventilation, but not OHS."
+    },
+    {
+     "t": "Fasting glucose of 5 mmol/L",
+     "why": "A normal glucose says nothing about ventilation, although diabetes is linked with OSA."
+    }
+   ],
+   "why": "In chronic hypercapnia the kidneys keep bicarbonate, so its level rises. A bicarbonate of 27 mEq/L or less makes obesity hypoventilation unlikely, and this patient most likely has OSA alone.",
+   "key": "Obese patient with OSA: bicarbonate 27 or less = OHS unlikely. Above 27 = check awake blood gas for PaCO2.",
+   "slides": [
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p109a-3",
+    "b12-p109a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 42-year-old woman with BMI 48 has exertional breathlessness. TLC and FVC are mildly low, FEV1/FVC is 0.84, DLCO is 102% of predicted, and expiratory reserve volume is very low. HRCT shows normal lung tissue. What best explains these results?",
+   "correct": "Restriction due to her obesity",
+   "wrong": [
+    {
+     "t": "Early pulmonary fibrosis",
+     "why": "Fibrosis lowers DLCO and shows an abnormal HRCT, with only a modest fall in ERV."
+    },
+    {
+     "t": "Emphysema with hyperinflation",
+     "why": "Emphysema raises TLC, lowers the ratio and lowers DLCO."
+    },
+    {
+     "t": "Poorly controlled asthma",
+     "why": "Asthma lowers FEV1/FVC and does not cause a low TLC."
+    }
+   ],
+   "why": "Low TLC with a normal ratio is restriction. A normal DLCO and normal lung tissue put the cause outside the lung. A very marked fall in expiratory reserve volume is typical of obesity, where the abdomen pushes the diaphragm up.",
+   "key": "Obesity: ERV falls the most, DLCO normal. ILD: DLCO low, HRCT abnormal.",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p124a-17"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man takes three antihypertensive drugs, but his blood pressure is still 158/98 mmHg. He is obese, wakes with headaches, passes urine three times a night and falls asleep in meetings. Potassium and creatinine are normal. What is the most likely secondary cause?",
+   "correct": "Obstructive sleep apnea",
+   "wrong": [
+    {
+     "t": "Primary aldosteronism",
+     "why": "This also causes resistant hypertension, often with low potassium, but not daytime sleepiness."
+    },
+    {
+     "t": "Renal artery stenosis",
+     "why": "Look for a rise in creatinine after an ACE inhibitor or an abdominal bruit."
+    },
+    {
+     "t": "Pheochromocytoma",
+     "why": "Expect attacks of palpitations, sweating and headache, not nocturia with sleepiness."
+    }
+   ],
+   "why": "Morning headache, nocturia and daytime sleepiness in an obese man point to OSA. Systemic hypertension is a strong association, and repeated night-time hypoxia makes blood pressure hard to control.",
+   "key": "Resistant hypertension + obesity + sleepiness + morning headache: think of OSA.",
+   "slides": [
+    9,
+    11,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p308a",
+    "b12-p116e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man with OSA has had bigger shoe and ring sizes over 5 years. He also has a large tongue, a prominent jaw, widely spaced teeth and new diabetes. Which condition is most likely behind his sleep apnea?",
+   "correct": "Acromegaly",
+   "wrong": [
+    {
+     "t": "Hypothyroidism",
+     "why": "It can cause a large tongue and OSA, but not growth of the hands, feet and jaw."
+    },
+    {
+     "t": "Marfan syndrome",
+     "why": "It is linked with OSA, but gives a tall thin body, long fingers and lens problems."
+    },
+    {
+     "t": "Cushing syndrome",
+     "why": "It causes central obesity and diabetes, but not enlarged hands, feet or tongue."
+    }
+   ],
+   "why": "Growth of the hands, feet, jaw and tongue in an adult is caused by excess growth hormone. The large tongue and soft tissue crowd the throat, which is why acromegaly is a known association of OSA.",
+   "key": "OSA + growing hands and feet + large tongue + diabetes = acromegaly.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p029b",
+    "b4-p029c-154",
+    "b4-p030a-157"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman with newly diagnosed severe OSA lists several complaints from the last year. Which one is NOT explained by her sleep disorder and needs a separate assessment?",
+   "correct": "Ringing in both ears",
+   "wrong": [
+    {
+     "t": "Passing urine at night",
+     "why": "Nocturia is a recognised symptom of OSA."
+    },
+    {
+     "t": "Headache on waking",
+     "why": "Morning headache is a recognised symptom of OSA."
+    },
+    {
+     "t": "Poor short-term memory",
+     "why": "Cognitive deficits, including memory loss, are recognised in OSA."
+    }
+   ],
+   "why": "OSA causes both night and day symptoms: snoring, choking, nocturia, morning headache, sleepiness, poor memory and mood change. Tinnitus is not one of them.",
+   "key": "OSA symptoms include nocturia, morning headache, poor memory and mood change, but not tinnitus.",
+   "slides": [
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p116e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "In a sleep laboratory, a volunteer is in the last third of the night. The EEG shows sawtooth waves, the chin EMG is almost flat, and there are quick eye movements. When woken, he reports a vivid dream. Which sleep stage was recorded?",
+   "correct": "REM sleep",
+   "wrong": [
+    {
+     "t": "Stage N1",
+     "why": "N1 is the short transition from being awake to sleep, about 5-10% of the night."
+    },
+    {
+     "t": "Stage N2",
+     "why": "N2 is the largest part of sleep and is marked by sleep spindles and K complexes."
+    },
+    {
+     "t": "Stage N3",
+     "why": "N3 is deep slow wave sleep, found mostly in the first half of the night."
+    }
+   ],
+   "why": "Sawtooth waves, rapid eye movements, loss of muscle tone and vivid dreams all describe REM sleep. REM takes a larger share of the second half of the night.",
+   "key": "REM: sawtooth waves, atonia, vivid dreams, late night. N2: spindles and K complexes. N3: slow waves, early night.",
+   "slides": [
+    3,
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

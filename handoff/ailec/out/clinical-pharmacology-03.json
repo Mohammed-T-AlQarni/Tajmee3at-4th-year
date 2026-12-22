@@ -1,0 +1,529 @@
+{
+ "lecture_id": "clinical-pharmacology-03",
+ "title": "Antidiabetic drugs",
+ "slide_count": 38,
+ "questions": [
+  {
+   "stem": "A 24-year-old man who weighs 72 kg is newly diagnosed with type 1 diabetes. He is stable and will start basal-bolus insulin at the usual total dose of 0.5 units/kg/day. What is his starting daily dose of insulin glargine?",
+   "correct": "18 units",
+   "wrong": [
+    {
+     "t": "36 units",
+     "why": "This is his total daily dose; only half of it is basal insulin."
+    },
+    {
+     "t": "12 units",
+     "why": "This is one third of the total; the basal share is one half."
+    },
+    {
+     "t": "6 units",
+     "why": "This is the rapid-acting dose before each of three meals."
+    }
+   ],
+   "why": "The total daily dose is 0.5 x 72 = 36 units. Half of it is basal insulin and half is bolus insulin. The glargine dose is therefore 18 units, and the other 18 units are divided over the meals.",
+   "key": "Type 1: total = 0.5 x kg; half basal, half bolus. A quick way for basal: kg / 4.",
+   "slides": [
+    12,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p070a",
+    "sh-clinical-pharmacology-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old woman who weighs 60 kg has new type 1 diabetes. Her total insulin dose is 0.5 units/kg/day, and she eats three meals a day. Which prescription covers the glucose rise after her meals?",
+   "correct": "Bolus aspart, 5 units before each meal",
+   "wrong": [
+    {
+     "t": "Basal aspart, 10 units before each meal",
+     "why": "Aspart is a bolus insulin, and 10 units would mean 30 units a day for meals alone."
+    },
+    {
+     "t": "Bolus glargine, 5 units before each meal",
+     "why": "Glargine is a long-acting basal insulin; it targets the fasting glucose."
+    },
+    {
+     "t": "Basal glargine, 15 units before each meal",
+     "why": "15 units is her basal dose, but it is for the whole day and not for meals."
+    }
+   ],
+   "why": "Glucose after meals is controlled by prandial, or bolus, insulin, which is rapid or short acting. Her total dose is 30 units, and half of it, 15 units, is bolus. Divided over three meals this gives 5 units of aspart before each one.",
+   "key": "Meal insulin = bolus (prandial). Fasting insulin = basal.",
+   "slides": [
+    15,
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p071a",
+    "sh-clinical-pharmacology-01"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man with type 2 diabetes weighs 90 kg. He takes metformin, empagliflozin and semaglutide at full doses, but his A1C is 8.7%. Basal insulin glargine will be added. Which starting daily dose fits the AACE weight-based range for his A1C?",
+   "correct": "18 units",
+   "wrong": [
+    {
+     "t": "9 units",
+     "why": "This is 0.1 units/kg, which is for an A1C below 8%."
+    },
+    {
+     "t": "36 units",
+     "why": "This is 0.4 units/kg, above the starting range, with a risk of hypoglycemia."
+    },
+    {
+     "t": "45 units",
+     "why": "This is 0.5 units/kg, the total daily dose used to start type 1 diabetes."
+    }
+   ],
+   "why": "In type 2 diabetes the basal starting dose depends on the A1C. Below 8% it is 0.1-0.2 units/kg, and above 8% it is 0.2-0.3 units/kg. For 90 kg and an A1C of 8.7% the range is 18-27 units, and the dose is then titrated every 2-5 days.",
+   "key": "Type 2 basal start: A1C <8% = 0.1-0.2 units/kg; A1C >8% = 0.2-0.3 units/kg.",
+   "slides": [
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p251b",
+    "b12-p243e"
+   ],
+   "note": "The ADA standards use a simpler start: 10 units a day or 0.1-0.2 units/kg. A past question used that rule, so read which rule the stem gives."
+  },
+  {
+   "stem": "A 45-year-old man uses an insulin that is clear and has an onset of 30-60 minutes. He was told to inject it 30 minutes before meals, and its effect lasts about 4-6 hours. Which insulin does he use?",
+   "correct": "Regular",
+   "wrong": [
+    {
+     "t": "Aspart",
+     "why": "It starts within 15-30 minutes and is given about 15 minutes before the meal."
+    },
+    {
+     "t": "NPH",
+     "why": "It is cloudy, starts after 1-2 hours and lasts 10-20 hours."
+    },
+    {
+     "t": "Detemir",
+     "why": "It is a long-acting basal insulin and is not timed with meals."
+    }
+   ],
+   "why": "The onset of 30-60 minutes identifies short-acting regular insulin. It peaks at 2-3 hours, so it must be injected 30 minutes before eating. Rapid-acting insulins start sooner and last a shorter time.",
+   "key": "Regular insulin: onset 30-60 min, peak 2-3 h, duration 4-6 h.",
+   "slides": [
+    14,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252b-23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old nurse with changing work shifts often injects her basal insulin many hours late. Her doctor wants a basal insulin without a peak whose effect can last longer than one full day. Which insulin is the best choice?",
+   "correct": "Degludec",
+   "wrong": [
+    {
+     "t": "Glargine",
+     "why": "It is also nearly peakless, but it lasts only about 24 hours."
+    },
+    {
+     "t": "Detemir",
+     "why": "It lasts 6-24 hours and has a peak at 6-8 hours."
+    },
+    {
+     "t": "NPH",
+     "why": "It is cloudy, peaks at 4-8 hours and lasts 10-20 hours."
+    }
+   ],
+   "why": "She needs the longest cover, so that a late dose does not leave a gap. Degludec lasts 24-42 hours and has no clear peak. Glargine is the closest alternative, but its effect ends at about 24 hours.",
+   "key": "Longest insulin: degludec, up to about 42 hours.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p252b-24"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman with type 1 diabetes uses glargine at night and lispro before each meal. For one week her fasting and pre-lunch glucose values have been 95-125 mg/dL, but her pre-dinner values are 210-240 mg/dL. Which dose should be increased?",
+   "correct": "Lispro before lunch",
+   "wrong": [
+    {
+     "t": "Lispro before dinner",
+     "why": "This dose controls the post-dinner and bedtime glucose."
+    },
+    {
+     "t": "Lispro before breakfast",
+     "why": "This dose controls the post-breakfast and pre-lunch glucose, which is normal."
+    },
+    {
+     "t": "Glargine at night",
+     "why": "This dose controls the fasting glucose, which is at goal."
+    }
+   ],
+   "why": "Look at which insulin is working before the abnormal reading. The glucose after lunch and before dinner is controlled by the rapid-acting dose given before lunch. The fasting value is normal, so the basal dose is right.",
+   "key": "High pre-dinner glucose: change the pre-lunch rapid insulin. High fasting glucose: change the basal insulin.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man with type 1 diabetes takes 50 units of insulin a day in total. His glucose before lunch is 208 mg/dL and his target is 100 mg/dL. He will eat 60 g of carbohydrate. How much rapid-acting insulin should he inject?",
+   "correct": "9 units",
+   "wrong": [
+    {
+     "t": "6 units",
+     "why": "This covers the carbohydrate only and leaves the high glucose uncorrected."
+    },
+    {
+     "t": "3 units",
+     "why": "This corrects the high glucose only and does not cover the meal."
+    },
+    {
+     "t": "12 units",
+     "why": "This is more than the calculated need and may cause hypoglycemia."
+    }
+   ],
+   "why": "Carbohydrate ratio: 500/50 = 10 g for each unit, so 60 g needs 6 units. Correction factor: 1800/50 = 36 mg/dL for each unit, and he is 108 mg/dL above target, so he needs 3 units. The total is 9 units.",
+   "key": "Rapid insulin: 500/TDD for carbohydrate + 1800/TDD for correction (1500 for regular insulin).",
+   "slides": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man with type 2 diabetes and heart failure with an ejection fraction of 30% takes metformin. His A1C is 7.4% and eGFR is 66 mL/min. Which drug should be added, whatever his A1C is, because of the heart failure?",
+   "correct": "Empagliflozin",
+   "wrong": [
+    {
+     "t": "Pioglitazone",
+     "why": "It causes fluid retention and can start or worsen heart failure."
+    },
+    {
+     "t": "Glimepiride",
+     "why": "It lowers glucose, but it has no heart failure benefit and causes hypoglycemia."
+    },
+    {
+     "t": "Sitagliptin",
+     "why": "It has a small effect on A1C and is not the choice for heart failure."
+    }
+   ],
+   "why": "Heart failure decides the drug, not the A1C. In the high-risk algorithm, an SGLT2 inhibitor is the choice for type 2 diabetes with heart failure, independent of the glucose target. GLP-1 agonists are first for atherosclerotic disease or stroke.",
+   "key": "Type 2 diabetes + heart failure: SGLT2 inhibitor.",
+   "slides": [
+    33,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p245a",
+    "b4-p010b",
+    "sh-clinical-pharmacology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old woman with type 2 diabetes also takes furosemide. Ten days after a new diabetes tablet was added, she passes more urine, is thirsty and feels dizzy on standing. Blood pressure is 94/58 mm Hg and glucose is 132 mg/dL. Which new drug is the most likely cause?",
+   "correct": "Dapagliflozin",
+   "wrong": [
+    {
+     "t": "Linagliptin",
+     "why": "Its side effects are pancreatitis, joint pain and upper respiratory infection."
+    },
+    {
+     "t": "Pioglitazone",
+     "why": "It causes fluid retention and edema, the opposite of this picture."
+    },
+    {
+     "t": "Glimepiride",
+     "why": "Its main problem is hypoglycemia, and her glucose is normal."
+    }
+   ],
+   "why": "She has signs of volume depletion with a normal glucose. SGLT2 inhibitors make the kidney lose glucose, and water follows it. Hypotension and dehydration are therefore important side effects, mainly in elderly patients who also take a diuretic.",
+   "key": "SGLT2 inhibitor: watch for dehydration and hypotension.",
+   "slides": [
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "f4-p070b",
+    "sh-clinical-pharmacology-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman with type 2 diabetes takes canagliflozin and metformin. After two days of poor intake she has vomiting and deep breathing. Glucose is 172 mg/dL, pH 7.12, bicarbonate 9 mmol/L, ketones strongly positive and lactate normal. What is the most likely diagnosis?",
+   "correct": "Euglycemic diabetic ketoacidosis",
+   "wrong": [
+    {
+     "t": "Metformin-associated lactic acidosis",
+     "why": "This is rare, and the lactate would be high; hers is normal."
+    },
+    {
+     "t": "Hyperosmolar hyperglycemic state",
+     "why": "This gives very high glucose with little or no ketosis."
+    },
+    {
+     "t": "Classic diabetic ketoacidosis",
+     "why": "This has ketones and acidosis too, but the glucose is clearly high."
+    }
+   ],
+   "why": "She has a ketoacidosis with an almost normal glucose. This is a known side effect of SGLT2 inhibitors, because glucose is lost in the urine while ketones still build up. The near-normal glucose can delay the diagnosis.",
+   "key": "SGLT2 inhibitor + acidosis + ketones + near-normal glucose = euglycemic DKA.",
+   "slides": [
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "f4-p070b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old woman with type 2 diabetes and a BMI of 38 kg/m² takes metformin at full dose. Her A1C is 9.4%. She accepts a weekly injection and wants the drug with the largest expected fall in A1C. Which one should be chosen?",
+   "correct": "Tirzepatide",
+   "wrong": [
+    {
+     "t": "Dulaglutide",
+     "why": "This GLP-1 agonist lowers A1C by about 1-1.5%."
+    },
+    {
+     "t": "Exenatide",
+     "why": "This GLP-1 agonist lowers A1C by about 1-1.5%."
+    },
+    {
+     "t": "Liraglutide",
+     "why": "This GLP-1 agonist lowers A1C by about 1-1.5%."
+    }
+   ],
+   "why": "Tirzepatide acts on two receptors, GIP and GLP-1, while the other drugs act on GLP-1 only. It lowers A1C by 2-2.3%, the largest fall in the drug list. It also suits obesity.",
+   "key": "Largest A1C fall: tirzepatide, 2-2.3%.",
+   "slides": [
+    31,
+    32,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p250b",
+    "sh-clinical-pharmacology-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man with type 2 diabetes has heart failure and becomes breathless on walking a few steps (NYHA class III). He takes metformin, and his A1C is 8.1%. Which drug is contraindicated as the next treatment?",
+   "correct": "Pioglitazone",
+   "wrong": [
+    {
+     "t": "Empagliflozin",
+     "why": "This SGLT2 inhibitor is the preferred drug in heart failure."
+    },
+    {
+     "t": "Semaglutide",
+     "why": "This GLP-1 agonist can be added in heart failure if the goal is not reached."
+    },
+    {
+     "t": "Repaglinide",
+     "why": "It causes hypoglycemia and weight gain, but it is not contraindicated in heart failure."
+    }
+   ],
+   "why": "Thiazolidinediones cause weight gain and edema by fluid retention. They can start heart failure or make it worse, so they are contraindicated in class III and IV. Empagliflozin would be the best choice for this man.",
+   "key": "Pioglitazone or rosiglitazone: contraindicated in NYHA class III-IV heart failure.",
+   "slides": [
+    29,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p245a",
+    "b4-p010b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man has had type 2 diabetes for 15 years and takes metformin. His eGFR has fallen slowly and is 26 mL/min on two tests. He feels well, and his A1C is 7.3%. What should be done with the metformin?",
+   "correct": "Stop it, as eGFR is below 30 mL/min",
+   "wrong": [
+    {
+     "t": "Continue it, as his A1C is near goal",
+     "why": "Good glucose control does not remove the risk at this kidney function."
+    },
+    {
+     "t": "Stop it only if lactate becomes high",
+     "why": "The drug is stopped to prevent lactic acidosis, not after it has appeared."
+    },
+    {
+     "t": "Continue it until eGFR is below 15 mL/min",
+     "why": "The limit for metformin is 30 mL/min, not 15."
+    }
+   ],
+   "why": "Metformin is cleared by the kidney, so renal function must be monitored. It is contraindicated when the eGFR is below 30 mL/min, because it can accumulate and cause lactic acidosis. This is rare, but it can be prevented.",
+   "key": "Metformin: contraindicated if eGFR <30 mL/min.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man is found to have type 2 diabetes with an A1C of 7.1%. He has no cardiovascular, kidney or cerebrovascular disease, and his kidney function is normal. Together with lifestyle changes, which drug should be started first?",
+   "correct": "Metformin",
+   "wrong": [
+    {
+     "t": "Glimepiride",
+     "why": "It lowers A1C well, but it causes hypoglycemia and weight gain and is not first."
+    },
+    {
+     "t": "Sitagliptin",
+     "why": "It is a weaker drug (0.5-1%) and is an alternative, not the first choice."
+    },
+    {
+     "t": "Pioglitazone",
+     "why": "It causes weight gain and edema and is used later or when cost matters."
+    }
+   ],
+   "why": "He has no heart failure, atherosclerotic disease, stroke or kidney disease, so the glucose-centered pathway applies. It begins with lifestyle changes and metformin if appropriate. Metformin lowers A1C by 1.5-2% and does not increase insulin secretion.",
+   "key": "Type 2 diabetes with no special comorbidity: lifestyle + metformin.",
+   "slides": [
+    26,
+    34,
+    36
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p013a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 76-year-old woman with type 2 diabetes takes one oral drug. She skipped lunch and was found confused with a glucose of 41 mg/dL. She has also gained 4 kg since she started this drug. How does the drug lower blood glucose?",
+   "correct": "It stimulates insulin release from beta cells",
+   "wrong": [
+    {
+     "t": "It reduces glucose output from the liver",
+     "why": "This is metformin, which alone rarely causes hypoglycemia or weight gain."
+    },
+    {
+     "t": "It blocks glucose reabsorption in the kidney",
+     "why": "This is an SGLT2 inhibitor, which causes weight loss."
+    },
+    {
+     "t": "It activates PPAR-gamma in muscle and fat",
+     "why": "This is a thiazolidinedione; weight rises, but hypoglycemia is not typical."
+    }
+   ],
+   "why": "Hypoglycemia after a missed meal, together with weight gain, suggests a sulfonylurea such as glimepiride. It stimulates the beta cells directly, even when glucose is not high. Meglitinides work in the same way and have the same two side effects.",
+   "key": "Sulfonylureas and meglitinides: hypoglycemia + weight gain, by direct beta-cell stimulation.",
+   "slides": [
+    26,
+    27,
+    28,
+    29,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old man with type 2 diabetes had an ischemic stroke 3 months ago. His BMI is 33 kg/m², eGFR is 80 mL/min, and he has no heart failure. He takes metformin. Which drug should be added to lower his risk after the stroke?",
+   "correct": "Semaglutide",
+   "wrong": [
+    {
+     "t": "Sitagliptin",
+     "why": "A DPP-4 inhibitor raises natural GLP-1 a little, but it is not on the stroke pathway."
+    },
+    {
+     "t": "Glimepiride",
+     "why": "It has no protective role after stroke and should be avoided in obesity."
+    },
+    {
+     "t": "Repaglinide",
+     "why": "It causes weight gain and hypoglycemia and has no protective role after stroke."
+    }
+   ],
+   "why": "In the complications-based algorithm, stroke or TIA leads to a GLP-1 receptor agonist or pioglitazone. He is obese, so semaglutide fits best because it also reduces weight. This choice does not depend on his A1C.",
+   "key": "After stroke/TIA: GLP-1 agonist or pioglitazone. Heart failure: SGLT2 inhibitor. CKD: SGLT2 inhibitor or GLP-1 agonist.",
+   "slides": [
+    31,
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 51-year-old man has new type 2 diabetes with 6 weeks of thirst, frequent urination and weight loss. Glucose is 368 mg/dL and A1C is 11.9%. There is no ketosis and his pH is normal. Which treatment should be part of his first regimen?",
+   "correct": "Basal insulin",
+   "wrong": [
+    {
+     "t": "Oral sitagliptin",
+     "why": "A drop of 0.5-1% is far too small for an A1C of 11.9%."
+    },
+    {
+     "t": "Oral glimepiride",
+     "why": "Other agents are likely to be ineffective while glucose toxicity is present."
+    },
+    {
+     "t": "Oral empagliflozin",
+     "why": "It would increase his fluid loss and is not enough for severe hyperglycemia."
+    }
+   ],
+   "why": "His A1C is above 10%, his glucose is above 300 mg/dL, and he has symptoms. This severe hyperglycemia needs basal insulin, with or without prandial insulin or a GLP-1 agonist. Oral drugs can be added after glucose toxicity has resolved.",
+   "key": "A1C >10% or glucose >300 mg/dL with symptoms: start basal insulin.",
+   "slides": [
+    35,
+    36,
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman has taken the same diabetes tablet for 9 years. She now has numbness of both feet, a hemoglobin of 10.1 g/dL and an MCV of 112 fL (80-100). Her A1C has always been near 6.5%. Which drug is the most likely cause?",
+   "correct": "Metformin",
+   "wrong": [
+    {
+     "t": "Glipizide",
+     "why": "Sulfonylureas cause hypoglycemia and weight gain, not a vitamin deficiency."
+    },
+    {
+     "t": "Linagliptin",
+     "why": "DPP-4 inhibitors cause joint pain and pancreatitis, not macrocytosis."
+    },
+    {
+     "t": "Pioglitazone",
+     "why": "It causes edema and heart failure, not macrocytic anemia with numbness."
+    }
+   ],
+   "why": "Numb feet and macrocytic anemia suggest vitamin B12 deficiency. Long use of metformin is a known cause, so the B12 level should be monitored. The good A1C makes simple diabetic neuropathy less likely.",
+   "key": "Long-term metformin: check vitamin B12.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

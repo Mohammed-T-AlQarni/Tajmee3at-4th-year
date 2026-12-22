@@ -1,0 +1,449 @@
+{
+ "lecture_id": "gastroenterology-02",
+ "title": "GI bleeding",
+ "slide_count": 30,
+ "questions": [
+  {
+   "stem": "A 68-year-old man has vomited fresh blood three times and passed black stool since this morning. He is pale and drowsy. BP is 82/50 mmHg and pulse 128/min. What is the most appropriate first step?",
+   "correct": "Two large-bore IV lines and normal saline boluses",
+   "wrong": [
+    {
+     "t": "Urgent upper endoscopy with injection therapy",
+     "why": "Endoscopy finds and treats the lesion, but it comes after the patient is resuscitated."
+    },
+    {
+     "t": "Nasogastric tube to confirm an upper GI source",
+     "why": "The hematemesis already proves an upper source, and the tube does not treat shock."
+    },
+    {
+     "t": "IV octreotide infusion in a monitored bed",
+     "why": "This helps in variceal bleeding, but it does not replace the lost volume and needs IV access first."
+    }
+   ],
+   "why": "He is in hemorrhagic shock. Treatment of every GI bleed starts with resuscitation: two large-bore cannulas (ideally 18-gauge), fluids if hypotensive and blood if anemic. Finding the source comes next.",
+   "key": "Unstable GI bleed: 2 large-bore IV lines + fluids first, endoscopy after.",
+   "slides": [
+    23,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p054c",
+    "b3-p054g",
+    "b3-p055c",
+    "b12-p043e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has osteoarthritis and takes naproxen every day. He has had burning upper abdominal pain for a month and today vomited coffee-ground material. He is stable, with epigastric tenderness and no stigmata of liver disease. What is the most likely source?",
+   "correct": "Peptic ulcer disease",
+   "wrong": [
+    {
+     "t": "Esophageal varices",
+     "why": "These need portal hypertension. He has no signs of chronic liver disease, and variceal blood is usually fresh and large in amount."
+    },
+    {
+     "t": "Mallory-Weiss tear",
+     "why": "This follows repeated retching or vomiting before the blood appears."
+    },
+    {
+     "t": "Carcinoma of the stomach",
+     "why": "This is a less common cause. Weight loss and early fullness would be expected."
+    }
+   ],
+   "why": "NSAID use, epigastric pain and epigastric tenderness point to a peptic ulcer. It is also the first cause on the upper GI bleeding list. Coffee-ground vomit is blood that has been changed by gastric acid.",
+   "key": "Peptic ulcer disease is the most common cause of upper GI bleeding; always ask about NSAIDs and aspirin.",
+   "slides": [
+    4,
+    6,
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p033b",
+    "b3-p035b",
+    "b3-p039a-7",
+    "sh-gastroenterology-09"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man drank a large amount of alcohol at a party. He vomited food many times overnight, and the last two vomits contained bright red blood. He has no liver disease and takes no medicines. BP is 122/76 mmHg and pulse 88/min. What is the most likely diagnosis?",
+   "correct": "Mallory-Weiss tear",
+   "wrong": [
+    {
+     "t": "Bleeding gastric ulcer",
+     "why": "Ulcer bleeding is not usually preceded by many vomits without blood, and he has no ulcer pain or NSAID use."
+    },
+    {
+     "t": "Esophageal variceal bleed",
+     "why": "One night of drinking does not cause varices. These need cirrhosis with portal hypertension."
+    },
+    {
+     "t": "Severe reflux esophagitis",
+     "why": "This gives long-standing heartburn and usually slow, small bleeding."
+    }
+   ],
+   "why": "The order of events is the clue: repeated vomiting first, blood later. Forceful vomiting tears the mucosa near the junction of the esophagus and stomach. Alcohol is the usual setting.",
+   "key": "Repeated vomiting (often after alcohol), THEN blood = Mallory-Weiss tear.",
+   "slides": [
+    4,
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p055b",
+    "b3-p055d",
+    "b3-p040a-78"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old man with hepatitis C cirrhosis has sudden, large-volume hematemesis. He has spider nevi and splenomegaly. Resuscitation has started and endoscopy is being arranged. Which drug should be started now to reduce the pressure in the portal system?",
+   "correct": "IV octreotide",
+   "wrong": [
+    {
+     "t": "IV pantoprazole",
+     "why": "A PPI reduces acid and helps ulcer bleeding. It does not change portal pressure."
+    },
+    {
+     "t": "Oral propranolol",
+     "why": "It lowers portal pressure, but it is for prevention. A beta blocker is not started during an active bleed."
+    },
+    {
+     "t": "IV vitamin K",
+     "why": "This corrects a prolonged PT due to vitamin K deficiency and has no effect on portal pressure."
+    }
+   ],
+   "why": "Hematemesis with stigmata of chronic liver disease is variceal until proven otherwise. Octreotide and terlipressin constrict the splanchnic vessels, so less blood enters the portal system. Octreotide is added to endoscopic treatment and reduces rebleeding.",
+   "key": "Acute variceal bleed: octreotide or terlipressin + endoscopic therapy.",
+   "slides": [
+    24,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p053a-119",
+    "b3-p049e",
+    "sh-gastroenterology-05"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman with cirrhosis has large esophageal varices on a screening endoscopy. She has never bled. BP is 118/74 mmHg and pulse 82/min. Which drug is best to reduce the risk of a first bleed?",
+   "correct": "Propranolol",
+   "wrong": [
+    {
+     "t": "Terlipressin",
+     "why": "This is an IV splanchnic vasoconstrictor for active variceal bleeding."
+    },
+    {
+     "t": "Octreotide",
+     "why": "This is an IV infusion for an acute bleed, not for long-term prevention."
+    },
+    {
+     "t": "Omeprazole",
+     "why": "A PPI does not lower portal pressure, so it does not prevent a first variceal bleed."
+    }
+   ],
+   "why": "She has varices that have not bled, so the aim is primary prevention. Propranolol lowers portal pressure and is given for this purpose. The vasoconstrictors octreotide and terlipressin are for the acute bleed.",
+   "key": "Varices, never bled = propranolol. Varices, bleeding now = octreotide or terlipressin + banding.",
+   "slides": [
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-gastroenterology-06"
+   ],
+   "note": "The slide says that propranolol is used only for primary prevention. Baveno VII also advises a non-selective beta blocker together with band ligation to prevent rebleeding, and the Shaikah point says the same."
+  },
+  {
+   "stem": "A 48-year-old man with cirrhosis has a variceal bleed. Octreotide has been given, and band ligation was done twice in 24 hours, but he is still bleeding. What is the most appropriate next treatment?",
+   "correct": "Transjugular intrahepatic portosystemic shunt",
+   "wrong": [
+    {
+     "t": "Surgical under-running of the bleeding vessel",
+     "why": "This operation is for a bleeding duodenal ulcer that did not respond to medical treatment."
+    },
+    {
+     "t": "Partial gastrectomy with wedge excision",
+     "why": "These operations are for non-variceal lesions, such as gastric ulcer or gastric malignancy."
+    },
+    {
+     "t": "Oral propranolol with a higher target dose",
+     "why": "This is for prevention. It does not stop an active bleed and can worsen the hypotension."
+    }
+   ],
+   "why": "Drugs and endoscopy have both failed. TIPS makes a channel between a hepatic vein and a portal vein branch, so the portal pressure falls and the varices stop bleeding. A Sengstaken-Blakemore tube can hold the bleeding for a short time while this is arranged.",
+   "key": "Variceal bleeding after failed drugs + endoscopy = TIPS (balloon tamponade only as a bridge).",
+   "slides": [
+    28,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p049e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman had melena and a BP of 90/60 mmHg. After IV fluids and one unit of blood, her BP is 118/70 mmHg and pulse 86/min. Which test is best to find the source and treat it?",
+   "correct": "Upper GI endoscopy",
+   "wrong": [
+    {
+     "t": "Barium meal study",
+     "why": "Barium has no role in acute upper GI bleeding. It cannot treat, and it hides the view at later endoscopy."
+    },
+    {
+     "t": "Capsule endoscopy",
+     "why": "This looks at the small bowel when other tests are negative. It cannot treat a lesion."
+    },
+    {
+     "t": "Mesenteric angiography",
+     "why": "This is used when endoscopy fails or cannot be done because of heavy bleeding."
+    }
+   ],
+   "why": "She is now stable, so the source should be found. EGD is the test of choice for upper GI bleeding because it can both identify and treat the lesion. It is generally recommended within 24 hours.",
+   "key": "Upper GI bleed: resuscitate, then EGD within 24 hours. No barium.",
+   "slides": [
+    19,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p036a",
+    "b3-p054c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old man has a bleeding duodenal ulcer, which was injected and coagulated at endoscopy. Which drug should be given now to reduce the risk of recurrent bleeding?",
+   "correct": "IV pantoprazole",
+   "wrong": [
+    {
+     "t": "Oral misoprostol",
+     "why": "This prostaglandin analogue helps to prevent NSAID ulcers. It is not used to prevent rebleeding from an active ulcer."
+    },
+    {
+     "t": "IV octreotide",
+     "why": "This is mainly for variceal bleeding, where the portal pressure must be reduced."
+    },
+    {
+     "t": "Oral sucralfate",
+     "why": "This coats the ulcer base, but it is too weak to protect a fresh clot."
+    }
+   ],
+   "why": "A clot is unstable in acid. A proton pump inhibitor, given as an 80 mg IV bolus and then 8 mg per hour, speeds up the resolution of bleeding and reduces recurrence after endoscopic treatment.",
+   "key": "Ulcer bleed = IV PPI (80 mg bolus, then 8 mg/h). Variceal bleed = octreotide.",
+   "slides": [
+    19,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p033c",
+    "sh-gastroenterology-10"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man with hypertension has passed a large amount of bright red blood from the rectum twice today, without abdominal pain. His weight is stable, he has no fever, and his bowel habit had been normal. What is the most likely cause?",
+   "correct": "Diverticulosis",
+   "wrong": [
+    {
+     "t": "Ischemic colitis",
+     "why": "This usually starts with sudden cramping pain, and then bloody diarrhea follows."
+    },
+    {
+     "t": "Infectious colitis",
+     "why": "Fever, cramps and diarrhea would be expected."
+    },
+    {
+     "t": "Colorectal cancer",
+     "why": "This gives slow or hidden blood loss, a change in bowel habit and weight loss."
+    }
+   ],
+   "why": "Painless, sudden and heavy fresh rectal bleeding in an older person is typical of diverticular bleeding. Diverticulosis is also the first cause on the lower GI bleeding list.",
+   "key": "Elderly + painless large hematochezia = diverticulosis, the most common cause of lower GI bleeding.",
+   "slides": [
+    5,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p055a",
+    "b3-p054d",
+    "b3-p054f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old woman has passed fresh red blood with her stool for 2 days. She is stable after 1 L of normal saline. There is no hematemesis, and the nasogastric aspirate contains clear bile. What is the best test to find the source?",
+   "correct": "Colonoscopy",
+   "wrong": [
+    {
+     "t": "Sigmoidoscopy",
+     "why": "This shows only the distal colon and misses sources further up, such as right-sided angioectasia."
+    },
+    {
+     "t": "CT abdomen",
+     "why": "This can show a mass, but it often misses mucosal lesions and does not allow treatment."
+    },
+    {
+     "t": "Upper endoscopy",
+     "why": "This is right for a suspected upper bleed. Her aspirate has bile without blood, and she is stable."
+    }
+   ],
+   "why": "Hematochezia in a stable patient with a clear, bile-stained aspirate points to a lower source. Colonoscopy is the best method for detecting lower GI bleeding, and it can also treat the lesion.",
+   "key": "Lower GI bleed: colonoscopy is the best test, after resuscitation.",
+   "slides": [
+    16,
+    21,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p043d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man arrives 30 minutes after the start of heavy hematemesis. BP is 88/54 mmHg and pulse 126/min. His hemoglobin is 13.9 g/dL (normal 13.5-17.5). How should this hemoglobin be interpreted?",
+   "correct": "It is falsely reassuring, as it lags behind the blood loss",
+   "wrong": [
+    {
+     "t": "It shows that the blood loss so far has been small",
+     "why": "His hypotension and tachycardia show a large loss. Vital signs count more than the first hemoglobin."
+    },
+    {
+     "t": "It proves that he had polycythemia before the bleed",
+     "why": "Previous polycythemia can mislead, but a single normal value does not prove it."
+    },
+    {
+     "t": "It is falsely high because of hemodilution by saline",
+     "why": "Dilution by IV fluids lowers the hemoglobin and hematocrit. It does not raise them."
+    }
+   ],
+   "why": "In the first hours red cells and plasma are lost together, so the concentration does not change. The value falls only when fluid moves into the vessels or is given IV. The first hematocrit may also mislead in people with previous anemia or polycythemia.",
+   "key": "A normal first Hb or hematocrit does not exclude a major bleed.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman with a bleeding ulcer has had 2 L of normal saline. BP is 96/60 mmHg and pulse 114/min. Hemoglobin is 6.3 g/dL, platelets 210,000/mm3 and INR 1.0. What should she receive next?",
+   "correct": "Packed red blood cells",
+   "wrong": [
+    {
+     "t": "Fresh frozen plasma",
+     "why": "This replaces clotting factors when the PT or INR is high. Her INR is normal."
+    },
+    {
+     "t": "Platelet concentrate",
+     "why": "This is considered when platelets are below 50,000/mm3. Hers are normal."
+    },
+    {
+     "t": "Human albumin 20%",
+     "why": "This expands the volume but does not carry oxygen, which is what she needs."
+    }
+   ],
+   "why": "She has severe anemia from acute blood loss. A hemoglobin of 8 g/dL or less after acute bleeding usually needs blood, and each unit raises it by about 1 g/dL. Plasma and platelets are for coagulopathy, low platelets or a massive bleed.",
+   "key": "Acute GI bleed: red cells if Hb is 8 or less; platelets if below 50,000; FFP if the PT is high.",
+   "slides": [
+    13,
+    14,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide uses 8 g/dL or less. The ACG 2021 guideline for upper GI bleeding uses a restrictive threshold of 7 g/dL (8 g/dL in patients with cardiovascular disease). She needs blood by both. The slide also writes the rise per unit as 1 mg/dL; it should be 1 g/dL."
+  },
+  {
+   "stem": "A 62-year-old man has melena and dizziness. A nasogastric tube is well placed in the stomach, and the aspirate is clear with no blood or bile. Endoscopy later shows a bleeding ulcer. Which situation best explains the clear aspirate?",
+   "correct": "Duodenal ulcer with pylorospasm",
+   "wrong": [
+    {
+     "t": "Gastric ulcer with slow bleeding",
+     "why": "This blood stays in the stomach, where the tube lies, so the aspirate is usually bloody or like coffee grounds."
+    },
+    {
+     "t": "Esophageal ulcer with reflux",
+     "why": "Blood from the esophagus runs down into the stomach and would be aspirated."
+    },
+    {
+     "t": "Gastric ulcer with pylorospasm",
+     "why": "A closed pylorus would keep the blood in the stomach, so the aspirate would be bloody."
+    }
+   ],
+   "why": "Nasogastric aspiration is only about 80% sensitive for an active upper GI bleed. If the pylorus is in spasm or blocked, blood from the duodenum cannot reflux into the stomach. The absence of bile in the aspirate is a sign that this has happened.",
+   "key": "A clear NG aspirate does not exclude an upper GI bleed: the source may be duodenal.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old man passes sticky, black, foul-smelling stool for 2 days. He takes no iron or bismuth. Which site is the most likely source of the bleeding?",
+   "correct": "The duodenal bulb",
+   "wrong": [
+    {
+     "t": "The sigmoid colon",
+     "why": "Bleeding here gives fresh red blood, because it has no time to be changed."
+    },
+    {
+     "t": "The splenic flexure",
+     "why": "This is distal to the ligament of Treitz. The blood is usually red or maroon."
+    },
+    {
+     "t": "The lower rectum",
+     "why": "This gives bright red blood on the stool or on the toilet paper."
+    }
+   ],
+   "why": "This is melena: blood that has stayed in the gut long enough to be digested. It usually means a source proximal to the ligament of Treitz, which is the border between upper and lower GI bleeding.",
+   "key": "Melena = usually above the ligament of Treitz (upper GI bleed). Hematochezia = usually lower.",
+   "slides": [
+    3,
+    6,
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p054b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old woman has vomited many times a day for 4 days and now has streaks of blood in the vomit. Her mouth is dry and she feels weak. Which set of blood results is most likely?",
+   "correct": "Low potassium with metabolic alkalosis",
+   "wrong": [
+    {
+     "t": "Low potassium with metabolic acidosis",
+     "why": "This is the picture of diarrhea, where bicarbonate is lost from the bowel."
+    },
+    {
+     "t": "High potassium with metabolic acidosis",
+     "why": "This is seen in renal failure or diabetic ketoacidosis."
+    },
+    {
+     "t": "High potassium with metabolic alkalosis",
+     "why": "Alkalosis and vomiting both lower potassium, so this pair does not fit."
+    }
+   ],
+   "why": "Repeated vomiting loses gastric acid, so the blood becomes alkaline. Potassium and sodium are also lost. This is why an ABG and electrolytes are checked in patients with GI bleeding who have been vomiting.",
+   "key": "Repeated vomiting = hypokalemia, hyponatremia, metabolic alkalosis.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "lecture_id": "thoracic-surgery-02",
+ "title": "Chest trauma and assessment of breathing post trauma",
+ "slide_count": 86,
+ "questions": [
+  {
+   "stem": "A 29-year-old man arrives after a motor vehicle collision. BP is 75/45 mmHg, HR 135 and SpO2 78%. The right chest is hyper-resonant with absent breath sounds, and the trachea is shifted to the left. What is the most important next step?",
+   "correct": "Right needle decompression",
+   "wrong": [
+    {
+     "t": "Urgent portable chest X-ray",
+     "why": "The diagnosis is clinical; waiting for an image can lead to cardiac arrest."
+    },
+    {
+     "t": "Rapid intubation and ventilation",
+     "why": "Positive pressure pushes more air into the pleura and makes tension worse before decompression."
+    },
+    {
+     "t": "Urgent pericardiocentesis",
+     "why": "Tamponade also gives shock and distended veins, but the breath sounds are equal and percussion is normal."
+    }
+   ],
+   "why": "Hyper-resonance, absent breath sounds, a shifted trachea and shock mean a right tension pneumothorax. The trapped air pushes the mediastinum and reduces cardiac output. Air is released first with a needle, and then a chest tube is inserted as the definitive treatment.",
+   "key": "Tension pneumothorax: needle first (no X-ray), then chest tube.",
+   "slides": [
+    21,
+    22,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p035b",
+    "b12-p020b",
+    "sh-thoracic-surgery-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old man was stabbed near the left border of the sternum. BP is 80/60 mmHg and HR 130. The neck veins are distended and the heart sounds are difficult to hear. Breath sounds are equal and the percussion note is normal on both sides. What is the diagnosis?",
+   "correct": "Cardiac tamponade",
+   "wrong": [
+    {
+     "t": "Tension pneumothorax",
+     "why": "It also gives shock and distended veins, but one side would be hyper-resonant with absent breath sounds."
+    },
+    {
+     "t": "Massive hemothorax",
+     "why": "One side would be dull with absent breath sounds, and the neck veins are usually flat."
+    },
+    {
+     "t": "Myocardial contusion",
+     "why": "This follows blunt trauma to the sternum and gives arrhythmia and raised enzymes."
+    }
+   ],
+   "why": "Distended neck veins, muffled heart sounds and hypotension form Beck's triad. A stab wound near the heart fills the pericardium with blood, and only about 150 mL can kill. Equal breath sounds exclude the pleural causes.",
+   "key": "Beck's triad: distended neck veins + muffled heart sounds + hypotension = tamponade.",
+   "slides": [
+    25,
+    26,
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p024a-4",
+    "b12-p037c-32",
+    "b12-p031a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has traumatic cardiac tamponade. Pericardiocentesis improves his blood pressure, but two hours later the effusion collects again and he becomes hypotensive. Which procedure gives more definitive drainage?",
+   "correct": "Pericardial window",
+   "wrong": [
+    {
+     "t": "Repeat pericardiocentesis",
+     "why": "It gives quick relief, but the recurrence rate is high, as already seen here."
+    },
+    {
+     "t": "Tube thoracostomy",
+     "why": "This drains the pleural space and not the pericardium."
+    },
+    {
+     "t": "Needle thoracostomy",
+     "why": "This is for a tension pneumothorax; it does not reach the pericardial sac."
+    }
+   ],
+   "why": "A needle removes the blood for a short time, but clots block it and bleeding continues. A pericardial window is a surgical opening that lets blood drain and allows the surgeon to look for the source.",
+   "key": "Pericardiocentesis = temporary with high recurrence; pericardial window = definitive drainage.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p037b-23"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old man has a 4 cm open wound in the left chest wall after an industrial accident. Air is sucked in through the wound with each breath. No chest tube is available at the scene. What is the best first-aid treatment?",
+   "correct": "Dressing taped on three sides",
+   "wrong": [
+    {
+     "t": "Dressing taped on all four sides",
+     "why": "This stops air entry but also traps air, so a tension pneumothorax can develop."
+    },
+    {
+     "t": "Needle inserted near the wound",
+     "why": "This is for tension pneumothorax and does not close the open wound."
+    },
+    {
+     "t": "Gauze packed into the wound",
+     "why": "Packing can be sucked into the chest and does not let the trapped air escape."
+    }
+   ],
+   "why": "In an open pneumothorax air enters through the wound and the lung collapses. The wound is covered to stop more air entering. The free side acts as a valve and lets air out. In hospital, a chest tube is then inserted away from the wound.",
+   "key": "Sucking chest wound: 3-sided occlusive dressing, then chest tube.",
+   "slides": [
+    21,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p025a-10",
+    "f1-p054a-68"
+   ],
+   "note": "The slide says only 'occlusive dressing over the wound'. The three-sided technique is the classic ATLS teaching and the answer in past exams."
+  },
+  {
+   "stem": "A 48-year-old man fell from a ladder. Ribs 4 to 7 on the right are each broken in two places. During inspiration, this part of the chest wall moves inwards while the rest moves outwards. What is the diagnosis?",
+   "correct": "Flail chest",
+   "wrong": [
+    {
+     "t": "Simple rib fractures",
+     "why": "The ribs are broken in one place, so the chest wall stays stable."
+    },
+    {
+     "t": "Open pneumothorax",
+     "why": "This needs a wound through the chest wall with air passing in and out."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "why": "The side would be hyper-resonant and hardly moving, with a shifted trachea."
+    }
+   ],
+   "why": "Several neighboring ribs are each broken in two places, so a segment floats free. It moves opposite to the rest of the chest, which is called paradoxical movement.",
+   "key": "Paradoxical chest wall movement = flail chest.",
+   "slides": [
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p033c",
+    "b12-p014a-65",
+    "sh-thoracic-surgery-05"
+   ],
+   "note": "The slide defines flail chest as 3 or more consecutive ribs broken in 2 or more places. ATLS and the past exam question use 2 or more adjacent ribs."
+  },
+  {
+   "stem": "A 62-year-old smoker has a flail chest. On the third day he still has severe pain, breathes shallowly and cannot cough. There is no pneumothorax or hemothorax. Which complication is he most likely to develop?",
+   "correct": "Pneumonia",
+   "wrong": [
+    {
+     "t": "Chylothorax",
+     "why": "This follows injury of the thoracic duct, not poor cough and pain."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "why": "It can follow trauma and immobility, but retained secretions are the direct problem here."
+    },
+    {
+     "t": "Air embolism",
+     "why": "This is a rare, very early cause of shock after a lung or vessel injury."
+    }
+   ],
+   "why": "Pain stops him from taking deep breaths and coughing. Secretions stay in the lung, some areas collapse and then become infected. This is why pain control and chest physiotherapy are part of the treatment.",
+   "key": "Flail chest: control pain and secretions to prevent pneumonia.",
+   "slides": [
+    43,
+    75
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p040a",
+    "sh-thoracic-surgery-06"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man has blunt chest trauma. The first chest X-ray shows a patchy opacity in the right lung that crosses the borders of the lobes. His sputum is blood-stained and SpO2 is 88%. What is the most likely diagnosis?",
+   "correct": "Pulmonary contusion",
+   "wrong": [
+    {
+     "t": "Lobar pneumonia",
+     "why": "It follows the borders of a lobe and would not be present immediately after the injury."
+    },
+    {
+     "t": "Hemothorax",
+     "why": "This gives a dull base with blunting of the costophrenic angle, not patches inside the lung."
+    },
+    {
+     "t": "Lobar atelectasis",
+     "why": "This follows a lobe with loss of volume, and usually appears later."
+    }
+   ],
+   "why": "Three points support contusion: it is present on the first film, it does not follow a lobe or segment, and the secretions are bloody. Blood in the alveoli and interstitium causes the hypoxia.",
+   "key": "Early patchy opacity that does not respect lobes = lung contusion.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p035a-4",
+    "sh-thoracic-surgery-04"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has a pulmonary contusion with SpO2 91% on room air. She is afebrile, alert and hemodynamically stable. Which plan is most appropriate now?",
+   "correct": "Oxygen with fluid restriction",
+   "wrong": [
+    {
+     "t": "Oxygen with liberal IV fluids",
+     "why": "The injured capillaries leak, so extra fluid enters the alveoli and worsens hypoxia."
+    },
+    {
+     "t": "Oxygen with routine antibiotics",
+     "why": "Antibiotics are not needed unless fever appears; then secretions are cultured."
+    },
+    {
+     "t": "Oxygen with early intubation",
+     "why": "Ventilation is for large contusions with respiratory failure; she is alert and stable."
+    }
+   ],
+   "why": "The treatment is supportive: oxygen, careful fluids, chest physiotherapy with clearing of secretions, and pain control. Fluid is limited because the membrane in the damaged lung is leaky.",
+   "key": "Lung contusion: oxygen, restrict fluids, chest toilet, analgesia; no routine antibiotics.",
+   "slides": [
+    45,
+    49,
+    50
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old driver hits a wall at high speed. Chest X-ray shows a mediastinum 10 cm wide, loss of the aortic knob, a nasogastric tube shifted to the right and a left apical cap. Where is the aorta most often torn in this mechanism?",
+   "correct": "Just distal to the left subclavian",
+   "wrong": [
+    {
+     "t": "Just above the aortic valve",
+     "why": "Tears here can occur, but they are less common and often fatal at the scene."
+    },
+    {
+     "t": "At the origin of the innominate",
+     "why": "This is a recognized but less common site after blunt trauma."
+    },
+    {
+     "t": "At the level of the diaphragm",
+     "why": "The aorta is rarely torn here by sudden deceleration."
+    }
+   ],
+   "why": "The X-ray signs point to a great vessel injury. In sudden deceleration the mobile arch moves forward while the descending aorta is fixed to the spine. The wall tears at the junction, the isthmus, just beyond the left subclavian artery.",
+   "key": "Deceleration + wide mediastinum = aortic tear at the isthmus, distal to the left subclavian.",
+   "slides": [
+    11,
+    54,
+    55,
+    60
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p007a",
+    "b12-p255b",
+    "pr-rad1-p037-q29"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "After a 3-metre fall, a 41-year-old man has multiple left rib fractures. BP is 80/50 mmHg and HR 128. The left chest is dull to percussion with absent breath sounds. The neck veins are flat. What is the most likely diagnosis?",
+   "correct": "Massive hemothorax",
+   "wrong": [
+    {
+     "t": "Tension pneumothorax",
+     "why": "It also gives shock and absent breath sounds, but percussion is hyper-resonant."
+    },
+    {
+     "t": "Cardiac tamponade",
+     "why": "The neck veins would be distended and the breath sounds equal on both sides."
+    },
+    {
+     "t": "Pulmonary contusion",
+     "why": "This gives hypoxia with patchy opacity; it does not usually cause this level of shock with a dull side."
+    }
+   ],
+   "why": "Shock with a dull, silent side means that the pleural space is full of blood. Flat neck veins fit with blood loss. The first treatment is a chest tube with resuscitation, and massive bleeding needs emergency thoracotomy.",
+   "key": "Shock + absent breath sounds: dull = hemothorax, hyper-resonant = tension pneumothorax.",
+   "slides": [
+    21,
+    30,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p024a-1",
+    "b12-p026a-20",
+    "b12-p037c-30"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man was in a high-speed collision. The left chest is prominent and moves poorly. Breath sounds are absent, percussion is tympanic and gurgling bowel sounds are heard over the left chest. Which injury is most likely?",
+   "correct": "Diaphragmatic rupture",
+   "wrong": [
+    {
+     "t": "Tension pneumothorax",
+     "why": "It is also tympanic with absent breath sounds, but bowel sounds are not heard in the chest."
+    },
+    {
+     "t": "Esophageal perforation",
+     "why": "It gives severe pain, fever and air in the mediastinum or neck."
+    },
+    {
+     "t": "Tracheobronchial tear",
+     "why": "It gives a large continuous air leak and surgical emphysema."
+    }
+   ],
+   "why": "Bowel sounds in the chest mean that abdominal organs have passed through a torn diaphragm. This is one of Bowditch's five criteria. If it is missed, it can stay silent for years and later present with obstruction or strangulation.",
+   "key": "Bowel sounds in the chest after trauma = diaphragmatic rupture.",
+   "slides": [
+    61,
+    62
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man is stabilized after a road traffic accident. CT shows injuries to the left lower lobe, the left diaphragm and the spleen, and all need surgical repair. Which incision gives access to all of them?",
+   "correct": "Thoracoabdominal incision",
+   "wrong": [
+    {
+     "t": "Posterolateral thoracotomy",
+     "why": "It is excellent for the lung but does not give enough access to the spleen."
+    },
+    {
+     "t": "Median sternotomy",
+     "why": "It exposes the heart and great vessels, not the lower lobe and the spleen."
+    },
+    {
+     "t": "Clamshell thoracotomy",
+     "why": "It opens both sides of the chest, but the upper abdomen is not exposed."
+    }
+   ],
+   "why": "The injuries are on both sides of the diaphragm. An incision along the 7th rib that continues into the abdomen shows the lung, the diaphragm and the spleen in the same field.",
+   "key": "Lung + diaphragm + spleen = thoracoabdominal incision.",
+   "slides": [
+    71,
+    72,
+    73
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p008b-83",
+    "b12-p008c-58"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man with a gunshot wound that crossed the chest has a cardiac arrest in the emergency room. The surgeon needs fast access to both pleural cavities and the heart, and cuts through both anterolateral chest walls and across the sternum. What is this incision called?",
+   "correct": "Clamshell thoracotomy",
+   "wrong": [
+    {
+     "t": "Hemi-clamshell thoracotomy",
+     "why": "This is a partial sternotomy joined to an anterior thoracotomy on one side only."
+    },
+    {
+     "t": "Posterolateral thoracotomy",
+     "why": "The patient lies on the side, and only one pleural cavity is opened."
+    },
+    {
+     "t": "Full median sternotomy",
+     "why": "The cut runs along the sternum from top to bottom and not across it."
+    }
+   ],
+   "why": "Two anterolateral thoracotomies joined across the sternum make the clamshell, or bilateral anterolateral, incision. It opens like a shell and shows both lungs, the heart and the great vessels.",
+   "key": "Bilateral anterolateral thoracotomy across the sternum = clamshell.",
+   "slides": [
+    67,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p032a",
+    "b12-p033a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A trainee is inserting a chest tube in the mid-axillary line for a traumatic hemothorax. After the skin incision, the clamp must pass through the intercostal space. Where should it enter the pleura to avoid the neurovascular bundle?",
+   "correct": "Over the upper border of a rib",
+   "wrong": [
+    {
+     "t": "Under the lower border of a rib",
+     "why": "The intercostal vein, artery and nerve run here in the costal groove."
+    },
+    {
+     "t": "Through the periosteum of a rib",
+     "why": "This causes pain and bone injury and does not lead into the space."
+    },
+    {
+     "t": "Close to the costal cartilage",
+     "why": "This is near the sternum, where the internal thoracic artery can be injured."
+    }
+   ],
+   "why": "The intercostal vein, artery and nerve lie in a groove under each rib. The clamp and tube are passed over the top of the rib below, so the bundle above is safe.",
+   "key": "Chest tube: go over the TOP of the rib (vessels run below each rib).",
+   "slides": [
+    8,
+    37,
+    80,
+    82
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p034d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old mechanic is trapped under a car for several minutes. His face and neck are blue and swollen, with many petechiae and subconjunctival hemorrhage. The skin below the chest is normal. He is breathing noisily with secretions. What should be done first?",
+   "correct": "Secure and clear the airway",
+   "wrong": [
+    {
+     "t": "Insert a pericardial needle",
+     "why": "Tamponade does not give petechiae and a blue swollen face with normal skin below."
+    },
+    {
+     "t": "Insert a chest tube on both sides",
+     "why": "There are no signs of air or blood in the pleura."
+    },
+    {
+     "t": "Give rapid blood transfusion",
+     "why": "There is no sign of major blood loss, and the airway comes before circulation."
+    }
+   ],
+   "why": "This is traumatic asphyxia after a crush injury. High chest pressure pushes blood back into the veins of the head and neck, which causes the color and petechiae. Management starts with the airway: clear secretions, intubate, or do a cricothyrodotomy if intubation is not possible.",
+   "key": "Crush + blue, swollen face + petechiae = traumatic asphyxia: airway first.",
+   "slides": [
+    21,
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old driver hit the steering wheel. He has a bruise over a broken sternum. The heart sounds are clear and the neck veins are flat. BP is 90/60 mmHg, the ECG shows new ventricular ectopic beats, and troponin is raised. What is the most likely diagnosis?",
+   "correct": "Myocardial contusion",
+   "wrong": [
+    {
+     "t": "Cardiac tamponade",
+     "why": "It gives muffled heart sounds and distended neck veins, which he does not have."
+    },
+    {
+     "t": "Aortic transection",
+     "why": "The clue would be a widened mediastinum, not ectopic beats with raised troponin."
+    },
+    {
+     "t": "Pulmonary contusion",
+     "why": "It gives hypoxia and patchy lung opacity, and does not explain the cardiac findings."
+    }
+   ],
+   "why": "The bruise and sternal fracture show a direct hit to the front of the heart. Arrhythmia, ECG changes and raised enzymes mean that the heart muscle is injured. Pump failure from contusion is one cause of shock after chest trauma.",
+   "key": "Sternal fracture + arrhythmia or raised enzymes = myocardial contusion.",
+   "slides": [
+    30,
+    52
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p024a-5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy is hit by a car. He has a large pulmonary contusion on chest CT, but there are no rib fractures. Why can children have serious internal chest injury with normal ribs?",
+   "correct": "The chest wall is elastic",
+   "wrong": [
+    {
+     "t": "The chest wall is brittle",
+     "why": "This describes the elderly, who break ribs even with low-energy trauma."
+    },
+    {
+     "t": "The ribs are more ossified",
+     "why": "Children's ribs contain more cartilage and are less ossified, so they bend."
+    },
+    {
+     "t": "The pleura is much thicker",
+     "why": "Pleural thickness does not explain how the force reaches the lung."
+    }
+   ],
+   "why": "A child's chest wall is flexible. The ribs bend instead of breaking, so the force passes to the lungs and heart. A normal rib X-ray does not exclude a serious injury in a child.",
+   "key": "Children: elastic chest = organ injury without fractures. Elderly: brittle chest = fractures with minor trauma.",
+   "slides": [
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man has two simple rib fractures after a fall. The lungs are clear on chest X-ray and SpO2 is 96%, but he takes shallow breaths because of pain. What is the most important part of his treatment?",
+   "correct": "Adequate pain control",
+   "wrong": [
+    {
+     "t": "Surgical rib fixation",
+     "why": "This is kept for pain that cannot be controlled or for respiratory failure."
+    },
+    {
+     "t": "Tight chest strapping",
+     "why": "It limits breathing further and increases the risk of atelectasis and pneumonia."
+    },
+    {
+     "t": "Prophylactic chest tube",
+     "why": "He is not ventilated and has no pneumothorax or hemothorax."
+    }
+   ],
+   "why": "Simple rib fractures usually heal without surgery. The danger is poor breathing and coughing because of pain, which leads to atelectasis and pneumonia. Good analgesia allows deep breathing.",
+   "key": "Simple rib fracture: analgesia is vital; fix only for uncontrolled pain or respiratory failure.",
+   "slides": [
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "f1-p070a"
+   ],
+   "note": ""
+  }
+ ]
+}

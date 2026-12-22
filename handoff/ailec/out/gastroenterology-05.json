@@ -1,0 +1,481 @@
+{
+ "lecture_id": "gastroenterology-05",
+ "title": "Cirrhosis and portal hypertension",
+ "slide_count": 52,
+ "questions": [
+  {
+   "stem": "A 57-year-old man with cirrhosis and known ascites comes to the ED with diffuse abdominal pain and drowsiness since yesterday. Temperature is 38.1 °C, BP 98/60 mmHg and pulse 112/min. The abdomen is distended and tender. Which test should be done first to establish the diagnosis?",
+   "correct": "Diagnostic paracentesis",
+   "wrong": [
+    {
+     "t": "Abdominal ultrasound",
+     "why": "This confirms that fluid is present, which is already known. It cannot show infection."
+    },
+    {
+     "t": "CT scan of the abdomen",
+     "why": "This is useful if a perforation or abscess is suspected, but it delays the key test."
+    },
+    {
+     "t": "Blood culture sampling",
+     "why": "Cultures are taken, but they do not prove infection of the ascitic fluid."
+    }
+   ],
+   "why": "Fever, abdominal pain and a change in mental status in a patient with ascites suggest spontaneous bacterial peritonitis. Any clinical deterioration is an indication for an ascitic tap, and so are new ascites and every hospital admission. The fluid goes for cell count, culture and albumin.",
+   "key": "Cirrhosis with ascites + fever, pain or confusion = tap the ascites first.",
+   "slides": [
+    21,
+    22,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p049d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman with hepatitis C cirrhosis has mild abdominal pain and low-grade fever. Ascitic fluid shows 480 white cells/mm3, of which 75% are neutrophils. The Gram stain is negative and the culture is pending. What is the best next step?",
+   "correct": "Start IV ceftriaxone now",
+   "wrong": [
+    {
+     "t": "Wait for the culture result",
+     "why": "The culture is often negative in SBP, and a delay raises the mortality."
+    },
+    {
+     "t": "Repeat the tap in 48 hours",
+     "why": "A second tap can check the response, but treatment must start now."
+    },
+    {
+     "t": "Start IV furosemide now",
+     "why": "A diuretic does not treat infection, and it can precipitate hepatorenal syndrome."
+    }
+   ],
+   "why": "The neutrophil count is 480 x 0.75 = 360 cells/mm3. This is above 250/mm3, so it is spontaneous bacterial peritonitis even with a negative Gram stain. It is treated at once with an antibiotic such as ceftriaxone or a quinolone.",
+   "key": "SBP = ascitic neutrophils over 250/mm3 (not total white cells). Treat with ceftriaxone without waiting for culture.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p053a-121",
+    "b3-p050b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has new ascites. On the same day, serum albumin is 2.8 g/dL and ascitic albumin is 1.1 g/dL. Ascitic cell count is normal. Which condition best explains these results?",
+   "correct": "Liver cirrhosis with portal hypertension",
+   "wrong": [
+    {
+     "t": "Peritoneal carcinomatosis from the stomach",
+     "why": "The peritoneum leaks protein-rich fluid here, so the gradient is below 1.1 g/dL."
+    },
+    {
+     "t": "Tuberculous peritonitis with low albumin",
+     "why": "The gradient is low, and the fluid usually has many lymphocytes."
+    },
+    {
+     "t": "Nephrotic syndrome with heavy protein loss",
+     "why": "The serum albumin is low without portal hypertension, so the gradient is below 1.1 g/dL."
+    }
+   ],
+   "why": "SAAG is the serum albumin minus the ascitic albumin: 2.8 - 1.1 = 1.7 g/dL. A gradient of 1.1 g/dL or more means portal hypertension with about 97% accuracy. The other three conditions give a low gradient.",
+   "key": "SAAG = serum minus ascitic albumin. 1.1 or more = portal hypertension; below 1.1 = other causes.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p048b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man with stable cirrhosis becomes confused, with slurred speech and a flapping tremor. He has no fever, his stool is brown and his serum potassium is normal. Which point in the history is the most likely trigger?",
+   "correct": "No bowel movement for the last 4 days",
+   "wrong": [
+    {
+     "t": "Loose bowel movements for the last 4 days",
+     "why": "Diarrhea removes ammonia from the gut. Soft, regular stools are the aim of lactulose treatment."
+    },
+    {
+     "t": "A diet low in salt for the last 4 weeks",
+     "why": "Salt restriction is part of ascites treatment and does not cause encephalopathy by itself."
+    },
+    {
+     "t": "A diet low in protein for the last 4 weeks",
+     "why": "Less protein means less ammonia, so this would not trigger the episode."
+    }
+   ],
+   "why": "He has hepatic encephalopathy. In constipation the stool stays longer in the colon, so more ammonia is made and absorbed. Other triggers are variceal bleeding, infection such as SBP, sedatives, low potassium and low sodium.",
+   "key": "Encephalopathy: search for constipation, GI bleed, infection or SBP, sedatives, low K, low Na.",
+   "slides": [
+    37,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p049c",
+    "b3-p050e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old woman with hepatitis C cirrhosis is brought in disoriented and behaving strangely for one day. She has asterixis and brisk reflexes. CT of the brain is normal. Which drug is the best first treatment?",
+   "correct": "Lactulose",
+   "wrong": [
+    {
+     "t": "Rifaximin",
+     "why": "This antibiotic lowers ammonia-producing bacteria. It is usually added to lactulose to prevent recurrence."
+    },
+    {
+     "t": "Diazepam",
+     "why": "Sedatives make encephalopathy worse and can trigger it."
+    },
+    {
+     "t": "Propranolol",
+     "why": "This lowers portal pressure to prevent variceal bleeding. It does not reduce ammonia."
+    }
+   ],
+   "why": "Disorientation with asterixis in cirrhosis is hepatic encephalopathy. Treatment is to correct the trigger and to lower ammonia. Lactulose acidifies the colon and speeds up its emptying, so less ammonia is absorbed.",
+   "key": "Hepatic encephalopathy: treat the trigger + lactulose first line; add rifaximin if it recurs.",
+   "slides": [
+    37,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p049b",
+    "b3-p051b",
+    "b3-p053a-120",
+    "sh-gastroenterology-07"
+   ],
+   "note": "The slide also lists protein restriction. EASL and ESPEN now advise against it: patients with cirrhosis need about 1.2-1.5 g/kg of protein per day."
+  },
+  {
+   "stem": "You teach the family of a man with decompensated cirrhosis how to notice hepatic encephalopathy early. Which change usually comes first?",
+   "correct": "Sleeping by day and staying awake at night",
+   "wrong": [
+    {
+     "t": "Not knowing the date or where he is",
+     "why": "Disorientation comes later, in grade 2."
+    },
+    {
+     "t": "Being very sleepy but still able to wake up",
+     "why": "Somnolence is a later sign, in grade 3."
+    },
+    {
+     "t": "Behaving in a strange and unsuitable way",
+     "why": "Inappropriate behavior also appears later, in about grade 2 to 3."
+    }
+   ],
+   "why": "Sleep disturbance, with reversal of the day and night pattern, is the earliest change. Mood changes and asterixis follow, then disorientation, somnolence and confusion, and finally coma in grade 4.",
+   "key": "First sign of encephalopathy = reversed sleep pattern; last = coma.",
+   "slides": [
+    37,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p050d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 63-year-old woman with hepatitis B cirrhosis has massive, tense ascites. She cannot lie flat and her respiratory rate is 28/min. She has no fever, and the chest is clear. What is the best initial treatment?",
+   "correct": "Large-volume paracentesis",
+   "wrong": [
+    {
+     "t": "Oral spironolactone",
+     "why": "This is right for long-term control, but it needs days to work. She needs relief now."
+    },
+    {
+     "t": "IV furosemide infusion",
+     "why": "Rapid diuresis can cause electrolyte problems and hepatorenal syndrome, and it is still slower than drainage."
+    },
+    {
+     "t": "Strict salt restriction",
+     "why": "This helps to prevent new fluid, but it does not remove the fluid that is there."
+    }
+   ],
+   "why": "Tense (grade 3) ascites pushes up the diaphragm and causes breathlessness. Draining the fluid relieves this within hours. Sodium restriction and diuretics are then used to slow the return of the fluid.",
+   "key": "Tense ascites with breathlessness = therapeutic paracentesis first, then salt restriction and diuretics.",
+   "slides": [
+    19,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p049a",
+    "b3-p051a"
+   ],
+   "note": "The slides show grade 3 ascites and paracentesis but do not state this treatment in words. EASL recommends large-volume paracentesis with IV albumin as first-line treatment for grade 3 ascites."
+  },
+  {
+   "stem": "A 54-year-old man with cirrhosis has moderate ascites and ankle swelling. BP is 116/70 mmHg, and creatinine, sodium and potassium are normal. Besides limiting sodium to 2 g per day, which daily regimen is the most suitable?",
+   "correct": "Spironolactone 100 mg with furosemide 40 mg",
+   "wrong": [
+    {
+     "t": "Furosemide 80 mg with potassium tablets",
+     "why": "A loop diuretic alone works poorly in cirrhosis, because aldosterone is high, and it lowers potassium."
+    },
+    {
+     "t": "Hydrochlorothiazide 25 mg with amiloride",
+     "why": "These are not the standard drugs for cirrhotic ascites, and thiazides can lower sodium."
+    },
+    {
+     "t": "Spironolactone 40 mg with furosemide 100 mg",
+     "why": "The doses are reversed. The usual ratio is 100 mg of spironolactone to 40 mg of furosemide."
+    }
+   ],
+   "why": "In cirrhosis the renin-angiotensin-aldosterone system is active and holds salt and water, so an aldosterone antagonist is the main drug. The most successful regimen is a single morning dose of both drugs, starting with 100 mg and 40 mg. This ratio also keeps the potassium stable.",
+   "key": "Cirrhotic ascites: sodium 2 g/day + spironolactone 100 mg : furosemide 40 mg.",
+   "slides": [
+    18,
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p053a-118"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man with cirrhosis has increasing breathlessness. Chest X-ray shows a large right pleural effusion. Echocardiography is normal, and the pleural fluid is a transudate. How did the fluid reach the chest?",
+   "correct": "Ascitic fluid passed through defects in the diaphragm",
+   "wrong": [
+    {
+     "t": "Pulmonary capillary pressure rose from left heart failure",
+     "why": "Heart failure also gives a transudate, but his echocardiogram is normal."
+    },
+    {
+     "t": "Pleural capillaries leaked because of local infection",
+     "why": "This gives an exudate with many white cells, as in a parapneumonic effusion."
+    },
+    {
+     "t": "Intrapulmonary vessels dilated because of liver disease",
+     "why": "This is hepatopulmonary syndrome. It causes hypoxemia and not an effusion."
+    }
+   ],
+   "why": "This is hepatic hydrothorax: a pleural effusion in cirrhosis without heart or lung disease, usually on the right. Ascitic fluid is sucked through small defects in the diaphragm. The fluid is a transudate with a serum-to-pleural albumin gradient above 1.1.",
+   "key": "Cirrhosis + right transudative effusion + normal heart = hepatic hydrothorax.",
+   "slides": [
+    33,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p040a",
+    "sh-gastroenterology-08"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man with cirrhosis has been taking high doses of diuretics for ascites. His urine output falls, and creatinine rises from 0.9 to 3.1 mg/dL. Urine sodium is very low and the urine sediment is normal. Stopping diuretics and giving albumin do not help. What is the most likely diagnosis?",
+   "correct": "Hepatorenal syndrome",
+   "wrong": [
+    {
+     "t": "Acute tubular necrosis",
+     "why": "The urine sodium is high, and muddy brown casts are seen in the sediment."
+    },
+    {
+     "t": "Acute glomerulonephritis",
+     "why": "The sediment contains red cells and red cell casts, with protein in the urine."
+    },
+    {
+     "t": "Prerenal azotemia",
+     "why": "The urine sodium is also low, but the kidney function improves when volume is given."
+    }
+   ],
+   "why": "Oliguria, rising creatinine, very low sodium excretion and a benign sediment in advanced liver disease are typical of hepatorenal syndrome. No response to volume makes simple dehydration unlikely. Over-diuresis and nephrotoxic drugs can precipitate it.",
+   "key": "HRS: advanced cirrhosis + rising creatinine + very low urine Na + clean sediment + no response to volume.",
+   "slides": [
+    29,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman with cirrhosis has slowly become breathless. SpO2 is 86% on room air with a raised alveolar-arterial gradient. Chest X-ray, spirometry and pulmonary artery pressure are normal, and there is no pleural effusion. What is the cause of her hypoxemia?",
+   "correct": "Dilated intrapulmonary vessels",
+   "wrong": [
+    {
+     "t": "Raised pulmonary artery pressure",
+     "why": "This is portopulmonary hypertension. It needs right heart catheterization, and her pressure is normal."
+    },
+    {
+     "t": "Ascitic fluid in the pleural space",
+     "why": "This is hepatic hydrothorax. It would be seen on the chest X-ray."
+    },
+    {
+     "t": "Fluid within the alveolar spaces",
+     "why": "This is pulmonary edema. The chest X-ray would not be normal."
+    }
+   ],
+   "why": "Liver disease, a raised A-a gradient on room air and intrapulmonary vascular dilatations are the three parts of hepatopulmonary syndrome. Blood passes too quickly through the wide vessels to be fully oxygenated.",
+   "key": "Hepatopulmonary = dilated lung vessels + hypoxemia. Portopulmonary = high pulmonary artery pressure.",
+   "slides": [
+    32,
+    33,
+    36
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p040a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with hepatitis C cirrhosis has right upper abdominal pain, early fullness and weight loss for 2 months. His liver was small last year and now reaches 6 cm below the costal margin. Serum alpha-fetoprotein is 860 ng/mL (normal under 10). What is the most likely diagnosis?",
+   "correct": "Hepatocellular carcinoma",
+   "wrong": [
+    {
+     "t": "Pyogenic liver abscess",
+     "why": "This causes high fever and a tender liver, and the AFP is not raised."
+    },
+    {
+     "t": "Metastatic colon cancer",
+     "why": "Metastases enlarge the liver, but CEA is the marker and not AFP."
+    },
+    {
+     "t": "Cholangiocarcinoma",
+     "why": "This gives obstructive jaundice with a raised CA 19-9, and AFP is usually normal."
+    }
+   ],
+   "why": "A cirrhotic liver is small, so new hepatomegaly suggests a tumor. Pain, early satiety and a mass come from its size. AFP above 500 in a patient with cirrhosis is virtually diagnostic of HCC. A normal AFP does not exclude it.",
+   "key": "Cirrhosis + new large liver + AFP over 500 = HCC.",
+   "slides": [
+    7,
+    40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p053a-122",
+    "pr-path3-p006-q2"
+   ],
+   "note": "Current AASLD and EASL guidelines diagnose HCC in cirrhosis by its typical pattern on contrast CT or MRI, and not by the AFP level alone."
+  },
+  {
+   "stem": "A 51-year-old woman has compensated cirrhosis. She has no symptoms, and the ultrasound today shows no liver lesion. How should she be followed for hepatocellular carcinoma?",
+   "correct": "Ultrasound and AFP every six months",
+   "wrong": [
+    {
+     "t": "Ultrasound and AFP every two years",
+     "why": "The interval is too long. A tumor could grow beyond curative treatment."
+    },
+    {
+     "t": "CT scan and CA 19-9 every six months",
+     "why": "Repeated CT is not used for screening, and CA 19-9 is a marker of pancreatic and biliary cancer."
+    },
+    {
+     "t": "Liver biopsy and AFP every single year",
+     "why": "Biopsy is used to find the cause of cirrhosis, not for repeated screening."
+    }
+   ],
+   "why": "Every patient with cirrhosis has a markedly raised risk of HCC. The lecture recommends serum AFP and ultrasonography every six months. Annual endoscopy for varices is the other part of surveillance.",
+   "key": "Cirrhosis surveillance: ultrasound + AFP every 6 months for HCC; endoscopy for varices.",
+   "slides": [
+    40,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The slide advises EGD every year. Baveno VII is less strict: patients with compensated cirrhosis, liver stiffness under 20 kPa and platelets over 150,000 can avoid it."
+  },
+  {
+   "stem": "A 58-year-old man with cirrhosis has slight ascites and no encephalopathy. Bilirubin is 2.4 mg/dL, albumin 3.1 g/dL and INR 1.4. You need his Child-Pugh class before choosing a drug dose. What is it?",
+   "correct": "Class B with 8 points",
+   "wrong": [
+    {
+     "t": "Class A with 6 points",
+     "why": "Class A is 5-6 points. He already has 2 points each for ascites, bilirubin and albumin."
+    },
+    {
+     "t": "Class B with 9 points",
+     "why": "This would need one more point, for example an INR of 1.8-2.3."
+    },
+    {
+     "t": "Class C with 10 points",
+     "why": "Class C starts at 10 points, with worse values such as bilirubin over 3 or albumin under 2.8."
+    }
+   ],
+   "why": "Give 1 to 3 points for each of the five items. Slight ascites 2, bilirubin 2-3 mg/dL 2, albumin 2.8-3.5 g/dL 2, INR under 1.7 1, and no encephalopathy 1. The sum is 8. Class A is 5-6, class B 7-9 and class C 10-15.",
+   "key": "Child-Pugh: ascites, bilirubin, albumin, PT/INR, encephalopathy. Creatinine is in MELD, not here.",
+   "slides": [
+    45,
+    46,
+    47
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p047b",
+    "b12-p243f"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman has had itching and tiredness for 2 years. She has mild jaundice and a firm liver edge. ALP is very high, and hepatitis B and C tests are negative. Antimitochondrial antibody is positive. What is the cause of her liver disease?",
+   "correct": "Primary biliary cholangitis",
+   "wrong": [
+    {
+     "t": "Primary sclerosing cholangitis",
+     "why": "This is linked with ulcerative colitis and ANCA, and is diagnosed by cholangiography."
+    },
+    {
+     "t": "Type 1 autoimmune hepatitis",
+     "why": "This has antinuclear and anti-smooth muscle antibodies with high gamma globulins."
+    },
+    {
+     "t": "Hereditary hemochromatosis",
+     "why": "This is suggested by high transferrin saturation and ferritin."
+    }
+   ],
+   "why": "A middle-aged woman with itching, a high ALP and an isolated positive antimitochondrial antibody has primary biliary cholangitis (the slide uses the older name, primary biliary cirrhosis). Each cause of cirrhosis has its own key test.",
+   "key": "AMA = PBC. ANCA + IBD = PSC. ANA / anti-smooth muscle = autoimmune hepatitis. Low ceruloplasmin = Wilson.",
+   "slides": [
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p073c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old man has newly found cirrhosis. He does not drink alcohol, his BMI is 23, and he had a blood transfusion abroad in 1985. Iron studies and ceruloplasmin are normal. What is the most likely cause?",
+   "correct": "Chronic hepatitis C",
+   "wrong": [
+    {
+     "t": "Chronic hepatitis A",
+     "why": "Hepatitis A is an acute infection. It never becomes chronic and does not cause cirrhosis."
+    },
+    {
+     "t": "Fatty liver disease",
+     "why": "This is a very common cause, but it usually comes with obesity, diabetes and high lipids."
+    },
+    {
+     "t": "Autoimmune hepatitis",
+     "why": "This is less common and mostly affects women, with high gamma globulins."
+    }
+   ],
+   "why": "Hepatitis C and non-alcoholic fatty liver disease are named as the two most common causes of cirrhosis. He is lean and had an old transfusion, from the time before blood was screened, so hepatitis C is most likely. Anti-HCV is the first test, and HCV RNA confirms it.",
+   "key": "Commonest causes of cirrhosis: viral hepatitis (HCV, HBV) and fatty liver. Hepatitis A is never chronic.",
+   "slides": [
+    4,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p047c",
+    "b3-p048f"
+   ],
+   "note": ""
+  }
+ ]
+}

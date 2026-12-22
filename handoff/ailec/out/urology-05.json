@@ -1,0 +1,472 @@
+{
+ "lecture_id": "urology-05",
+ "title": "Common pediatric urological problems",
+ "slide_count": 86,
+ "questions": [
+  {
+   "stem": "A 3-month-old boy has had two urinary infections, and his mother says that he strains and passes urine in drops. Ultrasound shows bilateral hydronephrosis and a thick-walled bladder. He is stable, a catheter is in place, and the latest urine culture is clean. Which study is most important to confirm the cause?",
+   "correct": "Micturating cystourethrogram",
+   "wrong": [
+    {
+     "t": "Diuretic renal scintigraphy",
+     "why": "This shows split function and drainage in PUJ obstruction; it does not show the urethra."
+    },
+    {
+     "t": "Contrast CT of the abdomen",
+     "why": "CT shows renal anatomy but does not show the urethra during voiding."
+    },
+    {
+     "t": "Retrograde ureterogram",
+     "why": "This outlines the ureters; the problem here is below the bladder."
+    }
+   ],
+   "why": "A poor stream, bilateral hydronephrosis and a thick bladder in a baby boy suggest posterior urethral valves. MCUG (also called VCUG) is the most important test because it shows the urethra during voiding. It is done when the baby is stable and the urine culture is clean.",
+   "key": "Boy + bilateral hydronephrosis + poor stream = PUV → MCUG/VCUG.",
+   "slides": [
+    66,
+    69,
+    70,
+    71
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p149a",
+    "b12-p171a-30"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A male newborn had bilateral hydronephrosis and a distended bladder on antenatal ultrasound. He is now 6 hours old, breathing comfortably on oxygen, and has a palpable bladder and has not passed urine. Posterior urethral valves are suspected. What is the most appropriate next step?",
+   "correct": "Urethral catheter to drain the bladder",
+   "wrong": [
+    {
+     "t": "Cystoscopy with ablation of the valves",
+     "why": "This is the definitive treatment, done after the baby is stable and the diagnosis is confirmed."
+    },
+    {
+     "t": "Immediate micturating cystourethrogram",
+     "why": "MCUG comes after stabilisation, drainage and a clean urine culture."
+    },
+    {
+     "t": "Bilateral nephrostomies under sedation",
+     "why": "The obstruction is in the urethra, so draining the bladder relieves both kidneys."
+    }
+   ],
+   "why": "In suspected PUV the baby is first stabilised, with breathing support if needed, and the bladder is drained by a urethral catheter. Prophylactic antibiotics and an abdominal ultrasound follow. MCUG and valve ablation come later.",
+   "key": "Suspected PUV after birth: stabilise → catheter → antibiotics → ultrasound → MCUG → ablation.",
+   "slides": [
+    67,
+    69,
+    72
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p149b",
+    "b12-p168a-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 4-week-old boy with bilateral hydronephrosis has been stabilised, and his urine culture is clean. Micturating cystourethrogram shows an irregular bladder, a raised bladder neck, and a dilated proximal urethra that ends suddenly at a thin membrane. What is the definitive treatment?",
+   "correct": "Cystoscopic ablation of the obstruction",
+   "wrong": [
+    {
+     "t": "Endoscopic injection at the ureteric orifice",
+     "why": "This STING procedure treats vesicoureteral reflux."
+    },
+    {
+     "t": "Open pyeloplasty of both renal pelves",
+     "why": "Pyeloplasty treats obstruction at the pelviureteric junction, above the bladder."
+    },
+    {
+     "t": "Surgical meatotomy of the distal urethra",
+     "why": "Meatotomy treats meatal stenosis, usually in a circumcised boy."
+    }
+   ],
+   "why": "A dilated proximal (posterior) urethra above a membrane is the MCUG picture of posterior urethral valves. Reflux is also seen in at least half of the patients. The valves are cut through a cystoscope so that they lie flat against the urethral wall during voiding.",
+   "key": "PUV on MCUG: dilated posterior urethra ± VUR; treatment = cystoscopic valve ablation.",
+   "slides": [
+    71,
+    72,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p168c",
+    "b12-p168a-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "At 26 weeks, ultrasound of a male fetus shows a distended bladder, a dilated posterior urethra, bilateral hydronephrosis and very little amniotic fluid. Which problem is the most immediate threat to this baby's life at birth?",
+   "correct": "Pulmonary hypoplasia",
+   "wrong": [
+    {
+     "t": "Hypertensive crisis",
+     "why": "Hypertension can come later with kidney damage, but it is not the main danger at birth."
+    },
+    {
+     "t": "Renal calculi",
+     "why": "Stones may follow long-standing stasis and infection, not at birth."
+    },
+    {
+     "t": "Bladder carcinoma",
+     "why": "Later adenocarcinoma is a risk of urachal remnants, not of PUV at birth."
+    }
+   ],
+   "why": "These signs suggest posterior urethral valves. The fetus cannot pass urine, so the amniotic fluid is low (oligohydramnios). Amniotic fluid is needed for normal lung development, so the lungs may be small and the baby may need respiratory support at birth.",
+   "key": "PUV → oligohydramnios → pulmonary hypoplasia.",
+   "slides": [
+    67,
+    69
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p149b",
+    "b12-p171a-30"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 2-week-old boy is brought for routine circumcision. The urethral opening is on the ventral side of the mid shaft, the prepuce is hooded with deficient ventral skin, and the penis curves downwards. Both testes are in the scrotum. What is the most appropriate management?",
+   "correct": "No circumcision; repair at 6-12 months",
+   "wrong": [
+    {
+     "t": "Circumcise now; repair at 6-12 months",
+     "why": "The foreskin may be needed for the repair, so circumcision must be avoided."
+    },
+    {
+     "t": "Circumcise now; no other surgery needed",
+     "why": "This misses the abnormal meatus and removes useful skin."
+    },
+    {
+     "t": "No circumcision; repair at school age",
+     "why": "Waiting this long is not needed; repair starts from 6 months of age."
+    }
+   ],
+   "why": "A ventral meatus, a hooded prepuce and chordee are the signs of hypospadias. The baby should not be circumcised and should be referred to a surgeon. Surgical repair is done starting at 6 to 12 months.",
+   "key": "Hypospadias = ventral meatus + hooded prepuce ± chordee: never circumcise, refer, repair at 6-12 months.",
+   "slides": [
+    20,
+    22,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p156a-21"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old uncircumcised boy cannot have his foreskin pulled back. The skin is soft and healthy with no scarring. He passes urine well and has had no infections. His parents prefer to avoid surgery. What is the best treatment?",
+   "correct": "Topical corticosteroid cream",
+   "wrong": [
+    {
+     "t": "Dorsal slit of the foreskin",
+     "why": "Surgery is for scarred phimosis or when medical treatment fails."
+    },
+    {
+     "t": "Fenestration and decompression",
+     "why": "This is a bedside treatment for paraphimosis, when a retracted foreskin is trapped."
+    },
+    {
+     "t": "Oral antibiotic prophylaxis",
+     "why": "He has no infection; prophylaxis is used in conditions such as vesicoureteral reflux."
+    }
+   ],
+   "why": "A normal, unscarred foreskin that does not retract is primary (physiological) phimosis. About 10% of uncircumcised boys still have it at the age of 3. It is treated with corticosteroid 0.1% cream twice daily for 1 to 6 months. Scarring would mean secondary phimosis, which will not open by itself.",
+   "key": "Healthy foreskin = primary phimosis = steroid cream; scarred foreskin = secondary = surgery.",
+   "slides": [
+    8,
+    9,
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old uncircumcised boy had his foreskin pulled back during bathing three hours ago. It is now a tight swollen ring behind the glans and cannot be moved forward. The glans is swollen, painful and pink. What should be done first?",
+   "correct": "Gentle manual reduction of the foreskin",
+   "wrong": [
+    {
+     "t": "Steroid cream for several weeks",
+     "why": "This treats primary phimosis; a trapped foreskin is an emergency."
+    },
+    {
+     "t": "Meatotomy to widen the urethral opening",
+     "why": "Meatotomy treats meatal stenosis; the problem here is a tight ring of foreskin."
+    },
+    {
+     "t": "Elective circumcision after swelling settles",
+     "why": "The ring must be released now; surgery is urgent only if bedside methods fail."
+    }
+   ],
+   "why": "A retracted tight foreskin that cannot return to its normal position is paraphimosis, a urological emergency. Bedside treatment comes first: gentle manual reduction, helped by fenestration and decompression if needed. If this fails, a dorsal slit or circumcision is done.",
+   "key": "Paraphimosis = emergency: manual reduction first, dorsal slit or circumcision if it fails.",
+   "slides": [
+    12,
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old boy, circumcised as a newborn, has a thin urinary stream that deviates upwards, and he strains to pass urine. The opening at the tip of the glans is very narrow. The position of the meatus is normal, and ultrasound of the kidneys is normal. What is the most appropriate treatment?",
+   "correct": "Meatotomy",
+   "wrong": [
+    {
+     "t": "Pyeloplasty",
+     "why": "This repairs an obstructed pelviureteric junction; his kidneys are normal."
+    },
+    {
+     "t": "Valve ablation",
+     "why": "PUV is usually found in fetal life or infancy with bilateral hydronephrosis."
+    },
+    {
+     "t": "Dorsal slit",
+     "why": "This is an operation for a tight foreskin; he is already circumcised."
+    }
+   ],
+   "why": "A circumcised boy with a narrow, weak or deviated stream typically has meatal stenosis, which is narrowing of the external urethral opening. The treatment is a small operation to widen it, called meatotomy.",
+   "key": "Circumcised boy + thin, deviated stream = meatal stenosis = meatotomy.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old boy has repeated attacks of left flank pain and vomiting. Ultrasound shows a ballooned left renal pelvis with thin parenchyma, but the ureter is not dilated. Which test gives the function of each kidney and the drainage curve?",
+   "correct": "Diuretic renal scan",
+   "wrong": [
+    {
+     "t": "Voiding cystourethrogram",
+     "why": "This looks for reflux and valves; it does not measure kidney function."
+    },
+    {
+     "t": "Serial renal ultrasound",
+     "why": "Ultrasound shows the dilatation but not the split function or drainage."
+    },
+    {
+     "t": "Magnetic resonance imaging",
+     "why": "MRI or CT is mainly used here for anatomy, such as a crossing vessel."
+    }
+   ],
+   "why": "Episodic flank pain with a dilated pelvis and a normal ureter suggests pelviureteric junction obstruction. The diuretic renal scan gives the differential function of each kidney and a tracer drainage curve. These results help to decide on surgery.",
+   "key": "PUJO: US shows dilatation, CT/MRI shows a crossing vessel, diuretic renal scan shows function and drainage.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old girl has right pelviureteric junction obstruction with recurrent flank pain and two urinary infections. Diuretic renal scan shows an obstructed drainage curve, and the right kidney gives 32% of total function (normal about 50%). What is the most appropriate management?",
+   "correct": "Pyeloplasty",
+   "wrong": [
+    {
+     "t": "Nephrectomy",
+     "why": "The kidney still has useful function, so it should be saved."
+    },
+    {
+     "t": "Serial ultrasound",
+     "why": "Follow-up alone suits a patient with no symptoms and stable function."
+    },
+    {
+     "t": "Re-implantation",
+     "why": "This corrects vesicoureteral reflux at the lower end of the ureter."
+    }
+   ],
+   "why": "Surgery for PUJ obstruction is indicated by symptoms, reduced function of that kidney, hypertension, or development of UTIs or stones. She has three of these reasons. The narrow junction is repaired by pyeloplasty, which can be open, laparoscopic or robotic.",
+   "key": "PUJO: operate for symptoms, falling function, hypertension, UTI or stones = pyeloplasty.",
+   "slides": [
+    36,
+    37,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Ultrasound at 30 weeks shows mild dilatation of the left renal pelvis in a female fetus. The right kidney, bladder and amniotic fluid are normal. The mother asks for the most likely cause and the plan. Which answer is best?",
+   "correct": "Transient dilatation; repeat ultrasound after birth",
+   "wrong": [
+    {
+     "t": "Ureterocele; endoscopic puncture soon after birth",
+     "why": "A ureterocele is a less common cause and would show as a cyst inside the bladder."
+    },
+    {
+     "t": "Junction obstruction; pyeloplasty soon after birth",
+     "why": "PUJ obstruction is less common than transient dilatation, and surgery is never planned before assessment."
+    },
+    {
+     "t": "Urethral valves; urgent bladder drainage at birth",
+     "why": "Valves affect boys and cause bilateral dilatation, a full bladder and low amniotic fluid."
+    }
+   ],
+   "why": "Hydronephrosis is the commonest urological abnormality on antenatal ultrasound, and about half of the cases are transient. The unilateral mild form with normal fluid and a normal bladder is reassuring. The first step after birth is to repeat the ultrasound; further tests depend on the result.",
+   "key": "Antenatal hydronephrosis: most common cause is transient; repeat US after birth and then decide.",
+   "slides": [
+    27,
+    28,
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p149b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old girl has had two febrile urinary infections. Voiding cystourethrogram shows contrast passing up the left ureter to the renal pelvis, without dilatation. Her kidneys are normal on ultrasound, and there is no bladder outlet obstruction. What is the most appropriate initial management?",
+   "correct": "Prophylactic antibiotics and follow-up",
+   "wrong": [
+    {
+     "t": "Immediate open ureteric re-implantation",
+     "why": "Surgery is for cases that do not resolve or that cause complications despite medical care."
+    },
+    {
+     "t": "Dismembered pyeloplasty on the left side",
+     "why": "Pyeloplasty is for PUJ obstruction; her pelvis is not dilated or blocked."
+    },
+    {
+     "t": "Reassurance without treatment or review",
+     "why": "Untreated reflux with infection can lead to pyelonephritis, renal damage and hypertension."
+    }
+   ],
+   "why": "Contrast rising from the bladder to the kidney is vesicoureteral reflux, and without dilatation it is low grade. The aim is to protect the kidneys by keeping the urine sterile with prophylactic antibiotics. Many children outgrow it; the others need endoscopic injection or re-implantation.",
+   "key": "VUR: diagnose by VCUG, keep the urine sterile, wait for resolution, operate if it persists or complicates.",
+   "slides": [
+    55,
+    56,
+    58,
+    59
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Newer guidelines are more selective: in low-grade reflux, prophylaxis may be left out in some children. After febrile infections, prophylaxis with follow-up remains accepted."
+  },
+  {
+   "stem": "A 30-year-old man has a CT after a minor accident. It shows both kidneys lower than normal and joined at their lower poles by an isthmus in front of the aorta. He has no symptoms. Which structure usually stops the ascent of this type of kidney?",
+   "correct": "Inferior mesenteric artery",
+   "wrong": [
+    {
+     "t": "Superior mesenteric artery",
+     "why": "This artery leaves the aorta higher; the isthmus is stopped before reaching it."
+    },
+    {
+     "t": "Common iliac arteries",
+     "why": "These lie lower; the fused kidney has already passed this level."
+    },
+    {
+     "t": "Median umbilical ligament",
+     "why": "This is the remnant of the urachus and is not related to renal ascent."
+    }
+   ],
+   "why": "Kidneys fused at the lower poles form a horseshoe kidney, the most common renal fusion defect (about 1 in 500). During ascent the isthmus is held by the root of the inferior mesenteric artery. Most patients have no symptoms, but UTI, stones, PUJ obstruction and reflux are more common.",
+   "key": "Horseshoe kidney: fused lower poles, stopped by the IMA; usually silent.",
+   "slides": [
+    46,
+    47,
+    48,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 10-month-old girl has recurrent urinary infections and poor weight gain. Ultrasound shows a dilated left ureter and a thin-walled round cystic swelling inside the bladder at the left ureteric orifice. Cystogram shows a smooth filling defect at the same place. What is the most likely diagnosis?",
+   "correct": "Ureterocele",
+   "wrong": [
+    {
+     "t": "Urachal cyst",
+     "why": "This lies in the midline between the bladder dome and the umbilicus, not at the ureteric orifice."
+    },
+    {
+     "t": "Bladder stone",
+     "why": "A stone is echogenic with an acoustic shadow, not a thin-walled cyst."
+    },
+    {
+     "t": "Urethral valve",
+     "why": "Valves obstruct the posterior urethra in boys and cause bilateral dilatation."
+    }
+   ],
+   "why": "A ureterocele is a sac-like bulge of the distal ureter into the bladder. It comes from incomplete breakdown of Chwalla's membrane. Children often present with UTI, voiding obstruction or failure to thrive. If symptomatic, it can be punctured or incised endoscopically.",
+   "key": "Cystic swelling in the bladder at the ureteric orifice + UTI in a child = ureterocele.",
+   "slides": [
+    61,
+    62,
+    63,
+    64
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 4-year-old boy has a tender midline swelling below the umbilicus, fever, and pus coming from the umbilicus. Ultrasound shows an infected cyst between the umbilicus and the bladder dome. What is the most appropriate management?",
+   "correct": "Drainage and antibiotics, then excision",
+   "wrong": [
+    {
+     "t": "Drainage and antibiotics, then observation",
+     "why": "Observation is for remnants without symptoms; an infected one should be removed later."
+    },
+    {
+     "t": "Immediate wide excision with no drainage",
+     "why": "Infection is controlled first, and the remnant is excised afterwards."
+    },
+    {
+     "t": "Antibiotics alone, then repeat ultrasound",
+     "why": "The pus needs drainage, and the remnant would remain."
+    }
+   ],
+   "why": "Umbilical discharge with a midline cyst below the umbilicus is an infected urachal remnant. It is first drained and treated with antibiotics, and then excised. Persistent remnants should be removed because they carry a risk of later adenocarcinoma.",
+   "key": "Infected urachal remnant: drain + antibiotics → excise (risk of adenocarcinoma).",
+   "slides": [
+    75,
+    78,
+    79
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Antenatal ultrasound of a fetus repeatedly fails to show a filled bladder. The amniotic fluid is normal. There is a mass on the lower abdominal wall, a low-set umbilicus, widened pubic rami and small genitalia. What is the most likely diagnosis?",
+   "correct": "Bladder exstrophy",
+   "wrong": [
+    {
+     "t": "Posterior urethral valves",
+     "why": "The bladder would be distended, with bilateral hydronephrosis and often low amniotic fluid."
+    },
+    {
+     "t": "Patent urachus",
+     "why": "This gives leakage from the umbilicus, but the bladder and pubic bones are normally formed."
+    },
+    {
+     "t": "Pelvic kidney",
+     "why": "This is an ectopic kidney; it does not affect the bladder or the abdominal wall."
+    }
+   ],
+   "why": "The bladder is open on the abdominal wall, so it never fills on ultrasound. The lower abdominal mass, low umbilicus and wide pubic rami complete the picture. It is caused by early rupture of the cloacal membrane and is associated with epispadias.",
+   "key": "Bladder never seen filled + low umbilicus + wide pubis = bladder exstrophy (with epispadias).",
+   "slides": [
+    80,
+    81,
+    83,
+    84
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

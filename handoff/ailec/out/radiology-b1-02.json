@@ -1,0 +1,538 @@
+{
+ "lecture_id": "radiology-b1-02",
+ "title": "Image Wisely",
+ "slide_count": 52,
+ "questions": [
+  {
+   "stem": "A 31-year-old woman who is 32 weeks pregnant is hurt in a car accident. She needs a CT scan, and the team keeps the dose as low as possible. She asks what could still happen to the baby because of the radiation. Which risk remains, even at a low dose?",
+   "correct": "Childhood leukaemia",
+   "wrong": [
+    {
+     "t": "Severe mental retardation",
+     "why": "This is a deterministic effect, linked to doses above 0.1 Gy at about 11-17 weeks."
+    },
+    {
+     "t": "Limb malformation",
+     "why": "Malformations need more than 0.1 Gy during organ formation, at about 5-10 weeks."
+    },
+    {
+     "t": "Death before birth",
+     "why": "Loss of the pregnancy is a concern with doses above 0.1 Gy in the first weeks."
+    }
+   ],
+   "why": "At diagnostic doses in the third trimester no deterministic effect is expected in the fetus. Cancer is a stochastic effect: it has no threshold, and studies show more cancer in children who were exposed in utero. So optimization lowers this risk but cannot remove it.",
+   "key": "Fetus + low-dose imaging: the risk that stays is cancer (leukaemia), a stochastic effect.",
+   "slides": [
+    21,
+    22,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p005-q9",
+    "pr-rad2-p006-q12",
+    "pr-rad2-p013-q32",
+    "pr-rad3-p008-q4",
+    "pr-rad4-p017-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "Three weeks after a very long fluoroscopy-guided procedure, a 58-year-old man loses the hair in a square patch where the beam entered. The dose to that skin was about 5 Gy. Which statement best describes this type of radiation effect?",
+   "correct": "It appears once a threshold dose is passed",
+   "wrong": [
+    {
+     "t": "It is random and has no safe threshold dose",
+     "why": "This describes stochastic effects, which are cancer and genetic changes."
+    },
+    {
+     "t": "It is due to a permanent gene mutation",
+     "why": "Permanent DNA change leads to stochastic effects; hair loss comes from cell death."
+    },
+    {
+     "t": "It occurs only after whole body exposure",
+     "why": "Hair loss is tissue specific; whole body effects involve marrow, gut and nervous system."
+    }
+   ],
+   "why": "Hair loss is a tissue-specific deterministic effect. These effects are predictable and need a certain threshold dose, about 4 Gy for temporary hair loss, which appears in 2-3 weeks. Skin redness, cataract and sterility are in the same group.",
+   "key": "Deterministic = predictable, has a threshold (skin, lens, gonads). Stochastic = chance, no threshold (cancer, genetic).",
+   "slides": [
+    14,
+    15,
+    17,
+    19
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p016-q48",
+    "pr-rad2-p015-q3",
+    "pr-rad2-p032-q5"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A radiology department teaches its staff about eye protection. The lecturer uses the ICRP publication 103 (2007) table of deterministic effects. In this table, what single acute dose to the lens is the threshold for cataract formation?",
+   "correct": "5 Gy",
+   "wrong": [
+    {
+     "t": "0.1 Gy",
+     "why": "Below this dose no deterministic effect is expected in any tissue."
+    },
+    {
+     "t": "0.5 Gy",
+     "why": "In this table 0.5-2 Gy gives only detectable lens opacities, not a formed cataract."
+    },
+    {
+     "t": "10 Gy",
+     "why": "This is the upper end of the range for skin death and scarring (5-10 Gy)."
+    }
+   ],
+   "why": "The table separates small detectable opacities (0.5-2 Gy) from true cataract formation (5 Gy). Both take more than one year to develop. Diagnostic imaging gives far lower doses.",
+   "key": "Lens (ICRP 103): opacities 0.5-2 Gy, cataract 5 Gy.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p007-q15",
+    "pr-rad3-p005-q10",
+    "pr-rad4-p008-q14"
+   ],
+   "note": "The ICRP lowered the lens threshold to 0.5 Gy in its 2011 statement (Publication 118). One Block 4 past question takes 0.5 Gy as the answer, so read the stem: classic table = 5 Gy, newer ICRP value = 0.5 Gy."
+  },
+  {
+   "stem": "A 24-year-old woman with a chronic bowel disease has had many imaging tests. She wants her next follow-up test to use no ionizing radiation at all. Which test fits her wish?",
+   "correct": "Magnetic resonance imaging",
+   "wrong": [
+    {
+     "t": "Nuclear medicine scintigraphy",
+     "why": "The injected tracer emits ionizing gamma rays inside the body."
+    },
+    {
+     "t": "Fluoroscopic barium study",
+     "why": "Fluoroscopy uses a continuous or pulsed X-ray beam."
+    },
+    {
+     "t": "Low-dose computed tomography",
+     "why": "The dose is reduced, but CT still uses X-rays."
+    }
+   ],
+   "why": "Only ultrasound and MRI work without ionizing radiation. X-ray, fluoroscopy, angiography, mammography, CT and nuclear imaging all use it. This matters more in young patients and with repeated tests.",
+   "key": "Non-ionizing = ultrasound and MRI only.",
+   "slides": [
+    6,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p007-q13",
+    "pr-rad2-p016-q4",
+    "pr-rad2-p033-q8"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A physicist places a sheet of paper in front of four radiation sources and measures what passes through. The radiation from only one source is stopped completely by the paper. Which type of radiation does this source emit?",
+   "correct": "Alpha particles",
+   "wrong": [
+    {
+     "t": "Beta particles",
+     "why": "They pass through paper and the hand but are stopped by a metal sheet."
+    },
+    {
+     "t": "Gamma rays",
+     "why": "They pass through most materials and need thick lead or concrete."
+    },
+    {
+     "t": "Fast neutron beams",
+     "why": "They pass through paper and metal and are slowed down by water."
+    }
+   ],
+   "why": "Alpha particles are large and heavy, so they lose their energy at once and cannot pass even a sheet of paper. The order of penetration on the slide is alpha, beta, neutron and then gamma.",
+   "key": "Paper stops alpha, metal stops beta, water stops neutrons, lead or concrete reduces gamma.",
+   "slides": [
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p003-q1",
+    "pr-rad4-p007-q13",
+    "pr-rad4-p012-q25"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman who is 18 weeks pregnant has diffuse abdominal pain and a temperature of 38.6 C. An abdominal abscess is a concern. She is stable. Which imaging test is most appropriate first?",
+   "correct": "Abdominal ultrasound",
+   "wrong": [
+    {
+     "t": "CT with IV contrast",
+     "why": "This is the first choice for the same problem in a patient who is not pregnant."
+    },
+    {
+     "t": "Erect abdominal X-ray",
+     "why": "It uses ionizing radiation and gives little information about an abscess."
+    },
+    {
+     "t": "Gallium scintigraphy",
+     "why": "It exposes the fetus to ionizing radiation and is slow."
+    }
+   ],
+   "why": "In pregnancy, ultrasound and MRI are the initial tests for acute nonlocalized abdominal pain with fever. They give the fetus no ionizing radiation. Ultrasound is quick and easy to find, so it comes first.",
+   "key": "Abdominal pain and fever: pregnant = US or MRI, not pregnant = CT with IV contrast.",
+   "slides": [
+    6,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p006-q13",
+    "pr-rad2-p032-q6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman has severe pain over the whole abdomen for 24 hours and a temperature of 39 C. Her pregnancy test is negative and kidney function is normal. She is stable. According to the ACR appropriateness criteria, which test is the best choice?",
+   "correct": "CT abdomen and pelvis with IV contrast",
+   "wrong": [
+    {
+     "t": "Ultrasound of the abdomen and pelvis",
+     "why": "It is the first choice when the patient is pregnant; it can miss deep collections and bowel disease."
+    },
+    {
+     "t": "MRI abdomen and pelvis with contrast",
+     "why": "It is a good test in pregnancy, but it is slower and less available for an acute abdomen."
+    },
+    {
+     "t": "CT abdomen and pelvis without contrast",
+     "why": "Without contrast, abscess walls, bowel wall and vessels are poorly seen."
+    }
+   ],
+   "why": "The list of causes is long: abscess, perforation, bowel ischemia, colitis and others. In a non-pregnant patient, CT with IV contrast gives the most answers in one test, so its benefit is greater than its radiation risk.",
+   "key": "Nonlocalized abdominal pain + fever, not pregnant = CT with IV contrast.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p006-q13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 22-year-old man has a simple tension headache with a normal examination. He asks for a head CT to feel safe. The doctor explains that the scan would not change his care and declines to request it. Which radiation protection principle is the doctor using?",
+   "correct": "Justification",
+   "wrong": [
+    {
+     "t": "Optimization",
+     "why": "This is about lowering the dose of a scan that is really needed."
+    },
+    {
+     "t": "Dose limitation",
+     "why": "Dose limits set the maximum exposure, for example for radiation workers."
+    },
+    {
+     "t": "Shielding",
+     "why": "This is a practical way to reduce dose with lead, not a decision about need."
+    }
+   ],
+   "why": "Justification means that any decision that changes radiation exposure should do more good than harm. A scan that does not change management gives only risk. It fits the letters B and C of the request ABCs: benefit against risk, and change your management.",
+   "key": "Justification = should we do it? Optimization = how do we do it with the lowest useful dose?",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old girl needs a CT scan after a serious fall. The radiographer lowers the tube settings to suit her small size but keeps the images clear enough for diagnosis. Which principle is being followed?",
+   "correct": "Optimization (ALARA)",
+   "wrong": [
+    {
+     "t": "Justification of the scan",
+     "why": "This was already done when the team decided that the scan was needed."
+    },
+    {
+     "t": "Stochastic dose limit",
+     "why": "Stochastic effects have no threshold, so no fully safe limit can be set."
+    },
+    {
+     "t": "Deterministic threshold",
+     "why": "This is the dose at which tissue damage starts, not a method of protection."
+    }
+   ],
+   "why": "Optimization keeps the benefit at its maximum and the risk as low as reasonably achievable (ALARA). The dose must not be cut so much that the images become useless, because a poor scan can harm the patient's care.",
+   "key": "Optimization = ALARA: lowest dose that still answers the question.",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "Four patients each have the same CT scan of the abdomen with the same effective dose. All are healthy apart from an injury. Which patient has the highest lifetime risk of cancer from this scan?",
+   "correct": "A 4-year-old boy",
+   "wrong": [
+    {
+     "t": "A 30-year-old man",
+     "why": "The risk at this age is already clearly lower than in children."
+    },
+    {
+     "t": "A 50-year-old woman",
+     "why": "Risk goes on falling with age because fewer years remain for a cancer to appear."
+    },
+    {
+     "t": "A 75-year-old man",
+     "why": "In old age the lifetime risk from radiation is close to zero."
+    }
+   ],
+   "why": "The lifetime risk of radiation-induced cancer is highest in the paediatric age group and falls as age at exposure rises. Children's cells divide quickly, and they have more years in which a cancer can develop. Repeated exposure and higher dose also raise the risk.",
+   "key": "The younger the patient, the higher the radiation cancer risk.",
+   "slides": [
+    7,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old man with severe COVID-19 pneumonia is intubated on positive pressure ventilation. Over the last hour his oxygen need has risen, and he depends on noradrenaline to keep his blood pressure up. Which imaging should be requested now?",
+   "correct": "Portable chest X-ray",
+   "wrong": [
+    {
+     "t": "High-resolution chest CT",
+     "why": "It shows lung detail well, but he is too unstable to leave the ICU."
+    },
+    {
+     "t": "Contrast-enhanced chest CT",
+     "why": "It could show an embolism, but transport is unsafe at this moment."
+    },
+    {
+     "t": "Non-contrast chest CT",
+     "why": "It also needs transport and would delay a simple bedside answer."
+    }
+   ],
+   "why": "The S in the request ABCs means send only if stable. A portable film at the bedside is quick and can show pneumothorax, a known danger of positive pressure ventilation. In the lecture case the portable film showed a black right hemithorax without lung markings.",
+   "key": "Unstable ventilated patient = bring the X-ray to the bed.",
+   "slides": [
+    25,
+    37,
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 5-year-old boy falls on his outstretched hand. His forearm is swollen and tender, with normal pulses. The X-ray shows a break in the cortex on one side of the radius, while the opposite cortex is bent but not broken. What should be done next about imaging?",
+   "correct": "No further imaging is needed",
+   "wrong": [
+    {
+     "t": "CT of the forearm for detail",
+     "why": "CT adds radiation and does not change care in a simple shaft fracture."
+    },
+    {
+     "t": "MRI of the forearm for soft tissue",
+     "why": "MRI is slow, may need sedation in a child and does not change the treatment here."
+    },
+    {
+     "t": "Bone scan for hidden fractures",
+     "why": "A bone scan is not needed when the X-ray already explains the findings."
+    }
+   ],
+   "why": "A break of one cortex with bending of the other is a greenstick fracture, typical of children's soft bones. The X-ray has answered the question. In the ABCs, more imaging must change management, and here it would not.",
+   "key": "Greenstick = one cortex broken, the other bent; X-ray is enough.",
+   "slides": [
+    25,
+    31,
+    33,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p004-q6",
+    "pr-rad2-p045-q41",
+    "pr-rad2-p019-q12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 2-year-old boy has a growing swelling on the left side of his abdomen and no fever. The abdominal X-ray shows bowel gas pushed to the right. Ultrasound shows a large solid mass with blood flow in the left kidney area. What is the best next imaging test?",
+   "correct": "Abdominal CT with contrast",
+   "wrong": [
+    {
+     "t": "Repeat abdominal X-ray",
+     "why": "It has already shown the mass effect and cannot show the origin of the mass."
+    },
+    {
+     "t": "HIDA scan of the abdomen",
+     "why": "This test shows the liver and bile ducts, not a kidney mass."
+    },
+    {
+     "t": "Plain MRI of the abdomen",
+     "why": "Without contrast it shows enhancement and vessels less well; it also needs long sedation."
+    }
+   ],
+   "why": "Start with easy tests, then go to the one that changes management. A solid renal mass in a small child needs its origin, size and spread defined, and contrast CT does this. In the lecture case CT showed a huge mass arising from the left kidney.",
+   "key": "Child with abdominal mass: US first, then cross-sectional imaging with contrast.",
+   "slides": [
+    25,
+    46,
+    47,
+    48,
+    49,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A radiologist reads an outpatient chest X-ray and finds signs of active infection. The patient is comfortable and not in immediate danger, but the radiologist decides that a doctor must evaluate the patient within 24 hours. How should this finding be classified?",
+   "correct": "Urgent",
+   "wrong": [
+    {
+     "t": "Critical",
+     "why": "Critical findings need emergency action as soon as possible, for example a tension pneumothorax."
+    },
+    {
+     "t": "Routine",
+     "why": "A routine report has no fixed time for a doctor to act on it."
+    },
+    {
+     "t": "Incidental",
+     "why": "This word describes a chance finding; it does not say how fast to act."
+    }
+   ],
+   "why": "Good care needs timely and reliable communication. Critical means emergency action at once, urgent means medical evaluation within 24 hours. A third group is significant unexpected findings, which are important and would surprise the treating team.",
+   "key": "Critical = now. Urgent = within 24 hours.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A woman had radiotherapy before she knew she was pregnant. The fetus was at 13 weeks of gestation and received about 0.3 Gy. Which effect on the child is the main deterministic concern at this stage?",
+   "correct": "Reduced intelligence",
+   "wrong": [
+    {
+     "t": "Limb malformations",
+     "why": "Major malformations are linked to exposure at 5-10 weeks, when organs form."
+    },
+    {
+     "t": "Early miscarriage",
+     "why": "Spontaneous abortion is linked to exposure in the 3rd and 4th weeks."
+    },
+    {
+     "t": "Radiation cataract",
+     "why": "This needs about 5 Gy to the lens in the classic table, much more than this dose."
+    }
+   ],
+   "why": "Above 0.1 Gy, the effect depends on the age of the pregnancy. At 11-17 weeks the brain is developing, so the risk is mental retardation or a lower IQ, and it rises with dose. Below 0.05 Gy no such effect is expected at any age.",
+   "key": "Dose >0.1 Gy: weeks 3-4 abortion, weeks 5-10 malformation, weeks 11-17 low IQ.",
+   "slides": [
+    17,
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p005-q9"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A family asks how much radiation people receive in normal life. The doctor says that the average is about 3 mSv each year and most of it is natural. Which source gives the largest share?",
+   "correct": "Radon gas from the ground",
+   "wrong": [
+    {
+     "t": "Cosmic rays from deep space",
+     "why": "They give about 13% of the total."
+    },
+    {
+     "t": "Medical imaging tests",
+     "why": "They give almost 20% and are the main man-made source."
+    },
+    {
+     "t": "Natural food and drinks",
+     "why": "They give about 9% of the total."
+    }
+   ],
+   "why": "About 80% of the yearly dose (2.4 mSv) is natural, and radon gas alone makes up 42%. Man-made radiation is about 0.6 mSv and comes almost all from medicine.",
+   "key": "Background about 3 mSv per year; radon is the largest source.",
+   "slides": [
+    9,
+    10,
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A cell is hit by X-rays. Free radicals damage its DNA, and the repair is incomplete. The cell survives with a permanent change in its DNA. Which result can follow in the patient years later?",
+   "correct": "A malignant tumour",
+   "wrong": [
+    {
+     "t": "A lens cataract",
+     "why": "Cataract is a deterministic effect that appears above a threshold dose."
+    },
+    {
+     "t": "A skin ulcer",
+     "why": "Skin necrosis and scarring follow the death of many cells after 5-10 Gy."
+    },
+    {
+     "t": "Permanent sterility",
+     "why": "Sterility is a deterministic effect caused by the death of germ cells."
+    }
+   ],
+   "why": "Radiation damage to DNA has three possible ends: repair, cell death or permanent change. Cell death produces deterministic effects. A living cell with changed DNA can produce stochastic effects, which are cancer and genetic changes.",
+   "key": "Cell death = deterministic effect. Permanent DNA change = stochastic effect (cancer).",
+   "slides": [
+    13,
+    15,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p016-q48"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man is referred for a CT of the abdomen. He says that he had the same scan two weeks ago in another hospital, and his symptoms have not changed. What should the doctor do first?",
+   "correct": "Obtain and review the previous scan",
+   "wrong": [
+    {
+     "t": "Repeat the CT with a lower dose",
+     "why": "A lower dose is still unnecessary exposure if the old scan answers the question."
+    },
+    {
+     "t": "Replace the CT with an MRI scan",
+     "why": "This avoids radiation, but it may cost time and money for no new information."
+    },
+    {
+     "t": "Ask for the CT and an ultrasound",
+     "why": "Two tests are requested before knowing if any test is needed."
+    }
+   ],
+   "why": "The D in the request ABCs means document: patient data, symptoms, allergies and any previous studies. The old scan may already answer the question. This avoids a second exposure, because the risk rises with repeated exposure.",
+   "key": "Before you request a scan, check previous studies.",
+   "slides": [
+    7,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

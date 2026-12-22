@@ -1,0 +1,463 @@
+{
+ "lecture_id": "cardiology-06",
+ "title": "Hypertension",
+ "slide_count": 59,
+ "questions": [
+  {
+   "stem": "A 47-year-old bank manager has clinic readings of 134/84 and 132/82 mmHg on two visits. The ECG shows left ventricular hypertrophy, so ambulatory monitoring is done. His mean daytime BP is 146/92 mmHg. How is his blood pressure pattern described?",
+   "correct": "Masked hypertension",
+   "wrong": [
+    {
+     "t": "White-coat hypertension",
+     "why": "This is the opposite: high in the office but normal at home or on ambulatory monitoring."
+    },
+    {
+     "t": "Sustained hypertension",
+     "why": "Here both the office and the out-of-office values are above the threshold."
+    },
+    {
+     "t": "True normotension",
+     "why": "Both office and out-of-office readings would be below the threshold."
+    }
+   ],
+   "why": "His office BP is below 140/90 mmHg, but the daytime ambulatory BP is above 135/85 mmHg. High out-of-office BP with non-hypertensive office BP is masked hypertension. It is easily missed, and here organ damage was the clue.",
+   "key": "Masked: normal in clinic, high outside. White-coat: high in clinic, normal outside.",
+   "slides": [
+    22,
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old woman has an average office BP of 126/92 mmHg on two separate occasions. She has no symptoms. Which category does she belong to in the American (ACC/AHA) classification?",
+   "correct": "Stage 2 hypertension",
+   "wrong": [
+    {
+     "t": "Stage 1 hypertension",
+     "why": "This is 130-139 systolic or 80-89 diastolic; her diastolic value is above this range."
+    },
+    {
+     "t": "Elevated blood pressure",
+     "why": "This is 120-129 systolic with a diastolic below 80 mmHg."
+    },
+    {
+     "t": "Severe hypertension",
+     "why": "This is above 180 systolic and/or above 120 diastolic."
+    }
+   ],
+   "why": "When systolic and diastolic values fall in different categories, the higher category is used. Her systolic BP alone would be only elevated, but a diastolic BP of 90 mmHg or more is stage 2.",
+   "key": "The higher category wins: DBP 90 or more = stage 2, whatever the systolic.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p245c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man has an average BP of 134/84 mmHg on repeated visits. He has no diabetes, kidney disease or cardiovascular disease, and his 10-year cardiovascular risk is 2%. What is the most appropriate management now?",
+   "correct": "Lifestyle changes, reassess in 3-6 months",
+   "wrong": [
+    {
+     "t": "Start amlodipine, reassess in 1 month",
+     "why": "At this BP, drugs are started at once only with CVD, diabetes, CKD or high 10-year risk."
+    },
+    {
+     "t": "Start ramipril, reassess in 1 month",
+     "why": "This would be right for stage 1 hypertension with diabetes or CKD, which he does not have."
+    },
+    {
+     "t": "No treatment, reassess in 1 year",
+     "why": "Yearly review is for people with a normal BP below 120/80 mmHg."
+    }
+   ],
+   "why": "He has stage 1 hypertension (130-139/80-89 mmHg) with low risk. Weight loss, exercise, less salt and more fruit and vegetables come first. If BP is still 130/80 mmHg or more after 3-6 months, drug treatment is started.",
+   "key": "Stage 1 + low risk = lifestyle for 3-6 months. Stage 1 + DM, CKD, CVD or high risk = drug now.",
+   "slides": [
+    47,
+    48,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p245c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old man has severe headache and confusion. BP is 224/132 mmHg. Fundoscopy shows bilateral papilloedema and flame haemorrhages. CT brain is normal. He is admitted to the ICU for IV treatment. What is the BP goal for the first hour?",
+   "correct": "Lower systolic BP by about 25%",
+   "wrong": [
+    {
+     "t": "Lower systolic BP to below 120 mmHg",
+     "why": "This rapid target is for aortic dissection; in other cases it can cause brain ischaemia."
+    },
+    {
+     "t": "Lower systolic BP by about 60%",
+     "why": "Such a large fall in one hour can cause cerebral, cardiac or renal ischaemia."
+    },
+    {
+     "t": "Keep systolic BP above 200 mmHg",
+     "why": "He has acute organ damage, so BP must be reduced in a controlled way now."
+    }
+   ],
+   "why": "BP above 180/120 mmHg with acute target organ damage is a hypertensive emergency. Without dissection or phaeochromocytoma crisis, systolic BP is reduced by 25% in the first hour, then to about 160/100-110 mmHg over the next hours, and to normal in 24-48 hours.",
+   "key": "Hypertensive emergency: down 25% in hour 1. Exceptions: dissection <120, phaeochromocytoma <140.",
+   "slides": [
+    51,
+    43
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p307b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman stopped her tablets 2 months ago. In the clinic her BP is 192/124 mmHg on repeated readings. She feels well. Neurological examination, fundi, ECG and creatinine are normal. What is the best management?",
+   "correct": "Restart oral drugs, outpatient follow-up",
+   "wrong": [
+    {
+     "t": "Admit to ICU for IV nitroprusside",
+     "why": "This is for a hypertensive emergency, which needs acute target organ damage."
+    },
+    {
+     "t": "Send to the ED for IV labetalol",
+     "why": "There is no need for the ED, and rapid IV lowering can be harmful without organ damage."
+    },
+    {
+     "t": "Give nifedipine capsule sublingually",
+     "why": "It can cause a sudden, dangerous fall in blood pressure."
+    }
+   ],
+   "why": "The number is very high, but there is no acute organ damage. This is severe hypertension, not an emergency. Oral treatment is reinstituted or intensified in the outpatient setting, with close follow-up.",
+   "key": "Emergency is defined by acute organ damage, not by the BP number alone.",
+   "slides": [
+    51,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man has resistant hypertension and muscle cramps. Potassium is 2.8 mmol/L (3.5-5.0) although he takes no diuretic. Plasma renin is very low. CT shows a small nodule in the left adrenal gland. What is the most likely cause of his hypertension?",
+   "correct": "Primary aldosteronism",
+   "wrong": [
+    {
+     "t": "Phaeochromocytoma",
+     "why": "It also comes from the adrenal gland, but it causes attacks of headache, sweating and palpitations."
+    },
+    {
+     "t": "Renal artery stenosis",
+     "why": "It can lower potassium too, but renin is high, not low."
+    },
+    {
+     "t": "Coarctation of the aorta",
+     "why": "It causes delayed femoral pulses and does not cause hypokalaemia."
+    }
+   ],
+   "why": "Unprovoked hypokalaemia with an adrenal nodule in a hypertensive patient suggests excess aldosterone. Aldosterone retains sodium and excretes potassium. The volume expansion suppresses renin.",
+   "key": "Hypertension + unprovoked low potassium: screen for primary aldosteronism.",
+   "slides": [
+    44,
+    25,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p308a",
+    "g3-p030b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 19-year-old man is found to have a BP of 168/96 mmHg in both arms. The femoral pulses are weak and arrive later than the radial pulses. His legs feel cold after exercise. Which cause of secondary hypertension is most likely?",
+   "correct": "Coarctation of the aorta",
+   "wrong": [
+    {
+     "t": "Fibromuscular dysplasia",
+     "why": "It is also a cause in young people, but mostly in women, and femoral pulses are normal."
+    },
+    {
+     "t": "Polycystic kidney disease",
+     "why": "It causes large palpable kidneys and a family history, not delayed femoral pulses."
+    },
+    {
+     "t": "Primary aldosteronism",
+     "why": "It causes hypokalaemia, and the peripheral pulses are equal and not delayed."
+    }
+   ],
+   "why": "Onset of hypertension before 30 years of age suggests a secondary cause. High BP in the arms with weak and delayed femoral pulses means narrowing of the aorta after the arm vessels.",
+   "key": "Young + high arm BP + radio-femoral delay = coarctation of the aorta.",
+   "slides": [
+    31,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p270b",
+    "b12-p308a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 57-year-old woman had well-controlled hypertension for years. Now her BP is 158/96 mmHg on three visits. She takes her tablets regularly. Four weeks ago she began taking several new medicines. Which one is the most likely cause of the rise in blood pressure?",
+   "correct": "Ibuprofen",
+   "wrong": [
+    {
+     "t": "Metformin",
+     "why": "It treats type 2 diabetes and does not raise blood pressure."
+    },
+    {
+     "t": "Atorvastatin",
+     "why": "It lowers cholesterol and has no effect that raises blood pressure."
+    },
+    {
+     "t": "Omeprazole",
+     "why": "It reduces gastric acid and is not linked to hypertension."
+    }
+   ],
+   "why": "NSAIDs block COX enzymes and reduce prostaglandins. The kidney then retains sodium and water, and BP rises. Other drugs linked to hypertension are steroids, oral contraceptives, decongestants, amphetamines, SNRIs and ciclosporin.",
+   "key": "BP suddenly uncontrolled: ask about NSAIDs, steroids, the pill, decongestants and stimulants.",
+   "slides": [
+    33,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p249b",
+    "f4-p075a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old man with type 1 diabetes has a BP of 148/92 mmHg. His urine albumin is persistently high and eGFR is 62 mL/min. Potassium is normal. Which drug is the best first choice for him?",
+   "correct": "Ramipril",
+   "wrong": [
+    {
+     "t": "Amlodipine",
+     "why": "It lowers BP well but does not reduce albuminuria as an ACE inhibitor does."
+    },
+    {
+     "t": "Bisoprolol",
+     "why": "It is chosen for angina, after infarction or in heart failure, and needs caution in diabetes."
+    },
+    {
+     "t": "Doxazosin",
+     "why": "It is useful in benign prostatic hyperplasia, but it does not protect the kidney."
+    }
+   ],
+   "why": "Diabetic nephropathy is an indication for blocking the renin-angiotensin system. An ACE inhibitor lowers BP and albuminuria. In ACE inhibitor intolerance, for example cough, an angiotensin receptor blocker is used.",
+   "key": "Hypertension + diabetic or proteinuric kidney disease = ACE inhibitor or ARB.",
+   "slides": [
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p282a-79",
+    "b12-p252a",
+    "b12-p245b-48"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 29-year-old woman at 24 weeks of pregnancy has a BP of 152/98 mmHg on two occasions. She has moderate asthma and uses an inhaler daily. Which oral antihypertensive is the most suitable for her?",
+   "correct": "Long-acting nifedipine",
+   "wrong": [
+    {
+     "t": "Labetalol twice daily",
+     "why": "It is a common first choice in pregnancy, but it can cause bronchoconstriction in asthma."
+    },
+    {
+     "t": "Lisinopril once daily",
+     "why": "ACE inhibitors harm the fetus and are contraindicated in pregnancy."
+    },
+    {
+     "t": "Valsartan once daily",
+     "why": "ARBs harm the fetus in the same way as ACE inhibitors."
+    }
+   ],
+   "why": "Labetalol, extended-release nifedipine and methyldopa are used in pregnancy. Labetalol should be avoided in women with asthma because of its beta-blocking effect. ACE inhibitors and ARBs must not be used in pregnancy.",
+   "key": "Pregnancy: labetalol, nifedipine or methyldopa. With asthma: not labetalol.",
+   "slides": [
+    57,
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p249d",
+    "b12-p244b-89"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman in her first pregnancy had normal BP at 12 weeks. At 31 weeks her BP is 154/100 mmHg on two readings. Urine shows 2+ protein. She has no history of kidney disease. What is the diagnosis?",
+   "correct": "New-onset preeclampsia",
+   "wrong": [
+    {
+     "t": "Gestational hypertension",
+     "why": "This is also new hypertension after 20 weeks, but without proteinuria or organ dysfunction."
+    },
+    {
+     "t": "Chronic hypertension",
+     "why": "This is present before pregnancy or before 20 weeks; her early BP was normal."
+    },
+    {
+     "t": "Established eclampsia",
+     "why": "This diagnosis needs seizures in addition to the signs of preeclampsia."
+    }
+   ],
+   "why": "New hypertension after 20 weeks with proteinuria is preeclampsia. It can also be diagnosed without proteinuria if there is organ dysfunction, such as kidney injury, liver dysfunction or pulmonary oedema.",
+   "key": "After 20 weeks: high BP alone = gestational; plus proteinuria or organ damage = preeclampsia.",
+   "slides": [
+    56
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man takes full doses of ramipril, amlodipine and chlorthalidone every day. His average home BP is 152/94 mmHg. Secondary causes have been excluded. eGFR is 78 mL/min and potassium is 4.1 mmol/L. Which drug should be added next?",
+   "correct": "Spironolactone",
+   "wrong": [
+    {
+     "t": "Valsartan",
+     "why": "Combining an ARB with an ACE inhibitor raises the risk of hyperkalaemia and kidney injury."
+    },
+    {
+     "t": "Hydralazine",
+     "why": "It is a potent vasodilator kept for a later step, with a beta-blocker and a diuretic."
+    },
+    {
+     "t": "Clonidine",
+     "why": "This central sympatholytic is a later option when other drugs have failed."
+    }
+   ],
+   "why": "BP above goal on three drugs including a diuretic is resistant hypertension. Good adherence and high home readings exclude pseudo-resistance. The next step is spironolactone if eGFR is 45 or more, with potassium monitoring.",
+   "key": "Resistant on ACEi/ARB + CCB + thiazide-like diuretic: add spironolactone and watch potassium.",
+   "slides": [
+    49,
+    50,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old hypertensive man is admitted with acute breathlessness, bibasal crackles, leg oedema and cold hands. His ejection fraction is 25%. Which antihypertensive drug should NOT be started until he is stable?",
+   "correct": "Bisoprolol",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "It relieves congestion and is the first drug to give in acute heart failure."
+    },
+    {
+     "t": "Captopril",
+     "why": "ACE inhibitors are indicated in heart failure and left ventricular dysfunction."
+    },
+    {
+     "t": "Spironolactone",
+     "why": "It is indicated in heart failure, with monitoring of potassium."
+    }
+   ],
+   "why": "Beta-blockers reduce contractility and heart rate, so acute heart failure is a caution for starting them. In stable chronic heart failure they are useful and are started at a low dose. Other cautions are asthma/COPD and heart block.",
+   "key": "Beta-blocker: good in stable heart failure, do not start it in acute decompensation.",
+   "slides": [
+    55
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p307a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man with newly diagnosed hypertension has had three attacks of acute painful swelling of the big toe this year. Serum uric acid is high. Which antihypertensive drug is most likely to make this problem worse?",
+   "correct": "Hydrochlorothiazide",
+   "wrong": [
+    {
+     "t": "Amlodipine besylate",
+     "why": "A calcium channel blocker can cause ankle oedema but does not raise uric acid."
+    },
+    {
+     "t": "Losartan potassium",
+     "why": "This ARB does not cause gout and can even lower uric acid slightly."
+    },
+    {
+     "t": "Doxazosin mesylate",
+     "why": "Its main problem is postural hypotension, not gout."
+    }
+   ],
+   "why": "Attacks of big toe arthritis with high uric acid indicate gout. Thiazide diuretics reduce uric acid excretion, so gout is a caution. They can also impair glucose tolerance and cause hyponatraemia.",
+   "key": "Thiazides: caution in gout, impaired glucose tolerance and hyponatraemia.",
+   "slides": [
+    55
+   ],
+   "tag": "high-yield",
+   "past": [
+    "f4-p072a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A nurse prepares a 43-year-old man for an office BP measurement. She sees four facts about the measurement. Which one is a mistake that can make the reading unreliable?",
+   "correct": "He drank coffee 10 minutes earlier",
+   "wrong": [
+    {
+     "t": "He has been sitting for 5 minutes",
+     "why": "This is correct: at least 5 minutes of quiet sitting is needed."
+    },
+    {
+     "t": "His arm is supported at heart level",
+     "why": "This is correct: the supported arm should be at the level of the heart."
+    },
+    {
+     "t": "The bladder covers 80% of his arm",
+     "why": "This is correct: the cuff bladder should encircle at least 80% of the arm."
+    }
+   ],
+   "why": "Caffeine, exercise and smoking should be avoided for at least 30 minutes before BP is measured, because they raise it for a short time. The other three facts describe the correct technique.",
+   "key": "Before BP: 5 minutes seated, 30 minutes without caffeine, smoking or exercise, arm at heart level.",
+   "slides": [
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 35-year-old woman has mild hypertension. Her doctor wants to estimate her mean arterial pressure from a reading of 150/90 mmHg. What is the mean arterial pressure?",
+   "correct": "110 mmHg",
+   "wrong": [
+    {
+     "t": "120 mmHg",
+     "why": "This is the simple average of the two values, but diastole lasts longer than systole."
+    },
+    {
+     "t": "130 mmHg",
+     "why": "This adds two thirds of the pulse pressure instead of one third."
+    },
+    {
+     "t": "100 mmHg",
+     "why": "This adds only one sixth of the pulse pressure to the diastolic value."
+    }
+   ],
+   "why": "Mean pressure is the diastolic pressure plus one third of the pulse pressure. The pulse pressure is 150 - 90 = 60 mmHg, and one third is 20. So the mean pressure is 90 + 20 = 110 mmHg.",
+   "key": "MAP = DBP + 1/3 (SBP - DBP).",
+   "slides": [
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

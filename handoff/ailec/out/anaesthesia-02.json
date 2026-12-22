@@ -1,0 +1,363 @@
+{
+ "lecture_id": "anaesthesia-02",
+ "title": "Introduction to regional anesthesia",
+ "slide_count": 22,
+ "questions": [
+  {
+   "stem": "A 70-year-old man with severe COPD needs surgical fixation of a hip fracture. He is cooperative, and his platelets and INR are normal. The team wants to avoid airway instrumentation and postoperative lung complications. Which anesthetic technique is best?",
+   "correct": "Lumbar spinal anesthesia",
+   "wrong": [
+    {
+     "t": "General anesthesia by LMA",
+     "why": "A laryngeal mask is still an airway device and he would lose the lung benefit of a regional block."
+    },
+    {
+     "t": "General anesthesia by ETT",
+     "why": "Intubation and ventilation carry the highest risk of lung complications in severe COPD."
+    },
+    {
+     "t": "Interscalene plexus block",
+     "why": "This block numbs the shoulder and upper arm, not the hip."
+    }
+   ],
+   "why": "Regional anesthesia avoids airway instrumentation and lowers the risk of postoperative lung complications, which matters most in severe COPD. Spinal anesthesia gives profound anesthesia of the lower abdomen and legs, so it covers a hip operation. He has no contraindication.",
+   "key": "Severe lung disease + lower limb surgery = spinal: no airway instrumentation.",
+   "slides": [
+    5,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p099c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 25-year-old man is having knee arthroscopy. With the patient sitting, a thin needle is placed in the lower lumbar spine until clear fluid drips from the hub. One small dose of bupivacaine is then injected. Which effect is expected from this technique?",
+   "correct": "Rapid onset of a dense leg block",
+   "wrong": [
+    {
+     "t": "Slow onset of a patchy leg block",
+     "why": "A slower and less dense block is more typical of epidural injection."
+    },
+    {
+     "t": "Loss of sensation in one leg only",
+     "why": "One-sided block of a limb is expected from a femoral or sciatic nerve block."
+    },
+    {
+     "t": "Pain relief without surgical block",
+     "why": "Dilute epidural analgesia can do this; spinal injection gives full surgical anesthesia."
+    }
+   ],
+   "why": "Clear fluid from the hub is CSF, so the drug is given into the CSF: this is spinal anesthesia. The local anesthetic touches the nerve roots directly. That is why it has a high success rate, a rapid onset and a profound block of the lower abdomen and legs.",
+   "key": "Spinal = local anesthetic into CSF: rapid, dense, high success rate.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p089f"
+   ],
+   "note": "Past exams also ask where the adult spinal cord ends: L1-L2. This is why the spinal needle goes in below that level."
+  },
+  {
+   "stem": "Before labour analgesia, the anesthesiologist opens a kit. It contains a wide needle with centimetre marks on the shaft, plastic wings at the hub and a slightly curved blunt tip. A soft catheter can be passed through it. What is this needle used for?",
+   "correct": "Epidural block",
+   "wrong": [
+    {
+     "t": "Spinal block",
+     "why": "A spinal needle is thin, has no centimetre marks and is used for a single injection into CSF."
+    },
+    {
+     "t": "Femoral block",
+     "why": "A peripheral block needle has an electric wire or an echogenic tip and an injection tube."
+    },
+    {
+     "t": "Axillary block",
+     "why": "This is a peripheral nerve block and needs a nerve stimulator or ultrasound needle."
+    }
+   ],
+   "why": "This describes the Tuohy needle from the epidural set. The marks show the depth, the wings help control, and the blunt curved tip guides the catheter into the epidural space. A catheter allows repeated doses during labour and after surgery.",
+   "key": "Tuohy needle: marked shaft, wings, curved tip, passes a catheter = epidural.",
+   "slides": [
+    10,
+    11,
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p094d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A resident prepares a block for a 40-year-old woman having foot surgery. The needle has an insulated shaft, a side tube for injection and an electric wire that connects to a small current generator. For which procedure is this needle designed?",
+   "correct": "Peripheral nerve block",
+   "wrong": [
+    {
+     "t": "Lumbar epidural block",
+     "why": "An epidural uses a marked Tuohy needle with wings and a catheter."
+    },
+    {
+     "t": "Subarachnoid block",
+     "why": "A spinal block uses a fine needle, and correct placement is shown by CSF flow."
+    },
+    {
+     "t": "Caudal epidural block",
+     "why": "A caudal block uses a short simple needle through the sacral hiatus, without a stimulator."
+    }
+   ],
+   "why": "Peripheral nerve block needles (Stimuplex or Echoplex type) are connected to a nerve stimulator or are easily seen on ultrasound. This helps to place local anesthetic near a named nerve or plexus. The need for special instruments is one of the disadvantages of these blocks.",
+   "key": "Needle with electric wire and injection tube = peripheral nerve block needle.",
+   "slides": [
+    17,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p094c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 74-year-old man needs a hip fracture repair. He has severe aortic stenosis, an old foot drop from a disc prolapse, mild scoliosis and early dementia. Which of his problems is an ABSOLUTE contraindication to spinal anesthesia?",
+   "correct": "Severe aortic stenosis",
+   "wrong": [
+    {
+     "t": "Mild lumbar scoliosis",
+     "why": "Spinal deformity makes the block more difficult but is only a relative contraindication."
+    },
+    {
+     "t": "Old lumbar foot drop",
+     "why": "A preexisting neurological deficit is a relative contraindication and should be documented first."
+    },
+    {
+     "t": "Early senile dementia",
+     "why": "Poor cooperation from dementia is a relative contraindication."
+    }
+   ],
+   "why": "Severe aortic stenosis gives a fixed cardiac output. Spinal anesthesia dilates the vessels and drops the blood pressure, and the heart cannot increase its output to compensate. The other three problems are on the relative list.",
+   "key": "Absolute: refusal, infection, high ICP, coagulopathy, fixed cardiac output, LA allergy.",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Many anesthesiologists now treat aortic stenosis as a relative contraindication and may use a careful, slow technique. The slide lists fixed cardiac output as absolute."
+  },
+  {
+   "stem": "A healthy 30-year-old woman is scheduled for elective cesarean section. After a full explanation of the benefits and risks, she clearly understands but still says no to spinal anesthesia. All her blood tests are normal. What is the best next step?",
+   "correct": "Offer general anesthesia instead",
+   "wrong": [
+    {
+     "t": "Sedate her and do the spinal",
+     "why": "Sedation to get around her refusal is unethical and removes valid consent."
+    },
+    {
+     "t": "Ask her husband to consent",
+     "why": "She is a competent adult, so nobody else can consent for her."
+    },
+    {
+     "t": "Do an epidural without delay",
+     "why": "This is also a regional technique and still needs her agreement."
+    }
+   ],
+   "why": "Patient refusal is an absolute contraindication to regional anesthesia, even when the block would be the safer choice. She has understood the information and has made a decision. The team must respect it and offer the alternative.",
+   "key": "Patient refusal is an absolute contraindication to regional anesthesia.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman with a large brain tumor has morning headache, vomiting and papilledema. She falls and breaks her ankle and needs surgery. Her platelets, INR and skin over the back are normal. Why should spinal anesthesia be avoided in her?",
+   "correct": "Raised intracranial pressure",
+   "wrong": [
+    {
+     "t": "Increased bleeding tendency",
+     "why": "Coagulopathy is an absolute contraindication, but her platelets and INR are normal."
+    },
+    {
+     "t": "Fixed low cardiac output",
+     "why": "This applies to severe valve stenosis; nothing suggests it here."
+    },
+    {
+     "t": "Infection at the injection site",
+     "why": "The skin over her back is normal."
+    }
+   ],
+   "why": "Headache, vomiting and papilledema with a brain mass mean high intracranial pressure. High ICP is an absolute contraindication to spinal block. Loss of CSF through the dural hole can lower the spinal pressure and cause brain herniation.",
+   "key": "Papilledema or brain mass = no spinal (risk of herniation).",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "An epidural catheter was placed in a 66-year-old man before his platelet count was known to be 42 x10^9/L (normal 150-400). Six hours later he has severe back pain and new weakness of both legs that is getting worse. He has no fever. Which complication is most likely?",
+   "correct": "Epidural hematoma",
+   "wrong": [
+    {
+     "t": "Epidural abscess",
+     "why": "An abscess is possible after an epidural but usually takes days and comes with fever."
+    },
+    {
+     "t": "Local anesthetic toxicity",
+     "why": "Toxicity gives tinnitus, seizures or arrhythmia soon after injection, not late leg weakness."
+    },
+    {
+     "t": "Failed epidural block",
+     "why": "A failed block means pain with normal power, not increasing weakness."
+    }
+   ],
+   "why": "Low platelets are a coagulopathy, which is an absolute contraindication to neuraxial block. Bleeding into the epidural space presses on the spinal cord and roots. Back pain with new, increasing leg weakness is an emergency that needs urgent imaging and decompression.",
+   "key": "Coagulopathy + neuraxial block + new leg weakness = epidural hematoma.",
+   "slides": [
+    7,
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man receives an axillary brachial plexus block with bupivacaine for forearm surgery. Within one minute of the injection he reports ringing in the ears and numb lips, and then he has a generalized seizure. What is the most likely cause?",
+   "correct": "Injection of the drug into a blood vessel",
+   "wrong": [
+    {
+     "t": "Spread of the drug into the epidural space",
+     "why": "This would cause a high block with low blood pressure and weak breathing, not tinnitus first."
+    },
+    {
+     "t": "Puncture of the pleura by the needle",
+     "why": "Pneumothorax gives chest pain and dyspnea and is not expected in the axilla."
+    },
+    {
+     "t": "Bleeding around the nerve from the needle",
+     "why": "A hematoma gives local swelling and nerve symptoms, not a seizure."
+    }
+   ],
+   "why": "Tinnitus, numb lips and then a seizure are signs of local anesthetic toxicity. The onset within one minute means the drug went directly into the circulation. Cardiac arrest may follow, so the injection must stop immediately.",
+   "key": "Seizure right after a block = intravascular injection with local anesthetic toxicity.",
+   "slides": [
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A thin 28-year-old man has a supraclavicular brachial plexus block for hand surgery. Thirty minutes later he has sharp chest pain and dyspnea. Breath sounds are reduced on the side of the block, and SpO2 is 90% on room air. What is the most likely complication?",
+   "correct": "Pneumothorax",
+   "wrong": [
+    {
+     "t": "Axillary hematoma",
+     "why": "A hematoma causes local swelling and does not reduce breath sounds."
+    },
+    {
+     "t": "Lidocaine toxicity",
+     "why": "Toxicity starts with neurological signs such as tinnitus or a seizure."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "why": "Embolism can give dyspnea, but reduced breath sounds after this block point to the pleura."
+    }
+   ],
+   "why": "The supraclavicular approach passes close to the top of the pleura. Dyspnea, chest pain and reduced breath sounds on the same side suggest that the needle entered the pleural space. Pneumothorax is a listed complication of regional blocks.",
+   "key": "Dyspnea after a supraclavicular block = pneumothorax until excluded.",
+   "slides": [
+    9,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A healthy 2-year-old boy is having hypospadias repair under general anesthesia. The anesthesiologist wants one regional injection that gives good pain relief during and after the operation. Which block is the most suitable?",
+   "correct": "Caudal epidural block",
+   "wrong": [
+    {
+     "t": "Femoral nerve block",
+     "why": "This block covers the front of the thigh and knee, not the penis."
+    },
+    {
+     "t": "Lumbar plexus block",
+     "why": "This deep block is used for hip and leg surgery, not for genital surgery."
+    },
+    {
+     "t": "Interscalene plexus block",
+     "why": "This is a brachial plexus block for the shoulder and upper arm."
+    }
+   ],
+   "why": "Caudal epidural is the common regional technique in small children for surgery below the umbilicus. Its indications include hernia repair, orchiopexy, circumcision, hypospadias repair and lower limb surgery. It is usually added to light general anesthesia.",
+   "key": "Child + inguinal, genital or perineal surgery = caudal epidural.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man will have an open thoracotomy for lung cancer. The team wants excellent pain control that can be continued for several days, so that he can cough and breathe deeply while using fewer opioids. Which regional technique is best?",
+   "correct": "Thoracic epidural with a catheter",
+   "wrong": [
+    {
+     "t": "Single spinal bupivacaine dose",
+     "why": "It wears off in a few hours and mainly covers the lower abdomen and legs."
+    },
+    {
+     "t": "Axillary plexus with a catheter",
+     "why": "This covers the forearm and hand, not the chest wall."
+    },
+    {
+     "t": "Single caudal bupivacaine dose",
+     "why": "A caudal block reaches the sacral and low lumbar areas and is mostly used in children."
+    }
+   ],
+   "why": "Epidural analgesia gives superior pain control and is widely used after thoracic, orthopedic, urological and gynecological surgery. A catheter allows it to continue for days. Good pain relief with less opioid helps him to cough and lowers lung complications.",
+   "key": "Large chest or abdominal surgery needing days of pain relief = epidural catheter.",
+   "slides": [
+    5,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old woman is choosing between spinal and general anesthesia for knee replacement. She asks which postoperative problem is less common after regional anesthesia. Which answer is correct?",
+   "correct": "Deep vein thrombosis",
+   "wrong": [
+    {
+     "t": "Arterial hypotension",
+     "why": "Hypotension is a complication of neuraxial block because it dilates the vessels."
+    },
+    {
+     "t": "Epidural hematoma",
+     "why": "This is a rare complication caused by neuraxial block, not prevented by it."
+    },
+    {
+     "t": "Severe bradycardia",
+     "why": "Bradycardia is a listed complication of regional anesthesia."
+    }
+   ],
+   "why": "Regional anesthesia lowers the rate of deep vein thrombosis and pulmonary embolism. It also reduces nausea and vomiting, lung complications and the need for opioids. The other three choices are its complications.",
+   "key": "Regional anesthesia: less DVT/PE, less nausea, fewer lung problems, less opioid, earlier discharge.",
+   "slides": [
+    5,
+    9,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

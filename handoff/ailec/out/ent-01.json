@@ -1,0 +1,446 @@
+{
+ "lecture_id": "ent-01",
+ "title": "Common diseases of the ear",
+ "slide_count": 50,
+ "questions": [
+  {
+   "stem": "A 58-year-old man who smokes has had a blocked feeling and reduced hearing in his right ear for 4 months. He has no pain or fever. The right drum is dull with an amber fluid level behind it. The left ear is normal. What is the most appropriate next step?",
+   "correct": "Fibreoptic nasopharyngoscopy",
+   "wrong": [
+    {
+     "t": "Myringotomy with ventilation tube",
+     "why": "A tube drains the fluid but hides the cause. Look for the cause first; a tube is for a persistent effusion once a mass is excluded."
+    },
+    {
+     "t": "CT scan of the temporal bone",
+     "why": "This maps cholesteatoma or bone erosion. Here the drum shows simple fluid, and the suspected problem is in the nasopharynx."
+    },
+    {
+     "t": "Repeat audiometry in 3 months",
+     "why": "Waiting is reasonable for a child after a cold, but in an adult with one-sided effusion it may delay a cancer diagnosis."
+    }
+   ],
+   "why": "This is otitis media with effusion: fluid without signs of acute infection. In an adult with a one-sided effusion, a nasopharyngeal mass blocking the Eustachian tube must be excluded. The nasopharynx is examined with a fibreoptic scope before treating the ear itself.",
+   "key": "Adult + unilateral middle ear effusion = look at the nasopharynx to exclude cancer.",
+   "slides": [
+    18,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p113a",
+    "b3-p113b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 41-year-old woman has had scanty, foul-smelling discharge from her left ear for a year, with worsening hearing and recent vertigo. Otoscopy shows a marginal perforation in the upper part of the drum filled with white keratin debris. What is the best management plan?",
+   "correct": "CT scan, then tympano-mastoidectomy",
+   "wrong": [
+    {
+     "t": "Myringotomy, then a ventilation tube",
+     "why": "This is for persistent effusion behind an intact drum. It does not remove a destructive keratin lesion."
+    },
+    {
+     "t": "Ear swab, then long-term antibiotic drops",
+     "why": "Drops treat the active infection only. They cannot remove the cholesteatoma, so bone erosion continues."
+    },
+    {
+     "t": "Hearing test, then a hearing aid fitting",
+     "why": "A hearing aid treats the symptom and leaves a lesion that can cause facial palsy or a brain abscess."
+    }
+   ],
+   "why": "Scanty foul discharge, a marginal perforation and keratin debris mean cholesteatoma, the dangerous ear. Vertigo suggests erosion into the inner ear. Imaging shows the extent and complications and helps plan surgery, and the definitive treatment is tympano-mastoidectomy.",
+   "key": "Scanty foul discharge + marginal perforation + keratin = cholesteatoma: image it and operate.",
+   "slides": [
+    27,
+    28,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p112d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old man has had repeated copious purulent discharge from his right ear for 5 months, usually after swimming. Otoscopy shows a central perforation of the drum with moist mucosa and no keratin. There is no vertigo and the face moves normally. What is the best initial treatment?",
+   "correct": "Water precautions and antibiotic ear drops",
+   "wrong": [
+    {
+     "t": "Urgent mastoidectomy within 24 hours",
+     "why": "Mastoidectomy is for cholesteatoma or complications. This ear has neither."
+    },
+    {
+     "t": "Six weeks of intravenous antibiotics",
+     "why": "Prolonged IV treatment is for necrotizing otitis externa, which affects the skull base in diabetic patients."
+    },
+    {
+     "t": "Myringotomy and ventilation tube insertion",
+     "why": "The drum already has a hole, so a tube adds nothing. It is used for effusion behind an intact drum."
+    }
+   ],
+   "why": "Discharge for more than 3 months through a central perforation, copious and without keratin, is the safe type of chronic suppurative otitis media. First treat it medically: keep the ear dry, give antibiotics (drops or oral) and treat related ENT disease. The perforation can later be closed by tympanoplasty.",
+   "key": "Safe ear = central perforation + copious discharge: keep it dry and give drops first.",
+   "slides": [
+    26,
+    28
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p112d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old man was slapped on his right ear. He has mild hearing loss on that side, and otoscopy shows a perforation of the right drum. The left ear is normal. Which tuning fork result is expected?",
+   "correct": "Rinne negative on the right, Weber to the right",
+   "wrong": [
+    {
+     "t": "Rinne positive on the right, Weber to the left",
+     "why": "This is the pattern of a right sensorineural loss, where the inner ear or nerve is damaged."
+    },
+    {
+     "t": "Rinne negative on the right, Weber to the left",
+     "why": "Rinne is correct, but in conductive loss Weber moves towards the diseased ear, not the healthy one."
+    },
+    {
+     "t": "Rinne positive on the right, Weber central",
+     "why": "This is a normal result, or equal hearing on both sides."
+    }
+   ],
+   "why": "A drum perforation causes conductive hearing loss. Bone conduction becomes better than air conduction, which is a negative Rinne. In conductive loss the Weber sound goes to the diseased ear; in sensorineural loss it goes to the healthy ear.",
+   "key": "Conductive loss: Rinne negative, Weber to the bad ear. Sensorineural: Weber to the good ear.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p112a",
+    "sh-ent-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman has slowly worsening hearing in both ears. She has no ear discharge or pain, and both drums look normal. A vibrating tuning fork is heard longer on the mastoid than in front of the ear on both sides. Which condition best explains these findings?",
+   "correct": "Otosclerosis",
+   "wrong": [
+    {
+     "t": "Presbycusis",
+     "why": "This is age-related sensorineural loss in older people, and Rinne stays positive."
+    },
+    {
+     "t": "Ototoxicity",
+     "why": "Drug damage affects the inner ear and causes sensorineural loss, so air conduction stays better than bone conduction."
+    },
+    {
+     "t": "Acoustic neuroma",
+     "why": "This nerve tumour causes sensorineural loss, usually on one side, with a positive Rinne."
+    }
+   ],
+   "why": "Bone conduction better than air conduction is a negative Rinne, which means conductive hearing loss. Among these causes only otosclerosis is conductive. Because the drum is normal, the problem is in the ossicular chain; the tympanogram may be type As (stiff system).",
+   "key": "Negative Rinne with a normal drum: think otosclerosis (type As tympanogram).",
+   "slides": [
+    34,
+    35,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p111c",
+    "sh-ent-03"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman has gradual hearing loss and ringing in her left ear for one year, and she feels unsteady. Both drums are normal. Audiometry shows moderate sensorineural loss on the left and normal hearing on the right. Which investigation should be done next?",
+   "correct": "MRI of the internal auditory canals",
+   "wrong": [
+    {
+     "t": "CT scan of the temporal bones",
+     "why": "CT shows bone well and is used for cholesteatoma. It is poor for small tumours of the nerve."
+    },
+    {
+     "t": "Tympanometry with acoustic reflexes",
+     "why": "This tests the middle ear, which is normal here: the drums look normal and the loss is sensorineural."
+    },
+    {
+     "t": "Otoacoustic emission testing",
+     "why": "This tests outer hair cell function and is used for newborn screening. It cannot show a tumour."
+    }
+   ],
+   "why": "One-sided or asymmetrical sensorineural hearing loss with tinnitus and imbalance suggests vestibular schwannoma until excluded. MRI is the diagnostic test. Most of these tumours are unilateral; bilateral tumours are diagnostic of NF-2.",
+   "key": "Asymmetrical sensorineural loss + tinnitus = MRI for vestibular schwannoma.",
+   "slides": [
+    49,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p112b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 14-month-old girl has had a cold for 4 days. Today she has a temperature of 39.4 °C, cries and pulls her left ear. The left drum is red and bulging. She has no drug allergy and has taken no antibiotics recently. Which drug is the first choice?",
+   "correct": "High-dose amoxicillin",
+   "wrong": [
+    {
+     "t": "Amoxicillin-clavulanate",
+     "why": "This is second line, used when high-dose amoxicillin fails."
+    },
+    {
+     "t": "Oral ciprofloxacin",
+     "why": "Quinolones are not a routine choice for children with otitis media and are weak against S. pneumoniae."
+    },
+    {
+     "t": "Trimethoprim-sulfamethoxazole",
+     "why": "It is not a first-line drug for acute otitis media because resistance is common."
+    }
+   ],
+   "why": "Fever, ear pulling and a red bulging drum after a cold mean acute otitis media. She needs an oral antibiotic now because she is under 2 years old and has a high fever. The first line is high-dose amoxicillin, which covers the usual bacteria: S. pneumoniae, H. influenzae and M. catarrhalis.",
+   "key": "Acute otitis media: high-dose amoxicillin first, amoxicillin-clavulanate second.",
+   "slides": [
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p115a",
+    "b3-p113c",
+    "b3-p116b-6"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy with acute otitis media has taken high-dose amoxicillin for 3 days. He still has fever of 39 °C and ear pain, and the drum is still red and bulging. The face is symmetrical and there is no swelling behind the ear. What is the best next step?",
+   "correct": "Change to amoxicillin-clavulanate",
+   "wrong": [
+    {
+     "t": "Continue the same amoxicillin dose",
+     "why": "There is no improvement after 48-72 hours, so resistance is likely and the drug should be changed."
+    },
+    {
+     "t": "Change to antibiotic ear drops alone",
+     "why": "Drops do not pass through an intact drum into the middle ear."
+    },
+    {
+     "t": "Refer for urgent cortical mastoidectomy",
+     "why": "This is considered for complicated mastoiditis. He has no swelling behind the ear."
+    }
+   ],
+   "why": "No response after 2-3 days of the first-line drug means treatment failure, often from beta-lactamase-producing bacteria. The second line is amoxicillin-clavulanic acid. Myringotomy with a tube is kept for failed medical treatment, recurrent disease or complications.",
+   "key": "Amoxicillin fails at 48-72 h: step up to amoxicillin-clavulanate.",
+   "slides": [
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p115a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old girl with acute otitis media develops weakness of the whole left side of her face, including the forehead. The left drum is red and bulging, and she has no swelling behind the ear. Besides antibiotics, which procedure is indicated?",
+   "correct": "Myringotomy with ventilation tube",
+   "wrong": [
+    {
+     "t": "Tympanoplasty with fascia graft",
+     "why": "This closes a dry chronic perforation. It is not done in an acutely infected ear."
+    },
+    {
+     "t": "Epley repositioning manoeuvre",
+     "why": "This treats benign positional vertigo and has no role in ear infection."
+    },
+    {
+     "t": "Adenoidectomy as a day case",
+     "why": "Large adenoids can cause effusion, but removing them does not drain the infected ear now."
+    }
+   ],
+   "why": "Facial palsy is an intratemporal complication of acute otitis media, so the disease is now complicated. Complicated, recurrent or drug-resistant acute otitis media is an indication for myringotomy and ventilation tube insertion, which drains the pus and releases pressure.",
+   "key": "Complicated acute otitis media (facial palsy, mastoiditis): drain with myringotomy + tube.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man with poorly controlled diabetes has had severe deep right ear pain for 3 weeks, worse at night. Ear drops did not help. The canal has discharge and granulation tissue, and his ESR is 90 mm/h. The drum is intact. What is the most likely diagnosis?",
+   "correct": "Necrotizing otitis externa",
+   "wrong": [
+    {
+     "t": "Fungal otitis externa",
+     "why": "This mainly causes itching and discharge with visible fungal debris. Deep night pain, granulations and a high ESR do not fit."
+    },
+    {
+     "t": "Middle ear cholesteatoma",
+     "why": "This gives scanty foul discharge with keratin and a marginal perforation. His drum is intact."
+    },
+    {
+     "t": "Herpes zoster oticus",
+     "why": "This gives painful blisters on the auricle or canal with facial weakness, not granulations."
+    }
+   ],
+   "why": "A diabetic patient with deep ear pain that is worse at night and granulations in the canal has necrotizing (malignant) otitis externa. It is osteomyelitis of the skull base, not a cancer. The cause is Pseudomonas aeruginosa and the ESR is high.",
+   "key": "Diabetic + deep night ear pain + canal granulations = malignant otitis externa (Pseudomonas).",
+   "slides": [
+    20,
+    21
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p005b",
+    "sh-ent-12",
+    "sh-ent-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old diabetic woman has severe otitis externa with granulations in the canal. She now has weakness of the right side of her face and hoarseness. CT shows erosion of the skull base. Along with glucose control and canal cleaning, what is the main treatment?",
+   "correct": "Intravenous antibiotics for at least 6 weeks",
+   "wrong": [
+    {
+     "t": "Oral antibiotics for a period of 7-10 days",
+     "why": "This is far too short and too weak for bone infection. It suits acute otitis media."
+    },
+    {
+     "t": "High-dose oral steroids for about 2 weeks",
+     "why": "Steroids help sudden sensorineural loss. Here they would raise the glucose and worsen the infection."
+    },
+    {
+     "t": "Radiotherapy to the skull base for 6 weeks",
+     "why": "The word malignant is misleading. This is an infection, not a tumour."
+    }
+   ],
+   "why": "Cranial nerve involvement (VII, IX-XII) shows late necrotizing otitis externa with skull base osteomyelitis. Bone infection needs prolonged IV antibiotics active against Pseudomonas, for 6 weeks up to 6 months. Regular debridement, diabetes control and infectious disease follow-up are added.",
+   "key": "Malignant otitis externa = bone infection: IV antipseudomonal antibiotics 6 weeks to 6 months.",
+   "slides": [
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p005b",
+    "sh-ent-12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman has sudden spinning for less than a minute each time she rolls over in bed or looks up. Between attacks she is well, with normal hearing and no ringing. The Dix-Hallpike test on the right causes vertigo and nystagmus. What is the best treatment?",
+   "correct": "Canalith repositioning (Epley) manoeuvre",
+   "wrong": [
+    {
+     "t": "A two-week course of oral betahistine",
+     "why": "It does not move the loose crystals. It is used more for Ménière disease, which has hearing loss and tinnitus."
+    },
+    {
+     "t": "High-dose oral prednisolone for 2 weeks",
+     "why": "Steroids are for sudden sensorineural hearing loss. Her hearing is normal."
+    },
+    {
+     "t": "Surgical removal of the vestibular nerve",
+     "why": "Surgery is not needed for a condition that a bedside manoeuvre can cure."
+    }
+   ],
+   "why": "Short attacks set off by head movement with a positive Dix-Hallpike test mean BPPV, the commonest cause of vestibular dizziness. The cause is loose otoconia floating in a semicircular canal, usually the posterior one. The Epley manoeuvre moves them out of the canal.",
+   "key": "BPPV: Dix-Hallpike to diagnose, Epley to treat; otoconia in the posterior canal.",
+   "slides": [
+    46,
+    47
+   ],
+   "tag": "asked",
+   "past": [
+    "g3-p005a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old man with hypertension suddenly develops drooping of the right corner of his mouth. He can wrinkle both sides of his forehead equally. The ears and parotid glands are normal. Where is the lesion?",
+   "correct": "Left supranuclear pathway",
+   "wrong": [
+    {
+     "t": "Right supranuclear pathway",
+     "why": "Fibres to the lower face cross, so a right-sided central lesion weakens the left lower face."
+    },
+    {
+     "t": "Right facial nerve trunk",
+     "why": "A lesion of the nerve itself weakens the whole right side of the face, including the forehead."
+    },
+    {
+     "t": "Left facial nerve trunk",
+     "why": "This would weaken the entire left side of the face."
+    }
+   ],
+   "why": "The forehead is spared because the upper face receives fibres from both hemispheres. So the lesion is above the facial nucleus (upper motor neuron) and on the opposite side to the weakness. In Bell's palsy, a lower motor neuron lesion, the forehead is weak too.",
+   "key": "Forehead spared = upper motor neuron, opposite side. Forehead weak = facial nerve, same side.",
+   "slides": [
+    48
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p114a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man has severe left ear pain for 3 days, followed by weakness of the whole left face and vertigo. There are small blisters on the auricle and in the ear canal. Which treatment is most appropriate?",
+   "correct": "Antiviral, steroid and eye protection",
+   "wrong": [
+    {
+     "t": "Antibiotic ear drops and an ear wick",
+     "why": "This treats bacterial otitis externa, which has canal swelling but no blisters or facial palsy."
+    },
+    {
+     "t": "Canal debridement and antifungal drops",
+     "why": "This treats fungal otitis externa, where itching is the main symptom."
+    },
+    {
+     "t": "Intravenous antipseudomonal antibiotics",
+     "why": "This treats necrotizing otitis externa, which shows granulations in a diabetic patient."
+    }
+   ],
+   "why": "Ear blisters with facial palsy and inner ear symptoms mean herpes zoster oticus (Ramsay Hunt syndrome). It is a viral infection, so treatment is an antiviral with a steroid and pain relief. The eye needs protection because the patient cannot close it.",
+   "key": "Ear vesicles + facial palsy = Ramsay Hunt: antiviral + steroid + protect the eye.",
+   "slides": [
+    20,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p114a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man woke up two days ago with very poor hearing in his right ear and ringing. He had no trauma and takes no drugs. The drum is normal, Weber goes to the left, and audiometry shows a 50 dB loss at 3 neighbouring frequencies. What should be started now?",
+   "correct": "High-dose oral steroids",
+   "wrong": [
+    {
+     "t": "Oral nasal decongestants",
+     "why": "These are for Eustachian tube blockage, which gives a conductive loss with Weber to the affected ear."
+    },
+    {
+     "t": "High-dose oral amoxicillin",
+     "why": "There is no fever, pain or bulging drum, so this is not acute otitis media."
+    },
+    {
+     "t": "A right-sided hearing aid",
+     "why": "This would waste the short period in which hearing can still be recovered."
+    }
+   ],
+   "why": "Loss of more than 30 dB in 3 consecutive frequencies within 1-3 days is sudden sensorineural hearing loss. Weber moving to the healthy ear confirms the sensorineural type. Give high-dose oral steroids and refer urgently, because treatment within 2 weeks has a better result. MRI is then done to exclude acoustic neuroma.",
+   "key": "Sudden sensorineural loss = emergency: steroids now, urgent ENT referral, MRI later.",
+   "slides": [
+    35,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p112b"
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "lecture_id": "orthopaedic-surgery-01",
+ "title": "Introduction to orthopedic knowledge",
+ "slide_count": 80,
+ "questions": [
+  {
+   "stem": "A healthy 34-year-old man asks at a clinic visit how much calcium he should get from food each day to keep his bones normal. He has no fractures and takes no medicines. Which daily intake matches the reference value for an adult?",
+   "correct": "750 mg/day",
+   "wrong": [
+    {
+     "t": "600 mg/day",
+     "why": "This is the reference value for young children, not adults."
+    },
+    {
+     "t": "1300 mg/day",
+     "why": "This is the value for adolescents, who are building bone quickly."
+    },
+    {
+     "t": "1500 mg/day",
+     "why": "This higher value is for pregnancy and for patients healing a fracture."
+    }
+   ],
+   "why": "He is a healthy adult with no extra need for calcium. The lecture table gives adults 750 mg/day. The need rises in adolescence (1300 mg), pregnancy and fractures (1500 mg) and is highest in breastfeeding (2 g).",
+   "key": "Calcium per day: child 600, adult 750, adolescent 1300, pregnancy or fracture 1500, breastfeeding 2000 mg.",
+   "slides": [
+    30
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p061b"
+   ],
+   "note": "Current US (IOM/National Academies) advice for adults aged 19-50 is 1000 mg/day. Answer 750 mg in this exam because it is the lecture value."
+  },
+  {
+   "stem": "A 41-year-old woman who works indoors and is always fully covered has months of bone pain and thigh weakness. She then breaks her femoral neck after a minor slip. A bone biopsy is taken during surgery. Which finding is most expected?",
+   "correct": "Enough osteoid but poor mineralization",
+   "wrong": [
+    {
+     "t": "Low bone mass but normal mineralization",
+     "why": "This is osteoporosis, where the bone that remains is normally mineralized; it is usually painless until a fracture."
+    },
+    {
+     "t": "Defective type I collagen in the osteoid",
+     "why": "This is osteogenesis imperfecta, a genetic disease that shows itself from childhood."
+    },
+    {
+     "t": "Dense bone from failed osteoclast activity",
+     "why": "This is osteopetrosis, where bone looks dense on X-ray and is not caused by lack of sunlight."
+    }
+   ],
+   "why": "Little sun exposure stops vitamin D production in the skin, and bone pain with proximal weakness fits osteomalacia. In osteomalacia and rickets the osteoid is sufficient but it is not mineralized. This weak bone breaks after small trauma.",
+   "key": "Osteomalacia: osteoid is enough, mineral is missing. Osteoporosis: both are reduced together.",
+   "slides": [
+    34,
+    35,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p064d",
+    "b12-p063a",
+    "pr-path2-p030-q97"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-month-old boy fed only breast milk without supplements has bowed legs, thick wrists and a flattened skull. A wrist X-ray shows wide growth plates with cupping of the metaphysis. Which diagnosis best explains these findings?",
+   "correct": "Nutritional rickets",
+   "wrong": [
+    {
+     "t": "Achondroplasia",
+     "why": "This genetic disorder gives short limbs with a large head, not wide, cupped growth plates."
+    },
+    {
+     "t": "Osteogenesis imperfecta",
+     "why": "This gives repeated fractures from weak collagen; the growth plates are not widened."
+    },
+    {
+     "t": "Acute osteomyelitis",
+     "why": "This gives fever and one painful area, not symmetrical changes at the growth plates."
+    }
+   ],
+   "why": "Thick wrists, craniotabes (flat, soft skull) and bowing are the clinical signs of rickets. The X-ray signs are widening of the physis with cupping of the metaphysis. Rickets happens only before the growth plates close.",
+   "key": "Wide physis + cupped metaphysis + bowed legs in a child = rickets.",
+   "slides": [
+    35,
+    37,
+    39
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad2-p027-q12"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman with coeliac disease has diffuse bone pain and a waddling gait. X-ray shows a Looser zone on the medial side of the femoral neck. Which set of blood results is most expected?",
+   "correct": "Low calcium, low phosphate, high ALP",
+   "wrong": [
+    {
+     "t": "Normal calcium, phosphate and ALP",
+     "why": "Normal values are typical of osteoporosis, which does not cause Looser zones."
+    },
+    {
+     "t": "High calcium, low phosphate, high ALP",
+     "why": "High calcium with low phosphate suggests primary hyperparathyroidism."
+    },
+    {
+     "t": "Low calcium, high phosphate, normal ALP",
+     "why": "Low calcium with high phosphate suggests hypoparathyroidism, not vitamin D lack."
+    }
+   ],
+   "why": "Coeliac disease reduces vitamin D absorption, and a Looser zone is the typical X-ray sign of osteomalacia. Blood tests show reduced calcium and phosphate with raised alkaline phosphatase. Urinary calcium is also low.",
+   "key": "Osteomalacia: calcium down, phosphate down, ALP up, plus Looser zones.",
+   "slides": [
+    36,
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p003b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old man has treated his own heartburn for years with an over-the-counter medicine. He now has bone pain, muscle weakness, low serum phosphate and incomplete stress fractures (Looser zones). Which long-term drug is the most likely cause?",
+   "correct": "Antacids",
+   "wrong": [
+    {
+     "t": "Corticosteroids",
+     "why": "These cause osteoporosis by increasing bone loss; they do not bind phosphate in the gut."
+    },
+    {
+     "t": "Anticoagulants",
+     "why": "These are a listed risk for osteoporosis, not for low phosphate and Looser zones."
+    },
+    {
+     "t": "Thyroid hormone",
+     "why": "Too much of this speeds bone loss and gives osteoporosis, not poor mineralization."
+    }
+   ],
+   "why": "The clues are self-treated heartburn, low phosphate and Looser zones. Antacid abuse binds phosphate from the diet, so there is not enough mineral for the osteoid. The result is osteomalacia (rickets in a child).",
+   "key": "Antacid abuse binds dietary phosphate and causes osteomalacia.",
+   "slides": [
+    36,
+    40,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p084a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old man on dialysis for end-stage kidney disease has bone pain. His liver is normal and he spends time in the sun every day. Which step of vitamin D metabolism is failing in this patient?",
+   "correct": "25-OH-D to 1,25-(OH)2-D",
+   "wrong": [
+    {
+     "t": "7-dehydrocholesterol to D3",
+     "why": "This step happens in the skin with sunlight, and he has good sun exposure."
+    },
+    {
+     "t": "Vitamin D3 to 25-OH-D",
+     "why": "This step happens in the liver, which is normal in him."
+    },
+    {
+     "t": "Absorption of dietary D3",
+     "why": "This step fails in bowel or biliary disease, and he has neither."
+    }
+   ],
+   "why": "The final activation of vitamin D takes place in the kidney, where 25-OH-D becomes 1,25-dihydroxy vitamin D. In chronic renal failure this step is lost, so less calcium is absorbed from the gut. The bone disease that follows is renal osteodystrophy.",
+   "key": "Skin makes D3, liver makes 25-OH-D, kidney makes the active 1,25-(OH)2-D.",
+   "slides": [
+    33,
+    34,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p176a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old woman, 12 years after menopause, has no symptoms. Her mother had a hip fracture and she wants to know her own fracture risk. Which test is most appropriate?",
+   "correct": "DEXA scan of the spine and hip",
+   "wrong": [
+    {
+     "t": "X-ray of the lumbar spine",
+     "why": "Bone loss must pass about 30% before it is visible on X-ray, so early disease is missed."
+    },
+    {
+     "t": "Technetium bone scan of the spine",
+     "why": "A bone scan shows areas of high turnover such as infection; it does not measure density."
+    },
+    {
+     "t": "Serum calcium and phosphate level",
+     "why": "These are normal in osteoporosis and only help to look for other causes."
+    }
+   ],
+   "why": "The question is about fracture risk in a postmenopausal woman, so bone mineral density must be measured. The gold standard is density of the vertebral spine and hip, most often by DEXA. Spine values are also the ones used to follow treatment.",
+   "key": "Fracture risk or suspected osteoporosis: DEXA of spine and hip.",
+   "slides": [
+    52,
+    53
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p066a",
+    "pr-rad3-p037-q56"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old woman has a DEXA scan after losing 3 cm in height. Her T-score is -2.7 and her Z-score is -1.0. Calcium, phosphate and alkaline phosphatase are normal. What is the correct interpretation?",
+   "correct": "Osteoporosis",
+   "wrong": [
+    {
+     "t": "Osteopenia",
+     "why": "Osteopenia is a T-score between -1.0 and -2.5; hers is lower than this."
+    },
+    {
+     "t": "Osteomalacia",
+     "why": "This would give low calcium and phosphate with high alkaline phosphatase."
+    },
+    {
+     "t": "Normal for age",
+     "why": "Her Z-score is close to that of her age group, but the diagnosis is made with the T-score."
+    }
+   ],
+   "why": "The T-score compares her bone density with that of a young adult, and it is the score used for diagnosis. A value of -2.5 or lower is osteoporosis. The Z-score compares her only with women of her own age, so it can look mild.",
+   "key": "T-score of -2.5 or lower = osteoporosis (T = compared with the young, Z = compared with the same age).",
+   "slides": [
+    46,
+    54
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p064b",
+    "b4-p007e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy has 2 days of fever and severe pain just above the knee, and he refuses to walk. He has no other disease. MRI shows acute osteomyelitis of the distal femoral metaphysis. Which organism is the most likely cause?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Streptococcus pyogenes",
+     "why": "It can infect bone at this age, but much less often than the usual organism."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "why": "It is mainly seen under 4 years of age and causes only a minority of cases."
+    },
+    {
+     "t": "Pseudomonas aeruginosa",
+     "why": "It is on the list for adults, not for healthy children."
+    }
+   ],
+   "why": "A healthy child with fever and metaphyseal bone pain has acute haematogenous osteomyelitis. S. aureus causes 60-90% of cases. It is on the list of organisms for all age groups.",
+   "key": "Acute haematogenous osteomyelitis: S. aureus is first in every age group.",
+   "slides": [
+    71,
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p065e"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 12-year-old girl with sickle cell disease has fever, leg pain and leukocytosis. MRI confirms osteomyelitis of the tibia. The first antibiotic plan covers Staphylococcus aureus only. Which other organism must be covered because of her underlying disease?",
+   "correct": "Salmonella",
+   "wrong": [
+    {
+     "t": "Escherichia coli",
+     "why": "This is an added target in infants under 1 year and in adults."
+    },
+    {
+     "t": "Group B Streptococcus",
+     "why": "This is an added target in infants under 1 year of age."
+    },
+    {
+     "t": "Serratia marcescens",
+     "why": "This is on the list for adult osteomyelitis, not sickle cell disease."
+    }
+   ],
+   "why": "Sickle cell disease changes the list of likely organisms. In these patients the cover should include S. aureus and Salmonella.",
+   "key": "Sickle cell + osteomyelitis: cover S. aureus AND Salmonella.",
+   "slides": [
+    72
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p007-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 6-year-old boy has had 3 days of high fever, a limp and marked tenderness over the proximal tibia. CRP is 140 mg/L (normal <5). The tibial X-ray shows no bone abnormality. How should this X-ray be interpreted?",
+   "correct": "Bone changes need about 10 days to appear",
+   "wrong": [
+    {
+     "t": "A normal film rules out bone infection",
+     "why": "The film is normally clear in the first days of osteomyelitis, so this mistake delays treatment."
+    },
+    {
+     "t": "Bone changes should be visible by 48 hours",
+     "why": "Technetium bone scan can be positive at 24-48 hours, but plain X-ray cannot."
+    },
+    {
+     "t": "A normal film means the pus is in the joint",
+     "why": "A joint effusion is looked for with ultrasound; a normal film does not locate pus."
+    }
+   ],
+   "why": "The clinical picture and CRP strongly suggest acute osteomyelitis. Plain X-ray is normal in the first 10 days, apart from soft tissue swelling at 2-3 days. Demineralization and new bone appear at 10-14 days, so treatment must not wait for them.",
+   "key": "Acute osteomyelitis: X-ray bone changes come after 10-14 days; bone scan is positive in 24-48 hours.",
+   "slides": [
+    69,
+    70
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p064a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 10-year-old boy has untreated osteomyelitis of the femur for two weeks. X-ray shows a layer of new bone, formed under the lifted periosteum, that surrounds a dead piece of cortex. What is this new bone called?",
+   "correct": "Involucrum",
+   "wrong": [
+    {
+     "t": "Sequestrum",
+     "why": "This is the dead piece of bone inside, which forms at about 7 days when the blood supply is lost."
+    },
+    {
+     "t": "Osteoid seam",
+     "why": "This is unmineralized matrix, which is increased in osteomalacia, not in infection."
+    },
+    {
+     "t": "Looser zone",
+     "why": "This is an incomplete stress fracture seen in osteomalacia."
+    }
+   ],
+   "why": "Pus lifts the periosteum, and its deep surface makes new bone at 10-14 days. This covering shell is the involucrum. The dead fragment that it surrounds is the sequestrum.",
+   "key": "Sequestrum = dead bone inside; involucrum = new bone around it.",
+   "slides": [
+    61,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [
+    "pr-path2-p007-q16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 7-year-old girl with acute osteomyelitis of the distal radius has had correct intravenous antibiotics for 3 days. She still has fever of 39 C, and the wrist is now more swollen, with a fluctuant area over the bone. What is the best next step?",
+   "correct": "Incision and drainage of the area",
+   "wrong": [
+    {
+     "t": "Drilling multiple holes in the bone",
+     "why": "Drilling of bone is not recommended; only soft areas can be probed at surgery."
+    },
+    {
+     "t": "Changing to oral antibiotics at home",
+     "why": "She is not improving, so reducing treatment would be unsafe."
+    },
+    {
+     "t": "Continuing the same drugs for 6 weeks",
+     "why": "Six weeks is the minimum total course, but drugs alone will not clear this abscess."
+    }
+   ],
+   "why": "She has two reasons for surgery: a clinical abscess, and no improvement after 48 hours of antibiotics. The affected area is opened and drained, and the skin is closed over a drain. Antibiotics then continue for at least 6 weeks.",
+   "key": "Osteomyelitis: operate if there is an abscess or no response after 48 hours of antibiotics.",
+   "slides": [
+    73
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p067c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy has fever and will not move his right hip. Ultrasound shows an effusion, and aspiration gives pus with Gram-positive cocci. What is the definitive treatment?",
+   "correct": "Surgical drainage with IV antibiotics",
+   "wrong": [
+    {
+     "t": "Repeated aspiration with oral antibiotics",
+     "why": "Repeated needles do not clear a hip well, and oral drugs come only after the IV course."
+    },
+    {
+     "t": "Broad-spectrum IV antibiotics alone",
+     "why": "Antibiotics are needed, but pus left in the hip damages the cartilage and the femoral head."
+    },
+    {
+     "t": "Skin traction with IV antibiotics",
+     "why": "Traction rests the hip but leaves the pus inside the joint."
+    }
+   ],
+   "why": "Pus in the joint confirms septic arthritis. A septic hip should always be drained surgically, usually by an anterolateral approach. IV antibiotics are given for at least 2 weeks, followed by oral treatment.",
+   "key": "Septic hip = surgical drainage every time, plus IV antibiotics.",
+   "slides": [
+    77,
+    78,
+    79
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p067c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has a hot, swollen knee and fever. Joint fluid has 78,000 white cells/mm3 with 93% neutrophils and no crystals. The Gram stain is negative and the culture result is not ready. What is the best interpretation?",
+   "correct": "Septic arthritis is strongly suspected",
+   "wrong": [
+    {
+     "t": "Gout is likely despite absent crystals",
+     "why": "Gout can give a hot joint, but crystals should be seen, and this cell count points to infection."
+    },
+    {
+     "t": "Rheumatoid arthritis is the likely cause",
+     "why": "It usually affects several small joints for weeks, not one hot joint with fever."
+    },
+    {
+     "t": "Osteoarthritis with effusion is likely",
+     "why": "This gives a low cell count and no fever."
+    }
+   ],
+   "why": "A white cell count above 50,000/mm3 with about 90% neutrophils strongly suggests septic arthritis, even when Gram stain or cultures are negative. She should be treated as infected without waiting for the culture.",
+   "key": "Joint fluid WBC >50,000 with 90% PMN = treat as septic arthritis, even if cultures are negative.",
+   "slides": [
+    77
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196b-44",
+    "b4-p089b-124"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old diabetic man had a urinary tract infection one month ago. He now has fever and constant thoracolumbar back pain that is worse at rest. MRI shows infection of two neighbouring vertebral bodies and the disc between them. By which route did the infection most likely reach the spine?",
+   "correct": "Venous spread from the pelvis",
+   "wrong": [
+    {
+     "t": "Direct inoculation through the skin",
+     "why": "This needs an injection, surgery or a wound, and he had none."
+    },
+    {
+     "t": "Spread from an infected hip joint",
+     "why": "There is no hip disease, and the hip is not next to the thoracolumbar spine."
+    },
+    {
+     "t": "Local spread from a skin ulcer",
+     "why": "This is how foot bones become infected in diabetics, not the spine."
+    }
+   ],
+   "why": "In adults the commonest site of haematogenous osteomyelitis is the thoracolumbar spine. Bacteria from the pelvis and urinary tract travel through Batson's venous complex. The infection then crosses the end plate and disc into the next vertebra.",
+   "key": "Adult osteomyelitis: thoracolumbar spine, through Batson's veins from the pelvis.",
+   "slides": [
+    64,
+    66
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p086a-47"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 26-year-old motorcyclist arrives with an open, angulated tibial fracture. He is pale and confused, with pulse 134/min and blood pressure 76/40 mmHg. What is the first priority in his care?",
+   "correct": "Resuscitating him and controlling shock",
+   "wrong": [
+    {
+     "t": "Reducing the tibia by longitudinal traction",
+     "why": "Reduction is the first step of fracture care, but only after the patient's life is safe."
+    },
+    {
+     "t": "Fixing the tibia with an external fixator",
+     "why": "This is a good way to immobilize an open fracture later, not before resuscitation."
+    },
+    {
+     "t": "Sending him for full X-rays of both legs",
+     "why": "Imaging must wait in a patient with unstable circulation."
+    }
+   ],
+   "why": "The golden rule is to save the patient's life first and then the limb. He has haemorrhagic shock, so resuscitation comes before any work on the tibia. After that, fracture care follows in order: reduction, immobilization, rehabilitation.",
+   "key": "Life before limb; then reduce, immobilize, rehabilitate.",
+   "slides": [
+    18,
+    19,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

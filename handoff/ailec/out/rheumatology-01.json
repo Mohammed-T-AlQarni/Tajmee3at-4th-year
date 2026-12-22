@@ -1,0 +1,519 @@
+{
+ "lecture_id": "rheumatology-01",
+ "title": "Vasculitis (including GCA and PMR)",
+ "slide_count": 33,
+ "questions": [
+  {
+   "stem": "A 27-year-old woman has 5 months of fatigue, low-grade fever and aching in the right arm when she cooks or cleans. Her right brachial pulse is weak. Blood pressure is 134/82 mmHg in the left arm and 102/70 mmHg in the right arm, and a bruit is heard over the right subclavian artery. What is the most likely diagnosis?",
+   "correct": "Takayasu arteritis",
+   "wrong": [
+    {
+     "t": "Giant cell arteritis",
+     "why": "Also a large-vessel vasculitis, but it starts after 50 and gives headache, jaw claudication and visual loss."
+    },
+    {
+     "t": "Polyarteritis nodosa",
+     "why": "A medium-vessel disease: neuropathy, livedo and testicular pain, not a subclavian bruit with a pressure difference."
+    },
+    {
+     "t": "Behçet's disease",
+     "why": "It can affect vessels of any size, but this patient has no thrombosis, gut ulcers or positive pathergy test."
+    }
+   ],
+   "why": "A woman under 40 with arm claudication, a weak brachial pulse, a bruit and more than 20 mmHg difference between the arms has disease of the aorta and its main branches. This is the typical picture of Takayasu arteritis, also called pulseless disease.",
+   "key": "Young woman + weak arm pulse + BP difference between arms = Takayasu (pulseless disease).",
+   "slides": [
+    8,
+    9,
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p203a",
+    "b12-p197a-126",
+    "b12-p201d"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman has arm claudication, absent left radial pulse and an abdominal aortic bruit. ESR is 74 mm/h. Large-vessel vasculitis is suspected. Which investigation is most useful to show the extent of her disease?",
+   "correct": "Angiography of the aorta",
+   "wrong": [
+    {
+     "t": "Temporal artery biopsy",
+     "why": "This is the test for giant cell arteritis in a patient over 50 with new headache, not for aortic branch disease at 24."
+    },
+    {
+     "t": "Serum ANCA by ELISA",
+     "why": "ANCA helps in small-vessel vasculitis such as GPA and MPA. Takayasu arteritis is not an ANCA disease."
+    },
+    {
+     "t": "Biopsy of the sural nerve",
+     "why": "Nerve biopsy may help when a medium-vessel vasculitis causes neuropathy. She has no neuropathy."
+    }
+   ],
+   "why": "Takayasu arteritis narrows or blocks the aorta and its large branches, so the vessels must be imaged. The lecture lists arteriogram, vascular ultrasound, CT and MRI as the evaluations not to miss.",
+   "key": "Takayasu is confirmed by vessel imaging, not by biopsy or ANCA.",
+   "slides": [
+    8,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p203a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 73-year-old woman has 3 weeks of new right-sided headache and pain in the jaw when chewing. This morning she suddenly lost part of the vision in her right eye. The right temporal artery is tender with a weak pulse, and ESR is 92 mm/h. What should be done first?",
+   "correct": "Start high-dose corticosteroids",
+   "wrong": [
+    {
+     "t": "Arrange temporal artery biopsy",
+     "why": "Biopsy is needed, but it must not delay steroids because the other eye can also be lost."
+    },
+    {
+     "t": "Request urgent carotid angiogram",
+     "why": "Angiography is not the first step here. It would only delay the treatment that protects vision."
+    },
+    {
+     "t": "Refer her to the eye clinic",
+     "why": "Eye review is useful, but waiting for it leaves the arteritis untreated."
+    }
+   ],
+   "why": "New headache after 50, jaw claudication, sudden visual loss and high ESR point to giant cell arteritis. Corticosteroids are the initial treatment, and visual loss makes them urgent. The biopsy can be done after treatment has started.",
+   "key": "Suspected GCA with visual symptoms: steroids first, biopsy after.",
+   "slides": [
+    11,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "f2-p116a",
+    "b12-p203b",
+    "b12-p197a-123"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old man has a new temporal headache, scalp tenderness and an ESR of 85 mm/h. He is already on prednisolone, and a temporal artery biopsy is taken two days later. Which histological finding would confirm the suspected disease?",
+   "correct": "Granulomatous inflammation with giant cells",
+   "wrong": [
+    {
+     "t": "Necrotizing inflammation with neutrophils",
+     "why": "This is the pattern of polyarteritis nodosa in small and medium arteries."
+    },
+    {
+     "t": "Leukocytoclastic inflammation of venules",
+     "why": "This is seen in small-vessel disease such as hypersensitivity vasculitis or Henoch-Schönlein purpura."
+    },
+    {
+     "t": "Granulomas that are rich in eosinophils",
+     "why": "Eosinophils suggest EGPA (Churg-Strauss), which occurs with asthma."
+    }
+   ],
+   "why": "The case is giant cell arteritis. The artery wall contains mononuclear cells or a granulomatous process with multinucleated giant cells, and the summary table names it granulomatous angiitis.",
+   "key": "GCA biopsy = granulomatous arteritis with multinucleated giant cells.",
+   "slides": [
+    10,
+    29
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p202b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 68-year-old woman has 6 weeks of pain and morning stiffness in both shoulders and hips. ESR is 78 mm/h, and polymyalgia rheumatica is diagnosed. Which new symptom should make you most worried about an associated vasculitis?",
+   "correct": "Pain in the jaw during chewing",
+   "wrong": [
+    {
+     "t": "Numbness with a new foot drop",
+     "why": "This is mononeuritis, which suggests polyarteritis nodosa rather than the vasculitis linked to PMR."
+    },
+    {
+     "t": "Bloody discharge from the nose",
+     "why": "This suggests granulomatosis with polyangiitis, which is not the disease linked to PMR."
+    },
+    {
+     "t": "Net-like purple rash of the legs",
+     "why": "Livedo reticularis suggests a medium-vessel disease such as polyarteritis nodosa."
+    }
+   ],
+   "why": "Shoulder, neck and pelvic stiffness can be part of giant cell arteritis. Jaw or tongue claudication, new headache and visual loss are the warning symptoms, because untreated GCA can cause blindness.",
+   "key": "In PMR, always ask about headache, jaw claudication and vision.",
+   "slides": [
+    7,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p196a-1",
+    "b12-p197a-123"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 69-year-old woman has 5 weeks of aching in both shoulders and hips, with 90 minutes of morning stiffness. CRP is 46 mg/L (normal <5). She has no headache, jaw pain or visual symptoms. Which additional finding would best support polymyalgia rheumatica?",
+   "correct": "Negative rheumatoid factor and ACPA",
+   "wrong": [
+    {
+     "t": "Swelling of the wrists and MCP joints",
+     "why": "Small joint synovitis points to rheumatoid arthritis. Absence of other joint involvement scores for PMR."
+    },
+    {
+     "t": "Raised level of serum creatine kinase",
+     "why": "A high creatine kinase suggests myositis. In PMR the muscles are painful, but the enzymes are normal."
+    },
+    {
+     "t": "Positive ANA with low complement C3",
+     "why": "These suggest SLE and are not part of the picture of PMR."
+    }
+   ],
+   "why": "The required features are age 50 or older, aching in both shoulders and a raised CRP or ESR. Points are then given for morning stiffness over 45 minutes, hip pain, absent RF or ACPA, and no other joint involvement. A score of 4 or more without ultrasound is classified as PMR.",
+   "key": "PMR: age ≥50 + bilateral shoulder pain + high CRP/ESR; stiffness >45 min and negative RF/ACPA score 2 points each.",
+   "slides": [
+    12
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p196a-1"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man has lost 6 kg in 2 months. He now has a right foot drop, left testicular pain, livedo reticularis and a blood pressure of 168/102 mmHg. ANCA is negative and urine has no red cell casts. Which infection is most strongly linked to this vasculitis?",
+   "correct": "Hepatitis B virus",
+   "wrong": [
+    {
+     "t": "Hepatitis C virus",
+     "why": "Hepatitis C is the classic link with cryoglobulinaemic vasculitis, a small-vessel disease."
+    },
+    {
+     "t": "Epstein-Barr virus",
+     "why": "EBV is discussed as a trigger in other autoimmune diseases, but it is not the classic cause here."
+    },
+    {
+     "t": "Cytomegalovirus",
+     "why": "CMV is not a classic cause of this medium-vessel vasculitis."
+    }
+   ],
+   "why": "Weight loss, mononeuritis, livedo, hypertension and testicular pain with negative ANCA fit polyarteritis nodosa. Before the 1990s hepatitis B was its main cause, and orchitis is more common in HBV-related disease.",
+   "key": "PAN: think hepatitis B, especially with testicular pain.",
+   "slides": [
+    14,
+    15,
+    16
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p202a",
+    "b12-p202c",
+    "b12-p197a-124"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man with biopsy-proven polyarteritis nodosa develops left flank pain, severe hypertension and mild hematuria. Creatinine is 150 µmol/L (normal 60-110). Which finding best fits kidney involvement in this disease?",
+   "correct": "Renal infarction on CT scan",
+   "wrong": [
+    {
+     "t": "Red cell casts in the urine",
+     "why": "Casts mean glomerulonephritis, which is a feature of small-vessel vasculitis and not of PAN."
+    },
+    {
+     "t": "Crescents on kidney biopsy",
+     "why": "Crescentic glomerulonephritis suggests GPA or MPA."
+    },
+    {
+     "t": "IgA deposits in the glomeruli",
+     "why": "IgA deposits occur in Henoch-Schönlein purpura (IgA vasculitis)."
+    }
+   ],
+   "why": "PAN affects small and medium arteries, so the kidney suffers infarction and hypertension. Hematuria or proteinuria may occur, but it is not glomerulonephritis. Glomerular disease should make you think of a small-vessel vasculitis.",
+   "key": "PAN kidney = infarction and hypertension, NOT glomerulonephritis.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p202c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 3-year-old boy has had fever for 6 days. He has red eyes on both sides without discharge, cracked lips, a strawberry tongue, swollen hands and feet, and one cervical lymph node of 2 cm. Throat swab is negative for streptococcus. What is the best initial treatment?",
+   "correct": "Gamma globulin with aspirin",
+   "wrong": [
+    {
+     "t": "Penicillin with paracetamol",
+     "why": "This would suit scarlet fever, which also gives a strawberry tongue, but the swab is negative and both eyes are red."
+    },
+    {
+     "t": "Prednisolone with rituximab",
+     "why": "This combination is used to induce remission in ANCA vasculitis, not in Kawasaki disease."
+    },
+    {
+     "t": "Methylprednisolone with cyclophosphamide",
+     "why": "This is used for severe vasculitis such as PAN, GPA or MPA in the lecture table."
+    }
+   ],
+   "why": "Prolonged fever with conjunctival injection, mouth changes, limb oedema and a cervical node in a child under 5 is Kawasaki disease. The initial treatment is gamma globulin and aspirin.",
+   "key": "Kawasaki disease: child <5 with fever + mucocutaneous signs, treat with IVIG and aspirin.",
+   "slides": [
+    17,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p197a-127"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 38-year-old man has 3 months of blocked nose, painful sinuses and bloody nasal discharge. He now coughs up blood and has frothy red urine. Examination shows nasal ulcers and mild proptosis. He has no history of asthma. What is the most likely diagnosis?",
+   "correct": "GPA (Wegener's granulomatosis)",
+   "wrong": [
+    {
+     "t": "EGPA (Churg-Strauss syndrome)",
+     "why": "It can affect sinus and lung, but a history of asthma or allergy with eosinophilia is expected."
+    },
+    {
+     "t": "MPA (microscopic polyangiitis)",
+     "why": "It affects lung and kidney, but it does not usually cause sinus disease, nasal ulcers or proptosis."
+    },
+    {
+     "t": "HSP (Henoch-Schönlein purpura)",
+     "why": "It follows a respiratory infection in young people, with purpura, abdominal pain and bloody diarrhea."
+    }
+   ],
+   "why": "The combination of upper airway, lung and kidney disease is the clue. Sinus pain, nasal ulcers and proptosis separate GPA from MPA, and the absence of asthma makes EGPA unlikely.",
+   "key": "Sinusitis + hemoptysis + hematuria = GPA.",
+   "slides": [
+    21,
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p196a-3",
+    "b12-p197a-125",
+    "sh-rheumatology-15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old woman with adult-onset asthma and allergic rhinitis develops numbness of the left foot and palpable purpura on the legs. Chest X-ray shows patchy infiltrates in both lungs. Which blood result would best support the suspected vasculitis?",
+   "correct": "Raised eosinophil count",
+   "wrong": [
+    {
+     "t": "Low complement C3 level",
+     "why": "Low complement suggests immune complex disease such as SLE."
+    },
+    {
+     "t": "Raised serum uric acid",
+     "why": "High uric acid is the risk factor for gout and does not explain vasculitis."
+    },
+    {
+     "t": "Positive hepatitis B test",
+     "why": "Hepatitis B is linked to PAN, which does not cause asthma or lung infiltrates."
+    }
+   ],
+   "why": "Asthma or allergy followed by neuropathy, purpura and lung infiltrates suggests EGPA (Churg-Strauss). Eosinophilia on the blood differential and biopsy of the involved tissue are the evaluations not to miss.",
+   "key": "Asthma + neuropathy + eosinophilia = EGPA (Churg-Strauss).",
+   "slides": [
+    19,
+    21,
+    22,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p202d",
+    "b12-p199a-130",
+    "sh-rheumatology-16"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man has newly diagnosed granulomatosis with polyangiitis with lung hemorrhage and creatinine rising from 90 to 290 µmol/L in 2 weeks. Which treatment is most suitable to induce remission?",
+   "correct": "Corticosteroids with cyclophosphamide",
+   "wrong": [
+    {
+     "t": "Corticosteroids with azathioprine",
+     "why": "Azathioprine is used more for maintenance, after remission has been reached."
+    },
+    {
+     "t": "Corticosteroids with methotrexate",
+     "why": "Methotrexate is for selected patients and maintenance. It is also unsafe with failing kidneys."
+    },
+    {
+     "t": "Corticosteroids with mycophenolate",
+     "why": "Mycophenolate is kept for selected patients and is mainly a maintenance drug in the lecture."
+    }
+   ],
+   "why": "Lung hemorrhage and rapidly falling kidney function are organ-threatening. Induction therefore needs corticosteroids with cyclophosphamide or rituximab. Methotrexate, mycophenolate and azathioprine are mainly maintenance drugs.",
+   "key": "Severe GPA/MPA: induce with steroids + cyclophosphamide or rituximab; AZA/MTX/MMF are for maintenance.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "The 2021 ACR/Vasculitis Foundation guideline prefers rituximab over cyclophosphamide for induction in severe GPA and MPA. Both are accepted, and both are on the slide."
+  },
+  {
+   "stem": "A 58-year-old man has hemoptysis, purpura and red cell casts. Indirect immunofluorescence for ANCA is positive. The team wants a more specific test before accepting the result. Which test should be requested?",
+   "correct": "ELISA for MPO and PR3",
+   "wrong": [
+    {
+     "t": "ELISA for anti-histone",
+     "why": "Anti-histone antibodies are tested in drug-induced lupus."
+    },
+    {
+     "t": "Repeat immunofluorescence",
+     "why": "Immunofluorescence is the more sensitive test, so repeating it does not add specificity."
+    },
+    {
+     "t": "Serum C3 and C4 levels",
+     "why": "Complement helps in immune complex disease such as SLE and does not confirm ANCA."
+    }
+   ],
+   "why": "ANCA is detected in two ways. Immunofluorescence is more sensitive and shows the staining pattern (perinuclear or cytoplasmic). ELISA is more specific because it identifies the exact target, myeloperoxidase or proteinase 3.",
+   "key": "ANCA: immunofluorescence = sensitive; ELISA (MPO/PR3) = specific.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b12-p200b-58"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 9-year-old boy had a sore throat 10 days ago. He now has palpable purpura on the buttocks and legs, crampy abdominal pain and bloody diarrhea. Platelet count is normal. Which additional test must not be missed?",
+   "correct": "Urinalysis for blood and protein",
+   "wrong": [
+    {
+     "t": "Bone marrow aspirate for blasts",
+     "why": "This would be considered for purpura with abnormal blood counts. His platelets are normal."
+    },
+    {
+     "t": "Echocardiogram of the coronaries",
+     "why": "Coronary disease is the concern in Kawasaki disease, which affects children under 5 with fever."
+    },
+    {
+     "t": "Angiogram of the aortic branches",
+     "why": "This is used for Takayasu arteritis, a large-vessel disease."
+    }
+   ],
+   "why": "Purpura, abdominal pain and bloody diarrhea after an upper respiratory infection is Henoch-Schönlein purpura. The kidney can be affected silently, so urinalysis is listed with fecal occult blood as a test not to miss.",
+   "key": "HSP: purpura + abdominal pain after URI; always check the urine.",
+   "slides": [
+    30,
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p199a-131"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man has recurrent painful mouth ulcers, abdominal pain and a new deep vein thrombosis. Colonoscopy shows ulcers in the ileo-cecal area. A pustule forms at the site of a sterile needle prick after 48 hours. What is the most likely diagnosis?",
+   "correct": "Behçet's disease",
+   "wrong": [
+    {
+     "t": "Crohn's disease",
+     "why": "Ileo-cecal ulcers look the same in both diseases, but a positive pathergy test points to Behçet's."
+    },
+    {
+     "t": "Reactive arthritis",
+     "why": "It gives mouth ulcers after an infection, but not thrombosis with a positive pathergy test."
+    },
+    {
+     "t": "Systemic lupus",
+     "why": "Lupus mouth ulcers are typically painless, and pathergy is not a feature."
+    }
+   ],
+   "why": "The pustule after a needle prick is a positive pathergy test. Together with mouth ulcers, thrombosis and ileo-cecal ulcers it supports Behçet's disease. The lecture warns that its gut disease is difficult to distinguish from Crohn's.",
+   "key": "Oral ulcers + thrombosis + positive pathergy = Behçet's.",
+   "slides": [
+    24,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p205b",
+    "sh-rheumatology-13"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old man from a country on the old Silk Road has Behçet's disease and is HLA-B51 positive. He has had both a dural sinus thrombosis and an arterial aneurysm. How is this disease classified by the size of the vessels involved?",
+   "correct": "Variable-vessel vasculitis",
+   "wrong": [
+    {
+     "t": "Large-vessel vasculitis",
+     "why": "This group holds Takayasu and giant cell arteritis. Behçet's can affect large vessels, but not only these."
+    },
+    {
+     "t": "Medium-vessel vasculitis",
+     "why": "This group holds polyarteritis nodosa and Kawasaki disease."
+    },
+    {
+     "t": "Small-vessel vasculitis",
+     "why": "This group holds ANCA vasculitis and Henoch-Schönlein purpura."
+    }
+   ],
+   "why": "Behçet's disease can involve arteries and veins of any size, so it is placed in its own group of variable-vessel vasculitis. HLA-B51 is found in 55-70% of patients from areas with the highest prevalence.",
+   "key": "Behçet's = variable-vessel vasculitis (any size, arteries and veins), HLA-B51.",
+   "slides": [
+    24,
+    25,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p201e",
+    "sh-rheumatology-14"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man has 3 weeks of breathlessness, hemoptysis and palpable purpura. He has no sinus disease and no asthma. Creatinine is 270 µmol/L (normal 60-110) and urine has red cell casts. Kidney biopsy shows necrotizing glomerulonephritis with few immune deposits and no granulomas. Which antibody is most likely?",
+   "correct": "MPO-ANCA (perinuclear pattern)",
+   "wrong": [
+    {
+     "t": "PR3-ANCA (cytoplasmic pattern)",
+     "why": "PR3-ANCA goes mainly with GPA, where sinus disease and granulomas are expected."
+    },
+    {
+     "t": "Anti-GBM (linear deposit pattern)",
+     "why": "Anti-GBM disease also bleeds into the lung, but the biopsy shows linear antibody deposits and purpura is not expected."
+    },
+    {
+     "t": "Anti-dsDNA (homogeneous pattern)",
+     "why": "Anti-dsDNA suggests lupus nephritis, which has many immune deposits in the kidney."
+    }
+   ],
+   "why": "Lung hemorrhage, purpura and pauci-immune glomerulonephritis without granulomas, sinus disease or asthma fit microscopic polyangiitis. ANCA is positive in 60-80% of these patients, and it is mainly MPO-ANCA with a perinuclear pattern.",
+   "key": "MPA and EGPA = MPO/p-ANCA; GPA = PR3/c-ANCA. MPA has no granulomas.",
+   "slides": [
+    19,
+    21,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p200b-57",
+    "b12-p199a-129"
+   ],
+   "note": ""
+  }
+ ]
+}

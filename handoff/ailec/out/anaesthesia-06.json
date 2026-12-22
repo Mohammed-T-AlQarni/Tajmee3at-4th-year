@@ -1,0 +1,371 @@
+{
+ "lecture_id": "anaesthesia-06",
+ "title": "Airway management",
+ "slide_count": 33,
+ "questions": [
+  {
+   "stem": "A 28-year-old man is found unconscious after falling from a ladder. He has a bruise over the back of the neck. He makes a snoring noise, and his chest hardly moves. Which maneuver should be used first to open his airway?",
+   "correct": "Jaw thrust alone",
+   "wrong": [
+    {
+     "t": "Head tilt-chin lift",
+     "why": "This extends the neck and may damage the spinal cord if the cervical spine is injured."
+    },
+    {
+     "t": "Sniffing position",
+     "why": "This flexes the neck and extends the head, so it also moves the cervical spine."
+    },
+    {
+     "t": "Recovery position",
+     "why": "Turning him moves the neck and does not open the airway enough for ventilation."
+    }
+   ],
+   "why": "A fall with a neck bruise means a possible cervical spine injury. Jaw thrust pulls the lower jaw and the tongue forward without extending the neck. Head tilt-chin lift is used when no neck injury is suspected.",
+   "key": "Possible cervical spine injury = jaw thrust; otherwise head tilt-chin lift.",
+   "slides": [
+    9,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p099a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman is drowsy after an overdose of sedatives. She has partial airway obstruction, opens her eyes to voice and gags when a suction tip touches her throat. There is no head injury. Which airway adjunct is the most suitable?",
+   "correct": "Nasopharyngeal airway",
+   "wrong": [
+    {
+     "t": "Oropharyngeal airway",
+     "why": "It touches the back of the tongue and can cause vomiting when the gag reflex is present."
+    },
+    {
+     "t": "Laryngeal mask airway",
+     "why": "She would not tolerate a mask in the pharynx, and it could cause vomiting."
+    },
+    {
+     "t": "Endotracheal tube",
+     "why": "This needs deep anesthesia; a simple adjunct is enough while she responds."
+    }
+   ],
+   "why": "She is semiconscious and still has her gag reflex. A nasopharyngeal airway is well tolerated in this state. An oropharyngeal airway is only for a deeply unresponsive patient.",
+   "key": "Semiconscious with gag reflex = nasopharyngeal; deeply unresponsive = oropharyngeal.",
+   "slides": [
+    12,
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 31-year-old man is deeply unconscious after a car crash. He has bruises around both eyes, clear fluid from the nose and no gag reflex. The jaw thrust helps only a little. Which adjunct should be AVOIDED in this patient?",
+   "correct": "Nasopharyngeal airway",
+   "wrong": [
+    {
+     "t": "Oropharyngeal airway",
+     "why": "He is deeply unresponsive with no gag reflex, so this adjunct is suitable."
+    },
+    {
+     "t": "Bag and face mask",
+     "why": "Bag-mask ventilation can be used while the team prepares to intubate."
+    },
+    {
+     "t": "Oral tracheal tube",
+     "why": "He needs a definitive airway, and the oral route avoids the skull base."
+    }
+   ],
+   "why": "Bruises around both eyes and clear fluid (CSF) from the nose are signs of a basal skull fracture. A tube passed through the nose may enter the skull through the fracture. The oral route is therefore used.",
+   "key": "Raccoon eyes or CSF from the nose = basal skull fracture = nothing through the nose.",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A nurse chooses an oropharyngeal airway for a deeply unresponsive adult. She holds the airway against the side of the face to select the correct size. Which distance should the airway match?",
+   "correct": "Corner of the mouth to the angle of the jaw",
+   "wrong": [
+    {
+     "t": "Tip of the nose to the lobe of the ear",
+     "why": "This measurement is used for a nasopharyngeal airway."
+    },
+    {
+     "t": "Tip of the chin to the notch of the thyroid",
+     "why": "This is the thyromental distance, used to predict difficult laryngoscopy."
+    },
+    {
+     "t": "Centre of the lips to the base of the neck",
+     "why": "This is too long; the airway would press on the epiglottis."
+    }
+   ],
+   "why": "The flange is placed at the corner of the mouth and the tip should reach the angle of the lower jaw. A correct size holds the tongue forward without touching the larynx. Too small or too large can both block the airway.",
+   "key": "OPA: corner of mouth to angle of jaw. NPA: nose to ear lobe.",
+   "slides": [
+    13,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "One slide on the nasopharyngeal airway is titled \"correct OPA size\" by mistake; the picture shows the NPA being measured."
+  },
+  {
+   "stem": "An oropharyngeal airway is placed in a deeply unresponsive 60-year-old man. Immediately after this, bag-mask ventilation becomes harder than before. The airway tip reaches well below the angle of his jaw when measured on the outside. What is the most likely reason?",
+   "correct": "The device pushes the epiglottis over the larynx",
+   "wrong": [
+    {
+     "t": "The device is lost in the pharynx behind the tongue",
+     "why": "This happens when the airway is too SMALL, not too long."
+    },
+    {
+     "t": "The device enters the esophagus and fills the stomach",
+     "why": "This is the typical problem of a nasopharyngeal airway that is too long."
+    },
+    {
+     "t": "The device causes vomiting from an active gag reflex",
+     "why": "He is deeply unresponsive, so the reflex is absent."
+    }
+   ],
+   "why": "A size that goes beyond the angle of the jaw is too large. The tip then presses on the epiglottis, which closes the entrance of the larynx. The solution is to remove it and insert the correct size.",
+   "key": "OPA too large = pushes epiglottis and blocks larynx; too small = lost in oropharynx.",
+   "slides": [
+    13,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A nasopharyngeal airway is inserted in a drowsy 38-year-old woman. During assisted mask ventilation her upper abdomen becomes more and more distended and her chest rises less. What is the most likely explanation?",
+   "correct": "The airway is too long and lies in the esophagus",
+   "wrong": [
+    {
+     "t": "The airway is too short and lies behind the tongue",
+     "why": "A short airway fails to open the pharynx but does not send gas to the stomach."
+    },
+    {
+     "t": "The airway is too wide and has torn the nasal mucosa",
+     "why": "This causes nose bleeding, not a distended stomach."
+    },
+    {
+     "t": "The airway is too narrow and is blocked by mucus",
+     "why": "A blocked airway gives obstruction without new gastric distention."
+    }
+   ],
+   "why": "A nasopharyngeal airway that is too long can pass into the esophagus. Gas then goes to the stomach, the abdomen distends and the lungs are ventilated less. It must be removed and replaced with a correct length.",
+   "key": "NPA too long -> esophagus -> gastric distention -> poor ventilation.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 55-year-old man stops breathing on the ward after an opioid dose. SpO2 is 74% and he has a pulse. The intubation team will arrive in five minutes. What should the doctor at the bedside do now?",
+   "correct": "Ventilate him by bag and mask",
+   "wrong": [
+    {
+     "t": "Give oxygen by simple face mask",
+     "why": "He is not breathing, so oxygen on the face will not reach the lungs."
+    },
+    {
+     "t": "Insert a nasal cannula at 6 L/min",
+     "why": "This also needs the patient to breathe by himself."
+    },
+    {
+     "t": "Wait for the team to intubate him",
+     "why": "Five more minutes without oxygen can cause cardiac arrest."
+    }
+   ],
+   "why": "He is apnoeic and hypoxic, so he needs ventilation and oxygen at once. Bag-mask ventilation gives both and is a bridge until definitive airway management. It needs a patent airway, a good mask seal and proper breaths.",
+   "key": "Apnoea = bag-mask ventilation now; it is the bridge to a definitive airway.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p096b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A student ventilates an unconscious adult by bag and mask. The mask seal is good. The student empties the whole bag quickly with every squeeze, about 35 times per minute. The stomach becomes distended. What is the best correction?",
+   "correct": "Give smaller and slower breaths at a lower rate",
+   "wrong": [
+    {
+     "t": "Give the same volume but at a faster rate",
+     "why": "A faster rate is one of the critical errors and leaves no time to exhale."
+    },
+    {
+     "t": "Give larger volumes but at a slower rate",
+     "why": "Excessive volume opens the esophagus and fills the stomach."
+    },
+    {
+     "t": "Give each breath with a harder, shorter squeeze",
+     "why": "Forcing the air quickly raises the pressure and sends gas to the stomach."
+    }
+   ],
+   "why": "Three critical errors must be avoided: too much volume, breaths forced in too quickly and a rate that is too fast. This student makes all three. High pressure pushes gas into the stomach, which causes regurgitation and poor ventilation.",
+   "key": "Bag-mask errors: too much volume, too much speed, too high a rate.",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old woman without neck disease is prepared for tracheal intubation. The anesthesiologist puts a pad under her head to place her in the sniffing position. Which combination describes this position?",
+   "correct": "Neck flexion with head extension",
+   "wrong": [
+    {
+     "t": "Neck extension with head flexion",
+     "why": "This is the opposite and closes the airway angle further."
+    },
+    {
+     "t": "Neck extension with head extension",
+     "why": "This is the head on the bed and tilted back; the axes are not well aligned."
+    },
+    {
+     "t": "Neck flexion with head flexion",
+     "why": "The chin moves to the chest and the airway is blocked."
+    }
+   ],
+   "why": "In the sniffing position the patient lies supine, the neck is flexed on the chest by the pad, and the head is extended at the atlanto-occipital joint. This brings the oral, pharyngeal and laryngeal axes close to one line. The view of the larynx is then best.",
+   "key": "Sniffing position = flex the neck, extend the head (atlanto-occipital joint).",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man with severe head injury has a Glasgow Coma Scale of 6 and has vomited twice. His airway must be kept open, ventilated and protected against aspiration. Which device is the best?",
+   "correct": "Cuffed endotracheal tube",
+   "wrong": [
+    {
+     "t": "Laryngeal mask airway",
+     "why": "It sits above the glottis and does not protect the lungs from vomit."
+    },
+    {
+     "t": "Oropharyngeal airway",
+     "why": "It only keeps the tongue forward and gives no protection."
+    },
+    {
+     "t": "Bag with face mask",
+     "why": "It is a temporary bridge and may push air into the stomach."
+    }
+   ],
+   "why": "The three goals of airway management are an open airway, good ventilation and oxygenation, and prevention of aspiration. Only a tube below the vocal cords with an inflated cuff reaches all three. Supraglottic devices do not seal the trachea.",
+   "key": "Definitive airway = cuffed tube in the trachea; supraglottic devices do not stop aspiration.",
+   "slides": [
+    3,
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p098a",
+    "b12-p096c",
+    "sh-anaesthesia-02"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 50-year-old woman is assessed for elective laparoscopic cholecystectomy. She has diabetic gastroparesis with vomiting of old food, a BMI of 33 kg/m2 and controlled asthma. She asks for a laryngeal mask instead of a tube. Which of her features is an ABSOLUTE contraindication to it?",
+   "correct": "Delayed gastric emptying",
+   "wrong": [
+    {
+     "t": "Laparoscopic operation",
+     "why": "This is a relative contraindication because of the raised abdominal pressure."
+    },
+    {
+     "t": "Body mass index over 30",
+     "why": "Obesity is a relative contraindication."
+    },
+    {
+     "t": "Controlled bronchial asthma",
+     "why": "It is not a contraindication; only stiff lungs needing high pressure are a relative one."
+    }
+   ],
+   "why": "A laryngeal mask does not protect against aspiration, so any full stomach is an absolute contraindication. This includes gastroparesis, bowel obstruction, trauma, emergency surgery and non-fasted patients. Obesity and laparoscopy are on the relative list.",
+   "key": "LMA absolutely contraindicated in full stomach: not fasted, trauma, bowel obstruction, emergency, gastroparesis.",
+   "slides": [
+    30
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p096c",
+    "b12-p102a-31"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 53-year-old obese woman opens her mouth and puts out her tongue during the airway examination. Only the hard palate is visible. The soft palate and uvula cannot be seen. What does this finding mean?",
+   "correct": "Class IV, difficult laryngoscopy is likely",
+   "wrong": [
+    {
+     "t": "Class I, easy laryngoscopy is expected",
+     "why": "In class I the soft palate, uvula and pillars are completely visible."
+    },
+    {
+     "t": "Class II, easy laryngoscopy is expected",
+     "why": "In class II the uvula can still be seen."
+    },
+    {
+     "t": "Class III, laryngoscopy may be difficult",
+     "why": "In class III the soft palate and the base of the uvula are still visible."
+    }
+   ],
+   "why": "When the soft palate is not visible at all, the Mallampati class is IV. The tongue is large compared with the mouth, so the larynx is likely to be hard to see. This is the M of the LEMON assessment, and a plan for a difficult airway is needed.",
+   "key": "Mallampati IV = soft palate not visible at all = plan for a difficult airway.",
+   "slides": [
+    5,
+    7
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p092b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 36-year-old man has severe facial fractures with heavy bleeding. Intubation fails, and neither a face mask nor a laryngeal mask can ventilate him. SpO2 is 61%. An airway must be made through the membrane between the thyroid and cricoid cartilages. What is this procedure?",
+   "correct": "Cricothyroidotomy",
+   "wrong": [
+    {
+     "t": "Tracheostomy",
+     "why": "This opens the trachea below the cricoid cartilage, takes longer and is usually planned."
+    },
+    {
+     "t": "Nasal intubation",
+     "why": "This is dangerous with facial fractures and goes through the vocal cords."
+    },
+    {
+     "t": "Second-size LMA",
+     "why": "This is also supraglottic and has already failed."
+    }
+   ],
+   "why": "When intubation and all devices above the glottis fail, oxygen must be given below the vocal cords. Cricothyroidotomy opens the membrane between the thyroid and cricoid cartilages. It is one of the two infraglottic options, together with the endotracheal tube.",
+   "key": "Infraglottic airways: endotracheal tube and cricothyroidotomy (rescue when all else fails).",
+   "slides": [
+    4,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p091a-3"
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "lecture_id": "anaesthesia-07",
+ "title": "ABG interpretation",
+ "slide_count": 36,
+ "questions": [
+  {
+   "stem": "A 64-year-old man with pneumonia has a BP of 84/46 mmHg and a respiratory rate of 34/min. ABG on room air: pH 7.29, PaCO2 26 mmHg, HCO3 12 mmol/L, BE -13, PaO2 52 mmHg, SaO2 84%. Which interpretation is the most complete?",
+   "correct": "Metabolic acidosis with hypoxemia",
+   "wrong": [
+    {
+     "t": "Metabolic acidosis without hypoxemia",
+     "why": "The acid-base part is right, but PaO2 52 mmHg on room air is far below 80-100 mmHg."
+    },
+    {
+     "t": "Respiratory acidosis with hypoxemia",
+     "why": "Respiratory acidosis needs a HIGH PaCO2; here it is low."
+    },
+    {
+     "t": "Respiratory alkalosis with hypoxemia",
+     "why": "The low PaCO2 is a response here; a primary alkalosis would have a high pH."
+    }
+   ],
+   "why": "Start with oxygen: PaO2 52 mmHg on room air is hypoxemia. The pH is low, so there is acidemia, and the low HCO3 moves in the same direction, so the cause is metabolic. The expected PaCO2 is 1.5 x 12 + 8 = 26, so the low PaCO2 is only compensation.",
+   "key": "First oxygen with FiO2, then pH, then PaCO2 and HCO3, then compensation, then anion gap.",
+   "slides": [
+    6,
+    11,
+    12,
+    15
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p093b",
+    "b12-p093a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 20-year-old woman with type 1 diabetes missed her insulin and is breathing deeply. ABG on room air: pH 7.26, PaCO2 23 mmHg, HCO3 10 mmol/L, BE -15, PaO2 105 mmHg. Urine ketones are strongly positive. How should her PaCO2 be interpreted?",
+   "correct": "Expected compensation for a metabolic acidosis",
+   "wrong": [
+    {
+     "t": "Additional respiratory acidosis is also present",
+     "why": "This would need a PaCO2 above the expected range, so above 25 mmHg."
+    },
+    {
+     "t": "Additional respiratory alkalosis is also present",
+     "why": "This would need a PaCO2 below the expected range, so below 21 mmHg."
+    },
+    {
+     "t": "Primary respiratory alkalosis due to anxiety",
+     "why": "In a primary respiratory alkalosis the pH is high, but hers is low."
+    }
+   ],
+   "why": "The primary disorder is metabolic acidosis from ketoacidosis. Winter's formula gives the expected PaCO2: 1.5 x 10 + 8 = 23, plus or minus 2. Her PaCO2 is exactly 23, so her deep breathing is a normal response and there is no second disorder.",
+   "key": "Winter: expected PaCO2 = 1.5 x HCO3 + 8 (+/- 2). Higher = extra respiratory acidosis; lower = extra respiratory alkalosis.",
+   "slides": [
+    12,
+    15,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p093a",
+    "f4-p004a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 70-year-old woman with septic shock is becoming exhausted. ABG on FiO2 0.5: pH 7.10, PaCO2 40 mmHg, HCO3 12 mmol/L, BE -16, PaO2 95 mmHg. A junior doctor says that breathing is not a problem because the PaCO2 is normal. What is the correct interpretation?",
+   "correct": "Metabolic acidosis plus respiratory acidosis",
+   "wrong": [
+    {
+     "t": "Metabolic acidosis with normal compensation",
+     "why": "The expected PaCO2 is 26 mmHg; 40 mmHg shows that compensation has failed."
+    },
+    {
+     "t": "Metabolic acidosis plus respiratory alkalosis",
+     "why": "This would need a PaCO2 lower than 24 mmHg."
+    },
+    {
+     "t": "Respiratory acidosis with renal compensation",
+     "why": "Renal compensation RAISES HCO3; here it is low."
+    }
+   ],
+   "why": "With HCO3 of 12, the expected PaCO2 is 1.5 x 12 + 8 = 26 mmHg (24 to 28). Her value of 40 looks normal but is much too high for this acidosis. She is tiring and cannot blow off CO2, so she has a mixed disorder and needs ventilatory support.",
+   "key": "A \"normal\" PaCO2 in severe metabolic acidosis is abnormal: the patient is tiring.",
+   "slides": [
+    14,
+    15,
+    30,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p093a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 39-year-old man is confused with blurred vision after drinking homemade alcohol. ABG on room air: pH 7.22, PaCO2 20 mmHg, HCO3 8 mmol/L, PaO2 108 mmHg. Serum Na is 141 and Cl is 103 mmol/L. Which cause fits these results best?",
+   "correct": "Methanol poisoning",
+   "wrong": [
+    {
+     "t": "Severe diarrhea",
+     "why": "Diarrhea loses bicarbonate and chloride rises, so the anion gap stays normal."
+    },
+    {
+     "t": "Renal tubular acidosis",
+     "why": "This also gives a normal anion gap metabolic acidosis."
+    },
+    {
+     "t": "Large saline infusion",
+     "why": "Chloride-rich fluid gives a normal anion gap acidosis with high chloride."
+    }
+   ],
+   "why": "He has metabolic acidosis, so the anion gap is calculated: 141 - (103 + 8) = 30 mmol/L (normal 8-12). A high gap means that unmeasured acids are present, as with toxic alcohols, lactate, ketones, renal failure or salicylates. The other three causes have a normal gap.",
+   "key": "High AG: lactate, ketones, renal failure, toxic alcohols, salicylates.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p099b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 33-year-old woman has had profuse watery stools for four days. ABG on room air: pH 7.31, PaCO2 29 mmHg, HCO3 14 mmol/L, BE -11, PaO2 102 mmHg. Serum Na is 138 and Cl is 114 mmol/L. What is the correct interpretation?",
+   "correct": "Normal anion gap metabolic acidosis",
+   "wrong": [
+    {
+     "t": "High anion gap metabolic acidosis",
+     "why": "The gap is only 10 mmol/L; a high gap needs unmeasured acids such as lactate."
+    },
+    {
+     "t": "Chronic primary respiratory alkalosis",
+     "why": "The PaCO2 and HCO3 are low, but the pH would be high or near normal, not 7.31."
+    },
+    {
+     "t": "Mixed metabolic and respiratory acidosis",
+     "why": "The expected PaCO2 is 29 mmHg, so there is no added respiratory acidosis."
+    }
+   ],
+   "why": "The low pH with low HCO3 is a metabolic acidosis. The anion gap is 138 - (114 + 14) = 10 mmol/L, which is normal. Diarrhea loses bicarbonate and the kidney keeps chloride, so chloride is high. The PaCO2 of 29 is the expected value (1.5 x 14 + 8).",
+   "key": "Normal AG acidosis = bicarbonate loss or chloride gain: diarrhea, RTA, chloride-rich fluids.",
+   "slides": [
+    15,
+    16,
+    17
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p099b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man in ICU has liver disease with an albumin of 2 g/dL (normal about 4). ABG on FiO2 0.3: pH 7.32, PaCO2 32 mmHg, HCO3 16 mmol/L, PaO2 110 mmHg. Serum Na is 136 and Cl is 108 mmol/L. What is his albumin-corrected anion gap?",
+   "correct": "17 mmol/L",
+   "wrong": [
+    {
+     "t": "7 mmol/L",
+     "why": "This subtracts the 5 mmol/L correction, but low albumin means that it must be added."
+    },
+    {
+     "t": "12 mmol/L",
+     "why": "This is the uncorrected gap; it looks normal and hides a high-gap acidosis."
+    },
+    {
+     "t": "22 mmol/L",
+     "why": "This adds 2.5 for every g/dL of the normal albumin instead of the 2 g/dL deficit."
+    }
+   ],
+   "why": "The measured gap is 136 - (108 + 16) = 12 mmol/L. Albumin is an unmeasured anion, so a low albumin makes the gap look falsely small. Add 2.5 x (4 - 2) = 5, so the corrected gap is 17. He has a high anion gap acidosis, and lactate should be checked.",
+   "key": "Corrected AG = AG + 2.5 x (4 - albumin in g/dL).",
+   "slides": [
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old man is hard to wake in the recovery room after repeated morphine doses. He breathes 6 times per minute and has pinpoint pupils. ABG on room air: pH 7.22, PaCO2 65 mmHg, HCO3 26 mmol/L, BE -1, PaO2 60 mmHg. What is the best management?",
+   "correct": "Support ventilation and titrate naloxone",
+   "wrong": [
+    {
+     "t": "Give sodium bicarbonate and repeat ABG",
+     "why": "The bicarbonate is normal; it would also produce more CO2 that he cannot exhale."
+    },
+    {
+     "t": "Give oxygen alone and repeat the ABG",
+     "why": "Oxygen corrects PaO2 but not the high CO2, and it can hide the hypoventilation."
+    },
+    {
+     "t": "Support ventilation and give flumazenil",
+     "why": "Flumazenil reverses benzodiazepines; pinpoint pupils after morphine point to an opioid."
+    }
+   ],
+   "why": "Low pH with high PaCO2 is respiratory acidosis. HCO3 has risen by only about 2 for a CO2 rise of 25, so it is acute. The slow breathing and pinpoint pupils show opioid toxicity. The airway and ventilation come first, with naloxone given in small doses.",
+   "key": "Low pH + high PaCO2 + near-normal HCO3 = acute respiratory acidosis: ventilate, then reverse.",
+   "slides": [
+    15,
+    18,
+    28,
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man with long-standing COPD attends a routine clinic. He is alert and his breathing is unchanged from last year. ABG on room air: pH 7.35, PaCO2 60 mmHg, HCO3 32 mmol/L, BE +6, PaO2 54 mmHg. What is the acid-base disorder?",
+   "correct": "Chronic respiratory acidosis",
+   "wrong": [
+    {
+     "t": "Acute respiratory acidosis",
+     "why": "In an acute case HCO3 would be only about 26 mmol/L and the pH about 7.26."
+    },
+    {
+     "t": "Primary metabolic alkalosis",
+     "why": "The high HCO3 is a response; a primary metabolic alkalosis would have a high pH."
+    },
+    {
+     "t": "Normal acid-base status",
+     "why": "A pH at the edge of normal does not exclude a disorder; PaCO2 and HCO3 are clearly high."
+    }
+   ],
+   "why": "The PaCO2 is 20 mmHg above normal. In chronic retention HCO3 rises by 3.5-4 for each 10 mmHg, so 31-32 mmol/L is expected, and he has 32. The kidneys had days to compensate, which explains the pH of 7.35. He also has significant hypoxemia.",
+   "key": "HCO3 rise per 10 mmHg CO2: acute about 1, chronic 3.5-4.",
+   "slides": [
+    14,
+    15,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p180a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 71-year-old woman with COPD has worse dyspnea for two days. She is drowsy on oxygen at 10 L/min by mask, SpO2 99%. ABG: pH 7.25, PaCO2 80 mmHg, HCO3 34 mmol/L, BE +7, PaO2 130 mmHg. After bronchodilators she has not improved. What is the best next step?",
+   "correct": "Oxygen to SpO2 88-92% and start NIV",
+   "wrong": [
+    {
+     "t": "Oxygen to SpO2 98-100% and start NIV",
+     "why": "NIV is right, but this oxygen target can increase CO2 retention further."
+    },
+    {
+     "t": "Stop all oxygen and repeat ABG in 1 hour",
+     "why": "Sudden removal of oxygen causes dangerous hypoxemia and leaves the CO2 untreated."
+    },
+    {
+     "t": "Keep this oxygen and add IV bicarbonate",
+     "why": "Her HCO3 is already high; the problem is ventilation."
+    }
+   ],
+   "why": "She has acute-on-chronic hypercapnic respiratory failure: the high HCO3 shows old CO2 retention, and pH 7.25 shows a new deterioration. PaO2 is more than enough while CO2 is dangerous. Oxygen is titrated, the cause is treated, and NIV improves ventilation.",
+   "key": "COPD with hypercapnic acidosis: SpO2 target 88-92% + NIV.",
+   "slides": [
+    10,
+    33,
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman has sudden dyspnea five days after knee replacement. She feels anxious. Heart rate is 122/min and the chest is clear. ABG on room air: pH 7.53, PaCO2 26 mmHg, HCO3 21 mmol/L, BE -1, PaO2 62 mmHg. What is the best next step?",
+   "correct": "Investigate for pulmonary embolism",
+   "wrong": [
+    {
+     "t": "Reassure her and give an anxiolytic",
+     "why": "Anxiety must not be assumed: it does not explain PaO2 62 mmHg after surgery."
+    },
+    {
+     "t": "Ask her to breathe in a paper bag",
+     "why": "Rebreathing is unsafe and can worsen hypoxemia."
+    },
+    {
+     "t": "Give fluid and potassium chloride",
+     "why": "This treats metabolic alkalosis from vomiting; her HCO3 is not raised."
+    }
+   ],
+   "why": "High pH with low PaCO2 is respiratory alkalosis, and the small fall of HCO3 fits an acute onset. The key finding is the low PaO2, because simple anxiety gives a normal or high PaO2. Recent surgery, tachycardia and a clear chest suggest pulmonary embolism.",
+   "key": "Respiratory alkalosis + hypoxemia = look for PE, sepsis or asthma, never assume anxiety.",
+   "slides": [
+    19,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p120c"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "An 18-year-old student has chest tightness before an examination. Dangerous causes have been excluded. She has tingling around the mouth and spasm of the fingers. ABG on room air: pH 7.58, PaCO2 22 mmHg, HCO3 20 mmol/L, BE -2, PaO2 110 mmHg. What causes the tingling?",
+   "correct": "Low ionized calcium",
+   "wrong": [
+    {
+     "t": "Low total body calcium",
+     "why": "Total calcium does not change; more of it becomes bound to albumin."
+    },
+    {
+     "t": "Low arterial oxygen",
+     "why": "PaO2 of 110 mmHg on room air is not low."
+    },
+    {
+     "t": "High carbon dioxide",
+     "why": "PaCO2 is low because she is breathing too much."
+    }
+   ],
+   "why": "Hyperventilation lowers PaCO2 and raises the pH. In alkalemia more calcium binds to albumin, so the free ionized calcium falls. This makes the nerves more excitable and causes tingling and muscle spasm. Treatment is of the trigger, with calm breathing.",
+   "key": "Alkalemia -> low ionized calcium -> tingling, spasm, arrhythmia.",
+   "slides": [
+    22,
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "In the slide's example (pH 7.49, PaCO2 24, HCO3 22, BE +2) the numbers do not fit each other exactly; the diagnosis is still acute respiratory alkalosis."
+  },
+  {
+   "stem": "A 46-year-old man with gastric outlet obstruction has vomited for five days. He is dehydrated. ABG on room air: pH 7.53, PaCO2 50 mmHg, HCO3 40 mmol/L, BE +16, PaO2 80 mmHg. Serum potassium is 2.7 mmol/L (3.5-5.0). Besides treating the cause, which treatment corrects this disorder?",
+   "correct": "Isotonic saline with potassium chloride",
+   "wrong": [
+    {
+     "t": "Isotonic bicarbonate with potassium",
+     "why": "HCO3 is already 40 mmol/L; more bicarbonate makes the alkalosis worse."
+    },
+    {
+     "t": "Furosemide with potassium chloride",
+     "why": "Loop diuretics increase loss of fluid, chloride and potassium and are a cause of this disorder."
+    },
+    {
+     "t": "Mechanical ventilation at a high rate",
+     "why": "PaCO2 of 50 is expected compensation; lowering it would raise the pH further."
+    }
+   ],
+   "why": "Vomiting loses gastric acid and chloride, which gives metabolic alkalosis: high pH with high HCO3. The expected PaCO2 is 40 + 0.6 x (40 - 24), about 50 mmHg, so the raised CO2 is compensation. Replacing volume, chloride and potassium allows the kidneys to excrete the extra bicarbonate.",
+   "key": "Vomiting = chloride-responsive metabolic alkalosis: give saline + KCl, not bicarbonate.",
+   "slides": [
+    15,
+    21,
+    26,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "During a long operation, a 35-year-old man is ventilated with a tidal volume of 700 ml at 18 breaths/min. ABG on FiO2 0.4: pH 7.56, PaCO2 24 mmHg, HCO3 21 mmol/L, BE -1, PaO2 190 mmHg. Anesthesia is deep and he is stable. What should be done?",
+   "correct": "Reduce the minute ventilation",
+   "wrong": [
+    {
+     "t": "Increase the minute ventilation",
+     "why": "This would lower PaCO2 further and make the alkalosis worse."
+    },
+    {
+     "t": "Reduce the oxygen concentration",
+     "why": "FiO2 changes PaO2, not PaCO2 or pH."
+    },
+    {
+     "t": "Give a dose of acetazolamide",
+     "why": "This lowers HCO3 and is used in metabolic alkalosis; his HCO3 is not raised."
+    }
+   ],
+   "why": "High pH with low PaCO2 is respiratory alkalosis. The cause is the ventilator: 700 ml x 18 is 12.6 L/min, which is too much for a sleeping adult. Lowering the rate or the tidal volume lets PaCO2 return to normal. Severe alkalosis can reduce cerebral blood flow and cause arrhythmia.",
+   "key": "PaCO2 is controlled by minute ventilation; PaO2 is controlled by FiO2 (and PEEP).",
+   "slides": [
+    10,
+    19,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A healthy volunteer receives an infusion of a small amount of acid. The blood pH falls slightly. The chemical buffers act within seconds. Which system gives the next response, starting within minutes?",
+   "correct": "Lungs, by removing more CO2",
+   "wrong": [
+    {
+     "t": "Kidneys, by excreting more acid",
+     "why": "The kidneys are the third line and need hours to days."
+    },
+    {
+     "t": "Kidneys, by keeping more HCO3",
+     "why": "This is also a renal response and takes hours to days."
+    },
+    {
+     "t": "Hemoglobin, by binding more H+",
+     "why": "Hemoglobin is one of the chemical buffers, which already acted within seconds."
+    }
+   ],
+   "why": "There are three lines of defence for pH. Chemical buffers act in seconds, the lungs change ventilation in minutes to hours, and the kidneys change HCO3 and acid excretion in hours to days. This timing explains why HCO3 is near normal in acute respiratory disorders.",
+   "key": "pH defence: buffers (seconds) -> lungs (minutes to hours) -> kidneys (hours to days).",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "lecture_id": "ophthalmology-05",
+ "title": "Eye and systemic diseases",
+ "slide_count": 37,
+ "questions": [
+  {
+   "stem": "A 36-year-old woman has gritty, swollen eyes and a staring look for three months. Both upper eyelids are retracted and both eyes are pushed forward, with conjunctival redness and chemosis. She has no fever. TSH and free T4 are normal. What is the most likely diagnosis?",
+   "correct": "Thyroid eye disease",
+   "wrong": [
+    {
+     "t": "Orbital cellulitis",
+     "why": "It is acute, usually in one eye, with fever and often sinusitis, and has no lid retraction."
+    },
+    {
+     "t": "Myasthenia gravis",
+     "why": "It gives drooping lids and double vision that vary, not retraction and proptosis."
+    },
+    {
+     "t": "Allergic conjunctivitis",
+     "why": "It can cause chemosis and redness with itching, but not lid retraction or proptosis."
+    }
+   ],
+   "why": "Lid retraction with proptosis and chemosis in both eyes is thyroid eye disease. Normal thyroid tests do not exclude it: about 10% of patients are euthyroid or hypothyroid. The eye signs can come before the thyroid blood tests become abnormal. Antibodies against thyroid receptors activate the orbital fibroblasts.",
+   "key": "Lid retraction + proptosis = thyroid eye disease, even when TSH is normal.",
+   "slides": [
+    3,
+    4,
+    7
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p132b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 48-year-old man with Graves disease and proptosis has vertical double vision when he looks up. The right eye cannot be elevated fully, and a forced duction test shows that the eye is mechanically held down. Fibrosis of which muscle causes this?",
+   "correct": "Inferior rectus",
+   "wrong": [
+    {
+     "t": "Medial rectus",
+     "why": "This is the second most affected muscle; its fibrosis limits abduction."
+    },
+    {
+     "t": "Superior rectus",
+     "why": "Its fibrosis holds the eye up, so depression is limited; this is uncommon."
+    },
+    {
+     "t": "Lateral rectus",
+     "why": "Its fibrosis limits adduction, and it is rarely affected."
+    }
+   ],
+   "why": "In thyroid eye disease the muscle becomes fibrotic and tight, so the eye cannot move away from it. A tight inferior rectus holds the eye down, and elevation is limited. The order is inferior, medial, superior, lateral rectus and then the obliques (I'M SLOw).",
+   "key": "TED muscles: I'M SLOw; inferior rectus first, so elevation is the first movement lost.",
+   "slides": [
+    9
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p132b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 52-year-old woman with thyroid eye disease has severe proptosis, double vision and lid retraction. Over two weeks, vision and color vision fall in the left eye with a relative afferent pupillary defect. IV steroids do not help. Which operation is done first?",
+   "correct": "Orbital decompression",
+   "wrong": [
+    {
+     "t": "Strabismus surgery",
+     "why": "It corrects double vision, and is done after decompression because decompression changes the eye position."
+    },
+    {
+     "t": "Eyelid retraction surgery",
+     "why": "It corrects the retraction and is the last step, after the orbit and the muscles."
+    },
+    {
+     "t": "Trabeculectomy",
+     "why": "It lowers the eye pressure in glaucoma and does not relieve the optic nerve in the orbit."
+    }
+   ],
+   "why": "Falling color vision with a pupillary defect means compressive optic neuropathy. The big recti and orbital fat press on the nerve at the orbital apex, and the disc can still look normal. Removing orbital bone makes space and saves the nerve. Strabismus and eyelid surgery follow later.",
+   "key": "TED surgery order: decompression, then strabismus, then eyelids.",
+   "slides": [
+    8,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "sh-ophthalmology-20",
+    "b3-p132b"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 51-year-old man is found to have type 2 diabetes in a routine blood test. HbA1c is 7.4%. He sees well and has no eye complaints. When should he have his first dilated eye examination?",
+   "correct": "At the time of diagnosis",
+   "wrong": [
+    {
+     "t": "Five years after diagnosis",
+     "why": "This is the rule for type 1 diabetes, where the start of the disease is known."
+    },
+    {
+     "t": "At the first visual symptom",
+     "why": "Retinopathy can be advanced and still silent, so waiting for symptoms is unsafe."
+    },
+    {
+     "t": "When HbA1c is above 8%",
+     "why": "A high HbA1c increases the risk, but the first examination does not depend on it."
+    }
+   ],
+   "why": "Type 2 diabetes is often present for years before it is found. Many patients already have treatable eye disease on the first day, so the first eye examination is done at diagnosis. In type 1 diabetes it is done after 5 years of disease.",
+   "key": "First eye exam: type 2 = at diagnosis; type 1 = after 5 years.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 34-year-old woman has had type 1 diabetes for 21 years. HbA1c is 7.2%, blood pressure 134/84 mmHg and kidney function is normal. She asks why she has retinopathy when her friend, diabetic for 4 years with HbA1c 9%, has none. Which risk factor is the most important?",
+   "correct": "Duration of the disease",
+   "wrong": [
+    {
+     "t": "Level of hemoglobin A1c",
+     "why": "It is a true risk factor, but the years of disease count more, as in this comparison."
+    },
+    {
+     "t": "Level of blood pressure",
+     "why": "Hypertension makes retinopathy worse, but it is not the leading factor."
+    },
+    {
+     "t": "Level of kidney function",
+     "why": "Renal disease is a risk factor, but her kidney function is normal."
+    }
+   ],
+   "why": "She has better control than her friend but 17 more years of diabetes. Disease duration is the most important factor for the prevalence of diabetic retinopathy. Hypertension, renal status and HbA1c are the other risk factors, and these can be improved.",
+   "key": "Strongest risk factor for diabetic retinopathy = disease duration.",
+   "slides": [
+    11,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 47-year-old man with type 2 diabetes comes for a routine check. Vision is 6/6 in both eyes. The fundus shows a few microaneurysms, dot hemorrhages and hard exudates far from the macula. There are no new vessels. What is the best management?",
+   "correct": "Strict sugar and pressure control",
+   "wrong": [
+    {
+     "t": "Panretinal laser photocoagulation",
+     "why": "This is for proliferative disease, when new vessels are present."
+    },
+    {
+     "t": "Injection of anti-VEGF drug",
+     "why": "This is for diffuse macular edema; his macula is not affected."
+    },
+    {
+     "t": "Focal laser photocoagulation",
+     "why": "This is for focal macular edema; his exudates are far from the macula."
+    }
+   ],
+   "why": "Microaneurysms, dot hemorrhages and hard exudates without new vessels mean non-proliferative diabetic retinopathy. The macula is dry and vision is normal, so no eye procedure is needed. The treatment is strict control of blood sugar and blood pressure, with follow-up.",
+   "key": "NPDR without macular edema = control sugar and blood pressure, no laser.",
+   "slides": [
+    19,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 56-year-old woman with diabetes for 14 years has slowly lost reading vision in the right eye. The vitreous is clear. The fundus shows microaneurysms and hard exudates close to a thickened fovea, with no new vessels. What is the cause of the reduced vision?",
+   "correct": "Macular edema",
+   "wrong": [
+    {
+     "t": "Vitreous hemorrhage",
+     "why": "It gives sudden floaters or dark vision and hides the fundus; her vitreous is clear."
+    },
+    {
+     "t": "Retinal detachment",
+     "why": "It gives flashes and a curtain, with a raised retina."
+    },
+    {
+     "t": "Optic neuropathy",
+     "why": "It gives poor color vision with a pupillary defect, not a thickened fovea."
+    }
+   ],
+   "why": "Leaking capillaries let fluid and lipid collect in the retina. When this happens at the fovea, the center of vision falls slowly. Macular edema is the common cause of reduced vision in diabetic retinopathy, and it can occur at any stage.",
+   "key": "Diabetic with slow loss of central vision = macular edema until proven otherwise.",
+   "slides": [
+    15,
+    16,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p132a",
+    "b4-p015a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 60-year-old man with type 2 diabetes has blurred vision in both eyes for four months. OCT shows diffuse thickening of the whole macula with fluid at the fovea. Fluorescein angiography shows diffuse leakage and good capillary perfusion. There are no new vessels. What is the best treatment?",
+   "correct": "Anti-VEGF injections",
+   "wrong": [
+    {
+     "t": "Panretinal laser",
+     "why": "This is for proliferative retinopathy and can make macular edema worse."
+    },
+    {
+     "t": "Focal laser treatment",
+     "why": "This is for focal edema, where the leaking points can be found and closed."
+    },
+    {
+     "t": "Observation only",
+     "why": "Careful follow-up is for the ischemic type, but his perfusion is good."
+    }
+   ],
+   "why": "The type of macular edema decides the treatment. Focal leakage is treated by focal laser, diffuse edema by anti-VEGF with or without laser, and the ischemic type by careful follow-up. His edema is diffuse with good perfusion.",
+   "key": "Macular edema: focal = focal laser; diffuse = anti-VEGF; ischemic = follow-up.",
+   "slides": [
+    20,
+    21,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p132a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman with poorly controlled diabetes has a fundus examination. There are many dark blot hemorrhages, cotton-wool spots, irregular beaded veins and intraretinal microvascular abnormalities. No new vessels are seen on the disc or elsewhere. Which stage is this?",
+   "correct": "Severe non-proliferative retinopathy",
+   "wrong": [
+    {
+     "t": "Mild non-proliferative retinopathy",
+     "why": "This has only a few microaneurysms and small dot hemorrhages."
+    },
+    {
+     "t": "High-risk proliferative retinopathy",
+     "why": "This needs new vessels on the disc or elsewhere, and she has none."
+    },
+    {
+     "t": "Advanced proliferative retinopathy",
+     "why": "This has complications of new vessels, such as tractional detachment."
+    }
+   ],
+   "why": "Dark blot hemorrhages, venous irregularities and IRMA are signs of a very ischemic retina. They place the patient in the severe non-proliferative stage. The step to proliferative disease is made only when new vessels appear.",
+   "key": "Venous beading + IRMA + blot hemorrhages, no new vessels = severe NPDR.",
+   "slides": [
+    18,
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p133a-2"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old man with diabetes for 18 years has vision of 6/9 in both eyes. Fine new vessels are growing on the right optic disc and along the superior temporal vessels. The macula is flat and the vitreous is clear. What is the standard treatment?",
+   "correct": "Panretinal photocoagulation",
+   "wrong": [
+    {
+     "t": "Focal macular photocoagulation",
+     "why": "This is for focal macular edema, and his macula is flat."
+    },
+    {
+     "t": "Pars plana vitreous surgery",
+     "why": "This is for persistent vitreous hemorrhage, traction or retinal detachment."
+    },
+    {
+     "t": "Strict glucose control alone",
+     "why": "This is enough for early non-proliferative disease but not when new vessels are present."
+    }
+   ],
+   "why": "New vessels on the disc (NVD) and elsewhere (NVE) mean proliferative diabetic retinopathy. They grow because the ischemic retina releases a vasoformative substance. Panretinal laser with 2000 to 3000 burns treats the ischemic retina, and the patient is reviewed after 4 to 8 weeks.",
+   "key": "NVD or NVE = proliferative DR = panretinal photocoagulation (PRP).",
+   "slides": [
+    17,
+    23,
+    24,
+    25,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-4"
+   ],
+   "note": "The ADA Standards of Care (2026) also accept anti-VEGF injections as a reasonable alternative to PRP for some patients. They need more visits, so follow-up must be reliable."
+  },
+  {
+   "stem": "A 55-year-old man with proliferative diabetic retinopathy had full panretinal laser last year. Four months ago he had a dense vitreous hemorrhage in the left eye. It has not cleared, vision is hand motion and the fundus cannot be seen. What is the best next step?",
+   "correct": "Vitreoretinal surgery",
+   "wrong": [
+    {
+     "t": "More panretinal laser",
+     "why": "Laser cannot reach the retina through dense blood, and full laser was already done."
+    },
+    {
+     "t": "Focal laser to macula",
+     "why": "This treats focal macular edema and also needs a clear view of the retina."
+    },
+    {
+     "t": "Strict glucose control",
+     "why": "It is always advised, but it will not remove blood that has stayed for four months."
+    }
+   ],
+   "why": "Persistent vitreous hemorrhage is a main indication for vitreoretinal surgery. The other indications are dense pre-macular hemorrhage, progressive proliferation in spite of laser, and retinal detachment. The surgery removes the blood and lets the surgeon treat the retina.",
+   "key": "PDR: laser first; surgery for persistent hemorrhage, progression or detachment.",
+   "slides": [
+    25,
+    28,
+    29
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p134a"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 44-year-old man has headache and blood pressure of 226/134 mmHg. He is not diabetic. Both fundi show narrow arterioles, flame-shaped hemorrhages, cotton-wool spots and exudates. The margins of both optic discs are blurred and raised. Which grade of hypertensive retinopathy is this?",
+   "correct": "Grade IV",
+   "wrong": [
+    {
+     "t": "Grade I",
+     "why": "This has only mild generalized narrowing of the arterioles."
+    },
+    {
+     "t": "Grade II",
+     "why": "This adds focal arteriolar narrowing, without hemorrhages or exudates."
+    },
+    {
+     "t": "Grade III",
+     "why": "This has hemorrhages, cotton-wool spots and exudates, but the disc is normal."
+    }
+   ],
+   "why": "Hemorrhages, cotton-wool spots and exudates already make it grade III. The blurred, raised disc margins mean disc edema, and this moves the patient to grade IV. This blood pressure with disc edema is an emergency.",
+   "key": "Hypertensive retinopathy: hemorrhages and cotton-wool = III; add disc edema = IV.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-3"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 27-year-old woman has blurred vision in the left eye for five days, with pain when she moves it. Colors look washed out and there is a left relative afferent pupillary defect. The optic disc looks normal. Which test should be done next?",
+   "correct": "MRI of brain and orbits with contrast",
+   "wrong": [
+    {
+     "t": "CT of the orbits without contrast",
+     "why": "It is useful in orbital trauma or cellulitis but does not show demyelinating lesions well."
+    },
+    {
+     "t": "Temporal artery ultrasound or biopsy",
+     "why": "This is for giant cell arteritis in older patients with headache and high ESR."
+    },
+    {
+     "t": "Fluorescein angiography of retina",
+     "why": "This shows retinal vessels and leakage; her problem is in the optic nerve."
+    }
+   ],
+   "why": "Painful loss of vision with poor color vision and a pupillary defect is optic neuritis, a clinical diagnosis. The disc is normal in most patients because the inflammation is behind the eye. MRI shows enhancement of the nerve and looks for white matter lesions of multiple sclerosis.",
+   "key": "Pain on eye movement + color loss + RAPD = optic neuritis; do MRI with contrast.",
+   "slides": [
+    33,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p137a",
+    "b3-p133c",
+    "sh-ophthalmology-15"
+   ],
+   "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman had a flu-like illness two weeks ago. Now she has painful loss of vision in the right eye, 6/60, with a central field defect. MRI shows enhancement of the right optic nerve and no other lesion. What is the best treatment?",
+   "correct": "IV methylprednisolone, then oral taper",
+   "wrong": [
+    {
+     "t": "Oral prednisolone alone, slow taper",
+     "why": "The treatment starts with IV steroid; oral steroid alone is not the right start."
+    },
+    {
+     "t": "Topical prednisolone and cycloplegic",
+     "why": "This treats anterior uveitis; drops do not reach the optic nerve."
+    },
+    {
+     "t": "IV ceftriaxone, then oral antibiotic",
+     "why": "This treats orbital cellulitis, with fever, swelling and proptosis."
+    }
+   ],
+   "why": "The painful visual loss with an enhancing nerve is optic neuritis, here after a viral illness. IV methylprednisolone is given first, followed by an oral taper. Recovery usually starts within one month, and most of it is complete by two months.",
+   "key": "Optic neuritis: IV methylprednisolone, then oral taper; recovery starts by 1 month.",
+   "slides": [
+    34,
+    35,
+    36
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p136a-10",
+    "b3-p133c"
+   ],
+   "note": "In the Optic Neuritis Treatment Trial, IV steroid made recovery faster but did not improve the final visual acuity, and oral prednisone alone increased recurrences."
+  },
+  {
+   "stem": "A 30-year-old woman had optic neuritis last year. Now she has double vision when she looks to the left. The right eye does not adduct, and the left eye abducts with nystagmus. Both eyes converge normally. Pupils and lids are normal. Which sign of multiple sclerosis is this?",
+   "correct": "Internuclear ophthalmoplegia",
+   "wrong": [
+    {
+     "t": "Oculomotor (third) nerve palsy",
+     "why": "It also gives ptosis, a down-and-out eye and loss of convergence on that side."
+    },
+    {
+     "t": "Abducens (sixth) nerve palsy",
+     "why": "It stops the eye from abducting, but here the left eye abducts."
+    },
+    {
+     "t": "Restrictive thyroid myopathy",
+     "why": "This is the tight muscle of thyroid eye disease, which mostly limits elevation."
+    }
+   ],
+   "why": "Failure of adduction on one side with nystagmus of the other, abducting eye is internuclear ophthalmoplegia. Normal convergence shows that the medial rectus and its nerve are working. In multiple sclerosis the eye signs are optic neuritis, nystagmus, internuclear ophthalmoplegia, cranial nerve palsy and intermediate uveitis.",
+   "key": "Eye signs of MS: optic neuritis, INO, nystagmus, cranial nerve palsy, intermediate uveitis.",
+   "slides": [
+    33
+   ],
+   "tag": "high-yield",
+   "past": [
+    "b3-p136a-10"
+   ],
+   "note": ""
+  }
+ ]
+}
