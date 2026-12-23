@@ -664,7 +664,10 @@ document.addEventListener('keydown',e=>{
     if(k==='2'||k==='u'||k==='U'){grade(true);e.preventDefault();return;}
     if(k==='Enter'&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){grade(LET.indexOf(V.sel)===cur().a);e.preventDefault();return;}
   }
-  if((k==='q'||k==='Q')&&!V.checked&&V.list.length){const n=cur().o.length;const i=V.sel==null?0:(LET.indexOf(V.sel)+1)%n;choose(i);
+  // next option: Q, or the key beside Enter (its place on the keyboard counts, so any language or layout works)
+  const nextKey=k==='q'||k==='Q'||e.code==='Quote'||e.code==='Backslash'||e.code==='IntlHash'||"'\"\u2018\u2019`\\#".includes(k);
+  if(nextKey&&V.checked){e.preventDefault();return;}
+  if(nextKey&&!V.checked&&V.list.length){const n=cur().o.length;const i=V.sel==null?0:(LET.indexOf(V.sel)+1)%n;choose(i);
     const b=document.querySelector('.opt[data-i="'+i+'"]');if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});}e.preventDefault();}
   else if(/^[1-9]$/.test(k)){choose(+k-1);e.preventDefault();}
   else if(/^[a-jA-J]$/.test(k)&&!V.checked){choose(LET.indexOf(k.toUpperCase()));e.preventDefault();}
