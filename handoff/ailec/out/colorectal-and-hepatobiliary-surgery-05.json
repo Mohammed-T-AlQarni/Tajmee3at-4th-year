@@ -187,7 +187,13 @@
     "pr-path3-p019-q23",
     "pr-path2-p043-q138"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s012a",
+     "cap": "The chromosomal instability pathway, step by step"
+    }
+   ]
   },
   {
    "n": 7,
@@ -219,7 +225,13 @@
     "pr-path3-p051-q9",
     "pr-path2-p017-q57"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s012b",
+     "cap": "The microsatellite instability pathway"
+    }
+   ]
   },
   {
    "n": 8,
@@ -347,7 +359,7 @@
   },
   {
    "n": 12,
-   "stem": "A 67-year-old man has a sigmoid cancer that invades only the submucosa. No regional nodes are enlarged. CT shows one 3 cm lesion in the liver, and biopsy of it confirms metastatic adenocarcinoma. Which stage is his disease?",
+   "stem": "A 67-year-old man has a sigmoid cancer that invades only the submucosa. No regional nodes are enlarged. Normal liver enzymes were reported, but his staging CT is shown. Which stage is his disease?",
    "correct": "Stage IV",
    "wrong": [
     {
@@ -363,7 +375,7 @@
      "why": "This is defined by positive regional nodes without distant metastasis."
     }
    ],
-   "why": "The liver lesion is a distant metastasis, so he has M1a disease. Any M1 is stage IV, regardless of how small the primary tumour is or whether nodes are involved. Blood from the sigmoid drains by the portal vein, so the liver is the usual first site.",
+   "why": "The CT shows many round dark lesions in the liver, which are metastases. Any distant metastasis (M1) makes the disease stage IV, regardless of how small the primary tumour is or whether nodes are involved. Blood from the sigmoid drains by the portal vein, so the liver is the usual first site.",
    "key": "Distant metastasis = stage IV, whatever T and N are.",
    "slides": [
     7,
@@ -375,7 +387,13 @@
     "pr-path3-p063-q48",
     "b3-p065a-8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Contrast CT of the chest, abdomen and pelvis, coronal"
+    }
+   ]
   },
   {
    "n": 13,
@@ -432,7 +450,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s038a",
+     "cap": "After the rectum is removed, a circular stapler joins the colon to the stump"
+    }
+   ]
   },
   {
    "n": 15,
@@ -461,11 +485,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s031b",
+     "cap": "Right hemicolectomy: the dashed line shows the bowel and vessels removed"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "During surgery for a cancer of the sigmoid colon, the surgeon ligates the main artery near its origin from the aorta to remove the draining lymph nodes. Which artery is ligated?",
+   "stem": "The drawing shows the operation planned for a 59-year-old man; the brown area is his tumour and the dashed line marks the bowel to be removed. The surgeon also wants to clear the draining lymph nodes at the root of the vessels. Which artery is ligated near its origin from the aorta?",
    "correct": "Inferior mesenteric artery",
    "wrong": [
     {
@@ -481,18 +511,25 @@
      "why": "This branch of the superior mesenteric artery supplies the transverse colon."
     }
    ],
-   "why": "The left colic, sigmoid and superior rectal arteries come from the inferior mesenteric artery. Lymph nodes lie along these vessels, so ligation near the origin clears them. The right colon depends on the superior mesenteric artery.",
+   "why": "The tumour in the drawing is in the sigmoid colon. The left colic, sigmoid and superior rectal arteries come from the inferior mesenteric artery. Lymph nodes lie along these vessels, so ligation near the origin clears them. The right colon depends on the superior mesenteric artery.",
    "key": "SMA = right and transverse colon; IMA = left colon, sigmoid and upper rectum.",
    "slides": [
     5,
     8,
-    27
+    27,
+    31
    ],
    "tag": "similar",
    "past": [
     "b3-p087b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031f",
+     "cap": "Drawing of the colon and its vessels"
+    }
+   ]
   },
   {
    "n": 17,
@@ -520,7 +557,148 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 18,
+   "past": [
+    "pr-rad3-p025-q12"
+   ],
+   "note": "",
+   "stem": "A 64-year-old man has had constipation, weight loss and cramps for four months. His barium enema is shown. What is the most likely diagnosis at the arrow?",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Barium enema"
+    }
+   ],
+   "correct": "Carcinoma of the colon",
+   "wrong": [
+    {
+     "t": "Ulcerative colitis",
+     "why": "This gives a long smooth tube without haustra (lead pipe) that begins in the rectum."
+    },
+    {
+     "t": "Volvulus of the sigmoid",
+     "why": "This gives a twisted, very wide sigmoid loop; here the narrowing is in the transverse colon."
+    },
+    {
+     "t": "Diverticulosis of the colon",
+     "why": "This shows many small contrast-filled pouches outside the wall, not one narrowed segment."
+    }
+   ],
+   "why": "The arrow marks a narrowed, irregular segment of the transverse colon between two wide, normal parts. This is the apple-core appearance of a carcinoma growing around the wall. Colonoscopy with biopsy should follow, because an enema gives no tissue.",
+   "key": "Irregular short narrowing on barium enema (apple core) = colonic carcinoma until biopsy proves otherwise.",
+   "slides": [
+    17,
+    20
+   ],
+   "tag": "asked"
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 66-year-old woman has blood mixed with her stool for three months. The view at colonoscopy, 40 cm from the anus, is shown. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Colonoscopy"
+    }
+   ],
+   "correct": "Colorectal adenocarcinoma",
+   "wrong": [
+    {
+     "t": "Pedunculated adenoma",
+     "why": "This is a smooth round polyp on a stalk; here the growth is wide and invades the wall."
+    },
+    {
+     "t": "Pseudomembranous colitis",
+     "why": "This shows many small yellow-white plaques after antibiotics, not one bleeding mass."
+    },
+    {
+     "t": "Colonic angiodysplasia",
+     "why": "This is a flat red patch of dilated vessels and does not bulge into the lumen."
+    }
+   ],
+   "why": "The picture shows a large, irregular, ulcerated mass that bleeds and narrows the lumen on one side. This is the typical look of a colorectal cancer. The endoscopist should take biopsies and look at the rest of the colon for other polyps.",
+   "key": "Irregular ulcerated bleeding mass at colonoscopy = cancer: biopsy, then see the whole colon.",
+   "slides": [
+    13,
+    17
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 20,
+   "past": [],
+   "note": "",
+   "stem": "A 58-year-old man has a biopsy-proven adenocarcinoma of the middle rectum. The scan shown was made to plan his treatment. Which question does this scan answer best?",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Axial image of the pelvis"
+    }
+   ],
+   "correct": "How deep the tumour grows into the rectal wall and fat",
+   "wrong": [
+    {
+     "t": "Whether the tumour has spread to the liver or the lungs",
+     "why": "This is answered by CT of the chest, abdomen and pelvis."
+    },
+    {
+     "t": "Whether there are other polyps in the rest of the colon",
+     "why": "This is answered by complete colonoscopy."
+    },
+    {
+     "t": "Whether the tumour is an adenoma or an adenocarcinoma",
+     "why": "Only a biopsy gives the tissue diagnosis."
+    }
+   ],
+   "why": "The picture is an MRI of the pelvis: the dark tumour lies in the rectum, surrounded by the bright mesorectal fat. MRI shows the layers of the wall, the mesorectal fascia and the nodes. If the tumour is T3, T4 or node-positive, chemoradiotherapy is given before surgery.",
+   "key": "Pelvic MRI = local stage (T and N) of rectal cancer; CT = distant spread.",
+   "slides": [
+    21,
+    23,
+    34
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 21,
+   "past": [],
+   "note": "",
+   "stem": "A 71-year-old man has a tumour (brown) at the place shown in the drawing. The dashed line marks the bowel and vessels that the surgeon plans to remove. What is this operation called?",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Drawing of the colon and its vessels"
+    }
+   ],
+   "correct": "Extended right hemicolectomy",
+   "wrong": [
+    {
+     "t": "Standard right hemicolectomy",
+     "why": "This stops at the proximal transverse colon and suits tumours of the caecum or ascending colon."
+    },
+    {
+     "t": "Segmental transverse colectomy",
+     "why": "This removes only the transverse colon and leaves the caecum and ascending colon."
+    },
+    {
+     "t": "Standard left hemicolectomy",
+     "why": "This removes the descending colon and leaves the right colon in place."
+    }
+   ],
+   "why": "The tumour is in the distal transverse colon, near the splenic flexure. The dashed line takes the caecum, ascending colon, transverse colon and the splenic flexure together, so the right hemicolectomy is extended to the left. The operation follows the vessels, because the draining nodes lie along them.",
+   "key": "Resection follows the vessels: distal transverse tumour = extended right hemicolectomy.",
+   "slides": [
+    27,
+    28,
+    29,
+    31
+   ],
+   "tag": "similar"
   }
  ],
- "max_n": 17
+ "max_n": 21
 }

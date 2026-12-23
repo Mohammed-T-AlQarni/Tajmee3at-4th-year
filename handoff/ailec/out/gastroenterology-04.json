@@ -96,7 +96,13 @@
     "g2-p041a",
     "sh-gastroenterology-15"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s006a",
+     "cap": "The four grades of the Los Angeles classification at endoscopy"
+    }
+   ]
   },
   {
    "n": 4,
@@ -309,7 +315,13 @@
     "b3-p038b-110",
     "b3-p038b-111"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s049a",
+     "cap": "The full wrap (Nissen) and the partial wrap (Toupet)"
+    }
+   ]
   },
   {
    "n": 11,
@@ -428,7 +440,48 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 57-year-old man with obesity has had heartburn and regurgitation for 10 years, worse when he bends. The diagram shows his upper stomach and its relation to the diaphragm, the two horizontal bars. Which abnormality does he have?",
+   "correct": "Sliding hiatal hernia",
+   "wrong": [
+    {
+     "t": "Paraesophageal hernia",
+     "why": "The fundus passes up beside the esophagus, but the junction stays below the diaphragm. Here the junction itself has moved up."
+    },
+    {
+     "t": "Achalasia of the cardia",
+     "why": "The junction stays in place and is too tight, with a wide esophagus above it. No stomach lies in the chest."
+    },
+    {
+     "t": "Zenker's diverticulum",
+     "why": "This is a pouch behind the pharynx, high in the neck, far above the diaphragm."
+    }
+   ],
+   "why": "The diagram shows a pouch of stomach above the diaphragm, in line with the esophagus, so the gastroesophageal junction lies in the chest. This is a sliding (type I) hiatal hernia. The sphincter loses the support of the diaphragm, and more gastric contents reach the esophagus. Obesity adds to this by raising the abdominal pressure.",
+   "key": "Junction moved up into the chest = sliding (type I) hiatal hernia, the type linked to GERD.",
+   "slides": [
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p038b-109"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Diagram of the esophagus, diaphragm and stomach"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s025b",
+     "cap": "The causes of more reflux, labeled"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 15
 }

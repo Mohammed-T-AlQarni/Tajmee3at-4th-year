@@ -1,0 +1,13 @@
+use radiology-b1-02 s008-1 radiology-b1-02 s008a mask=0,.74,.085,.82 mask=0,0,.06,.02
+use radiology-b1-02 s009-1 radiology-b1-02 s009a crop=0,0,1,.86
+use radiology-b1-02 s012-1 radiology-b1-02 s012a mask=0,.08,.085,.86
+use radiology-b1-02 s013-1 radiology-b1-02 s013a
+use radiology-b1-02 s020-1 radiology-b1-02 s020a crop=.02,.08,1,1 mask=.33,.13,.80,.24
+use radiology-b1-02 s033-1 radiology-b1-02 s033a crop=.14,0,.86,.99
+use radiology-b1-02 s039-1 radiology-b1-02 s039a crop=.172,.02,1,.975 mask=.92,.015,1,.06 mask=.97,.08,1,.13
+use radiology-b1-02 s047-1 radiology-b1-02 s047a crop=.075,.015,.925,.955
+use radiology-b1-02 s051-1 radiology-b1-02 s051a crop=.05,.08,.98,.95
+use radiology-b1-02 s051-2 radiology-b1-02 s051b
+use radiology-b1-02 s009-1 radiology-b1-02 s009a
+use radiology-b1-02 s012-1 radiology-b1-02 s012a mask=0,.08,.078,.86
+use radiology-b1-02 s020-1 radiology-b1-02 s020a crop=.02,.08,1,1 mask=.325,.2,.665,.275

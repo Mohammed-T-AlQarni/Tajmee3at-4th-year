@@ -38,7 +38,7 @@
   },
   {
    "n": 2,
-   "stem": "The MRI of a 41-year-old woman with saddle paraesthesia, urinary retention since this morning and weak legs shows a huge L4-L5 disc prolapse filling the canal. Which treatment is most appropriate now?",
+   "stem": "A 41-year-old woman has saddle paraesthesia, urinary retention since this morning and weak legs. Her MRI is shown. Which treatment is most appropriate now?",
    "correct": "Urgent surgery to remove the disc",
    "wrong": [
     {
@@ -54,7 +54,7 @@
      "why": "Pain relief alone leaves the roots compressed; this is conservative care for simple back pain."
     }
    ],
-   "why": "The patient has cauda equina syndrome from a large disc. Saddle anaesthesia, micturition difficulty and progressive deficit are red flags, so conservative steps are not suitable. The roots must be decompressed urgently by laminectomy and discectomy.",
+   "why": "The MRI shows a large piece of disc at a lower lumbar level that fills the canal and presses on the roots. With saddle anaesthesia and retention this is cauda equina syndrome. These are red flags, so conservative steps are not suitable. The roots must be decompressed urgently by laminectomy and discectomy.",
    "key": "Cauda equina = emergency MRI and urgent surgical decompression, not conservative treatment.",
    "slides": [
     15,
@@ -66,7 +66,13 @@
    "past": [
     "sh-neurosurgery-15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "MRI lumbar spine, sagittal and axial T2"
+    }
+   ]
   },
   {
    "n": 3,
@@ -96,7 +102,13 @@
     "b3-p027e",
     "b12-p068c"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s020a",
+     "cap": "The conus is the dark lower end of the cord; the cauda is the roots below it"
+    }
+   ]
   },
   {
    "n": 4,
@@ -223,7 +235,7 @@
   },
   {
    "n": 8,
-   "stem": "A 72-year-old man had a nephrectomy for renal cell carcinoma. He now has constant mid-back pain and progressive weakness of both legs (3/5). MRI shows one collapsed lower thoracic vertebra with a soft tissue mass pressing on the cord; the discs are preserved. What is the most likely diagnosis?",
+   "stem": "A 72-year-old man had a nephrectomy for renal cell carcinoma. He now has constant mid-back pain and progressive weakness of both legs (3/5). His MRI is shown. What is the most likely diagnosis?",
    "correct": "Spinal metastasis",
    "wrong": [
     {
@@ -239,7 +251,7 @@
      "why": "A prolapse arises from the disc and does not destroy the vertebral body."
     }
    ],
-   "why": "Previous cancer and age over 55 are red flags. A destroyed vertebral body with a soft tissue mass and preserved discs in a patient with renal cancer means a metastasis. Progressive leg weakness shows that it is compressing the spinal cord.",
+   "why": "The MRI shows a destroyed, collapsed vertebral body near the thoracolumbar junction with soft tissue pushed back onto the cord, while the discs are preserved. With renal cancer in the past this means a metastasis. Previous cancer and age over 55 are red flags, and the progressive weakness shows cord compression.",
    "key": "Back pain + past cancer + progressive weakness = metastatic cord compression until proven otherwise.",
    "slides": [
     14,
@@ -250,11 +262,17 @@
    "past": [
     "pr-path2-p092-q118"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "MRI spine, sagittal T2"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 38-year-old driver who recently arrived from a country with much tuberculosis has two months of back pain, night sweats and progressive leg weakness. MRI shows destruction of two adjacent thoracic vertebrae and the disc between them, with an epidural collection. What is the most likely diagnosis?",
+   "stem": "A 38-year-old driver who recently arrived from a country with much tuberculosis has two months of back pain, night sweats and progressive leg weakness. His MRI is shown. What is the most likely diagnosis?",
    "correct": "Tuberculous spondylodiscitis",
    "wrong": [
     {
@@ -270,7 +288,7 @@
      "why": "An insufficiency fracture is unusual at 38 and does not produce an epidural collection."
     }
    ],
-   "why": "A disc destroyed together with the vertebrae on both sides means infection, and the epidural collection explains the weakness. The slow course, night sweats and origin from an endemic area favour tuberculosis (Pott disease).",
+   "why": "The MRI shows abnormal bright signal and destruction in neighbouring vertebrae and the discs between them, with abnormal tissue behind them in the canal. Disease on both sides of a disc means infection, and the tissue in the canal explains the weakness. The slow course, night sweats and origin from an endemic area favour tuberculosis (Pott disease).",
    "key": "Disc destroyed + adjacent end plates = infection; disc spared = tumour.",
    "slides": [
     16,
@@ -281,11 +299,17 @@
    "past": [
     "pr-path2-p004-q5"
    ],
-   "note": "The slide shows this case only as a discussion picture without a written answer. In Saudi Arabia brucella spondylodiscitis is an important alternative, especially after raw milk."
+   "note": "The slide shows this case only as a discussion picture without a written answer. In Saudi Arabia brucella spondylodiscitis is an important alternative, especially after raw milk.",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "MRI spine, two sagittal images"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 27-year-old man is thrown from a car in a roll-over crash. Both legs have power 2/5. CT shows a burst fracture of L1, with loss of body height and bone fragments pushed back into the spinal canal. After resuscitation, what is the most appropriate definitive treatment?",
+   "stem": "A 27-year-old man is thrown from a car in a roll-over crash. Both legs have power 2/5. His CT is shown. After resuscitation, what is the most appropriate definitive treatment?",
    "correct": "Surgical decompression and fixation",
    "wrong": [
     {
@@ -301,7 +325,7 @@
      "why": "Conservative care may suit a stable fracture without deficit; he has bone in the canal and weakness."
     }
    ],
-   "why": "Violent trauma with a widespread neurological deficit is a red flag. The retropulsed bone compresses the neural tissue and the vertebra is unstable. He needs surgery to free the canal and to stabilize the spine with screws and rods.",
+   "why": "The CT shows a burst fracture at the thoracolumbar junction: the vertebral body has lost height and is broken into pieces, and bone is pushed back into the canal. Violent trauma with a widespread deficit is a red flag. He needs surgery to free the canal and to stabilize the spine with screws and rods.",
    "key": "Burst fracture + bone in canal + deficit = decompress and fix.",
    "slides": [
     1,
@@ -313,7 +337,19 @@
     "b3-p028b",
     "b3-p028d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "CT spine, sagittal, bone window"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s001a",
+     "cap": "Principle of fixation with screws and rods"
+    }
+   ]
   },
   {
    "n": 11,
@@ -374,7 +410,7 @@
   },
   {
    "n": 13,
-   "stem": "A 36-year-old man has leg pain from a lumbar disc prolapse. The surgeon explains that the soft centre of the disc has pushed out through a tear in its outer ring and presses on the root. Which structure has torn?",
+   "stem": "A 36-year-old man has pain running down one leg. The drawing shows a cross-section of his lumbar spine. Which structure must tear to allow this to happen?",
    "correct": "Annulus fibrosus",
    "wrong": [
     {
@@ -390,7 +426,7 @@
      "why": "This ligament joins the tips of the spinous processes, far from the disc."
     }
    ],
-   "why": "The disc has two parts: the nucleus pulposus in the centre and the annulus fibrosus around it. In a prolapse the nucleus passes through a tear in the annulus and pinches the nearby nerve root.",
+   "why": "The drawing shows a disc prolapse: the soft centre, the nucleus pulposus, has passed backward into the canal and presses on the nerve roots. To get out it must pass through a tear in the outer ring, the annulus fibrosus.",
    "key": "Disc prolapse = nucleus pulposus through a torn annulus fibrosus.",
    "slides": [
     8,
@@ -398,7 +434,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Drawing of a lumbar vertebra and disc, cross-section"
+    }
+   ]
   },
   {
    "n": 14,
@@ -426,8 +468,54 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s018b",
+     "cap": "Left half normal, right half stenosis"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "A 42-year-old woman has had severe sciatica for four months in spite of physiotherapy, drugs and an injection. The drawing shows the operation she is offered. Which procedure is it?",
+   "correct": "Lumbar discectomy",
+   "wrong": [
+    {
+     "t": "Spinal fusion",
+     "why": "Fusion joins two vertebrae with screws and rods; no metalwork is seen here."
+    },
+    {
+     "t": "Epidural injection",
+     "why": "An injection puts a drug around the roots with a needle; it does not take tissue out of the disc."
+    },
+    {
+     "t": "Lumbar nerve block",
+     "why": "A nerve block is an injection next to one nerve to treat pain; it does not reach the centre of the disc."
+    }
+   ],
+   "why": "The drawing shows instruments passed beside the nerve roots into the disc space, taking out disc material. This is a discectomy. In a laminectomy the lamina is removed to open the canal from behind; the two are often done together for a large prolapse.",
+   "key": "Discectomy = remove the disc; laminectomy = remove the lamina; fusion = screws and rods.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Drawing of the operation, cross-section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "For comparison: laminectomy"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 15
 }

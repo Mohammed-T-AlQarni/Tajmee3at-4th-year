@@ -68,7 +68,7 @@
   },
   {
    "n": 3,
-   "stem": "A 46-year-old man says that his ring and shoes no longer fit. His jaw protrudes, his teeth have become separated, and he has hypertension and diabetes. MRI shows a 1.4 cm pituitary mass. If the same tumor had developed before puberty, what would it have caused?",
+   "stem": "A 46-year-old man says that his ring and shoes no longer fit. His lower face is shown. He also has hypertension and diabetes, and MRI shows a 1.4 cm pituitary mass. If the same tumor had developed before puberty, what would it have caused?",
    "correct": "Gigantism with long arms and legs",
    "wrong": [
     {
@@ -84,7 +84,7 @@
      "why": "This points to excess sex hormones and not to excess growth hormone."
     }
    ],
-   "why": "Prognathism, separated teeth and large hands and feet in an adult are acromegaly from a growth hormone-producing adenoma. The same hormone before puberty causes a general increase in body size with disproportionately long limbs, called gigantism.",
+   "why": "The picture shows a large jaw that protrudes forward (prognathism). With growing hands and feet this is acromegaly, from a growth hormone-producing adenoma. The same hormone before puberty causes a general increase in body size with disproportionately long limbs, called gigantism.",
    "key": "Growth hormone adenoma: gigantism before puberty, acromegaly in adults.",
    "slides": [
     11,
@@ -95,11 +95,17 @@
    "past": [
     "pr-path4-p049-q9"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Side view of the lower face"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 34-year-old woman had severe bleeding and shock during delivery. Since then she could not breastfeed, her periods have not returned, and she has fatigue and cold intolerance. The cause is ischemic necrosis of the gland. Which hormone is most likely to remain normal?",
+   "stem": "A 34-year-old woman had severe bleeding and shock during delivery. Since then she could not breastfeed, her periods have not returned, and she has fatigue and cold intolerance. A section of the affected gland from such a case is shown. Which hormone is most likely to remain normal?",
    "correct": "Antidiuretic hormone",
    "wrong": [
     {
@@ -115,7 +121,7 @@
      "why": "It is produced in the anterior lobe, and failure to breastfeed suggests that it is low."
     }
    ],
-   "why": "This is Sheehan syndrome. The anterior pituitary enlarges in pregnancy, so severe bleeding or low blood pressure causes its infarction. The posterior pituitary is usually spared, and it releases antidiuretic hormone and oxytocin.",
+   "why": "The section shows a large bright pink area where the cells have lost their nuclei, which is ischemic necrosis. This is Sheehan syndrome: the anterior pituitary enlarges in pregnancy, so severe bleeding or low blood pressure causes its infarction. The posterior pituitary is usually spared, and it releases antidiuretic hormone and oxytocin.",
    "key": "Sheehan syndrome: the anterior pituitary dies, the posterior is usually spared.",
    "slides": [
     16,
@@ -124,7 +130,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Histology, H&E stain, section of the affected gland"
+    }
+   ]
   },
   {
    "n": 5,
@@ -157,7 +169,7 @@
   },
   {
    "n": 6,
-   "stem": "A 29-year-old woman has palpitations and weight loss despite good appetite. Free T4 is 48 pmol/L (normal 10-22) and TSH is below 0.01 mIU/L (normal 0.4-4). The gland is diffusely enlarged, and histology shows tall crowded cells with small papillae and pale colloid with scalloped edges. What drives this disease?",
+   "stem": "A 29-year-old woman has palpitations and weight loss despite good appetite. Free T4 is 48 pmol/L (normal 10-22) and TSH is below 0.01 mIU/L (normal 0.4-4). The thyroid is enlarged, and its histology is shown. What drives this disease?",
    "correct": "Antibodies that stimulate the TSH receptor",
    "wrong": [
     {
@@ -173,7 +185,7 @@
      "why": "This happens in thyroiditis. The gland is not overactive, so hyperplasia is not seen."
     }
    ],
-   "why": "High T4 with suppressed TSH, a diffuse goiter and hyperplastic columnar cells with scalloped colloid are Graves disease. Autoantibodies act on the TSH receptor without feedback control. Radioactive iodine uptake is increased and diffuse.",
+   "why": "The section shows follicles lined by tall crowded cells, with pale colloid that has scalloped edges. This is hyperplasia of an overactive gland. With high T4 and suppressed TSH it is Graves disease, in which autoantibodies act on the TSH receptor without feedback control.",
    "key": "Graves = anti-TSH receptor antibodies → high T4, low TSH, diffuse high iodine uptake.",
    "slides": [
     27,
@@ -186,27 +198,33 @@
     "pr-path4-p037-q125",
     "b4-p017d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "Two women have weight loss, heat intolerance, tachycardia, high T4 and low TSH. One has Graves disease and the other has a toxic multinodular goiter. Which finding would be seen only in the woman with Graves disease?",
-   "correct": "Exophthalmos",
+   "stem": "A 36-year-old woman has weight loss, heat intolerance and tachycardia. T4 is high and TSH is low. Her eye is shown from the side. What is the main cause of this change in the eye?",
+   "correct": "Inflammation and tissue expansion in the orbit",
    "wrong": [
     {
-     "t": "Lid lag",
-     "why": "It is caused by sympathetic overstimulation of the levator palpebrae, so any thyrotoxicosis can produce it."
+     "t": "Sympathetic overstimulation of the eyelid",
+     "why": "This causes a staring gaze and lid lag in any thyrotoxicosis. The eyeball itself is not pushed forward."
     },
     {
-     "t": "Hand tremor",
-     "why": "It is a general sign of excess thyroid hormone, whatever the cause."
+     "t": "Pressure of a pituitary mass on the chiasm",
+     "why": "This causes loss of the visual field. It does not change the position of the eye."
     },
     {
-     "t": "Arrhythmias",
-     "why": "Palpitations and arrhythmias are effects of high T3 and T4 on the heart in all types."
+     "t": "Weakness of the muscle that closes the lids",
+     "why": "This is a facial nerve problem. The eye stays open, but the eyeball is in its normal place."
     }
    ],
-   "why": "High thyroid hormones from any cause give stare, lid lag, tremor and tachycardia. True exophthalmos comes from autoimmune inflammation and tissue expansion in the orbit, so on the slides it is seen only in Graves disease. Pretibial myxedema is the skin equivalent.",
+   "why": "The picture shows an eyeball that is pushed forward out of the orbit, which is exophthalmos. It comes from autoimmune inflammation and tissue expansion behind the eye, so on the slides it is seen only in Graves disease. Pretibial myxedema is the skin equivalent.",
    "key": "Lid lag = any thyrotoxicosis. Exophthalmos = Graves disease.",
    "slides": [
     25,
@@ -220,11 +238,17 @@
     "pr-path4-p007-q17",
     "pr-path4-p050-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Close-up of one eye, side view"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 47-year-old woman has weight gain, constipation and cold intolerance. The thyroid is diffusely enlarged and painless. TSH is 18 mIU/L (normal 0.4-4). Biopsy shows lymphoid follicles with germinal centers, atrophic thyroid follicles and large cells with granular pink cytoplasm. What is the diagnosis?",
+   "stem": "A 47-year-old woman has weight gain, constipation and cold intolerance. The thyroid is diffusely enlarged and painless. TSH is 18 mIU/L (normal 0.4-4). The thyroid biopsy is shown. What is the diagnosis?",
    "correct": "Hashimoto thyroiditis",
    "wrong": [
     {
@@ -240,7 +264,7 @@
      "why": "It is not inflammatory. The follicles are filled with abundant colloid and there are no germinal centers."
     }
    ],
-   "why": "The patient is hypothyroid with a painless diffuse goiter. The biopsy shows lymphocytes with germinal centers and Hürthle cells, which are follicular cells with granular eosinophilic cytoplasm. This is autoimmune Hashimoto thyroiditis, which also raises the risk of thyroid B-cell lymphoma.",
+   "why": "The biopsy shows many lymphocytes with a pale germinal center on the left, and Hürthle cells with abundant granular pink cytoplasm on the right. With a painless goiter and high TSH this is autoimmune Hashimoto thyroiditis, which also raises the risk of thyroid B-cell lymphoma.",
    "key": "Painless goiter + high TSH + germinal centers + Hürthle cells = Hashimoto thyroiditis.",
    "slides": [
     31,
@@ -255,27 +279,33 @@
     "pr-path4-p069-q34",
     "pr-path4-p071-q41"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 38-year-old woman had a cold 3 weeks ago. Now she has fever and a tender swollen thyroid with pain on swallowing. T4 is slightly high and TSH is low. What would a biopsy of the thyroid most likely show?",
-   "correct": "Granulomas with giant cells",
+   "stem": "A 38-year-old woman has a swollen thyroid. T4 is slightly high and TSH is low. The thyroid biopsy is shown. Which other finding is most expected in her history or examination?",
+   "correct": "Neck pain after a recent cold",
    "wrong": [
     {
-     "t": "Dense fibrosis into neck muscle",
-     "why": "This is Riedel thyroiditis, which is hard, not tender, and not preceded by acute inflammation."
+     "t": "Radiation to the neck as a child",
+     "why": "This is a risk factor for papillary carcinoma, which shows papillae and clear nuclei."
     },
     {
-     "t": "Germinal centers and Hürthle cells",
-     "why": "This is Hashimoto thyroiditis, a painless disease that usually leads to hypothyroidism."
+     "t": "Bulging eyes with thick shin skin",
+     "why": "These belong to Graves disease, which shows tall follicular cells with scalloped colloid."
     },
     {
-     "t": "Tall cells with scalloped colloid",
-     "why": "This is Graves disease, in which the enlarged gland is not painful."
+     "t": "A stony hard, painless neck mass",
+     "why": "This is Riedel thyroiditis, which shows dense fibrosis that extends into the neck."
     }
    ],
-   "why": "Painful thyroid enlargement with fever after a respiratory illness is subacute granulomatous (de Quervain) thyroiditis. Damaged follicles release stored hormone, so thyrotoxicosis is transient. The disease usually resolves by itself in weeks to months.",
+   "why": "The biopsy shows a granuloma: inflammatory cells and giant cells around a drop of colloid from a destroyed follicle. This is subacute granulomatous (de Quervain) thyroiditis, with a painful gland and fever, often after a respiratory illness. Damaged follicles release stored hormone, so thyrotoxicosis is transient.",
    "key": "Painful thyroid after a viral illness = de Quervain thyroiditis = granulomas.",
    "slides": [
     24,
@@ -287,11 +317,17 @@
    "past": [
     "pr-path4-p067-q30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 61-year-old woman has slowly increasing difficulty in breathing. The thyroid is stony hard, irregular, fixed to the neck tissues and not tender. Biopsy shows wide bands of collagen that replace the gland and extend into nearby muscle, with no malignant cells. What is the diagnosis?",
+   "stem": "A 61-year-old woman has slowly increasing difficulty in breathing over 2 years. The thyroid is hard, irregular, fixed to the neck tissues and not tender. The biopsy is shown. What is the diagnosis?",
    "correct": "Riedel thyroiditis",
    "wrong": [
     {
@@ -307,7 +343,7 @@
      "why": "It can compress the airway, but it shows nodules of variable size separated by fibrosis."
     }
    ],
-   "why": "A stony hard gland that binds the soft tissues of the neck (iron collar), with extensive fibrosis and no cancer cells, is Riedel thyroiditis. It is rare, of unknown cause, and it can produce severe dyspnea.",
+   "why": "The biopsy shows wide bands of pink collagen that replace the gland, with some lymphocytes around a vessel and no malignant cells. A stony hard gland that binds the soft tissues of the neck (iron collar) with extensive fibrosis is Riedel thyroiditis. It is rare, of unknown cause, and it can produce severe dyspnea.",
    "key": "Stony hard, painless, fibrosis beyond the thyroid = Riedel thyroiditis (iron collar).",
    "slides": [
     33,
@@ -317,11 +353,17 @@
    "past": [
     "pr-path4-p070-q38"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 52-year-old woman from a mountain village with low iodine intake has a large irregular neck mass for years, with mild dysphagia. T4 is normal. The gland has nodules of different sizes with hemorrhage and calcification. Which process explains the growth of this gland?",
+   "stem": "A 52-year-old woman from a mountain village has had a large neck mass for many years, with mild dysphagia. T4 is normal. The removed gland is shown. Which process explains the growth of this gland?",
    "correct": "Persistent TSH stimulation of follicles",
    "wrong": [
     {
@@ -337,7 +379,7 @@
      "why": "This is Hashimoto thyroiditis, which shows a lymphocytic infiltrate and high TSH."
     }
    ],
-   "why": "Low iodine reduces thyroid hormone production, so TSH rises and the follicular cells undergo hypertrophy and hyperplasia. Repeated stimulation and involution change a diffuse goiter into an irregular nodular one. Size may cause dysphagia or airway obstruction.",
+   "why": "The gland is asymmetric, with many nodules of different sizes and a dark area of hemorrhage. This is multinodular goiter. Low iodine reduces hormone production, so TSH rises and the follicular cells undergo hypertrophy and hyperplasia. Repeated stimulation and involution change a diffuse goiter into a nodular one.",
    "key": "Goiter = hyperplasia from TSH stimulation; repeated cycles make it multinodular.",
    "slides": [
     23,
@@ -351,27 +393,33 @@
     "pr-path4-p069-q36",
     "pr-path4-p068-q33"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Cut surface of the removed thyroid"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 26-year-old woman who received neck radiation at age 9 has a painless thyroid mass and an enlarged cervical node. FNA suggests the most common thyroid cancer. Which microscopic finding is most characteristic of it?",
-   "correct": "Clear nuclei with grooves and inclusions",
+   "stem": "A 26-year-old woman has a painless nodule in the thyroid. It is cold on the iodine scan. The nodule is removed, and a section of it is shown. What is the diagnosis?",
+   "correct": "Papillary carcinoma",
    "wrong": [
     {
-     "t": "Pink amyloid between nests of cells",
-     "why": "Stromal amyloid belongs to medullary carcinoma, which comes from C cells."
+     "t": "Follicular carcinoma",
+     "why": "It is made of small follicles with round dark nuclei, and it needs capsular or vascular invasion. It has no papillae."
     },
     {
-     "t": "Uniform follicles invading a vessel",
-     "why": "Vascular invasion by a follicular tumor defines follicular carcinoma, which spreads by blood."
+     "t": "Medullary carcinoma",
+     "why": "It shows nests of polygonal or spindle cells with pink amyloid between them."
     },
     {
-     "t": "Giant and spindle cells with mitoses",
-     "why": "This is anaplastic carcinoma, an aggressive tumor of older adults."
+     "t": "Follicular adenoma",
+     "why": "It is a benign nodule of follicles inside an intact capsule, with no papillae or clear nuclei."
     }
    ],
-   "why": "Papillary carcinoma makes up 75-85% of thyroid cancers, is linked to radiation in the first two decades, and often reaches cervical nodes. Its nuclei are optically clear (Orphan Annie eyes) with grooves and cytoplasmic inclusions. Psammoma bodies may be present.",
+   "why": "The section shows papillae with vascular cores, covered by cells with clear nuclei (Orphan Annie eyes), and a dark calcified psammoma body. This is papillary carcinoma, 75-85% of thyroid cancers. It is linked to radiation in the first two decades and often reaches cervical nodes.",
    "key": "Papillary carcinoma: Orphan Annie nuclei, grooves, inclusions, psammoma bodies; radiation; nodes.",
    "slides": [
     42,
@@ -384,12 +432,24 @@
     "pr-path4-p050-q11",
     "sh-endocrine-surgery-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Histology, H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s044b",
+     "cap": "Nuclear grooves (arrows), another typical feature of this tumor"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 48-year-old woman has a solitary 3 cm encapsulated thyroid nodule. FNA shows uniform cells forming small follicles. The lobe is removed. Which finding in the specimen would change the diagnosis from adenoma to carcinoma?",
-   "correct": "Tumor cells passing through the capsule",
+   "stem": "Two women each had a solitary 3 cm thyroid nodule removed. In both, FNA showed uniform cells in small follicles. Sections from the edge of the two nodules are shown. Only nodule 2 is reported as a carcinoma. Which finding explains this?",
+   "correct": "Tumor cells growing into the capsule",
    "wrong": [
     {
      "t": "Tumor pressing on the nearby thyroid",
@@ -400,11 +460,11 @@
      "why": "Colloid-containing follicles are normal in adenoma, so they do not indicate malignancy."
     },
     {
-     "t": "Tumor forming a single round nodule",
-     "why": "Both adenoma and follicular carcinoma often present as one solitary nodule."
+     "t": "Tumor cells packed closely together",
+     "why": "Adenomas can also be very cellular. Cellularity alone does not separate the two."
     }
    ],
-   "why": "Follicular adenoma and follicular carcinoma can look the same under the microscope. The diagnosis of carcinoma needs capsular and/or vascular invasion, so the whole capsule must be examined after excision. Past exams also asked about its gene, which is RAS (not on these slides).",
+   "why": "In nodule 1 the fibrous capsule is intact between the tumor and the normal thyroid: follicular adenoma. In nodule 2 a tongue of tumor pushes into the thick pink capsule: follicular carcinoma. The cells look the same, so the diagnosis needs capsular and/or vascular invasion. Past exams also asked about its gene, which is RAS (not on these slides).",
    "key": "Follicular carcinoma = follicular tumor + capsular or vascular invasion.",
    "slides": [
     43,
@@ -416,11 +476,21 @@
     "pr-path4-p006-q14",
     "pr-path4-p050-q10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Nodule 1, edge of the nodule. The blue arrow marks the capsule"
+    },
+    {
+     "f": "s045a",
+     "cap": "Nodule 2, edge of the nodule"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 55-year-old man had a thyroid lobectomy. The report describes a follicular tumor with invasion of several capsular blood vessels and normal-looking round nuclei. Which site of metastasis is most likely in this patient?",
+   "stem": "A 55-year-old man had a thyroid lobectomy for a solitary nodule. A section from the edge of the tumor is shown. Which site of metastasis is most likely in this patient?",
    "correct": "Lung or bone",
    "wrong": [
     {
@@ -436,7 +506,7 @@
      "why": "The pituitary is affected in MEN1 by a separate adenoma, not by spread of thyroid cancer."
     }
    ],
-   "why": "Vascular invasion in a tumor with follicles and no papillary-type nuclei is follicular carcinoma. It spreads mainly through the blood to lung and bone, while papillary carcinoma spreads mainly through lymphatics.",
+   "why": "The section shows groups of tumor follicles lying inside the lumen of a blood vessel. Vascular invasion by a follicular tumor is follicular carcinoma. It spreads mainly through the blood to lung and bone, while papillary carcinoma spreads mainly through lymphatics.",
    "key": "Follicular → blood (lung, bone). Papillary → lymph nodes.",
    "slides": [
     44,
@@ -447,11 +517,17 @@
     "pr-path4-p068-q31",
     "pr-path4-p070-q39"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045b",
+     "cap": "Histology, H&E stain, edge of the tumor"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 44-year-old man has a neck mass with hoarseness. His brother had an adrenal tumor. Biopsy shows nests and trabeculae of polygonal to spindle cells, with pink stromal material that stains with Congo red. Which substance is most likely to be raised in his blood?",
+   "stem": "A 44-year-old man has a neck mass with hoarseness. T4 and TSH are normal. A biopsy of the thyroid mass is shown. Which substance is most likely to be raised in his blood?",
    "correct": "Calcitonin",
    "wrong": [
     {
@@ -467,7 +543,7 @@
      "why": "Prolactin is raised in a pituitary adenoma, which belongs to MEN1."
     }
    ],
-   "why": "Nests of cells with amyloid in the stroma are medullary thyroid carcinoma. It is a neuroendocrine tumor of the C cells, which secrete calcitonin. It can be sporadic or familial. The adrenal tumor of the brother suggests MEN2 with pheochromocytoma.",
+   "why": "The biopsy shows nests of polygonal to spindle cells separated by pink homogeneous amyloid. This is medullary thyroid carcinoma, a neuroendocrine tumor of the C cells, which secrete calcitonin. It can be sporadic or familial, as part of MEN2.",
    "key": "Medullary carcinoma: C cells, calcitonin, amyloid, MEN2.",
    "slides": [
     22,
@@ -482,11 +558,17 @@
     "pr-path4-p068-q32",
     "sh-endocrine-surgery-05"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 76-year-old man has a neck mass that doubled in size in 4 weeks. He has stridor and cannot swallow solid food. The mass is fixed. Biopsy shows bizarre giant cells and spindle cells with many mitoses. What is the diagnosis?",
+   "stem": "A 76-year-old man has a fixed thyroid mass with stridor and difficulty in swallowing. The biopsy is shown. What is the diagnosis?",
    "correct": "Anaplastic carcinoma",
    "wrong": [
     {
@@ -502,7 +584,7 @@
      "why": "It also gives a hard fixed gland with dyspnea, but it is slow and shows collagen without malignant cells."
     }
    ],
-   "why": "An old patient with a very rapidly growing mass that invades the airway and esophagus, and highly pleomorphic giant and spindle cells, has anaplastic carcinoma. It makes up less than 5% of thyroid cancers, spreads early and has a poor prognosis.",
+   "why": "The biopsy shows sheets of spindle cells with large, dark, irregular nuclei, and the box shows a big cell in mitosis. In an old patient with a mass that invades the airway and esophagus, this is anaplastic carcinoma. It grows very fast, makes up less than 5% of thyroid cancers, and has a poor prognosis.",
    "key": "Elderly + rapid growth + giant and spindle cells = anaplastic carcinoma.",
    "slides": [
     42,
@@ -510,27 +592,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Histology, H&E stain. The box shows one cell at higher power"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 41-year-old woman has a thyroid nodule found by chance. T4 and TSH are normal. Which finding makes the nodule more likely to be neoplastic and needs further evaluation?",
-   "correct": "Reduced uptake (cold) on the iodine scan",
+   "stem": "A 41-year-old woman has a thyroid nodule found by chance. T4 and TSH are normal. Her iodine scan is shown, and the dotted line marks the position of the nodule. What does this result mean?",
+   "correct": "It may be a neoplasm and needs further evaluation",
    "wrong": [
     {
-     "t": "Increased uptake (hot) on the iodine scan",
-     "why": "Hot nodules make hormone and are usually benign."
+     "t": "It makes excess hormone and is usually benign",
+     "why": "This describes a hot nodule, which would appear darker than the rest of the gland."
     },
     {
-     "t": "Several other nodules in the same gland",
-     "why": "Multiple nodules favor multinodular goiter, which is hyperplasia and not a neoplasm."
+     "t": "It is proved to be cancer and has to be removed",
+     "why": "Many cold nodules are benign. The scan alone does not make the diagnosis of cancer."
     },
     {
-     "t": "Female patient in her fourth or fifth decade",
-     "why": "Goiter and other benign nodules are also very common in women, so sex does not point to a neoplasm."
+     "t": "It works like normal thyroid and can be ignored",
+     "why": "A nodule that works normally takes up iodine like the tissue around it."
     }
    ],
-   "why": "A cold nodule does not take up iodine, which means that its cells do not work like normal thyroid. It needs evaluation, although it does not automatically mean cancer. Clinical findings, imaging and tissue results are assessed together.",
+   "why": "The nodule does not take up iodine, so it appears as an empty area: a cold nodule. Its cells do not work like normal thyroid. It needs evaluation, although it does not automatically mean cancer. Clinical findings, imaging and tissue results are assessed together. Past exams asked which feature favors neoplasia: cold on iodine uptake.",
    "key": "Cold nodule → evaluate for a neoplasm. Hot nodule → usually benign.",
    "slides": [
     48
@@ -539,11 +627,17 @@
    "past": [
     "pr-path4-p071-q40"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Radioactive iodine scan of the thyroid"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 54-year-old man has surgery for high calcium. One parathyroid gland is large, firm and stuck to nearby muscle. Histology shows chief cells with some large nuclei and occasional mitoses. Which finding proves that the tumor is malignant?",
+   "stem": "A 54-year-old man has surgery for high calcium. One parathyroid gland is large and firm and weighs 9 g. A section from its edge is shown. Which feature in this section proves that the tumor is malignant?",
    "correct": "Invasion of adjacent tissue",
    "wrong": [
     {
@@ -559,7 +653,7 @@
      "why": "Adenoma, hyperplasia and carcinoma are all composed mainly of chief cells."
     }
    ],
-   "why": "The slides give only two valid criteria for parathyroid carcinoma: invasion of surrounding tissue and metastasis. A hard gland adherent to its surroundings during surgery is a clue, and the tumor is usually heavier than an adenoma (5-10 g or more).",
+   "why": "The section shows tumor cells (right) that break through the pink fibrous capsule and reach the fat on the left. The slides give only two valid criteria for parathyroid carcinoma: invasion of surrounding tissue and metastasis. A hard gland adherent to its surroundings is a clue during surgery, and the tumor is usually heavier than an adenoma (5-10 g or more).",
    "key": "Parathyroid carcinoma is proved only by local invasion or metastasis.",
    "slides": [
     54
@@ -568,16 +662,22 @@
    "past": [
     "pr-path4-p012-q39"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Histology, H&E stain, edge of the gland"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 57-year-old woman has kidney stones and bone pain. Calcium is 2.95 mmol/L (normal 2.1-2.6), phosphate 0.6 mmol/L (normal 0.8-1.5) and PTH 16 pmol/L (normal 1.6-6.9). At surgery one gland is a soft tan 2 g nodule and the other three are small. What is the diagnosis?",
+   "stem": "A 57-year-old woman has kidney stones and bone pain. Calcium is 2.95 mmol/L (normal 2.1-2.6), phosphate 0.6 mmol/L (normal 0.8-1.5) and PTH 16 pmol/L (normal 1.6-6.9). The finding at surgery is shown. The mass is soft, not adherent, and weighs 2 g. What is the diagnosis?",
    "correct": "Parathyroid adenoma",
    "wrong": [
     {
      "t": "Parathyroid hyperplasia",
-     "why": "It usually enlarges several glands, but here the other three are small."
+     "why": "It usually enlarges several glands, but here only one gland is enlarged."
     },
     {
      "t": "Parathyroid carcinoma",
@@ -588,7 +688,7 @@
      "why": "It follows renal failure or vitamin D deficiency. Calcium is low or normal and all glands enlarge."
     }
    ],
-   "why": "High calcium with high PTH and low phosphate is primary hyperparathyroidism. An adenoma causes 80-90% of cases and nearly always affects a single gland. The other glands shrink because high calcium inhibits them.",
+   "why": "High calcium with high PTH and low phosphate is primary hyperparathyroidism. The drawing shows one enlarged gland beside the lower thyroid. An adenoma causes 80-90% of cases and nearly always affects a single gland. The other glands are normal or shrunken because high calcium inhibits them.",
    "key": "One big gland + three small glands = adenoma, the commonest cause of primary hyperparathyroidism.",
    "slides": [
     50,
@@ -602,7 +702,13 @@
     "b4-p007b",
     "b4-p009a-196"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Drawing of the finding at surgery (thyroid in yellow)"
+    }
+   ]
   },
   {
    "n": 20,
@@ -631,7 +737,228 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Sagittal brain MRI. The tumor is colored red"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "The same MRI with labels: the tumor lifts the optic chiasm"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    6,
+    7,
+    9
+   ],
+   "stem": "A 45-year-old man has had headaches for 6 months. His MRI is shown. The tumor is colored red, and the upper arrow marks the structure that it touches and lifts. Which other problem is most expected?",
+   "correct": "Loss of part of the visual field",
+   "wrong": [
+    {
+     "t": "Loss of hearing in one ear",
+     "why": "This comes from a lesion of the eighth nerve near the brainstem, not from a mass in the sella."
+    },
+    {
+     "t": "Weakness of one side of the body",
+     "why": "This needs a lesion of the motor pathway, such as a stroke of the internal capsule."
+    },
+    {
+     "t": "Loss of balance when walking",
+     "why": "This suggests a lesion of the cerebellum, which lies far behind this tumor."
+    }
+   ],
+   "why": "The MRI shows a large mass that rises out of the sella turcica: a pituitary macroadenoma (1 cm or larger). It presses on the optic chiasm just above it, which causes visual field loss. Headache is also a local mass effect.",
+   "key": "Pituitary macroadenoma (1 cm or more) → headache + visual field loss from optic chiasm compression."
+  },
+  {
+   "n": 22,
+   "past": [
+    "pr-path4-p050-q13"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028b",
+     "cap": "Skin of the lower leg"
+    }
+   ],
+   "tag": "similar",
+   "slides": [
+    25,
+    28
+   ],
+   "stem": "A 40-year-old woman has had weight loss and a fast heart rate for 5 months. TSH is undetectable and TSH receptor antibodies are positive. The skin of her shin has slowly become thick, as shown. Which material has collected in the dermis?",
+   "correct": "Glycosaminoglycans",
+   "wrong": [
+    {
+     "t": "Amyloid protein",
+     "why": "Amyloid is found in the stroma of medullary thyroid carcinoma, not in this skin change."
+    },
+    {
+     "t": "Calcium phosphate",
+     "why": "Calcium is deposited in tissues such as the kidney in hyperparathyroidism."
+    },
+    {
+     "t": "Cholesterol esters",
+     "why": "These collect in xanthomas, which are linked to high blood lipids."
+    }
+   ],
+   "why": "The picture shows thick, raised skin with nodules on the front of the leg: pretibial myxedema. With thyrotoxicosis and TSH receptor antibodies it belongs to Graves disease. The dermis contains deposits of glycosaminoglycans.",
+   "key": "Graves triad: diffuse goiter with thyrotoxicosis + ophthalmopathy + pretibial myxedema (dermal glycosaminoglycans)."
+  },
+  {
+   "n": 23,
+   "past": [
+    "pr-path4-p037-q125"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Cut surface of the removed thyroid lobe"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    24,
+    27,
+    29
+   ],
+   "stem": "A 22-year-old woman has tremor, sweating and diarrhea. T4 is high and TSH is very low. Drugs do not control the disease, so the thyroid is removed. Its cut surface is shown. What did her iodine scan most likely show before surgery?",
+   "correct": "High uptake in the whole gland",
+   "wrong": [
+    {
+     "t": "High uptake in a single nodule",
+     "why": "This is a toxic adenoma. The specimen would show one round nodule."
+    },
+    {
+     "t": "Patchy uptake in many nodules",
+     "why": "This is a toxic multinodular goiter. The cut surface would be nodular and asymmetric."
+    },
+    {
+     "t": "Very low uptake in the gland",
+     "why": "This happens in thyroiditis, when stored hormone leaks out and the gland is not overactive."
+    }
+   ],
+   "why": "The cut surface is uniformly beefy red without nodules, so the enlargement is diffuse. With high T4 and low TSH this is Graves disease. The antibodies stimulate every follicle, so radioactive iodine uptake is increased and diffuse.",
+   "key": "Graves gland: diffuse, symmetric, beefy red, with diffuse high iodine uptake."
+  },
+  {
+   "n": 24,
+   "past": [
+    "pr-path4-p013-q40",
+    "pr-path4-p050-q11"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044c",
+     "cap": "Histology, H&E stain, high power"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    44
+   ],
+   "stem": "A 35-year-old woman has a cold thyroid nodule and an enlarged lymph node in the neck. The nodule is removed, and a high-power view is shown. What do the arrows mark?",
+   "correct": "Cytoplasm pushed into the nucleus",
+   "wrong": [
+    {
+     "t": "Virus particles inside the nucleus",
+     "why": "Viral inclusions can look similar, but they are not a feature of thyroid tumors."
+    },
+    {
+     "t": "Chromosomes of a dividing nucleus",
+     "why": "Mitosis appears as dark clumped chromatin without a nuclear membrane, not as a pale pink ball."
+    },
+    {
+     "t": "Amyloid between the tumor cells",
+     "why": "Amyloid lies outside the cells, in the stroma of medullary carcinoma."
+    }
+   ],
+   "why": "The arrows mark round pink bodies inside the nuclei. They are intranuclear cytoplasmic inclusions (pseudoinclusions), made of cytoplasm that folds into the nucleus. With nuclear grooves and optically clear nuclei they indicate papillary carcinoma, which often spreads to cervical nodes.",
+   "key": "Papillary carcinoma is diagnosed by its nuclei: clear, grooved, with pseudoinclusions."
+  },
+  {
+   "n": 25,
+   "past": [
+    "pr-path4-p028-q96"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Parathyroid tissue removed at surgery, placed on an outline of the thyroid"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    53,
+    57,
+    58
+   ],
+   "stem": "A 28-year-old man has recurrent ulcers of the stomach and duodenum with a very high gastrin level. Calcium is 2.9 mmol/L (normal 2.1-2.6) and PTH is high. The tissue removed at neck surgery is shown. What is the diagnosis?",
+   "correct": "MEN 1 syndrome",
+   "wrong": [
+    {
+     "t": "MEN 2A syndrome",
+     "why": "It can include parathyroid hyperplasia, but with medullary carcinoma and pheochromocytoma, and without peptic ulcers."
+    },
+    {
+     "t": "Parathyroid adenoma",
+     "why": "A sporadic adenoma enlarges one gland, and it does not explain the high gastrin."
+    },
+    {
+     "t": "Secondary hyperplasia",
+     "why": "Kidney failure also enlarges all the glands, but then calcium is low or normal."
+    }
+   ],
+   "why": "Four parathyroid glands were removed, so the disease affects several glands: hyperplasia. High gastrin with ulcers indicates a gastrinoma of the pancreas (Zollinger-Ellison syndrome). Parathyroid and pancreas together, in a young patient, are MEN 1. The third organ is the pituitary.",
+   "key": "MEN 1 = 3 P: Parathyroid, Pancreas (gastrinoma, insulinoma), Pituitary."
+  },
+  {
+   "n": 26,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Both hands of the patient"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    51,
+    56
+   ],
+   "stem": "A 42-year-old woman had her whole thyroid removed yesterday for a large goiter. This morning she has tingling around the mouth, and her hands take the position shown. Which blood results are most likely?",
+   "correct": "Low calcium with low PTH",
+   "wrong": [
+    {
+     "t": "Low calcium with high PTH",
+     "why": "This is secondary hyperparathyroidism, from kidney failure or vitamin D deficiency."
+    },
+    {
+     "t": "High calcium with high PTH",
+     "why": "This is primary hyperparathyroidism. High calcium does not cause spasm of the hands."
+    },
+    {
+     "t": "High calcium with low PTH",
+     "why": "This occurs when the calcium comes from another cause, such as cancer."
+    }
+   ],
+   "why": "The hands show carpopedal spasm: bent wrists with straight fingers held together. It is a sign of tetany from low calcium, which makes nerves and muscles irritable. The parathyroid glands were removed or damaged with the thyroid, so PTH is low too.",
+   "key": "Tingling + carpopedal spasm after thyroidectomy = hypocalcemia from hypoparathyroidism."
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

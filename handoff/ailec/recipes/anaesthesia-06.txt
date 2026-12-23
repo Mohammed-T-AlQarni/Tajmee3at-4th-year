@@ -1,0 +1,16 @@
+use anaesthesia-06 s007-1 anaesthesia-06 s007a crop=0.735,0.12,0.99,0.70
+use anaesthesia-06 s009-2 anaesthesia-06 s009a mask=0.17,0.19,0.25,0.40 mask=0.65,0.25,0.74,0.5
+use anaesthesia-06 s010-2 anaesthesia-06 s010a crop=0,0,1,0.92
+use anaesthesia-06 s012-1 anaesthesia-06 s012a
+use anaesthesia-06 s016-1 anaesthesia-06 s016a
+use anaesthesia-06 s024-1 anaesthesia-06 s024a mask=0,0.49,0.255,0.60 crop=0,0.49,0.51,1
+use anaesthesia-06 s029-1 anaesthesia-06 s029a
+use anaesthesia-06 s013-1 anaesthesia-06 s013a crop=0.3,0.1,1,0.8
+use anaesthesia-06 s009-2 anaesthesia-06 s009a mask=0.17,0.30,0.245,0.47 mask=0.635,0.38,0.70,0.60
+use anaesthesia-06 s013-1 anaesthesia-06 s013a crop=0.3,0.1,1,0.8 mask=0.42,0.16,0.57,0.31
+slide anaesthesia-06 7 anaesthesia-06 s007a crop=0.7091,0.2092,0.9361,0.6531
+slide anaesthesia-06 10 anaesthesia-06 s010a crop=0.1330,0.3213,0.8300,0.8241
+slide anaesthesia-06 16 anaesthesia-06 s016a crop=0.5510,0.1973,0.9610,0.7200
+slide anaesthesia-06 24 anaesthesia-06 s024a crop=0.0200,0.4902,0.5104,0.9880 mask=0.0200,0.4902,0.2676,0.5976
+slide anaesthesia-06 24 anaesthesia-06 s024a crop=0.0200,0.4902,0.4800,0.9880 mask=0.0200,0.4902,0.2676,0.5976
+slide anaesthesia-06 24 anaesthesia-06 s024a crop=0.0200,0.4902,0.4740,0.9880 mask=0.0200,0.4902,0.2676,0.5976

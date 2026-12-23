@@ -138,7 +138,7 @@
   },
   {
    "n": 5,
-   "stem": "A physicist places a sheet of paper in front of four radiation sources and measures what passes through. The radiation from only one source is stopped completely by the paper. Which type of radiation does this source emit?",
+   "stem": "The drawing shows how far four types of radiation travel through different materials. The radiation in the top line is stopped completely by a sheet of paper. Which type of radiation is this?",
    "correct": "Alpha particles",
    "wrong": [
     {
@@ -154,7 +154,7 @@
      "why": "They pass through paper and metal and are slowed down by water."
     }
    ],
-   "why": "Alpha particles are large and heavy, so they lose their energy at once and cannot pass even a sheet of paper. The order of penetration on the slide is alpha, beta, neutron and then gamma.",
+   "why": "The top line in the drawing ends at the paper. Alpha particles are large and heavy, so they lose their energy at once and cannot pass even a sheet of paper. In the drawing the next lines are beta (stopped by metal), neutrons (stopped in water) and gamma (passes all, reduced by lead).",
    "key": "Paper stops alpha, metal stops beta, water stops neutrons, lead or concrete reduces gamma.",
    "slides": [
     12
@@ -165,7 +165,13 @@
     "pr-rad4-p007-q13",
     "pr-rad4-p012-q25"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Four types of radiation and the materials they pass through"
+    }
+   ]
   },
   {
    "n": 6,
@@ -285,7 +291,7 @@
   },
   {
    "n": 10,
-   "stem": "Four patients each have the same CT scan of the abdomen with the same effective dose. All are healthy apart from an injury. Which patient has the highest lifetime risk of cancer from this scan?",
+   "stem": "The graph shows the lifetime risk of cancer from radiation (vertical axis) against the age at the time of exposure (horizontal axis). Four healthy patients have the same CT scan of the abdomen with the same effective dose. Which patient has the highest risk?",
    "correct": "A 4-year-old boy",
    "wrong": [
     {
@@ -301,7 +307,7 @@
      "why": "In old age the lifetime risk from radiation is close to zero."
     }
    ],
-   "why": "The lifetime risk of radiation-induced cancer is highest in the paediatric age group and falls as age at exposure rises. Children's cells divide quickly, and they have more years in which a cancer can develop. Repeated exposure and higher dose also raise the risk.",
+   "why": "The curve is highest near birth and falls as the age at exposure rises, so the 4-year-old boy has the highest risk. Children's cells divide quickly, and children have more years in which a cancer can develop. Repeated exposure and higher dose also raise the risk.",
    "key": "The younger the patient, the higher the radiation cancer risk.",
    "slides": [
     7,
@@ -309,7 +315,50 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Lifetime risk of cancer from radiation, by age at exposure"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 27-year-old woman has abdominal pain. An X-ray is taken in a busy emergency room without any questions before it. The X-ray is shown. Which question should have been asked first?",
+   "correct": "Could you be pregnant?",
+   "wrong": [
+    {
+     "t": "Do you have any metal implants?",
+     "why": "This is important before MRI, not before an X-ray."
+    },
+    {
+     "t": "Are you allergic to iodine?",
+     "why": "This is important before iodinated contrast, and no contrast was given here."
+    },
+    {
+     "t": "Did you eat in the last 6 hours?",
+     "why": "Fasting matters for some ultrasound and contrast studies, not for a plain X-ray."
+    }
+   ],
+   "why": "The X-ray shows the spine and the limbs of a fetus in the abdomen, and its head in the mother's pelvis. So the baby received radiation that could have been avoided. In a woman of child-bearing age, always ask about pregnancy first. Ultrasound and MRI use no ionizing radiation and are the first tests in pregnancy.",
+   "key": "Woman of child-bearing age: ask about pregnancy before any X-ray or CT.",
+   "slides": [
+    7,
+    8,
+    21,
+    25,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Abdominal X-ray"
+    }
+   ]
   },
   {
    "n": 11,
@@ -329,7 +378,7 @@
      "why": "It also needs transport and would delay a simple bedside answer."
     }
    ],
-   "why": "The S in the request ABCs means send only if stable. A portable film at the bedside is quick and can show pneumothorax, a known danger of positive pressure ventilation. In the lecture case the portable film showed a black right hemithorax without lung markings.",
+   "why": "The S in the request ABCs means send only if stable. This patient is not stable, so the test must come to him. A portable film at the bedside is quick and can show a complication of positive pressure ventilation, such as air in the pleural space.",
    "key": "Unstable ventilated patient = bring the X-ray to the bed.",
    "slides": [
     25,
@@ -340,6 +389,44 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 45-year-old man with severe COVID-19 pneumonia is on positive pressure ventilation. His oxygen level and blood pressure fall suddenly. The portable chest X-ray is shown. How should the radiologist classify this finding?",
+   "correct": "Critical: call the ICU team at once",
+   "wrong": [
+    {
+     "t": "Urgent: a doctor should see him in 24 hours",
+     "why": "This is for findings that can wait some hours; this patient can die in minutes."
+    },
+    {
+     "t": "Unexpected: write it in the final report",
+     "why": "A written report alone is too slow; the team must be told by phone or in person."
+    },
+    {
+     "t": "Routine: this fits with his pneumonia",
+     "why": "Pneumonia makes the lung white; here the right side is black."
+    }
+   ],
+   "why": "The X-ray shows a black right side without lung markings, a small collapsed lung, and the heart pushed to the left: a tension pneumothorax. This is a known danger of positive pressure ventilation. Critical findings need emergency action as soon as possible, so the radiologist calls at once.",
+   "key": "Tension pneumothorax = critical finding: tell the team now, treat at once.",
+   "slides": [
+    29,
+    37,
+    38,
+    39
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p009-q25"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Portable chest X-ray"
+    }
+   ]
   },
   {
    "n": 12,
@@ -373,11 +460,17 @@
     "pr-rad2-p045-q41",
     "pr-rad2-p019-q12"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s033a",
+     "cap": "A greenstick fracture of the left forearm in a 2-year-old child: the change can be subtle, a slight bend and no complete break"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 2-year-old boy has a growing swelling on the left side of his abdomen and no fever. The abdominal X-ray shows bowel gas pushed to the right. Ultrasound shows a large solid mass with blood flow in the left kidney area. What is the best next imaging test?",
+   "stem": "A 2-year-old boy has a growing swelling on the left side of his abdomen and no fever. His abdominal X-ray is shown. Ultrasound then shows a large solid mass with blood flow on the left side. What is the best next imaging test?",
    "correct": "Abdominal CT with contrast",
    "wrong": [
     {
@@ -393,7 +486,7 @@
      "why": "Without contrast it shows enhancement and vessels less well; it also needs long sedation."
     }
    ],
-   "why": "Start with easy tests, then go to the one that changes management. A solid renal mass in a small child needs its origin, size and spread defined, and contrast CT does this. In the lecture case CT showed a huge mass arising from the left kidney.",
+   "why": "The X-ray shows a large white area without gas on the left side, and the bowel gas is pushed up and to the right: a mass effect. Start with easy tests, then go to the one that changes management. A solid mass in a small child needs its origin, size and spread defined, and contrast CT does this.",
    "key": "Child with abdominal mass: US first, then cross-sectional imaging with contrast.",
    "slides": [
     25,
@@ -405,7 +498,48 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Abdominal X-ray, L = left side"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 2-year-old boy has a growing swelling of the abdomen. A contrast CT is shown. The left side of the child is on the right side of the picture. From which organ does the large mass arise?",
+   "correct": "Left kidney",
+   "wrong": [
+    {
+     "t": "Spleen",
+     "why": "The spleen lies higher and at the side; here the bright tissue around the mass is kidney."
+    },
+    {
+     "t": "Stomach",
+     "why": "The stomach with its gas is pushed to the front and to the other side."
+    },
+    {
+     "t": "Pancreas",
+     "why": "The pancreas lies in front of the kidney and is pushed towards the midline."
+    }
+   ],
+   "why": "The CT shows a huge round mass on the left. Compare both sides: the right kidney is normal and bright, but the left kidney is stretched around the back of the mass like a claw. So the mass comes from the left kidney. In a small child, a solid kidney mass needs quick referral.",
+   "key": "Kidney tissue stretched like a claw around a mass = the mass comes from the kidney.",
+   "slides": [
+    46,
+    49,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "CT abdomen with contrast, axial"
+    }
+   ]
   },
   {
    "n": 14,
@@ -491,7 +625,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s009a",
+     "cap": "Sources of radiation: natural 80%, man-made 20%"
+    }
+   ]
   },
   {
    "n": 17,
@@ -522,7 +662,13 @@
    "past": [
     "pr-rad1-p016-q48"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s013a",
+     "cap": "From radiation to cell death or permanent DNA change"
+    }
+   ]
   },
   {
    "n": 18,
@@ -553,5 +699,5 @@
    "note": ""
   }
  ],
- "max_n": 18
+ "max_n": 21
 }

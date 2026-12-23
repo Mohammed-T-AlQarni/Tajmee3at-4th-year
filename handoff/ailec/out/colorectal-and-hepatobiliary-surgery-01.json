@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 45-year-old obese woman has had three attacks of right upper quadrant pain after fatty meals, each lasting about one hour and radiating to the right shoulder. She is now pain-free, afebrile and Murphy's sign is negative. Ultrasound shows gallstones, a thin gallbladder wall and a normal common bile duct. What is the most appropriate definitive treatment?",
+   "stem": "A 45-year-old obese woman has had three attacks of right upper quadrant pain after fatty meals, each lasting about one hour and radiating to the right shoulder. She is now pain-free, afebrile and Murphy's sign is negative. The gallbladder wall is 2 mm thick and the common bile duct is normal. Her ultrasound is shown. What is the most appropriate definitive treatment?",
    "correct": "Elective laparoscopic cholecystectomy",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This is for an unstable patient with acute cholecystitis, not for simple biliary colic."
     }
    ],
-   "why": "Short attacks after fatty food, no fever and a negative Murphy's sign mean biliary colic. The gallbladder is not inflamed, so nothing urgent is needed. The lecture treats it with analgesia, avoiding fatty food (which releases CCK) and elective cholecystectomy; the laparoscopic route is the standard of care.",
+   "why": "The ultrasound shows many bright stones (white arrows) in the gallbladder with dark shadows behind them (arrowheads). Short attacks after fatty food, no fever and a negative Murphy's sign mean biliary colic, so nothing urgent is needed. The lecture treats it with analgesia, avoiding fatty food (which releases CCK) and elective cholecystectomy; the laparoscopic route is the standard of care.",
    "key": "Biliary colic = pain that resolves, no fever, negative Murphy: analgesia, low-fat diet, elective lap chole.",
    "slides": [
     15,
@@ -33,7 +33,13 @@
     "b3-p075a-3",
     "b12-p045a-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Ultrasound of the right upper quadrant. L = liver, G = gallbladder"
+    }
+   ]
   },
   {
    "n": 2,
@@ -69,7 +75,7 @@
   },
   {
    "n": 3,
-   "stem": "A 39-year-old healthy man has had acute calculous cholecystitis for 30 hours, confirmed by ultrasound. He is haemodynamically stable with normal bilirubin and creatinine. He is kept nil by mouth on IV fluids and broad-spectrum antibiotics. What is the best plan for his gallbladder?",
+   "stem": "A 39-year-old healthy man has had constant right upper quadrant pain for 30 hours. Temperature is 38.2 °C and WBC is 14,500/µL. He is haemodynamically stable with normal bilirubin and creatinine. His ultrasound is shown. He is kept nil by mouth on IV fluids and broad-spectrum antibiotics. What is the best plan for his gallbladder?",
    "correct": "Laparoscopic cholecystectomy within 72 hours",
    "wrong": [
     {
@@ -85,9 +91,10 @@
      "why": "Antibiotics are supportive; a fit patient should have the gallbladder removed early."
     }
    ],
-   "why": "He is fit and only 30 hours into the attack. The lecture calls the first 72 hours the golden period for cholecystectomy, and the European and American recommendations it shows give the same limit. Laparoscopic removal is the standard of care.",
+   "why": "The ultrasound shows a distended gallbladder with a thick wall (arrow) and a stone stuck at its neck (arrowhead) with a shadow behind it. With the fever and raised WBC this is acute calculous cholecystitis. He is fit and only 30 hours into the attack. The lecture calls the first 72 hours the golden period for cholecystectomy, and laparoscopic removal is the standard of care.",
    "key": "Fit patient with acute cholecystitis: early lap chole in the golden period, the first 72 hours.",
    "slides": [
+    18,
     22,
     23,
     24
@@ -96,7 +103,13 @@
    "past": [
     "b12-p043a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Ultrasound of the gallbladder"
+    }
+   ]
   },
   {
    "n": 4,
@@ -463,7 +476,7 @@
   },
   {
    "n": 16,
-   "stem": "An 80-year-old woman with long-standing gallstones has three days of vomiting, colicky pain and abdominal distension. She has no hernia and no surgical scar. Plain film shows dilated small bowel with fluid levels, gas in the common bile duct and a rounded opacity in the right lower abdomen. What is the most appropriate treatment?",
+   "stem": "An 80-year-old woman with long-standing gallstones has three days of vomiting, colicky pain and abdominal distension. She has no hernia and no surgical scar. Her CT is shown, with the key findings marked by circles and arrows. What is the most appropriate treatment?",
    "correct": "Laparotomy with removal of the stone",
    "wrong": [
     {
@@ -479,14 +492,26 @@
      "why": "Removing the gallbladder does not relieve the bowel obstruction, which is the urgent problem."
     }
    ],
-   "why": "This is gallstone ileus. A large stone eroded from the gallbladder into the duodenum and stuck in the terminal ileum. Gas in the bile duct, small bowel fluid levels and a visible stone are the clues. The lecture treats it by laparotomy and removal of the stone.",
+   "why": "The circles show gas inside the biliary tree, and the arrow in view B shows a ring-shaped stone in the small bowel, with wide loops above it. This is gallstone ileus. A large stone eroded from the gallbladder into the duodenum and stuck in the terminal ileum. The lecture treats it by laparotomy and removal of the stone.",
    "key": "Elderly + small bowel obstruction + air in the biliary tree = gallstone ileus: laparotomy and stone removal.",
    "slides": [
     30
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "CT of the abdomen: two axial views (A, C) and two coronal views (B, D)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030b",
+     "cap": "The same disease at operation: the blocked bowel (B) and the object removed (C)"
+    }
+   ]
   },
   {
    "n": 17,
@@ -601,7 +626,190 @@
     "b3-p057d"
    ],
    "note": ""
+  },
+  {
+   "n": 21,
+   "stem": "A 58-year-old woman, whose gallbladder was removed two years ago, has pain and jaundice for 3 days. Her cholangiogram is shown. What does it show?",
+   "correct": "A stone in the common bile duct",
+   "wrong": [
+    {
+     "t": "A stricture at the hepatic hilum",
+     "why": "The hepatic ducts and the junction are wide and well filled. The abnormality is lower."
+    },
+    {
+     "t": "A leak from the cystic duct stump",
+     "why": "Contrast would be seen outside the ducts, below the liver."
+    },
+    {
+     "t": "A mass in the head of the pancreas",
+     "why": "This gives a smooth or irregular narrowing from outside, without a round defect inside the duct."
+    }
+   ],
+   "why": "The ducts in and outside the liver are filled with contrast and are dilated. In the lower common bile duct there is a round, pale filling defect, and the duct below it is narrow. This is a stone that blocks the duct (choledocholithiasis). ERCP with sphincterotomy can remove it.",
+   "key": "Cholangiogram: round filling defect with a wide duct above it = CBD stone. Treat with ERCP.",
+   "slides": [
+    32,
+    54
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p077a-71"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Cholangiogram"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 64-year-old man has painless jaundice and weight loss. His CT is shown. The arrow without a label marks the abnormality; gb = gallbladder, sma = superior mesenteric artery. The lesion is resectable, there are no metastases and he is fit. Which operation is most suitable?",
+   "correct": "Whipple's resection",
+   "wrong": [
+    {
+     "t": "Distal pancreatectomy",
+     "why": "This removes the body and tail. It is for tumours to the left of the superior mesenteric vessels."
+    },
+    {
+     "t": "Hepaticojejunostomy",
+     "why": "A bypass relieves the jaundice when the tumour cannot be removed. His tumour is resectable."
+    },
+    {
+     "t": "Open duct exploration",
+     "why": "This is for stones in the bile duct. Here the duct is blocked by a tumour."
+    }
+   ],
+   "why": "The arrow marks a rounded mass in the head of the pancreas beside the superior mesenteric artery, and the gallbladder is distended. This is a carcinoma of the pancreatic head that blocks the bile duct. Whipple's resection removes the head of the pancreas, distal stomach, gallbladder, lower bile duct, duodenum and proximal jejunum. Three joins then restore the continuity.",
+   "key": "Resectable cancer of the pancreatic head = Whipple's resection (pancreaticoduodenectomy).",
+   "slides": [
+    52,
+    56,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Contrast CT of the upper abdomen"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s052b",
+     "cap": "The same CT with the lesion labelled"
+    },
+    {
+     "f": "s057a",
+     "cap": "The area removed (a) and the reconstruction (b)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 42-year-old obese woman has an elective cholecystectomy. The opened gallbladder is shown. She has no haemolytic disease or cirrhosis. What is the first step in the formation of these stones?",
+   "correct": "Supersaturation of bile with cholesterol",
+   "wrong": [
+    {
+     "t": "Polymerisation of excess bilirubin in bile",
+     "why": "This makes black pigment stones, which are small and black, in haemolysis or cirrhosis."
+    },
+    {
+     "t": "Bacterial enzymes acting on bile in the ducts",
+     "why": "This makes brown pigment stones, which form in the bile ducts with infection and stasis."
+    },
+    {
+     "t": "Precipitation of calcium in alkaline bile",
+     "why": "This only adds calcium to stones that are already there. It is not the first step."
+    }
+   ],
+   "why": "The gallbladder contains many yellow stones, which is the colour of cholesterol stones. They form when bile holds too much cholesterol for its bile salts and phospholipids. Crystals then appear (nucleation), helped by mucin and poor emptying of the gallbladder. Obesity, female sex and age around forty are typical risk factors.",
+   "key": "Yellow stones = cholesterol; supersaturation, then nucleation, then stasis.",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Gallbladder specimen, opened"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 60-year-old man had an open operation on the biliary tree 5 days ago. The drawing shows the drain that was left in place, running through the abdominal wall to a bag. What is this drain?",
+   "correct": "T-tube in the common bile duct",
+   "wrong": [
+    {
+     "t": "Cholecystostomy tube in the gallbladder",
+     "why": "The gallbladder has been removed here: only the tied stump of the cystic duct is left."
+    },
+    {
+     "t": "Nasobiliary tube in the hepatic duct",
+     "why": "This is placed at ERCP and leaves through the nose, not through the abdominal wall."
+    },
+    {
+     "t": "Feeding jejunostomy in the small bowel",
+     "why": "This enters a loop of jejunum and carries food in, not bile out."
+    }
+   ],
+   "why": "The drain enters the common bile duct below the tied cystic duct stump and leaves through the abdominal wall. This is a T-tube. It is left after open exploration of the common bile duct, so that bile can drain while the duct heals and any swelling at the papilla settles.",
+   "key": "After open CBD exploration: T-tube drainage of the common bile duct.",
+   "slides": [
+    53
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Drawing of the biliary tree and drain after surgery"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 67-year-old woman with a malignant biliary stricture has jaundice. ERCP failed, because the papilla could not be reached. The next procedure is shown, and the arrow marks the instrument used to enter the duct. What is this procedure?",
+   "correct": "Percutaneous transhepatic cholangiography",
+   "wrong": [
+    {
+     "t": "Magnetic resonance cholangiopancreatography",
+     "why": "This is a scan without any needle or contrast injection into the ducts."
+    },
+    {
+     "t": "Percutaneous transhepatic cholecystostomy",
+     "why": "Here the needle goes into the gallbladder, not into a duct inside the liver."
+    },
+    {
+     "t": "Intraoperative laparoscopic cholangiography",
+     "why": "Here the catheter enters the cystic duct during a cholecystectomy."
+    }
+   ],
+   "why": "The picture shows a thin needle that passes from the right side through the liver into an intrahepatic duct, and contrast that fills the biliary tree. This is percutaneous transhepatic cholangiography. The lecture keeps it for when ERCP is not possible. A drain or a stent can be placed by the same route.",
+   "key": "ERCP not possible = go through the liver: PTC, then drain or stent.",
+   "slides": [
+    50,
+    67
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Fluoroscopic image during the procedure"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 25
 }

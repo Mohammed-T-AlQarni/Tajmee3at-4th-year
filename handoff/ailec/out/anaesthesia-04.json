@@ -39,7 +39,7 @@
   },
   {
    "n": 2,
-   "stem": "A 3-year-old child develops complete laryngospasm during inhalational induction. CPAP with 100% oxygen has failed and SpO2 is 70%. No intravenous line has been placed yet. Which drug and dose should be given now?",
+   "stem": "A 3-year-old child develops an airway problem during inhalational induction. The view at the larynx is like the drawing on the right; the left one is normal for comparison. CPAP with 100% oxygen has failed, SpO2 is 70% and there is no intravenous line. Which drug and dose should be given now?",
    "correct": "Suxamethonium 4 mg/kg intramuscularly",
    "wrong": [
     {
@@ -55,7 +55,7 @@
      "why": "Atropine prevents bradycardia but does not relax the larynx."
     }
    ],
-   "why": "When laryngospasm does not respond to CPAP, the vocal cords must be relaxed. With a vein, propofol or a small intravenous dose of suxamethonium is used. Without a vein, suxamethonium is given intramuscularly in a larger dose of 4 mg/kg.",
+   "why": "The right drawing shows the vocal cords completely closed: this is complete laryngospasm. When CPAP does not help, the cords must be relaxed. With a vein, propofol or a small intravenous dose of suxamethonium is used. Without a vein, suxamethonium is given intramuscularly in a larger dose of 4 mg/kg.",
    "key": "Laryngospasm with no IV: suxamethonium 4 mg/kg IM.",
    "slides": [
     7,
@@ -66,7 +66,13 @@
    "past": [
     "b12-p100a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Drawings of the view at the larynx"
+    }
+   ]
   },
   {
    "n": 3,
@@ -97,7 +103,13 @@
    "past": [
     "b12-p095f"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s005a",
+     "cap": "The tongue falls back and closes the airway in the lower drawing"
+    }
+   ]
   },
   {
    "n": 4,
@@ -567,7 +579,7 @@
   },
   {
    "n": 20,
-   "stem": "A 48-year-old man had a four-hour perineal operation with his legs in lithotomy stirrups. The next day he cannot lift his right foot, and the skin on the top of the foot is numb. Which nerve was compressed during surgery?",
+   "stem": "A 48-year-old man had a four-hour perineal operation in the position shown, with his legs in stirrups. The next day he cannot lift his right foot, and the skin on the top of the foot is numb. Which nerve was compressed during surgery?",
    "correct": "Common peroneal nerve",
    "wrong": [
     {
@@ -583,7 +595,7 @@
      "why": "This is a sensory branch and does not cause foot drop."
     }
    ],
-   "why": "The common peroneal nerve lies close to the skin at the neck of the fibula, where a stirrup can press on it. Injury causes foot drop and numbness on the top of the foot. It is the typical nerve injury of the lithotomy position.",
+   "why": "The drawing shows the lithotomy position: supine with the hips and knees flexed. The common peroneal nerve lies close to the skin at the neck of the fibula, where a stirrup can press on it. Injury causes foot drop and numbness on the top of the foot.",
    "key": "Lithotomy -> common peroneal (foot drop); elbow pressure -> ulnar; lateral position -> brachial plexus, sciatic.",
    "slides": [
     20,
@@ -591,8 +603,81 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Drawing of the position on the operating table"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "past": [],
+   "note": "",
+   "stem": "A 61-year-old man is having a bowel resection when his arterial trace becomes flat and no carotid pulse is felt. The surgeon stops and chest compressions begin. The monitor shows the rhythm below. What is the most important next treatment?",
+   "correct": "Immediate defibrillation",
+   "wrong": [
+    {
+     "t": "Intravenous adenosine 6 mg",
+     "why": "This is for a stable narrow-complex tachycardia (SVT) after vagal manoeuvres."
+    },
+    {
+     "t": "Transcutaneous pacing",
+     "why": "This is for third-degree AV block that does not respond to atropine."
+    },
+    {
+     "t": "Intravenous atropine 0.5 mg",
+     "why": "This is the first drug for bradycardia from AV block, not for this rhythm."
+    }
+   ],
+   "why": "The strip shows a chaotic, irregular wave with no QRS complexes: ventricular fibrillation. The heart has no output, so he is in cardiac arrest. VF needs immediate defibrillation with CPR, then adrenaline 1 mg every 3-5 minutes and amiodarone.",
+   "key": "VF or pulseless VT = defibrillate immediately + CPR.",
+   "slides": [
+    18
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Monitor strip"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "past": [],
+   "note": "",
+   "stem": "A 57-year-old man is under general anesthesia for dental surgery. His blood pressure is 126/78 mmHg. The monitor shows the strip below. Which abnormal beat does the arrow mark?",
+   "correct": "Ventricular extrasystole",
+   "wrong": [
+    {
+     "t": "Atrial extrasystole",
+     "why": "This early beat starts in the atrium, so its QRS is narrow like the normal beats."
+    },
+    {
+     "t": "Pacemaker spike beat",
+     "why": "A pacemaker gives a thin vertical spike before the QRS; none is seen."
+    },
+    {
+     "t": "Sinus arrhythmia beat",
+     "why": "In sinus arrhythmia the distance between beats changes, but every QRS keeps the same shape."
+    }
+   ],
+   "why": "The marked beat comes early, is much taller and wider than the others and has no P wave before it. This is a ventricular extrasystole. During anesthesia first give 100% oxygen and check the depth, EtCO2, electrolytes and drugs.",
+   "key": "Early, wide, tall beat without a P wave = ventricular extrasystole: check oxygen, CO2, depth and K+.",
+   "slides": [
+    17,
+    22
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Monitor strip"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 22
 }

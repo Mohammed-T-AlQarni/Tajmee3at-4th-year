@@ -1,3 +1,5 @@
 use cardiology-06 s021-4 cardiology-06 s021a crop=0.0,0.0,0.97,1
 use cardiology-06 s052-2 cardiology-06 s052a mask=0.1,0.82,0.86,1 mask=0,0,0.14,0.08
 use cardiology-06 s021-3 cardiology-06 s021b crop=0,0.1,1,1
+slide cardiology-06 21 cardiology-06 s021a crop=0.03,0.426,0.314,0.686
+slide cardiology-06 52 cardiology-06 s052a crop=0.51,0.37,0.97,0.655

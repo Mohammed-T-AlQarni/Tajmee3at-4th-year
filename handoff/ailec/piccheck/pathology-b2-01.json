@@ -1,0 +1,23 @@
+{
+ "checked": 13,
+ "blind_correct": 13,
+ "changed": [
+  {
+   "q": 11,
+   "problem": "'lytic' in the stem gave the answer 'Osteolytic phase'",
+   "fix": "changed to 'abnormal area'"
+  },
+  {
+   "q": [
+    5,
+    9,
+    15
+   ],
+   "problem": "slide of the picture missing from the slide list",
+   "fix": "slides added: 7, 8, 5"
+  }
+ ],
+ "open": [
+  "The 11 text-only questions (unchanged) were not answered again."
+ ]
+}

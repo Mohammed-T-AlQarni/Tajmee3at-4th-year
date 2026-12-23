@@ -67,7 +67,7 @@
   },
   {
    "n": 3,
-   "stem": "A 33-year-old woman asks how HIV gets into her immune cells. You explain that the gp120 glycoprotein on the surface of the virus must first attach to a molecule on the T-helper cell. Which molecule does gp120 bind first?",
+   "stem": "A 33-year-old woman asks how HIV gets into her immune cells. You show her the diagram of the virus. The dark box covers the name of the glycoprotein on its outer surface. Which molecule on the T-helper cell does this glycoprotein bind first?",
    "correct": "CD4 receptor",
    "wrong": [
     {
@@ -83,16 +83,23 @@
      "why": "This is the other co-receptor, also used only after the first attachment."
     }
    ],
-   "why": "HIV infects T-helper lymphocytes because they carry CD4. gp120 attaches to CD4, changes shape, then binds a co-receptor (CCR5 or CXCR4). After that, gp41 fuses the virus with the cell membrane.",
+   "why": "The covered label is gp120, the knob-shaped glycoprotein on the outer surface. HIV infects T-helper lymphocytes because they carry CD4. gp120 attaches to CD4, changes shape, then binds a co-receptor (CCR5 or CXCR4). After that, gp41 fuses the virus with the cell membrane.",
    "key": "gp120 binds CD4 first, then CCR5 or CXCR4; gp41 does the fusion.",
    "slides": [
+    10,
     12
    ],
    "tag": "asked",
    "past": [
     "b3-p103e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Structure of the HIV particle (one label is covered)"
+    }
+   ]
   },
   {
    "n": 4,
@@ -180,7 +187,7 @@
   },
   {
    "n": 7,
-   "stem": "A 35-year-old man with HIV who stopped his treatment has 3 weeks of pain behind the breastbone when he swallows. There are white plaques on his pharynx. His CD4 count is 130 cells/mm3. What is the most likely cause of his symptoms?",
+   "stem": "A 35-year-old man with HIV who stopped his treatment has 3 weeks of pain behind the breastbone when he swallows. His CD4 count is 130 cells/mm3. The inside of his mouth is shown. What is the most likely cause of his swallowing pain?",
    "correct": "Oesophageal candidiasis",
    "wrong": [
     {
@@ -196,7 +203,7 @@
      "why": "It gives purple vascular lesions, not white plaques."
     }
    ],
-   "why": "Painful swallowing with white plaques in an HIV patient points to Candida. Thrush limited to the mouth and throat can appear when CD4 is below 500. Spread to the oesophagus appears below 200 and means AIDS.",
+   "why": "The picture shows thick white-yellow plaques on the palate, throat and back of the tongue: candidiasis. With pain on swallowing, it has spread to the oesophagus. Thrush limited to the mouth and throat can appear when CD4 is below 500. Oesophageal disease appears below 200 and means AIDS.",
    "key": "HIV + painful swallowing + white plaques = oesophageal candidiasis (CD4 <200).",
    "slides": [
     19
@@ -207,11 +214,17 @@
     "b3-p105a-48",
     "b3-p107b-45"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019b",
+     "cap": "Mouth and throat"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 56-year-old homeless man who injects drugs has 6 months of weight loss, then 2 weeks of dry cough and breathlessness. His oxygen level drops when he walks. Chest X-ray shows diffuse bilateral interstitial shadowing. HIV test is positive with a CD4 count of 90 cells/mm3. What is the most likely lung infection?",
+   "stem": "A 56-year-old homeless man who injects drugs has 6 months of weight loss, then 2 weeks of dry cough and breathlessness. His oxygen level drops when he walks. HIV test is positive with a CD4 count of 90 cells/mm3. His chest X-ray is shown. What is the most likely lung infection?",
    "correct": "Pneumocystis jirovecii pneumonia",
    "wrong": [
     {
@@ -227,7 +240,7 @@
      "why": "Salmonella in HIV causes mainly gut or blood infection, not this lung picture."
     }
    ],
-   "why": "Dry cough, breathlessness on effort and diffuse bilateral shadowing in a patient with a CD4 count below 200 are typical of Pneumocystis pneumonia. His weight loss and drug use are clues to long-standing, undiagnosed HIV.",
+   "why": "The X-ray shows fine diffuse shadowing in both lungs, mostly around the hila, without a cavity, lobar consolidation or effusion. With dry cough, breathlessness on effort and a CD4 count below 200 this is typical of Pneumocystis pneumonia. His weight loss and drug use are clues to long-standing, undiagnosed HIV.",
    "key": "HIV + CD4 <200 + dry cough + diffuse bilateral shadowing = Pneumocystis pneumonia.",
    "slides": [
     3,
@@ -238,7 +251,13 @@
    "past": [
     "b3-p103a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 9,
@@ -272,7 +291,7 @@
   },
   {
    "n": 10,
-   "stem": "A 44-year-old man with untreated HIV has fever, a first seizure and right arm weakness. MRI brain shows several ring-enhancing lesions, and Toxoplasma gondii is confirmed. Which CD4 count (cells/mm3) best fits this infection?",
+   "stem": "A 44-year-old man with untreated HIV has fever, a first seizure and right arm weakness. His brain MRI after contrast is shown. The parasite Toxoplasma gondii is confirmed as the cause. Which CD4 count (cells/mm3) best fits this infection?",
    "correct": "60",
    "wrong": [
     {
@@ -288,7 +307,7 @@
      "why": "This is near normal, and opportunistic infections are not expected."
     }
    ],
-   "why": "Each opportunistic infection appears below its own CD4 level. Cerebral toxoplasmosis belongs to the group seen below 100, together with cryptococcal meningitis and progressive multifocal leucoencephalopathy.",
+   "why": "The MRI shows a ring-enhancing lesion with oedema around it in the left frontal lobe, which fits the seizure and the right arm weakness. Each opportunistic infection appears below its own CD4 level. Cerebral toxoplasmosis is seen below 100, together with cryptococcal meningitis and progressive multifocal leucoencephalopathy.",
    "key": "Cerebral toxoplasmosis = ring-enhancing lesions with CD4 <100.",
    "slides": [
     19
@@ -297,7 +316,13 @@
    "past": [
     "b3-p103a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Brain MRI after contrast, axial view"
+    }
+   ]
   },
   {
    "n": 11,
@@ -446,8 +471,81 @@
    ],
    "tag": "high-yield",
    "past": [],
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s012a",
+     "cap": "Steps of the HIV replication cycle"
+    }
+   ]
+  },
+  {
+   "stem": "A 38-year-old man with HIV has not taken treatment for years. Over two months the skin lesions shown appeared on his trunk. They are firm and painless, and he has no fever. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "s019c",
+     "cap": "Skin of the trunk"
+    }
+   ],
+   "correct": "Kaposi sarcoma",
+   "wrong": [
+    {
+     "t": "Herpes zoster",
+     "why": "This gives painful grouped vesicles in one dermatome, not firm painless plaques."
+    },
+    {
+     "t": "Pityriasis rosea",
+     "why": "This gives thin pink oval scaly patches that fade in some weeks. The lesions are not violet nodules."
+    },
+    {
+     "t": "Secondary syphilis",
+     "why": "This gives a flat copper-colored rash that includes the palms and soles, not raised violet plaques."
+    }
+   ],
+   "why": "The picture shows many raised, red-violet to brown plaques and nodules, some joined together. This is Kaposi sarcoma, a vascular tumour caused by human herpesvirus 8. It belongs to the diseases that can appear when CD4 is below 500, and it is an AIDS-defining illness.",
+   "key": "HIV + painless violet plaques or nodules = Kaposi sarcoma (HHV-8); antiretroviral therapy is the base of treatment.",
+   "slides": [
+    19
+   ],
+   "tag": "high-yield",
+   "n": 16,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 23-year-old man had one high-risk exposure and was infected with HIV on that day. Blood is taken exactly 20 days later. Use the graph shown, where the dot on each curve marks the day when that test becomes positive. Which result do you expect?",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "HIV markers in blood after infection"
+    }
+   ],
+   "correct": "RNA and p24 positive, antibody negative",
+   "wrong": [
+    {
+     "t": "RNA positive, p24 and antibody negative",
+     "why": "This is the pattern from about day 10 to day 17, before p24 can be found."
+    },
+    {
+     "t": "RNA and antibody positive, p24 negative",
+     "why": "p24 becomes positive before antibodies, so antibodies cannot be positive first."
+    },
+    {
+     "t": "RNA, p24 and antibody all positive",
+     "why": "This is seen after about day 24, when antibodies appear."
+    }
+   ],
+   "why": "The dots show the order: RNA at about day 10, p24 antigen at about day 17 and antibodies at about day 24. On day 20 the first two are positive and the antibody test is still negative. An antibody-only test would miss this patient, who is very infectious.",
+   "key": "Order of HIV markers: RNA (day 10) → p24 antigen (day 17) → antibodies (day 24).",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "n": 17,
+   "past": [],
    "note": ""
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

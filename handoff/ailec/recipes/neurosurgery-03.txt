@@ -1,0 +1,18 @@
+use neurosurgery-03 s008-1 neurosurgery-03 s008a crop=0,0,.255,.70
+use neurosurgery-03 s008-1 neurosurgery-03 s008b crop=.252,0,.50,.70
+use neurosurgery-03 s008-1 neurosurgery-03 s008c crop=.50,0,.75,.70
+use neurosurgery-03 s008-1 neurosurgery-03 s008d crop=.75,0,1,.70
+use neurosurgery-03 s041-1 neurosurgery-03 s041a crop=.02,.08,.52,.55
+use neurosurgery-03 s041-1 neurosurgery-03 s041b crop=.12,.55,.88,1
+use neurosurgery-03 s066-2 neurosurgery-03 s066a
+use neurosurgery-03 s068-2 neurosurgery-03 s068a crop=.52,.06,1,.93
+use neurosurgery-03 s014-1 neurosurgery-03 s014a
+use neurosurgery-03 s012-1 neurosurgery-03 s012a crop=0,.07,1,.7
+use neurosurgery-03 s012-1 neurosurgery-03 s012b
+slide neurosurgery-03 8 neurosurgery-03 s008a crop=.066,.355,.274,.63
+slide neurosurgery-03 8 neurosurgery-03 s008b crop=.285,.355,.494,.63
+slide neurosurgery-03 8 neurosurgery-03 s008c crop=.508,.355,.708,.63
+use neurosurgery-03 s041-1 neurosurgery-03 s041a crop=.02,.095,.475,.485
+slide neurosurgery-03 68 neurosurgery-03 s068a crop=.535,.29,.83,.70
+use neurosurgery-03 s063-1 neurosurgery-03 s063a
+slide neurosurgery-03 68 neurosurgery-03 s068a crop=.535,.305,.825,.70

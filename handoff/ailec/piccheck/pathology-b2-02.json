@@ -1,0 +1,29 @@
+{
+ "checked": 25,
+ "blind_correct": 25,
+ "changed": [
+  {
+   "q": 22,
+   "problem": "stem described the outgrowth, so the picture was not needed",
+   "fix": "description removed"
+  },
+  {
+   "q": 24,
+   "problem": "chalky material in the stem gave gout without the picture",
+   "fix": "sentence removed, moved to the explanation"
+  },
+  {
+   "q": 13,
+   "problem": "slide of the picture missing",
+   "fix": "slide 16 added"
+  },
+  {
+   "q": [
+    4
+   ],
+   "problem": "slide of the picture missing from the slide list",
+   "fix": "slides added: 27"
+  }
+ ],
+ "open": []
+}

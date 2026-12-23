@@ -257,7 +257,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s040b",
+     "cap": "The order for removing protective equipment"
+    }
+   ]
   },
   {
    "n": 10,
@@ -315,27 +321,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s005a",
+     "cap": "Electron microscopy: a MERS-CoV particle (yellow) on the surface of a cell (red)"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "Researchers design a vaccine that produces antibodies against the coronavirus protein responsible for attaching to the host cell receptor and fusing with the cell membrane. This protein gives the virus its crown-like appearance. Which protein is it?",
-   "correct": "Spike (S)",
+   "stem": "A 34-year-old researcher works on a vaccine that produces antibodies against one coronavirus protein. The drawing shows the virus, and the label of this protein is covered. What is the main function of this protein?",
+   "correct": "Attaching to and entering the host cell",
    "wrong": [
     {
-     "t": "Nucleocapsid (N)",
-     "why": "It surrounds the RNA genome inside the virus."
+     "t": "Packing and protecting the viral RNA",
+     "why": "This is the nucleocapsid (N), which lies on the RNA inside the virus."
     },
     {
-     "t": "Membrane (M)",
-     "why": "It helps give the virus its shape but does not bind the receptor."
+     "t": "Giving the envelope its basic shape",
+     "why": "This is mainly the membrane protein (M), the most common protein in the envelope."
     },
     {
-     "t": "Envelope (E)",
-     "why": "It is a small protein involved in assembly of the virus."
+     "t": "Copying the viral RNA inside the cell",
+     "why": "This is done by the viral polymerase, which is not a surface protein."
     }
    ],
-   "why": "The spike protein stands out from the surface like a crown. Its receptor-binding domain attaches to the host cell, then the protein changes shape and fuses the two membranes. This makes it the main vaccine target.",
+   "why": "The covered label points to the long projections on the surface: the spike (S) protein, which gives the crown-like look. Its receptor-binding domain attaches to the host cell. The protein then changes shape and fuses the two membranes, so the virus can enter. This makes it the main vaccine target.",
    "key": "Coronavirus spike protein = receptor binding and membrane fusion.",
    "slides": [
     4,
@@ -344,7 +356,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Drawing of the virus, one label covered"
+    }
+   ]
   },
   {
    "n": 13,
@@ -375,23 +393,23 @@
   },
   {
    "n": 14,
-   "stem": "A 38-year-old previously healthy man has severe ARDS from MERS-CoV. Despite optimal mechanical ventilation, his oxygen level stays dangerously low for 24 hours. Which rescue treatment was linked to lower mortality in such patients in Saudi Arabia?",
-   "correct": "Extracorporeal membrane oxygenation",
+   "stem": "A 38-year-old previously healthy man has severe ARDS from MERS-CoV. Despite optimal mechanical ventilation, his oxygen level stays dangerously low for 24 hours. The team connects him to the machine shown as a rescue treatment. What does this machine do?",
+   "correct": "It adds oxygen to the blood outside the body",
    "wrong": [
     {
-     "t": "High-flow nasal cannula oxygen",
-     "why": "It gives less support than the ventilator he is already on."
+     "t": "It removes urea and extra fluid from the blood",
+     "why": "This is renal replacement therapy (dialysis), which treats kidney failure, not refractory hypoxemia."
     },
     {
-     "t": "Continuous renal replacement therapy",
-     "why": "It treats kidney failure and does not correct refractory hypoxaemia."
+     "t": "It pushes heated oxygen into the nose at high flow",
+     "why": "This is high-flow nasal oxygen, which gives less support than the ventilator he already has."
     },
     {
-     "t": "Non-invasive positive pressure ventilation",
-     "why": "It is a step before intubation, not a rescue after ventilation fails."
+     "t": "It pushes air into the lungs through a tight mask",
+     "why": "This is non-invasive ventilation, a step before intubation and not a rescue after it."
     }
    ],
-   "why": "Hypoxaemia that continues despite full ventilation is refractory. ECMO oxygenates the blood outside the body. In Saudi patients with MERS it was associated with lower in-hospital mortality (65% versus 100%), and experienced centres have better results.",
+   "why": "The picture shows wide blood lines, one dark and one bright red, and an oxygenator: this is ECMO (extracorporeal membrane oxygenation). It is a rescue for hypoxemia that continues despite full ventilation. In Saudi patients with MERS it was associated with lower mortality (65% versus 100%).",
    "key": "Refractory hypoxaemia in coronavirus ARDS = ECMO as rescue, in an experienced centre.",
    "slides": [
     59,
@@ -400,8 +418,48 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "The machine beside the patient's bed"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "past": [],
+   "note": "",
+   "stem": "A 30-year-old nurse has had fever and cough for one day after contact with a COVID-19 patient. The sample shown is taken for RT-PCR. Which other sample must be taken together with it?",
+   "correct": "Oropharyngeal swab",
+   "wrong": [
+    {
+     "t": "Bronchoalveolar lavage",
+     "why": "This is a lower respiratory sample for severe cases, not a routine partner of this swab."
+    },
+    {
+     "t": "Induced sputum",
+     "why": "Sputum is a lower respiratory sample; it is used when there is a productive cough or pneumonia."
+    },
+    {
+     "t": "Blood for antibodies",
+     "why": "Antibodies appear later and do not confirm a one-day illness."
+    }
+   ],
+   "why": "The drawing shows a swab passed along the floor of the nose to the back wall of the nasopharynx. This is a nasopharyngeal swab. It is taken together with an oropharyngeal swab to improve the chance of finding the virus. A positive RT-PCR confirms the infection.",
+   "key": "COVID-19 upper airway sample = nasopharyngeal + oropharyngeal swabs together.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Drawing: how the sample is taken"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 15
 }

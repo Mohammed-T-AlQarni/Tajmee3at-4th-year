@@ -542,7 +542,47 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 39-year-old woman injects one type of insulin at 08:00 and often feels shaky and sweaty in the early afternoon. The graph shows the insulin level after an injection of four different types. Her insulin follows the green curve. Which insulin does she use?",
+   "correct": "NPH insulin",
+   "wrong": [
+    {
+     "t": "Regular insulin",
+     "why": "This is the pink curve, with a peak at about 2 hours and an effect of 4-6 hours."
+    },
+    {
+     "t": "Insulin glargine",
+     "why": "This is the flat blue-green curve: no clear peak and an effect of about 24 hours."
+    },
+    {
+     "t": "Insulin aspart",
+     "why": "This is the high purple curve, with a peak at about 1 hour and a short effect."
+    }
+   ],
+   "why": "The green curve rises slowly, has a broad peak at about 4-8 hours and ends after about 16 hours. This is intermediate-acting insulin (NPH), which is also the only cloudy one. A morning dose peaks in the early afternoon, which explains her low glucose at that time.",
+   "key": "NPH: cloudy, peak 4-8 h, lasts 10-20 h; glargine is peakless for about 24 h.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Insulin level over time after one injection, names covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "The same graph with the insulin names"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

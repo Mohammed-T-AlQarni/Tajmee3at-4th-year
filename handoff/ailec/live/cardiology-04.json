@@ -241,7 +241,7 @@
   },
   {
    "n": 9,
-   "stem": "A 55-year-old man dies of an acute myocardial infarction. The pathologist finds thrombus inside a large lipid-rich plaque that continues into the lumen of the artery. Which event most likely started this thrombus?",
+   "stem": "A 55-year-old man dies of an acute myocardial infarction. The drawing shows a cross-section of a coronary plaque: yellow is the lipid core and brown is thrombus. Look at the right half of the drawing. Which event started the thrombus on this side?",
    "correct": "Tear of the fibrous cap of the plaque",
    "wrong": [
     {
@@ -257,7 +257,7 @@
      "why": "Spasm narrows the lumen for a short time but does not put thrombus inside a plaque."
     }
    ],
-   "why": "In deep endothelial fissuring the cap tears and blood enters the plaque. The lipid core contains tissue factor and collagen and is highly thrombogenic. Thrombus forms inside the plaque and may then extend into the lumen.",
+   "why": "On the right side the thrombus lies inside the lipid core and passes through a gap in the cap into the lumen. This is deep endothelial fissuring: the cap tears and blood enters the plaque. The core contains tissue factor and collagen and is highly thrombogenic. On the left side the thrombus only sticks to the surface (superficial injury).",
    "key": "Deep fissure: thrombus inside the plaque. Superficial injury: thrombus on its surface.",
    "slides": [
     13,
@@ -267,7 +267,13 @@
    "past": [
     "b12-p307c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Drawing: cross-section of a coronary artery with a plaque"
+    }
+   ]
   },
   {
    "n": 10,
@@ -418,7 +424,110 @@
     "b12-p306c"
    ],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 61-year-old man has had severe central chest pain for 3 hours. The drawing shows his coronary artery and a section of his ventricles, with the infarcted muscle in red. Which ECG change is expected in the leads facing this area?",
+   "correct": "ST-segment elevation",
+   "wrong": [
+    {
+     "t": "ST-segment depression",
+     "why": "This fits NSTEMI, in which only the subendocardial layer is infarcted."
+    },
+    {
+     "t": "Inverted T waves only",
+     "why": "This can occur in unstable angina or NSTEMI, with partial occlusion."
+    },
+    {
+     "t": "Normal ST segments",
+     "why": "The ECG can be normal in unstable angina, but not with a full-thickness infarct in evolution."
+    }
+   ],
+   "why": "The drawing shows thrombus on a ruptured plaque that blocks the whole lumen, and red muscle through the full thickness of the wall. Complete occlusion with a transmural infarct is STEMI. The ECG shows hyperacute T waves or ST elevation, and troponin rises.",
+   "key": "Complete occlusion = transmural infarct = ST elevation + raised troponin.",
+   "slides": [
+    28
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p273b",
+    "b12-p261b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Drawing: coronary artery and section of the ventricles"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 54-year-old man has chest tightness on effort that goes away with rest. The skin around his eye is shown. Which blood test should be requested because of this finding?",
+   "correct": "Fasting lipid profile",
+   "wrong": [
+    {
+     "t": "Thyroid function tests",
+     "why": "These are for signs of thyrotoxicosis such as tremor and tachycardia, which can also cause angina."
+    },
+    {
+     "t": "Haemoglobin level",
+     "why": "This is for signs of anaemia such as pale conjunctivae."
+    },
+    {
+     "t": "Serum uric acid",
+     "why": "Gout deposits (tophi) are found near joints and on the ear, not as yellow plaques on the eyelids."
+    }
+   ],
+   "why": "The picture shows soft yellow plaques on the eyelids: xanthelasmata. They are cholesterol deposits and suggest hyperlipidaemia. In a patient with angina, look for lipid arcus, xanthelasma and tendon xanthoma.",
+   "key": "Yellow eyelid plaques (xanthelasma): check the lipids.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Close-up of the eyelids"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 46-year-old man with stable angina is examined in the clinic. A close-up of his eye is shown. He has no eye symptoms and his vision is normal. What is the name of this sign?",
+   "correct": "Corneal arcus",
+   "wrong": [
+    {
+     "t": "Kayser-Fleischer ring",
+     "why": "This is a brown-green copper ring in Wilson's disease, not a grey-white one."
+    },
+    {
+     "t": "Pterygium",
+     "why": "This is a wing of conjunctiva that grows onto the cornea from the nasal side."
+    },
+    {
+     "t": "Ciliary flush",
+     "why": "This is a red ring around the cornea in a painful eye with uveitis or keratitis."
+    }
+   ],
+   "why": "The picture shows a grey-white ring at the edge of the cornea: corneal (lipid) arcus, also called arcus senilis. It is common in old age. In a younger patient with angina it suggests hyperlipidaemia.",
+   "key": "Grey-white ring at the edge of the cornea = lipid arcus; think of hyperlipidaemia in younger patients.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Close-up of one eye"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 17
 }

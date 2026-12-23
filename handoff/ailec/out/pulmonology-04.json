@@ -38,23 +38,23 @@
   },
   {
    "n": 2,
-   "stem": "A 66-year-old man is being assessed for suspected pulmonary fibrosis. The radiologist reports that the HRCT meets the criteria for a definite usual interstitial pneumonia (UIP) pattern. Which finding must have been present?",
-   "correct": "Basal subpleural honeycombing",
+   "stem": "A 66-year-old man is being assessed for suspected pulmonary fibrosis. His HRCT is shown. The radiologist reports a definite usual interstitial pneumonia (UIP) pattern because of the finding marked by the arrows in E. What is this finding?",
+   "correct": "Honeycombing",
    "wrong": [
     {
-     "t": "Diffuse ground-glass opacity",
-     "why": "Mild ground glass is allowed, but if it predominates another diagnosis is likely."
+     "t": "Micronodules",
+     "why": "Many small nodules, mostly in the upper lungs, suggest sarcoidosis or silicosis."
     },
     {
-     "t": "Clear mosaic attenuation",
-     "why": "Marked mosaic attenuation suggests an alternative, such as hypersensitivity pneumonitis."
+     "t": "Ground-glass opacity",
+     "why": "This is a hazy grey area without cysts. Mild ground glass is allowed in UIP, but if it predominates another diagnosis is likely."
     },
     {
-     "t": "Upper lobe micronodules",
-     "why": "Many small nodules in the upper lungs suggest sarcoidosis or silicosis."
+     "t": "Mosaic attenuation",
+     "why": "These are patches of darker and lighter lung. If marked, they suggest hypersensitivity pneumonitis."
     }
    ],
-   "why": "UIP is found mainly at the bases under the pleura. Honeycombing, with or without traction bronchiectasis, is needed for a definite pattern. Reticulation with traction bronchiectasis but no honeycombing is called probable UIP.",
+   "why": "The arrows mark rows of small air-filled cysts with thick walls, just under the pleura at the lung base: honeycombing. It is needed for a definite UIP pattern, with or without traction bronchiectasis. Reticulation with traction bronchiectasis but no honeycombing is called probable UIP.",
    "key": "Definite UIP = subpleural + basal + HONEYCOMBING. Without honeycombing but with traction bronchiectasis = probable UIP.",
    "slides": [
     46,
@@ -67,7 +67,17 @@
     "b12-p145a",
     "sh-pulmonology-06"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "HRCT of the chest: axial (A-C), coronal (D) and enlarged view (E)"
+    },
+    {
+     "f": "s047b",
+     "cap": "View E, larger"
+    }
+   ]
   },
   {
    "n": 3,
@@ -200,7 +210,7 @@
   },
   {
    "n": 7,
-   "stem": "A 44-year-old woman has 3 months of dry cough and dyspnea. She has purple swollen eyelids, scaly red papules over the knuckles and rough cracked skin on the fingertips. Creatine kinase is 2,900 U/L (normal <170). Which test should be done next for her chest symptoms?",
+   "stem": "A 44-year-old woman has 3 months of dry cough and dyspnea. She also has difficulty getting up from a chair. Her eyelid and her hand are shown. Creatine kinase is 2,900 U/L (normal <170). Which test should be done next for her chest symptoms?",
    "correct": "High-resolution CT",
    "wrong": [
     {
@@ -216,7 +226,7 @@
      "why": "It is good for effusions, but it cannot define the pattern of ILD."
     }
    ],
-   "why": "The eyelid rash, knuckle papules, rough fingertips ('mechanic's hands') and high creatine kinase indicate dermatomyositis. This disease often causes interstitial lung disease, so HRCT is the best test to show it and its pattern.",
+   "why": "The pictures show a purple, swollen eyelid (heliotrope rash) and red-purple papules over the finger joints (Gottron papules). With muscle weakness and high creatine kinase this is dermatomyositis. This disease often causes interstitial lung disease, so HRCT is the best test to show it and its pattern.",
    "key": "Dermatomyositis + dry cough or dyspnea = look for ILD with HRCT.",
    "slides": [
     14,
@@ -231,7 +241,17 @@
    "past": [
     "b12-p111b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Upper eyelid, close-up"
+    },
+    {
+     "f": "s029a",
+     "cap": "Back of the hand"
+    }
+   ]
   },
   {
    "n": 8,
@@ -360,7 +380,7 @@
   },
   {
    "n": 12,
-   "stem": "A 49-year-old woman with systemic sclerosis has interstitial lung disease treated with mycophenolate. Over 2 years her dyspnea increases, FVC falls by 12% and HRCT shows more fibrosis. Which drug can be added because her disease now behaves as progressive pulmonary fibrosis?",
+   "stem": "A 49-year-old woman with systemic sclerosis has interstitial lung disease treated with mycophenolate. Her dyspnea increases, and FVC falls by 12%. Her first HRCT and the HRCT two years later are shown. Which drug can be added now?",
    "correct": "Nintedanib",
    "wrong": [
     {
@@ -376,7 +396,7 @@
      "why": "This treats arthritis but can cause drug-induced pneumonitis."
     }
    ],
-   "why": "Fibrosis from any known cause, such as systemic sclerosis, can keep getting worse in spite of immunosuppression. This is progressive pulmonary fibrosis (PPF). Nintedanib and nerandomilast are used for both IPF and PPF.",
+   "why": "The second scan shows much more reticulation, ground glass and small cysts at both lung bases than the first. Fibrosis from a known cause, such as systemic sclerosis, can keep getting worse in spite of immunosuppression. This is progressive pulmonary fibrosis (PPF). Nintedanib and nerandomilast are used for both IPF and PPF.",
    "key": "PPF = non-IPF fibrosis that worsens despite treatment. Add nintedanib (or nerandomilast).",
    "slides": [
     51,
@@ -390,7 +410,17 @@
     "sh-pulmonology-07",
     "b12-p208c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "HRCT of the chest, first scan"
+    },
+    {
+     "f": "s053a",
+     "cap": "HRCT of the chest, two years later"
+    }
+   ]
   },
   {
    "n": 13,
@@ -446,7 +476,76 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 68-year-old man has one year of dyspnea on exertion. His lung function test is shown (Ref = predicted value, Meas = measured value, % Ref = percent of predicted). Which pattern do the results show?",
+   "correct": "Restriction with low diffusion",
+   "wrong": [
+    {
+     "t": "Restriction with normal diffusion",
+     "why": "The volumes fit, but DLCO is only 28% of predicted. Normal diffusion points to a cause outside the lung, such as kyphoscoliosis."
+    },
+    {
+     "t": "Obstruction with low diffusion",
+     "why": "This is emphysema: FEV1/FVC would be below 70% and TLC normal or high."
+    },
+    {
+     "t": "Obstruction with normal diffusion",
+     "why": "This is asthma: FEV1/FVC would be low, but here it is 79%."
+    }
+   ],
+   "why": "TLC is 75% and FVC 70% of predicted, and FEV1/FVC is 79%, which is above the predicted 70%. So the lungs are small, but airflow is preserved: restriction. DLCO is only 28%, so the disease is in the lung tissue itself, as in pulmonary fibrosis.",
+   "key": "Low TLC + normal or high FEV1/FVC = restriction; add low DLCO = interstitial lung disease.",
+   "slides": [
+    33,
+    3,
+    12
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Lung function test report"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 51-year-old woman has dry cough, dyspnea and basal crackles. She also has weak thighs, painful joints and white fingers in the cold. Creatine kinase is high. Her fingers are shown. HRCT confirms interstitial lung disease. What is the most likely underlying disease?",
+   "correct": "Antisynthetase syndrome",
+   "wrong": [
+    {
+     "t": "Systemic sclerosis",
+     "why": "This also gives Raynaud phenomenon and ILD, but the finger skin is tight and thick, with ulcers or tapering."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This gives swollen, deformed joints and nodules, not muscle weakness with a high creatine kinase."
+    },
+    {
+     "t": "Sjogren syndrome",
+     "why": "This gives dry eyes and mouth, and it is linked with lymphocytic interstitial pneumonia."
+    }
+   ],
+   "why": "The picture shows rough, cracked skin on the fingertips and the edges of the fingers, called mechanic's hands. Together with myositis, arthritis, Raynaud phenomenon and ILD this is the antisynthetase syndrome. It belongs to the systemic diseases to look for in every patient with ILD.",
+   "key": "Mechanic's hands + myositis + ILD = antisynthetase syndrome.",
+   "slides": [
+    27,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Fingers and palm"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

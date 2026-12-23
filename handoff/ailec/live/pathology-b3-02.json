@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 33-year-old man has fatigue, itching and a persistently high ALP. MR cholangiography shows multiple short narrowings alternating with dilated segments in the bile ducts inside and outside the liver. Atypical p-ANCA is positive. Which other disease should be looked for?",
+   "stem": "A 33-year-old man has fatigue, itching and a persistently high ALP. Atypical p-ANCA is positive. The X-ray of his bile ducts filled with contrast (cholangiogram) is shown. Which other disease should be looked for?",
    "correct": "Ulcerative colitis",
    "wrong": [
     {
@@ -21,13 +21,14 @@
      "why": "This is one of the autoimmune conditions listed with primary biliary cholangitis."
     }
    ],
-   "why": "Beading of intrahepatic and extrahepatic ducts in a young man with p-ANCA is primary sclerosing cholangitis. About 70% of these patients also have inflammatory bowel disease, most commonly ulcerative colitis.",
+   "why": "The cholangiogram shows short narrow segments (arrow) between dilated ones, like beads on a string. Beading of the ducts in a young man with p-ANCA is primary sclerosing cholangitis. About 70% of these patients also have inflammatory bowel disease, most commonly ulcerative colitis.",
    "key": "PSC: young man, beading, p-ANCA, ulcerative colitis in about 70%.",
    "slides": [
     29,
     30,
     31,
-    38
+    38,
+    33
    ],
    "tag": "asked",
    "past": [
@@ -36,7 +37,13 @@
     "pr-path3-p017-q15",
     "pr-path3-p067-q59"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Cholangiogram"
+    }
+   ]
   },
   {
    "n": 2,
@@ -70,7 +77,7 @@
   },
   {
    "n": 3,
-   "stem": "A 27-year-old man with long-standing ulcerative colitis has a raised ALP and itching. The radiologist reports strictures of the large bile ducts. A liver biopsy that includes a small duct is most likely to show which change around it?",
+   "stem": "A 27-year-old man with long-standing ulcerative colitis has a raised ALP and itching. His liver biopsy is shown. The arrows mark the edge of the abnormal area. Which change is seen?",
    "correct": "Concentric fibrosis around an atrophic duct",
    "wrong": [
     {
@@ -86,7 +93,7 @@
      "why": "This is interface hepatitis, typical of autoimmune hepatitis."
     }
    ],
-   "why": "Colitis with large duct strictures means primary sclerosing cholangitis. Its smaller ducts show little inflammation but a circumferential 'onion skin' fibrosis around a shrunken lumen. Random biopsy often misses it, so diagnosis relies on imaging.",
+   "why": "The biopsy shows rings of collagen around a small duct with a shrunken lumen. This is 'onion skin' fibrosis of primary sclerosing cholangitis, which is linked to ulcerative colitis. Random biopsy often misses it, so diagnosis relies on imaging of the large ducts.",
    "key": "Onion-skin periductal fibrosis = PSC; florid duct lesion with granuloma = PBC.",
    "slides": [
     33,
@@ -98,11 +105,17 @@
     "pr-path3-p092-q130",
     "pr-path3-p036-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Liver biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 52-year-old woman with hypothyroidism has had itching and fatigue for a year. ALP is 410 U/L (normal 40-130) and bilirubin is normal. Ultrasound shows normal bile ducts. Anti-mitochondrial antibody is positive. What is the characteristic lesion on liver biopsy?",
+   "stem": "A 52-year-old woman with hypothyroidism has had itching and fatigue for a year. ALP is 410 U/L (normal 40-130) and bilirubin is normal. Ultrasound shows normal bile ducts. Her liver biopsy is shown. Which lesion is seen in the portal tract?",
    "correct": "Granulomatous destruction of interlobular ducts",
    "wrong": [
     {
@@ -118,13 +131,14 @@
      "why": "This occurs in biliary atresia in infants, or in sclerosing cholangitis."
     }
    ],
-   "why": "A middle-aged woman with itching, high ALP, AMA and another autoimmune disease has primary biliary cholangitis. Lymphocytes, plasma cells and granulomas destroy small and medium intrahepatic ducts. This is the florid duct lesion.",
+   "why": "The biopsy shows a portal tract full of lymphocytes and plasma cells around a pale granuloma that is destroying the bile duct. This is the florid duct lesion of primary biliary cholangitis. A middle-aged woman with itching, high ALP and another autoimmune disease fits. The typical antibody is AMA.",
    "key": "PBC: woman, itching, high ALP, AMA (90-95%), florid duct lesion, normal large ducts.",
    "slides": [
     19,
     20,
     21,
-    23
+    23,
+    22
    ],
    "tag": "asked",
    "past": [
@@ -133,7 +147,13 @@
     "pr-path3-p084-q109",
     "pr-path3-p087-q117"
    ],
-   "note": "Current AASLD and EASL guidance diagnoses PBC with cholestatic enzymes plus AMA; biopsy is kept for unclear cases. The slides still teach biopsy as the confirming test."
+   "note": "Current AASLD and EASL guidance diagnoses PBC with cholestatic enzymes plus AMA; biopsy is kept for unclear cases. The slides still teach biopsy as the confirming test.",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Liver biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 5,
@@ -292,12 +312,12 @@
   },
   {
    "n": 10,
-   "stem": "A 44-year-old woman with obesity takes oral contraceptives. She has fever and severe right upper quadrant pain spreading to the right shoulder. Ultrasound shows stones and a thick gallbladder wall, but plain X-ray shows no calcified stones. The gallbladder is red and ulcerated with many neutrophils. What are her stones mainly made of?",
+   "stem": "A 44-year-old woman with obesity takes oral contraceptives. She has severe right upper quadrant pain spreading to the right shoulder. Plain X-ray shows no stones. Her removed gallbladder is opened and shown. What are her stones mainly made of?",
    "correct": "Cholesterol monohydrate",
    "wrong": [
     {
      "t": "Calcium bilirubinate",
-     "why": "This is the main content of pigment stones, linked to hemolysis and biliary infection."
+     "why": "This is the main content of pigment stones, which are black or brown and linked to hemolysis or infection."
     },
     {
      "t": "Calcium phosphate",
@@ -308,7 +328,7 @@
      "why": "These give brown stones their soft, soap-like feel in infected bile ducts."
     }
    ],
-   "why": "Female sex, obesity and oral contraceptives are risk factors for cholesterol stones, which are 80% of gallstones and mostly radiolucent. Fever, neutrophils, ulcers and hemorrhage show acute calculous cholecystitis.",
+   "why": "The gallbladder is packed with pale yellow, round stones. These are cholesterol stones, which are 80% of gallstones and mostly radiolucent, so the X-ray shows nothing. Female sex, obesity and oral contraceptives are risk factors.",
    "key": "Obese woman + radiolucent stones = cholesterol stones.",
    "slides": [
     39,
@@ -321,11 +341,17 @@
    "past": [
     "pr-path3-p020-q1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Gallbladder, opened, gross specimen"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 19-year-old man with sickle cell anemia has recurrent biliary pain. Cholecystectomy shows many small, black, fragile stones, and the bile culture is sterile. What led to the formation of these stones?",
+   "stem": "A 19-year-old man has recurrent biliary pain and has needed blood transfusions since childhood. His gallbladder is removed and the bile culture is sterile. The stones are shown. What led to their formation?",
    "correct": "Excess unconjugated bilirubin in the bile",
    "wrong": [
     {
@@ -341,7 +367,7 @@
      "why": "Conjugated bilirubin is water soluble and does not precipitate as stones."
     }
    ],
-   "why": "Sickle cell anemia causes chronic extravascular hemolysis, so more unconjugated bilirubin reaches the biliary tree and precipitates as calcium salts. Black stones form in sterile gallbladder bile, and 50-75% are radiopaque.",
+   "why": "The picture shows many small black stones. Black pigment stones form in sterile bile when there is too much unconjugated bilirubin, which precipitates as calcium salts. The transfusions point to chronic hemolysis, for example sickle cell anemia. 50-75% of black stones are radiopaque.",
    "key": "Hemolysis = black pigment stones (sterile bile); infection = brown pigment stones (infected ducts).",
    "slides": [
     41,
@@ -353,7 +379,19 @@
    "past": [
     "pr-path3-p020-q1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Stones from the gallbladder, gross specimen"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s045b",
+     "cap": "Many black stones contain calcium salts, so they can be seen on X-ray"
+    }
+   ]
   },
   {
    "n": 12,
@@ -384,7 +422,7 @@
   },
   {
    "n": 13,
-   "stem": "A 50-year-old woman with gallstones has had attacks of steady right upper quadrant pain for 3 years. The removed gallbladder has a thick fibrous wall. Microscopy shows enlarged smooth muscle, scattered lymphocytes, and pouches of normal surface epithelium extending deep into the wall. What is the diagnosis?",
+   "stem": "A 50-year-old woman with gallstones has had attacks of steady right upper quadrant pain for 3 years. The microscopy of her removed gallbladder is shown. What is the diagnosis?",
    "correct": "Chronic cholecystitis",
    "wrong": [
     {
@@ -400,7 +438,7 @@
      "why": "This is an acute disease of severely ill patients who have no stones."
     }
    ],
-   "why": "Recurrent pain, stones, fibrosis, muscle hypertrophy and lymphocytes indicate chronic cholecystitis. The epithelial pouches through the wall are Rokitansky-Aschoff sinuses. The final diagnosis is made on the resected gallbladder.",
+   "why": "The section shows pouches of normal surface epithelium that go deep into a thick, fibrous wall. These are Rokitansky-Aschoff sinuses. There are also groups of lymphocytes and no neutrophils. With recurrent pain and stones this is chronic cholecystitis. The final diagnosis is made on the resected gallbladder.",
    "key": "Rokitansky-Aschoff sinuses + fibrosis + thick muscle = chronic cholecystitis.",
    "slides": [
     58,
@@ -414,11 +452,17 @@
     "pr-path3-p017-q16",
     "pr-path3-p054-q16"
    ],
-   "note": "One past question links numerous Rokitansky-Aschoff sinuses with prominent smooth muscle hyperplasia to adenomyomatosis. That term is not in these slides; look for a mass-like focal thickening."
+   "note": "One past question links numerous Rokitansky-Aschoff sinuses with prominent smooth muscle hyperplasia to adenomyomatosis. That term is not in these slides; look for a mass-like focal thickening.",
+   "pics": [
+    {
+     "f": "s061a",
+     "cap": "Gallbladder wall, H&E"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 73-year-old woman has a cholecystectomy for long-standing biliary pain. The wall is hard and white, and microscopy shows atypical glands deep in the muscle with dense fibrous stroma. What was the most important risk factor for this disease?",
+   "stem": "A 73-year-old woman has a cholecystectomy for long-standing biliary pain. The wall is hard and white. Its microscopy is shown. What was the most important risk factor for this disease?",
    "correct": "Gallbladder stones",
    "wrong": [
     {
@@ -434,7 +478,7 @@
      "why": "Liver flukes are linked here to pigment stones, not named as the main risk for this tumor."
     }
    ],
-   "why": "Infiltrating glands with desmoplasia are gallbladder adenocarcinoma. Gallstones are present in 95% of cases and are the most important risk factor. Symptoms copy those of stones, so diagnosis is late and 5-year survival is below 10%.",
+   "why": "The section shows many irregular glands that invade deep into the wall, with dense pale stroma around them (desmoplasia). This is gallbladder adenocarcinoma. Gallstones are present in 95% of cases and are the most important risk factor. Symptoms copy those of stones, so diagnosis is late and 5-year survival is below 10%.",
    "key": "Gallbladder carcinoma: older patient, gallstones in 95%, very poor prognosis.",
    "slides": [
     64,
@@ -444,11 +488,17 @@
    "past": [
     "pr-path3-p090-q124"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Gallbladder wall, H&E"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 40-year-old woman has sudden constant epigastric pain going through to the back, with vomiting. Bruising is seen around the umbilicus. Serum lipase is 2,400 U/L (normal <60). She does not drink alcohol and takes no medication. Which cause should be looked for first?",
+   "stem": "A 40-year-old woman has sudden constant epigastric pain going through to the back, with vomiting. The skin of her abdomen is shown. Serum lipase is 2,400 U/L (normal <60). She does not drink alcohol and takes no medication. Which cause should be looked for first?",
    "correct": "Gallstones",
    "wrong": [
     {
@@ -464,7 +514,7 @@
      "why": "Hereditary pancreatitis starts early in life with repeated attacks and is rare."
     }
    ],
-   "why": "Pain referred to the back, high lipase and periumbilical bruising (Cullen sign) mean acute pancreatitis. Gallstones are the first cause and alcohol the second; together they explain more than 80% of cases. She does not drink, so stones come first.",
+   "why": "The picture shows bruising around the umbilicus (Cullen sign). With pain referred to the back and a high lipase this is severe acute pancreatitis. Gallstones are the first cause and alcohol the second; together they explain more than 80% of cases. She does not drink, so stones come first.",
    "key": "Acute pancreatitis: gallstones first, alcohol second.",
    "slides": [
     68,
@@ -478,11 +528,17 @@
     "pr-path3-p091-q125",
     "pr-path3-p059-q32"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Skin of the abdomen"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 46-year-old man had severe acute pancreatitis 7 weeks ago. He now has early satiety, and CT shows an 8 cm fluid collection near the pancreatic body. Biopsy of the wall shows fibrin, granulation tissue and chronic inflammation. Which feature of the wall separates this lesion from a cystic neoplasm?",
+   "stem": "A 46-year-old man had severe acute pancreatitis 7 weeks ago. He now has early satiety, and CT shows an 8 cm fluid collection near the pancreatic body. A biopsy of its wall is shown, with the inner surface at the top. Which feature of the wall separates this lesion from a cystic neoplasm?",
    "correct": "No epithelial lining",
    "wrong": [
     {
@@ -498,7 +554,7 @@
      "why": "Papillae inside the main duct are typical of an intraductal papillary mucinous neoplasm."
     }
    ],
-   "why": "A cyst after pancreatitis with a wall of fibrin and granulation tissue is a pseudocyst. It is walled-off liquefied necrosis without epithelium, and it makes up about 75% of pancreatic cysts. Many resolve, but they may become infected, compress or perforate.",
+   "why": "The inner surface at the top has no layer of epithelial cells. It is lined only by fibrin and granulation tissue with chronic inflammation. This is a pseudocyst: walled-off liquefied necrosis. It makes up about 75% of pancreatic cysts. Many resolve, but they may become infected, compress or perforate.",
    "key": "Pancreatic pseudocyst = after pancreatitis, no epithelial lining.",
    "slides": [
     75,
@@ -509,27 +565,33 @@
    "past": [
     "pr-path3-p012-q28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Wall of the cyst, H&E"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 51-year-old man with 20 years of heavy alcohol use has recurrent epigastric and back pain, greasy stools and new diabetes. CT shows a dilated pancreatic duct and small calcium deposits in the gland. What would microscopy of the pancreas most likely show?",
-   "correct": "Fibrosis with loss of acini and dilated ducts",
+   "stem": "A 51-year-old man has had attacks of epigastric and back pain for years, and now has greasy stools. The microscopy of his pancreas is shown at low and higher power. What is the diagnosis?",
+   "correct": "Chronic pancreatitis",
    "wrong": [
     {
-     "t": "Fat necrosis with extensive fresh hemorrhage",
-     "why": "This is acute pancreatitis, which can return to normal when the cause is removed."
+     "t": "Acute pancreatitis",
+     "why": "This shows fat necrosis, fresh hemorrhage and edema, and the gland can return to normal."
     },
     {
-     "t": "Infiltrating malignant glands with desmoplasia",
-     "why": "This is pancreatic carcinoma; long symptoms and diffuse calcification favor chronic inflammation."
+     "t": "Serous cystadenoma",
+     "why": "This is made of many small cysts lined by clear cuboidal cells."
     },
     {
-     "t": "Small cysts lined by clear cuboidal epithelium",
-     "why": "This is a serous cystadenoma, which is not caused by alcohol."
+     "t": "Pancreatic carcinoma",
+     "why": "This shows irregular glands with atypical cells that invade the stroma. Here the duct cells look normal."
     }
    ],
-   "why": "Pain, steatorrhea, diabetes and calcification in a heavy drinker indicate chronic pancreatitis. The exocrine tissue is destroyed irreversibly and replaced by fibrosis, with concretions in dilated ducts. Islets are spared at first and lost later.",
+   "why": "The left picture shows fibrosis with almost no acini left; only islets and ducts remain. The right picture shows a dilated duct filled with a pink concretion. The exocrine tissue is destroyed for good, which explains the greasy stools. The most common cause is long-term alcohol. Islets are spared at first and lost later.",
    "key": "Chronic pancreatitis: alcohol, calcification, steatorrhea, later diabetes; acini lost before islets.",
    "slides": [
     78,
@@ -543,11 +605,23 @@
     "pr-path3-p011-q24",
     "pr-path4-p051-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s082a",
+     "cap": "Pancreas, H&E, low power (left) and higher power (right)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s080a",
+     "cap": "Plain X-ray of chronic pancreatitis: the arrows mark calcium in the pancreas"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 47-year-old woman has a slowly growing, painless 9 cm multilocular cyst in the tail of the pancreas. It contains thick mucin, and it does not communicate with the main duct. Microscopy shows tall columnar mucinous cells on a dense spindle cell stroma. Why is resection advised?",
+   "stem": "A 47-year-old woman has a slowly growing, painless 9 cm mass in the tail of the pancreas. The cut specimen and its microscopy are shown. Why is resection advised?",
    "correct": "It can progress to invasive carcinoma",
    "wrong": [
     {
@@ -563,7 +637,7 @@
      "why": "This describes an insulinoma, a solid endocrine tumor."
     }
    ],
-   "why": "A cyst of the body or tail in a woman, with columnar mucinous lining and ovarian-type stroma, is a mucinous cystic neoplasm. Its epithelium may show dysplasia and some cases have invasive adenocarcinoma, unlike the nearly always benign serous cystadenoma.",
+   "why": "The specimen shows large cysts, and the microscopy shows tall columnar mucinous cells on a dense stroma like that of the ovary. This is a mucinous cystic neoplasm. Its epithelium may show dysplasia and some cases have invasive adenocarcinoma, unlike the nearly always benign serous cystadenoma.",
    "key": "Mucinous cystic neoplasm: woman, tail, thick mucin, ovarian stroma, premalignant.",
    "slides": [
     87,
@@ -577,11 +651,21 @@
     "pr-path3-p018-q18",
     "pr-path3-p093-q133"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s087a",
+     "cap": "Mass from the tail of the pancreas, cut surface"
+    },
+    {
+     "f": "s088a",
+     "cap": "Wall of the lesion, H&E"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 68-year-old woman has a pancreatic mass found by chance on CT. The resected tumor is made of many tiny cysts containing clear, straw-colored fluid. They are lined by glycogen-rich cuboidal cells without atypia. Which gene is most often mutated in this tumor?",
+   "stem": "A 68-year-old woman has a pancreatic mass found by chance on CT. The cysts contain clear, straw-colored fluid. The cut specimen and its microscopy are shown. Which gene is most often mutated in this tumor?",
    "correct": "VHL",
    "wrong": [
     {
@@ -597,7 +681,7 @@
      "why": "This is lost late in the development of pancreatic ductal adenocarcinoma."
     }
    ],
-   "why": "Small cysts with clear fluid and bland glycogen-rich cuboidal cells are a serous cystadenoma. It is almost always benign and usually carries a mutation of the von Hippel-Lindau tumor suppressor gene.",
+   "why": "The cut surface shows a sponge of very small cysts. The microscopy shows small spaces lined by low cuboidal cells without atypia; they are rich in glycogen. This is a serous cystadenoma. It is almost always benign and usually carries a mutation of the von Hippel-Lindau tumor suppressor gene.",
    "key": "Serous cystadenoma = VHL, clear fluid, cuboidal glycogen-rich cells, benign.",
    "slides": [
     85,
@@ -608,11 +692,21 @@
     "pr-path3-p004-q6",
     "pr-path3-p054-q17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s086a",
+     "cap": "Pancreatic mass, cut surface"
+    },
+    {
+     "f": "s086b",
+     "cap": "Same tumor, H&E"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 66-year-old man has a mass in the pancreatic head. Endoscopy shows mucin coming from the ampulla. The specimen shows finger-like mucinous growths filling and widening the main pancreatic duct, with no ovarian-type stroma. A GNAS mutation is found. What is the diagnosis?",
+   "stem": "A 66-year-old man has a mass in the pancreatic head. Endoscopy shows mucin coming from the ampulla. The opened main pancreatic duct and the microscopy of the growth inside it are shown. What is the diagnosis?",
    "correct": "Intraductal papillary mucinous neoplasm",
    "wrong": [
     {
@@ -628,7 +722,7 @@
      "why": "This is a microscopic lesion of small ducts and does not form a visible mass."
     }
    ],
-   "why": "The growth is papillary, produces mucin and sits inside the main duct, in the head, in a man. These features and the GNAS mutation define an intraductal papillary mucinous neoplasm. It can progress to invasive carcinoma.",
+   "why": "The specimen shows a soft red growth inside a wide main duct. The microscopy shows long finger-like (papillary) folds that also extend into smaller ducts, without ovarian-type stroma. This is an intraductal papillary mucinous neoplasm. Up to two-thirds have a GNAS mutation, and it can progress to invasive carcinoma.",
    "key": "IPMN: man, head, inside the main duct, GNAS; MCN: woman, tail, ovarian stroma.",
    "slides": [
     89,
@@ -639,11 +733,21 @@
    "past": [
     "pr-path3-p005-q9"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s090a",
+     "cap": "Head of the pancreas, main duct opened"
+    },
+    {
+     "f": "s090b",
+     "cap": "The growth, H&E"
+    }
+   ]
   },
   {
    "n": 21,
-   "stem": "A 70-year-old smoker has painless jaundice, weight loss and tender red cords that appear in different superficial leg veins. CT shows a hard, poorly defined mass in the head of the pancreas, and biopsy shows invasive glands. What is the most common precursor lesion of this tumor?",
+   "stem": "A 70-year-old smoker has painless jaundice, weight loss and tender red cords that appear in different superficial leg veins. CT shows a hard, poorly defined mass in the head of the pancreas. The biopsy is shown. What is the most common precursor lesion of this tumor?",
    "correct": "Pancreatic intraepithelial neoplasia",
    "wrong": [
     {
@@ -659,7 +763,7 @@
      "why": "This is almost always benign and is not a precursor of adenocarcinoma."
     }
    ],
-   "why": "Obstructive jaundice, weight loss and migratory thrombophlebitis (Trousseau syndrome) in a smoker point to pancreatic adenocarcinoma. Most arise from PanIN through stepwise changes in KRAS, CDKN2A/p16, then SMAD4 and TP53.",
+   "why": "The biopsy shows groups of large atypical cells and poorly formed glands that invade a dense stroma. This is pancreatic adenocarcinoma. Jaundice and migratory thrombophlebitis (Trousseau syndrome) fit. Most arise from PanIN through stepwise changes in KRAS, CDKN2A/p16, then SMAD4 and TP53.",
    "key": "Pancreatic carcinoma: smoking, head 60%, Trousseau syndrome, PanIN precursor, KRAS first.",
    "slides": [
     93,
@@ -667,7 +771,8 @@
     95,
     96,
     97,
-    99
+    99,
+    98
    ],
    "tag": "asked",
    "past": [
@@ -676,8 +781,161 @@
     "pr-path3-p086-q114",
     "pr-path1-p049-q13"
    ],
-   "note": "Slide 99 says CEA and CA 19-9 are useful for screening. They are not recommended to screen people without symptoms (USPSTF); CA 19-9 is mainly used to follow treatment."
+   "note": "Slide 99 says CEA and CA 19-9 are useful for screening. They are not recommended to screen people without symptoms (USPSTF); CA 19-9 is mainly used to follow treatment.",
+   "pics": [
+    {
+     "f": "s098a",
+     "cap": "Biopsy of the pancreatic mass, H&E"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 55-year-old man has 3 days of severe epigastric pain going through to the back. The skin of his back and flank is shown. What is this sign called?",
+   "correct": "Grey Turner sign",
+   "wrong": [
+    {
+     "t": "Cullen sign",
+     "why": "This is the same type of bruising, but around the umbilicus."
+    },
+    {
+     "t": "Murphy sign",
+     "why": "This is a stop in breathing in when the gallbladder is pressed, seen in acute cholecystitis."
+    },
+    {
+     "t": "Trousseau sign",
+     "why": "This is hand spasm in low calcium. Trousseau syndrome is migratory thrombophlebitis in pancreatic cancer."
+    }
+   ],
+   "why": "The picture shows a large dark bruise over the flank. Blood and enzymes from a necrotic, bleeding pancreas track to the skin of the flank. It is a sign of severe hemorrhagic pancreatitis. Diagnosis needs a raised amylase or lipase.",
+   "key": "Flank bruise = Grey Turner; bruise around the umbilicus = Cullen. Both suggest severe pancreatitis.",
+   "slides": [
+    73,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p091-q125"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s073b",
+     "cap": "Skin of the back and flank"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 48-year-old man dies of severe acute pancreatitis. The microscopy of the edge of his pancreas is shown. Which process has damaged the large pale round cells on the right side?",
+   "correct": "Fat necrosis",
+   "wrong": [
+    {
+     "t": "Caseous necrosis",
+     "why": "This is seen in tuberculosis, with granulomas and a cheese-like centre."
+    },
+    {
+     "t": "Fibrinoid necrosis",
+     "why": "This affects the walls of blood vessels, as in vasculitis or malignant hypertension."
+    },
+    {
+     "t": "Coagulative necrosis",
+     "why": "This is typical of an infarct, for example in the heart or kidney, where cell outlines remain."
+    }
+   ],
+   "why": "The large pale round cells on the right are fat cells that have lost their nuclei. This is fat necrosis. The centre shows necrosis of the pancreatic tissue itself. In acute pancreatitis the enzymes are activated too early and digest the gland, and lipase attacks the fat.",
+   "key": "Acute pancreatitis: autodigestion, with fat necrosis from lipase and hemorrhage.",
+   "slides": [
+    68,
+    69,
+    70,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s072a",
+     "cap": "Pancreas and the fat around it, H&E"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 45-year-old woman has her gallbladder removed. It contains stones. The microscopy of the mucosa is shown. Which clinical picture best fits this section?",
+   "correct": "One day of severe pain with fever",
+   "wrong": [
+    {
+     "t": "Years of mild pain after fatty meals",
+     "why": "This suggests chronic cholecystitis, with fibrosis, thick muscle and lymphocytes."
+    },
+    {
+     "t": "Stones found by chance, no pain",
+     "why": "Most stones cause no symptoms, and then the mucosa is not full of neutrophils."
+    },
+    {
+     "t": "Months of weight loss with a mass",
+     "why": "This suggests carcinoma, with atypical glands that invade the wall."
+    }
+   ],
+   "why": "The section shows many cells with segmented nuclei between and under the epithelial cells. These are neutrophils, so the inflammation is acute. The vessels are also congested. In acute calculous cholecystitis a stone blocks the neck or cystic duct in 90% of cases, with severe pain, fever and leukocytosis.",
+   "key": "Neutrophils in the gallbladder wall = acute cholecystitis; lymphocytes and fibrosis = chronic.",
+   "slides": [
+    52,
+    55,
+    56
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p020-q1",
+    "pr-path3-p017-q16"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Gallbladder mucosa, H&E"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 60-year-old man has jaundice, itching and pale stools for 3 weeks from a blocked bile duct. His liver biopsy is shown. What is the brown-yellow material inside the hepatocytes?",
+   "correct": "Bile pigment",
+   "wrong": [
+    {
+     "t": "Iron pigment",
+     "why": "Iron (hemosiderin) builds up in hemochromatosis, not in bile duct obstruction."
+    },
+    {
+     "t": "Copper deposits",
+     "why": "Copper builds up in Wilson disease, usually in young people."
+    },
+    {
+     "t": "Wear-and-tear pigment",
+     "why": "Lipofuscin is seen in normal old livers and does not cause jaundice."
+    }
+   ],
+   "why": "The hepatocytes are swollen and contain clumps of brown-yellow pigment. When bile cannot flow out, it builds up in the hepatocytes and in dilated canaliculi. This is the typical look of cholestasis. Kupffer cells can also take up the pigment.",
+   "key": "Cholestasis on H&E = brown-yellow bile pigment in swollen hepatocytes and canaliculi.",
+   "slides": [
+    12,
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p081-q103"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s014b",
+     "cap": "Liver biopsy, H&E"
+    }
+   ]
   }
  ],
- "max_n": 21
+ "max_n": 25
 }

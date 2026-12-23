@@ -126,24 +126,24 @@
   },
   {
    "n": 5,
-   "stem": "A 71-year-old man with known prostate cancer has new pain in his back and ribs. His PSA is rising. His doctor wants to look at the whole skeleton for spread of the disease. Which nuclear medicine study is the usual choice?",
-   "correct": "Whole-body bone scan",
+   "stem": "A 71-year-old man with known prostate cancer has new pain in his back and ribs. His PSA is rising. A technetium scan of his whole skeleton is shown, from the front and from the back. What does it show?",
+   "correct": "Multiple bone metastases",
    "wrong": [
     {
-     "t": "Renal DMSA scan",
-     "why": "DMSA shows the renal cortex and is used for renal scars."
+     "t": "Normal tracer distribution",
+     "why": "In a normal bone scan the uptake is even and the same on both sides, without separate dark spots."
     },
     {
-     "t": "Cardiac MUGA scan",
-     "why": "MUGA measures the ejection fraction of the heart."
+     "t": "Arthritis of large joints",
+     "why": "The uptake would be at the joints on both sides, not in the ribs and in single vertebrae."
     },
     {
-     "t": "Lung ventilation scan",
-     "why": "This is used with a perfusion scan for suspected pulmonary embolism."
+     "t": "Recent single rib fracture",
+     "why": "One fracture gives one dark spot; here there are many, also in the spine, pelvis and femur."
     }
    ],
-   "why": "Prostate cancer often spreads to bone. A bone scan shows the entire skeleton in one study. Metastases appear as many dark spots of increased uptake, mainly in the spine, ribs and pelvis.",
-   "key": "Prostate (or breast) cancer + bone pain = bone scan.",
+   "why": "The bone scan shows many dark spots of increased uptake in the ribs, spine, pelvis and upper femur, without symmetry. Prostate cancer often spreads to bone. A bone scan shows the entire skeleton in one study, so it is the usual nuclear study for this question.",
+   "key": "Prostate (or breast) cancer + bone pain = bone scan; many scattered hot spots = metastases.",
    "slides": [
     21,
     30
@@ -153,11 +153,17 @@
     "g1-p113a",
     "pr-rad3-p037-q58"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Whole-body bone scan, front and back"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 34-year-old woman develops pleuritic chest pain and dyspnoea one week after delivery. The chest X-ray is normal. A lung scan shows several wedge-shaped perfusion defects in both lungs, while the ventilation images are normal. What is the most likely diagnosis?",
+   "stem": "A 34-year-old woman develops pleuritic chest pain and dyspnoea one week after delivery. The chest X-ray is normal. Her lung scan is shown: perfusion on the left, ventilation on the right. What is the most likely diagnosis?",
    "correct": "Pulmonary embolism",
    "wrong": [
     {
@@ -173,7 +179,7 @@
      "why": "Destroyed lung gives matched defects: ventilation and perfusion are both reduced."
     }
    ],
-   "why": "The areas are ventilated but not perfused, so the problem is in the vessels. This V/Q mismatch is the pattern of pulmonary embolism. Airway and lung disease reduce ventilation as well.",
+   "why": "The perfusion images show several defects at the edges of both lungs (arrows), while the ventilation images are normal. The areas are ventilated but not perfused, so the problem is in the vessels. This V/Q mismatch is the pattern of pulmonary embolism.",
    "key": "Perfusion defects + normal ventilation (mismatch) = pulmonary embolism.",
    "slides": [
     22
@@ -183,27 +189,33 @@
     "pr-rad2-p040-q28",
     "pr-rad1-p014-q42"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Lung scan: perfusion (left) and ventilation (right)"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 38-year-old woman has weight loss, palpitations, bulging eyes and a smooth, diffusely enlarged thyroid. TSH is suppressed. A technetium thyroid scan is done to confirm the cause. Which pattern do you expect?",
-   "correct": "Even, increased uptake in both lobes",
+   "stem": "A 38-year-old woman has weight loss and palpitations for 3 months. TSH is suppressed. Her technetium thyroid scan is shown beside a normal scan. What is the most likely diagnosis?",
+   "correct": "Graves' disease",
    "wrong": [
     {
-     "t": "Very low uptake in the whole gland",
-     "why": "This is seen in thyroiditis, where stored hormone leaks out and new uptake is low."
+     "t": "Thyroiditis",
+     "why": "Stored hormone leaks out and the gland takes up almost no tracer."
     },
     {
-     "t": "One hot area with a silent gland",
-     "why": "This is an autonomous (toxic) nodule that suppresses the rest of the gland."
+     "t": "Autonomous nodule",
+     "why": "The scan shows one hot area, and the rest of the gland is silent."
     },
     {
-     "t": "Patchy uptake with several hot areas",
-     "why": "This is the picture of a toxic multinodular goitre."
+     "t": "Multinodular goitre",
+     "why": "The uptake is patchy, with several hot areas."
     }
    ],
-   "why": "Bulging eyes with a smooth diffuse goitre and thyrotoxicosis suggest Graves' disease. The whole gland is stimulated, so the scan shows strong and uniform uptake in both lobes.",
+   "why": "Compared with the normal scan, both lobes are larger and take up much more tracer, and the uptake is even. The whole gland is stimulated. With a low TSH this is Graves' disease; bulging eyes would also support it.",
    "key": "Graves' = diffuse high uptake on the thyroid scan.",
    "slides": [
     23
@@ -213,11 +225,21 @@
     "b4-p021e",
     "b4-p017e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023n",
+     "cap": "Normal thyroid scan, for comparison"
+    },
+    {
+     "f": "s023g",
+     "cap": "The patient's thyroid scan"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 42-year-old woman has palpitations, tremor and a painful, tender thyroid two weeks after a viral illness. Free T4 is high and TSH is low. The thyroid scan shows almost no tracer in the neck. What is the most likely cause?",
+   "stem": "A 42-year-old woman has palpitations and tremor two weeks after a viral illness. Free T4 is high and TSH is low. Her technetium scan of the neck is shown beside a normal scan. What is the most likely cause?",
    "correct": "Thyroiditis",
    "wrong": [
     {
@@ -233,7 +255,7 @@
      "why": "A toxic multinodular goitre shows several patchy hot areas."
     }
    ],
-   "why": "Her hormone level is high, yet the gland takes up almost no tracer. The hormone is leaking from an inflamed gland and is not being newly made. This is thyroiditis.",
+   "why": "The patient's scan shows almost no tracer in the neck, so the gland cannot be seen. Her hormone level is high, but the hormone is leaking from an inflamed gland and is not being newly made. This is thyroiditis, here after a viral illness.",
    "key": "Thyrotoxicosis + absent uptake = thyroiditis.",
    "slides": [
     23
@@ -242,27 +264,76 @@
    "past": [
     "b4-p017e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023n",
+     "cap": "Normal thyroid scan, for comparison"
+    },
+    {
+     "f": "s023t",
+     "cap": "The patient's scan of the neck"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 61-year-old woman has palpitations and heat intolerance. TSH is low. There is a lump on one side of her neck. Her technetium thyroid scan is shown beside a normal scan. What is the most likely diagnosis?",
+   "correct": "Autonomous nodule",
+   "wrong": [
+    {
+     "t": "Thyroiditis",
+     "why": "The whole gland would take up almost no tracer."
+    },
+    {
+     "t": "Graves' disease",
+     "why": "Both lobes would show strong and even uptake."
+    },
+    {
+     "t": "Multinodular goitre",
+     "why": "There would be several hot areas in both lobes."
+    }
+   ],
+   "why": "The patient's scan shows one round hot area on one side, and the rest of the gland is hardly seen. The nodule makes hormone by itself. TSH falls, so the normal thyroid tissue stops working. This is an autonomous (toxic) nodule.",
+   "key": "One hot spot + silent rest of the gland = autonomous nodule.",
+   "slides": [
+    23
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p017e"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s023n",
+     "cap": "Normal thyroid scan, for comparison"
+    },
+    {
+     "f": "s023u",
+     "cap": "The patient's thyroid scan"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 5-year-old girl has had four urinary tract infections with fever. The paediatrician wants to know whether the infections have left scars in the renal cortex. Which study answers this question best?",
-   "correct": "DMSA renal scan",
+   "stem": "A 5-year-old girl has had four urinary tract infections with fever. The paediatrician wants to know whether there are scars. The scan is shown. Which substance was labelled with technetium for this study?",
+   "correct": "DMSA (succimer)",
    "wrong": [
     {
-     "t": "MUGA blood pool scan",
-     "why": "MUGA uses labelled red cells to measure the ejection fraction."
+     "t": "Red blood cells",
+     "why": "Labelled red cells show the heart chambers in a MUGA scan."
     },
     {
-     "t": "FDG PET-CT scan",
-     "why": "FDG shows glucose use and is excreted by the kidneys, so it is not used for renal scars."
+     "t": "Albumin (MAA)",
+     "why": "These particles stay in the small lung vessels and show lung perfusion."
     },
     {
-     "t": "Sulfur colloid scan",
-     "why": "Sulfur colloid shows the reticuloendothelial system, mainly the liver."
+     "t": "Sulfur colloid",
+     "why": "It shows the reticuloendothelial system, mainly the liver."
     }
    ],
-   "why": "DMSA is the tracer for renal cortex imaging. Scars appear as areas of reduced uptake in the outline of the kidney. It also gives the relative function of each kidney.",
+   "why": "The scan shows both kidneys. The outline is irregular with areas of reduced uptake, more on the left: these are cortical scars. DMSA is the tracer for renal cortex imaging. It also gives the relative function of each kidney.",
    "key": "Renal cortex and scars after UTI = DMSA.",
    "slides": [
     24,
@@ -270,27 +341,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Nuclear medicine scan in several views"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 54-year-old woman with breast cancer is receiving doxorubicin. She has mild exertional dyspnoea. Her oncologist wants an accurate ejection fraction before the next cycle. Which nuclear medicine study is designed to measure it?",
-   "correct": "MUGA scan with labelled red cells",
+   "stem": "A 54-year-old woman with breast cancer is receiving doxorubicin. She has mild exertional dyspnoea. A scan is done with labelled red blood cells before the next cycle, as shown. What does this study measure?",
+   "correct": "Ejection fraction of the heart",
    "wrong": [
     {
-     "t": "V/Q scan with labelled albumin",
-     "why": "This looks at lung perfusion and ventilation, for pulmonary embolism."
+     "t": "Perfusion of the heart muscle",
+     "why": "This needs a tracer that enters the muscle (myocardial perfusion SPECT), not labelled red cells."
     },
     {
-     "t": "Bone scan with labelled phosphate",
-     "why": "This looks for bone metastases and gives no information about heart function."
+     "t": "Calcium in the coronary arteries",
+     "why": "This is measured with CT without contrast."
     },
     {
-     "t": "DMSA scan of the renal cortex",
-     "why": "This looks for renal scars and relative kidney function."
+     "t": "Perfusion of both the lungs",
+     "why": "This is shown with labelled albumin particles in a lung scan."
     }
    ],
-   "why": "MUGA is a cardiac blood pool study in which red blood cells are labelled. It measures the ejection fraction. It is used in heart failure, cardiomyopathy and for the cardiotoxicity of chemotherapy.",
+   "why": "The images show bright blood in the heart chambers and the great vessels. This is a MUGA scan, a cardiac blood pool study with labelled red cells. It measures the ejection fraction. It is used in heart failure, cardiomyopathy and for the cardiotoxicity of chemotherapy.",
    "key": "Ejection fraction during cardiotoxic chemotherapy = MUGA.",
    "slides": [
     27,
@@ -298,11 +375,51 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Nuclear medicine scan of the chest in three views"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 63-year-old man has chest pain on exertion. A tracer is injected and SPECT images of the heart are made. The upper row shows a normal heart and the lower row shows his heart. What do the gaps in the lower row mean?",
+   "correct": "Reduced perfusion of the heart muscle",
+   "wrong": [
+    {
+     "t": "Low ejection fraction of the ventricles",
+     "why": "Ejection fraction is measured in a blood pool study (MUGA) with labelled red cells."
+    },
+    {
+     "t": "Calcified plaque in the coronaries",
+     "why": "Calcium is seen on CT, not on a tracer study."
+    },
+    {
+     "t": "Fluid collected around the heart",
+     "why": "Echocardiography is used to look for pericardial fluid."
+    }
+   ],
+   "why": "In the upper row the tracer fills the whole wall of the left ventricle, like a full ring. In the lower row parts of the wall are missing. The tracer goes where the blood goes, so a gap means that this part of the heart muscle gets too little blood. This study is myocardial perfusion SPECT.",
+   "key": "Myocardial perfusion SPECT: gap in the ring = poorly perfused muscle.",
+   "slides": [
+    34,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Heart SPECT: normal (upper row) and the patient (lower row)"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 49-year-old woman with type 1 diabetes for 30 years has early fullness, bloating and vomiting of old food. Endoscopy shows no obstruction. After a radiolabelled meal, much of the activity is still in the stomach at 4 hours. What is the diagnosis?",
+   "stem": "A 49-year-old woman with type 1 diabetes for 30 years has early fullness, bloating and vomiting of old food. Endoscopy shows no obstruction. After a radiolabelled meal, images are taken at 0, 60, 120 and 240 minutes, as shown. What is the diagnosis?",
    "correct": "Gastroparesis",
    "wrong": [
     {
@@ -318,34 +435,40 @@
      "why": "Endoscopy would show the ulcer, and an ulcer alone does not explain this scan."
     }
    ],
-   "why": "The gastric emptying study follows a radiolabelled meal over time. By 4 hours the stomach should be almost empty. Long retention with no obstruction means slow emptying, which is gastroparesis, common in long-standing diabetes.",
+   "why": "The images show the meal in the stomach, and at 240 minutes a lot of activity is still there. By 4 hours the stomach should be almost empty. Long retention with no obstruction means slow emptying, which is gastroparesis, common in long-standing diabetes.",
    "key": "Labelled meal still in the stomach at 4 hours = gastroparesis.",
    "slides": [
     26
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Images after a radiolabelled meal"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 57-year-old woman has primary hyperparathyroidism. On flat (planar) tracer images there is a faint spot low in the neck, but its exact position is not clear. The team performs SPECT-CT before surgery. What does SPECT-CT add?",
-   "correct": "Three-dimensional localisation of the spot",
+   "stem": "A 57-year-old woman has high calcium and high parathyroid hormone. On flat (planar) tracer images there is a faint spot low in the neck. The study shown is then done before surgery. What is the main advantage of this study over planar images?",
+   "correct": "Exact position of the spot in three planes",
    "wrong": [
     {
      "t": "Direct measurement of the hormone level",
      "why": "Parathyroid hormone is measured in blood, not by imaging."
     },
     {
-     "t": "Imaging that needs no radioactive tracer",
-     "why": "SPECT still depends on gamma rays from an injected tracer."
+     "t": "Detection of positrons, not gamma rays",
+     "why": "Positron emitters such as F-18 are used in PET, not in SPECT."
     },
     {
-     "t": "Detection of positrons instead of gamma rays",
-     "why": "Positron emitters such as F-18 are used in PET, not in SPECT."
+     "t": "Imaging without any radioactive tracer",
+     "why": "SPECT still depends on gamma rays from an injected tracer."
     }
    ],
-   "why": "In SPECT a gamma camera rotates around the patient and gives axial, coronal and sagittal images. Adding CT shows the anatomy at the same place. This is useful when the exact position of the uptake matters, as in a parathyroid adenoma.",
+   "why": "The images show the same coloured spot low in the neck, beside the trachea, in axial, coronal and sagittal planes, together with the CT anatomy. It is a parathyroid adenoma. In SPECT a gamma camera rotates around the patient, and CT adds the exact anatomy for the surgeon.",
    "key": "SPECT = rotating gamma camera, 3 planes; add CT for exact anatomy.",
    "slides": [
     29,
@@ -354,30 +477,45 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "SPECT-CT, axial"
+    },
+    {
+     "f": "s031b",
+     "cap": "SPECT-CT, coronal"
+    },
+    {
+     "f": "s031c",
+     "cap": "SPECT-CT, sagittal"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 26-year-old man has a new diagnosis of Hodgkin lymphoma in a cervical lymph node. Before treatment, the team wants to stage the disease in the whole body and later compare it with the response to chemotherapy. Which imaging is most suitable?",
+   "stem": "A 26-year-old man has Hodgkin lymphoma. The same imaging study was done before treatment (left) and after chemotherapy (right), as shown. The arrows mark the left side of the neck. Which study is this?",
    "correct": "FDG PET-CT",
    "wrong": [
     {
      "t": "Bone scan",
-     "why": "It shows bone turnover and would miss most nodal and soft-tissue disease."
+     "why": "The skeleton would be the main thing seen, and the brain and the heart would not be dark."
     },
     {
      "t": "MUGA scan",
-     "why": "It gives the ejection fraction, which may be needed for drug safety but not for staging."
+     "why": "It shows only the blood in the heart, to measure the ejection fraction."
     },
     {
-     "t": "Neck ultrasound",
-     "why": "It shows only the neck nodes and cannot stage the chest, abdomen or marrow."
+     "t": "Iodine scan",
+     "why": "It shows thyroid tissue and thyroid cancer; the brain and the liver would not look like this."
     }
    ],
-   "why": "FDG PET-CT images the whole body and shows metabolically active disease. It is used for staging and for restaging after therapy. When treatment works, the hot nodes disappear on the next scan.",
-   "key": "Lymphoma staging and response = FDG PET-CT.",
+   "why": "The images show strong uptake in the brain, kidneys and bladder, which is normal for FDG. The dark lymph nodes on the left image (arrow) are active lymphoma, and they are gone on the right image. FDG PET-CT is used for staging and for restaging after therapy.",
+   "key": "Lymphoma staging and response = FDG PET-CT (brain, kidneys and bladder are normally dark).",
    "slides": [
     41,
+    43,
     44,
     45
    ],
@@ -385,7 +523,13 @@
    "past": [
     "pr-rad4-p044-q61"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Whole-body images before (left) and after (right) treatment"
+    }
+   ]
   },
   {
    "n": 14,
@@ -414,11 +558,17 @@
    "past": [
     "pr-rad2-p033-q7"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s043a",
+     "cap": "Normal FDG distribution: liver, kidneys and bladder, and here the left ventricle; the lungs are clear"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 66-year-old smoker has a 2 cm lung nodule. After injection of 18F-FDG, the nodule is much brighter than the normal tissue around it. Which property of the tumour cells explains this finding?",
+   "stem": "A 66-year-old smoker has a lung mass. CT, PET and fused images after injection of 18F-FDG are shown. Which property of the tumour cells explains the dark spot on the PET image?",
    "correct": "Higher uptake of a glucose analogue",
    "wrong": [
     {
@@ -434,20 +584,62 @@
      "why": "Iodine uptake is used in thyroid imaging and therapy."
     }
    ],
-   "why": "FDG is fluorine-18 attached to a glucose analogue. Metabolically active cells, such as cancer cells, take up more of it than normal cells. PET therefore shows metabolism, often before anatomy changes.",
+   "why": "The PET image shows a very dark spot, which lies in the mass on the fused image. FDG is fluorine-18 attached to a glucose analogue. Metabolically active cells, such as cancer cells, take up more of it than normal cells. PET therefore shows metabolism, often before anatomy changes.",
    "key": "FDG = radioactive glucose analogue; active (cancer) cells take more.",
    "slides": [
     36,
     42,
-    44
+    44,
+    46
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "CT (left), PET (middle) and fused PET-CT (right)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "The three pictures show the same patient on the same day. The left one was made with X-rays, the middle one with 18F-FDG, and the right one was made from the other two. What is the main benefit of the right picture?",
+   "correct": "It shows exactly where the uptake lies",
+   "wrong": [
+    {
+     "t": "It shows disease without any radiation",
+     "why": "Both parts use radiation: X-rays in CT and positrons in PET."
+    },
+    {
+     "t": "It shows how fast the blood is flowing",
+     "why": "Flow is studied with Doppler ultrasound or perfusion tracers."
+    },
+    {
+     "t": "It shows the uptake of a second tracer",
+     "why": "Only one tracer was given; the left picture is CT and needs no tracer."
+    }
+   ],
+   "why": "The left picture is CT and shows the anatomy. The middle picture is PET and shows the metabolism, but it is hard to say in which organ a spot lies. In the fused PET-CT both are put together, so the abnormal uptake can be localised precisely.",
+   "key": "PET = function, CT = structure, fusion = exact localisation.",
+   "slides": [
+    36,
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Three whole-body images of the same patient"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 68-year-old woman has had fever, fatigue and weight loss for 6 weeks. Cultures and CT are negative. FDG PET-CT shows smooth, linear increased activity along the walls of the aorta and the subclavian arteries. What is the most likely diagnosis?",
+   "stem": "A 68-year-old woman has had fever, fatigue and weight loss for 6 weeks. Blood cultures and CT are negative. Her FDG PET-CT is shown. What is the most likely diagnosis?",
    "correct": "Large vessel vasculitis",
    "wrong": [
     {
@@ -463,7 +655,7 @@
      "why": "Lymphoma shows uptake in enlarged lymph nodes, not in arterial walls."
     }
    ],
-   "why": "The uptake follows the walls of the aorta and its large branches, so the arterial wall is inflamed. This is large vessel vasculitis. FDG PET-CT is useful in fever of unknown origin because active inflammation also takes up FDG.",
+   "why": "The images show long, smooth lines of high uptake along the aorta and its large branches. The uptake follows the vessel walls, so the walls are inflamed: large vessel vasculitis. FDG PET-CT is useful in fever of unknown origin because active inflammation also takes up FDG.",
    "key": "FUO + FDG uptake along the aortic wall = large vessel vasculitis.",
    "slides": [
     41,
@@ -471,27 +663,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "FDG PET (A-C) and fused PET-CT (D, E)"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 23-year-old man has drug-resistant focal epilepsy and is being assessed for surgery. A brain perfusion tracer is injected during a seizure (ictal study). What finding would mark the place where the seizures start?",
-   "correct": "A focal area of increased perfusion",
+   "stem": "A 23-year-old man has drug-resistant epilepsy and is being assessed for surgery. A brain perfusion tracer is injected during a seizure. The scan (A) and its fusion with MRI (C) are shown. What does the red and white area on the left side of the pictures mean?",
+   "correct": "High perfusion at the seizure focus",
    "wrong": [
     {
-     "t": "A focal area of absent perfusion",
-     "why": "Absent perfusion suggests an infarct, not an active seizure focus."
+     "t": "Low perfusion at the seizure focus",
+     "why": "This is seen between seizures; red and white mean high uptake, and the tracer was given in a seizure."
     },
     {
-     "t": "A global decrease in cortical perfusion",
-     "why": "This suggests a diffuse process and does not localise a focus."
+     "t": "Normal perfusion of the temporal lobe",
+     "why": "Normal perfusion is about the same on both sides; here one side is much hotter."
     },
     {
-     "t": "A symmetrical loss in both parietal lobes",
-     "why": "This pattern is typical of Alzheimer's disease."
+     "t": "Absent perfusion after an old infarct",
+     "why": "An infarct gives an area without tracer, a cold area."
     }
    ],
-   "why": "During a seizure the neurons at the focus are very active and need more blood. An ictal perfusion scan therefore shows a hot area at the seizure focus. It can be fused with MRI to plan surgery.",
+   "why": "The scan shows one hot area on one side of the brain. During a seizure the neurons at the focus are very active and need more blood. So an ictal perfusion scan shows a hot area where the seizure starts. The fusion with MRI helps to plan surgery.",
    "key": "Ictal perfusion scan: seizure focus is hot.",
    "slides": [
     32,
@@ -501,11 +699,60 @@
    "past": [
     "pr-rad3-p031-q33"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Brain perfusion scan (A) and fusion with MRI (C)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 74-year-old woman has had slowly increasing memory loss for 3 years and now gets lost near her home. Her brain scan with a tracer is shown beside a normal scan. Red means high uptake, and blue means low uptake. What is the most likely diagnosis?",
+   "correct": "Alzheimer's disease",
+   "wrong": [
+    {
+     "t": "Temporal seizure focus",
+     "why": "There would be one hot area on one side, if the tracer is given during the seizure."
+    },
+    {
+     "t": "Acute ischaemic stroke",
+     "why": "There would be a cold area in the region of one artery, with a sudden start."
+    },
+    {
+     "t": "Normal brain ageing",
+     "why": "The two scans would look about the same, and she would not get lost near home."
+    }
+   ],
+   "why": "Compared with the normal scan, the patient has clearly lower uptake in the parietal and temporal areas on both sides, while the back of the brain is still red. With slow memory loss this fits Alzheimer's disease. Mild cognitive impairment lies between the two.",
+   "key": "Memory loss + low uptake in both parietal and temporal lobes = Alzheimer's disease.",
+   "slides": [
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Normal brain scan, for comparison"
+    },
+    {
+     "f": "s032b",
+     "cap": "The patient's brain scan"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s032c",
+     "cap": "Normal, mild cognitive impairment and Alzheimer's disease"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 74-year-old man has metastatic prostate cancer. A Ga-68 PSMA scan shows strong uptake in all his metastases. He is then treated with Lu-177 PSMA, which goes to the same targets. What is the name of this approach?",
+   "stem": "A 74-year-old man has metastatic prostate cancer. Image A was made with Ga-68 PSMA. He was then treated with Lu-177 PSMA, which goes to the same targets, and the images in B were made during the treatment. What is the name of this approach?",
    "correct": "Theranostics",
    "wrong": [
     {
@@ -521,7 +768,7 @@
      "why": "This only overlays two scans, such as PET and CT, and does not treat."
     }
    ],
-   "why": "The same target molecule (PSMA) is used twice with different radioactive atoms: Ga-68 to find the disease and Lu-177 to treat it. Combining diagnosis and therapy in this way is theranostics. It delivers radiation to tumour cells and spares healthy tissue.",
+   "why": "Image A shows many metastases that take up PSMA, and in the images in B they slowly disappear. The same target molecule is used twice with different radioactive atoms: Ga-68 to find the disease and Lu-177 to treat it. Combining diagnosis and therapy in this way is theranostics. It spares healthy tissue.",
    "key": "Same target, two radionuclides: one to see (Ga-68), one to treat (Lu-177) = theranostics.",
    "slides": [
     48,
@@ -530,8 +777,14 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "Whole-body images before (A) and during (B) the treatment"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 22
 }

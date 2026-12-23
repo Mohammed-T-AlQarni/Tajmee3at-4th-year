@@ -161,39 +161,6 @@
    "note": ""
   },
   {
-   "n": 6,
-   "stem": "A 62-year-old woman with breast cancer has a bone scan after injection of a radioactive tracer. It shows increased uptake in two ribs. She fell on that side one month ago, so an X-ray of the ribs is requested to explain the uptake. Which limitation of nuclear medicine makes the extra X-ray necessary?",
-   "correct": "Low specificity",
-   "wrong": [
-    {
-     "t": "Low sensitivity",
-     "why": "The opposite: nuclear medicine is very sensitive for abnormalities, so it finds them early."
-    },
-    {
-     "t": "Lack of functional data",
-     "why": "Showing function is a strength of nuclear medicine (for example PET and cardiac scans)."
-    },
-    {
-     "t": "Lack of radiation",
-     "why": "It uses radiation from the injected tracer, and the dose can be high."
-    }
-   ],
-   "why": "Uptake shows that something is abnormal but not what it is: a healing fracture and a metastasis can both take up the tracer. Nuclear medicine has high sensitivity but low specificity and poor contrast resolution. The gamma camera receives photons from the injected radioactive substance.",
-   "key": "Nuclear medicine: high sensitivity, low specificity; image comes from a gamma camera.",
-   "slides": [
-    24,
-    25,
-    26
-   ],
-   "tag": "similar",
-   "past": [
-    "pr-rad1-p007-q16",
-    "pr-rad1-p007-q19",
-    "pr-rad1-p008-q21"
-   ],
-   "note": ""
-  },
-  {
    "n": 7,
    "stem": "A worker is exposed to radiation several times in an industrial plant. The doctor explains that most possible effects appear only above a threshold dose, but one is a matter of chance and has no safe threshold. Which effect does the doctor mean?",
    "correct": "Lymphoma",
@@ -255,28 +222,29 @@
   },
   {
    "n": 9,
-   "stem": "A 55-year-old man has an upper gastrointestinal study. The radiologist wants an agent that absorbs more X-rays than soft tissue, so that the lumen looks white on the film. Which agent should be used?",
-   "correct": "Barium sulphate",
+   "stem": "A 55-year-old woman has a sudden severe headache. A catheter is passed into her left internal carotid artery, and the picture shown is taken. Which agent was injected to make the vessels visible?",
+   "correct": "Iodinated contrast",
    "wrong": [
     {
+     "t": "Barium sulphate",
+     "why": "It is also a positive agent, but it is used only in the bowel and must not enter a vessel."
+    },
+    {
      "t": "Carbon dioxide",
-     "why": "CO2 is a negative agent; it looks dark because X-rays pass through it easily."
+     "why": "It is a negative agent, and it is not used in the arteries of the brain."
     },
     {
      "t": "Plain water",
-     "why": "The lecture lists water with the negative agents."
-    },
-    {
-     "t": "Room air",
-     "why": "Air is a negative agent; it is used to distend the bowel in double contrast studies."
+     "why": "It is listed with the negative agents and would not show the arteries."
     }
    ],
-   "why": "Positive agents look white: barium sulphate (non-iodinated) and the iodinated agents. Negative agents are air, CO2 and water. A double contrast barium enema uses both: barium coats the wall and air distends the lumen.",
-   "key": "Positive = barium and iodine. Negative = air, CO2, water.",
+   "why": "The picture is a cerebral angiogram: the carotid artery and its branches are filled with contrast. Iodinated agents are used for arteries, veins, the urinary tract and the uterus. Positive agents absorb more X-rays than soft tissue. The vessels look black here only because the picture is inverted (subtraction).",
+   "key": "Positive = iodine (vessels, urinary tract, uterus) and barium (bowel). Negative = air, CO2, water.",
    "slides": [
     43,
     44,
-    49
+    45,
+    46
    ],
    "tag": "asked",
    "past": [
@@ -285,37 +253,51 @@
     "pr-rad4-p008-q15",
     "pr-rad4-p013-q28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Lateral picture of the head after injection of contrast"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 26-year-old man has chronic diarrhoea and weight loss, and disease of the terminal ileum is suspected. He drinks barium, and films are taken at intervals until the barium reaches the caecum. What is the name of this study?",
-   "correct": "Barium follow-through",
+   "stem": "A 58-year-old man has iron deficiency anaemia and a change in bowel habit. He does not want a colonoscopy, so an X-ray study is done. One picture of the study is shown. What is the name of this study?",
+   "correct": "Double-contrast enema",
    "wrong": [
     {
-     "t": "Double-contrast enema",
-     "why": "Barium is given through the rectum to study the large bowel."
-    },
-    {
-     "t": "Oesophageal swallow",
-     "why": "This study looks at the oesophagus only."
+     "t": "Barium follow-through",
+     "why": "Barium is taken by mouth and followed through the small bowel to the caecum."
     },
     {
      "t": "Upper GI barium meal",
-     "why": "This study is for the stomach and stops before the small bowel is followed."
+     "why": "This study is for the stomach, in the left upper abdomen."
+    },
+    {
+     "t": "Oesophageal swallow",
+     "why": "This study looks at the oesophagus, in the chest."
     }
    ],
-   "why": "The barium is taken by mouth and followed through the small bowel to the caecum, so this is a follow-through. The name of each barium study tells you the part examined: swallow for oesophagus, meal for stomach, enema for large bowel.",
+   "why": "The picture shows the large bowel with its haustra. Some parts are white, filled with barium, and other parts have a thin white wall and are filled with air. Barium coats the wall and air distends the lumen: a double contrast barium enema. The name of each barium study tells you the part examined.",
    "key": "Swallow = oesophagus, meal = stomach, follow-through = small bowel, enema = colon.",
    "slides": [
-    47
+    47,
+    48,
+    49
    ],
    "tag": "similar",
    "past": [
     "pr-rad3-p017-q9",
     "pr-rad3-p020-q9"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Abdominal X-ray with contrast"
+    }
+   ]
   },
   {
    "n": 11,
@@ -349,7 +331,7 @@
   },
   {
    "n": 12,
-   "stem": "A 30-year-old man has a routine erect chest X-ray. He stands with the front of his chest against the detector and his hands on his hips. The heart size on the film is close to its true size. Where was the X-ray tube?",
+   "stem": "A 30-year-old man has a routine erect chest X-ray. The photograph shows his position in front of the detector. The heart size on the film is close to its true size. Where is the X-ray tube?",
    "correct": "Behind the patient",
    "wrong": [
     {
@@ -365,7 +347,7 @@
      "why": "A tube at the side gives a lateral view, not a frontal one."
     }
    ],
-   "why": "The chest touches the detector, so the beam enters from the back and leaves from the front: a PA (posteroanterior) view. The heart is near the detector and is magnified less. In an AP film the tube is in front and the heart looks larger.",
+   "why": "The photograph shows the front of the chest against the detector, so the beam enters from the back and leaves from the front: a PA (posteroanterior) view. The heart is near the detector and is magnified less. In an AP film the tube is in front and the heart looks larger.",
    "key": "PA: tube behind, chest on detector, true heart size. AP: tube in front, heart looks big.",
    "slides": [
     9,
@@ -378,27 +360,33 @@
     "pr-rad1-p017-q51",
     "pr-rad1-p020-q61"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Position of the patient at the detector"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 48-year-old man has a PA erect chest X-ray before surgery. Both diaphragms are high, the lung bases look crowded and hazy, and the heart looks wide. The medial ends of the clavicles are equally far from the midline, and the thoracic disc spaces are just visible behind the heart. A repeat film is normal. What was wrong with the first film?",
+   "stem": "A 70-year-old woman with a pacemaker has two chest X-rays on the same day. The first film (1) suggests disease at the right lung base, but the repeat film (2) is clear. The arrows mark the right base. What was wrong with the first film?",
    "correct": "Poor inspiration",
    "wrong": [
     {
-     "t": "Patient rotation",
-     "why": "The clavicles are equally far from the midline, so the patient was centred."
+     "t": "Low penetration",
+     "why": "The whole film would be too white, and the base would not become clear only by a lower diaphragm."
     },
     {
-     "t": "Low penetration",
-     "why": "Disc spaces just visible through the heart mean the exposure was correct."
+     "t": "Patient rotation",
+     "why": "Rotation changes the distance between the clavicles and the midline; it does not lift the diaphragm."
     },
     {
      "t": "AP projection",
-     "why": "The film was a PA view; AP also enlarges the heart but would not explain the high diaphragms."
+     "why": "AP enlarges the heart, but it does not explain the high diaphragm and the crowded base."
     }
    ],
-   "why": "An expiratory film shows high diaphragms, crowded lung bases and a heart that looks bigger than it is. It can be mistaken for basal disease or cardiomegaly. A good film is PA, erect, in full inspiration, centred and correctly exposed.",
+   "why": "On film 1 the diaphragm is higher, the right base looks crowded and hazy, and the heart looks wider. On film 2 the lungs are longer and the base is clear. Film 1 was taken in expiration. It can be mistaken for basal disease or cardiomegaly. A good film is PA, erect, in full inspiration, centred and correctly exposed.",
    "key": "Expiratory film = high diaphragm, crowded bases, falsely big heart.",
    "slides": [
     61,
@@ -410,11 +398,91 @@
    "past": [
     "pr-rad1-p029-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s062a",
+     "cap": "Film 1"
+    },
+    {
+     "f": "s062b",
+     "cap": "Film 2, some minutes later"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 40-year-old woman has a chest X-ray. The film is shown. The vertical line marks the midline, and the horizontal arrows reach to the medial ends of the clavicles. What is the problem with this film?",
+   "correct": "The patient is rotated",
+   "wrong": [
+    {
+     "t": "The film is overexposed",
+     "why": "The lungs would be black, and the vertebrae would be clearly seen through the heart."
+    },
+    {
+     "t": "The film is underexposed",
+     "why": "The film would be too white, and the spine could not be seen behind the heart."
+    },
+    {
+     "t": "The breath is not deep",
+     "why": "The diaphragm would be high and the bases crowded; here the lungs are well filled."
+    }
+   ],
+   "why": "The X-ray shows that the two arrows are not equal: one clavicle is farther from the midline than the other. So the patient is not centred. In a well-centred film the medial ends of the clavicles are equally far from the midline. Rotation can make one lung look darker and change the heart shape.",
+   "key": "Centred film = medial ends of the clavicles at equal distance from the midline.",
+   "slides": [
+    61,
+    64,
+    65
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 33-year-old man has a chest X-ray for a cough. The radiographer looks at the film shown and decides to repeat it. What is the reason?",
+   "correct": "Too much exposure",
+   "wrong": [
+    {
+     "t": "Too little exposure",
+     "why": "The film would be too white, and the spine would not be seen through the heart."
+    },
+    {
+     "t": "Poor inspiration",
+     "why": "The diaphragm would be high with crowded bases; here the lungs are long."
+    },
+    {
+     "t": "Supine position",
+     "why": "The heart and the upper vessels would look wider; it does not make the lungs black."
+    }
+   ],
+   "why": "The film shows very black lungs without visible vessels, and the vertebrae are clearly seen through the heart. It is overexposed, so small lung lesions can be missed. On a good PA film, the disc spaces are only just visible through the heart, and the lung vessels can be seen.",
+   "key": "Overexposed = too black, spine very clear; underexposed = too white, no spine behind the heart.",
+   "slides": [
+    61,
+    67,
+    68
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s068b",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 20-year-old woman has fever, cough and chest pain for three days. Her PA chest X-ray shows an opacity in the lower half of the right lung. The right heart border cannot be seen, but the right diaphragm is sharp. Where is the consolidation?",
+   "stem": "A 20-year-old woman has fever, cough and chest pain for three days. Her PA chest X-ray is shown. Look at the right heart border and the right diaphragm. Where is the consolidation?",
    "correct": "Right middle lobe",
    "wrong": [
     {
@@ -430,23 +498,71 @@
      "why": "The lingula touches the left heart border, not the right."
     }
    ],
-   "why": "This is the silhouette sign: a border disappears when an opacity of the same density touches it. The right middle lobe lies against the right heart border. The right lower lobe lies against the diaphragm, which is still sharp here.",
+   "why": "The X-ray shows an opacity in the right mid and lower zone. The right heart border is lost, but the right diaphragm is sharp. This is the silhouette sign: a border disappears when an opacity of the same density touches it. The right middle lobe lies against the right heart border.",
    "key": "Right heart border lost = middle lobe; diaphragm lost = lower lobe; left heart border lost = lingula.",
    "slides": [
     70,
     75,
     79,
-    90
+    90,
+    92
    ],
    "tag": "asked",
    "past": [
     "pr-rad1-p027-q8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s079a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s070a",
+     "cap": "The right middle lobe (RML) on the PA and lateral views"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "The blue area on these PA and lateral chest X-rays covers one lobe of the lung. The front of the chest is on the right side of the lateral picture. Which lobe is it?",
+   "correct": "Right lower lobe",
+   "wrong": [
+    {
+     "t": "Right upper lobe",
+     "why": "It lies at the top, above the horizontal fissure on both views."
+    },
+    {
+     "t": "Right middle lobe",
+     "why": "It lies in front on the lateral view, against the heart, and does not reach the back."
+    },
+    {
+     "t": "Left lower lobe",
+     "why": "It also lies at the back, but on the other side of the PA view."
+    }
+   ],
+   "why": "On the PA view the area lies on the right side and reaches the diaphragm. On the lateral view it lies at the back, behind the oblique fissure. This is the right lower lobe. It touches the diaphragm, so a consolidation here hides the diaphragm and not the right heart border.",
+   "key": "Lower lobe = back and bottom (hides the diaphragm); middle lobe = front (hides the right heart border).",
+   "slides": [
+    70,
+    71,
+    74
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "Chest X-ray, PA and lateral views, with one lobe in blue"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A student looks at a normal PA chest X-ray and names, from top to bottom, the structures that form the right border of the mediastinum and heart. Which structure should NOT be on this list?",
+   "stem": "A normal PA chest X-ray is shown. Follow the right border of the mediastinum and heart from top to bottom. Which structure does NOT form a part of this border?",
    "correct": "Aortic arch",
    "wrong": [
     {
@@ -473,27 +589,39 @@
     "pr-rad1-p009-q24",
     "b12-p311a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059b",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s075a",
+     "cap": "The structures that form the borders on the PA view"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 68-year-old man is intubated in the ICU. He suddenly needs more oxygen. The portable chest X-ray shows a white left hemithorax. The trachea and heart are pulled to the left. What is the most likely diagnosis?",
+   "stem": "A 68-year-old man is intubated in the ICU. He suddenly needs more oxygen. He has no fever. His portable chest X-ray is shown. A thick mucus plug is then removed from the left bronchus, and the next film is almost normal. What did the first film show?",
    "correct": "Left lung atelectasis",
    "wrong": [
     {
      "t": "Massive left pleural effusion",
-     "why": "A large effusion also makes the side white, but it pushes the mediastinum to the other side."
-    },
-    {
-     "t": "Extensive left pneumonia",
-     "why": "Pneumonia has no volume loss, so the mediastinum is central or pushed away."
+     "why": "Fluid would hide the diaphragm and push the mediastinum away, and it would not clear after bronchoscopy."
     },
     {
      "t": "Left tension pneumothorax",
-     "why": "Air makes the side black, and the mediastinum is pushed to the opposite side."
+     "why": "Air makes the side black without lung markings, and the mediastinum is pushed away."
+    },
+    {
+     "t": "Extensive left pneumonia",
+     "why": "Pneumonia gives fever and needs days to clear, and it has no volume loss."
     }
    ],
-   "why": "The key is the direction of the shift. In atelectasis there is volume loss, so the mediastinum moves toward the lesion. In pneumonia there is no volume loss and the shift is absent or to the other side. An air bronchogram can be seen in both.",
+   "why": "The X-ray shows a hazy white left lung, mostly in the upper part, while the left diaphragm is still seen. A mucus plug blocked the bronchus, so the air was absorbed and the lung lost volume: atelectasis. With volume loss, the mediastinum can move toward the lesion. In this film the shift is hard to see, so the plug and the fast recovery are the best clues. In pneumonia there is no volume loss, and the shift is absent or to the other side.",
    "key": "White side + shift toward it = collapse. White side + shift away = big effusion.",
    "slides": [
     84,
@@ -505,27 +633,39 @@
     "pr-rad1-p020-q60",
     "pr-rad1-p012-q31"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s084a",
+     "cap": "Portable chest X-ray"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s084b",
+     "cap": "Same film; the small drawing shows how the left upper lobe collapses"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 44-year-old woman has breathlessness for one week. The right lung base is dull on percussion. The erect chest X-ray shows an even white opacity at the right base. It hides the costophrenic angle, and its upper edge is curved and higher at the side. The trachea is central. What is the diagnosis?",
+   "stem": "A 66-year-old man had heart surgery two weeks ago. He now has mild breathlessness, and both lung bases are dull on percussion. His erect PA and lateral films are shown. What is the diagnosis?",
    "correct": "Pleural effusion",
    "wrong": [
     {
      "t": "Lower lobe pneumonia",
-     "why": "It gives a patchy opacity with air bronchogram, not a smooth curved upper edge."
+     "why": "It gives a patchy opacity with air bronchogram, not blunt angles with a smooth curved edge."
     },
     {
      "t": "Lower lobe collapse",
      "why": "It gives volume loss with shift toward the lesion."
     },
     {
-     "t": "Hydropneumothorax",
-     "why": "Here the top of the fluid is a straight horizontal line, because air lies above it."
+     "t": "Pericardial effusion",
+     "why": "It makes the heart shadow wide and round, and the costophrenic angles stay sharp."
     }
    ],
-   "why": "On an erect film, free pleural fluid collects at the bottom, blunts the costophrenic angle and climbs the side wall as a meniscus. The trachea is central because the amount is moderate.",
+   "why": "The films show that both costophrenic angles are blunt, with a white area at the bases that curves up at the side wall. The posterior angle on the lateral view is also filled. On an erect film, free pleural fluid collects at the bottom and climbs the wall as a meniscus.",
    "key": "Blunt costophrenic angle + curved upper edge (meniscus) = pleural effusion.",
    "slides": [
     94,
@@ -538,11 +678,21 @@
     "pr-rad1-p026-q6",
     "pr-rad1-p031-q18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s094a",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s094b",
+     "cap": "Chest X-ray, lateral view"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 23-year-old man is brought in after a chest injury with severe breathlessness. Blood pressure is 80/50 mmHg. The right hemithorax is black without lung markings, with a small collapsed lung at the hilum. The heart and trachea are pushed to the left. What is the diagnosis?",
+   "stem": "A 23-year-old man is brought in after a chest injury with severe breathlessness. Blood pressure is 80/50 mmHg. His chest X-ray is shown. What is the diagnosis?",
    "correct": "Tension pneumothorax",
    "wrong": [
     {
@@ -558,7 +708,7 @@
      "why": "This would pull the heart to the left, but the right side would still have lung markings."
     }
    ],
-   "why": "No lung markings on the right means air in the pleural space. The mediastinum is pushed away and the patient is in shock, so the air is under pressure. This is an emergency that must be decompressed at once.",
+   "why": "The X-ray shows a black right side without lung markings, a small collapsed lung at the hilum, and the heart pushed to the left. So there is air in the pleural space. The mediastinum is pushed away and the patient is in shock, so the air is under pressure. This is an emergency that must be decompressed at once.",
    "key": "Black side, no lung markings, mediastinum pushed away = tension pneumothorax.",
    "slides": [
     96,
@@ -569,11 +719,17 @@
     "pr-rad1-p025-q4",
     "pr-rad1-p035-q26"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s096a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 35-year-old man is ventilated after a road accident. A supine portable chest X-ray shows that the left costophrenic angle is unusually deep and dark compared with the right. No lung edge is seen at the apex. What does this finding suggest?",
+   "stem": "A 35-year-old man is ventilated after a road accident. His supine portable chest X-ray is shown. Compare the two costophrenic angles. What does the finding suggest?",
    "correct": "Left pneumothorax",
    "wrong": [
     {
@@ -589,7 +745,7 @@
      "why": "Air is seen as dark lines along the heart and mediastinum, not in the costophrenic angle."
     }
    ],
-   "why": "When the patient lies flat, pleural air rises to the front and lower part of the chest, not to the apex. This makes the costophrenic angle look deep and black: the deep sulcus sign. It is easy to miss on ICU films.",
+   "why": "The X-ray shows a left costophrenic angle that is unusually deep and dark: the deep sulcus sign. When the patient lies flat, pleural air rises to the front and lower part of the chest, not to the apex. So no lung edge is seen at the apex, and the finding is easy to miss.",
    "key": "Supine film with a deep, dark costophrenic angle (deep sulcus sign) = pneumothorax.",
    "slides": [
     98,
@@ -600,11 +756,17 @@
     "pr-rad1-p009-q25",
     "pr-rad1-p017-q52"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s098a",
+     "cap": "Portable chest X-ray, supine"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 60-year-old man is breathless after pleural fluid was drained from his right chest. The erect film shows a straight horizontal line across the right hemithorax, white below and black without lung markings above. The same level is seen on the lateral view. What is the diagnosis?",
+   "stem": "A 60-year-old man is breathless after pleural fluid was drained from his right chest. His erect PA and lateral films are shown. What is the diagnosis?",
    "correct": "Hydropneumothorax",
    "wrong": [
     {
@@ -620,7 +782,7 @@
      "why": "This is air around the heart and vessels, without a fluid level in the pleural space."
     }
    ],
-   "why": "A straight horizontal level that crosses the hemithorax means fluid and air together in the pleural space. The black area above has no lung markings because it is pleural air. Here air entered during the drainage.",
+   "why": "The films show a straight horizontal line across the right side, white below and black above, and the same level on the lateral view. A straight level in the pleural space means fluid and air together. Here air entered during the drainage.",
    "key": "Straight air-fluid level across the pleural space = hydropneumothorax; curved edge = effusion.",
    "slides": [
     100,
@@ -630,8 +792,163 @@
    "past": [
     "b12-p019b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s100a",
+     "cap": "Chest X-ray, PA and lateral views"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 57-year-old man had heart surgery yesterday. He has mild chest pain, and there is a crackling feeling under the skin of his neck. His chest X-ray is shown. Look closely at the left border of the heart and the aorta. What is the diagnosis?",
+   "correct": "Pneumomediastinum",
+   "wrong": [
+    {
+     "t": "Hydropneumothorax",
+     "why": "There would be a straight air-fluid level across the pleural space."
+    },
+    {
+     "t": "Pleural effusion",
+     "why": "The costophrenic angles would be blunt with a curved upper edge."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "why": "One side would be black without lung markings, and the heart would be pushed away."
+    }
+   ],
+   "why": "The X-ray shows thin dark lines of air along the border of the heart and the aorta, with a thin white line (pleura) beside them. This is air in the mediastinum. It can spread to the neck, which gives the crackling feeling under the skin. The metal wires in the sternum come from the operation.",
+   "key": "Dark air lines along the heart and aorta + crackling in the neck = pneumomediastinum.",
+   "slides": [
+    102,
+    103
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s102a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 52-year-old woman with chronic kidney failure has increasing breathlessness for two weeks. Blood pressure is 110/70 mmHg. Her chest X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Pericardial effusion",
+   "wrong": [
+    {
+     "t": "Pulmonary edema",
+     "why": "The lungs would show shadows around the hila; here they are clear."
+    },
+    {
+     "t": "Pleural effusion",
+     "why": "The fluid would blunt the costophrenic angle and climb the side wall."
+    },
+    {
+     "t": "Mediastinal mass",
+     "why": "It would widen the shadow above the heart; here the upper part is narrow."
+    }
+   ],
+   "why": "The X-ray shows a very large, round heart shadow with a narrow upper part, like a bottle, and the lungs are clear. This is the picture of a large pericardial effusion. Kidney failure is one cause. An enlarged heart can look similar, so echocardiography is the next test.",
+   "key": "Large bottle-shaped heart + clear lungs = pericardial effusion; confirm with echo.",
+   "slides": [
+    104,
+    105
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p008-q23",
+    "pr-rad1-p007-q18"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s104a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 17-year-old boy has breathlessness when he lies flat, and the veins of his neck are swollen. His PA and lateral films are shown. The front of the chest is on the left side of the lateral picture. What is the diagnosis?",
+   "correct": "Anterior mediastinal mass",
+   "wrong": [
+    {
+     "t": "Posterior mediastinal mass",
+     "why": "It would lie beside the spine on the lateral view; here the space in front of the spine is dark."
+    },
+    {
+     "t": "Large pericardial effusion",
+     "why": "It would widen the lower part and not fill the upper space behind the sternum."
+    },
+    {
+     "t": "Large bilateral effusion",
+     "why": "The fluid would fill the costophrenic angles and not the middle of the chest."
+    }
+   ],
+   "why": "The PA film shows a very wide central shadow that bulges on both sides, also above the heart. The lateral film shows that the space behind the sternum is filled up to the top, while the space in front of the spine is free. So the mass lies in the anterior mediastinum. It presses on the big veins and the airway.",
+   "key": "Lateral view: space behind the sternum filled = anterior mass; beside the spine = posterior mass.",
+   "slides": [
+    106,
+    107
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s106a",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s106b",
+     "cap": "Chest X-ray, lateral view"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A 50-year-old woman who has never smoked has a chest X-ray before knee surgery. She has no symptoms. A film from 6 years ago shows the same finding with the same size. PA and lateral views are shown. What is the most likely diagnosis?",
+   "correct": "Pulmonary hamartoma",
+   "wrong": [
+    {
+     "t": "Bronchial carcinoma",
+     "why": "It grows with time and often has an irregular or spiculated edge."
+    },
+    {
+     "t": "Pulmonary abscess",
+     "why": "It is a larger cavity with a wall and an air-fluid level, and the patient has fever."
+    },
+    {
+     "t": "Lobar pneumonia",
+     "why": "It is a wide opacity with air bronchogram and goes away after treatment."
+    }
+   ],
+   "why": "The films show one small, round, dense nodule with a sharp edge beside the left hilum, and it lies in front on the lateral view. It has not changed in 6 years, and she has no risk factors. This fits a benign lesion such as a pulmonary hamartoma.",
+   "key": "Small, sharp, dense nodule with no growth for years = benign, for example hamartoma.",
+   "slides": [
+    82,
+    83
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p013-q36"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s082a",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s082b",
+     "cap": "Chest X-ray, lateral view"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 27
 }

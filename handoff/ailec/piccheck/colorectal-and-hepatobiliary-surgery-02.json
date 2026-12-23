@@ -1,0 +1,12 @@
+{
+ "checked": 5,
+ "blind_correct": 5,
+ "changed": [
+  {
+   "q": 16,
+   "problem": "Stem said \"no previous surgery\" but surgical mesh is visible in the picture; reading as hernia is proven by the picture (two round wall defects)",
+   "fix": "Removed those words from stem, explanation and key point; question kept"
+  }
+ ],
+ "open": []
+}

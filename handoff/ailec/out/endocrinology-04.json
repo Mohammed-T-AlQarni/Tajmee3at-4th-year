@@ -392,7 +392,7 @@
   },
   {
    "n": 13,
-   "stem": "A 50-year-old man had neck radiotherapy 5 years ago. He has numb lips and fingers, and his hand goes into spasm when the BP cuff stays inflated for 3 minutes. PTH is 9 pg/mL (normal 29-85). Which ECG change is most likely?",
+   "stem": "A 50-year-old man had neck radiotherapy 5 years ago. He has numb lips and fingers. The nurse keeps his BP cuff inflated for 3 minutes, and the result is shown. PTH is 9 pg/mL (normal 29-85). Which ECG change is most likely?",
    "correct": "Prolonged QT interval",
    "wrong": [
     {
@@ -408,12 +408,12 @@
      "why": "These are the ECG changes of hypokalemia."
     }
    ],
-   "why": "Spasm of the hand with an inflated cuff is Trousseau sign, a sign of hypocalcemia. Radiation destroyed his parathyroid glands, so PTH is low. Low calcium prolongs the QT interval, and arrhythmias can follow.",
+   "why": "The picture shows carpopedal spasm: the wrist is bent, the fingers are straight and held together, and the thumb is pulled in. This is Trousseau sign, a sign of hypocalcemia. Radiation destroyed his parathyroid glands, so PTH is low. Low calcium prolongs the QT interval, and arrhythmias can follow.",
    "key": "Low calcium = long QT; high calcium = short QT.",
    "slides": [
-    20,
     42,
     46,
+    47,
     50
    ],
    "tag": "asked",
@@ -422,7 +422,13 @@
     "b4-p003c-98",
     "b4-p008a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Left: BP cuff inflated above systolic pressure. Right: the hand after 3 minutes"
+    }
+   ]
   },
   {
    "n": 14,
@@ -481,7 +487,45 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 36-year-old man had a total thyroidectomy yesterday and has tingling around the mouth. The doctor does the test shown in the drawing, and the corner of the mouth twitches on the same side. Which blood results do you expect?",
+   "correct": "Low calcium, high phosphate, low PTH",
+   "wrong": [
+    {
+     "t": "Low calcium, low phosphate, high PTH",
+     "why": "This is vitamin D deficiency, where the parathyroid glands still work and PTH rises."
+    },
+    {
+     "t": "Low calcium, high phosphate, high PTH",
+     "why": "This is renal failure or resistance to PTH (pseudohypoparathyroidism)."
+    },
+    {
+     "t": "High calcium, low phosphate, high PTH",
+     "why": "This is primary hyperparathyroidism, and it does not make the nerves irritable."
+    }
+   ],
+   "why": "The drawing shows tapping over the facial nerve in front of the ear. Twitching of the face on the same side is Chvostek sign, which means hypocalcemia. The parathyroid glands were injured or removed at surgery, so PTH is low, calcium falls and the kidney keeps phosphate.",
+   "key": "Chvostek or Trousseau after thyroidectomy = hypoparathyroidism: Ca low, phosphate high, PTH low.",
+   "slides": [
+    42,
+    46,
+    48,
+    61
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-endocrinology-21"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Drawing of a bedside test"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 16
 }

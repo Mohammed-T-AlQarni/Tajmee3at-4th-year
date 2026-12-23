@@ -100,7 +100,7 @@
   },
   {
    "n": 4,
-   "stem": "A 58-year-old man has slowly worsening vision and hits objects at both sides when he walks. MRI shows a 2.8 cm pituitary mass compressing the optic chiasm. Prolactin, IGF-1, cortisol and thyroid tests are normal. What is the best treatment?",
+   "stem": "A 58-year-old man has slowly worsening vision and hits objects at both sides when he walks. Prolactin, IGF-1, cortisol and thyroid tests are normal. His MRI is shown. What is the best treatment?",
    "correct": "Transsphenoidal resection",
    "wrong": [
     {
@@ -116,47 +116,67 @@
      "why": "Watching is unsafe because the chiasm is already compressed and vision is failing."
     }
    ],
-   "why": "All hormone levels are normal, so this is a nonfunctional macroadenoma. A visual field deficit and a lesion pressing on the chiasm are both indications for surgery. Transsphenoidal resection is the mainstay.",
+   "why": "The MRI shows a large mass that fills the sella and grows upward to the optic chiasm. All hormone levels are normal, so this is a nonfunctional macroadenoma. A visual field deficit and chiasm compression are both indications for surgery, and transsphenoidal resection is the mainstay.",
    "key": "Visual field defect or chiasm compression from a non-prolactin adenoma = transsphenoidal surgery.",
    "slides": [
+    27,
     28
    ],
    "tag": "similar",
    "past": [
     "g3-p029b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Sagittal T1-weighted MRI of the head"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s027b",
+     "cap": "The same MRI with labels: the macroadenoma grows up from the sella toward the chiasm and the third ventricle"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 44-year-old woman with a pituitary macroadenoma develops double vision, drooping of the left eyelid and numbness over the left side of her face. Her visual fields are full. Into which structure has the tumor most likely extended?",
-   "correct": "Cavernous sinus",
+   "stem": "A normal coronal MRI is shown, with the pituitary gland outlined in red. In a 44-year-old woman an adenoma of this gland grows sideways into the area outlined in yellow. Which finding do you expect?",
+   "correct": "Diplopia and ptosis",
    "wrong": [
     {
-     "t": "Optic chiasm",
-     "why": "Upward pressure here gives bitemporal hemianopia, but her visual fields are full."
+     "t": "Bitemporal hemianopia",
+     "why": "This comes from upward growth against the optic chiasm, outlined in green."
     },
     {
-     "t": "Sphenoid sinus",
-     "why": "Inferior extension causes CSF rhinorrhea, not cranial nerve palsies."
+     "t": "CSF rhinorrhea",
+     "why": "This comes from downward growth into the sphenoid sinus, the dark space below the gland."
     },
     {
-     "t": "Hypothalamus",
-     "why": "Involvement here causes diabetes insipidus and disturbed sleep or temperature."
+     "t": "Polyuria and thirst",
+     "why": "Diabetes insipidus comes from hypothalamus or stalk involvement, above the gland."
     }
    ],
-   "why": "Diplopia, ptosis and facial numbness come from cranial nerves III, IV, VI and V. These nerves run through the cavernous sinus, which lies at the side of the pituitary, so the tumor has grown laterally.",
+   "why": "The yellow outline marks the cavernous sinus, beside the pituitary, with the carotid artery inside it (orange). Cranial nerves III, IV, V and VI run here. Lateral invasion therefore gives diplopia, ptosis, ophthalmoplegia and facial numbness.",
    "key": "Upward = chiasm (bitemporal hemianopia); lateral = cavernous sinus (CN III, IV, V, VI palsies).",
    "slides": [
-    20
+    20,
+    25
    ],
    "tag": "asked",
    "past": [
-    "b4-p028d",
     "b3-p138a",
-    "b3-p138b"
+    "b3-p138b",
+    "b4-p028d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Coronal MRI of the sellar region, normal structures outlined"
+    }
+   ]
   },
   {
    "n": 6,
@@ -191,7 +211,7 @@
   },
   {
    "n": 7,
-   "stem": "A 41-year-old man reports that his ring and shoes no longer fit. He has a large jaw, widely spaced teeth and recent diabetes. His IGF-1 level is high for his age. Which test confirms the diagnosis?",
+   "stem": "A 41-year-old man has recent diabetes, and his ring no longer fits. A side view of his lower face is shown. His IGF-1 level is high for his age. Which test confirms the diagnosis?",
    "correct": "GH during an oral glucose load",
    "wrong": [
     {
@@ -207,7 +227,7 @@
      "why": "GH is released in pulses, so one random value cannot confirm acromegaly."
     }
    ],
-   "why": "Enlarged hands and feet, prognathism and diabetes suggest acromegaly. IGF-1 with GH is used for screening and the OGTT confirms it. In a healthy person glucose suppresses GH, but in acromegaly it does not.",
+   "why": "The photograph shows a large lower jaw that projects forward (prognathism) with thick soft tissue. With diabetes and enlarging hands this suggests acromegaly. IGF-1 with GH is used for screening and the OGTT confirms it: glucose suppresses GH in a healthy person, but not in acromegaly.",
    "key": "Acromegaly: IGF-1 to screen, OGTT (GH not suppressed) to confirm, then pituitary MRI.",
    "slides": [
     14,
@@ -220,7 +240,13 @@
     "b4-p029c-154",
     "b4-p029b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Side view of the lower face"
+    }
+   ]
   },
   {
    "n": 8,
@@ -453,7 +479,42 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 45-year-old man has had headaches for a year and now often bumps into door frames. His eyes look normal on fundoscopy. The result of his visual field test is shown (left eye on the left). Where is the lesion most likely to be?",
+   "correct": "Optic chiasm",
+   "wrong": [
+    {
+     "t": "Left optic nerve",
+     "why": "An optic nerve lesion affects the vision of one eye only; here both eyes have a defect."
+    },
+    {
+     "t": "Right optic tract",
+     "why": "A tract lesion causes loss of the same side in both eyes (homonymous hemianopia)."
+    },
+    {
+     "t": "Occipital cortex",
+     "why": "A cortical lesion also gives a homonymous defect, usually with sparing of the macula."
+    }
+   ],
+   "why": "The chart shows loss of the outer (temporal) half of the field in both eyes: complete bitemporal hemianopia. The crossing nasal fibers are pressed in the optic chiasm. A pituitary adenoma that grows upward is the classic cause.",
+   "key": "Bitemporal hemianopia = optic chiasm compression: do a pituitary MRI.",
+   "slides": [
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p028a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Visual field chart of both eyes; black areas are not seen"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 16
 }

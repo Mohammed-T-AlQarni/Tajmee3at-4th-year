@@ -122,7 +122,7 @@
   },
   {
    "n": 5,
-   "stem": "A 19-year-old basketball player lands on another player's foot and his ankle turns inward. He has swelling and tenderness just in front of the lateral malleolus. X-ray shows no fracture. Which ligament is most likely torn?",
+   "stem": "A 19-year-old basketball player lands on another player's foot. The photograph shows the outer side of his right ankle on the next day. The most tender point is just in front of the lateral malleolus. X-ray shows no fracture. Which ligament is most likely torn?",
    "correct": "Anterior talofibular ligament",
    "wrong": [
     {
@@ -138,7 +138,7 @@
      "why": "This is on the medial side and is injured by eversion."
     }
    ],
-   "why": "An inversion injury stretches the lateral ligaments. The anterior talofibular ligament is the weakest and tears first, which explains the tenderness in front of the lateral malleolus.",
+   "why": "The photograph shows swelling and bruising over the outer side of the ankle after an inversion injury, which stretches the lateral ligaments. The anterior talofibular ligament is the weakest and tears first, which explains the tenderness in front of the lateral malleolus.",
    "key": "Inversion ankle sprain = anterior talofibular ligament first.",
    "slides": [
     22,
@@ -148,7 +148,19 @@
    "past": [
     "b12-p070a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Photograph of the ankle"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s023a",
+     "cap": "The sole turns inward (inversion) and the lateral ligaments tear"
+    }
+   ]
   },
   {
    "n": 6,
@@ -175,11 +187,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s024a",
+     "cap": "Operation for this injury: the torn, frayed end of the Achilles tendon"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 21-year-old handball player has his third anterior shoulder dislocation in two years. It is reduced easily, and the axillary nerve is normal. What is the most appropriate long-term management?",
+   "stem": "A 21-year-old handball player has had this injury three times in two years. The X-rays of the last episode are shown. It is reduced easily, and the axillary nerve is normal. What is the most appropriate long-term management?",
    "correct": "Surgical stabilization of the shoulder",
    "wrong": [
     {
@@ -195,7 +213,7 @@
      "why": "This is an option for a stiff frozen shoulder, not for an unstable one."
     }
    ],
-   "why": "The shoulder most often dislocates anteriorly. When it has happened more than once, surgical treatment is needed because the joint is unstable. Each new episode can damage the labrum, bone and axillary nerve.",
+   "why": "The X-rays show the humeral head below the coracoid process and out of the glenoid: an anterior dislocation, the most common direction. When it has happened more than once, surgical treatment is needed because the joint is unstable. Each new episode can damage the labrum, bone and axillary nerve.",
    "key": "Recurrent anterior shoulder dislocation = surgery.",
    "slides": [
     11
@@ -205,7 +223,13 @@
     "b12-p072a",
     "b12-p072b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "X-rays of the shoulder, two views"
+    }
+   ]
   },
   {
    "n": 8,
@@ -413,7 +437,7 @@
   },
   {
    "n": 15,
-   "stem": "A 29-year-old hockey player has groin pain when he sits low or bends the hip. Internal rotation is limited. Passive flexion, adduction and internal rotation of the hip reproduce his pain. X-ray shows a bump on the edge of the femoral head. What is the diagnosis?",
+   "stem": "A 29-year-old hockey player has groin pain when he sits low or bends the hip. Internal rotation is limited. Passive flexion, adduction and internal rotation of the hip reproduce his pain. The drawing shows where his abnormal bone is (red area). What is the diagnosis?",
    "correct": "Cam femoroacetabular impingement",
    "wrong": [
     {
@@ -429,7 +453,7 @@
      "why": "This gives rest and night pain, with sclerosis or collapse of the head on imaging."
     }
    ],
-   "why": "Pain with flexion, adduction and internal rotation is a positive anterior impingement test. A bump on a femoral head that is not round is the cam type. In the pincer type the acetabular rim covers too much.",
+   "why": "Pain with flexion, adduction and internal rotation is a positive anterior impingement test. In the drawing the extra bone is a bump at the edge of the femoral head, next to the neck. A femoral head that is not round is the cam type. In the pincer type the acetabular rim covers too much.",
    "key": "FAI: cam = bump on the femoral head; pincer = extra acetabular rim; test = flexion, adduction, internal rotation.",
    "slides": [
     18,
@@ -437,7 +461,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Drawing of the hip, front view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s018b",
+     "cap": "The three types of femoroacetabular impingement"
+    }
+   ]
   },
   {
    "n": 16,
@@ -465,7 +501,73 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 32-year-old mother has pain at the base of the thumb since the birth of her baby. It is worse when she lifts the baby. The drawing shows the inflamed part. What is the diagnosis?",
+   "correct": "De Quervain tenosynovitis",
+   "wrong": [
+    {
+     "t": "Carpal tunnel syndrome",
+     "why": "This is pressure on the median nerve, with numb fingers at night and no tendon pain on the radial side."
+    },
+    {
+     "t": "Medial epicondylitis",
+     "why": "This is golfer's elbow, with pain on the inner side of the elbow."
+    },
+    {
+     "t": "Scaphoid bone fracture",
+     "why": "This gives pain in the snuffbox after a fall on the hand, but the drawing shows tendons."
+    }
+   ],
+   "why": "The drawing shows swelling of the tendon sheath on the radial side of the wrist, where the two thumb tendons pass. This is De Quervain tenosynovitis. It comes from repeated thumb and wrist movement, such as lifting a baby.",
+   "key": "Radial wrist pain with thumb movement = De Quervain; swollen sheath of the thumb tendons.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Drawing of the wrist and thumb"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 55-year-old woman says that one finger gets stuck when she bends it. It opens with a painful click. The drawing shows the cause. What is the diagnosis?",
+   "correct": "Trigger finger",
+   "wrong": [
+    {
+     "t": "Mallet finger",
+     "why": "Here the extensor tendon is torn at the tip, and the last joint cannot be straightened."
+    },
+    {
+     "t": "Jersey finger",
+     "why": "Here the deep flexor tendon is torn, and the last joint cannot be bent."
+    },
+    {
+     "t": "Dupuytren disease",
+     "why": "Here the palmar fascia is thick and pulls the finger down all the time, without a click."
+    }
+   ],
+   "why": "The drawing shows a nodule on the flexor tendon that catches at the pulley. The finger locks in flexion and then opens suddenly with a click. This is trigger finger (stenosing tenosynovitis of the flexor tendon).",
+   "key": "Finger locks and clicks open = trigger finger: tendon nodule catches at the pulley.",
+   "slides": [
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Drawing of the hand"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 18
 }

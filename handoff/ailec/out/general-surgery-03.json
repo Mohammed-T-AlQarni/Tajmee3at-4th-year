@@ -399,7 +399,80 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 15,
+   "past": [],
+   "note": "",
+   "stem": "A 31-year-old man has had profuse diarrhoea for two days. The doctor pinches the skin on the back of his hand and then lets it go; the lower hand shows the result a few seconds later. What does this bedside sign indicate?",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Bedside test on the back of the hand"
+    }
+   ],
+   "correct": "Loss of extracellular fluid",
+   "wrong": [
+    {
+     "t": "Excess of interstitial fluid",
+     "why": "This is oedema: pressing with a finger leaves a pit, and the skin is tight, not loose."
+    },
+    {
+     "t": "Shift of water into the blood",
+     "why": "This happens in hypernatremia and makes the skin doughy, with turgor better preserved."
+    },
+    {
+     "t": "Low level of plasma albumin",
+     "why": "This gives oedema of the legs, not a fold of skin that stays up."
+    }
+   ],
+   "why": "In the picture the fold of skin stays raised after it is released. This is decreased skin turgor. The interstitial fluid is part of the extracellular fluid, and when it is lost the skin goes back slowly. The slower the return, the more severe the dehydration.",
+   "key": "Skin pinch: immediate return = none or mild; slow = moderate; very slow (>2 s) = severe dehydration.",
+   "slides": [
+    5,
+    6
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 16,
+   "past": [],
+   "note": "",
+   "stem": "A 26-year-old man has severe brain swelling after a head injury. The surgeon wants an IV fluid that acts as in the left panel of the drawing. Which fluid should be ordered?",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Drawing of water movement across the cell membrane"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s015b",
+     "cap": "The effect of the three groups of IV fluids on the cell"
+    }
+   ],
+   "correct": "3% sodium chloride",
+   "wrong": [
+    {
+     "t": "0.45% sodium chloride",
+     "why": "This is hypotonic and acts as in the right panel: water enters the cells and the swelling increases."
+    },
+    {
+     "t": "Lactated Ringer's",
+     "why": "This is isotonic, as in the middle panel: water does not move into or out of the cells."
+    },
+    {
+     "t": "5% dextrose in water",
+     "why": "After the glucose is used only free water remains, so it acts as in the right panel."
+    }
+   ],
+   "why": "In the left panel there are more solutes outside the cell, so water leaves the cell. This is the effect of a hypertonic fluid, such as 3% or 5% saline. Its use is limited to severe brain swelling or severe low sodium, not routine shock.",
+   "key": "Hypertonic: water leaves the cell. Isotonic: no shift. Hypotonic: water enters the cell.",
+   "slides": [
+    15
+   ],
+   "tag": "similar"
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

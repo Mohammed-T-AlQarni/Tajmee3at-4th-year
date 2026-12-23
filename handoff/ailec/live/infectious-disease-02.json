@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 47-year-old man released from prison 2 months ago has 6 weeks of productive cough, night sweats, weight loss and blood in his sputum. Chest X-ray shows a cavity in the right upper lobe. What is the best first plan in the emergency department?",
+   "stem": "A 47-year-old man released from prison 2 months ago has 6 weeks of productive cough, night sweats, weight loss and blood in his sputum. His chest X-ray is shown. What is the best first plan in the emergency department?",
    "correct": "Negative-pressure room; sputum AFB stain, culture and PCR",
    "wrong": [
     {
@@ -21,12 +21,14 @@
      "why": "This would expose others, and the Gram stain does not show mycobacteria well."
     }
    ],
-   "why": "Prison stay, night sweats, haemoptysis and an upper lobe cavity suggest open pulmonary TB, the most contagious form. He needs airborne precautions in a single negative-pressure room. Sputum goes for AFB stain, culture and PCR.",
+   "why": "The arrows mark a cavity in the right upper zone. With prison stay, night sweats and haemoptysis this suggests open pulmonary TB, the most contagious form. He needs airborne precautions in a single negative-pressure room. Sputum goes for AFB stain, culture and PCR.",
    "key": "Suspected pulmonary TB = airborne isolation + sputum AFB stain, culture, PCR.",
    "slides": [
     5,
     8,
-    18
+    18,
+    23,
+    24
    ],
    "tag": "asked",
    "past": [
@@ -34,7 +36,13 @@
     "sh-infectious-disease-11",
     "sh-infectious-disease-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024c",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 2,
@@ -221,7 +229,7 @@
   },
   {
    "n": 8,
-   "stem": "A 63-year-old man on long-term prednisolone has 5 weeks of fever and weight loss. Chest X-ray shows many tiny nodules spread through both lungs, like a snow storm. Tuberculin skin test is 0 mm. Bone marrow later shows acid-fast bacilli. How is the skin test best explained?",
+   "stem": "A 63-year-old man on long-term prednisolone has 5 weeks of fever and weight loss. His chest X-ray is shown. Tuberculin skin test is 0 mm. Bone marrow later shows acid-fast bacilli. How is the skin test best explained?",
    "correct": "False negative from overwhelming disease",
    "wrong": [
     {
@@ -237,7 +245,7 @@
      "why": "Latent infection gives a positive test with a normal X-ray and no symptoms."
     }
    ],
-   "why": "Diffuse small nodules in both lungs are typical of miliary TB, which spreads through the blood. The skin test can be falsely negative in overwhelming or miliary TB, severe immunosuppression, recent TB infection, recent viral illness and young children.",
+   "why": "The X-ray shows countless tiny nodules spread evenly through both lungs (snow storm): miliary TB, which spreads through the blood. The skin test can be falsely negative in overwhelming or miliary TB, severe immunosuppression, recent TB infection, recent viral illness and young children.",
    "key": "Negative TST does not exclude TB, especially in miliary disease or low immunity.",
    "slides": [
     21,
@@ -247,7 +255,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 9,
@@ -535,7 +549,41 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 19-year-old man lived with an uncle who has smear-positive tuberculosis. He now has low fever, tiredness and a dry cough. His tuberculin skin test is 18 mm. His chest X-ray is shown. What do the arrows mark?",
+   "pics": [
+    {
+     "f": "s024b",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "correct": "Enlarged hilar lymph nodes",
+   "wrong": [
+    {
+     "t": "Bilateral upper lobe cavities",
+     "why": "Cavities are air-filled holes with a wall, usually high in the lung in reactivated TB. The arrows point near the center."
+    },
+    {
+     "t": "Small pleural effusions",
+     "why": "Fluid collects at the bases and blunts the costophrenic angles."
+    },
+    {
+     "t": "Diffuse miliary nodules",
+     "why": "These are tiny dots all over both lungs, not two large masses beside the heart."
+    }
+   ],
+   "why": "The arrows mark lobulated masses at both lung roots: hilar lymphadenopathy. It can occur with TB, especially in primary infection after recent contact. Sarcoidosis and lymphoma give the same picture, but the contact and the strongly positive skin test point to TB.",
+   "key": "TB on X-ray: hilar nodes (primary), apical cavity (reactivation), snow storm (miliary).",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "n": 19,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

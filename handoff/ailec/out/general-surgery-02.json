@@ -5,12 +5,12 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 48-year-old man has had severe upper abdominal pain going to the back for two days. On inspection there is a blue-purple discolouration of the skin around the umbilicus. The flanks look normal. What is the name of this sign?",
+   "stem": "A 48-year-old man has had severe upper abdominal pain going to the back for two days. His abdomen is shown. What is the name of the main sign, in the centre of the picture?",
    "correct": "Cullen sign",
    "wrong": [
     {
      "t": "Grey Turner sign",
-     "why": "This is the same type of bruising but in the flanks, which are normal here."
+     "why": "This is the same type of bruising but in the flanks; here the main bruise is central."
     },
     {
      "t": "Castell sign",
@@ -21,7 +21,7 @@
      "why": "This is a palpation sign of acute cholecystitis: the patient stops breathing in when the RUQ is pressed."
     }
    ],
-   "why": "Bruising around the umbilicus is Cullen sign, and bruising of the flank is Grey Turner sign. Both mean blood has tracked to the skin from inside, classically in severe (haemorrhagic) pancreatitis, which fits this pain.",
+   "why": "The picture shows a blue-purple bruise around the umbilicus. This is Cullen sign, and bruising of the flank is Grey Turner sign. Both mean blood has tracked to the skin from inside, classically in severe (haemorrhagic) pancreatitis, which fits this pain.",
    "key": "Cullen = around the umbilicus. Grey Turner = flank (you Turn to see it).",
    "slides": [
     16
@@ -32,7 +32,13 @@
     "b3-p046a-72",
     "b3-p082c-59"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Abdomen, seen from the front"
+    }
+   ]
   },
   {
    "n": 2,
@@ -67,7 +73,7 @@
   },
   {
    "n": 3,
-   "stem": "A 19-year-old man has suspected appendicitis. He lies on his back. The doctor bends his right hip and knee, then rotates the thigh inward, and this causes pain in the lower abdomen. Which sign is positive?",
+   "stem": "A 19-year-old man has suspected appendicitis. He lies on his back, and the doctor moves his right leg as the arrows in the drawing show. This causes pain in the lower abdomen. Which sign is positive?",
    "correct": "Obturator sign",
    "wrong": [
     {
@@ -83,7 +89,7 @@
      "why": "This is found by percussion over the lower left chest and suggests a large spleen."
     }
    ],
-   "why": "Internal rotation of the flexed right hip stretches the obturator internus muscle. Pain means an inflamed appendix is lying against it, usually in the pelvis. Do not mix it with the psoas sign, which uses hip extension.",
+   "why": "In the drawing the right hip and knee are bent and the thigh is rotated inward. Internal rotation of the flexed right hip stretches the obturator internus muscle. Pain means an inflamed appendix is lying against it, usually in the pelvis. Do not mix it with the psoas sign, which uses hip extension.",
    "key": "Obturator = flex and internally rotate. Psoas = extend the hip, lying on the left side.",
    "slides": [
     32
@@ -92,27 +98,33 @@
    "past": [
     "sh-general-surgery-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032b",
+     "cap": "Drawing of a bedside test"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 22-year-old woman had pain around the umbilicus that moved to the right iliac fossa. You want to press on McBurney's point to look for the greatest tenderness. Where is it?",
-   "correct": "One third of the way from the ASIS to the umbilicus",
+   "stem": "A 22-year-old woman has had abdominal pain, nausea and fever since yesterday. On palpation, tenderness is greatest at point 1 in the picture. Point 2 is the umbilicus and point 3 is the anterior superior iliac spine. What is point 1 called?",
+   "correct": "McBurney's point",
    "wrong": [
     {
-     "t": "One third of the way from the umbilicus to the ASIS",
-     "why": "This is measured from the wrong end. The point is nearer to the iliac spine."
+     "t": "Castell's point",
+     "why": "This is at the lowest left intercostal space in the anterior axillary line and is percussed for the spleen."
     },
     {
-     "t": "Halfway between the ASIS and the pubic tubercle",
-     "why": "This is the middle of the inguinal ligament, near the internal inguinal ring."
+     "t": "Murphy's point",
+     "why": "This is below the right costal margin, over the gallbladder."
     },
     {
-     "t": "Halfway between the umbilicus and the pubic bone",
-     "why": "This is in the midline, over the bladder area, not over the appendix."
+     "t": "Mid-inguinal point",
+     "why": "This lies in the groin, halfway along the line from the iliac spine to the pubic symphysis."
     }
    ],
-   "why": "Draw a line from the right anterior superior iliac spine (ASIS) to the umbilicus. McBurney's point is one third along this line, starting from the ASIS. It marks the base of the appendix and the place of greatest tenderness in appendicitis.",
+   "why": "Point 1 lies one third of the way along the line from the right anterior superior iliac spine (ASIS) to the umbilicus. This is McBurney's point. It marks the base of the appendix and the place of greatest tenderness in appendicitis.",
    "key": "McBurney's point: lateral third, nearer the ASIS than the umbilicus.",
    "slides": [
     29
@@ -121,7 +133,13 @@
    "past": [
     "sh-general-surgery-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Abdomen with three marked points"
+    }
+   ]
   },
   {
    "n": 5,
@@ -151,7 +169,13 @@
     "b12-p055b-6",
     "b12-p052a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s035a",
+     "cap": "The circle marks the area to percuss for Castell's sign"
+    }
+   ]
   },
   {
    "n": 6,
@@ -387,7 +411,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s014a",
+     "cap": "Common abdominal incisions and the operations they are used for"
+    }
+   ]
   },
   {
    "n": 14,
@@ -414,7 +444,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s039a",
+     "cap": "Where to listen for arterial bruits"
+    }
+   ]
   },
   {
    "n": 15,
@@ -442,8 +478,147 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s034a",
+     "cap": "Percussion of the liver: dull between two resonant areas"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "past": [],
+   "note": "",
+   "stem": "A 56-year-old man who drinks alcohol heavily has had constant epigastric pain and vomiting for three days. His back is shown. Which condition best explains the skin change?",
+   "pics": [
+    {
+     "f": "s016b",
+     "cap": "Lower back and left flank"
+    }
+   ],
+   "correct": "Haemorrhagic pancreatitis",
+   "wrong": [
+    {
+     "t": "Acute cholecystitis",
+     "why": "This gives right upper abdominal pain, fever and a positive Murphy sign, without bruising."
+    },
+    {
+     "t": "Perforated duodenal ulcer",
+     "why": "This gives a rigid abdomen and free gas; blood does not track to the flank."
+    },
+    {
+     "t": "Portal hypertension",
+     "why": "This gives dilated veins on the abdominal wall and ascites, not a flank bruise."
+    }
+   ],
+   "why": "The picture shows a large dark purple bruise of the left flank, which is Grey Turner sign. Blood from the retroperitoneum has spread to the skin of the flank. With this pain and alcohol use, severe (haemorrhagic) pancreatitis is the classical cause.",
+   "key": "Flank bruise = Grey Turner sign; bruise around the umbilicus = Cullen sign; think haemorrhagic pancreatitis.",
+   "slides": [
+    16
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 17,
+   "past": [],
+   "note": "",
+   "stem": "A 25-year-old man has fever and right-sided abdominal pain for one day. He lies on his left side, and the doctor pulls his right leg in the direction of the arrow. This is very painful. Which muscle is being stretched?",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Drawing of a bedside test"
+    }
+   ],
+   "correct": "Psoas major",
+   "wrong": [
+    {
+     "t": "Obturator internus",
+     "why": "This is stretched by internal rotation of the flexed hip while he lies on his back."
+    },
+    {
+     "t": "Rectus abdominis",
+     "why": "This is in the front wall of the abdomen and is tested by raising the head or trunk."
+    },
+    {
+     "t": "Gluteus maximus",
+     "why": "This extends the hip, so it is relaxed and not stretched when the leg goes backwards."
+    }
+   ],
+   "why": "The drawing shows the right hip being extended. This stretches the psoas muscle, which lies behind the caecum. Pain is a positive psoas sign and means that an inflamed appendix is touching the muscle.",
+   "key": "Hip extension painful = psoas sign; flexion with internal rotation painful = obturator sign.",
+   "slides": [
+    32
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 18,
+   "past": [],
+   "note": "",
+   "stem": "During the examination of a 47-year-old woman with a loin mass, the doctor uses the technique in the drawing. One hand pushes from below while the other hand feels from above. Which organ is examined in this way?",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Drawing of a palpation technique"
+    }
+   ],
+   "correct": "Kidney",
+   "wrong": [
+    {
+     "t": "Spleen",
+     "why": "It is felt with the fingers under the left costal margin while the patient breathes in, starting from the right iliac fossa."
+    },
+    {
+     "t": "Gallbladder",
+     "why": "It is felt below the right costal margin during deep inspiration, for Murphy sign."
+    },
+    {
+     "t": "Bladder",
+     "why": "It is felt in the midline above the pubis and is dull when it is full."
+    }
+   ],
+   "why": "The drawing shows bimanual palpation of the loin: one hand is behind in the loin and the other in front. An enlarged kidney can be pushed between the two hands, which is called ballottement. The spleen is not ballottable.",
+   "key": "Two hands, front and back of the loin = ballottement of the kidney.",
+   "slides": [
+    28
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 34-year-old woman with a distended abdomen is examined. On inspection the skin of the abdomen looks as in the picture. What are these skin changes called?",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Abdomen, seen from the side"
+    }
+   ],
+   "correct": "Striae",
+   "wrong": [
+    {
+     "t": "Cullen sign",
+     "why": "This is a bruise around the umbilicus; here the skin around the umbilicus is normal."
+    },
+    {
+     "t": "Dilated veins",
+     "why": "These are blue, winding and soft and can be emptied; here the marks are red, flat and in lines."
+    },
+    {
+     "t": "Spider naevi",
+     "why": "These are small red points with fine legs, mostly on the upper chest, face and arms."
+    }
+   ],
+   "why": "The picture shows many red, long, parallel marks on the lower part of a distended abdomen. These are striae (stretch marks). They appear when the skin is stretched quickly, as in pregnancy, ascites or obesity, or when it is thin because of excess cortisol.",
+   "key": "Inspection of abdominal skin: scars, striae, dilated veins, bruises, stomas.",
+   "slides": [
+    12,
+    42
+   ],
+   "tag": "high-yield"
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

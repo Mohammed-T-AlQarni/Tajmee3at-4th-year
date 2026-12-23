@@ -70,7 +70,7 @@
   },
   {
    "n": 3,
-   "stem": "A 16-year-old boy has headache and vomiting for a month. He cannot look upwards. CT shows a calcified mass just behind the third ventricle, with large lateral and third ventricles. In which structure did the mass most likely start?",
+   "stem": "A 16-year-old boy has headache and vomiting for a month. He cannot look upwards. The MRI is shown. In which structure did the mass most likely start?",
    "correct": "Pineal gland",
    "wrong": [
     {
@@ -86,7 +86,7 @@
      "why": "The thalamus lies beside the third ventricle. A mass there gives sensory loss or weakness on one side."
     }
    ],
-   "why": "The pineal gland lies behind the third ventricle. A mass there presses on the tectal plate, so up-gaze is lost. It also closes the cerebral aqueduct, which causes obstructive hydrocephalus.",
+   "why": "The MRI shows a large bright mass in the midline, just behind the third ventricle, and wide lateral ventricles. The pineal gland lies in this place. The mass presses on the tectal plate, so up-gaze is lost. It also closes the cerebral aqueduct, which causes obstructive hydrocephalus.",
    "key": "Up-gaze palsy + obstructive hydrocephalus = pineal region mass.",
    "slides": [
     13,
@@ -94,7 +94,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Axial MRI of the brain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s014b",
+     "cap": "CT of another person: normal calcification of the pineal gland with age (arrows)"
+    }
+   ]
   },
   {
    "n": 4,
@@ -161,7 +173,7 @@
   },
   {
    "n": 6,
-   "stem": "A 34-year-old man has a 1.6 cm solid, dark thyroid nodule on ultrasound. It measures more from front to back than from side to side, and it contains many tiny bright dots without shadows. TSH is normal. What is the most appropriate next step?",
+   "stem": "A 34-year-old man has a 1.1 cm thyroid nodule. TSH is normal, and he has no enlarged neck nodes. The ultrasound is shown. The long arrows mark a feature inside the nodule. What is the most appropriate next step?",
    "correct": "Ultrasound-guided FNA",
    "wrong": [
     {
@@ -177,59 +189,29 @@
      "why": "PET-CT does not replace tissue diagnosis. It has only a limited role in known cancer."
     }
    ],
-   "why": "The nodule is taller than wide and has microcalcifications. Each of these signs alone gives a high suspicion pattern, with a cancer risk above 70%. Such nodules need biopsy from 1 cm.",
-   "key": "Taller than wide or microcalcifications + size of 1 cm or more = FNA.",
+   "why": "The long arrows mark tiny bright dots without shadows inside a dark nodule. These are microcalcifications. This sign alone gives a high suspicion pattern, with a cancer risk above 70%. Such nodules need biopsy from 1 cm.",
+   "key": "Microcalcifications (or taller than wide) + size of 1 cm or more = FNA.",
    "slides": [
     27,
     37,
-    38,
-    41
+    38
    ],
    "tag": "asked",
    "past": [
     "pr-rad4-p003-q3",
     "pr-rad4-p011-q22"
    ],
-   "note": ""
-  },
-  {
-   "n": 7,
-   "stem": "A radiologist reports four nodules, each 1.2 cm, in four different patients. All of them have normal TSH and no enlarged lymph nodes. Which ultrasound description carries the highest risk of cancer?",
-   "correct": "Solid dark nodule, microlobulated border",
-   "wrong": [
+   "note": "",
+   "pics": [
     {
-     "t": "Solid nodule with equal echoes to thyroid",
-     "why": "An isoechoic nodule without bad signs is low suspicion (5-10%). Biopsy starts at 1.5 cm."
-    },
-    {
-     "t": "Solid dark nodule with a smooth border",
-     "why": "A smooth hypoechoic solid nodule is intermediate suspicion (10-20%)."
-    },
-    {
-     "t": "Nodule made mostly of tiny cystic spaces",
-     "why": "This is a spongiform nodule, with a risk below 3%."
+     "f": "s038a",
+     "cap": "Ultrasound of the thyroid (T). The short arrows mark the nodule"
     }
-   ],
-   "why": "Irregular margins, meaning infiltrative or microlobulated, put a nodule in the high suspicion group (above 70-90%). The others are microcalcifications, taller than wide, extension outside the thyroid, and abnormal nodes. A dark nodule with these margins that is also taller than wide is TI-RADS 5.",
-   "key": "Irregular or microlobulated margin = high suspicion pattern; if also taller than wide = TI-RADS 5.",
-   "slides": [
-    27,
-    33,
-    35,
-    37,
-    39,
-    43
-   ],
-   "tag": "asked",
-   "past": [
-    "pr-rad4-p017-q10",
-    "pr-rad4-p019-q14"
-   ],
-   "note": ""
+   ]
   },
   {
    "n": 8,
-   "stem": "A 55-year-old woman has a 1.3 cm thyroid nodule found by chance. TSH is normal. On ultrasound more than half of the nodule is made of tiny cystic spaces, like a sponge. It has a smooth border and no calcification. What is the best plan?",
+   "stem": "A 55-year-old woman has a 1.3 cm thyroid nodule found by chance. TSH is normal, and there are no enlarged neck nodes. The ultrasound is shown. What is the best plan?",
    "correct": "No biopsy at this size",
    "wrong": [
     {
@@ -245,7 +227,7 @@
      "why": "Surgery is for proven or strongly suspected cancer, or for pressure symptoms."
     }
    ],
-   "why": "This is a spongiform nodule, a very low suspicion pattern with less than 3% cancer risk. Biopsy is considered from 2 cm, and even then observation is allowed.",
+   "why": "The ultrasound shows a nodule made mostly of tiny cystic spaces, like a sponge, without calcification. This is a spongiform nodule, a very low suspicion pattern with less than 3% cancer risk. Biopsy is considered from 2 cm, and even then observation is allowed.",
    "key": "Spongiform nodule: risk <3%, biopsy only if 2 cm or more.",
    "slides": [
     27,
@@ -256,43 +238,17 @@
    "past": [
     "pr-rad4-p003-q3"
    ],
-   "note": ""
-  },
-  {
-   "n": 9,
-   "stem": "A 26-year-old woman has weight loss, a fine tremor and prominent eyes. The whole thyroid is enlarged and smooth, with a sound of blood flow heard over it. Which finding on ultrasound best supports the most likely diagnosis?",
-   "correct": "Greatly increased flow in both lobes",
-   "wrong": [
+   "note": "",
+   "pics": [
     {
-     "t": "One solid nodule with no flow inside it",
-     "why": "A single nodule does not explain eye signs or a smooth, evenly enlarged gland."
-    },
-    {
-     "t": "Many cystic nodules of different sizes",
-     "why": "This suggests multinodular goiter, which is seen in older patients without eye signs."
-    },
-    {
-     "t": "A small gland with very little blood flow",
-     "why": "A small gland with low flow suggests late autoimmune hypothyroidism."
+     "f": "s031a",
+     "cap": "Ultrasound of the thyroid nodule"
     }
-   ],
-   "why": "Eye signs with an enlarged, vascular gland mean Graves disease, the cause of up to 85% of thyrotoxicosis. Color Doppler lights up the whole gland.",
-   "key": "Graves = diffusely enlarged gland with strongly increased color Doppler flow.",
-   "slides": [
-    45,
-    46
-   ],
-   "tag": "asked",
-   "past": [
-    "pr-rad4-p029-q23",
-    "pr-rad4-p029-q24",
-    "pr-rad4-p047-q76"
-   ],
-   "note": ""
+   ]
   },
   {
    "n": 10,
-   "stem": "A 48-year-old man has bone pain and repeated kidney stones. CT of the head shows many tiny dark and bright spots through the whole skull vault, so the normal bone layers cannot be separated. Which blood test is most likely to explain this skull?",
+   "stem": "A 48-year-old man has bone pain and repeated kidney stones. A CT of the head is done for headache and is shown. Which blood test is most likely to explain the skull finding?",
    "correct": "Parathyroid hormone",
    "wrong": [
     {
@@ -308,7 +264,7 @@
      "why": "Thyroid disease does not cause this skull pattern. This is a common trap in the exam."
     }
    ],
-   "why": "The tiny spots are the salt-and-pepper skull of hyperparathyroidism. High hormone levels activate osteoclasts, which remove small areas of bone. Kidney stones and bone pain fit.",
+   "why": "The CT shows many tiny dark and bright spots through the whole skull vault, so the normal bone layers cannot be separated. This is the salt-and-pepper skull of hyperparathyroidism. High hormone levels activate osteoclasts, which remove small areas of bone. Kidney stones and bone pain fit.",
    "key": "Salt-and-pepper skull = hyperparathyroidism.",
    "slides": [
     49,
@@ -319,11 +275,17 @@
     "pr-rad4-p015-q1",
     "pr-rad4-p019-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Axial CT of the skull, bone window"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 44-year-old woman with stage 4 chronic kidney disease has pain in both hands. X-ray shows a rough, thin outer cortex on the radial side of the middle phalanges of the second and third fingers. Calcium is 7.9 mg/dL (normal 8.5-10.5) and PTH is high. What is the diagnosis?",
+   "stem": "A 44-year-old woman with stage 4 chronic kidney disease has pain in both hands. The X-ray is shown. Calcium is 7.9 mg/dL (normal 8.5-10.5) and PTH is high. What is the diagnosis?",
    "correct": "Secondary hyperparathyroidism",
    "wrong": [
     {
@@ -339,7 +301,7 @@
      "why": "Calcium is low and PTH is high here too, but the kidneys are healthy and the hormone has no effect."
     }
    ],
-   "why": "The X-ray shows subperiosteal bone resorption, typical of high PTH. Failing kidneys lower the calcium, and the glands react normally by making more PTH. Low calcium with kidney disease makes it secondary.",
+   "why": "The X-ray shows a rough, thin outer cortex on the radial side of the phalanges, mainly in the second and third fingers. This is subperiosteal bone resorption, typical of high PTH. Failing kidneys lower the calcium, and the glands react normally by making more PTH. Low calcium with kidney disease makes it secondary.",
    "key": "High PTH + low calcium + CKD (or vitamin D deficiency) = secondary.",
    "slides": [
     49,
@@ -351,7 +313,13 @@
     "pr-rad4-p021-q2",
     "pr-rad4-p021-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "X-ray of the fingers"
+    }
+   ]
   },
   {
    "n": 12,
@@ -417,7 +385,7 @@
   },
   {
    "n": 14,
-   "stem": "A 63-year-old man has confirmed primary hyperparathyroidism. A careful neck ultrasound shows a normal thyroid and no enlarged parathyroid gland. An adenoma in an unusual position is suspected. Which study is the most useful next?",
+   "stem": "A 63-year-old man has confirmed primary hyperparathyroidism. Neck ultrasound shows a normal thyroid and no enlarged parathyroid gland. The scan shown is then done and finds the adenoma. Which scan is this?",
    "correct": "Tc-99m sestamibi scan",
    "wrong": [
     {
@@ -433,7 +401,7 @@
      "why": "Octreotide binds somatostatin receptors and is used for pancreatic endocrine tumors."
     }
    ],
-   "why": "Ultrasound sees glands beside the thyroid well, but it can miss ectopic ones. Sestamibi collects in the adenoma wherever it lies. The most common ectopic site is below the lower pole of the thyroid.",
+   "why": "The scan shows faint uptake in the thyroid and a dark focus at its lower pole. Sestamibi collects in a parathyroid adenoma wherever it lies, so it is useful when ultrasound is negative. The most common ectopic site is below the lower pole of the thyroid.",
    "key": "Ultrasound negative or ectopic adenoma suspected = sestamibi scan.",
    "slides": [
     54,
@@ -443,11 +411,23 @@
    "past": [
     "pr-rad4-p049-q81"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Nuclear scan of the neck, anterior view. The lower right line marks the abnormal focus"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055b",
+     "cap": "The same scan with labels: strong uptake in the parathyroid adenoma, faint uptake in the thyroid"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 14-year-old girl has muscle cramps and a seizure. Calcium is 6.4 mg/dL (normal 8.5-10.5), phosphate is high and PTH is three times normal. Creatinine is normal. CT of the brain shows calcification in both basal ganglia. What is the most likely cause?",
+   "stem": "A 14-year-old girl has muscle cramps and a seizure. Calcium is 6.4 mg/dL (normal 8.5-10.5), phosphate is high and PTH is three times normal. Creatinine is normal. The CT of the brain is shown. What is the most likely cause?",
    "correct": "Tissue resistance to PTH",
    "wrong": [
     {
@@ -463,7 +443,7 @@
      "why": "Vitamin D deficiency gives low calcium and high PTH, but phosphate is low."
     }
    ],
-   "why": "Low calcium with high phosphate looks like missing PTH, but the PTH is high. The hormone is present and the tissues do not respond. This is pseudohypoparathyroidism, and brain calcification is typical.",
+   "why": "The CT shows bright calcification in both basal ganglia and in other parts of the brain. Low calcium with high phosphate looks like missing PTH, but the PTH is high. The hormone is present and the tissues do not respond. This is pseudohypoparathyroidism.",
    "key": "Low Ca + high PO4 + HIGH PTH + normal kidneys = pseudohypoparathyroidism.",
    "slides": [
     59,
@@ -471,11 +451,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s061a",
+     "cap": "Axial CT of the brain without contrast"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 60-year-old man has a 2.5 cm left adrenal mass found by chance. He has no cancer, and his hormone tests are normal. Adrenal CT gives 24 HU without contrast, 94 HU at 70 seconds and 42 HU at 15 minutes. What is the most likely diagnosis?",
+   "stem": "A 60-year-old man has a small left adrenal nodule found by chance. He has no cancer, and his hormone tests are normal. Adrenal CT is shown. The nodule measures 23 HU in (a), 87 HU in (b) and 44 HU in (c). What is the most likely diagnosis?",
    "correct": "Lipid-poor adenoma",
    "wrong": [
     {
@@ -491,7 +477,7 @@
      "why": "This benign tumor contains visible fat, with negative HU before contrast."
     }
    ],
-   "why": "Absolute washout = (94-42) / (94-24) = 74%. A value of 60% or more means adenoma. It measures above 10 HU before contrast, so it is poor in lipid, but both types of adenoma wash out quickly.",
+   "why": "Absolute washout = (87-44) / (87-23) = 67%. A value of 60% or more means adenoma. It measures above 10 HU before contrast, so it is poor in lipid, but both types of adenoma wash out quickly.",
    "key": "Absolute washout of 60% or more (relative 40% or more) = adenoma.",
    "slides": [
     64,
@@ -502,27 +488,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s069a",
+     "cap": "Adrenal CT: (a) without contrast, (b) early after contrast, (c) at 15 minutes. The arrow marks the nodule"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 39-year-old man has attacks of headache, sweating and palpitations. Urine catecholamines are 6 times normal. CT shows a 5 cm right adrenal mass that enhances strongly. MRI is then done. Which MRI feature is most typical of this tumor?",
+   "stem": "A 39-year-old man has attacks of headache, sweating and palpitations. Urine catecholamines are 6 times normal. The MRI is shown. Which description fits the signal of the marked mass?",
    "correct": "Very high signal on T2 images",
    "wrong": [
     {
      "t": "Very high signal on T1 images",
-     "why": "High T1 signal suggests fat or old blood, not this tumor."
+     "why": "On T1 images the fluid around the spinal cord is dark. Here it is white."
     },
     {
      "t": "Signal loss on out-of-phase images",
-     "why": "This shows microscopic fat and is typical of an adenoma."
+     "why": "This needs a pair of in-phase and out-of-phase images. It shows microscopic fat and is typical of an adenoma."
     },
     {
      "t": "Very low signal on T2 images",
-     "why": "Low T2 signal is not a feature. This tumor is among the brightest adrenal masses on T2."
+     "why": "The mass is white, not dark. This tumor is among the brightest adrenal masses on T2."
     }
    ],
-   "why": "The attacks and high catecholamines mean pheochromocytoma. On T2 it is markedly bright, called the lightbulb sign, and it does not lose signal on out-of-phase images. MRI is the most sensitive test (98%).",
+   "why": "This is a T2-weighted image, because the fluid around the spinal cord and in the gallbladder is white. The adrenal mass is also very bright, which is called the lightbulb sign. With high catecholamines this is a pheochromocytoma. It does not lose signal on out-of-phase images. MRI is the most sensitive test (98%).",
    "key": "Pheochromocytoma = lightbulb bright on T2, no signal drop out of phase.",
    "slides": [
     70,
@@ -534,7 +526,13 @@
    "past": [
     "pr-rad4-p026-q17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s077a",
+     "cap": "MRI of the upper abdomen. The arrow marks the mass"
+    }
+   ]
   },
   {
    "n": 18,
@@ -565,11 +563,17 @@
    "past": [
     "pr-rad4-p026-q17"
    ],
-   "note": "The Endocrine Society guideline (2014) prefers plasma free or urinary fractionated metanephrines as the first test. The principle is the same: biochemical test before imaging."
+   "note": "The Endocrine Society guideline (2014) prefers plasma free or urinary fractionated metanephrines as the first test. The principle is the same: biochemical test before imaging.",
+   "pics_after": [
+    {
+     "f": "s083a",
+     "cap": "MIBG scan of a similar patient, front and back views: the dark round spot is the tumor. It is used when CT and MRI are negative"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 41-year-old woman has a deeper voice, new facial hair and weight gain over 4 months. CT shows a 10 cm right adrenal mass with an irregular outline, dark necrotic areas in the centre, patchy enhancement and some calcification. What is the most likely diagnosis?",
+   "stem": "A 41-year-old woman has a deeper voice, new facial hair and weight gain over 4 months. The CT is shown. The mass is separate from the liver and the right kidney. What is the most likely diagnosis?",
    "correct": "Adrenocortical carcinoma",
    "wrong": [
     {
@@ -585,7 +589,7 @@
      "why": "This enlarges both glands evenly and does not form one large necrotic mass."
     }
    ],
-   "why": "Fast virilisation means a tumor of the adrenal cortex. A size above 6 cm, an irregular shape, central necrosis and calcification point to cancer. CT is the first test, and FDG PET-CT helps in staging.",
+   "why": "The CT shows a very large right adrenal mass with uneven density and darker necrotic areas. Fast virilisation means a tumor of the adrenal cortex. A size above 6 cm, an irregular shape and central necrosis point to cancer. CT is the first test, and FDG PET-CT helps in staging.",
    "key": "Adrenal mass >6 cm, irregular, necrotic, hormone effects = adrenocortical carcinoma.",
    "slides": [
     78,
@@ -595,28 +599,266 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s080a",
+     "cap": "Axial CT of the abdomen with contrast"
+    }
+   ]
   },
   {
-   "n": 20,
-   "stem": "A 36-year-old man has attacks of confusion and sweating before breakfast. Glucose during an attack is 38 mg/dL (normal 70-100), and sugar relieves him at once. Insulin and C-peptide are both high. What would arterial phase CT of the pancreas most likely show?",
-   "correct": "A small bright nodule",
+   "n": 21,
+   "stem": "A 45-year-old man has had headaches for six months. The contrast MRI of the head is shown. Which finding is most likely when he is examined?",
+   "correct": "Loss of outer visual fields",
    "wrong": [
     {
-     "t": "A large mass in the tail",
-     "why": "Glucagonoma and VIPoma are usually large tail masses, with a rash or watery diarrhea."
+     "t": "Loss of upward eye movement",
+     "why": "This comes from a pineal mass behind the third ventricle, which presses on the tectal plate."
     },
     {
-     "t": "A dark mass in the head",
-     "why": "A poorly enhancing head mass suggests adenocarcinoma, often with jaundice."
+     "t": "Loss of hearing in one ear",
+     "why": "This comes from a mass beside the brainstem, near the internal ear canal."
     },
     {
-     "t": "Calcium in the ducts",
-     "why": "This is chronic pancreatitis, with chronic pain and fatty stools."
+     "t": "Loss of power in one leg only",
+     "why": "This comes from a lesion high in the motor cortex, near the midline."
     }
    ],
-   "why": "Symptoms of low glucose, a proven low value and relief with sugar form Whipple's triad. High C-peptide shows that the insulin is his own. An insulinoma is usually under 2 cm and very vascular, so it is bright in the arterial phase.",
-   "key": "Whipple's triad + high C-peptide = insulinoma, a small hypervascular nodule.",
+   "why": "The MRI shows a large enhancing mass that grows upwards from the sella turcica. This is the place of the pituitary gland, so it is a pituitary tumor. The optic chiasm lies just above the sella. Pressure on it causes loss of the outer half of both visual fields.",
+   "key": "Mass in the sella growing upwards = pituitary tumor; check the visual fields.",
+   "slides": [
+    3,
+    6,
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Sagittal MRI of the head with contrast"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 47-year-old woman has a 2 cm thyroid nodule and normal TSH. The ultrasound is shown. What is the approximate risk of cancer for this pattern?",
+   "correct": "More than 70%",
+   "wrong": [
+    {
+     "t": "Less than 3%",
+     "why": "This is for a spongiform nodule, made mostly of tiny cysts."
+    },
+    {
+     "t": "5 to 10%",
+     "why": "This is for a nodule as bright as the thyroid or brighter, or a partly cystic one, without bad signs."
+    },
+    {
+     "t": "10 to 20%",
+     "why": "This is for a dark solid nodule with a smooth border and no other bad sign."
+    }
+   ],
+   "why": "The ultrasound shows a dark solid nodule with an irregular, microlobulated border and tiny bright dots (microcalcifications). Each of these signs alone puts it in the high suspicion group. The other signs are taller than wide, extension outside the thyroid, and abnormal nodes. In TI-RADS, a dark solid nodule with these signs is category 5. Biopsy is done from 1 cm.",
+   "key": "Dark solid nodule + irregular margin or microcalcifications = high suspicion (>70-90%), TI-RADS 5.",
+   "slides": [
+    27,
+    37,
+    39,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p017-q10",
+    "pr-rad4-p019-q14"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Ultrasound of the thyroid nodule"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 26-year-old woman has neck swelling, weight loss and a fine tremor. The gland is smooth and not tender. The color Doppler ultrasound of the thyroid is shown. What is the most likely diagnosis?",
+   "correct": "Graves disease",
+   "wrong": [
+    {
+     "t": "Multinodular goiter",
+     "why": "This gives many nodules of different sizes, not strong flow in the whole smooth gland."
+    },
+    {
+     "t": "Thyroid carcinoma",
+     "why": "This is usually a single dark nodule with irregular margins, and thyroid function is normal."
+    },
+    {
+     "t": "Parathyroid adenoma",
+     "why": "This is a small nodule behind the thyroid. It causes high calcium, not tremor and weight loss."
+    }
+   ],
+   "why": "The Doppler shows strongly increased color flow through the whole enlarged gland. With signs of high thyroid hormone this means Graves disease, an autoimmune disease. It is the most common cause of thyrotoxicosis (up to 85%).",
+   "key": "Graves = diffusely enlarged gland with strongly increased color Doppler flow.",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p029-q23",
+    "pr-rad4-p029-q24",
+    "pr-rad4-p047-q76",
+    "pr-rad4-p047-q77"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Color Doppler ultrasound of the thyroid"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 66-year-old woman has a large lumpy neck swelling for many years. She now has palpitations and a low TSH. Her eyes are normal. The thyroid scan is shown. What is the most likely diagnosis?",
+   "correct": "Multinodular goiter",
+   "wrong": [
+    {
+     "t": "Graves disease",
+     "why": "The scan would show even, strong uptake in the whole gland, often with eye signs."
+    },
+    {
+     "t": "Solitary toxic nodule",
+     "why": "The scan would show one hot area, and the rest of the gland would take up little tracer."
+    },
+    {
+     "t": "Normal thyroid gland",
+     "why": "A normal scan shows two smooth, even lobes of the same size."
+    }
+   ],
+   "why": "The scan shows an enlarged, irregular gland with several areas of high uptake and areas of low uptake between them. This patchy picture is multinodular goiter. In Graves disease the uptake is even through the whole gland.",
+   "key": "Thyroid scan: patchy uptake = multinodular goiter; even strong uptake = Graves disease.",
+   "slides": [
+    46,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Thyroid scintigraphy"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s046b",
+     "cap": "For comparison: Graves disease, with strong uptake through the whole gland"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A student looks at a transverse ultrasound of a normal neck. The black box covers the label of one structure, in front of the trachea. Which structure is it?",
+   "correct": "Thyroid isthmus",
+   "wrong": [
+    {
+     "t": "Strap muscle",
+     "why": "These thin dark muscles lie in front of the thyroid, closer to the skin."
+    },
+    {
+     "t": "Esophagus",
+     "why": "It lies behind the trachea, usually a little to the left."
+    },
+    {
+     "t": "Parathyroid",
+     "why": "These small glands lie behind the thyroid lobes and are usually not seen."
+    }
+   ],
+   "why": "The thyroid has a right and a left lobe on both sides of the trachea. The isthmus is the thin bridge that joins them in front of the trachea. On the image the carotid artery (C) and the jugular vein (JV) lie at the outer side of the lobe.",
+   "key": "Isthmus = thin bridge of thyroid tissue in front of the trachea.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p033-q33",
+    "pr-rad4-p033-q32"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Transverse ultrasound of the neck"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s025b",
+     "cap": "Is = isthmus, SCM = sternocleidomastoid muscle, C = carotid artery, JV = jugular vein"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 52-year-old woman has a right adrenal nodule found by chance. It measures 21 HU on CT without contrast, and her hormone tests are normal. The MRI is shown. What explains the change in the nodule between the two images?",
+   "correct": "Microscopic fat inside an adenoma",
+   "wrong": [
+    {
+     "t": "Fresh bleeding inside a metastasis",
+     "why": "Blood changes the signal on T1 and T2 images, but it does not turn dark only out of phase."
+    },
+    {
+     "t": "Fluid inside an adrenal cyst",
+     "why": "Fluid has the same signal in both images, because it contains no fat."
+    },
+    {
+     "t": "Many vessels in a pheochromocytoma",
+     "why": "This tumor shows no signal loss on out-of-phase images. It is very bright on T2."
+    }
+   ],
+   "why": "The nodule is grey on the in-phase image and becomes much darker on the out-of-phase image. This signal drop happens when fat and water lie together in the same cells (chemical shift). It is typical of an adenoma, even when CT shows more than 10 HU (lipid-poor).",
+   "key": "Adrenal nodule that turns dark on out-of-phase MRI = adenoma.",
+   "slides": [
+    70,
+    71,
+    76
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "MRI of the right adrenal gland, in-phase and out-of-phase"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A 36-year-old man has attacks of confusion and sweating before breakfast. Sugar relieves him at once. The arterial phase CT of the pancreas is shown, and the arrows mark the lesion. Which blood result is expected during an attack?",
+   "correct": "Low glucose, high insulin, high C-peptide",
+   "wrong": [
+    {
+     "t": "Low glucose, high insulin, low C-peptide",
+     "why": "This means insulin given by injection. It would not explain the nodule in the pancreas."
+    },
+    {
+     "t": "Low glucose, low insulin, low C-peptide",
+     "why": "This is seen in fasting, liver failure or cortisol deficiency, when no extra insulin is made."
+    },
+    {
+     "t": "High glucose, low insulin, high glucagon",
+     "why": "This fits glucagonoma, usually a large tail mass with a rash and diabetes."
+    }
+   ],
+   "why": "The CT shows a small nodule in the pancreas that is brighter than the tissue around it in the arterial phase. This is an insulinoma: usually under 2 cm and rich in vessels. Attacks of low glucose that are relieved by sugar are part of Whipple's triad. High C-peptide shows that the insulin is his own.",
+   "key": "Whipple's triad + high C-peptide + small bright pancreatic nodule = insulinoma.",
    "slides": [
     90,
     91,
@@ -628,8 +870,48 @@
    "past": [
     "pr-rad4-p025-q14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s097a",
+     "cap": "Axial CT of the pancreas, arterial phase"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "A 3-month-old boy has a mild cough. He feeds well, has no fever, and his oxygen level is normal. The chest X-ray is shown. What best explains the wide upper mediastinum?",
+   "correct": "Normal thymus for his age",
+   "wrong": [
+    {
+     "t": "Enlarged lymph nodes",
+     "why": "These are rare at this age and give a lumpy outline, usually in a sick child."
+    },
+    {
+     "t": "Goiter behind the sternum",
+     "why": "This is seen in older adults and pushes the trachea to one side."
+    },
+    {
+     "t": "Collapse of the right upper lobe",
+     "why": "The fissure and trachea would be pulled up, and the baby would usually have breathing problems."
+    }
+   ],
+   "why": "The X-ray shows a smooth, wide shadow in the upper mediastinum with a triangular edge on the right side. In a healthy baby this is the thymus. It grows a lot after birth and later shrinks and is replaced by fat and fibrous tissue.",
+   "key": "Wide smooth upper mediastinum in a healthy infant = normal thymus.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Chest X-ray of an infant"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 28
 }

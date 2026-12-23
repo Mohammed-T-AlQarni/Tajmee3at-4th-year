@@ -38,7 +38,7 @@
   },
   {
    "n": 2,
-   "stem": "A 34-year-old woman is having surgical closure of a large atrial septal defect. The surgeon must stop the heart and open the right atrium. Cannulas are placed and she is connected to the heart-lung machine. What does this machine do during the repair?",
+   "stem": "A 34-year-old woman is having surgical closure of a large atrial septal defect. The surgeon must stop the heart and open the right atrium. Cannulas are placed and she is connected to the machine shown. What does this machine do during the repair?",
    "correct": "Pumps and oxygenates blood for the whole body",
    "wrong": [
     {
@@ -54,7 +54,7 @@
      "why": "The heart is usually stopped; the machine supports the whole body, not only the myocardium."
     }
    ],
-   "why": "Open cardiac surgery is done on-pump. The heart-lung machine replaces both organs in its name: the pump does the work of the heart and the oxygenator does the work of the lungs. This keeps all organs perfused while the heart is open.",
+   "why": "The picture shows the heart-lung machine with its row of roller pumps. Open cardiac surgery is done on-pump. The machine replaces both organs in its name: the pump does the work of the heart and the oxygenator does the work of the lungs. This keeps all organs perfused while the heart is open.",
    "key": "Cardiopulmonary bypass = systemic perfusion + oxygenation for the whole body.",
    "slides": [
     31,
@@ -66,7 +66,13 @@
    "past": [
     "b12-p004c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Machine used in the operating room"
+    }
+   ]
   },
   {
    "n": 3,
@@ -128,7 +134,13 @@
     "b12-p010c",
     "sh-cardiac-surgery-10"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "t008a",
+     "cap": "Cast of the coronary arteries: the LAD runs down the front of the heart"
+    }
+   ]
   },
   {
    "n": 5,
@@ -158,11 +170,17 @@
    "past": [
     "b12-p021d"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s047a",
+     "cap": "The drainage unit hangs well below the level of the chest"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A patient has a pleural drain connected to a single bottle. The end of the tube lies 2 cm under the water and bubbles appear when he coughs. A new nurse empties all the water from the bottle. Which function is lost first?",
+   "stem": "A patient has a pleural drain connected to the system shown. The tube on the right comes from the patient. A new nurse empties all the water from the bottle. Which function is lost first?",
    "correct": "One-way seal against air entry",
    "wrong": [
     {
@@ -178,34 +196,40 @@
      "why": "Volume can still be read on the bottle without any water in it."
     }
    ],
-   "why": "In the single-bottle system the tube ends about 2 cm below water. Air can bubble out of the chest but cannot return, so the water acts as a one-way valve. Without water, room air can enter the pleural space with each inspiration and cause a pneumothorax.",
+   "why": "This is the single-bottle system. The tube from the patient ends about 2 cm below water. Air can bubble out of the chest but cannot return, so the water acts as a one-way valve. Without water, room air can enter the pleural space with each inspiration and cause a pneumothorax.",
    "key": "Tube tip 2 cm under water = one-way valve: air out, not in.",
    "slides": [
     42
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Drawing of a chest drainage bottle"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "After valve surgery, a woman has a three-bottle chest drainage system connected to wall suction. The wall suction is turned up, but the suction reaching her chest does not change. What sets the strength of suction in this system?",
-   "correct": "Water level in the manometer bottle",
+   "stem": "After valve surgery, a woman has the chest drainage system shown. The tube on the right comes from the patient and the tube on the left goes to wall suction. The wall suction is turned up, but the suction reaching her chest does not change. What sets the strength of suction here?",
+   "correct": "Water level in the left bottle",
    "wrong": [
     {
-     "t": "Blood level in the collection bottle",
-     "why": "This bottle only traps drained fluid; its level does not set the negative pressure."
+     "t": "Water level in the middle bottle",
+     "why": "This is the underwater seal. It stops air from going back to the chest, and bubbles here show an air leak."
     },
     {
-     "t": "Tube length to the collection bottle",
+     "t": "Fluid level in the right bottle",
+     "why": "This is the trap (collection) bottle. It only collects the drained blood and fluid."
+    },
+    {
+     "t": "Tube length to the right bottle",
      "why": "Tube length is about position and gravity drainage, not control of suction."
-    },
-    {
-     "t": "Air bubbling in the water-seal bottle",
-     "why": "Bubbling here shows an air leak from the chest, not the suction setting."
     }
    ],
-   "why": "In the three-bottle system, the first bottle collects fluid, the second is the water seal and the third controls suction. The depth of the vent tube under the water in the third bottle equals the negative pressure. More wall suction only makes more bubbles.",
+   "why": "This is a three-bottle system. The right bottle collects fluid, the middle one is the water seal and the left one, with an open vent tube, controls suction (manometer bottle). The depth of the vent tube under the water equals the negative pressure. More wall suction only makes more bubbles.",
    "key": "Three bottles: collection, water seal, suction control. Suction strength = water level.",
    "slides": [
     44,
@@ -213,7 +237,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Drawing of a chest drainage system"
+    }
+   ]
   },
   {
    "n": 8,
@@ -248,7 +278,7 @@
   },
   {
    "n": 9,
-   "stem": "A 62-year-old hypertensive man has sudden tearing back pain. CT shows a dissection that starts just beyond the left subclavian artery and continues below the diaphragm to the iliac arteries. The ascending aorta is normal. What is the DeBakey type?",
+   "stem": "A 62-year-old hypertensive man has sudden tearing back pain. The drawing shows the extent of the aortic dissection seen on his CT; the dark area is the false lumen and the arrow marks the tear. What is the DeBakey type?",
    "correct": "DeBakey type IIIb",
    "wrong": [
     {
@@ -264,7 +294,7 @@
      "why": "This type starts in the ascending aorta and extends along the whole aorta."
     }
    ],
-   "why": "DeBakey III spares the ascending aorta and begins in the descending aorta. When it is limited to the thorax it is IIIa. When it extends into the abdominal aorta, as here, it is IIIb.",
+   "why": "In the drawing the ascending aorta is spared. The tear is just beyond the arch vessels, and the false lumen continues down to the end of the abdominal aorta. DeBakey III begins in the descending aorta. When it is limited to the thorax it is IIIa. When it extends into the abdominal aorta, as here, it is IIIb.",
    "key": "DeBakey: I = whole aorta, II = ascending only, IIIa = descending thoracic, IIIb = descending + abdominal.",
    "slides": [
     22
@@ -273,7 +303,13 @@
    "past": [
     "b12-p037c-33"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Drawing of the aorta"
+    }
+   ]
   },
   {
    "n": 10,
@@ -301,11 +337,17 @@
    "tag": "high-yield",
    "past": [],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics_after": [
+    {
+     "f": "t016a",
+     "cap": "The three patterns of dominance"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 59-year-old woman with angina has an 80% narrowing of the left anterior descending artery (LAD). On angiography it lies between the ostium and the first major septal perforator. How should the surgeon describe the site of this lesion?",
+   "stem": "A 59-year-old woman with angina has an 80% narrowing of the left anterior descending artery (LAD). The drawing shows the LAD and its branches, and the blue arrow marks the site of the lesion (1°D and 2°D are the diagonal branches). How should the surgeon describe the site?",
    "correct": "Proximal LAD stenosis",
    "wrong": [
     {
@@ -321,7 +363,7 @@
      "why": "The left main is before the division into LAD and circumflex, so before the LAD ostium."
     }
    ],
-   "why": "The proximal LAD runs from its ostium to the first major septal perforator or the first diagonal, whichever comes first. This lesion is before the first perforator, so it is proximal. A proximal LAD lesion is important because it threatens a large part of the left ventricle.",
+   "why": "The arrow marks the grey part of the LAD, before the first major septal perforator and the first diagonal. The proximal LAD runs from its ostium to the first major septal perforator or the first diagonal, whichever comes first. A proximal LAD lesion is important because it threatens a large part of the left ventricle.",
    "key": "LAD: proximal = ostium to S1/D1; mid = S1 to D2; distal = after D2.",
    "slides": [
     10
@@ -332,11 +374,17 @@
     "sh-cardiac-surgery-09"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "t010a",
+     "cap": "Drawing of the LAD and its branches"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 63-year-old man has a tight right coronary artery lesion. On the angiogram the lesion is after the first right ventricular branch and before the acute marginal branch. In which segment of the right coronary artery is the lesion?",
+   "stem": "A 63-year-old man has a tight lesion in the right coronary artery. The drawing shows this artery, which starts at the top and curves along the right border of the heart, and the arrow marks the lesion. In which segment is it?",
    "correct": "Mid segment",
    "wrong": [
     {
@@ -352,7 +400,7 @@
      "why": "An ostial lesion lies at the very origin of the artery from the aorta."
     }
    ],
-   "why": "The right coronary artery is divided by its branches. The part between the first right ventricular branch and the acute marginal branch is the mid segment. The distal part continues from the acute margin to the crux.",
+   "why": "The arrow marks the white part between the first right ventricular branch and the acute marginal branch. This is the mid segment. The part above it is proximal, and the distal part continues from the acute margin to the crux.",
    "key": "RCA: proximal to 1st RV branch, mid to acute marginal, distal to the crux.",
    "slides": [
     12
@@ -360,27 +408,33 @@
    "tag": "high-yield",
    "past": [],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "t012a",
+     "cap": "Drawing of the right coronary artery"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 66-year-old man has a lateral wall myocardial infarction. Angiography shows a blocked first obtuse marginal branch, and the surgeon plans a vein graft to it. From which artery does this branch arise?",
-   "correct": "Left circumflex artery",
+   "stem": "A 66-year-old man has a lateral wall myocardial infarction. On his angiogram the vessels are coloured: the left main is black, the LAD is red and the blocked branch is green. The surgeon plans a vein graft to the green branch. What is this branch called?",
+   "correct": "Obtuse marginal branch",
    "wrong": [
     {
-     "t": "Left anterior descending artery",
-     "why": "The LAD gives diagonal and anterior septal branches, not obtuse marginals."
+     "t": "Acute marginal branch",
+     "why": "This comes from the right coronary artery, which is not filled here. The two names are easily confused."
     },
     {
-     "t": "Right coronary artery",
-     "why": "It gives the acute marginal branch. The names acute and obtuse marginal are easily confused."
+     "t": "First diagonal branch",
+     "why": "The diagonals (orange) come from the LAD and run over the anterolateral wall."
     },
     {
-     "t": "Posterior descending artery",
-     "why": "It runs in the posterior interventricular groove and gives inferior septal branches."
+     "t": "First septal perforator",
+     "why": "The septals (yellow dotted lines) come from the LAD and go into the septum."
     }
    ],
-   "why": "Obtuse marginal branches come from the circumflex artery and supply the lateral wall of the left ventricle. The LAD gives the diagonals and septals. The acute marginal belongs to the right coronary artery.",
+   "why": "The green branch comes from the blue vessel, which is the left circumflex artery. Obtuse marginal branches come from the circumflex and supply the lateral wall of the left ventricle. The LAD gives the diagonals and septals. The acute marginal belongs to the right coronary artery.",
    "key": "Obtuse Marginal = circumflex; Diagonal = LAD; Acute marginal = RCA.",
    "slides": [
     7,
@@ -389,11 +443,17 @@
    "tag": "high-yield",
    "past": [],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "t009a",
+     "cap": "Coronary angiogram with the vessels coloured"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "During aortic valve surgery, the aorta is opened and the surgeon looks at the three cusps and their sinuses. No coronary ostium is seen above one of the cusps, and this is normal. Which cusp is it?",
+   "stem": "During aortic valve surgery, the aorta is opened and the surgeon looks at the valve from above, as in the drawing (LC = left coronary artery, RC = right coronary artery). No coronary artery arises above one of the three cusps, and this is normal. Which cusp is it?",
    "correct": "Posterior cusp",
    "wrong": [
     {
@@ -409,7 +469,7 @@
      "why": "The aortic valve has left, right and posterior cusps; the anterior cusp named here belongs to the mitral valve."
     }
    ],
-   "why": "The aortic valve has a left coronary, a right coronary and a posterior non-coronary cusp. The coronary arteries arise from the sinuses above the left and right cusps only.",
+   "why": "In the drawing it is the cusp at the upper left: no artery leaves the aorta there. The aortic valve has a left coronary, a right coronary and a posterior non-coronary cusp. The coronary arteries arise from the sinuses above the left and right cusps only.",
    "key": "Aortic cusps: left coronary, right coronary, posterior = non-coronary.",
    "slides": [
     3,
@@ -419,8 +479,47 @@
    "tag": "high-yield",
    "past": [],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "t004a",
+     "cap": "Drawing of the aortic valve from above"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "A 48-year-old man with Marfan syndrome has sudden tearing chest pain. The drawing shows the extent of his aortic dissection; the dark area is the false lumen and the arrow marks the tear. What is the DeBakey type?",
+   "correct": "DeBakey type II",
+   "wrong": [
+    {
+     "t": "DeBakey type I",
+     "why": "This also starts in the ascending aorta, but it extends along the arch and the descending aorta."
+    },
+    {
+     "t": "DeBakey type IIIa",
+     "why": "This starts in the descending aorta and stays in the chest."
+    },
+    {
+     "t": "DeBakey type IIIb",
+     "why": "This starts in the descending aorta and extends into the abdominal aorta."
+    }
+   ],
+   "why": "In the drawing the tear and the false lumen are only in the ascending aorta. The arch and the descending aorta are normal. This is DeBakey type II.",
+   "key": "DeBakey II = ascending aorta only; I = ascending and beyond; III = descending.",
+   "slides": [
+    22
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022b",
+     "cap": "Drawing of the aorta"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 15
 }

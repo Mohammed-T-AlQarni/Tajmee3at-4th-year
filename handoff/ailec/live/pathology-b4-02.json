@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "An 8-year-old girl has had nosebleeds and gum bleeding since infancy. Her brother has the same problem. Platelets are 58 x10⁹/L (140-400), and the smear shows giant platelets. PT and aPTT are normal. Which platelet receptor is defective?",
+   "stem": "An 8-year-old girl has had nosebleeds and gum bleeding since infancy. Her brother has the same problem. Platelets are 58 x10⁹/L (140-400). PT and aPTT are normal. Her blood smear is shown. Which platelet receptor is defective?",
    "correct": "GPIb-IX-V",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This is another collagen receptor and is not linked to this syndrome."
     }
    ],
-   "why": "Mucosal bleeding with a low count and very large platelets suggests Bernard-Soulier syndrome. The GPIb-IX-V complex cannot bind von Willebrand factor, so platelets do not adhere to the injured vessel wall. PT and aPTT are normal because the coagulation factors are normal.",
+   "why": "The smear shows purple platelets that are very large, some almost the size of a red cell. Giant platelets with a low count and mucosal bleeding suggest Bernard-Soulier syndrome. The GPIb-IX-V complex cannot bind von Willebrand factor, so platelets do not adhere to the injured vessel wall. PT and aPTT are normal because the coagulation factors are normal.",
    "key": "Bernard-Soulier = GPIb, Big platelets, adhesion defect.",
    "slides": [
     5,
@@ -34,7 +34,13 @@
     "pr-path4-p008-q23",
     "pr-path4-p077-q60"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 2,
@@ -102,7 +108,7 @@
   },
   {
    "n": 4,
-   "stem": "A 5-year-old boy has a swollen painful elbow after a small fall. His mother's brother had the same problem. Platelets are 280 x10⁹/L (140-400), PT 12 s (11-14) and aPTT 78 s (25-35). The aPTT corrects when his plasma is mixed 1:1 with normal plasma. What is the best next test?",
+   "stem": "A 14-year-old boy has pain in one leg after a small fall and cannot walk well. His legs are shown. His mother's brother had the same problem many times. Platelets are 280 x10⁹/L (140-400), PT 12 s (11-14) and aPTT 78 s (25-35). The aPTT corrects when his plasma is mixed 1:1 with normal plasma. What is the best next test?",
    "correct": "Factor VIII and factor IX activity",
    "wrong": [
     {
@@ -118,11 +124,12 @@
      "why": "They are for mucosal bleeding with normal PT and aPTT. He has a joint bleed."
     }
    ],
-   "why": "A joint bleed with an isolated long aPTT suggests an intrinsic pathway factor deficiency. Correction on mixing means that a factor is missing. Hemophilia A and B look the same clinically, so factor VIII and factor IX must both be measured.",
+   "why": "One knee is clearly swollen compared with the other: bleeding into the joint (hemarthrosis). A joint bleed with an isolated long aPTT suggests an intrinsic pathway factor deficiency. Correction on mixing means that a factor is missing. Hemophilia A and B look the same clinically, so factor VIII and factor IX must both be measured.",
    "key": "Joint bleed + isolated long aPTT that corrects = measure factors VIII and IX.",
    "slides": [
     13,
     14,
+    19,
     22,
     34
    ],
@@ -131,7 +138,13 @@
     "pr-path4-p023-q79",
     "pr-path4-p010-q31"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Both knees, front view"
+    }
+   ]
   },
   {
    "n": 5,
@@ -259,23 +272,23 @@
   },
   {
    "n": 9,
-   "stem": "A 5-year-old boy needs a tonsil operation. He has bled into his knee twice. Platelets are 270 x10⁹/L (140-400), PT 13 s (11-14) and aPTT 66 s (25-35). Which part of the coagulation system is most likely abnormal?",
-   "correct": "Intrinsic pathway",
+   "stem": "A 5-year-old boy has bled into his knee twice. The chart shows the coagulation pathways, and the black box hides two factors. He lacks one of these two factors. Which screening results are expected?",
+   "correct": "Long aPTT with normal PT",
    "wrong": [
     {
-     "t": "Extrinsic pathway",
-     "why": "This is tested by the PT, which is normal."
+     "t": "Long PT with normal aPTT",
+     "why": "This is seen in factor VII deficiency, which is in the extrinsic pathway (left side of the chart)."
     },
     {
-     "t": "Common pathway",
-     "why": "A defect here would prolong both PT and aPTT."
+     "t": "Long PT with long aPTT",
+     "why": "This needs a defect in the common pathway: factors X, V, II or fibrinogen."
     },
     {
-     "t": "Fibrinolytic pathway",
-     "why": "It removes the clot and is not measured by PT or aPTT."
+     "t": "Normal PT and normal aPTT",
+     "why": "This is seen in platelet defects, in many patients with von Willebrand disease and in factor XIII deficiency."
     }
    ],
-   "why": "The aPTT tests the intrinsic and common pathways, and the PT tests the extrinsic and common pathways. A normal PT means that the extrinsic and common parts work. So an isolated long aPTT places the defect in the intrinsic pathway: factors XII, XI, IX or VIII.",
+   "why": "The black box follows factors XII and XI and leads to factor X, so it hides factors IX and VIII. They belong to the intrinsic pathway, which is tested by the aPTT. The PT tests the extrinsic and common pathways, so it stays normal. Lack of factor VIII or IX is hemophilia A or B.",
    "key": "aPTT = intrinsic + common; PT = extrinsic + common.",
    "slides": [
     14,
@@ -288,7 +301,19 @@
     "pr-path4-p034-q118",
     "pr-path4-p052-q18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Chart of the coagulation pathways. The black box hides two factors"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s016b",
+     "cap": "The complete chart"
+    }
+   ]
   },
   {
    "n": 10,
@@ -385,7 +410,7 @@
   },
   {
    "n": 13,
-   "stem": "A 45-year-old woman with septic shock starts to ooze from all her cannula sites, and her toes turn black. Disseminated intravascular coagulation is suspected. Which set of results would support this diagnosis?",
+   "stem": "A 45-year-old woman with septic shock starts to ooze from all her cannula sites. At the same time her foot changes, as shown, although the pulses are present. Which set of results is most likely?",
    "correct": "Low platelets, long PT, high D-dimer",
    "wrong": [
     {
@@ -401,10 +426,11 @@
      "why": "In DIC all three go in the opposite direction."
     }
    ],
-   "why": "Coagulation is switched on in the whole body. Platelets and factors are used up, so the platelet count falls and PT and aPTT become long. The fibrin that forms is broken down, so D-dimer rises, and fibrinogen falls. Repeated tests help more than one single value.",
+   "why": "Two toes are black because microthrombi block their small vessels. Bleeding and ischemia together in sepsis indicate DIC. Coagulation is switched on in the whole body. Platelets and factors are used up, so the platelet count falls and PT and aPTT become long. The fibrin that forms is broken down, so D-dimer rises, and fibrinogen falls.",
    "key": "DIC: platelets down, fibrinogen down, PT and aPTT up, D-dimer up.",
    "slides": [
     28,
+    29,
     31,
     32,
     33
@@ -417,11 +443,17 @@
     "pr-path4-p079-q66",
     "pr-path4-p053-q22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Foot of the patient"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 70-year-old man has an infected obstructed bile duct and septic shock. Platelets are 64 x10⁹/L (140-400), PT 21 s (11-14), fibrinogen 1.3 g/L (2-4), and D-dimer is very high. He has no active bleeding. What is the most important step in treating his coagulation problem?",
+   "stem": "A 70-year-old man has an infected obstructed bile duct and septic shock. His legs have changed in the last hours, as shown. Platelets are 64 x10⁹/L (140-400), PT 21 s (11-14), fibrinogen 1.3 g/L (2-4), and D-dimer is very high. He has no major bleeding. What is the most important step in treating his coagulation problem?",
    "correct": "Antibiotics and drainage of the bile duct",
    "wrong": [
     {
@@ -437,10 +469,11 @@
      "why": "Vitamin K does not stop the consumption of platelets and factors."
     }
    ],
-   "why": "This is DIC caused by sepsis. The process continues until the trigger is removed, so treating the infection is the essential step. Platelets, plasma or fibrinogen are added when there is bleeding or a procedure is planned.",
+   "why": "The legs show large dark irregular areas of bleeding into the skin: purpura fulminans, an emergency that occurs with severe sepsis. The results confirm DIC. The process continues until the trigger is removed, so treating the infection is the essential step. Platelets, plasma or fibrinogen are added when there is bleeding or a procedure is planned.",
    "key": "Essential management of DIC = treat the underlying cause.",
    "slides": [
     28,
+    29,
     32,
     33
    ],
@@ -448,7 +481,13 @@
    "past": [
     "pr-path4-p080-q67"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029b",
+     "cap": "Lower legs of the patient"
+    }
+   ]
   },
   {
    "n": 15,
@@ -484,7 +523,7 @@
   },
   {
    "n": 16,
-   "stem": "A 30-year-old woman with a platelet count of 12 x10⁹/L (140-400) has many flat red spots on her legs. Each spot is about 1 mm wide and does not disappear when pressed. What is the correct name for these lesions?",
+   "stem": "A 30-year-old woman has a platelet count of 12 x10⁹/L (140-400). Her arm is shown. The arrow marks one of many flat spots that do not disappear when pressed. What is the correct name for the marked lesion?",
    "correct": "Petechiae",
    "wrong": [
     {
@@ -500,7 +539,7 @@
      "why": "These are bigger spots, usually from 3 mm to 1 cm."
     }
    ],
-   "why": "Tiny flat spots that do not blanch are petechiae. They come from small capillary bleeds and point to a platelet problem. Deep hematomas and joint bleeds point to a coagulation factor deficiency instead.",
+   "why": "The arrow marks a tiny pinpoint spot, much smaller than the darker spots beside it. Tiny flat spots that do not blanch are petechiae. They come from small capillary bleeds and point to a platelet problem. Deep hematomas and joint bleeds point to a coagulation factor deficiency instead.",
    "key": "Petechiae (1-2 mm, non-blanching) = platelet problem; hematoma or hemarthrosis = factor problem.",
    "slides": [
     11,
@@ -511,7 +550,19 @@
     "pr-path4-p076-q56",
     "pr-path4-p074-q51"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Skin of the forearm. The arrow marks one lesion"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s012b",
+     "cap": "Petechiae and the larger purpura on the same arm"
+    }
+   ]
   },
   {
    "n": 17,
@@ -573,7 +624,170 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "past": [
+    "pr-path4-p077-q58",
+    "pr-path4-p077-q60"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Drawing of a platelet plug on an injured vessel wall. Black boxes hide some names"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "The same drawing with all names"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    5,
+    6,
+    23,
+    26
+   ],
+   "stem": "The drawing shows a normal platelet plug. The lowest black box hides the name of the red molecules that lie between the vessel wall and GpIb of the platelet. What is the usual result when this molecule is deficient?",
+   "correct": "Nosebleeds with a normal platelet count",
+   "wrong": [
+    {
+     "t": "Nosebleeds with a few very large platelets",
+     "why": "This is Bernard-Soulier syndrome. The missing part is GpIb, the green receptor on the platelet."
+    },
+    {
+     "t": "Joint bleeds with a long prothrombin time",
+     "why": "Joint bleeds suggest a lack of factor VIII or IX, and then the aPTT is long, not the PT."
+    },
+    {
+     "t": "Skin necrosis with a very high D-dimer",
+     "why": "This is seen in DIC, when coagulation is activated in the whole body."
+    }
+   ],
+   "why": "The red molecules are von Willebrand factor. It links the exposed subendothelium to GpIb, so it is needed for platelet adhesion. Its deficiency is von Willebrand disease: mucosal bleeding, usually with a normal platelet count.",
+   "key": "VWF + GpIb = adhesion. Fibrinogen + GpIIb/IIIa = aggregation."
+  },
+  {
+   "n": 20,
+   "past": [
+    "pr-path4-p023-q79"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "X-ray of one knee, front and side views"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s021a",
+     "cap": "Synovial tissue removed from a knee with the same disease"
+    }
+   ],
+   "tag": "similar",
+   "slides": [
+    17,
+    20,
+    21
+   ],
+   "stem": "A 32-year-old man has had factor VIII activity below 1% since birth. His knee has become stiff and painful all the time, and he cannot straighten it. The X-ray is shown. What caused these changes?",
+   "correct": "Repeated bleeding into the joint",
+   "wrong": [
+    {
+     "t": "Bacterial infection of the joint",
+     "why": "Septic arthritis starts within days, with fever and a hot joint. It is not the usual course in this disease."
+    },
+    {
+     "t": "Uric acid crystals in the joint",
+     "why": "Gout gives sudden attacks, often in the big toe, and is not linked to factor VIII."
+    },
+    {
+     "t": "Loss of blood supply to the bone",
+     "why": "Avascular necrosis is typical of sickle cell disease or steroid use, mainly in the femoral head."
+    }
+   ],
+   "why": "The X-ray shows loss of the joint space with irregular, damaged bone ends. In severe hemophilia (factor activity below 1%) repeated hemarthrosis makes the synovium grow and become very vascular. This synovium bleeds more and destroys the joint.",
+   "key": "Severe hemophilia → repeated hemarthrosis → synovial proliferation → chronic joint damage."
+  },
+  {
+   "n": 21,
+   "past": [
+    "pr-path4-p024-q83",
+    "pr-path4-p011-q32"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Peripheral blood smear"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    28,
+    30,
+    33
+   ],
+   "stem": "A 34-year-old woman returns from a journey with high fever and low blood pressure. She bleeds from her gums and from the needle sites. PT and aPTT are both long. Her peripheral blood smear is shown. What is the diagnosis?",
+   "correct": "Disseminated intravascular coagulation",
+   "wrong": [
+    {
+     "t": "Vitamin K deficiency with a long PT",
+     "why": "It can prolong both tests when severe, but red cells and platelets on the smear are normal."
+    },
+    {
+     "t": "Acquired hemophilia with an inhibitor",
+     "why": "An antibody to factor VIII prolongs only the aPTT, and the smear is normal."
+    },
+    {
+     "t": "Bernard-Soulier syndrome in an adult",
+     "why": "It shows giant platelets, starts in childhood, and does not change PT or aPTT."
+    }
+   ],
+   "why": "The smear shows fragmented red cells (schistocytes) and almost no platelets. Fibrin strands in small vessels cut the red cells, and platelets are consumed. With sepsis, bleeding and long PT and aPTT this is DIC. Schistocytes may appear in DIC, but they are not specific for it.",
+   "key": "Sepsis + bleeding + long PT and aPTT + schistocytes and few platelets = DIC."
+  },
+  {
+   "n": 22,
+   "past": [
+    "pr-path4-p074-q51",
+    "pr-path4-p076-q56"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012c",
+     "cap": "Back and side of the trunk"
+    }
+   ],
+   "tag": "asked",
+   "slides": [
+    11,
+    12
+   ],
+   "stem": "A 59-year-old man takes an anticoagulant. Two days after a small fall he shows the skin change in the picture. The skin is flat, not raised, and the color does not fade with pressure. What is the correct name for this lesion?",
+   "correct": "Ecchymosis",
+   "wrong": [
+    {
+     "t": "Petechiae",
+     "why": "These are tiny spots of 1-2 mm from capillary bleeding."
+    },
+    {
+     "t": "Purpura",
+     "why": "These are spots of about 3 mm to 1 cm, larger than petechiae but much smaller than this area."
+    },
+    {
+     "t": "Hemarthrosis",
+     "why": "This is bleeding into a joint cavity. It causes a swollen painful joint, not a flat skin change."
+    }
+   ],
+   "why": "The picture shows very large purple areas of flat bleeding in the skin of the back and side. A flat bleed larger than 1 cm is an ecchymosis (bruise). Bruising alone is nonspecific, so the drug history, family history and tests are needed to find the cause.",
+   "key": "Size of skin bleeding: petechiae 1-2 mm < purpura (3 mm-1 cm) < ecchymosis (more than 1 cm)."
   }
  ],
- "max_n": 18
+ "max_n": 22
 }

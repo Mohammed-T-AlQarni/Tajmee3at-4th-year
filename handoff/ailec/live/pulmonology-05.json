@@ -134,7 +134,7 @@
   },
   {
    "n": 5,
-   "stem": "A 70-year-old man has 1 year of dry cough and progressive dyspnoea. His fingers are clubbed. The trachea is central and percussion is normal. Crackles are heard at both bases. Which description of the crackles best fits the likely diagnosis?",
+   "stem": "A 70-year-old man has 1 year of dry cough and progressive dyspnoea. His hands are shown. The trachea is central and percussion is normal. Crackles are heard at both bases. Which description of the crackles best fits the likely diagnosis?",
    "correct": "Fine, late inspiratory, unchanged by cough",
    "wrong": [
     {
@@ -150,7 +150,7 @@
      "why": "Small airways reopen in inspiration, so fibrosis crackles are not expiratory."
     }
    ],
-   "why": "Dry cough, slow progression, clubbing and normal percussion suggest pulmonary fibrosis. Stiff small airways close in expiration and snap open late in inspiration. There are no secretions, so coughing does not change the crackles.",
+   "why": "The picture shows finger clubbing: bulbous fingertips with curved, shiny nails. Dry cough, slow progression, clubbing and normal percussion suggest pulmonary fibrosis. Stiff small airways close in expiration and snap open late in inspiration. There are no secretions, so coughing does not change the crackles.",
    "key": "Pulmonary fibrosis: clubbing + fine late-inspiratory basal crackles that do not clear with cough.",
    "slides": [
     32,
@@ -162,7 +162,13 @@
     "b12-p108b-2",
     "b12-p124b-22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Hands of the patient"
+    }
+   ]
   },
   {
    "n": 6,
@@ -342,32 +348,40 @@
   },
   {
    "n": 12,
-   "stem": "A 61-year-old smoker has pain in his left shoulder and inner arm. His left eyelid droops and the left pupil is small. The small muscles of his left hand are wasted. Where is the lesion most likely to be?",
-   "correct": "Apex of the left lung",
+   "stem": "A 61-year-old smoker has had pain in his left shoulder and inner arm for 3 months. The small muscles of his left hand are wasted. His chest X-ray is shown, and the arrow marks the lesion. Which signs do you expect in his left eye?",
+   "correct": "Small pupil with a drooping lid",
    "wrong": [
     {
-     "t": "Left main bronchus",
-     "why": "A tumour here causes cough, haemoptysis, wheeze or collapse, not eye signs."
+     "t": "Wide pupil with a drooping lid",
+     "why": "This is a third nerve palsy, for example from an aneurysm, not a lesion in the chest."
     },
     {
-     "t": "Left lower lobe",
-     "why": "A lesion here does not reach the sympathetic chain or brachial plexus."
+     "t": "Small pupil with a retracted lid",
+     "why": "Lid retraction comes from sympathetic overactivity or thyroid eye disease; here the sympathetic supply is lost."
     },
     {
-     "t": "Left pleural base",
-     "why": "Disease here gives chest pain and effusion, not arm and eye signs."
+     "t": "Wide pupil with a protruding eye",
+     "why": "A protruding eye comes from disease in the orbit, not from a lung tumour."
     }
    ],
-   "why": "A drooping eyelid with a small pupil is Horner's syndrome. Together with hand muscle wasting it points to a tumour at the lung apex, which invades the sympathetic chain and the lower brachial plexus.",
-   "key": "Smoker + Horner's syndrome + wasted hand muscles = tumour of the lung apex (Pancoast).",
+   "why": "The X-ray shows a dense opacity at the apex of the left lung. A tumour here (Pancoast tumour) invades the lower brachial plexus, which gives arm pain and hand muscle wasting. It also invades the sympathetic chain, which gives Horner's syndrome: a small pupil and ptosis on the same side.",
+   "key": "Tumour of the lung apex (Pancoast) = shoulder and arm pain + wasted hand muscles + Horner's syndrome.",
    "slides": [
     36,
     38,
     39
    ],
-   "tag": "high-yield",
-   "past": [],
-   "note": ""
+   "tag": "similar",
+   "past": [
+    "b12-p025a-9"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 13,
@@ -430,7 +444,152 @@
     "b12-p125c-32"
    ],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "During an OSCE you examine the left side of the chest of a 24-year-old man. He had repeated episodes of sudden chest pain and dyspnoea before an operation last year. His chest is shown, and three scars are marked A, B and C. How was his operation done?",
+   "correct": "Video-assisted thoracoscopy",
+   "wrong": [
+    {
+     "t": "Posterolateral thoracotomy",
+     "why": "This leaves one long curved scar below the scapula."
+    },
+    {
+     "t": "Median sternotomy",
+     "why": "This leaves a vertical scar in the midline over the sternum."
+    },
+    {
+     "t": "Tube drainage at the bedside",
+     "why": "This leaves one small scar in the lateral chest, not three."
+    }
+   ],
+   "why": "The picture shows three small scars on the lateral chest wall. These are ports for the camera and the instruments in video-assisted thoracoscopic surgery (VATS). Recurrent pneumothorax in a young man is a typical reason: bullae are removed and pleurodesis is done.",
+   "key": "Two or three small lateral chest scars = VATS ports.",
+   "slides": [
+    8,
+    9,
+    43,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p008b-82"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Left side of the chest"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "You inspect the chest of a 66-year-old man with a history of heavy smoking and lung surgery. He is sitting, and the left side of his chest is shown. Breath sounds are reduced on this side. Which operation did he most likely have?",
+   "correct": "Open lobectomy of the lung",
+   "wrong": [
+    {
+     "t": "Coronary artery bypass grafting",
+     "why": "This is done through a median sternotomy, with a scar in the midline."
+    },
+    {
+     "t": "Thoracoscopic lung biopsy",
+     "why": "This leaves two or three small port scars, not one long scar."
+    },
+    {
+     "t": "Mediastinoscopy with biopsy",
+     "why": "This leaves a short scar just above the sternal notch."
+    }
+   ],
+   "why": "The picture shows one long curved scar that runs from the front of the chest around the side to the back, below the scapula. This is a lateral (posterolateral) thoracotomy scar. It is the usual open approach to the lung, for example for lobectomy.",
+   "key": "Long curved lateral scar = thoracotomy: lobectomy or pneumonectomy.",
+   "slides": [
+    8,
+    43,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p008b-84"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044b",
+     "cap": "Left side of the chest"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 45-year-old man has a new surgical wound after an operation on both lungs. His chest and upper abdomen are shown. What is the name of this incision?",
+   "correct": "Clamshell thoracotomy",
+   "wrong": [
+    {
+     "t": "Median sternotomy",
+     "why": "This is a vertical incision in the midline over the sternum."
+    },
+    {
+     "t": "Posterolateral thoracotomy",
+     "why": "This is a curved incision on one side, around to the back."
+    },
+    {
+     "t": "Thoracoabdominal incision",
+     "why": "This runs from one side of the chest obliquely across the costal margin to the abdomen."
+    }
+   ],
+   "why": "The picture shows one transverse incision that crosses the front of the chest from side to side. A bilateral anterior thoracotomy joined across the sternum is called a clamshell incision. It opens both pleural spaces, so it is used for double lung transplantation. Transplant scars are one of the scars to look for on inspection.",
+   "key": "Transverse incision across the whole chest = clamshell: double lung transplant or bilateral chest trauma.",
+   "slides": [
+    43,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p032a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044c",
+     "cap": "Front of the chest and abdomen"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "You look around the bed of a 19-year-old woman who is admitted with wheeze and night cough. The device shown is on her table. What does she measure with it at home?",
+   "correct": "Peak expiratory flow",
+   "wrong": [
+    {
+     "t": "Oxygen saturation",
+     "why": "This is measured with a pulse oximeter on the finger."
+    },
+    {
+     "t": "Forced vital capacity",
+     "why": "This needs a spirometer and a full forced expiration."
+    },
+    {
+     "t": "Inspired drug dose",
+     "why": "Inhalers have a dose counter, but this device does not give any drug."
+    }
+   ],
+   "why": "The picture shows a peak flow meter: a tube with a mouthpiece and a sliding pointer on a scale in litres per minute. The patient takes a deep breath and blows out as hard and fast as possible. Asthma patients use it to follow the disease and to see variation during the day.",
+   "key": "Look around the bed: inhalers, peak flow meter, oxygen, CPAP, sputum pot, chest drain.",
+   "slides": [
+    33,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Device on the bedside table"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 18
 }

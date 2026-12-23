@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 62-year-old obese man had type 2 diabetes for 15 years and died of a heart attack. In the pancreas, many islets contain pink homogeneous material between the cells. It turns red with Congo red and shows apple-green birefringence. What is this material?",
+   "stem": "A 62-year-old obese man had type 2 diabetes for 15 years and died of a heart attack. One of his pancreatic islets is shown. What is the pink material between the cells?",
    "correct": "Amyloid",
    "wrong": [
     {
@@ -14,14 +14,14 @@
     },
     {
      "t": "Iron pigment",
-     "why": "Iron collects in the pancreas in hemochromatosis. It is brown and is not a Congo red-positive material."
+     "why": "Iron collects in the pancreas in hemochromatosis. It appears as brown granules, not as pink homogeneous material."
     },
     {
      "t": "Glycogen",
-     "why": "Glycogen is not the material described in these islets, and it does not stain with Congo red."
+     "why": "Glycogen makes cells look clear on H&E and lies inside them. It is not a pink material between the cells."
     }
    ],
-   "why": "Amyloid between the islet cells is the typical islet change of type 2 diabetes. It looks pink on H&E, stains with Congo red and gives apple-green birefringence. Lymphocytes, fewer islets and beta cell degranulation are changes of type 1.",
+   "why": "The islet contains pink homogeneous material between its cells. This is amyloid, the typical islet change of type 2 diabetes. It stains with Congo red and gives apple-green birefringence. Lymphocytes, fewer islets and beta cell degranulation are changes of type 1.",
    "key": "Type 2 diabetes → islet amyloid. Type 1 diabetes → insulitis.",
    "slides": [
     35,
@@ -34,27 +34,33 @@
     "pr-path4-p071-q42",
     "pr-path4-p015-q51"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Pancreatic islet, H&E stain"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 9-year-old thin girl has polyuria, thirst and weight loss for 3 weeks. Blood glucose is 27 mmol/L (normal 3.9-5.5), and she has antibodies against beta cells. Which change would be expected in her pancreatic islets?",
-   "correct": "Lymphocytic infiltrate with loss of beta cells",
+   "stem": "The pancreas of a patient with diabetes is shown, with one islet in the center. Which patient is most likely to have this change in the islets?",
+   "correct": "A thin girl of 9 years with antibodies against beta cells",
    "wrong": [
     {
-     "t": "Amyloid deposits between the islet cells",
-     "why": "This is the change of type 2 diabetes, which is seen mostly in adults."
+     "t": "An obese man of 62 years who controls glucose with diet",
+     "why": "This is type 2 diabetes. The islets show pink amyloid between the cells, not lymphocytes."
     },
     {
-     "t": "Increase in the number and size of islets",
-     "why": "In this disease the number and size of islets decrease, not increase."
+     "t": "A man of 52 years with bronze skin and many transfusions",
+     "why": "This is iron overload. The pancreas contains brown iron pigment."
     },
     {
-     "t": "Encapsulated nest of uniform beta cells",
-     "why": "This is an islet cell adenoma such as insulinoma, which causes low glucose."
+     "t": "A woman of 56 years with a skin rash and pancreatic mass",
+     "why": "This is glucagonoma, in which a tumor of alpha cells raises the blood glucose."
     }
    ],
-   "why": "A thin child with rapid symptoms and antibodies against beta cells has type 1 diabetes. The islets show insulitis (lymphocytes and edema), beta cell degranulation with depleted insulin stores, and later fewer and smaller islets.",
+   "why": "Many small dark lymphocytes infiltrate the islet: insulitis. This is the change of type 1 diabetes, an autoimmune disease with antibodies against beta cells, seen mostly in thin young patients. Later the beta cells lose their insulin stores and the islets become fewer and smaller.",
    "key": "Type 1: insulitis, beta cell degranulation, fewer and smaller islets.",
    "slides": [
     32,
@@ -65,7 +71,13 @@
     "pr-path4-p073-q47",
     "pr-path4-p029-q101"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Pancreas with one islet in the center, H&E stain"
+    }
+   ]
   },
   {
    "n": 3,
@@ -131,7 +143,7 @@
   },
   {
    "n": 5,
-   "stem": "A 48-year-old man has severe upper abdominal pain and diarrhea. Endoscopy shows many ulcers in the duodenum and proximal jejunum that did not heal with treatment. CT shows a 2.5 cm pancreatic mass. What is correct about this pancreatic tumor?",
+   "stem": "A 48-year-old man has severe upper abdominal pain and diarrhea that do not improve with treatment. The findings in his pancreas and duodenum are shown in the drawing. What is correct about the pancreatic tumor?",
    "correct": "It secretes gastrin and is often malignant",
    "wrong": [
     {
@@ -147,7 +159,7 @@
      "why": "Glucagonoma causes mild diabetes, anemia and a necrotizing skin rash."
     }
    ],
-   "why": "Multiple ulcers, also in unusual sites such as the jejunum, with a pancreatic mass indicate Zollinger-Ellison syndrome from a gastrinoma. Gastrin causes gastric hyperacidity. On the slide, 60-90% of gastrinomas are malignant.",
+   "why": "The drawing shows a mass in the pancreas and ulcers in the opened duodenum. This is Zollinger-Ellison syndrome from a gastrinoma. Gastrin causes gastric hyperacidity, so ulcers are multiple and may reach the jejunum. On the slide, 60-90% of gastrinomas are malignant.",
    "key": "Many resistant ulcers + pancreatic mass = gastrinoma; 60-90% malignant.",
    "slides": [
     27,
@@ -159,11 +171,17 @@
     "pr-path4-p004-q7",
     "pr-path4-p074-q49"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Drawing of the pancreas and the opened duodenum"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 40-year-old woman becomes confused and sweaty when she misses breakfast, and she recovers after drinking juice. During an attack glucose is 2.1 mmol/L (normal 3.9-5.5). A 1.3 cm well-defined nodule is removed from the pancreas. From which cells did it arise?",
+   "stem": "A 40-year-old woman becomes confused and sweaty when she misses breakfast, and she recovers after drinking juice. During an attack glucose is 2.1 mmol/L (normal 3.9-5.5). Part of her pancreas is removed, as shown. From which cells did the marked lesion arise?",
    "correct": "Beta cells",
    "wrong": [
     {
@@ -179,7 +197,7 @@
      "why": "They produce gastrin, so their tumor causes gastric hyperacidity and ulcers."
     }
    ],
-   "why": "Attacks of hypoglycemia with confusion that improve with sugar, together with a pancreatic nodule, indicate insulinoma, a tumor of beta cells. Only 5-10% are malignant, and tumors smaller than 2 cm usually behave in a benign way.",
+   "why": "The arrow marks a smooth, round, sharply circumscribed nodule: an islet cell tumor. Attacks of hypoglycemia with confusion that improve with sugar indicate insulinoma, a tumor of beta cells. Only 5-10% are malignant, and tumors smaller than 2 cm usually behave in a benign way.",
    "key": "Insulinoma: beta cells, hypoglycemia, confusion, 5-10% malignant.",
    "slides": [
     27,
@@ -188,7 +206,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Pancreas specimen. The arrow marks the lesion"
+    }
+   ]
   },
   {
    "n": 7,
@@ -223,7 +247,7 @@
   },
   {
    "n": 8,
-   "stem": "A 52-year-old man with a lifelong anemia has received blood transfusions many times. He now has gray-bronze skin, joint pain, an enlarged liver and new diabetes. Liver biopsy shows brown granules in Kupffer cells and hepatocytes. What is the cause of his diabetes?",
+   "stem": "A 52-year-old man with a lifelong anemia now has gray skin, joint pain, an enlarged liver and new diabetes. His liver biopsy is shown. What is the most likely cause of his diabetes?",
    "correct": "Iron deposition in the pancreas",
    "wrong": [
     {
@@ -239,7 +263,7 @@
      "why": "Cushing syndrome can cause diabetes, but with central obesity and striae, not bronze skin."
     }
    ],
-   "why": "Repeated transfusions overload the body with iron (acquired hemochromatosis, or hemosiderosis). Iron collects in the liver, heart, pancreas, joints and skin. Damage to the pancreas causes secondary diabetes.",
+   "why": "The biopsy shows brown granules of iron in Kupffer cells and hepatocytes. A patient with lifelong anemia needs many transfusions, which overload the body with iron (acquired hemochromatosis, or hemosiderosis). Iron collects in the liver, heart, pancreas, joints and skin. Damage to the pancreas causes secondary diabetes.",
    "key": "Bronze skin + liver disease + diabetes + many transfusions = iron overload.",
    "slides": [
     32,
@@ -251,11 +275,17 @@
     "pr-path4-p026-q90",
     "pr-path4-p025-q85"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Liver biopsy"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 31-year-old woman has 6 months of fatigue, vomiting and weight loss. Her face and nipples have become darker. BP is 86/54 mmHg, glucose is 3.1 mmol/L (normal 3.9-5.5) and ACTH is 290 pg/mL (normal 10-60). Both adrenals are small and shrunken. What is the most common cause of this disease?",
+   "stem": "A 31-year-old woman has 6 months of fatigue, vomiting and weight loss. Her face and nipples have become darker. BP is 86/54 mmHg and ACTH is 290 pg/mL (normal 10-60). An adrenal gland from a patient with the same disease is shown. It is smaller than normal. What is the most common cause?",
    "correct": "Autoimmune destruction of the cortex",
    "wrong": [
     {
@@ -271,7 +301,7 @@
      "why": "This gives secondary insufficiency, with low ACTH and no skin darkening."
     }
    ],
-   "why": "Weakness, weight loss, hyperpigmentation, low pressure and high ACTH indicate chronic primary adrenal insufficiency (Addison disease). Autoimmune adrenalitis causes 60-70% of cases and leaves small, flattened glands with cortical atrophy and an intact medulla.",
+   "why": "The gland is small, shrunken and flattened, but it keeps its yellow color and has no mass or caseation. Weakness, hyperpigmentation, low pressure and high ACTH indicate Addison disease. Autoimmune adrenalitis causes 60-70% of cases, with cortical atrophy and an intact medulla.",
    "key": "Addison disease: commonest cause is autoimmune adrenalitis (60-70%).",
    "slides": [
     14,
@@ -284,7 +314,13 @@
     "pr-path4-p051-q16",
     "b4-p022c-22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Cut surface of one adrenal gland"
+    }
+   ]
   },
   {
    "n": 10,
@@ -316,7 +352,7 @@
   },
   {
    "n": 11,
-   "stem": "A 17-year-old boy has fever, neck stiffness and widespread purpura. Within hours he develops shock and disseminated intravascular coagulation, and he dies. What is the most likely finding in his adrenal glands at autopsy?",
+   "stem": "A 17-year-old boy has fever, neck stiffness and widespread purpura. Within hours he develops shock, and he dies. His kidneys and adrenals are shown. What has happened in the marked glands?",
    "correct": "Massive hemorrhage",
    "wrong": [
     {
@@ -332,14 +368,20 @@
      "why": "This would suggest tuberculosis, a chronic cause of Addison disease."
     }
    ],
-   "why": "Overwhelming sepsis, commonly meningitis, with purpura, DIC and shock is Waterhouse-Friderichsen syndrome. Endotoxin damages vessels and one or both adrenals fill with blood, which causes acute adrenal insufficiency.",
+   "why": "Both adrenals are swollen and black-red because they are filled with blood. Overwhelming sepsis, commonly meningitis, with purpura, DIC and shock is Waterhouse-Friderichsen syndrome. Endotoxin damages the vessels, and one or both adrenals bleed, which causes acute adrenal insufficiency.",
    "key": "Meningitis + purpura + shock → Waterhouse-Friderichsen = adrenal hemorrhage.",
    "slides": [
     15
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Kidneys with the glands above them. Arrows mark the two adrenals"
+    }
+   ]
   },
   {
    "n": 12,
@@ -428,7 +470,7 @@
   },
   {
    "n": 15,
-   "stem": "A 42-year-old woman has attacks of severe headache, palpitations and sweating with blood pressure of 210/120 mmHg. Urinary vanillylmandelic acid is high. The adrenal tumor shows nests of cells separated by a rich network of fine vessels. From which cells does it arise?",
+   "stem": "A 42-year-old woman has attacks of severe headache and palpitations with blood pressure of 210/120 mmHg. Between the attacks her pressure is normal. The histology of her adrenal tumor is shown. From which cells does the tumor arise?",
    "correct": "Chromaffin cells",
    "wrong": [
     {
@@ -444,7 +486,7 @@
      "why": "These are seen in ganglioneuroblastoma, a tumor of young children."
     }
    ],
-   "why": "Paroxysmal hypertension with high urinary catecholamine metabolites indicates pheochromocytoma. The nests are called zellballen. The tumor comes from chromaffin cells of the adrenal medulla, which are of neural crest origin.",
+   "why": "The section shows nests of cells (zellballen) separated by a rich network of fine vessels. With paroxysmal hypertension this is pheochromocytoma. It comes from chromaffin cells of the adrenal medulla, which are of neural crest origin. Urinary vanillylmandelic acid is high.",
    "key": "Pheochromocytoma: chromaffin cells, zellballen, high urinary VMA.",
    "slides": [
     5,
@@ -457,7 +499,13 @@
     "pr-path4-p027-q94",
     "b4-p031a"
    ],
-   "note": "Slide 5 writes 'zona granulosa' for the outer layer. The correct name is zona glomerulosa."
+   "note": "Slide 5 writes 'zona granulosa' for the outer layer. The correct name is zona glomerulosa.",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 16,
@@ -518,7 +566,7 @@
   },
   {
    "n": 18,
-   "stem": "A 3-year-old boy has a firm abdominal mass that crosses the midline. Urinary vanillylmandelic acid is high. Biopsy shows small round blue cells in sheets with pseudorosettes, and there are also scattered large mature ganglion cells. What is the diagnosis?",
+   "stem": "A 3-year-old boy has a firm abdominal mass that crosses the midline. Urinary vanillylmandelic acid is high. The biopsy is shown. What is the diagnosis?",
    "correct": "Ganglioneuroblastoma",
    "wrong": [
     {
@@ -534,7 +582,7 @@
      "why": "It is a pancreatic tumor of children. It does not raise VMA or show pseudorosettes."
     }
    ],
-   "why": "Small primitive cells with Homer-Wright pseudorosettes and high VMA place the tumor in the neuroblastoma group. The presence of mature ganglion cells shows differentiation, so the name becomes ganglioneuroblastoma.",
+   "why": "The biopsy shows a group of small dark primitive cells at the bottom and large mature ganglion cells at the top right. The primitive cells and the high VMA place the tumor in the neuroblastoma group. The ganglion cells show differentiation, so the name becomes ganglioneuroblastoma.",
    "key": "Homer-Wright pseudorosettes = neuroblastoma; add ganglion cells = ganglioneuroblastoma.",
    "slides": [
     20,
@@ -545,11 +593,17 @@
    "past": [
     "pr-path4-p005-q11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Histology, H&E stain"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 58-year-old woman with diabetes for 18 years has blurred vision. Eye examination shows microaneurysms and small retinal hemorrhages. Which other finding in this patient would result from the same type of vessel disease?",
+   "stem": "A 58-year-old woman with diabetes for 18 years has blurred vision. Her retina is shown. The lines mark the changes. Which other finding in this patient would result from the same type of vessel disease?",
    "correct": "Heavy proteinuria with leg edema",
    "wrong": [
     {
@@ -565,7 +619,7 @@
      "why": "This is due to increased liability to infection and not to vessel damage."
     }
    ],
-   "why": "Microaneurysms are a sign of retinopathy, caused by diabetic microangiopathy. The same small vessel disease causes the diabetic triopathy: retinopathy, neuropathy and nephropathy. Glomerulosclerosis leads to nephrotic syndrome with proteinuria, low albumin and edema.",
+   "why": "The retina shows microaneurysms, small hemorrhages and yellow spots: diabetic retinopathy, caused by microangiopathy. The same small vessel disease causes the diabetic triopathy: retinopathy, neuropathy and nephropathy. Glomerulosclerosis leads to nephrotic syndrome with proteinuria, low albumin and edema.",
    "key": "Microangiopathy → retinopathy, neuropathy, nephropathy.",
    "slides": [
     38,
@@ -576,7 +630,19 @@
    "past": [
     "pr-path4-p072-q45"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Drawing of the retina as seen with an ophthalmoscope"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s041c",
+     "cap": "Normal retina compared with retinopathy"
+    }
+   ]
   },
   {
    "n": 20,
@@ -606,7 +672,212 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "past": [
+    "pr-path4-p005-q11"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022b",
+     "cap": "Histology, H&E stain. The arrows mark a pattern in the tumor"
+    }
+   ],
+   "tag": "similar",
+   "slides": [
+    20,
+    22
+   ],
+   "stem": "A 2-year-old girl has a large abdominal mass near the spine. The biopsy is shown. Which substance is most likely to be raised in her urine?",
+   "correct": "Catecholamine breakdown products",
+   "wrong": [
+    {
+     "t": "Free cortisol from adrenal cortex",
+     "why": "This is raised in Cushing syndrome, from a cortical tumor or from high ACTH."
+    },
+    {
+     "t": "Monoclonal light chains (protein)",
+     "why": "These are found in plasma cell myeloma, a tumor of older adults."
+    },
+    {
+     "t": "Glucose from low insulin release",
+     "why": "This is seen in diabetes. This tumor does not come from the pancreas."
+    }
+   ],
+   "why": "The biopsy shows sheets of small round dark cells. The arrows mark Homer-Wright pseudorosettes, in which the cells surround a pink fibrillary center. This is neuroblastoma: 80-90% occur below 5 years, and 90% release catecholamines, so urinary vanillylmandelic acid is high.",
+   "key": "Child below 5 + small round cells + Homer-Wright pseudorosettes + high urinary VMA = neuroblastoma."
+  },
+  {
+   "n": 22,
+   "past": [],
+   "note": "Slide 5 writes 'zona granulosa' for the outer layer. The correct name is zona glomerulosa.",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Adrenal gland, outer part, H&E stain"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    5,
+    7,
+    13
+   ],
+   "stem": "The outer part of a normal adrenal gland is shown, with the capsule at the top. A small tumor arises from the layer marked by the arrow and produces its normal hormone. Which finding is most expected in the patient?",
+   "correct": "Hypertension with low potassium",
+   "wrong": [
+    {
+     "t": "Central obesity with red striae",
+     "why": "This is cortisol excess. Cortisol is made in the zona fasciculata, the middle layer."
+    },
+    {
+     "t": "Hirsutism and irregular periods",
+     "why": "This is androgen excess. Sex hormones are made in the zona reticularis, the inner layer."
+    },
+    {
+     "t": "Attacks of headache and sweating",
+     "why": "This is catecholamine excess from the medulla, which lies deep to the cortex."
+    }
+   ],
+   "why": "The arrow marks the layer just below the capsule, the zona glomerulosa, which makes aldosterone. Excess aldosterone retains sodium and water and loses potassium, so the patient has hypertension with hypokalemia (Conn syndrome).",
+   "key": "Cortex from outside to inside: glomerulosa = aldosterone, fasciculata = cortisol, reticularis = sex hormones."
+  },
+  {
+   "n": 23,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Histology, H&E stain, low power"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    27,
+    28
+   ],
+   "stem": "A 50-year-old man had a pancreatic nodule removed. It is a neuroendocrine tumor (islet cell tumor), and a low-power view is shown. He has no metastases. Which feature best suggests that the tumor will behave in a benign way?",
+   "correct": "Its size of less than 2 cm",
+   "wrong": [
+    {
+     "t": "Its thick fibrous capsule",
+     "why": "The picture shows a clear capsule, but malignant islet tumors can look the same."
+    },
+    {
+     "t": "Its uniform round nuclei",
+     "why": "Bland cells similar to normal islets are usual and do not predict the behavior."
+    },
+    {
+     "t": "Its cells lying in nests",
+     "why": "This is the usual pattern of endocrine tumors, benign or malignant."
+    }
+   ],
+   "why": "The picture shows a round, encapsulated tumor of uniform cells inside the pancreas. This looks benign, but behavior of islet cell tumors is not predicted by morphology. Tumors smaller than 2 cm tend to behave in a benign way.",
+   "key": "Islet cell tumors: morphology does not predict behavior; below 2 cm is usually benign."
+  },
+  {
+   "n": 24,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041b",
+     "cap": "Close-up of one eye"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    41
+   ],
+   "stem": "A 63-year-old man with diabetes for 20 years has slow, painless loss of vision in one eye. The eye is shown. What causes this change?",
+   "correct": "More insoluble proteins in the lens",
+   "wrong": [
+    {
+     "t": "Rupture of retinal microaneurysms",
+     "why": "This causes bleeding and retinal detachment at the back of the eye. The pupil does not look white from it."
+    },
+    {
+     "t": "High fluid pressure inside the eye",
+     "why": "This is glaucoma, also a complication of diabetes. It damages the optic nerve."
+    },
+    {
+     "t": "Bacterial infection of the cornea",
+     "why": "The cornea is clear here, and an infection would be painful with a red eye."
+    }
+   ],
+   "why": "The pupil is white because the lens is opaque: a cataract. In diabetes there is a progressive increase in insoluble proteins in the lens. Other eye complications are retinopathy and glaucoma.",
+   "key": "Eye in diabetes: retinopathy, cataract (insoluble lens proteins) and glaucoma."
+  },
+  {
+   "n": 25,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Foot of the patient"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    38,
+    39
+   ],
+   "stem": "A 66-year-old man with poorly controlled diabetes has a foot that became cold and then changed color, as shown. The foot pulses are absent. Which process is the main cause?",
+   "correct": "Atherosclerosis of the limb arteries",
+   "wrong": [
+    {
+     "t": "Thrombosis of the deep leg veins",
+     "why": "This causes a warm, swollen leg with normal pulses."
+    },
+    {
+     "t": "Amyloid deposits in the leg vessels",
+     "why": "Amyloid is found in the islets in type 2 diabetes. It is not the usual cause of a cold black foot."
+    },
+    {
+     "t": "Inflammation of the leg nerves",
+     "why": "Neuropathy causes loss of feeling and helps ulcers to form, but the pulses are present."
+    }
+   ],
+   "why": "The picture shows black dead toes and black areas on the side of the foot: gangrene. Diabetes accelerates atherosclerosis of large arteries. Absent pulses show that the arteries of the limb are blocked, so the tissue dies from ischemia.",
+   "key": "Diabetic gangrene: ischemia from atherosclerosis; absent pulses."
+  },
+  {
+   "n": 26,
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Back of the neck"
+    }
+   ],
+   "tag": "high-yield",
+   "slides": [
+    44
+   ],
+   "stem": "A 49-year-old man with diabetes takes a fixed dose of insulin. For 4 days he has had fever and the painful lesions shown on the back of his neck. What is expected to happen to his insulin requirement?",
+   "correct": "It increases during the illness",
+   "wrong": [
+    {
+     "t": "It decreases during the illness",
+     "why": "Less insulin is needed after weight loss or exercise, not during an acute infection."
+    },
+    {
+     "t": "It stays the same as before",
+     "why": "The stress response raises glucose, so the usual dose is no longer enough."
+    },
+    {
+     "t": "It disappears for some days",
+     "why": "Stopping insulin during an infection is dangerous and can lead to ketoacidosis."
+    }
+   ],
+   "why": "The picture shows red, swollen skin with several openings that contain pus: a carbuncle. Diabetes increases the liability to skin infection (carbuncle, cellulitis). The stress of infection then increases insulin requirements.",
+   "key": "Diabetes → more infections; infection → higher insulin requirement."
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

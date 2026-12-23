@@ -1,0 +1,17 @@
+{
+ "checked": 21,
+ "blind_correct": 21,
+ "changed": [
+  {
+   "q": 4,
+   "problem": "after-answer gum picture showed the lower face",
+   "fix": "cropped to the mouth"
+  },
+  {
+   "q": 20,
+   "problem": "edge of the nipple in the picture",
+   "fix": "cropped to the catheter"
+  }
+ ],
+ "open": []
+}

@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 20-year-old student changed his glasses four times in two years. Vision with new glasses is again reduced, and refraction shows increasing irregular astigmatism. Corneal tomography shows more central steepening than last year; the cornea is clear. Which treatment will stop the progression?",
+   "stem": "A 20-year-old student changed his glasses four times in two years. His vision with new glasses is again reduced. The corneal tomography of his right eye is shown; every value is worse than last year. The cornea is clear. Which treatment will stop the progression?",
    "correct": "Corneal cross-linking",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "It treats cataract; the problem here is in the cornea."
     }
    ],
-   "why": "A young patient who keeps changing glasses, with growing irregular astigmatism, has keratoconus. The scans prove that it is progressing. Cross-linking uses riboflavin drops with UV light and is the step that stops the progression.",
+   "why": "The curvature map shows marked steepening in the centre (red, above 50 D) and the thickness map shows the thinnest point there. This is keratoconus, and the change since last year proves that it is progressing. Cross-linking uses riboflavin drops with UV light and is the step that stops the progression.",
    "key": "Keratoconus that progresses = cross-linking (riboflavin + UV light).",
    "slides": [
     9,
@@ -33,11 +33,17 @@
     "g1-p005a",
     "sh-ophthalmology-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Corneal tomography maps"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 17-year-old boy with Down syndrome and eczema needs new glasses every few months. His vision does not reach 6/6 with any glasses. The eyes are white and painless. Which corneal change is the cause?",
+   "stem": "A 22-year-old man with Down syndrome and eczema needs new glasses every few months. His vision does not reach 6/6 with any glasses. The eyes are not red or painful. His eye is shown from the side. Which corneal change is the cause?",
    "correct": "Progressive thinning and steepening",
    "wrong": [
     {
@@ -53,7 +59,7 @@
      "why": "A cloudy swollen cornea would not simply change the glasses prescription every few months."
     }
    ],
-   "why": "Frequent changes of glasses in a young person should alert you to keratoconus. The central or paracentral cornea becomes thin and steep, which gives irregular astigmatism. Atopy, Down syndrome, connective tissue disorders and family history are associated.",
+   "why": "The photograph shows a cornea that bulges forward like a cone. This is keratoconus. The central or paracentral cornea becomes thin and steep, which gives irregular astigmatism and frequent changes of glasses. Atopy, Down syndrome, connective tissue disorders and family history are associated.",
    "key": "Keratoconus: thin, steep cornea; think of atopy, Down syndrome, Ehlers-Danlos.",
    "slides": [
     9
@@ -64,7 +70,13 @@
     "sh-ophthalmology-04",
     "b3-p130b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Clinical photograph, eye from the side"
+    }
+   ]
   },
   {
    "n": 3,
@@ -94,11 +106,17 @@
    "past": [
     "g1-p005a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s028b",
+     "cap": "An eye with intrastromal corneal ring segments in place"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 27-year-old teacher has a red watering right eye for three days, and today the left eye is red too. He had a sore throat last week. There are follicles, salmon-pink conjunctiva and a tender node in front of the ear. What is the best management?",
+   "stem": "A 27-year-old teacher has had a watering, gritty right eye for three days, and today the left eye is starting too. The right eye is shown. He had a sore throat last week, and there is a tender node in front of the ear. What is the best management?",
    "correct": "Lubricants and avoiding contact with others",
    "wrong": [
     {
@@ -114,7 +132,7 @@
      "why": "This is for suspected gonococcal conjunctivitis with heavy purulent discharge."
     }
    ],
-   "why": "Watery discharge, follicles, a preauricular lymph node and a recent sore throat mean viral conjunctivitis. It is caught from an infected person and lasts 7 to 14 days. Treatment is supportive with lubricants, and the patient should stay away from others (quarantine).",
+   "why": "The photograph shows a red conjunctiva with subconjunctival haemorrhage and no pus. With watering, a preauricular lymph node and a recent sore throat this is viral conjunctivitis. It is caught from an infected person and lasts 7 to 14 days. Treatment is supportive with lubricants, and the patient should stay away from others (quarantine).",
    "key": "Watery + follicles + preauricular node = viral: supportive care and quarantine.",
    "slides": [
     5,
@@ -124,11 +142,17 @@
    "past": [
     "b3-p131b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s005b",
+     "cap": "Clinical photograph, right eye with the lower lid pulled down"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 12-year-old boy with asthma has itchy red eyes every spring, always on both sides. He rubs them and has a stringy white discharge. Everting the upper lid shows large papillae like cobblestones. What is the diagnosis?",
+   "stem": "A 12-year-old boy with asthma has red eyes every spring, always on both sides. He rubs them all day and has a stringy white discharge. The inner surface of his upper lid is shown. What is the diagnosis?",
    "correct": "Allergic conjunctivitis",
    "wrong": [
     {
@@ -144,7 +168,7 @@
      "why": "This is a painful eye with photophobia, reduced vision and a corneal infiltrate."
     }
    ],
-   "why": "Itching on both sides that returns each season in an atopic child is allergic conjunctivitis. Cobblestone papillae and a stringy mucoid discharge are typical. Lubricants and antihistamine drops are used, and some patients need steroid drops.",
+   "why": "The photograph shows large flat-topped papillae that look like cobblestones. With rubbing, stringy discharge and return each season in an atopic child this is allergic conjunctivitis. Lubricants and antihistamine drops are used, and some patients need steroid drops.",
    "key": "Itching + bilateral + recurrent + cobblestone papillae = allergic conjunctivitis.",
    "slides": [
     6,
@@ -152,11 +176,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Clinical photograph, everted upper eyelid"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 23-year-old man has a very swollen red left eye that fills with thick pus again minutes after wiping. He also has burning urine and urethral discharge. The cornea is still clear. What should be done?",
+   "stem": "A 23-year-old man has had the eye problem shown since yesterday. The eye fills again minutes after he wipes it. He also has burning urine and urethral discharge. The cornea is still clear. What should be done?",
    "correct": "Culture, admission and IM ceftriaxone",
    "wrong": [
     {
@@ -172,7 +202,7 @@
      "why": "This suits severe allergy and would be dangerous in an active infection."
     }
    ],
-   "why": "Heavy purulent discharge together with urethral discharge suggests gonococcal conjunctivitis. The infection can spread to the cornea and cause perforation. The lecture advises a scrape and culture, admission and intramuscular ceftriaxone.",
+   "why": "The photograph shows a very red swollen eye with heavy thick pus. Together with urethral discharge this suggests gonococcal conjunctivitis. The infection can spread to the cornea and cause perforation. A scrape and culture, admission and intramuscular ceftriaxone are needed.",
    "key": "Heavy pus + sexual risk = gonococcal: scrape, admit, IM ceftriaxone.",
    "slides": [
     8
@@ -181,11 +211,17 @@
    "past": [
     "g1-p006a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007b",
+     "cap": "Clinical photograph, left eye"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 72-year-old retired driver has slowly worse vision in both eyes and glare at night. Vision is 6/36, with no gain from new glasses. The lenses look yellow and cloudy; eye pressure and retina are normal. What is the best treatment?",
+   "stem": "A 72-year-old retired driver has slowly worse vision in both eyes and glare at night. Vision is 6/36, with no gain from new glasses. The right eye with a dilated pupil is shown; the left looks the same. Eye pressure and retina are normal. What is the best treatment?",
    "correct": "Phacoemulsification with intraocular lens",
    "wrong": [
     {
@@ -201,7 +237,7 @@
      "why": "New glasses gave no gain, and the reduced vision already affects him."
     }
    ],
-   "why": "A cloudy lens with a normal eye pressure and retina means that cataract explains the poor vision. The opaque lens is broken up with ultrasonic waves and removed through a small corneal incision. An intraocular lens is then placed.",
+   "why": "The photograph shows a cloudy greenish-yellow centre of the lens: a nuclear cataract. With a normal eye pressure and retina it explains the poor vision. The opaque lens is broken up with ultrasonic waves and removed through a small corneal incision. An intraocular lens is then placed.",
    "key": "Cataract that affects vision = phacoemulsification + intraocular lens (IOL).",
    "slides": [
     13,
@@ -211,11 +247,17 @@
    "past": [
     "b3-p131a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Clinical photograph, eye with a dilated pupil"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 63-year-old woman has gradual painless blurring of vision. With the pupil dilated, the slit lamp shows white wedge-shaped lines that run from the edge of the lens towards the centre, like the spokes of a wheel. Which type of cataract is this?",
+   "stem": "A 63-year-old woman has had gradual painless blurring of vision in one eye for a year. She takes no medicines and had no injury. The eye with a dilated pupil is shown. Which type of cataract is this?",
    "correct": "Cortical cataract",
    "wrong": [
     {
@@ -231,18 +273,24 @@
      "why": "This is present at birth and not a new finding at 63 years."
     }
    ],
-   "why": "The spoke-like pattern is the key word for cortical cataract. The lens has a firm nucleus in the centre and a soft cortex around it. Nuclear sclerosis affects the centre, and the posterior subcapsular type lies at the back.",
+   "why": "The photograph shows white wedge-shaped lines that run from the edge of the lens towards the centre, like the spokes of a wheel. This is the key sign of cortical cataract. Nuclear sclerosis affects the centre, and the posterior subcapsular type lies at the back of the lens.",
    "key": "Spokes = cortical; central yellow, age related = nuclear; back of the lens = posterior subcapsular.",
    "slides": [
     14
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014b",
+     "cap": "Clinical photograph, eye with a dilated pupil"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 60-year-old man has eye pressure of 29 mmHg in both eyes (normal 10-21). He has no symptoms. Both optic discs show large cups, and the field test shows loss of side vision. What should he be told about treatment?",
+   "stem": "A 60-year-old man has eye pressure of 29 mmHg in both eyes (normal 10-21). He has no symptoms, but the field test shows loss of side vision. One optic disc is shown; the other looks the same. What should he be told about treatment?",
    "correct": "It protects the vision that is left",
    "wrong": [
     {
@@ -258,7 +306,7 @@
      "why": "The nerve tissue is lost; lowering the pressure protects what is left."
     }
    ],
-   "why": "High pressure, disc cupping and a matching field defect mean glaucoma. The retinal ganglion cells are lost, so the visual loss is irreversible. The aim is to lower the pressure and protect the vision that is left.",
+   "why": "The picture shows a very large pale cup with only a thin rim, and vessels pushed to the nasal side. High pressure, disc cupping and a matching field defect mean glaucoma. The retinal ganglion cells are lost, so the visual loss is irreversible. The aim is to lower the pressure and protect the vision that is left.",
    "key": "Glaucoma: silent, progressive, irreversible; treatment only prevents more loss.",
    "slides": [
     16,
@@ -267,7 +315,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021b",
+     "cap": "Fundus photograph, optic disc"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022a",
+     "cap": "Normal optic disc compared with a glaucomatous disc"
+    }
+   ]
   },
   {
    "n": 10,
@@ -439,7 +499,79 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 48-year-old woman has taken oral prednisolone for severe asthma for years. She has glare and finds reading difficult. The slit lamp view with a dilated pupil is shown. The opacity lies at the back of the lens. Which type of cataract is this?",
+   "correct": "Posterior subcapsular cataract",
+   "wrong": [
+    {
+     "t": "Nuclear sclerotic cataract",
+     "why": "It is an age-related yellow haze in the centre of the lens."
+    },
+    {
+     "t": "Cortical spoke-like cataract",
+     "why": "It gives wedge-shaped lines that run inwards from the lens edge."
+    },
+    {
+     "t": "Congenital lamellar cataract",
+     "why": "It is present from birth or early childhood, not after steroid use in adult life."
+    }
+   ],
+   "why": "The picture shows a granular plaque in the middle of the red reflex, on the back surface of the lens. This is a posterior subcapsular cataract. Steroid use, diabetes and smoking bring cataract at an earlier age.",
+   "key": "Steroids + plaque at the back of the lens = posterior subcapsular cataract.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p131a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s014c",
+     "cap": "Slit lamp photograph, dilated pupil"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 58-year-old woman whose mother became blind from an eye disease comes for a check. After anaesthetic drops the test shown is done. Her result is 28 in both eyes, and the upper limit of normal is 21. What does this test measure?",
+   "correct": "Pressure inside the eye",
+   "wrong": [
+    {
+     "t": "Steepness of the cornea",
+     "why": "This is measured with corneal tomography, for keratoconus."
+    },
+    {
+     "t": "Thickness of the optic nerve layer",
+     "why": "This is measured with OCT, the second step of the glaucoma work-up."
+    },
+    {
+     "t": "Sensitivity of side vision",
+     "why": "This is measured with visual field testing."
+    }
+   ],
+   "why": "The photograph shows a tonometer tip touching the cornea under blue light. It measures the intraocular pressure, with a normal range of 10-21 mmHg. A pressure of 28 mmHg needs a glaucoma work-up with OCT of the nerve and visual field testing, because glaucoma progresses silently.",
+   "key": "Tonometry = eye pressure, normal 10-21 mmHg.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-ophthalmology-06"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "Photograph of an eye test"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

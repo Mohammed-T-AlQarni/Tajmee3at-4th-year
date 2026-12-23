@@ -256,7 +256,7 @@
   },
   {
    "n": 9,
-   "stem": "A 48-year-old man has had blood-stained nasal discharge and sinusitis for 4 months. He now has haemoptysis, a purpuric rash on his legs and red cell casts. Creatinine is 3.1 mg/dL. Which antibody pattern supports the most likely diagnosis?",
+   "stem": "A 48-year-old man has had blood-stained nasal discharge and sinusitis for 4 months. He now has haemoptysis and a new rash around his ankle, which is shown. It does not fade with pressure. Urine shows red cell casts and creatinine is 3.1 mg/dL. Which antibody pattern supports the most likely diagnosis?",
    "correct": "Cytoplasmic ANCA",
    "wrong": [
     {
@@ -272,7 +272,7 @@
      "why": "It is a test for lupus, which does not cause chronic bloody sinusitis."
     }
    ],
-   "why": "Disease of the upper airway, the lungs and the kidneys together is granulomatosis with polyangiitis (Wegener). A vasculitic rash can also occur. It is linked to cytoplasmic ANCA.",
+   "why": "The picture shows red-purple spots and small dark crusts on the ankle: palpable purpura from cutaneous vasculitis. Disease of the upper airway, the lungs and the kidneys together is granulomatosis with polyangiitis (Wegener). It is linked to cytoplasmic ANCA.",
    "key": "Sinus + lung + kidney = GPA → c-ANCA.",
    "slides": [
     18,
@@ -285,7 +285,13 @@
     "b12-p199a-129",
     "b12-p197a-125"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Skin of the ankle"
+    }
+   ]
   },
   {
    "n": 10,
@@ -321,23 +327,23 @@
   },
   {
    "n": 11,
-   "stem": "A 60-year-old man has had malaise and dark urine for 3 weeks. Creatinine was 1.0 mg/dL last month and is now 6.2 mg/dL. Urine shows red cell casts and 2 g/day of protein. Kidney size is normal on ultrasound. What is the most likely finding on biopsy?",
-   "correct": "Crescents in most of the glomeruli",
+   "stem": "A 60-year-old man has had malaise and dark urine for 3 weeks. Creatinine was 1.0 mg/dL last month and is now 6.2 mg/dL. Urine shows red cell casts and 2 g/day of protein. One glomerulus from his kidney biopsy is shown. What does it show?",
+   "correct": "A crescent of cells in Bowman space",
    "wrong": [
     {
-     "t": "Nodules in the mesangium of the glomeruli",
+     "t": "Round nodules in the mesangium",
      "why": "Kimmelstiel-Wilson nodules belong to diabetic nephropathy, which progresses over years."
     },
     {
-     "t": "Fused foot processes with normal glomeruli",
+     "t": "A normal glomerulus on light microscopy",
      "why": "This is minimal change disease, with heavy proteinuria and no red cell casts."
     },
     {
-     "t": "Thick basement membranes without extra cells",
+     "t": "Thick capillary walls without extra cells",
      "why": "This is membranous nephropathy, a slow nephrotic disease."
     }
    ],
-   "why": "Kidney function lost within weeks together with a nephritic urine is rapidly progressive glomerulonephritis. It is also called crescentic glomerulonephritis, because cells fill Bowman space in the shape of a crescent. It needs urgent treatment.",
+   "why": "A thick layer of cells fills Bowman space below and to the right, and presses the glomerular tuft to the upper left: this is a crescent. Kidney function lost within weeks with a nephritic urine is rapidly progressive (crescentic) glomerulonephritis. It needs urgent treatment.",
    "key": "RPGN = creatinine rising over days to weeks + nephritic urine + crescents.",
    "slides": [
     13,
@@ -349,7 +355,13 @@
     "sh-nephrology-14",
     "pr-path2-p061-q20"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Kidney biopsy, light microscopy"
+    }
+   ]
   },
   {
    "n": 12,
@@ -467,7 +479,153 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "past": [
+    "b12-p189b"
+   ],
+   "note": "",
+   "stem": "A 19-year-old man has 3+ blood on a urine dipstick at a health check. He has no pain. The urine is examined by phase-contrast microscopy, as shown. What do these red cells tell you?",
+   "correct": "The blood comes from the glomeruli",
+   "wrong": [
+    {
+     "t": "The blood comes from the bladder",
+     "why": "Red cells from the bladder keep a regular round shape and an equal size."
+    },
+    {
+     "t": "The blood comes from a ureteric stone",
+     "why": "A stone gives regular red cells and usually severe flank pain."
+    },
+    {
+     "t": "The blood comes from the urethra",
+     "why": "Bleeding from the urethra gives regular red cells, mostly at the start of the stream."
+    }
+   ],
+   "why": "The red cells have different sizes and irregular shapes, and some have small buds: dysmorphic red cells. They are damaged when they are squeezed through the glomerular wall and pass along the tubule. Together with red cell casts they prove a glomerular (nephritic) source.",
+   "key": "Dysmorphic red cells or red cell casts = glomerular bleeding.",
+   "slides": [
+    13,
+    15
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s015b",
+     "cap": "Urine sediment, microscopy, phase contrast"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "past": [
+    "b12-p187b"
+   ],
+   "note": "",
+   "stem": "A 30-year-old man has puffy eyes and less urine than usual. The structure shown is found in his urine; it is filled with red cells. Which other finding is most likely in this syndrome?",
+   "correct": "High blood pressure",
+   "wrong": [
+    {
+     "t": "Low blood viscosity",
+     "why": "This is not part of a glomerular syndrome."
+    },
+    {
+     "t": "Protein above 8 g/day",
+     "why": "Protein this high is nephrotic; in nephritic syndrome it is below 3.5 g/day."
+    },
+    {
+     "t": "High serum lipids",
+     "why": "Hyperlipidemia belongs to nephrotic syndrome, with low albumin and heavy proteinuria."
+    }
+   ],
+   "why": "The picture shows a red cell cast: a cylinder formed in the tubule and filled with red cells. It means nephritic syndrome. The other features are hematuria, oliguria, hypertension and proteinuria below 3.5 g/day.",
+   "key": "Nephritic = RBC casts, oliguria, hypertension, protein <3.5 g/day.",
+   "slides": [
+    13,
+    15
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Urine sediment, microscopy"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "past": [
+    "sh-nephrology-11"
+   ],
+   "note": "",
+   "stem": "A 52-year-old man has swollen legs and frothy urine for two months. The skin around his eye is shown. Which change of his disease explains the yellow plaques?",
+   "correct": "High cholesterol in the blood",
+   "wrong": [
+    {
+     "t": "High bilirubin in the blood",
+     "why": "Bilirubin makes the whole skin and the white of the eye yellow; his sclera is white."
+    },
+    {
+     "t": "Low albumin in the blood",
+     "why": "Low albumin explains the edema, not the yellow plaques."
+    },
+    {
+     "t": "Low antithrombin in the blood",
+     "why": "Its loss in the urine causes venous thrombosis, not skin plaques."
+    }
+   ],
+   "why": "The picture shows flat yellow plaques on the eyelids: xanthelasma, which are deposits of lipids. Edema and frothy urine suggest nephrotic syndrome. In this syndrome albumin is lost, the liver makes more lipoproteins and cholesterol rises, so a statin is part of the treatment.",
+   "key": "Nephrotic syndrome: proteinuria >3.5 g, low albumin, edema, hyperlipidemia (xanthelasma).",
+   "slides": [
+    12,
+    14,
+    16
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s014b",
+     "cap": "Skin around the eye"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "past": [
+    "b12-p181f"
+   ],
+   "note": "",
+   "stem": "A 6-year-old girl has severe edema and 4+ protein in the urine without blood. Her kidney disease responds to steroids, and light microscopy would look normal. The drawing shows three glomerular capillaries. Which labelled structure is abnormal in her disease?",
+   "correct": "Foot processes",
+   "wrong": [
+    {
+     "t": "Mesangial matrix",
+     "why": "The mesangium is expanded in diabetic nephropathy and contains IgA in IgA nephropathy."
+    },
+    {
+     "t": "Endothelial cells",
+     "why": "Endothelial cells multiply in proliferative disease such as post-infectious GN or lupus."
+    },
+    {
+     "t": "Basement membrane",
+     "why": "The basement membrane is thickened in membranous nephropathy."
+    }
+   ],
+   "why": "This is minimal change disease, the most common cause of nephrotic syndrome in children. The only lesion is fusion of the foot processes of the podocytes, on the outer side of the basement membrane in the drawing. It is seen only by electron microscopy.",
+   "key": "Minimal change disease = only the foot processes are fused; good response to steroids.",
+   "slides": [
+    5,
+    10,
+    18
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Drawing of the glomerular tuft"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

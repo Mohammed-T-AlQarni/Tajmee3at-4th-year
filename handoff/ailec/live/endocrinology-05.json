@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 26-year-old woman has had fatigue, poor appetite and salt craving for 6 months, and she has lost 8 kg. She feels dizzy when she stands. Her palmar creases and gums are dark. Sodium is 127 mEq/L and potassium 5.8 mEq/L. Which morning hormone pattern is expected?",
+   "stem": "A 52-year-old woman has had fatigue, poor appetite and salt craving for 6 months, and she has lost 8 kg. She feels dizzy when she stands. Her hands are shown next to the hand of a healthy person. Sodium is 127 mEq/L. Which morning hormone pattern is expected?",
    "correct": "Low cortisol with high ACTH",
    "wrong": [
     {
@@ -21,11 +21,12 @@
      "why": "This is ACTH-dependent Cushing syndrome. The skin can be dark, but weight and BP usually rise."
     }
    ],
-   "why": "Dark palmar creases and gums, postural dizziness, low sodium and high potassium mean primary adrenal insufficiency (Addison disease). The adrenal cortex fails, so cortisol and aldosterone fall. The pituitary responds by making more ACTH.",
+   "why": "The patient's palms are darker than the healthy hand, and the creases of the palms and fingers are the darkest part. With weight loss, postural dizziness and low sodium this means primary adrenal insufficiency (Addison disease). The adrenal cortex fails, so cortisol and aldosterone fall, and the pituitary responds by making more ACTH.",
    "key": "Addison disease: cortisol low, aldosterone low, ACTH high, K high, Na low, dark skin.",
    "slides": [
     7,
     31,
+    32,
     36,
     37
    ],
@@ -35,7 +36,13 @@
     "b4-p022c-22",
     "pr-path4-p006-q12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "The two hands on the left belong to the patient, the hand on the right to a healthy person"
+    }
+   ]
   },
   {
    "n": 2,
@@ -397,7 +404,7 @@
   },
   {
    "n": 14,
-   "stem": "A 37-year-old woman has a round red face, wide purple striae and new diabetes. She takes no steroid tablets, creams or inhalers. Which test is most suitable to screen her for Cushing syndrome?",
+   "stem": "A 47-year-old man has gained weight around the waist, has trouble climbing stairs and has new diabetes. His skin is shown; he remembers no injury. He takes no steroid tablets, creams or inhalers. Which test is most suitable to screen for the suspected disease?",
    "correct": "24-hour urinary free cortisol",
    "wrong": [
     {
@@ -413,9 +420,10 @@
      "why": "Small pituitary lesions are common in healthy people. Imaging is done after the biochemical tests."
     }
    ],
-   "why": "The order is suspect, screen, confirm, localise, treat. The screening tests are 24-hour urinary free cortisol, late-night salivary cortisol (each at least twice) and the 1 mg overnight dexamethasone suppression test. Exogenous steroids must be excluded first.",
+   "why": "The photographs show a wide purple stria on the abdomen and a large bruise on the forearm without injury. With central weight gain and proximal weakness they suggest Cushing syndrome. The order is suspect, screen, confirm, localise, treat. The screening tests are 24-hour urinary free cortisol, late-night salivary cortisol (each at least twice) and the 1 mg overnight dexamethasone suppression test.",
    "key": "Screen for Cushing: 24-h UFC, late-night salivary cortisol or 1 mg DST. Never random cortisol.",
    "slides": [
+    54,
     59,
     60,
     61,
@@ -425,7 +433,13 @@
    "past": [
     "b4-p032a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Skin of the abdomen (left) and of the forearm (right)"
+    }
+   ]
   },
   {
    "n": 15,
@@ -579,7 +593,41 @@
     "pr-path4-p004-q6"
    ],
    "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 67-year-old man had a knee replacement 9 days ago. He now has sudden flank pain, vomiting and a BP of 78/42 mmHg. Sodium is 124 mEq/L and potassium 6.1 mEq/L. His CT is shown at two levels; the arrows mark both adrenal glands, which are swollen. Which of his drugs most likely led to this?",
+   "correct": "Enoxaparin",
+   "wrong": [
+    {
+     "t": "Rifampicin",
+     "why": "It speeds up the breakdown of cortisol but does not change the adrenal glands on CT."
+    },
+    {
+     "t": "Ketoconazole",
+     "why": "It blocks cortisol synthesis; the glands do not swell and there is no sudden pain."
+    },
+    {
+     "t": "Prednisolone",
+     "why": "Long use suppresses ACTH and the glands become small; potassium stays normal."
+    }
+   ],
+   "why": "Both adrenal glands are swollen on CT, with sudden flank pain, shock, low sodium and high potassium. This is bilateral adrenal haemorrhage with acute adrenal failure. Heparins, other anticoagulants and the days after an operation are known risk factors.",
+   "key": "Anticoagulant or sepsis + flank pain + shock + high K = bilateral adrenal haemorrhage.",
+   "slides": [
+    21,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Axial CT of the abdomen without contrast, two levels"
+    }
+   ]
   }
  ],
- "max_n": 19
+ "max_n": 20
 }

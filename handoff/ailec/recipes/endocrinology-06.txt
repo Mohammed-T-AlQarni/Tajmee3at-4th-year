@@ -1,0 +1,13 @@
+use endocrinology-06 s016-4 endocrinology-06 s016a mask=0,0,0.42,0.21 mask=0.5,0,0.95,0.21 crop=0.005,0.2,0.995,0.99
+slide endocrinology-06 25 endocrinology-06 s025a crop=0.527,0.218,0.79,0.705
+slide endocrinology-06 26 endocrinology-06 s026a crop=0.303,0.215,0.68,0.635
+use endocrinology-06 s028-1 endocrinology-06 s028a
+use endocrinology-06 s029-2 endocrinology-06 s029a
+use endocrinology-06 s032-1 endocrinology-06 s032a crop=0,0,1,0.64 mask=0.7,0.57,1,0.66
+use endocrinology-06 s048-2 endocrinology-06 s048a crop=0,0.1,1,0.9
+use endocrinology-06 s053-1 endocrinology-06 s053a
+use endocrinology-06 s053-2 endocrinology-06 s053b
+use endocrinology-06 s016-4 endocrinology-06 s016a crop=0.005,0.275,0.995,0.99
+use endocrinology-06 s032-1 endocrinology-06 s032a crop=0,0,0.785,0.64 mask=0.7,0.57,1,0.66
+slide endocrinology-06 53 endocrinology-06 s053b crop=0.496,0.14,0.955,0.81
+use endocrinology-06 s032-1 endocrinology-06 s032a crop=.15,.036,.785,.64 mask=0.7,0.57,1,0.66

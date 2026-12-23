@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 46-year-old woman has 3 months of swelling in the MCP and PIP joints of both hands, with morning stiffness of 2 hours. CRP is 31 mg/L (normal <5). Rheumatoid factor is negative. Which antibody would best support the suspected diagnosis?",
+   "stem": "A 46-year-old woman has had painful hands for 3 months, with morning stiffness of 2 hours. Her right hand is shown, and the left looks the same. CRP is 31 mg/L (normal <5). Rheumatoid factor is negative. Which antibody would best support the suspected diagnosis?",
    "correct": "Anti-CCP (ACPA)",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This is seen in polymyositis with muscle weakness and lung disease."
     }
    ],
-   "why": "Symmetrical arthritis of small hand joints with long morning stiffness is rheumatoid arthritis. RF can be negative, as its sensitivity is only 26-90%. Antibodies to citrullinated proteins (ACPA) count the same as RF in the 2010 criteria.",
+   "why": "The picture shows swelling of the MCP and PIP joints with normal DIP joints. Symmetrical arthritis of small hand joints with long morning stiffness is rheumatoid arthritis. RF can be negative, as its sensitivity is only 26-90%. Antibodies to citrullinated proteins (ACPA) count the same as RF in the 2010 criteria.",
    "key": "RA: symmetrical MCP/PIP arthritis + long stiffness; a negative RF does not exclude it, so check anti-CCP.",
    "slides": [
     43,
@@ -36,7 +36,13 @@
     "b12-p200a-4",
     "sh-rheumatology-06"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "The patient's hand"
+    }
+   ]
   },
   {
    "n": 2,
@@ -100,31 +106,37 @@
   },
   {
    "n": 4,
-   "stem": "A 63-year-old woman with long-standing erosive rheumatoid arthritis is booked for knee replacement. She has had neck pain for 2 months and tingling in both hands. Which imaging is most important before she is intubated?",
-   "correct": "Flexion-extension X-ray of the neck",
+   "stem": "A 63-year-old woman with long-standing erosive rheumatoid arthritis is booked for knee replacement. She has had neck pain for 2 months and tingling in both hands. The lateral neck X-ray is shown. What does the wide gap between the arrows mean for the anesthetist?",
+   "correct": "C1 slides on C2, so the cord is at risk",
    "wrong": [
     {
-     "t": "Ultrasound of both carotid arteries",
-     "why": "Carotid disease does not explain neck pain with tingling in both hands."
+     "t": "The C5-C6 disc has slipped to the front",
+     "why": "The arrows are at the top of the neck, not at the level of a lower disc."
     },
     {
-     "t": "Standard X-ray of both the hands",
-     "why": "It would show erosions, but would not change the risk of intubation."
+     "t": "The odontoid is fused, so the neck is safe",
+     "why": "Fusion would close the gap; here the gap is wide and the joint is loose."
     },
     {
-     "t": "High-resolution CT scan of the chest",
-     "why": "This looks for interstitial lung disease, which does not cause her neck symptoms."
+     "t": "The airway is narrow from a swollen gland",
+     "why": "The arrows mark the space between two bones, not the airway."
     }
    ],
-   "why": "RA can affect the atlantoaxial joint and make C1 slide on C2. Moving the neck during intubation could then compress the spinal cord. Lateral neck views show an increased gap in front of the odontoid.",
-   "key": "Long-standing RA + neck pain or tingling: exclude atlantoaxial subluxation before anesthesia.",
+   "why": "The arrows mark a wide space between the front arch of the atlas (C1) and the odontoid of C2. This is atlantoaxial subluxation, caused by RA of this joint. Bending the neck during intubation could compress the spinal cord. Flexion and extension views show it best.",
+   "key": "Long-standing RA + neck pain or tingling: look for atlantoaxial subluxation before anesthesia.",
    "slides": [
     13,
     39
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Lateral X-ray of the upper neck"
+    }
+   ]
   },
   {
    "n": 5,
@@ -213,7 +225,7 @@
   },
   {
    "n": 8,
-   "stem": "A 50-year-old man has rheumatoid arthritis with swollen wrists and MCP joints, high anti-CCP and early erosions on X-ray. Liver and kidney tests are normal. Which drug should be started to slow the joint damage?",
+   "stem": "A 50-year-old man has had swollen wrists and knuckles for a year, with high anti-CCP. Liver and kidney tests are normal. The X-ray of his hands is shown. Which drug should be started to slow this damage?",
    "correct": "Methotrexate",
    "wrong": [
     {
@@ -229,7 +241,7 @@
      "why": "This is an analgesic only and does not change the course of the disease."
     }
    ],
-   "why": "Only DMARDs change the course of RA. Methotrexate is given once a week at 10-25 mg, by mouth or under the skin. Analgesics, NSAIDs and short-term steroids are used for symptoms.",
+   "why": "The X-ray shows bites and small holes in the bone at the MCP joints and wrists: these are erosions of rheumatoid arthritis. Only DMARDs change the course of RA. Methotrexate is given once a week at 10-25 mg, by mouth or under the skin. Analgesics, NSAIDs and short-term steroids are used for symptoms.",
    "key": "RA with active disease: start a DMARD early, usually weekly methotrexate.",
    "slides": [
     56,
@@ -239,7 +251,13 @@
    "past": [
     "b12-p219a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "X-ray of both hands"
+    }
+   ]
   },
   {
    "n": 9,
@@ -385,7 +403,7 @@
   },
   {
    "n": 14,
-   "stem": "A 57-year-old woman with deforming arthritis of both hands has two firm, painless lumps under the skin over the back of the elbow. Which laboratory finding would you most expect?",
+   "stem": "A 57-year-old woman has deforming arthritis of both hands. The elbow is shown. The lump is firm, painless and has been there for a year. Which laboratory finding would you most expect?",
    "correct": "Positive rheumatoid factor",
    "wrong": [
     {
@@ -401,7 +419,7 @@
      "why": "This suggests SLE, in which arthritis is usually non-erosive and nodules are not typical."
     }
    ],
-   "why": "Firm painless lumps over the elbow in a patient with deforming hand arthritis are rheumatoid nodules. They occur in 20-30% of RA patients, and the lecture says that all of these patients have a positive RF.",
+   "why": "The picture shows a lump under the skin over the back of the elbow, a pressure point. In a patient with deforming hand arthritis this is a rheumatoid nodule. Nodules occur in 20-30% of RA patients, and the lecture says that all of these patients have a positive RF.",
    "key": "Rheumatoid nodules = seropositive RA.",
    "slides": [
     14,
@@ -411,7 +429,13 @@
    "past": [
     "b12-p204a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "The elbow and forearm"
+    }
+   ]
   },
   {
    "n": 15,
@@ -443,7 +467,216 @@
     "b12-p214a"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 48-year-old woman has 4 months of pain in both wrists. RF and anti-CCP are high. The wrist X-ray is shown with an enlarged view on the right. What does the arrow mark?",
+   "correct": "Erosion of the ulnar styloid",
+   "wrong": [
+    {
+     "t": "Osteophyte of the distal ulna",
+     "why": "This is new bone in osteoarthritis; here bone is lost, not added."
+    },
+    {
+     "t": "Calcium in the wrist cartilage",
+     "why": "This would be a white line in the joint space, as in CPPD."
+    },
+    {
+     "t": "Fracture of the distal radius",
+     "why": "The arrow points to the ulna, and there is no injury or fracture line."
+    }
+   ],
+   "why": "The arrow marks the tip of the ulna, where the smooth white edge is lost and bone is missing. This is an early erosion of RA. The ulnar styloid is one of the first places. Erosions are seen in 15-30% of patients in the first year.",
+   "key": "RA X-ray: soft tissue swelling, osteopenia near joints, then marginal erosions (ulnar styloid, MCP).",
+   "slides": [
+    35,
+    43,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "X-ray of the wrist, with an enlarged view"
+    }
+   ]
+  },
+  {
+   "stem": "A 62-year-old woman has had rheumatoid arthritis for 20 years. Her hands are shown. Which description of the fingers at the knuckle (MCP) joints is correct?",
+   "correct": "Ulnar deviation of the fingers",
+   "wrong": [
+    {
+     "t": "Radial deviation of the fingers",
+     "why": "The fingers would lean toward the thumb; here they lean away from it."
+    },
+    {
+     "t": "Fixed extension of all knuckles",
+     "why": "In RA the MCP joints slip toward the palm and bend, and they do not lock straight."
+    },
+    {
+     "t": "Bony nodes of the finger ends",
+     "why": "Heberden nodes are at the DIP joints and belong to osteoarthritis."
+    }
+   ],
+   "why": "The picture shows swollen MCP joints with the fingers leaning away from the thumb, to the ulnar side. The damaged MCP joints lose their support and the tendons pull the fingers sideways. This is a typical late deformity of RA.",
+   "key": "Late RA hand: ulnar deviation at the MCPs, swan-neck, boutonniere, Z-thumb.",
+   "slides": [
+    12,
+    13,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "The patient's hands"
+    }
+   ]
+  },
+  {
+   "stem": "A 55-year-old man has pain in the wrists and MCP joints for 6 years. The side view of his hand is shown. Look at the index finger. What is this deformity called?",
+   "correct": "Swan-neck deformity",
+   "wrong": [
+    {
+     "t": "Boutonniere deformity",
+     "why": "This is the opposite: the PIP joint is bent and the DIP joint is too straight."
+    },
+    {
+     "t": "Mallet finger deformity",
+     "why": "Only the fingertip drops, after an injury of the extensor tendon."
+    },
+    {
+     "t": "Trigger finger deformity",
+     "why": "The finger locks in bending because the tendon is caught in its sheath."
+    }
+   ],
+   "why": "The picture shows fingers with hyperextension of the PIP joint and flexion of the DIP joint. This is the swan-neck deformity, a late change of rheumatoid arthritis. A DMARD such as methotrexate is needed to prevent more damage.",
+   "key": "Swan-neck = PIP extended, DIP flexed. Boutonniere = PIP flexed, DIP extended.",
+   "slides": [
+    23,
+    58
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p219a"
+   ],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "The patient's hand from the side"
+    }
+   ]
+  },
+  {
+   "stem": "A 59-year-old woman with severe seropositive rheumatoid arthritis has had a deep, aching red eye for weeks. The upper part of her eye is shown. What is the eye complication?",
+   "correct": "Scleritis with thinning of the sclera",
+   "wrong": [
+    {
+     "t": "Conjunctivitis with sticky discharge",
+     "why": "This gives surface redness and discharge, and the sclera below stays thick and white."
+    },
+    {
+     "t": "Acute uveitis with a small pupil",
+     "why": "This is typical of ankylosing spondylitis, with photophobia and redness around the iris."
+    },
+    {
+     "t": "Dry eye with damage of the cornea",
+     "why": "Sicca is common in RA, but it gives a gritty eye without a blue-grey area."
+    }
+   ],
+   "why": "The picture shows deep redness and a pale area with a blue-grey spot, where the sclera is so thin that the dark layer below is seen. RA can cause episcleritis, scleritis and keratoconjunctivitis sicca. Scleral thinning is dangerous because the eye can perforate.",
+   "key": "RA eye: dry eye (most common), episcleritis, scleritis; blue-grey sclera = thinning, urgent.",
+   "slides": [
+    14,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Close-up of the upper part of the eye"
+    }
+   ]
+  },
+  {
+   "stem": "A 64-year-old man has had nodular seropositive rheumatoid arthritis for 22 years. He now has painful fingers and a new foot drop. His hand is shown. What is the most likely cause?",
+   "correct": "Inflammation of the small arteries",
+   "wrong": [
+    {
+     "t": "Tophi with ulcers in chronic gout",
+     "why": "Tophi are white, chalky lumps, and they do not turn fingertips black."
+    },
+    {
+     "t": "Skin infection from a finger joint",
+     "why": "Infection gives heat, redness and pus, not dry black tips on two fingers."
+    },
+    {
+     "t": "Drug rash caused by methotrexate",
+     "why": "Methotrexate mainly harms the liver, bone marrow and lungs."
+    }
+   ],
+   "why": "The picture shows a black, dead fingertip and smaller dark areas on the next finger: digital infarcts. With nerve damage in long-standing seropositive RA this is rheumatoid vasculitis. Vascular disease in RA can give digital infarcts, ulcers, neuropathy and visceral arteritis.",
+   "key": "Seropositive nodular RA + digital infarcts + neuropathy = rheumatoid vasculitis.",
+   "slides": [
+    14,
+    31,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "The patient's fingers"
+    }
+   ]
+  },
+  {
+   "stem": "A 61-year-old man with seropositive rheumatoid arthritis and firm lumps at the elbows has no cough or weight loss. His routine chest X-ray is shown. Biopsy shows no cancer and no infection. What is this lung finding of his disease?",
+   "correct": "Rheumatoid lung nodules",
+   "wrong": [
+    {
+     "t": "Rheumatoid pleural effusion",
+     "why": "This would hide the costophrenic angle with a curved upper edge."
+    },
+    {
+     "t": "Interstitial lung fibrosis",
+     "why": "This would give fine lines and small volumes, mostly at the bases."
+    },
+    {
+     "t": "Methotrexate pneumonitis",
+     "why": "This gives diffuse shadows with fever, cough and breathlessness."
+    }
+   ],
+   "why": "The X-ray shows several round, well-defined shadows in both lungs. In a patient with seropositive nodular RA, and with cancer and infection excluded, these are rheumatoid nodules. RA also affects the lung with pleural effusion and interstitial disease.",
+   "key": "RA and the lung: effusion, interstitial disease, nodules; always exclude cancer first.",
+   "slides": [
+    14,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 21
 }

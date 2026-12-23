@@ -1,0 +1,17 @@
+{
+ "checked": 9,
+ "blind_correct": 9,
+ "changed": [
+  {
+   "q": 24,
+   "problem": "CT s109a was stretched to about twice its height by the slide",
+   "fix": "made again from the original embedded image with true proportions (src pics s109-native)"
+  },
+  {
+   "q": 20,
+   "problem": "a black mask hid part of the patient's clock and house in s018a",
+   "fix": "made again from the clean embedded picture, no mask (src pics s018-clean)"
+  }
+ ],
+ "open": []
+}

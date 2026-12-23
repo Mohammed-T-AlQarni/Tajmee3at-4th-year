@@ -116,7 +116,7 @@
   },
   {
    "n": 5,
-   "stem": "A 22-year-old football player sprains his ankle. It is swollen and painful, and he is given ibuprofen. The drug works at the injured tissue, where the painful stimulus is changed into a nerve signal. Which step of the pain pathway does it mainly block?",
+   "stem": "A 22-year-old football player sprains his ankle and is given ibuprofen. The drawing shows the pain pathway, with the injured skin on the right. Ibuprofen acts mainly at the nerve endings there. Which step of the pain pathway takes place at this point?",
    "correct": "Transduction",
    "wrong": [
     {
@@ -132,14 +132,20 @@
      "why": "This is the awareness of pain in the brain; opioids and general anesthetics act here."
     }
    ],
-   "why": "Transduction is the change of a noxious stimulus into an electrical signal at the peripheral nociceptors. NSAIDs reduce the inflammatory chemicals that activate these nociceptors. They therefore act at the first step of the pathway.",
+   "why": "In the drawing the stimulus reaches the peripheral nociceptors in the skin, and the signal starts there. Changing a noxious stimulus into an electrical signal is transduction. NSAIDs reduce the inflammatory chemicals that activate these nociceptors, so they act at the first step.",
    "key": "Pathway: transduction (NSAIDs) -> transmission (local anesthetics) -> modulation -> perception.",
    "slides": [
     4
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Drawing of the pain pathway, with the step names covered"
+    }
+   ]
   },
   {
    "n": 6,
@@ -167,7 +173,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s004b",
+     "cap": "The four steps of the pain pathway and the drugs that act at each step"
+    }
+   ]
   },
   {
    "n": 7,
@@ -194,7 +206,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "For cancer pain, the WHO 2018 guideline no longer uses strict steps, and many experts go directly to low-dose morphine. The slide follows the stepladder."
+   "note": "For cancer pain, the WHO 2018 guideline no longer uses strict steps, and many experts go directly to low-dose morphine. The slide follows the stepladder.",
+   "pics_after": [
+    {
+     "f": "s017a",
+     "cap": "The analgesic ladder"
+    }
+   ]
   },
   {
    "n": 8,
@@ -335,7 +353,46 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 13,
+   "past": [],
+   "note": "",
+   "stem": "A 46-year-old man has pain after shoulder surgery. The nurse shows him the tool below and asks him to put a mark at the point that fits his pain. The distance is then measured with a ruler. What is this tool called?",
+   "correct": "Visual analogue scale",
+   "wrong": [
+    {
+     "t": "Numeric pain rating scale",
+     "why": "This scale has the numbers 0 to 10 and the patient chooses one number."
+    },
+    {
+     "t": "Wong-Baker FACES scale",
+     "why": "This scale has six faces and is used for young children or when language is a problem."
+    },
+    {
+     "t": "Verbal pain intensity scale",
+     "why": "This scale has words such as mild, moderate and severe along the line."
+    }
+   ],
+   "why": "The picture shows a plain line with only two ends: no pain and worst possible pain. There are no numbers, words or faces between them. This is the visual analogue scale, which suits adults who can understand and mark the line.",
+   "key": "Plain line with two ends = visual analogue scale; numbers = numeric; faces = Wong-Baker.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Bedside pain assessment tool"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s015b",
+     "cap": "Four common pain scales"
+    }
+   ]
   }
  ],
- "max_n": 12
+ "max_n": 13
 }

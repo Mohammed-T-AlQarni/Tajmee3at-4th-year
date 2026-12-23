@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 25-year-old man has gum bleeding and many bruises for one week. Hb is 8.1 g/dL, platelets 16,000/µL, PT is prolonged and fibrinogen is low. The film shows large cells with bilobed nuclei, heavy granules and bundles of Auer rods. Which chromosomal change is most likely?",
+   "stem": "A 25-year-old man has gum bleeding and many bruises for one week. Hb is 8.1 g/dL, platelets 16,000/µL, PT is prolonged, fibrinogen is low and D-dimer is very high. His bone marrow aspirate is shown. Which chromosomal change is most likely?",
    "correct": "t(15;17), PML-RARA",
    "wrong": [
     {
@@ -21,13 +21,14 @@
      "why": "This is the Philadelphia chromosome. In acute leukemia it means poor prognosis, especially in ALL."
     }
    ],
-   "why": "Bilobed granular cells with many Auer rods are abnormal promyelocytes, so this is acute promyelocytic leukemia (AML-M3). DIC with low fibrinogen is typical of this type and explains the severe bleeding. The cause is the PML-RARA fusion gene.",
-   "key": "Bleeding/DIC + bilobed granular cells + many Auer rods = APL (AML-M3) = t(15;17) PML-RARA.",
+   "why": "The marrow is full of large cells whose cytoplasm is packed with coarse granules: abnormal promyelocytes. This is acute promyelocytic leukemia (AML-M3). DIC with low fibrinogen is typical of this type and explains the severe bleeding. The cause is the PML-RARA fusion gene.",
+   "key": "Bleeding/DIC + heavily granular cells (often with many Auer rods) = APL (AML-M3) = t(15;17) PML-RARA.",
    "slides": [
     20,
     26,
     34,
-    35
+    35,
+    45
    ],
    "tag": "asked",
    "past": [
@@ -35,7 +36,13 @@
     "b4-p074e-29",
     "b4-p080d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Bone marrow aspirate"
+    }
+   ]
   },
   {
    "n": 2,
@@ -96,7 +103,7 @@
   },
   {
    "n": 4,
-   "stem": "A 48-year-old woman has painful swollen gums that partly cover her teeth, with fever and bruising. White cells are 74,000/µL. Marrow shows 88% blasts with abundant cytoplasm and no Auer rods. Non-specific esterase is strongly positive and myeloperoxidase is only faintly positive. Which FAB type is this?",
+   "stem": "A 48-year-old woman has painful swollen gums that partly cover her teeth, with fever and bruising. White cells are 74,000/µL. Marrow shows 88% blasts with abundant cytoplasm and no Auer rods. Myeloperoxidase is only faintly positive. The result of the non-specific esterase stain is shown. Which FAB type is this?",
    "correct": "AML-M5",
    "wrong": [
     {
@@ -112,10 +119,11 @@
      "why": "Megakaryoblasts are negative for both stains and express CD41 and CD61."
     }
    ],
-   "why": "Non-specific esterase stains monoblasts strongly, while myeloperoxidase is weak or negative. Monocytic cells like to infiltrate tissues, so gum hypertrophy is the classic sign. M4 also has positive esterase, but its myeloperoxidase is clearly positive.",
+   "why": "The blasts stain strongly red, so non-specific esterase is positive: these are monoblasts. Myeloperoxidase is weak or negative in them. Monocytic cells like to infiltrate tissues, so gum hypertrophy is the classic sign. M4 also has positive esterase, but its myeloperoxidase is clearly positive.",
    "key": "Gum hypertrophy + non-specific esterase positive + no Auer rods = acute monocytic leukemia (M5).",
    "slides": [
     27,
+    30,
     34,
     49,
     50,
@@ -127,7 +135,19 @@
     "b4-p081d",
     "g3-p145b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s051b",
+     "cap": "Bone marrow, non-specific esterase stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030a",
+     "cap": "Gingival hypertrophy in acute leukemia"
+    }
+   ]
   },
   {
    "n": 5,
@@ -313,7 +333,7 @@
   },
   {
    "n": 11,
-   "stem": "A 7-year-old girl has 80% blasts in the marrow. The blasts are small with scanty cytoplasm and no Auer rods. Myeloperoxidase is negative and PAS shows block-like staining. Which set of markers do you expect on flow cytometry?",
+   "stem": "A 7-year-old girl has fever, bone pain and pallor. Her bone marrow aspirate is shown, and 80% of the cells look like this. Myeloperoxidase is negative and PAS shows block-like staining. Which set of markers do you expect on flow cytometry?",
    "correct": "CD10, CD19 and TdT",
    "wrong": [
     {
@@ -329,10 +349,11 @@
      "why": "These are monocytic antigens, found in AML-M4 and M5."
     }
    ],
-   "why": "Small cells with little cytoplasm, no Auer rods and negative myeloperoxidase are lymphoblasts. PAS blocks suggest B-lineage ALL. CD19 and CD10 show the B lineage, and TdT shows that the cells are immature.",
+   "why": "The marrow shows uniform small blasts with a round nucleus, very little cytoplasm and no Auer rods. With negative myeloperoxidase these are lymphoblasts. PAS blocks suggest B-lineage ALL. CD19 and CD10 show the B lineage, and TdT shows that the cells are immature.",
    "key": "B-ALL: CD19, CD10, TdT, PAS blocks. T-ALL: CD2, CD3, CD7, TdT. AML: CD13, CD33, CD117, MPO.",
    "slides": [
     43,
+    48,
     49,
     50,
     64,
@@ -340,7 +361,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Bone marrow aspirate"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s043a",
+     "cap": "Myeloblasts (left, with arrows) and lymphoblasts (right)"
+    }
+   ]
   },
   {
    "n": 12,
@@ -455,7 +488,219 @@
     "pr-rad4-p005-q8"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 21-year-old man has a rapidly growing abdominal mass and very high LDH. His bone marrow aspirate is shown. The blasts are CD20 positive and myeloperoxidase negative. Which type is this in the FAB classification?",
+   "pics": [
+    {
+     "f": "s048c",
+     "cap": "Bone marrow aspirate"
+    }
+   ],
+   "correct": "ALL-L3",
+   "wrong": [
+    {
+     "t": "ALL-L1",
+     "why": "These blasts are small and uniform with scanty cytoplasm. It is the common type in children."
+    },
+    {
+     "t": "ALL-L2",
+     "why": "These blasts vary in size, with irregular nuclei, and vacuoles are not the typical feature."
+    },
+    {
+     "t": "AML-M7",
+     "why": "This is megakaryoblastic leukemia. Its cells express CD41 and CD61, not CD20."
+    }
+   ],
+   "why": "The blasts are large and similar to each other, with deep blue-purple cytoplasm full of clear round vacuoles. This is the L3 or Burkitt type of ALL. It grows very fast, is linked with EBV and carries a MYC translocation such as t(8;14).",
+   "key": "Large blasts + deep basophilic cytoplasm + many vacuoles = ALL-L3 (Burkitt type).",
+   "slides": [
+    18,
+    36,
+    48,
+    54
+   ],
+   "tag": "high-yield",
+   "n": 16,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 45-year-old woman with newly diagnosed acute promyelocytic leukemia has a sudden severe headache, vomiting and falling consciousness. Platelets are 9,000/µL and fibrinogen is very low. Her head CT without contrast is shown. What has happened?",
+   "pics": [
+    {
+     "f": "s040b",
+     "cap": "Head CT without contrast, axial view"
+    }
+   ],
+   "correct": "Cerebellar hemorrhage",
+   "wrong": [
+    {
+     "t": "Cerebellar infarction",
+     "why": "An infarct is dark (low density) on CT, not white."
+    },
+    {
+     "t": "Subdural hematoma",
+     "why": "This is a crescent of blood along the inner skull, not a round lesion inside the brain."
+    },
+    {
+     "t": "Meningeal leukemia",
+     "why": "Blasts in the meninges give headache and cranial nerve palsies, mainly in ALL. CT is often normal, and CSF makes the diagnosis."
+    }
+   ],
+   "why": "The CT at the level of the posterior fossa shows a white, dense, irregular area inside the cerebellum: fresh blood. DIC and fibrinolysis in AML-M3 can cause intracranial hemorrhage. Platelets, FFP and cryoprecipitate with early ATRA are needed urgently.",
+   "key": "APL: DIC can cause fatal intracranial hemorrhage. Fresh blood is white on CT.",
+   "slides": [
+    26,
+    39,
+    40,
+    69
+   ],
+   "tag": "high-yield",
+   "n": 17,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 59-year-old man with acute monocytic leukemia has had the skin lesions shown for five weeks. They are firm and painless, and he has no fever. The lesions do not fade when pressed, and his platelets are 140,000/µL. What would a skin biopsy most likely show?",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Skin of the shoulder and arm"
+    }
+   ],
+   "correct": "Infiltration by leukemic blasts",
+   "wrong": [
+    {
+     "t": "Infiltration by mature neutrophils",
+     "why": "This is Sweet's syndrome: tender red plaques that appear suddenly with fever."
+    },
+    {
+     "t": "Red cells leaking from capillaries",
+     "why": "This is purpura from low platelets, which is flat. These lesions are raised and his platelets are nearly normal."
+    },
+    {
+     "t": "Fungal hyphae inside vessel walls",
+     "why": "Disseminated fungal infection occurs in a neutropenic patient with fever, often with black necrotic centers."
+    }
+   ],
+   "why": "The picture shows many raised, red-brown papules and nodules, some of them joined together. Firm painless nodules without fever in a leukemia patient suggest leukemia cutis: blasts growing in the skin. It is seen most often with monocytic types of AML.",
+   "key": "AML + firm painless red-brown nodules = leukemia cutis (blasts). AML + fever + tender plaques = Sweet's syndrome (neutrophils).",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "n": 18,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 62-year-old man with AML has had a temperature of 38.8°C for three days. The lesions on his hand are shown. They appeared suddenly and are very tender. Blood cultures are negative. A skin biopsy shows many mature neutrophils, no blasts and no organisms. What is the diagnosis?",
+   "pics": [
+    {
+     "f": "s028b",
+     "cap": "Back of the hand"
+    }
+   ],
+   "correct": "Sweet's syndrome",
+   "wrong": [
+    {
+     "t": "Leukemia cutis",
+     "why": "These nodules are usually painless, and the biopsy would show blasts."
+    },
+    {
+     "t": "Osler's nodes",
+     "why": "These small tender nodules are on the finger pads in endocarditis, and blood cultures are usually positive."
+    },
+    {
+     "t": "Chloroma",
+     "why": "This is a solid tumor made of myeloblasts, often around the eye or bone."
+    }
+   ],
+   "why": "The hand shows several raised red-purple plaques and nodules over the fingers. Sudden tender plaques with fever and a biopsy full of mature neutrophils is acute neutrophilic dermatosis. It is a reaction linked with AML, not an infection, and it responds to steroids.",
+   "key": "Sweet's syndrome = acute febrile neutrophilic dermatosis: fever + tender plaques + neutrophils; think of AML.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "n": 19,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 40-year-old man starts chemotherapy for acute leukemia and needs many weeks of drugs, fluids and blood products. The device shown is placed before treatment. What is this device?",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "Device on the upper chest"
+    }
+   ],
+   "correct": "Hickman catheter",
+   "wrong": [
+    {
+     "t": "Porta catheter",
+     "why": "This is also a long-term line, but its chamber is completely under the skin and is reached with a needle. No tubes hang outside."
+    },
+    {
+     "t": "Ommaya reservoir",
+     "why": "This lies under the scalp and gives access to the cerebrospinal fluid."
+    },
+    {
+     "t": "Pleural drain",
+     "why": "This is one wide tube at the side of the chest that is connected to a bottle."
+    }
+   ],
+   "why": "A line leaves the skin on the chest wall below the neck puncture site, so it runs in a tunnel under the skin. It has several lumens with colored clamps outside the body. This is a tunneled central venous catheter (Hickman). The main risks are infection and thrombosis.",
+   "key": "Long-term lines in leukemia: Hickman = tunneled with external lumens; Porta = chamber completely under the skin.",
+   "slides": [
+    69,
+    70,
+    71
+   ],
+   "tag": "high-yield",
+   "n": 20,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 67-year-old man has fatigue and repeated infections. The bone marrow contains 60% blasts. The result of the myeloperoxidase stain on his marrow is shown. Which surface markers do you expect on these blasts?",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "Bone marrow, myeloperoxidase stain"
+    }
+   ],
+   "correct": "CD13, CD33 and CD117",
+   "wrong": [
+    {
+     "t": "CD10, CD19 and CD22",
+     "why": "These are B-lineage markers. Lymphoblasts are myeloperoxidase negative."
+    },
+    {
+     "t": "CD2, CD3 and CD7",
+     "why": "These are T-lineage markers, found in T-cell ALL, which is also myeloperoxidase negative."
+    },
+    {
+     "t": "CD41, CD61 and CD42",
+     "why": "These are platelet-line markers of AML-M7, in which myeloperoxidase is negative."
+    }
+   ],
+   "why": "Many blasts contain dark brown-black granules in the cytoplasm, so myeloperoxidase is positive. This enzyme lies in the primary granules of the myeloid line. The leukemia is AML, and its cells carry the myeloid antigens CD13, CD33 and CD117.",
+   "key": "Myeloperoxidase positive = AML = CD13, CD33, CD117.",
+   "slides": [
+    49,
+    50,
+    51,
+    64,
+    65
+   ],
+   "tag": "similar",
+   "n": 21,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 15
+ "max_n": 21
 }

@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 36-year-old woman has gritty, swollen eyes and a staring look for three months. Both upper eyelids are retracted and both eyes are pushed forward, with conjunctival redness and chemosis. She has no fever. TSH and free T4 are normal. What is the most likely diagnosis?",
+   "stem": "A 36-year-old woman has had gritty, swollen eyes for three months, and her family says she is always staring. One eye is shown from the side; the other looks the same. She has no fever or itching. TSH and free T4 are normal. What is the most likely diagnosis?",
    "correct": "Thyroid eye disease",
    "wrong": [
     {
@@ -21,8 +21,8 @@
      "why": "It can cause chemosis and redness with itching, but not lid retraction or proptosis."
     }
    ],
-   "why": "Lid retraction with proptosis and chemosis in both eyes is thyroid eye disease. Normal thyroid tests do not exclude it: about 10% of patients are euthyroid or hypothyroid. The eye signs can come before the thyroid blood tests become abnormal. Antibodies against thyroid receptors activate the orbital fibroblasts.",
-   "key": "Lid retraction + proptosis = thyroid eye disease, even when TSH is normal.",
+   "why": "The photograph shows an eye that is pushed forward, with swollen lids and dilated conjunctival vessels. Proptosis of both eyes with a staring look is thyroid eye disease. Normal thyroid tests do not exclude it: about 10% of patients are euthyroid or hypothyroid. The eye signs can come before the thyroid blood tests become abnormal.",
+   "key": "Lid retraction (stare) + proptosis = thyroid eye disease, even when TSH is normal.",
    "slides": [
     3,
     4,
@@ -32,7 +32,13 @@
    "past": [
     "b3-p132b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Clinical photograph, eye from the side"
+    }
+   ]
   },
   {
    "n": 2,
@@ -151,23 +157,23 @@
   },
   {
    "n": 6,
-   "stem": "A 47-year-old man with type 2 diabetes comes for a routine check. Vision is 6/6 in both eyes. The fundus shows a few microaneurysms, dot hemorrhages and hard exudates far from the macula. There are no new vessels. What is the best management?",
+   "stem": "A 47-year-old man with type 2 diabetes comes for a routine check. Vision is 6/6 in both eyes. The changes shown are found in the retina outside the macula of both eyes. The macula is dry on OCT, and the disc is normal. What is the best management?",
    "correct": "Strict sugar and pressure control",
    "wrong": [
     {
-     "t": "Panretinal laser photocoagulation",
-     "why": "This is for proliferative disease, when new vessels are present."
+     "t": "Focal laser photocoagulation",
+     "why": "This is for focal macular edema; his macula is dry."
     },
     {
      "t": "Injection of anti-VEGF drug",
      "why": "This is for diffuse macular edema; his macula is not affected."
     },
     {
-     "t": "Focal laser photocoagulation",
-     "why": "This is for focal macular edema; his exudates are far from the macula."
+     "t": "Panretinal laser photocoagulation",
+     "why": "This is for proliferative disease, when new vessels are present."
     }
    ],
-   "why": "Microaneurysms, dot hemorrhages and hard exudates without new vessels mean non-proliferative diabetic retinopathy. The macula is dry and vision is normal, so no eye procedure is needed. The treatment is strict control of blood sugar and blood pressure, with follow-up.",
+   "why": "The photograph shows microaneurysms and scattered dot and blot hemorrhages, without new vessels. This is non-proliferative diabetic retinopathy. The macula is dry and vision is normal, so no eye procedure is needed. The treatment is strict control of blood sugar and blood pressure, with follow-up.",
    "key": "NPDR without macular edema = control sugar and blood pressure, no laser.",
    "slides": [
     19,
@@ -177,11 +183,17 @@
    "past": [
     "b3-p133a-2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Fundus photograph"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 56-year-old woman with diabetes for 14 years has slowly lost reading vision in the right eye. The vitreous is clear. The fundus shows microaneurysms and hard exudates close to a thickened fovea, with no new vessels. What is the cause of the reduced vision?",
+   "stem": "A 56-year-old woman with diabetes for 14 years has slowly lost reading vision in the left eye. The vitreous is clear, and the pupils react normally. The left fundus is shown. What is the cause of the reduced vision?",
    "correct": "Macular edema",
    "wrong": [
     {
@@ -197,19 +209,32 @@
      "why": "It gives poor color vision with a pupillary defect, not a thickened fovea."
     }
    ],
-   "why": "Leaking capillaries let fluid and lipid collect in the retina. When this happens at the fovea, the center of vision falls slowly. Macular edema is the common cause of reduced vision in diabetic retinopathy, and it can occur at any stage.",
+   "why": "The photograph shows yellow hard exudates in a ring next to the fovea, with a few microaneurysms and no new vessels. Leaking capillaries let fluid and lipid collect in the retina. When this happens at the fovea, the center of vision falls slowly. Macular edema is the common cause of reduced vision in diabetic retinopathy, and it can occur at any stage.",
    "key": "Diabetic with slow loss of central vision = macular edema until proven otherwise.",
    "slides": [
     15,
     16,
-    20
+    20,
+    26
    ],
    "tag": "asked",
    "past": [
     "b3-p132a",
     "b4-p015a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Fundus photograph, left eye"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s026a",
+     "cap": "Another patient: the hard exudates before and after focal laser treatment"
+    }
+   ]
   },
   {
    "n": 8,
@@ -244,7 +269,7 @@
   },
   {
    "n": 9,
-   "stem": "A 58-year-old woman with poorly controlled diabetes has a fundus examination. There are many dark blot hemorrhages, cotton-wool spots, irregular beaded veins and intraretinal microvascular abnormalities. No new vessels are seen on the disc or elsewhere. Which stage is this?",
+   "stem": "A 58-year-old woman with poorly controlled diabetes has an eye examination. A part of her retina is shown, and all four quadrants look the same. Fluorescein angiography finds no new vessels on the disc or elsewhere. Which stage is this?",
    "correct": "Severe non-proliferative retinopathy",
    "wrong": [
     {
@@ -260,7 +285,7 @@
      "why": "This has complications of new vessels, such as tractional detachment."
     }
    ],
-   "why": "Dark blot hemorrhages, venous irregularities and IRMA are signs of a very ischemic retina. They place the patient in the severe non-proliferative stage. The step to proliferative disease is made only when new vessels appear.",
+   "why": "The picture shows cotton-wool spots, dark blot hemorrhages, veins of irregular width with loops, and tangles of small abnormal vessels inside the retina (IRMA). These are signs of a very ischemic retina and place the patient in the severe non-proliferative stage. The step to proliferative disease is made only when new vessels appear.",
    "key": "Venous beading + IRMA + blot hemorrhages, no new vessels = severe NPDR.",
    "slides": [
     18,
@@ -271,11 +296,23 @@
    "past": [
     "b3-p133a-2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Fundus picture"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "Photograph of the same stage: dark blot hemorrhages and IRMA"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 61-year-old man with diabetes for 18 years has vision of 6/9 in both eyes. Fine new vessels are growing on the right optic disc and along the superior temporal vessels. The macula is flat and the vitreous is clear. What is the standard treatment?",
+   "stem": "A 61-year-old man has had diabetes for 18 years. Vision is 6/9 in both eyes, the macula is flat and the vitreous is clear. Two areas of his retina are shown. He has had no eye treatment before. What is the standard treatment?",
    "correct": "Panretinal photocoagulation",
    "wrong": [
     {
@@ -291,7 +328,7 @@
      "why": "This is enough for early non-proliferative disease but not when new vessels are present."
     }
    ],
-   "why": "New vessels on the disc (NVD) and elsewhere (NVE) mean proliferative diabetic retinopathy. They grow because the ischemic retina releases a vasoformative substance. Panretinal laser with 2000 to 3000 burns treats the ischemic retina, and the patient is reviewed after 4 to 8 weeks.",
+   "why": "The first photograph shows fine new vessels that grow over the optic disc (NVD); the second shows new vessels with small hemorrhages on the retinal vessels (NVE). This is proliferative diabetic retinopathy. New vessels grow because the ischemic retina releases a vasoformative substance. Panretinal laser with 2000 to 3000 burns treats the ischemic retina, and the patient is reviewed after 4 to 8 weeks.",
    "key": "NVD or NVE = proliferative DR = panretinal photocoagulation (PRP).",
    "slides": [
     17,
@@ -304,11 +341,21 @@
    "past": [
     "b3-p133a-4"
    ],
-   "note": "The ADA Standards of Care (2026) also accept anti-VEGF injections as a reasonable alternative to PRP for some patients. They need more visits, so follow-up must be reliable."
+   "note": "The ADA Standards of Care (2026) also accept anti-VEGF injections as a reasonable alternative to PRP for some patients. They need more visits, so follow-up must be reliable.",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Fundus photograph, optic disc"
+    },
+    {
+     "f": "s024b",
+     "cap": "Fundus photograph, retinal vessels"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 55-year-old man with proliferative diabetic retinopathy had full panretinal laser last year. Four months ago he had a dense vitreous hemorrhage in the left eye. It has not cleared, vision is hand motion and the fundus cannot be seen. What is the best next step?",
+   "stem": "A 55-year-old man with proliferative diabetic retinopathy had full panretinal laser last year. Four months ago his right eye suddenly became dark, and it has not improved. Vision is hand motion. The view of the right fundus is shown. What is the best next step?",
    "correct": "Vitreoretinal surgery",
    "wrong": [
     {
@@ -324,7 +371,7 @@
      "why": "It is always advised, but it will not remove blood that has stayed for four months."
     }
    ],
-   "why": "Persistent vitreous hemorrhage is a main indication for vitreoretinal surgery. The other indications are dense pre-macular hemorrhage, progressive proliferation in spite of laser, and retinal detachment. The surgery removes the blood and lets the surgeon treat the retina.",
+   "why": "The photograph shows a red haze that hides the retina, so that the disc is only just visible. This is vitreous hemorrhage. When it persists it is a main indication for vitreoretinal surgery. The other indications are dense pre-macular hemorrhage, progressive proliferation in spite of laser, and retinal detachment.",
    "key": "PDR: laser first; surgery for persistent hemorrhage, progression or detachment.",
    "slides": [
     25,
@@ -335,11 +382,17 @@
    "past": [
     "b3-p134a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Fundus photograph, right eye"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 44-year-old man has headache and blood pressure of 226/134 mmHg. He is not diabetic. Both fundi show narrow arterioles, flame-shaped hemorrhages, cotton-wool spots and exudates. The margins of both optic discs are blurred and raised. Which grade of hypertensive retinopathy is this?",
+   "stem": "A 44-year-old man has headache and blood pressure of 226/134 mmHg. He is not diabetic. The arterioles are narrow in both eyes. One fundus is shown; the other looks the same. Which grade of hypertensive retinopathy is this?",
    "correct": "Grade IV",
    "wrong": [
     {
@@ -355,7 +408,7 @@
      "why": "This has hemorrhages, cotton-wool spots and exudates, but the disc is normal."
     }
    ],
-   "why": "Hemorrhages, cotton-wool spots and exudates already make it grade III. The blurred, raised disc margins mean disc edema, and this moves the patient to grade IV. This blood pressure with disc edema is an emergency.",
+   "why": "The photograph shows an optic disc with blurred, raised margins and flame-shaped hemorrhages beside it. Hemorrhages, cotton-wool spots and exudates alone make it grade III. Disc edema moves the patient to grade IV. This blood pressure with disc edema is an emergency.",
    "key": "Hypertensive retinopathy: hemorrhages and cotton-wool = III; add disc edema = IV.",
    "slides": [
     30,
@@ -365,7 +418,13 @@
    "past": [
     "b3-p133a-3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031e",
+     "cap": "Fundus photograph"
+    }
+   ]
   },
   {
    "n": 13,
@@ -402,7 +461,7 @@
   },
   {
    "n": 14,
-   "stem": "A 24-year-old woman had a flu-like illness two weeks ago. Now she has painful loss of vision in the right eye, 6/60, with a central field defect. MRI shows enhancement of the right optic nerve and no other lesion. What is the best treatment?",
+   "stem": "A 24-year-old woman had a flu-like illness two weeks ago. Now she has loss of vision in the right eye, 6/60, with a central field defect and pain when she moves the eye. The MRI is shown; the red arrow marks the right side. The brain is normal. What is the best treatment?",
    "correct": "IV methylprednisolone, then oral taper",
    "wrong": [
     {
@@ -418,7 +477,7 @@
      "why": "This treats orbital cellulitis, with fever, swelling and proptosis."
     }
    ],
-   "why": "The painful visual loss with an enhancing nerve is optic neuritis, here after a viral illness. IV methylprednisolone is given first, followed by an oral taper. Recovery usually starts within one month, and most of it is complete by two months.",
+   "why": "The MRI shows a thick, bright (enhancing) right optic nerve compared with the left one. With painful visual loss this is optic neuritis, here after a viral illness. IV methylprednisolone is given first, followed by an oral taper. Recovery usually starts within one month, and most of it is complete by two months.",
    "key": "Optic neuritis: IV methylprednisolone, then oral taper; recovery starts by 1 month.",
    "slides": [
     34,
@@ -430,7 +489,13 @@
     "b3-p136a-10",
     "b3-p133c"
    ],
-   "note": "In the Optic Neuritis Treatment Trial, IV steroid made recovery faster but did not improve the final visual acuity, and oral prednisone alone increased recurrences."
+   "note": "In the Optic Neuritis Treatment Trial, IV steroid made recovery faster but did not improve the final visual acuity, and oral prednisone alone increased recurrences.",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "MRI of the orbits, axial T1 after contrast"
+    }
+   ]
   },
   {
    "n": 15,
@@ -460,7 +525,152 @@
     "b3-p136a-10"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 59-year-old man with type 2 diabetes has had poor central vision in the right eye for a year. OCT shows mild macular edema. His fluorescein angiogram is shown. There are no new vessels. What is the suggested management of this type?",
+   "correct": "Careful follow-up",
+   "wrong": [
+    {
+     "t": "Focal laser",
+     "why": "This is for focal edema, where single leaking points can be closed."
+    },
+    {
+     "t": "Panretinal laser",
+     "why": "This is for proliferative retinopathy with new vessels."
+    },
+    {
+     "t": "Trabeculectomy",
+     "why": "This lowers the eye pressure in glaucoma and has no role in macular disease."
+    }
+   ],
+   "why": "The angiogram shows a large dark area without capillaries at the fovea. The perfusion of the macula is lost, so this is ischemic diabetic macular edema. Laser cannot bring the capillaries back, and careful follow-up is advised. Focal edema gets focal laser, and diffuse edema gets anti-VEGF.",
+   "key": "Big dark fovea on angiography = ischemic maculopathy = follow-up.",
+   "slides": [
+    21,
+    25
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p132a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021b",
+     "cap": "Fluorescein angiogram, right eye"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 63-year-old woman comes to a new clinic. She had eye treatment in both eyes three years ago but does not remember the disease. Her central vision is good. The peripheral retina is shown and looks the same all around. For which disease was this treatment given?",
+   "correct": "Proliferative diabetic retinopathy",
+   "wrong": [
+    {
+     "t": "Focal diabetic macular edema",
+     "why": "Its laser has a few small burns near the fovea, not the whole periphery."
+    },
+    {
+     "t": "Hypertensive retinopathy grade III",
+     "why": "It is treated by control of the blood pressure, not with laser."
+    },
+    {
+     "t": "Optic neuritis of multiple sclerosis",
+     "why": "It is treated with IV methylprednisolone and leaves no scars in the retina."
+    }
+   ],
+   "why": "The photograph shows many round pale and pigmented scars across the peripheral retina. These are laser burns of panretinal photocoagulation (2000-3000 burns). It is the treatment of proliferative diabetic retinopathy: it destroys ischemic retina, so that the stimulus for new vessels falls.",
+   "key": "Round scars all over the periphery = old PRP = proliferative diabetic retinopathy.",
+   "slides": [
+    25,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-4"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Fundus photograph, peripheral retina"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 50-year-old man with untreated hypertension has slightly blurred vision. Blood pressure is 198/118 mmHg, and fasting glucose is normal. The arterioles are narrow in several places. One fundus is shown. On examination the disc is flat with sharp margins. Which grade of hypertensive retinopathy is this?",
+   "correct": "Grade III",
+   "wrong": [
+    {
+     "t": "Grade I",
+     "why": "This has only mild generalized narrowing of the arterioles."
+    },
+    {
+     "t": "Grade II",
+     "why": "This adds focal narrowing but has no hemorrhages, cotton-wool spots or exudates."
+    },
+    {
+     "t": "Grade IV",
+     "why": "This needs edema of the optic disc, and his disc is flat."
+    }
+   ],
+   "why": "The photograph shows white fluffy cotton-wool spots above and yellow lines of exudate that spread out from the macula (macular star). Cotton-wool spots, hemorrhages or exudates make it grade III. Without disc edema it is not grade IV.",
+   "key": "Cotton-wool spots or macular star, disc flat = grade III.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p133a-3"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s031d",
+     "cap": "Fundus photograph"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 29-year-old woman had optic neuritis two years ago. Now she has numbness of both legs for ten days. The brain MRI is shown; the arrows mark the abnormal areas. A lumbar puncture is planned. Which finding in the cerebrospinal fluid supports the diagnosis?",
+   "correct": "Oligoclonal bands",
+   "wrong": [
+    {
+     "t": "Many neutrophils",
+     "why": "This is found in bacterial meningitis, with fever and neck stiffness."
+    },
+    {
+     "t": "Very low glucose",
+     "why": "This is found in bacterial or tuberculous meningitis."
+    },
+    {
+     "t": "Xanthochromia",
+     "why": "This is found after subarachnoid hemorrhage with sudden severe headache."
+    }
+   ],
+   "why": "The MRI shows bright white matter lesions next to the ventricle. Two attacks at different places and these lesions mean multiple sclerosis, the most common neurologic disease linked to optic neuritis. Lumbar puncture is done to look for oligoclonal bands.",
+   "key": "Optic neuritis + periventricular lesions = MS; CSF shows oligoclonal bands.",
+   "slides": [
+    33,
+    34,
+    35
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p136a-10"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s035b",
+     "cap": "MRI of the brain, sagittal FLAIR"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

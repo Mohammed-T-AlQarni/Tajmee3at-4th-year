@@ -95,30 +95,37 @@
   },
   {
    "n": 4,
-   "stem": "A 76-year-old man with neurogenic claudication has an MRI that shows a narrow lumbar canal at L4-L5. The facet joints are arthritic and osteophytes are present. Which other change most commonly helps to narrow the canal in this disease?",
-   "correct": "Thickening of the ligamentum flavum",
+   "stem": "A 76-year-old man has heavy, painful legs when he walks. An axial MRI of his lumbar spine at L4-L5 is shown. The canal is narrowed on both sides by a thick dark band next to the facet joints. Which structure forms this band?",
+   "correct": "Ligamentum flavum",
    "wrong": [
     {
-     "t": "Rupture of the supraspinous ligament",
-     "why": "This is a posterior ligament injury after trauma, not a degenerative change."
+     "t": "Annulus fibrosus",
+     "why": "This is the outer ring of the disc, in front of the canal, not beside the facet joints."
     },
     {
-     "t": "Calcification of the annulus fibrosus",
-     "why": "This gives the syndesmophytes seen in ankylosing spondylitis."
+     "t": "Supraspinous ligament",
+     "why": "This joins the tips of the spinous processes and lies outside the canal."
     },
     {
-     "t": "Defect of the pars interarticularis",
-     "why": "This is spondylolysis, which is a cause of vertebral slip in younger people."
+     "t": "Interspinous ligament",
+     "why": "This joins two spinous processes in the midline, behind the canal."
     }
    ],
-   "why": "Degenerative lumbar stenosis comes from three changes: hypertrophy of the yellow ligament (ligamentum flavum), osteophytes and facet joint arthritis. It is very common after the age of 70.",
+   "why": "The MRI shows a small, squeezed canal. The dark bands behind and beside it are the thickened yellow ligament (ligamentum flavum), next to the arthritic facet joints. Degenerative lumbar stenosis comes from this thickening together with osteophytes and facet joint arthritis.",
    "key": "Stenosis = thick yellow ligament + osteophytes + facet arthritis.",
    "slides": [
-    20
+    20,
+    21
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "MRI of the lumbar spine, axial view"
+    }
+   ]
   },
   {
    "n": 5,
@@ -184,24 +191,24 @@
   },
   {
    "n": 7,
-   "stem": "A 25-year-old man has had back pain for 8 months. He is stiff for one hour every morning and wakes in the second half of the night. The pain moves from one buttock to the other. It improves when he exercises, but not with rest. What is the most likely diagnosis?",
-   "correct": "Ankylosing spondylitis",
+   "stem": "A 25-year-old man has had back pain for 8 months. His CT is shown; the arrowheads mark the abnormal bone. Which history fits best with this picture?",
+   "correct": "Pain that improves with exercise but not with rest",
    "wrong": [
     {
-     "t": "Lumbar disc herniation",
-     "why": "This gives leg pain from one root and is worse with activity, not better."
+     "t": "Pain that improves with rest but not with exercise",
+     "why": "This is mechanical back pain, for example from a disc or a muscle strain."
     },
     {
-     "t": "Isthmic spondylolisthesis",
-     "why": "This pain is mechanical: worse with extension and sport, and better with rest."
+     "t": "Pain that shoots down one leg to the big toe",
+     "why": "This is pressure on one nerve root, usually from a disc herniation."
     },
     {
-     "t": "Pyogenic spondylodiscitis",
-     "why": "This gives constant pain even at rest, and exercise does not help."
+     "t": "Pain in both legs on walking, better on sitting",
+     "why": "This is neurogenic claudication from lumbar stenosis, a disease of old age."
     }
    ],
-   "why": "He meets the criteria for inflammatory back pain: morning stiffness over 30 minutes, waking in the second half of the night, improvement with exercise and alternating buttock pain. In a young man this suggests ankylosing spondylitis. Sacroiliac joint imaging is the next step.",
-   "key": "Better with exercise, worse with rest, stiff >30 min, wakes at night = inflammatory back pain.",
+   "why": "The CT shows dense white (sclerotic) bone along both sacroiliac joints: bilateral sacroiliitis. In a young man this means ankylosing spondylitis, which gives inflammatory back pain. The criteria are morning stiffness over 30 minutes, waking in the second half of the night, alternating buttock pain, and improvement with exercise but not with rest.",
+   "key": "Sacroiliitis on both sides + young man = ankylosing spondylitis; inflammatory pain is better with exercise, worse with rest.",
    "slides": [
     33,
     34,
@@ -213,41 +220,54 @@
     "b12-p196a-2",
     "b12-p204c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "CT of the sacrum and pelvis"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 30-year-old man with ankylosing spondylitis has a painful red eye with blurred vision and light sensitivity since yesterday. Which extra-articular feature of his disease is the most likely cause?",
+   "stem": "A 38-year-old man has had back stiffness since his twenties. The lateral X-ray of his lumbar spine is shown; the arrowheads mark the change. Which eye disease is typical of his condition?",
    "correct": "Anterior uveitis",
    "wrong": [
     {
+     "t": "Conjunctivitis",
+     "why": "This is linked to reactive arthritis and gives discharge with normal vision."
+    },
+    {
      "t": "Episcleritis",
-     "why": "This gives mild redness without loss of vision or strong light sensitivity."
+     "why": "This is more typical of rheumatoid arthritis and gives mild redness."
     },
     {
      "t": "Optic neuritis",
-     "why": "This gives visual loss with pain on eye movement, but the eye is not red."
-    },
-    {
-     "t": "Conjunctivitis",
-     "why": "This gives discharge and irritation, and vision is normal; it is linked to reactive arthritis."
+     "why": "This is linked to multiple sclerosis; vision falls but the eye is not red."
     }
    ],
-   "why": "Anterior uveitis is a known extra symptom of the spondyloarthropathies. It gives a painful red eye with photophobia and blurred vision. Other features are enthesitis (such as the Achilles tendon) and lung, heart and bowel inflammation.",
-   "key": "Spondyloarthropathy + painful red eye = anterior uveitis.",
+   "why": "The X-ray shows thin bony bridges (syndesmophytes) that join the front of the vertebrae, as in ankylosing spondylitis. Anterior uveitis is a known extra symptom of the spondyloarthropathies. It gives a painful red eye with photophobia and blurred vision. Other features are enthesitis and lung, heart and bowel inflammation.",
+   "key": "Syndesmophytes = ankylosing spondylitis; painful red eye in this patient = anterior uveitis.",
    "slides": [
     33,
-    35
+    35,
+    36
    ],
    "tag": "similar",
    "past": [
     "b12-p215b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036b",
+     "cap": "X-ray of the lumbar spine, lateral view"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 69-year-old man on dialysis has had constant lumbar pain for three weeks. The pain is present at rest and at night, and he has a fever of 38.4 C. MRI shows infection of the L3-L4 disc and the nearby vertebral bodies. Which organism is the most likely cause?",
+   "stem": "A 69-year-old man on dialysis has had constant lumbar pain for three weeks. The pain is present at rest and at night. His temperature is 38.4 C. A sagittal MRI is shown. Which organism is the most likely cause of the lesion at L3-L4?",
    "correct": "Staphylococcus aureus",
    "wrong": [
     {
@@ -263,18 +283,25 @@
      "why": "This can infect the spine, but it is much less common."
     }
    ],
-   "why": "Elderly and immunocompromised patients are at risk of spinal infection, and continuous pain at rest and at night is typical. Staphylococcus aureus is the most common organism. The lumbar spine is the area most often affected.",
+   "why": "The MRI shows a dark signal in the L3 and L4 bodies, and the disc between them has lost its clear borders: spondylodiscitis. Elderly and immunocompromised patients are at risk, and continuous pain at rest and at night is typical. Staphylococcus aureus is the most common organism and the lumbar spine is the area most often affected.",
    "key": "Spinal infection: elderly or immunocompromised, rest and night pain, lumbar spine, S. aureus.",
    "slides": [
     26,
     28,
-    30
+    30,
+    31
    ],
    "tag": "asked",
    "past": [
     "b12-p086a-47"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "MRI of the lumbar spine, sagittal view, before contrast"
+    }
+   ]
   },
   {
    "n": 10,
@@ -306,23 +333,23 @@
   },
   {
    "n": 11,
-   "stem": "A 17-year-old gymnast has low back pain that is worse when she bends backward. A lateral lumbar X-ray is ordered because spondylolisthesis is suspected. Which finding would confirm this diagnosis?",
-   "correct": "Forward slip of one vertebra on the next",
+   "stem": "A 17-year-old gymnast has low back pain that is worse when she bends backward. Her lateral lumbar X-ray is shown. The yellow lines mark the back edges of two vertebral bodies. What is the diagnosis?",
+   "correct": "Spondylolisthesis",
    "wrong": [
     {
-     "t": "Fracture line in the pars interarticularis",
-     "why": "This is spondylolysis, which can lead to a slip but is not the slip itself."
+     "t": "Spondylodiscitis",
+     "why": "This destroys the disc and the two endplates next to it, with fever and pain at rest."
     },
     {
-     "t": "Narrowing of the space between vertebrae",
-     "why": "This shows disc degeneration, which can be present without any slip."
+     "t": "Spinal stenosis",
+     "why": "This is narrowing of the canal in old age and is seen on MRI or CT."
     },
     {
-     "t": "Sideways curve with vertebral rotation",
-     "why": "This is scoliosis, and it is seen on the frontal (AP) view."
+     "t": "Isolated spondylolysis",
+     "why": "This is a pars defect without a slip, so the two lines would be in one row."
     }
    ],
-   "why": "Spondylolisthesis means forward slippage of one vertebral body on another. The isthmic type, from a pars defect, is typical in young athletes. Other causes are congenital, traumatic, pathologic and degenerative.",
+   "why": "The X-ray shows that the upper vertebral body has moved forward on the one below: the two yellow lines are not in one row. This forward slip is spondylolisthesis. The isthmic type, from a pars defect, is typical in young athletes. Other causes are congenital, traumatic, pathologic and degenerative.",
    "key": "Spondylolysis = pars defect; spondylolisthesis = forward slip of the vertebral body.",
    "slides": [
     45,
@@ -334,11 +361,17 @@
     "b3-p027d",
     "b3-p027f"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "X-ray of the lumbar spine, lateral view"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 12-year-old girl who is still growing has a right rib hump. The X-ray shows a spinal curve of 28 degrees with rotation of the vertebral bodies, and it was 20 degrees six months ago. What is the most appropriate treatment?",
+   "stem": "A 12-year-old girl who is still growing has a rib hump. Her standing X-ray is shown. The curve measures 28 degrees, and it was 20 degrees six months ago. What is the most appropriate treatment?",
    "correct": "Bracing with physiotherapy",
    "wrong": [
     {
@@ -354,7 +387,7 @@
      "why": "This is an option for nerve pain in stenosis and does not control a curve."
     }
    ],
-   "why": "A coronal curve of at least 10 degrees with vertebral rotation is scoliosis, and at 10-18 years it is the adolescent type. She has growth left and a moderate, progressive curve. Conservative treatment with a brace and physiotherapy is used first.",
+   "why": "The X-ray shows a sideways S-shaped curve of the spine with rotation of the vertebral bodies: scoliosis, defined as a curve of at least 10 degrees. At 10-18 years it is the adolescent type. She has growth left and a moderate, progressive curve, so conservative treatment with a brace and physiotherapy is used first.",
    "key": "Scoliosis = curve of 10 degrees or more with rotation; growing child with a moderate curve = brace.",
    "slides": [
     39,
@@ -365,56 +398,69 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "X-ray of the whole spine, standing"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 33-year-old driver has severe neck pain after a high-speed crash. He is alert and can move all his limbs. A fracture of the lower cervical spine is suspected. Which imaging test is the best choice to evaluate the bones?",
-   "correct": "CT of the cervical spine",
+   "stem": "A 33-year-old driver has severe neck pain after a high-speed crash. He is alert and can move all his limbs. The first image of his neck is shown. It was made with the test of choice for fractures in this region. Which test is it?",
+   "correct": "CT without contrast",
    "wrong": [
     {
-     "t": "MRI of the cervical spine",
-     "why": "This is added to look at the cord, discs and ligaments, not as the main test for bone."
+     "t": "T1-weighted MRI",
+     "why": "On MRI the cord and the discs are seen well, and the bone edges are dark."
     },
     {
-     "t": "Lateral cervical X-ray",
-     "why": "This can miss fractures, mainly at the lower cervical levels."
+     "t": "Lateral plain X-ray",
+     "why": "On an X-ray the left and right sides overlap; here one thin slice is seen."
     },
     {
      "t": "Technetium bone scan",
-     "why": "This is slow and shows areas of bone activity, not fracture detail."
+     "why": "This shows spots of bone activity and not the shape of each vertebra."
     }
    ],
-   "why": "CT is the imaging modality of choice for sub-axial cervical spine fractures, because it shows the bone clearly and quickly. MRI is used when there is neural compromise or a suspected injury of the discs and ligaments.",
+   "why": "The image is a thin sagittal slice with bright white bone edges and grey soft tissue without detail: this is CT. It shows one vertebral body displaced forward on the next in the lower neck. CT is the modality of choice for sub-axial cervical fractures. MRI is added for neural compromise or disco-ligamentous injury.",
    "key": "Cervical fracture = CT; cord, disc or ligament injury = MRI.",
    "slides": [
-    9
+    9,
+    10
    ],
    "tag": "asked",
    "past": [
     "pr-rad3-p011-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Image of the neck, sagittal view"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 40-year-old man falls from a ladder. CT shows a small fracture of C6 with normal alignment. He now has new weakness of both hands and brisk leg reflexes. Which test is most useful next?",
-   "correct": "MRI of the cervical spine",
+   "stem": "A 40-year-old man falls from a ladder. CT shows a small fracture of C6 with normal alignment. He now has new weakness of both hands and brisk leg reflexes. The next test is shown. What is the main reason to do it?",
+   "correct": "To see the cord, the discs and the ligaments",
    "wrong": [
     {
-     "t": "Flexion-extension X-rays",
-     "why": "Moving an injured neck in a patient with cord signs is dangerous."
+     "t": "To see small fracture lines in the bone",
+     "why": "CT does this better; it is the test of choice for the bone."
     },
     {
-     "t": "CT angiography of the neck",
-     "why": "This looks for vertebral artery injury and does not show the cord."
+     "t": "To see the flow in the vertebral arteries",
+     "why": "This needs an angiogram, for example CT angiography."
     },
     {
-     "t": "Repeat cervical CT scan",
-     "why": "CT has already shown the bone; it cannot show cord or ligament injury well."
+     "t": "To see abnormal movement of the vertebrae",
+     "why": "This needs flexion-extension X-rays, which are dangerous with cord signs."
     }
    ],
-   "why": "His new weakness and brisk reflexes suggest cord compression that the bone injury on CT does not explain. MRI shows neural compromise and the disco-ligamentous complex. Protecting neurological function is the priority in these injuries.",
+   "why": "The image is an MRI (T2): the fluid is white and the grey cord is seen clearly, here narrowed at one level. His weakness and brisk reflexes suggest cord compression. MRI is used for neural compromise and for the disco-ligamentous complex, while CT is used for the bone.",
    "key": "Neurological signs after spine trauma = MRI.",
    "slides": [
     9
@@ -423,27 +469,33 @@
    "past": [
     "pr-rad3-p011-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Next test, sagittal view of the lower neck"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "An 81-year-old woman falls from standing height and hits her forehead. She has upper neck pain, but her neurological examination is normal. Which cervical injury is the most common in a patient of this age after such a fall?",
-   "correct": "Odontoid fracture of C2",
+   "stem": "An 81-year-old woman falls from standing height and hits her forehead. She has upper neck pain, but her neurological examination is normal. Her CT is shown. Which injury does it show?",
+   "correct": "Fracture of the odontoid process",
    "wrong": [
     {
-     "t": "Burst fracture of C5",
-     "why": "This needs a strong axial load, such as diving into shallow water."
+     "t": "Fracture of the atlas arch",
+     "why": "The front and back arches of C1 are seen as two separate, normal ovals here."
     },
     {
-     "t": "Facet dislocation of C6",
-     "why": "This is a high-energy flexion injury and often damages the cord or a root."
+     "t": "Facet dislocation of C5 on C6",
+     "why": "This is a high-energy injury of the lower neck, where the bodies are in line here."
     },
     {
-     "t": "Whiplash injury of C4",
-     "why": "This follows rear-end car collisions, mostly in younger women."
+     "t": "Burst fracture of the C4 body",
+     "why": "This needs a strong axial load, and the body of C4 has a normal height here."
     }
    ],
-   "why": "After 60 years, neck injuries are mainly at C1-C2, and odontoid fractures make up more than half of them. They happen after minor trauma and often without a neurological deficit. They are still serious, with a mortality of 26-28%.",
+   "why": "The CT shows a break at the base of the dens (odontoid process) of C2, and the dens is tilted backward. After 60 years, neck injuries are mainly at C1-C2, and odontoid fractures are 57% of them. They follow minor trauma, often without a neurological deficit, but the mortality is 26-28%.",
    "key": "Elderly + minor fall + upper neck pain = odontoid (C2) fracture until proven otherwise.",
    "slides": [
     6
@@ -452,8 +504,151 @@
    "past": [
     "b12-p069b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "CT of the upper neck, sagittal view"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 34-year-old man has severe back pain after a car crash. A sagittal CT of his spine is shown, and the arrow marks a piece of bone. At which part of the spine are injuries like this most common?",
+   "correct": "T11 to L1",
+   "wrong": [
+    {
+     "t": "T1 to T4",
+     "why": "The ribs and the sternum make this part stiff and protect it."
+    },
+    {
+     "t": "T5 to T8",
+     "why": "This part is also held by the rib cage, so fractures are less common."
+    },
+    {
+     "t": "L3 to L5",
+     "why": "These are strong, large vertebrae and are injured less often."
+    }
+   ],
+   "why": "The CT shows a crushed vertebral body, and the arrow marks a piece of bone inside the canal. More than half of thoracolumbar injuries are at T11-L1, where the stiff thoracic spine meets the mobile lumbar spine. Half of them follow motor vehicle accidents, and more than half have other injuries.",
+   "key": "Thoracolumbar fractures: more than 50% at T11-L1; first goal is to prevent neurological injury.",
+   "slides": [
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "CT of the spine, sagittal view"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 62-year-old man has clumsy hands and an unsteady walk that slowly got worse over two years. His leg reflexes are brisk. A sagittal MRI of his neck is shown. What is the most likely diagnosis?",
+   "correct": "Cervical myelopathy",
+   "wrong": [
+    {
+     "t": "Cervical radiculopathy",
+     "why": "Pressure on one root gives pain and weakness in one arm, and the legs are normal."
+    },
+    {
+     "t": "Cervical discitis",
+     "why": "This gives constant pain at rest with fever, and destroys the disc and endplates."
+    },
+    {
+     "t": "Whiplash disorder",
+     "why": "This is neck pain after a rear-end collision, without cord signs."
+    }
+   ],
+   "why": "The MRI shows the canal narrowed at the disc level, with loss of the white fluid around the cord. Clumsy hands, unsteady gait and brisk reflexes are signs of cord compression, so this is degenerative myelopathy. It gets worse in steps or in a slow linear way, while radiculopathy is usually benign.",
+   "key": "Clumsy hands + unsteady gait + brisk reflexes = cervical myelopathy; one painful arm = radiculopathy.",
+   "slides": [
+    15,
+    17
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "MRI of the neck, sagittal view"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 75-year-old woman has severe lumbar stenosis. Analgesics, physiotherapy and epidural injections have not helped, and she can walk only 50 metres. The drawing shows the operation she needs. What is it called?",
+   "correct": "Laminectomy",
+   "wrong": [
+    {
+     "t": "Discectomy",
+     "why": "This removes the herniated part of the disc; the disc is untouched in the drawing."
+    },
+    {
+     "t": "Vertebroplasty",
+     "why": "This puts cement into the vertebral body and does not open the canal."
+    },
+    {
+     "t": "Spinal fusion",
+     "why": "This joins two vertebrae with screws and bone graft to treat instability."
+    }
+   ],
+   "why": "The drawing shows the lamina with the spinous process taken away, so the canal is open from behind. This is a decompression by laminectomy. Surgery is considered in stenosis when symptoms are severe or conservative treatment fails.",
+   "key": "Severe stenosis or failed conservative care = decompression by laminectomy.",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Drawing of the operation, back view and top view"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "The device in the photograph is worn on the trunk for most of the day. For which of these patients is it the most suitable treatment?",
+   "correct": "A growing girl of 13 with a scoliosis of 30 degrees",
+   "wrong": [
+    {
+     "t": "A grown woman of 30 with a scoliosis of 15 degrees",
+     "why": "She has no growth left and a small curve, so she needs no brace."
+    },
+    {
+     "t": "A growing girl of 14 with a scoliosis of 65 degrees",
+     "why": "A large curve needs surgery; a brace cannot control it."
+    },
+    {
+     "t": "A grown man of 45 with a painful lumbar disc",
+     "why": "A disc is treated with analgesia and exercise, not with this rigid brace."
+    }
+   ],
+   "why": "The photograph shows a rigid moulded brace (orthosis) for scoliosis. A brace is used to stop a moderate curve from getting worse while the child is growing. The choice of treatment depends on curve type, severity, rigidity and skeletal maturity.",
+   "key": "Brace = moderate curve in a child who is still growing; large or progressive curve = surgery.",
+   "slides": [
+    41,
+    42,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Photograph of a device"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

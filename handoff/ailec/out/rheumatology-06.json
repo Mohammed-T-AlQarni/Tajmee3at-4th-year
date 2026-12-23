@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 52-year-old man wakes at night with severe pain in the right big toe after a large meat meal. The first metatarsophalangeal joint is red, swollen and very tender. Serum uric acid is 6.4 mg/dL. Which test gives a definitive diagnosis?",
+   "stem": "A 52-year-old man wakes at night with severe pain in the foot after a large meat meal. The foot is shown. He cannot bear the bed sheet on it. Serum uric acid is 6.4 mg/dL. Which test gives a definitive diagnosis?",
    "correct": "Synovial fluid microscopy",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "It can show urate deposits and is useful support, but it is not the gold standard."
     }
    ],
-   "why": "The picture is a first gout flare. The gold standard is finding monosodium urate crystals together with neutrophils in the joint fluid. Aspiration also excludes infection, which can look the same.",
+   "why": "The picture shows a red, shiny swelling over the first metatarsophalangeal joint (podagra), the typical site of a first gout flare. The gold standard is finding monosodium urate crystals together with neutrophils in the joint fluid. Aspiration also excludes infection, which can look the same.",
    "key": "Gout is confirmed by MSU crystals in joint fluid, not by the uric acid level.",
    "slides": [
     21,
@@ -32,27 +32,33 @@
    "past": [
     "b12-p196b-42"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "The patient's foot"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 49-year-old man has a hot swollen ankle. Fluid from the joint has 28,000 white cells/mm³ and no organisms. Which finding under compensated polarized light would confirm gout?",
-   "correct": "Needle-shaped, strongly negative birefringence",
+   "stem": "A 49-year-old man has a hot swollen ankle. Fluid from the joint has 28,000 white cells/mm³ and no organisms. The fluid under compensated polarized light is shown. Which crystal is this?",
+   "correct": "Monosodium urate",
    "wrong": [
     {
-     "t": "Needle-shaped, strongly positive birefringence",
-     "why": "The shape is right, but urate crystals have negative birefringence."
+     "t": "Calcium pyrophosphate",
+     "why": "These crystals are short rods or rhomboids with weak positive birefringence, blue when parallel."
     },
     {
-     "t": "Rhomboid-shaped, weakly positive birefringence",
-     "why": "This describes calcium pyrophosphate crystals, seen in pseudogout."
+     "t": "Cholesterol",
+     "why": "These are large, flat plates with a notched corner, seen in long-standing RA effusions."
     },
     {
-     "t": "Plate-like and notched, negative birefringence",
-     "why": "This describes cholesterol crystals, which can be seen in rheumatoid arthritis."
+     "t": "Lipid liquid crystal",
+     "why": "These are round and look like a Maltese cross."
     }
    ],
-   "why": "Monosodium urate crystals are needle-shaped with strong negative birefringence, and they look yellow when parallel to the compensator ray. Calcium pyrophosphate crystals are rhomboid, weakly positive and blue when parallel.",
+   "why": "The picture shows long, bright, needle-shaped crystals. Monosodium urate has strong negative birefringence and looks yellow when parallel to the compensator ray, and blue when across it. With neutrophils in the fluid this confirms a gout flare.",
    "key": "Gout: needles, negative, yellow when parallel. CPPD: rhomboid, weakly positive, blue when parallel.",
    "slides": [
     35,
@@ -64,11 +70,17 @@
    "past": [
     "b12-p196b-42"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s092a",
+     "cap": "Joint fluid, compensated polarized light"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 78-year-old woman has a painful swollen right knee two days after a hip operation. She has no fever. X-ray shows thin calcified lines in the knee cartilage. Joint fluid has 22,000 white cells/mm³, a negative Gram stain and rhomboid crystals. What is the most likely diagnosis?",
+   "stem": "A 78-year-old woman has a painful swollen knee two days after a hip operation. She has no fever. Joint fluid has 22,000 white cells/mm³ and a negative Gram stain. The knee X-ray is shown. What is the most likely diagnosis?",
    "correct": "Pseudogout (acute CPPD)",
    "wrong": [
     {
@@ -77,14 +89,14 @@
     },
     {
      "t": "Septic arthritis",
-     "why": "Infection must be excluded, but the negative Gram stain, cell count and crystals point elsewhere."
+     "why": "Infection must be excluded, but the negative Gram stain, the cell count and the calcified cartilage point elsewhere."
     },
     {
      "t": "Flare of osteoarthritis",
      "why": "Osteoarthritis gives non-inflammatory fluid, with fewer than 2,000 cells/mm³."
     }
    ],
-   "why": "The knee is the joint most often affected by calcium pyrophosphate disease, and age is a main risk factor. Chondrocalcinosis on X-ray and rhomboid, weakly positive crystals make the diagnosis.",
+   "why": "The arrow marks a thin white line inside the joint space: calcium in the cartilage (chondrocalcinosis). The knee is the joint most often affected by calcium pyrophosphate disease, and age is a main risk factor. Rhomboid, weakly positive crystals in the fluid would confirm it.",
    "key": "Elderly + acute knee + chondrocalcinosis + rhomboid crystals = pseudogout.",
    "slides": [
     50,
@@ -96,11 +108,17 @@
    "past": [
     "b12-p196b-43"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054b",
+     "cap": "AP X-ray of the knee"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 46-year-old man has chondrocalcinosis in both wrists and painful second and third MCP joints. He also has diabetes, a large liver and darkening of the skin. Which underlying disease should be tested for?",
+   "stem": "A 46-year-old man has pain in both wrists and in the second and third MCP joints. He also has diabetes, a large liver and darkening of the skin. The wrist X-ray is shown. Which underlying disease should be tested for?",
    "correct": "Hemochromatosis",
    "wrong": [
     {
@@ -116,14 +134,20 @@
      "why": "This is copper overload with liver and brain disease. It is not on the lecture's list."
     }
    ],
-   "why": "CPPD in a younger patient should start a search for a metabolic cause. Hemochromatosis explains the diabetes, liver disease and dark skin. Hyperparathyroidism and hypomagnesemia are other causes.",
+   "why": "The arrow marks calcium in the cartilage between the ulna and the carpal bones (chondrocalcinosis), a sign of CPPD. CPPD in a younger patient should start a search for a metabolic cause. Hemochromatosis explains the diabetes, liver disease and dark skin. Hyperparathyroidism and hypomagnesemia are other causes.",
    "key": "Young patient with CPPD: check iron studies, calcium/PTH and magnesium.",
    "slides": [
     48
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "X-ray of the wrist"
+    }
+   ]
   },
   {
    "n": 5,
@@ -356,7 +380,7 @@
   },
   {
    "n": 13,
-   "stem": "A 65-year-old man has had untreated attacks of toe and ankle arthritis for 12 years. There are firm white lumps on the outer ear. Which finding would you expect on the X-ray of the big toe joint?",
+   "stem": "A 65-year-old man has had untreated attacks of toe and ankle arthritis for 12 years. The X-ray of the first metatarsophalangeal joint is shown. What do the white arrows mark?",
    "correct": "Punched-out erosions, overhanging edges",
    "wrong": [
     {
@@ -372,7 +396,7 @@
      "why": "This is the pencil-in-cup deformity of psoriatic arthritis."
     }
    ],
-   "why": "Repeated attacks and lumps on the ear mean chronic tophaceous gout. The X-ray shows punched-out lesions next to the joint with sclerotic margins and overhanging edges, while the joint space is preserved until late.",
+   "why": "The arrows mark a hole in the bone beside the joint, with a sharp border and a thin edge of bone hanging over it. The soft tissue is swollen by a tophus, while the joint space is preserved until late. This is chronic tophaceous gout.",
    "key": "Chronic gout X-ray: punched-out erosions with overhanging edges, joint space preserved.",
    "slides": [
     21,
@@ -383,7 +407,13 @@
    "past": [
     "b12-p196b-42"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "X-ray of the forefoot"
+    }
+   ]
   },
   {
    "n": 14,
@@ -415,7 +445,7 @@
   },
   {
    "n": 15,
-   "stem": "A 23-year-old woman has had fever and pain that moved from the wrist to the knee and then to the ankle over 5 days. She has painful tendons on the back of the hand and a few pustules on the palms. She has a new sexual partner. What is the most likely diagnosis?",
+   "stem": "A 23-year-old woman has had fever and pain that moved from the wrist to the knee and then to the ankle over 5 days. The tendons on the back of the hand are painful. She has a new sexual partner. Her palm is shown. What is the most likely diagnosis?",
    "correct": "Gonococcal arthritis",
    "wrong": [
     {
@@ -431,7 +461,7 @@
      "why": "Gout is rare in young women before menopause and does not give pustules."
     }
    ],
-   "why": "A young adult with migratory joint pain, inflammation of the tendon sheaths of hands or feet, and dermatitis has disseminated gonococcal infection. Joint culture is often negative, so genital swabs should also be sent.",
+   "why": "The picture shows a single pustule on a red base in the palm. A young adult with migratory joint pain, inflammation of the tendon sheaths and dermatitis has disseminated gonococcal infection. Joint culture is often negative, so genital swabs should also be sent.",
    "key": "Young adult + migratory pain + tenosynovitis + pustules = gonococcal arthritis.",
    "slides": [
     36,
@@ -443,8 +473,222 @@
    "past": [
     "b12-p210b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s080a",
+     "cap": "The palm of the hand"
+    }
+   ]
+  },
+  {
+   "stem": "A 54-year-old woman has had a slowly growing bump at the base of both big toes for years. It hurts in tight shoes, but she has never had a sudden attack. Her feet are shown. What is the most likely diagnosis?",
+   "correct": "Hallux valgus",
+   "wrong": [
+    {
+     "t": "Acute gout flare",
+     "why": "This gives sudden, severe pain with redness and heat, usually on one side."
+    },
+    {
+     "t": "Septic arthritis",
+     "why": "This gives a hot joint with fever, and rarely both feet for years."
+    },
+    {
+     "t": "Tophaceous gout",
+     "why": "This follows years of attacks and gives chalky white lumps."
+    }
+   ],
+   "why": "The picture shows both big toes leaning to the outer side, with a bony bump at the inner side of the first MTP joint. This is hallux valgus. Not every painful first MTP joint is gout: a mechanical deformity is slow and has no sudden attacks.",
+   "key": "First MTP pain: sudden, red, hot = gout; slow, both sides, toe leaning = hallux valgus.",
+   "slides": [
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "The patient's feet"
+    }
+   ]
+  },
+  {
+   "stem": "A 63-year-old man with 15 years of recurrent toe arthritis has painless lumps on the ear, shown in the picture. What do these lumps contain?",
+   "correct": "Monosodium urate crystals",
+   "wrong": [
+    {
+     "t": "Calcium pyrophosphate crystals",
+     "why": "These are deposited inside joint cartilage and do not form lumps on the ear."
+    },
+    {
+     "t": "Cholesterol and foam cells",
+     "why": "Xanthomas lie over tendons and eyelids, in patients with high lipids."
+    },
+    {
+     "t": "Calcium salts under the skin",
+     "why": "Calcinosis occurs at the fingertips in systemic sclerosis."
+    }
+   ],
+   "why": "The picture shows yellow-white, firm lumps on the rim of the ear: tophi. A tophus is a granuloma-like mass of urate crystals surrounded by macrophages, giant cells and fibroblasts. It develops after years of untreated gout.",
+   "key": "White lumps on ear, elbow or toes = tophi = urate crystals; a reason to lower the uric acid.",
+   "slides": [
+    21,
+    25,
+    76
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "The ear"
+    }
+   ]
+  },
+  {
+   "stem": "A 57-year-old man has pain at the base of the big toe, but joint aspiration has failed twice. A dual-energy CT of both feet is done. What does the green color show?",
+   "correct": "Deposits of urate crystals",
+   "wrong": [
+    {
+     "t": "Areas of dead bone tissue",
+     "why": "Avascular necrosis is best seen on MRI and has no color on this scan."
+    },
+    {
+     "t": "Inflamed synovial vessels",
+     "why": "This is seen on power Doppler ultrasound as an orange or red signal."
+    },
+    {
+     "t": "Calcium in the cartilage",
+     "why": "Calcium-containing tissue is shown in a different color from urate."
+    }
+   ],
+   "why": "Dual-energy CT separates urate from calcium and colors the urate, here green. The largest deposit is at the first metatarsophalangeal joint. It is useful when crystals cannot be found by aspiration, and it counts in the 2015 gout classification criteria.",
+   "key": "DECT colors urate deposits; joint fluid microscopy is still the gold standard.",
+   "slides": [
+    31,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s033b",
+     "cap": "Dual-energy CT of both feet"
+    }
+   ]
+  },
+  {
+   "stem": "A 48-year-old man with recurrent knee swelling has an ultrasound of the femoral cartilage. The lower arrows mark the bone. The upper arrows mark a second bright line on the surface of the cartilage. Which disease does this suggest?",
+   "correct": "Gout",
+   "wrong": [
+    {
+     "t": "Pseudogout",
+     "why": "In CPPD the bright dots lie inside the cartilage, not on its surface."
+    },
+    {
+     "t": "Osteoarthritis",
+     "why": "This gives thin, uneven cartilage and osteophytes without a second line."
+    },
+    {
+     "t": "Septic arthritis",
+     "why": "This gives fluid in the joint and does not cover the cartilage with a line."
+    }
+   ],
+   "why": "The ultrasound shows the double contour sign: one bright line from the bone and one from urate crystals on the surface of the hyaline cartilage. In CPPD the bright dotted line is within the cartilage.",
+   "key": "Ultrasound: double contour ON the cartilage = gout; dotted line WITHIN the cartilage = CPPD.",
+   "slides": [
+    31,
+    34,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Ultrasound of the knee cartilage"
+    }
+   ]
+  },
+  {
+   "stem": "A 75-year-old woman has had four attacks of wrist and knee arthritis this year. The crystals from her joint fluid are shown. Kidney function is normal. Which treatment is used to prevent more attacks of this disease?",
+   "correct": "Colchicine",
+   "wrong": [
+    {
+     "t": "Allopurinol",
+     "why": "This lowers uric acid. It helps in gout and has no effect on these crystals."
+    },
+    {
+     "t": "Probenecid",
+     "why": "This increases the excretion of urate and is used only in gout."
+    },
+    {
+     "t": "Pegloticase",
+     "why": "This breaks down urate and is kept for refractory tophaceous gout."
+    }
+   ],
+   "why": "The picture shows short rods and rhomboid crystals, blue or pale: calcium pyrophosphate. No drug can remove these crystals or stop them forming. Recurrent attacks may need long-term anti-inflammatory prophylaxis, such as colchicine.",
+   "key": "CPPD: no crystal-lowering drug exists; prevent attacks with low-dose colchicine.",
+   "slides": [
+    52,
+    53,
+    57,
+    92
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s092b",
+     "cap": "Joint fluid, compensated polarized light"
+    }
+   ]
+  },
+  {
+   "stem": "A 41-year-old man has a slightly swollen right knee. The doctor strokes the inner side of the knee upwards, and then strokes the outer side downwards, as shown. What is the doctor looking for?",
+   "correct": "A small joint effusion",
+   "wrong": [
+    {
+     "t": "A torn inner meniscus",
+     "why": "This is tested by turning the tibia while the knee is bent and straightened."
+    },
+    {
+     "t": "A loose cruciate ligament",
+     "why": "This is tested by pulling the tibia forward or pushing it back."
+    },
+    {
+     "t": "An inflamed front bursa",
+     "why": "This is a soft swelling in front of the patella that is seen and felt directly."
+    }
+   ],
+   "why": "The picture shows the bulge sign (cross fluctuation). The first stroke empties the fluid from the inner side, and the second brings it back, so a bulge appears. It finds small effusions, while the patellar tap needs more fluid.",
+   "key": "Bulge sign = small effusion; patellar tap = larger effusion.",
+   "slides": [
+    73,
+    74
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Examination of the knee, steps 1 and 2"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 21
 }

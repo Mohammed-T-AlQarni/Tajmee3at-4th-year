@@ -163,7 +163,7 @@
   },
   {
    "n": 6,
-   "stem": "A 38-year-old man with ulcerative colitis has normal stools and a normal calprotectin. Ten days ago he hit his shin on a table. A small pustule appeared there and quickly became a 6 cm painful ulcer. Wound swabs are negative. What is the most likely diagnosis?",
+   "stem": "A 38-year-old man with ulcerative colitis has normal stools and a normal calprotectin. Ten days ago he scratched the inner side of his foot. A small pustule appeared there and quickly changed into the painful lesion shown. Wound swabs are negative. What is the most likely diagnosis?",
    "correct": "Pyoderma gangrenosum",
    "wrong": [
     {
@@ -179,7 +179,7 @@
      "why": "This gives severe systemic illness with spreading necrosis over hours, and cultures are usually positive."
     }
    ],
-   "why": "A papule or pustule that turns into a large ulcer at a site of minor trauma is pyoderma gangrenosum. This response to trauma is called pathergy. It is typical on the legs or around a stoma, and it can appear while the bowel disease is quiet.",
+   "why": "The picture shows a large, deep ulcer with an irregular raised edge and yellow slough. A papule or pustule that turns into a large ulcer at a site of minor trauma is pyoderma gangrenosum. This response to trauma is called pathergy. It is typical on the legs or around a stoma, and it can appear while the bowel disease is quiet.",
    "key": "IBD + pustule that becomes a large ulcer after minor trauma = pyoderma gangrenosum (pathergy).",
    "slides": [
     26
@@ -190,11 +190,17 @@
     "b3-p042b",
     "b3-p046a-75"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Inner side of the foot and ankle"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 36-year-old man with ulcerative colitis for 9 years has 2 months of itching and fatigue. Alkaline phosphatase is 480 U/L (normal 40-130) and direct bilirubin is raised. MRCP shows short strictures that alternate with dilated segments in the bile ducts. What is the most likely diagnosis?",
+   "stem": "A 36-year-old man with ulcerative colitis for 9 years has 2 months of itching and fatigue. Alkaline phosphatase is 480 U/L (normal 40-130) and direct bilirubin is raised. His cholangiogram is shown. What is the most likely diagnosis?",
    "correct": "Primary sclerosing cholangitis",
    "wrong": [
     {
@@ -210,7 +216,7 @@
      "why": "This raises mainly the transaminases and does not cause strictures of the bile ducts."
     }
    ],
-   "why": "Itching and a cholestatic pattern in a patient with UC should make you think of PSC. Strictures that alternate with dilated segments give the beaded appearance. PSC is more common with UC than with Crohn's disease.",
+   "why": "The cholangiogram shows ducts with an irregular outline, where narrow segments alternate with wider ones inside and outside the liver. This gives the beaded appearance of PSC. Itching and a cholestatic pattern in a patient with UC should make you think of it. PSC is more common with UC than with Crohn's disease.",
    "key": "UC + cholestasis + beaded bile ducts = PSC. PSC also raises the risk of colorectal cancer.",
    "slides": [
     29,
@@ -222,7 +228,13 @@
     "pr-path3-p084-q108",
     "g2-p073b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Endoscopic cholangiogram"
+    }
+   ]
   },
   {
    "n": 8,
@@ -319,7 +331,7 @@
   },
   {
    "n": 11,
-   "stem": "A 33-year-old man is admitted with a severe attack of ulcerative colitis. On day 2 he becomes drowsy with a distended, tender abdomen, fever and a pulse of 126/min. X-ray shows a transverse colon 8 cm wide with no haustra. Which drug on his chart most likely triggered this complication?",
+   "stem": "A 33-year-old man is admitted with a severe attack of ulcerative colitis. On day 2 he becomes drowsy with a distended, tender abdomen, fever and a pulse of 126/min. His abdominal X-ray is shown. Which drug on his chart most likely triggered this complication?",
    "correct": "Morphine for his pain",
    "wrong": [
     {
@@ -335,7 +347,7 @@
      "why": "Heparin prevents thrombosis, which is a real risk in active IBD. It does not affect colonic motility."
     }
    ],
-   "why": "A transverse colon wider than 6 cm with loss of haustra in a sick patient is toxic megacolon. It occurs in about 5% of severe attacks, and narcotics and electrolyte disturbance trigger it. About half resolve with medical treatment. The others need urgent colectomy.",
+   "why": "The X-ray shows a very wide colon full of gas, with smooth walls in the widest part. In a sick patient with severe colitis, a transverse colon wider than 6 cm with loss of haustra is toxic megacolon. It occurs in about 5% of severe attacks, and narcotics and electrolyte disturbance trigger it. About half resolve with medical treatment. The others need urgent colectomy.",
    "key": "Toxic megacolon: colon >6 cm in severe UC. Avoid opioids, correct electrolytes, and operate if no improvement.",
    "slides": [
     20,
@@ -346,7 +358,13 @@
    "past": [
     "pr-rad3-p004-q8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Plain abdominal X-ray"
+    }
+   ]
   },
   {
    "n": 12,
@@ -553,7 +571,151 @@
     "b3-p044f"
    ],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 24-year-old man has had diarrhoea and right lower quadrant pain for a year. His ileal biopsy is shown, and the acid-fast stain is negative. Which cytokine is the key one in forming this structure?",
+   "correct": "TNF",
+   "wrong": [
+    {
+     "t": "TGF-β",
+     "why": "This drives fibrosis, so it explains strictures and the deformed bowel."
+    },
+    {
+     "t": "IL-10",
+     "why": "This is an anti-inflammatory cytokine. It limits the reaction and does not build the structure."
+    },
+    {
+     "t": "IL-5",
+     "why": "This attracts eosinophils in allergy and parasitic infection."
+    }
+   ],
+   "why": "The biopsy shows a rounded, pale collection of epithelioid macrophages with a rim of dark lymphocytes and no necrosis in the center. This is a non-caseating granuloma, which supports Crohn's disease. TNF is the key cytokine in its formation. This also explains why anti-TNF drugs work here and why they can reactivate latent TB.",
+   "key": "Non-caseating granuloma, AF stain negative = Crohn's; TNF builds granulomas.",
+   "slides": [
+    12,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Ileal biopsy, H&E stain"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 29-year-old woman has had cramps, loose stools without blood and weight loss for 8 months. One view from her ileocolonoscopy is shown. Which term best describes this appearance of the mucosa?",
+   "correct": "Cobblestone pattern",
+   "wrong": [
+    {
+     "t": "Lead-pipe colon",
+     "why": "This is a radiological sign of long-standing ulcerative colitis: a smooth, narrow colon without haustra."
+    },
+    {
+     "t": "Pseudomembranes",
+     "why": "These are yellow-white plaques on the mucosa in C. difficile infection."
+    },
+    {
+     "t": "Diverticular disease",
+     "why": "This shows round openings in the wall between normal folds, usually in the sigmoid."
+    }
+   ],
+   "why": "The view shows islands of swollen, red mucosa that stand up between deep grooves, so the surface looks like a street paved with stones. The grooves are ulcers that run along and across the bowel. This cobblestone appearance is typical of Crohn's disease, together with fissures, strictures and fat wrapping.",
+   "key": "Swollen mucosa between deep crossing ulcers = cobblestones = Crohn's disease.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p042d"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Endoscopic view of the bowel"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 31-year-old woman has bloody diarrhoea 6 times a day and pain in both ankles. She also has very tender skin lesions on both legs, shown here. What are these skin lesions?",
+   "correct": "Erythema nodosum",
+   "wrong": [
+    {
+     "t": "Pyoderma gangrenosum",
+     "why": "This starts as a pustule and becomes a deep ulcer. The skin here is not broken."
+    },
+    {
+     "t": "Dermatitis herpetiformis",
+     "why": "This is an itchy blistering rash on the elbows, knees and back in celiac disease."
+    },
+    {
+     "t": "Bacterial cellulitis",
+     "why": "This is one spreading, warm, red area, usually on one leg only."
+    }
+   ],
+   "why": "The picture shows many separate, dusky red, raised patches on both shins. Tender red nodules under the skin of the pretibial area are erythema nodosum. It is more frequent in women, is strongly linked to joint pain and follows the activity of the bowel disease. It should not be biopsied, because the biopsy leaves a scar.",
+   "key": "IBD flare + tender red shin nodules = erythema nodosum; treat the bowel, do not biopsy.",
+   "slides": [
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p039c-43"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Both lower legs"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "The drawing shows cross-sections of the bowel and its mesentery: normal above and diseased below. A surgeon sees the diseased form while operating on a 37-year-old man for a stricture. Which disease causes this change of the outer wall?",
+   "correct": "Crohn's disease",
+   "wrong": [
+    {
+     "t": "Ulcerative colitis",
+     "why": "The inflammation stays in the mucosa, so the outer surface of the bowel looks normal."
+    },
+    {
+     "t": "Microscopic colitis",
+     "why": "The bowel looks normal to the eye. The changes are seen only on biopsy."
+    },
+    {
+     "t": "Diversion colitis",
+     "why": "This is a mucosal inflammation in a segment of colon that no longer receives stool."
+    }
+   ],
+   "why": "In the lower drawing the yellow mesenteric fat extends over the outer surface of the bowel. This is fat wrapping, or creeping fat. It belongs to Crohn's disease, where the inflammation goes through the whole wall. CT enterography can also show it.",
+   "key": "Fat wrapping (creeping fat) = transmural disease = Crohn's.",
+   "slides": [
+    13,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Drawing of bowel cross-sections"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s013c",
+     "cap": "The same drawing with its labels"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 22
 }

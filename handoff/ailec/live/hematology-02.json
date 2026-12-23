@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 34-year-old woman has had headache and confusion since yesterday. She has petechiae on her legs. Hb is 7.8 g/dL, platelets 14,000/µL, LDH is very high and the film shows many schistocytes. Direct Coombs test is negative. PT, aPTT and fibrinogen are normal. Creatinine is 1.3 mg/dL. What is the most important treatment to start now?",
+   "stem": "A 34-year-old woman has had headache and confusion since yesterday. She has petechiae on her legs. Hb is 7.8 g/dL, platelets 14,000/µL and LDH is very high. Direct Coombs test is negative. PT, aPTT and fibrinogen are normal. Creatinine is 1.3 mg/dL. Her blood film is shown. What is the most important treatment to start now?",
    "correct": "Therapeutic plasma exchange",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This replaces clotting factors in DIC. Her PT, aPTT and fibrinogen are normal."
     }
    ],
-   "why": "Hemolysis with schistocytes, low platelets, a negative Coombs test and normal coagulation tests point to TTP. Confusion supports it. It is almost always fatal without quick treatment, so plasma exchange starts on clinical suspicion and continues until platelets recover. Steroids and rituximab are added.",
+   "why": "The film shows schistocytes: helmet cells, triangular cells and small red cell fragments (arrows). Together with low platelets, a negative Coombs test and normal coagulation tests this points to TTP. It is almost always fatal without quick treatment, so plasma exchange starts on clinical suspicion. Steroids and rituximab are added.",
    "key": "MAHA + low platelets + normal PT/aPTT = TTP: start plasma exchange at once, do not wait for ADAMTS13.",
    "slides": [
     24,
@@ -35,7 +35,13 @@
     "sh-hematology-11",
     "sh-hematology-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 2,
@@ -131,7 +137,13 @@
     "b4-p062e-72",
     "sh-hematology-10"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s032a",
+     "cap": "How DIC causes both bleeding and organ failure"
+    }
+   ]
   },
   {
    "n": 5,
@@ -450,7 +462,7 @@
   },
   {
    "n": 15,
-   "stem": "A 27-year-old woman has petechiae on both legs and mild gum bleeding for one week. Platelets are 12,000/µL. Hb, white cells, film, PT and aPTT are normal, and the spleen is not palpable. HIV and hepatitis tests are negative. What is the preferred initial treatment?",
+   "stem": "A 27-year-old woman has had mild gum bleeding for one week. The skin of both legs is shown, and the lesions do not blanch under pressure. Platelets are 12,000/µL. Hb, white cells, film, PT and aPTT are normal, and the spleen is not palpable. HIV and hepatitis tests are negative. What is the preferred initial treatment?",
    "correct": "Oral glucocorticoids",
    "wrong": [
     {
@@ -466,16 +478,23 @@
      "why": "This thrombopoietin receptor agonist is for patients who do not improve with initial therapy."
     }
    ],
-   "why": "She has primary ITP with minor bleeding and a count below 30,000/µL, so she needs treatment. Glucocorticoids are the preferred initial therapy. IVIG or anti-D are alternatives when steroids cannot be used or a faster rise is needed.",
+   "why": "The skin shows petechiae that join into larger patches (dry purpura). Isolated low platelets with no other cause is primary ITP. She has minor bleeding and a count below 30,000/µL, so she needs treatment. Glucocorticoids are the preferred initial therapy. IVIG or anti-D are used when steroids are not suitable or a faster rise is needed.",
    "key": "ITP first line = glucocorticoids (or IVIG/anti-D). Later: rituximab, TPO agonist, splenectomy.",
    "slides": [
+    18,
     20,
     21,
     23
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018b",
+     "cap": "Skin of the legs"
+    }
+   ]
   },
   {
    "n": 16,
@@ -559,13 +578,20 @@
    "why": "Correction by mixing means that a factor is missing. Both PT and aPTT are long, so the factor must be in the pathway that they share. The common pathway contains factors X, V, II and fibrinogen. A normal fibrinogen and platelet count make DIC unlikely.",
    "key": "PT only = VII; aPTT only = XII, XI, IX, VIII; both long = common pathway (X, V, II, fibrinogen).",
    "slides": [
+    4,
     9
    ],
    "tag": "asked",
    "past": [
     "b4-p057d-43"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s004b",
+     "cap": "Coagulation cascade: factor V is in the common pathway, so both PT and aPTT are long"
+    }
+   ]
   },
   {
    "n": 19,
@@ -596,7 +622,143 @@
     "b4-p064b-132"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 58-year-old woman has had nosebleeds for five days. The skin of her legs is shown, and the spots do not fade when they are pressed. She has never had joint or muscle bleeding. She takes no medication. Which test is most likely to be abnormal?",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Both lower legs"
+    }
+   ],
+   "correct": "Platelet count",
+   "wrong": [
+    {
+     "t": "Prothrombin time",
+     "why": "PT tests the extrinsic and common pathways. Factor defects cause large bruises and deep hematomas, not pinpoint spots."
+    },
+    {
+     "t": "Mixing study",
+     "why": "This is done to explain a long aPTT. Nothing here suggests a factor defect or an inhibitor."
+    },
+    {
+     "t": "Factor VIII level",
+     "why": "Low factor VIII causes joint and muscle bleeding, which she has never had."
+    }
+   ],
+   "why": "The legs are covered with petechiae, pinpoint hemorrhages of 1-2 mm that do not blanch. They are characteristic of platelet disorders, and nosebleeds fit too. The first test is a complete blood count for the platelet number, with a blood film.",
+   "key": "Petechiae + mucosal bleeding = platelet problem. Hematoma + hemarthrosis = coagulation factor problem.",
+   "slides": [
+    9,
+    10,
+    11
+   ],
+   "tag": "high-yield",
+   "n": 20,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 49-year-old woman with a platelet count of 4,000/µL has bleeding in the mouth. The inside of her cheek and lip is shown. Hb, white cells and coagulation tests are normal. Which term describes these lesions?",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Inside of the mouth"
+    }
+   ],
+   "correct": "Wet purpura",
+   "wrong": [
+    {
+     "t": "Dry purpura",
+     "why": "This is the flat lesion made when petechiae join together in the skin. It is not a blister in the mouth."
+    },
+    {
+     "t": "Petechiae",
+     "why": "These are flat pinpoint spots of 1-2 mm. The lesions here are large and raised."
+    },
+    {
+     "t": "Ecchymosis",
+     "why": "This is a flat bruise larger than 3 mm, not a blood-filled blister on the mucosa."
+    }
+   ],
+   "why": "The picture shows dark, raised, blood-filled blisters on the oral mucosa. Hemorrhagic blisters in mucous membranes are called wet purpura. They occur with very low platelets, as in ITP, and she needs quick treatment.",
+   "key": "Dry purpura = petechiae joined in the skin; wet purpura = blood blisters in the mucosa.",
+   "slides": [
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "n": 21,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 61-year-old woman noticed the lesion shown on her thigh without any injury. Last month a tooth extraction bled only slightly at first, but it bled heavily again eight hours later. Her platelet count is normal. Which type of disorder is most likely?",
+   "pics": [
+    {
+     "f": "s010b",
+     "cap": "Skin of the thigh"
+    }
+   ],
+   "correct": "Defect of coagulation factors",
+   "wrong": [
+    {
+     "t": "Defect of platelet number",
+     "why": "Her platelet count is normal, and low platelets typically give petechiae with immediate bleeding."
+    },
+    {
+     "t": "Defect of platelet adhesion",
+     "why": "This is primary hemostasis, as in von Willebrand disease: cuts and extractions bleed at once and for long."
+    },
+    {
+     "t": "Inflammation of small vessels",
+     "why": "Vasculitis gives raised palpable purpura, usually on the lower legs, not a large bruise with late bleeding."
+    }
+   ],
+   "why": "The thigh shows a large spontaneous ecchymosis. Large bruises and delayed bleeding point to secondary hemostasis: the platelet plug forms, but it is not made stable by fibrin. The next step is PT and aPTT, then a mixing study.",
+   "key": "Large bruise, deep hematoma or delayed bleeding = coagulation factor disorder; petechiae and immediate bleeding = platelets.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "high-yield",
+   "n": 22,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 66-year-old man has had bruising and low platelets for two months, and initial tests did not find the cause. A bone marrow aspirate is taken and is shown. What is the very large cell in the center of the field?",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Bone marrow aspirate"
+    }
+   ],
+   "correct": "Megakaryocyte",
+   "wrong": [
+    {
+     "t": "Osteoclast",
+     "why": "It is also a giant cell, but it has many separate nuclei and lies next to bone."
+    },
+    {
+     "t": "Reed-Sternberg cell",
+     "why": "This cell of Hodgkin lymphoma has two or more lobes with large nucleoli, and it is found mainly in lymph nodes."
+    },
+    {
+     "t": "Myeloblast",
+     "why": "This is an immature cell only a little larger than the neutrophils, with a thin rim of cytoplasm."
+    }
+   ],
+   "why": "The cell is many times larger than the cells around it, with one lobulated nucleus and abundant granular cytoplasm. This is a megakaryocyte, the marrow cell that releases platelets. Finding it helps to separate failure of production from destruction in the blood or spleen.",
+   "key": "Giant marrow cell + one lobulated nucleus + granular cytoplasm = megakaryocyte = the source of platelets.",
+   "slides": [
+    7
+   ],
+   "tag": "high-yield",
+   "n": 23,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 19
+ "max_n": 23
 }

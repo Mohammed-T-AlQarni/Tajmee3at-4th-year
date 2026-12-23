@@ -102,7 +102,7 @@
   },
   {
    "n": 4,
-   "stem": "A 67-year-old woman has back pain and fatigue. Hb is 9.3 g/dL, ESR 110 mm/h, total protein 10.4 g/dL and albumin 2.8 g/dL. You suspect a plasma cell disorder. Which test best confirms that a monoclonal protein is present?",
+   "stem": "A 67-year-old woman has back pain and fatigue. Hb is 9.3 g/dL, ESR 110 mm/h, total protein 10.4 g/dL and albumin 2.8 g/dL. Her serum protein electrophoresis is shown (albumin is the first peak on the left). Which test should follow to confirm the nature of the abnormal protein?",
    "correct": "Serum and urine immunofixation",
    "wrong": [
     {
@@ -118,9 +118,11 @@
      "why": "This shows the anemia but cannot identify the abnormal protein."
     }
    ],
-   "why": "High total protein with low albumin means that globulins are high. Protein studies in serum and urine show the M protein, and immunofixation confirms it. CBC, ESR and CRP are routine tests that are abnormal in many diseases.",
-   "key": "Specific tests for myeloma: serum/urine monoclonal protein, free light chains, marrow. CBC, ESR and CRP are not specific.",
+   "why": "The curve shows a tall, narrow spike in the gamma region and a low albumin peak: an M-spike. The curve alone does not tell which immunoglobulin makes it. Immunofixation confirms that the protein is monoclonal and names its heavy and light chain. CBC and CRP are routine tests that are abnormal in many diseases.",
+   "key": "Narrow gamma spike = M protein; immunofixation confirms it and gives its type. A broad gamma hump = polyclonal.",
    "slides": [
+    2,
+    3,
     12,
     26
    ],
@@ -129,32 +131,45 @@
     "g4-p067b",
     "sh-lymphoma-and-oncology-02"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s003a",
+     "cap": "Serum protein electrophoresis"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s003c",
+     "cap": "From the spike to the exact protein type"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 66-year-old man has back pain, constipation and confusion. Calcium is 13.4 mg/dL (normal 8.5-10.5) with a low PTH. Hb is 8.9 g/dL and creatinine 2.6 mg/dL. X-rays show punched-out lesions in the skull and spine. Urine contains Bence Jones protein. What is the most likely diagnosis?",
+   "stem": "A 66-year-old man has back pain, constipation and confusion. Calcium is 13.4 mg/dL (normal 8.5-10.5) with a low PTH. Hb is 8.9 g/dL and creatinine 2.6 mg/dL. Alkaline phosphatase is normal. His skull X-ray is shown. What is the most likely diagnosis?",
    "correct": "Multiple myeloma",
    "wrong": [
     {
-     "t": "Primary hyperparathyroidism",
-     "why": "Calcium is high here too, but PTH would be high, and there is no Bence Jones protein."
+     "t": "Metastatic prostate cancer",
+     "why": "It also causes back pain, but the lesions are usually sclerotic (white) and alkaline phosphatase is high."
     },
     {
-     "t": "Metastatic prostate cancer",
-     "why": "It also causes back pain, but the lesions are usually sclerotic and there is no light chain in urine."
+     "t": "Primary hyperparathyroidism",
+     "why": "Calcium is high here too, but PTH would be high, and the skull shows a fine salt-and-pepper pattern."
     },
     {
      "t": "Paget disease of bone",
-     "why": "The skull and spine can be affected, but calcium is usually normal and the lesions are mixed or sclerotic."
+     "why": "The skull is often affected, but the bone is thick and mixed or sclerotic, alkaline phosphatase is high and calcium is usually normal."
     }
    ],
-   "why": "All the CRAB features are present: high calcium, renal failure, anemia and lytic bone lesions. Bence Jones protein shows that clonal plasma cells are making light chains. PTH is low because the calcium comes from bone destruction.",
+   "why": "The skull X-ray shows several round, punched-out lytic lesions without a sclerotic edge. With high calcium, renal failure and anemia, all the CRAB features are present. PTH is low because the calcium comes from bone destruction.",
    "key": "Older patient + lytic lesions + high calcium + anemia + kidney failure = multiple myeloma.",
    "slides": [
     5,
     7,
     14,
+    15,
     22
    ],
    "tag": "asked",
@@ -163,7 +178,13 @@
     "pr-rad4-p020-q18",
     "sh-lymphoma-and-oncology-03"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Skull X-ray, lateral view"
+    }
+   ]
   },
   {
    "n": 6,
@@ -287,7 +308,7 @@
   },
   {
    "n": 10,
-   "stem": "A 63-year-old man with multiple myeloma has numbness of both thumbs and index fingers at night. His tongue is large with teeth marks on its edges. Purple patches appeared around his eyes after coughing. Which complication explains these findings?",
+   "stem": "A 63-year-old man with multiple myeloma has numbness of both thumbs and index fingers at night. Purple patches appeared around his eyes after coughing. His tongue is shown. Which complication explains these findings?",
    "correct": "Light chain amyloidosis",
    "wrong": [
     {
@@ -303,7 +324,7 @@
      "why": "It can cause a large tongue and carpal tunnel syndrome, but not purpura after coughing."
     }
    ],
-   "why": "Light chains can form amyloid deposits in many tissues. Deposits in the tongue cause macroglossia, those in the wrist compress the median nerve, and fragile skin vessels bleed around the eyes. A shoulder pad sign and subcutaneous nodules are other clues.",
+   "why": "The picture shows a large, swollen, nodular tongue (macroglossia). Light chains can form amyloid deposits in many tissues. Deposits in the tongue enlarge it, those in the wrist compress the median nerve, and fragile skin vessels bleed around the eyes. A shoulder pad sign and subcutaneous nodules are other clues.",
    "key": "Myeloma + macroglossia + periorbital purpura + carpal tunnel = amyloidosis.",
    "slides": [
     10,
@@ -311,7 +332,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Tongue"
+    }
+   ]
   },
   {
    "n": 11,
@@ -426,7 +453,76 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 71-year-old man has fatigue and rib pain. Hb is 8.8 g/dL and creatinine 2.4 mg/dL. His urine dipstick is negative for protein, but a 24-hour collection contains 3 g of protein. His bone marrow aspirate is shown. Which protein is most likely in his urine?",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Bone marrow aspirate"
+    }
+   ],
+   "correct": "Free light chains",
+   "wrong": [
+    {
+     "t": "Intact albumin",
+     "why": "This is the protein that the dipstick detects, as in nephrotic syndrome. The dipstick is negative here."
+    },
+    {
+     "t": "Free myoglobin",
+     "why": "It comes from muscle breakdown, and it makes the dipstick positive for blood."
+    },
+    {
+     "t": "Free hemoglobin",
+     "why": "It appears after intravascular hemolysis, and it also makes the dipstick positive for blood."
+    }
+   ],
+   "why": "The marrow is full of plasma cells: oval cells with an eccentric nucleus, deep blue cytoplasm and a pale area beside the nucleus. This is multiple myeloma. The clone releases light chains that pass into the urine as Bence Jones protein. The dipstick misses them, so a 24-hour collection is needed.",
+   "key": "Sheets of plasma cells + dipstick negative + high 24-hour urine protein = Bence Jones protein (light chains).",
+   "slides": [
+    5,
+    6,
+    12
+   ],
+   "tag": "similar",
+   "n": 15,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 65-year-old woman has a gamma spike on serum protein electrophoresis. The picture shows serum immunofixation of two patients, and she is the patient on the LEFT. The lanes are SP (all serum proteins), G, A, M, kappa and lambda. Which monoclonal protein does she have?",
+   "pics": [
+    {
+     "f": "s003b",
+     "cap": "Serum immunofixation of two patients"
+    }
+   ],
+   "correct": "IgG kappa",
+   "wrong": [
+    {
+     "t": "IgG lambda",
+     "why": "This is the patient on the right, where the dark band is in the lambda lane."
+    },
+    {
+     "t": "IgA kappa",
+     "why": "The dark band would be in lane A. Her lane A has only a faint band."
+    },
+    {
+     "t": "IgM kappa",
+     "why": "The dark band would be in lane M. This type is typical of Waldenström disease and not of myeloma."
+    }
+   ],
+   "why": "In immunofixation a monoclonal protein makes one dark, sharp band for its heavy chain and one for its light chain. On the left the dark bands are in lane G and lane kappa. The faint bands in the other lanes are the normal immunoglobulins.",
+   "key": "Immunofixation: one sharp heavy-chain band + one sharp light-chain band = the type of M protein.",
+   "slides": [
+    3,
+    12
+   ],
+   "tag": "high-yield",
+   "n": 16,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

@@ -20,3 +20,7 @@ use ent-02 s007-1 ent-02 s007a
 use ent-02 s035-2 ent-02 s035b crop=0.12,0,0.68,0.78
 use ent-02 s013-1 ent-02 s013a crop=0.165,0,0.665,0.9
 slide ent-02 30 ent-02 s030b crop=0.14,0.32,0.88,0.83
+use ent-02 s037-1 ent-02 s037a
+use ent-02 s007-1 ent-02 s007b mask=0,0,0.29,1 mask=0.29,0.05,1,0.28 mask=0.7,0.57,1,0.72
+use ent-02 s007-1 ent-02 s007b crop=0.27,0.315,0.705,1
+use ent-02 s013-1 ent-02 s013b

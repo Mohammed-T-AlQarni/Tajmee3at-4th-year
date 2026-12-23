@@ -446,7 +446,328 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 52-year-old man has had tiredness and poor appetite for 4 months. He has several skin lesions on the upper arms and chest like the one shown. Which underlying condition do they suggest?",
+   "correct": "Chronic liver disease",
+   "wrong": [
+    {
+     "t": "Infective endocarditis",
+     "why": "This gives petechiae, splinter hemorrhages and Janeway lesions, not a red point with fine vessels spreading out from it."
+    },
+    {
+     "t": "Inflammatory bowel disease",
+     "why": "Its skin signs are erythema nodosum and pyoderma gangrenosum."
+    },
+    {
+     "t": "Untreated celiac disease",
+     "why": "Its typical skin sign is dermatitis herpetiformis, an itchy blistering rash."
+    }
+   ],
+   "why": "The picture shows a spider nevus: a small central red point with thin vessels running out from it like legs. Several of them on the upper body suggest chronic liver disease. The lecture shows them together with gynecomastia in the neck and chest examination.",
+   "key": "Spider nevi + palmar erythema + gynecomastia = look for chronic liver disease.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p049f"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Skin lesion"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 49-year-old man who has drunk alcohol heavily for years has noticed a change in his palms, shown here. They are warm but not itchy or painful. Which skin lesion are you most likely to find on his chest?",
+   "correct": "Spider nevi",
+   "wrong": [
+    {
+     "t": "Seborrheic warts",
+     "why": "These are a normal finding in old people and have no link with this palm sign."
+    },
+    {
+     "t": "Cherry angiomas",
+     "why": "These small red spots are a normal finding with age, not a sign of liver disease. They are also called Campbell de Morgan spots."
+    },
+    {
+     "t": "Abdominal striae",
+     "why": "These are stretch marks after a change in weight or pregnancy. They are not linked to these palms."
+    }
+   ],
+   "why": "The picture shows palmar erythema: redness of the edges of the palms and of the fingers, with a paler center. In a heavy drinker this is a sign of chronic liver disease. Spider nevi on the upper body belong to the same group of signs.",
+   "key": "Palmar erythema and spider nevi go together in chronic liver disease.",
+   "slides": [
+    37,
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p046a-74"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Both palms"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 58-year-old man with alcoholic liver disease has slowly lost some use of his hands over several years, without pain or numbness. His hands are shown at rest. What is the most likely cause?",
+   "correct": "Dupuytren's contracture",
+   "wrong": [
+    {
+     "t": "Ulnar nerve palsy",
+     "why": "This also bends the ring and little fingers, but with numbness and wasting of the small hand muscles, and there are no thick cords in the palm."
+    },
+    {
+     "t": "Trigger finger",
+     "why": "A single finger locks and then opens with a painful click. The finger is not fixed permanently."
+    },
+    {
+     "t": "Volkmann's contracture",
+     "why": "This follows ischemia of the forearm muscles after an injury, and the wrist is bent too."
+    }
+   ],
+   "why": "The picture shows the ring and little fingers fixed in flexion, with thickened, puckered skin in the palms. This is thickening and shortening of the palmar fascia. The lecture lists it among the hand signs to look for in the abdominal examination, and it is linked to heavy alcohol use.",
+   "key": "Ring and little fingers fixed in flexion + thick palm = Dupuytren's contracture; think of alcohol.",
+   "slides": [
+    39,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p046a-74"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Both hands"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 25-year-old man has had loose stools and iron deficiency anemia for 6 months. He also has a very itchy rash, shown here, which has small blisters when it is new. What is the most likely name of this rash?",
+   "correct": "Dermatitis herpetiformis",
+   "wrong": [
+    {
+     "t": "Pyoderma gangrenosum",
+     "why": "This is a deep, painful ulcer with a purple edge, usually on the leg, in inflammatory bowel disease."
+    },
+    {
+     "t": "Erythema nodosum",
+     "why": "This is tender red nodules on the shins, seen in inflammatory bowel disease."
+    },
+    {
+     "t": "Acanthosis nigricans",
+     "why": "This is dark, thick, velvety skin in the folds. It has no blisters."
+    }
+   ],
+   "why": "The picture shows many small red, scratched spots spread over the back. A very itchy rash with small blisters in a patient with loose stools and iron deficiency is dermatitis herpetiformis. It means celiac disease, so the next question is about malabsorption and gluten.",
+   "key": "Itchy blistering rash + malabsorption = dermatitis herpetiformis = celiac disease.",
+   "slides": [
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p065c",
+    "b3-p034b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Skin of the back"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 54-year-old woman comes for a checkup. She is worried about the painless patches near her eye, shown here, that have grown slowly for 2 years. What are these lesions called?",
+   "correct": "Xanthelasma",
+   "wrong": [
+    {
+     "t": "Chalazion",
+     "why": "This is a single round lump inside the eyelid from a blocked gland, not flat plaques."
+    },
+    {
+     "t": "Blepharitis",
+     "why": "This is redness and scaling of the lid margin with itching."
+    },
+    {
+     "t": "Syringomas",
+     "why": "These are many tiny skin-colored bumps under the eyes, not yellow plaques."
+    }
+   ],
+   "why": "The picture shows soft, raised, yellow plaques on the skin of the upper and lower lids. This is xanthelasma, a deposit of lipid in the skin. The lecture lists it among the eye signs; it should make you think of high cholesterol, for example in chronic cholestasis.",
+   "key": "Yellow plaques at the inner eyelids = xanthelasma = check the lipids.",
+   "slides": [
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Skin around the eye"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "The test shown is being done on a 60-year-old man with a swollen abdomen. The examiner taps on one side while an assistant holds a hand on the midline. What does a positive test mean?",
+   "correct": "Fluid free in the peritoneal cavity",
+   "wrong": [
+    {
+     "t": "Gas inside dilated loops of bowel",
+     "why": "Gas gives a resonant note on percussion and does not carry a wave to the other side."
+    },
+    {
+     "t": "Urine retained in a full bladder",
+     "why": "This gives a dull, rounded swelling rising out of the pelvis in the midline."
+    },
+    {
+     "t": "Fat deposited in the abdominal wall",
+     "why": "The hand on the midline is there to stop a wave through the fat, which would give a false positive."
+    }
+   ],
+   "why": "The picture shows the test for a fluid thrill. One hand taps the flank and the other hand feels the wave on the opposite side, while a third hand on the midline blocks the wave that travels through the abdominal wall. A positive test means a large amount of ascites; shifting dullness is the other sign.",
+   "key": "Fluid thrill (needs a third hand on the midline) and shifting dullness = ascites.",
+   "slides": [
+    92,
+    91
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p051a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s092a",
+     "cap": "Abdominal examination, three hands"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 61-year-old man with cirrhosis has a serum albumin of 24 g/L (normal 35-50). All his fingernails look like the one shown. What is this nail sign called?",
+   "correct": "Leukonychia",
+   "wrong": [
+    {
+     "t": "Koilonychia",
+     "why": "This is a thin, spoon-shaped nail in iron deficiency. The nail here is normally curved."
+    },
+    {
+     "t": "Onycholysis",
+     "why": "Here the nail lifts from its bed at the free edge, as in psoriasis or thyrotoxicosis."
+    },
+    {
+     "t": "Clubbing",
+     "why": "This is loss of the angle at the nail fold. It is a change of shape, not of color."
+    }
+   ],
+   "why": "The picture shows a nail with a normal shape that is white over almost its whole surface. This is leukonychia, a hand sign of low albumin in chronic liver disease.",
+   "key": "White nails = leukonychia = low albumin, think of liver disease.",
+   "slides": [
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p104b-36"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037c",
+     "cap": "Thumbnail"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "On inspection of the abdomen, a 47-year-old woman has an old surgical scar in the position marked 2 on the diagram. What is the name of this incision?",
+   "correct": "Kocher's incision",
+   "wrong": [
+    {
+     "t": "Gridiron incision",
+     "why": "This is number 6, in the right iliac fossa. It is used for appendicectomy."
+    },
+    {
+     "t": "Pfannenstiel incision",
+     "why": "This is number 8, a curved suprapubic scar. It is used for pelvic surgery and cesarean section."
+    },
+    {
+     "t": "Paramedian incision",
+     "why": "This is number 3, a vertical scar beside the midline."
+    }
+   ],
+   "why": "Line 2 runs obliquely below the right costal margin. This right subcostal scar is the Kocher incision, the classic scar of an open gallbladder operation. A scar tells you what was done before, and it raises the possibility of adhesions or an incisional hernia.",
+   "key": "Right subcostal scar = Kocher = open biliary surgery.",
+   "slides": [
+    58,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Diagram of abdominal scars"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s058b",
+     "cap": "The numbered scars and their names"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 44-year-old woman has iron deficiency anemia and has had frequent nosebleeds since childhood. Her mother has the same problem. The lesions on her lips and tongue are shown. What are they?",
+   "correct": "Telangiectasias",
+   "wrong": [
+    {
+     "t": "Aphthous ulcers",
+     "why": "These are painful, shallow ulcers with a yellow base and a red edge."
+    },
+    {
+     "t": "Peutz-Jeghers spots",
+     "why": "These are flat, dark brown pigmented spots on the lips and in the mouth, not red."
+    },
+    {
+     "t": "Geographic tongue",
+     "why": "This is smooth red patches with white borders that move over the tongue."
+    }
+   ],
+   "why": "The picture shows many small, flat, bright red spots on the lips and tongue. These are telangiectasias, which are dilated small vessels. With nosebleeds, anemia and a family history they suggest hereditary hemorrhagic telangiectasia, which also bleeds from the gut.",
+   "key": "Red spots on the lips and tongue + nosebleeds + anemia = telangiectasia, a cause of GI bleeding.",
+   "slides": [
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036b",
+     "cap": "Lips and tongue"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 24
 }

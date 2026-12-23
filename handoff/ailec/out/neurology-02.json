@@ -446,7 +446,148 @@
     "b3-p012c"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A motor nerve conduction response is shown. The name of the measurement marked by the tall vertical arrow is covered. In which disease is this measurement mainly reduced, while conduction velocity stays nearly normal?",
+   "correct": "Toxic polyneuropathy",
+   "wrong": [
+    {
+     "t": "Early Guillain-Barré (AIDP)",
+     "why": "AIDP is demyelinating: velocity is slow, latency is long and there is conduction block."
+    },
+    {
+     "t": "Chronic demyelinating CIDP",
+     "why": "CIDP damages myelin, so the main change is slow velocity with a long latency."
+    },
+    {
+     "t": "Charcot-Marie-Tooth type 1",
+     "why": "CMT type 1 is a demyelinating hereditary neuropathy with clearly slow velocity."
+    }
+   ],
+   "why": "The vertical arrow measures the height of the response, which is the amplitude. It shows how many axons still work. Low amplitude with a nearly normal velocity is the axonal pattern, seen in toxic, diabetic and nutritional neuropathies. In demyelination the velocity, the latency and conduction block are the main changes.",
+   "key": "Amplitude = axons; velocity and latency = myelin.",
+   "slides": [
+    9,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p012c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Nerve conduction response"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s011c",
+     "cap": "The three measurements with their names"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 49-year-old man has burning feet and loss of pain and temperature sensation, but normal reflexes. The test in the picture is done in his arms and legs, and it is completely normal. What best explains this result?",
+   "correct": "It tests only large myelinated fibres",
+   "wrong": [
+    {
+     "t": "It tests only the muscle membrane",
+     "why": "A needle in the muscle (EMG) records muscle activity; here a nerve is stimulated and pads record the response."
+    },
+    {
+     "t": "It becomes abnormal only after years",
+     "why": "Large-fibre damage can be seen early; the point is which fibres are tested, not the time."
+    },
+    {
+     "t": "It is used only for demyelination",
+     "why": "The test shows both axonal loss (low amplitude) and demyelination (slow velocity)."
+    }
+   ],
+   "why": "The picture shows a nerve conduction study: the nerve is stimulated at the wrist and electrodes on the hand record the response. It measures only large, myelinated fibres. Pain and temperature travel in small fibres, so a small-fibre or autonomic neuropathy can have a normal result.",
+   "key": "Normal NCS does not exclude small-fibre or autonomic neuropathy.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "The test in progress"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 63-year-old man with diabetes for 18 years comes for a routine visit. He has no foot pain and had not noticed the change shown on his foot. Foot pulses are strong. What is the main reason for this lesion?",
+   "correct": "Loss of protective sensation",
+   "wrong": [
+    {
+     "t": "Blocked arteries of the leg",
+     "why": "Arterial ulcers are painful, usually on the toes, and the pulses are weak; his pulses are strong."
+    },
+    {
+     "t": "Failure of the deep leg veins",
+     "why": "Venous ulcers lie above the ankle on the inner side, not on the sole."
+    },
+    {
+     "t": "Weakness of the thigh muscles",
+     "why": "Thigh weakness belongs to diabetic amyotrophy and does not cause ulcers of the sole."
+    }
+   ],
+   "why": "The picture shows a small deep ulcer on the sole at the heel, a pressure point. He feels no pain and his pulses are strong, so this is a neuropathic ulcer. In the insensate foot trauma is not noticed, callus forms and it breaks down into a painless ulcer.",
+   "key": "Painless ulcer on a pressure point + good pulses = neuropathic ulcer.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Two views of the foot"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 60-year-old woman with long-standing diabetes and numb feet has a swollen, misshapen foot that hardly hurts. The drawing shows a normal foot (top) and her foot (bottom). What is the most likely diagnosis?",
+   "correct": "Neuropathic arthropathy",
+   "wrong": [
+    {
+     "t": "Primary osteoarthritis",
+     "why": "Osteoarthritis is painful on use and does not make the arch collapse in a numb foot."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This gives painful, symmetrical swelling of small joints with morning stiffness."
+    },
+    {
+     "t": "Acute gouty arthritis",
+     "why": "Gout gives sudden severe pain, usually at the base of the big toe."
+    }
+   ],
+   "why": "The lower drawing shows collapse of the arch, with the bones of the midfoot and ankle out of place. In a numb diabetic foot with little pain this is a Charcot joint, or neuropathic arthropathy. Repeated injury that is not felt destroys the joint, typically in the foot and ankle.",
+   "key": "Numb diabetic foot + painless swelling and deformity = Charcot joint.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "Drawing of the foot bones: normal (top) and patient (bottom)"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

@@ -95,15 +95,21 @@
     "sh-neurosurgery-10",
     "b3-p025a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s030a",
+     "cap": "Each red line marks the closed suture; below it is the head shape that follows"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 5-month-old girl has a flat right forehead, and the left forehead seems to bulge. Skull X-ray shows a raised right supra-orbital margin (harlequin eye sign). If this is not treated, which complication is she most at risk of?",
-   "correct": "Amblyopia of the right eye",
+   "stem": "A 5-month-old girl has a forehead that looks uneven since birth. Her skull X-ray is shown. If the condition is not treated, which complication is she most at risk of?",
+   "correct": "Amblyopia of one eye",
    "wrong": [
     {
-     "t": "Aqueduct stenosis with big ventricles",
+     "t": "Stenosis of the aqueduct",
      "why": "Aqueduct stenosis is a cause of obstructive hydrocephalus, not a result of one closed suture."
     },
     {
@@ -115,7 +121,7 @@
      "why": "Cord problems belong to spina bifida, not to a closed skull suture."
     }
    ],
-   "why": "A flattened forehead with the harlequin eye sign on the same side is unilateral coronal synostosis. The orbit on that side rotates outward, and this can lead to amblyopia. This is why the eyes must be checked in these children.",
+   "why": "The X-ray shows one orbit with its upper margin pulled up and slanted, while the other orbit is normal: the harlequin eye sign of unilateral coronal synostosis. The orbit on that side rotates outward, and this can lead to amblyopia. This is why the eyes must be checked in these children.",
    "key": "Unilateral coronal synostosis: flat forehead + harlequin eye sign, watch for amblyopia.",
    "slides": [
     29,
@@ -123,11 +129,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Skull X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 4-month-old boy sleeps on his back and turns his head to the right. The back of his head is flat on the right. From above, the right ear lies further forward than the left and the right forehead is slightly prominent. What is the most likely diagnosis?",
+   "stem": "A 4-month-old boy sleeps on his back and always turns his head to the right. The drawing shows his head from above, with the nose at the top. What is the most likely diagnosis?",
    "correct": "Positional plagiocephaly",
    "wrong": [
     {
@@ -143,7 +155,7 @@
      "why": "Metopic closure gives a triangular forehead with a midline ridge and does not move one ear."
     }
    ],
-   "why": "The flat side is the side he lies on. The ear on that side is pushed forward and the same-side forehead bulges, which is the pattern of positional moulding. In lambdoid synostosis the ear is displaced backward instead.",
+   "why": "The drawing shows flattening at the back on the right, with the right ear pushed forward and the right forehead bulging. This is the pattern of positional moulding, on the side he lies on. In lambdoid synostosis the ear is displaced backward instead.",
    "key": "Flat occiput + ear pushed FORWARD = positional; ear pulled BACKWARD = lambdoid synostosis.",
    "slides": [
     28,
@@ -151,7 +163,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Drawing of the head from above; the arrows show the changes in shape"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s035b",
+     "cap": "Left: positional plagiocephaly. Right: lambdoid synostosis"
+    }
+   ]
   },
   {
    "n": 6,
@@ -217,7 +241,7 @@
   },
   {
    "n": 8,
-   "stem": "A 2-year-old boy is seen for a routine check. He walks normally. There is a tuft of long hair and a small capillary hemangioma in the midline over the lumbar spine, with intact skin and no swelling. X-ray is most likely to show which finding?",
+   "stem": "A 9-year-old boy is seen for a routine check. He walks normally and has no complaints. His lower back is shown. The skin is intact and there is no swelling. X-ray of the lumbar spine is most likely to show which finding?",
    "correct": "Absent spinous process",
    "wrong": [
     {
@@ -233,7 +257,7 @@
      "why": "A forward slip is spondylolisthesis, which gives back pain and not a midline tuft of hair."
     }
    ],
-   "why": "Midline hypertrichosis and hemangioma are skin signs of an underlying spina bifida. With intact skin, no sac and normal legs, this is spina bifida occulta. The lecture describes its lesion as an absent spinous process.",
+   "why": "The picture shows a midline tuft of long hair (hypertrichosis) over the lumbar spine, a skin sign of an underlying spina bifida. With intact skin, no sac and normal legs, this is spina bifida occulta. The lecture describes its lesion as an absent spinous process.",
    "key": "Midline hairy patch, hemangioma, lipoma or skin tag on the back: look for spina bifida occulta.",
    "slides": [
     40,
@@ -243,11 +267,23 @@
    "past": [
     "b3-p026c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Lower back"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s041b",
+     "cap": "Another skin sign of the same group: capillary hemangioma"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 3-month-old boy is brought with lethargy, poor feeding and a seizure. The parents report no injury. CT shows an interhemispheric subdural hematoma and swollen brain. Fundoscopy shows many retinal hemorrhages. What is the most likely cause?",
+   "stem": "A 3-month-old boy is brought with lethargy, poor feeding and a seizure. The parents report no injury. His head CT and fundus photograph are shown. What is the most likely cause?",
    "correct": "Violent shaking of the infant",
    "wrong": [
     {
@@ -263,7 +299,7 @@
      "why": "A simple fall gives a scalp hematoma and does not explain this triad."
     }
    ],
-   "why": "Subdural hemorrhage, retinal bleeding and hypoxic encephalopathy form the triad of shaken baby syndrome. The missing history of injury also supports non-accidental trauma, which mostly affects children under 3 years.",
+   "why": "The CT shows a bright line of subdural blood between the hemispheres (arrow), and the fundus shows many retinal hemorrhages. With encephalopathy they form the triad of shaken baby syndrome. The missing history of injury also supports non-accidental trauma, which mostly affects children under 3 years.",
    "key": "Subdural + retinal hemorrhages + encephalopathy in an infant = shaken baby syndrome.",
    "slides": [
     15,
@@ -272,7 +308,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "CT head without contrast"
+    },
+    {
+     "f": "s022a",
+     "cap": "Fundus photograph"
+    }
+   ]
   },
   {
    "n": 10,
@@ -303,7 +349,7 @@
   },
   {
    "n": 11,
-   "stem": "A newborn has a smooth inward dent of the right parietal bone after a difficult delivery, with no break in the skin. CT shows a greenstick (ping-pong) fracture. Which additional finding would make surgical treatment necessary?",
+   "stem": "A newborn is examined after a difficult delivery. The skin over the head is intact. His 3D CT is shown. Which additional finding would make surgical treatment necessary?",
    "correct": "Bone fragments inside the brain",
    "wrong": [
     {
@@ -319,18 +365,24 @@
      "why": "A heavy baby has a higher risk of birth injury, but weight does not decide treatment of the fracture."
     }
    ],
-   "why": "A ping-pong fracture happens because the newborn skull is soft, and it usually needs no treatment. Exceptions are bone fragments in the brain, neurological deficit, raised ICP, CSF leak deep to the galea, or a child who cannot be followed up.",
+   "why": "The CT shows a smooth inward dent of the parietal bone, like a pressed ping-pong ball. This greenstick fracture happens because the newborn skull is soft, and it usually needs no treatment. Exceptions are bone fragments in the brain, neurological deficit, raised ICP, CSF leak deep to the galea, or a child who cannot be followed up.",
    "key": "Ping-pong fracture: leave it alone unless fragments in brain, deficit, high ICP, CSF leak or no follow-up.",
    "slides": [
     13
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "3D CT of the skull, side view"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A baby is delivered in breech position with strong traction on an arm that was raised above the head. The next day the shoulder and elbow move normally, but the hand is weak and has a claw shape. Which nerve roots are injured?",
+   "stem": "A baby is delivered in breech position with strong traction on an arm that was raised above the head. The next day the shoulder and elbow move normally, but the hand stays in the position shown. Which nerve roots are injured?",
    "correct": "C8 and T1",
    "wrong": [
     {
@@ -346,7 +398,7 @@
      "why": "C7 injury causes weak wrist extension, not an isolated claw hand."
     }
    ],
-   "why": "Traction on an abducted arm stretches the lower brachial plexus. A claw hand with a normal shoulder and elbow is Klumpke's palsy, from C8 and T1. Erb's palsy is the opposite: the upper roots are pulled when the head and shoulder are forced apart.",
+   "why": "The hand has a claw shape, while the shoulder and elbow are normal. This is Klumpke's palsy, from C8 and T1: traction on an abducted arm stretches the lower brachial plexus. Erb's palsy is the opposite: the upper roots are pulled when the head and shoulder are forced apart.",
    "key": "Erb = C5-C6, shoulder and elbow; Klumpke = C8-T1, claw hand.",
    "slides": [
     24,
@@ -355,16 +407,22 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Position of the hand"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 9-year-old boy has three months of headache and clumsiness. MRI shows a large cystic lesion in the right cerebellar hemisphere with a brightly enhancing mural nodule. What is the most likely tumour?",
+   "stem": "A 9-year-old boy has three months of headache and clumsiness. His MRI is shown. What is the most likely tumour?",
    "correct": "Pilocytic astrocytoma",
    "wrong": [
     {
      "t": "Medulloblastoma",
-     "why": "Medulloblastoma is malignant and is typically a solid midline cerebellar mass."
+     "why": "Medulloblastoma is malignant and is typically a mostly solid midline mass, not a cyst with a nodule."
     },
     {
      "t": "Choroid plexus papilloma",
@@ -375,7 +433,7 @@
      "why": "Optic pathway glioma lies along the visual pathway and presents with visual loss."
     }
    ],
-   "why": "A large cyst with a bright mural nodule in a child's cerebellum is the classic picture of pilocytic astrocytoma. It is the most common benign brain tumour in this age group, WHO grade I, with a relatively good prognosis.",
+   "why": "The MRI shows a dark cyst in the cerebellum with a bright enhancing nodule in its wall. In a child this is the classic picture of pilocytic astrocytoma. It is the most common benign brain tumour in this age group, WHO grade I, with a relatively good prognosis.",
    "key": "Child + cerebellar cyst + enhancing mural nodule = pilocytic astrocytoma (WHO I).",
    "slides": [
     49,
@@ -386,7 +444,13 @@
     "pr-path3-p117-q196",
     "pr-path3-p022-q10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "MRI brain, axial T1 with contrast"
+    }
+   ]
   },
   {
    "n": 14,
@@ -498,7 +562,222 @@
     "sh-neurosurgery-06"
    ],
    "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A newborn weighing 4.3 kg had a difficult delivery with the shoulder stuck. The right arm stays in the position shown. Which muscles are paralysed?",
+   "correct": "Deltoid and biceps",
+   "wrong": [
+    {
+     "t": "Interossei and lumbricals",
+     "why": "These small hand muscles are supplied by C8 and T1; their loss gives the claw hand of Klumpke's palsy."
+    },
+    {
+     "t": "Trapezius and sternomastoid",
+     "why": "These are supplied by the accessory nerve, not by the brachial plexus."
+    },
+    {
+     "t": "Thenar and hypothenar",
+     "why": "These hand muscles fail in a lower plexus injury (C8, T1), and the shoulder and elbow then move normally."
+    }
+   ],
+   "why": "The arm hangs medially rotated with the elbow extended, the forearm pronated and the wrist flexed. This is Erb's palsy, an upper plexus injury (C5 and C6) from forceful separation at the shoulder. It paralyses deltoid, biceps, brachioradialis, rhomboids and the spinati.",
+   "key": "Erb's palsy: C5-C6, arm rotated in, elbow straight, forearm pronated = deltoid and biceps lost.",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Position of the right arm"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 4-month-old boy has a bony ridge in the midline of the forehead. His CT is shown. Which suture has closed early?",
+   "correct": "Metopic suture",
+   "wrong": [
+    {
+     "t": "Sagittal suture",
+     "why": "Sagittal closure makes the head long and narrow like a boat; the ridge is then on top of the head."
+    },
+    {
+     "t": "Right coronal suture",
+     "why": "One-sided coronal closure flattens one side of the forehead, so the skull is not symmetrical."
+    },
+    {
+     "t": "Both coronal sutures",
+     "why": "Closure of both coronal sutures gives a short head with a broad, flat forehead, the opposite of this shape."
+    }
+   ],
+   "why": "The CT shows a symmetrical skull that comes to a point at the front, like a triangle. This is trigonocephaly. It follows early closure of the metopic suture, which runs down the middle of the forehead.",
+   "key": "Triangular forehead with a midline ridge = trigonocephaly = metopic suture.",
+   "slides": [
+    30,
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "g2-p017b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "CT head, axial"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030a",
+     "cap": "Last column: metopic synostosis"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A newborn girl has a soft swelling in the midline at the back of the head, present since birth. Her MRI is shown. What is the most likely diagnosis?",
+   "correct": "Encephalocele",
+   "wrong": [
+    {
+     "t": "Iniencephaly",
+     "why": "Iniencephaly has occipital skull and spine defects with the head bent far backward, not a sac behind the skull."
+    },
+    {
+     "t": "Anencephaly",
+     "why": "In anencephaly the skull vault is missing and the brain is open; here the vault and brain are formed."
+    },
+    {
+     "t": "Cephalohematoma",
+     "why": "A cephalohematoma is blood under the periosteum after birth injury; there is no hole in the bone."
+    }
+   ],
+   "why": "The MRI shows a sac behind the head that is joined to the inside of the skull through a midline bone defect, with brain tissue reaching into it. This is an encephalocele (cranium bifidum). The occipital region is the most common site.",
+   "key": "Midline occipital sac through a skull defect: encephalocele if it holds brain, meningocele if only meninges and CSF.",
+   "slides": [
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "MRI head, sagittal"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 14-month-old boy had bacterial meningitis two months ago. Now he is irritable, vomits and his head is growing fast. His CT is shown. Which mechanism best explains the finding?",
+   "correct": "Reduced absorption of CSF",
+   "wrong": [
+    {
+     "t": "Stenosis of the aqueduct",
+     "why": "A blocked aqueduct enlarges the lateral and third ventricles, but the fourth ventricle below it stays small."
+    },
+    {
+     "t": "Overproduction of CSF",
+     "why": "Overproduction is the mechanism of choroid plexus papilloma, not of hydrocephalus after an infection."
+    },
+    {
+     "t": "Swelling from a failed ion pump",
+     "why": "This is cytotoxic brain oedema, which makes the ventricles smaller, not larger."
+    }
+   ],
+   "why": "The CT shows enlargement of all the ventricles: the frontal and temporal horns, the third ventricle and also the fourth ventricle. The flow between the ventricles is open, so this is communicating hydrocephalus. After an infection the cause is malabsorption of CSF at the arachnoid granulations.",
+   "key": "All four ventricles large = communicating (malabsorption: post-infectious, post-hemorrhagic). Fourth ventricle small = aqueduct block.",
+   "slides": [
+    4,
+    43,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p025b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A preterm baby with hydrocephalus after a brain hemorrhage is too small for a permanent shunt. A device is placed and used as the drawing shows. What is this device?",
+   "correct": "Ommaya reservoir",
+   "wrong": [
+    {
+     "t": "External ventricular drain",
+     "why": "An external drain is a tube that leaves the skin and runs to a bag; it is not tapped with a needle."
+    },
+    {
+     "t": "Ventriculoperitoneal shunt",
+     "why": "A VP shunt runs under the skin down to the abdomen and is the permanent treatment."
+    },
+    {
+     "t": "Third ventriculostomy",
+     "why": "This is an opening made with an endoscope in the floor of the third ventricle; no device is left."
+    }
+   ],
+   "why": "The drawing shows a small dome under the scalp joined to a catheter that ends in the ventricle. CSF is taken out through the skin with a needle. This is an Ommaya reservoir, one of the temporary measures to lower ICP, with the external drain and lumbar puncture.",
+   "key": "Temporary: Ommaya, EVD, lumbar puncture. Permanent: VP shunt. Endoscopic: ETV.",
+   "slides": [
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Drawing of the device in use"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 4-year-old boy has morning vomiting and an unsteady gait. His MRI is shown. The biopsy report says the tumour is malignant. What is the most likely diagnosis?",
+   "correct": "Medulloblastoma",
+   "wrong": [
+    {
+     "t": "Pilocytic astrocytoma",
+     "why": "It is also found in the cerebellum, but it is benign (WHO grade I) and is typically a cyst with a bright nodule."
+    },
+    {
+     "t": "Optic pathway glioma",
+     "why": "This tumour lies along the optic nerves and chiasm, not in the posterior fossa."
+    },
+    {
+     "t": "Choroid plexus papilloma",
+     "why": "This is a benign tumour inside a ventricle that causes hydrocephalus by making too much CSF."
+    }
+   ],
+   "why": "The MRI shows a large, mostly solid mass in the midline of the posterior fossa, in the cerebellum behind the brainstem. A malignant tumour at this site in a young child is most likely a medulloblastoma, the most common malignant brain tumour of this age group.",
+   "key": "Child, midline posterior fossa: malignant and solid = medulloblastoma; benign cyst with nodule = pilocytic astrocytoma.",
+   "slides": [
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s049a",
+     "cap": "MRI brain, sagittal T1 with contrast"
+    },
+    {
+     "f": "s049b",
+     "cap": "MRI brain, axial"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 23
 }

@@ -1,0 +1,20 @@
+{
+ "checked": 23,
+ "blind_correct": 23,
+ "changed": [
+  {
+   "q": 1,
+   "problem": "hair-on-end lines very faint; the thick vault is the visible finding",
+   "fix": "close view s006c added and stem asks to look at the vault thickness"
+  },
+  {
+   "q": 3,
+   "problem": "vertebral shape small in the full film",
+   "fix": "s009a cropped to the vertebrae; mask no longer needed"
+  }
+ ],
+ "open": [
+  "Q1: vertical lines stay faint",
+  "Q3: H-shape is mild; the history also helps"
+ ]
+}

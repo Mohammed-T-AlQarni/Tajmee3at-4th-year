@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 46-year-old woman has an abdominal ultrasound for gallstones. It shows a 2.5 cm solid lesion in the upper pole of the right kidney. She has no urinary symptoms and her blood tests are normal. CT confirms a localised enhancing tumour and no metastases. What is the most appropriate treatment?",
+   "stem": "A 46-year-old woman has an abdominal ultrasound for gallstones, and a solid lesion is seen in the left kidney. She has no urinary symptoms and her blood tests are normal. Her contrast CT is shown. There are no metastases. What is the most appropriate treatment?",
    "correct": "Partial nephrectomy",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This hormonal treatment is for advanced prostate cancer."
     }
    ],
-   "why": "A small solid renal mass found by chance is typical of early renal cell carcinoma, which gives no symptoms. For a small tumour, only the part of the kidney carrying the tumour is removed. Radical nephrectomy is kept for larger tumours.",
+   "why": "The arrow points to a small lump, much less than 4 cm, on the outer edge of the left kidney. The rest of the kidney is normal. A small solid renal mass found by chance is typical of early renal cell carcinoma, which gives no symptoms. Only the part of the kidney carrying the tumour is removed.",
    "key": "RCC: small tumour (up to 4 cm) = partial nephrectomy; larger than 4 cm = radical nephrectomy.",
    "slides": [
     5,
@@ -32,11 +32,17 @@
    "past": [
     "b12-p159b-83"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Contrast CT of the abdomen, axial section"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 68-year-old man has had blood throughout the urinary stream on and off for four months. He now has a dull ache and a palpable mass in the left loin. Urine cytology is negative. CT shows a 9 cm solid mass replacing the lower part of the left kidney and pushing the renal pelvis aside. What is the most likely diagnosis?",
+   "stem": "A 68-year-old man has had blood throughout the urinary stream on and off for four months. He now has a dull ache and a palpable mass in the left loin. Urine cytology is negative. His contrast CT is shown. What is the most likely diagnosis?",
    "correct": "Renal cell carcinoma",
    "wrong": [
     {
@@ -49,10 +55,10 @@
     },
     {
      "t": "Simple renal cyst",
-     "why": "A simple cyst contains fluid; this mass is solid."
+     "why": "A simple cyst is round, dark and even on CT and does not enhance; this mass is solid and uneven."
     }
    ],
-   "why": "Total painless haematuria, dull renal pain and a loin swelling occur in large renal cell carcinoma. Here the mass arises from the kidney tissue and displaces the pelvis and calyces. Small tumours have no symptoms and are found by chance on ultrasound or CT.",
+   "why": "The CT shows a large, uneven, enhancing mass growing out of the left kidney tissue (arrow). Total painless haematuria, dull renal pain and a loin swelling occur in large renal cell carcinoma. Small tumours have no symptoms and are found by chance on ultrasound or CT.",
    "key": "RCC: small = silent; large = painless total haematuria, dull loin pain and a mass that pushes the calyces.",
    "slides": [
     5,
@@ -64,11 +70,17 @@
     "b12-p154c-55",
     "b12-p159c-89"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009b",
+     "cap": "Contrast CT of the abdomen, axial section"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 64-year-old heavy smoker has painless total haematuria. Abdominal ultrasound shows mild right hydronephrosis and no renal mass. Contrast imaging shows several small irregular filling defects in the right renal pelvis and upper ureter. No stones are seen on plain CT. What is the most likely diagnosis?",
+   "stem": "A 64-year-old heavy smoker has painless total haematuria. Abdominal ultrasound shows no mass in the kidney tissue, and no stones are seen on plain CT. A film from his intravenous urogram, showing the left kidney, is shown. What is the most likely diagnosis?",
    "correct": "Transitional cell carcinoma",
    "wrong": [
     {
@@ -84,8 +96,8 @@
      "why": "Prostate cancer reaches the lower ureters behind the bladder, not the renal pelvis."
     }
    ],
-   "why": "Smoking, age over 60 and painless total haematuria suggest a urothelial tumour. Such tumours grow inside the collecting system, so they appear as filling defects, and they are commonly multiple. Hydronephrosis develops when the tumour blocks the ureter.",
-   "key": "Smoker + painless haematuria + irregular filling defects in the upper tract = urothelial (transitional cell) carcinoma.",
+   "why": "The arrow marks a grey gap inside the white contrast of the renal pelvis. This is a filling defect. Smoking, age over 60 and painless total haematuria suggest a urothelial tumour, which grows inside the collecting system. A stone was excluded by plain CT.",
+   "key": "Smoker + painless haematuria + filling defect in the renal pelvis or ureter = urothelial (transitional cell) carcinoma.",
    "slides": [
     15,
     16,
@@ -96,11 +108,17 @@
    "past": [
     "b12-p155b-74"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Intravenous urogram, left kidney"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 67-year-old man has painless haematuria. CT shows a 4 cm sessile mass in the left renal pelvis with a second tumour in the mid ureter. Ureteroscopic biopsy confirms invasive transitional cell carcinoma. There are no metastases, and the right kidney is normal. Which operation is most appropriate?",
+   "stem": "A 67-year-old man has painless haematuria. His contrast CT is shown. Ureteroscopy finds a second tumour in the mid ureter on the same side, and biopsy of both confirms invasive transitional cell carcinoma. There are no metastases. Which operation is most appropriate?",
    "correct": "Nephroureterectomy with a cuff of bladder",
    "wrong": [
     {
@@ -116,10 +134,11 @@
      "why": "Endoscopic resection is only for an early, small, superficial tumour."
     }
    ],
-   "why": "Transitional cell carcinoma can involve any part of the urothelium and is often multiple. For multiple or invasive upper tract tumours, the kidney and the whole ureter are removed, with a cuff of bladder around the ureteral orifice.",
+   "why": "The arrow points to a soft tissue mass in the left renal pelvis; the right kidney is normal. Transitional cell carcinoma can involve any part of the urothelium and is often multiple. For multiple or invasive upper tract tumours, the kidney and the whole ureter are removed, with a cuff of bladder around the ureteral orifice.",
    "key": "Invasive or multiple upper tract TCC = nephroureterectomy + bladder cuff.",
    "slides": [
     16,
+    19,
     20,
     22
    ],
@@ -127,11 +146,17 @@
    "past": [
     "b12-p155b-74"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019b",
+     "cap": "Contrast CT of the kidneys, axial section"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 62-year-old man who has smoked for 40 years has passed red urine with small clots for three weeks. He has no pain, fever or voiding symptoms. Urinalysis is full of red blood cells, and renal ultrasound is normal. Which investigation is best to confirm the diagnosis?",
+   "stem": "A 62-year-old man who has smoked for 40 years has passed red urine with small clots for three weeks. He has no pain, fever or voiding symptoms. Renal ultrasound is normal. CT of the pelvis is shown. Which investigation is best to confirm the diagnosis?",
    "correct": "Cystoscopy with biopsy",
    "wrong": [
     {
@@ -147,7 +172,7 @@
      "why": "It may show a filling defect, but it gives no tissue diagnosis."
     }
    ],
-   "why": "An older smoker with total painless haematuria has bladder transitional cell carcinoma until proved otherwise. It is the commonest tumour of the urinary tract. Cystoscopy shows the site, size and appearance of the tumour and allows a biopsy.",
+   "why": "The CT shows a bright mass growing from the wall into the grey urine of the bladder. An older smoker with total painless haematuria has bladder transitional cell carcinoma until proved otherwise. Cystoscopy shows the site, size and appearance of the tumour and allows a biopsy.",
    "key": "Smoker + painless haematuria with clots → bladder cancer → cystoscopy and biopsy.",
    "slides": [
     24,
@@ -161,7 +186,13 @@
     "b12-p154c-59",
     "sh-urology-19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "CT of the pelvis, axial section"
+    }
+   ]
   },
   {
    "n": 6,
@@ -223,7 +254,7 @@
   },
   {
    "n": 8,
-   "stem": "A 63-year-old man in good general health has a sessile nodular bladder tumour. Transurethral biopsy shows transitional cell carcinoma growing into the detrusor muscle. CT shows no lymph node or distant spread. Which surgical treatment is most appropriate?",
+   "stem": "A 63-year-old man in good general health has a sessile bladder tumour on cystoscopy. Histology of the transurethral biopsy is shown. CT shows no lymph node or distant spread. Which surgical treatment is most appropriate?",
    "correct": "Cystectomy with urinary diversion",
    "wrong": [
     {
@@ -239,7 +270,7 @@
      "why": "This removes the kidney and ureter for upper tract tumours."
     }
    ],
-   "why": "Muscle invasion is the point that changes treatment. The bladder is removed and urine is diverted, for example by joining the ureters to a bowel conduit that opens at a stoma. A nodular, sessile appearance also fits with late invasive tumour.",
+   "why": "The biopsy shows tumour cells around and between the pink muscle bundles, close to the fat. The tumour has invaded the muscle layer, and this is the point that changes treatment. The bladder is removed and urine is diverted, for example by joining the ureters to a bowel conduit that opens at a stoma.",
    "key": "Muscle invaded? No = TURBT + intravesical therapy. Yes = radical cystectomy + urinary diversion.",
    "slides": [
     25,
@@ -249,27 +280,33 @@
    "past": [
     "b12-p152e"
    ],
-   "note": "Current guidelines also add cisplatin-based chemotherapy before cystectomy in fit patients; this is not on the slide."
+   "note": "Current guidelines also add cisplatin-based chemotherapy before cystectomy in fit patients; this is not on the slide.",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "H&E stain of the bladder biopsy"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 61-year-old smoker has painless haematuria. Cystoscopy shows a small papillary tumour on a thin pedicle, and biopsy confirms transitional cell carcinoma. However, his urine cytology, repeated twice, showed no malignant cells. What best explains the negative cytology?",
-   "correct": "The tumour is well differentiated",
+   "stem": "A 61-year-old smoker has painless haematuria, and cystoscopy shows a bladder tumour. A stained sample of his urine is shown. What does this result tell you about the tumour?",
+   "correct": "The tumour is poorly differentiated",
    "wrong": [
     {
-     "t": "The tumour has invaded the muscle",
-     "why": "A papillary tumour with a pedicle is usually superficial, and invasion does not make cytology negative."
+     "t": "The tumour is well differentiated",
+     "why": "Cells of a well differentiated tumour look almost normal, so the urine sample is usually negative."
     },
     {
-     "t": "The tumour lies outside the bladder",
-     "why": "Cystoscopy has already shown the tumour inside the bladder."
+     "t": "The tumour is a prostate cancer",
+     "why": "Prostate cancer is found by rectal examination, PSA and biopsy, not by urine cytology."
     },
     {
-     "t": "The tumour is an adenocarcinoma",
-     "why": "The biopsy has already proved transitional cell carcinoma."
+     "t": "The tumour has reached the liver",
+     "why": "Cytology says nothing about spread; imaging is needed for staging."
     }
    ],
-   "why": "Urine cytology is positive for malignant cells mainly when the tumour is poorly differentiated. Cells from a well differentiated tumour look almost normal under the microscope. A negative cytology therefore never excludes urothelial cancer, and cystoscopy is still needed.",
+   "why": "The smear is crowded with cells that have large, dark nuclei of different sizes, so the cytology is positive for malignant cells. Urine cytology is positive mainly when the tumour is poorly differentiated. The opposite is also important: a negative cytology does not exclude bladder cancer, and cystoscopy is still needed.",
    "key": "Cytology detects poorly differentiated TCC; negative cytology does not exclude bladder cancer.",
    "slides": [
     18,
@@ -280,7 +317,13 @@
    "past": [
     "b12-p159b-85"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Urine cytology, stained smear"
+    }
+   ]
   },
   {
    "n": 10,
@@ -346,23 +389,23 @@
   },
   {
    "n": 12,
-   "stem": "A 63-year-old man is found to have a small prostate cancer during screening. He is surprised, because he has a normal urinary stream. Which feature best explains why early prostate cancer usually causes no urinary symptoms?",
-   "correct": "It arises in the peripheral zone",
+   "stem": "A 63-year-old man is found to have a small prostate cancer during screening. A hard nodule is felt through the rectum, but his urinary stream is normal. The drawing shows the zones of the prostate in colour. In which area did the tumour most likely begin?",
+   "correct": "The blue area",
    "wrong": [
     {
-     "t": "It arises in the transition zone",
-     "why": "This zone surrounds the urethra and is where BPH grows, so symptoms appear early."
+     "t": "The green area",
+     "why": "This is the transition zone beside the urethra. BPH grows here and narrows the stream early."
     },
     {
-     "t": "It grows first within the urethra",
-     "why": "It reaches and blocks the prostatic urethra only when it is advanced."
+     "t": "The red area",
+     "why": "This is the central zone around the ejaculatory ducts, a less common site."
     },
     {
-     "t": "It grows first behind the bladder",
-     "why": "Spread behind the bladder to the ureters is a late event and causes hydronephrosis."
+     "t": "The pink area",
+     "why": "This is the anterior fibromuscular stroma. It has no glands and faces away from the rectum."
     }
    ],
-   "why": "Prostate cancer commonly begins in the peripheral zone, far from the urethra. A small tumour therefore does not narrow the urine passage. The same position allows the examining finger to feel a hard nodule through the rectum.",
+   "why": "The blue area is the peripheral zone, where prostate cancer commonly begins. It is far from the urethra, so a small tumour does not narrow the urine passage and gives no symptoms. It lies against the rectum, so the examining finger can feel a hard nodule.",
    "key": "Prostate cancer: peripheral zone → silent early, but felt as a hard nodule on DRE.",
    "slides": [
     35,
@@ -370,7 +413,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Drawing of the prostate, seen from the side"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s035b",
+     "cap": "The same drawing with the names of the zones"
+    }
+   ]
   },
   {
    "n": 13,
@@ -492,8 +547,185 @@
     "b12-p171a-28",
     "sh-urology-18"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s049a",
+     "cap": "Ultrasound of a testis: darker area between the dotted lines"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 57-year-old woman has a dragging pain in the right loin. Her intravenous urogram is shown. The film is a normal view, with the right kidney on the left of the picture. What best explains the position of the right renal pelvis and ureter?",
+   "correct": "A large mass in the lower pole of the kidney",
+   "wrong": [
+    {
+     "t": "A tumour growing inside the renal pelvis",
+     "why": "This gives a gap in the contrast; it does not move the whole ureter."
+    },
+    {
+     "t": "A stone blocking the lower part of the ureter",
+     "why": "The ureter would be dilated above the stone but would stay in its normal place."
+    },
+    {
+     "t": "A bladder tumour blocking the ureteral orifice",
+     "why": "This gives hydroureter and hydronephrosis, not a pushed, curved ureter."
+    }
+   ],
+   "why": "The renal pelvis is pushed upward and the upper ureter makes a wide curve across the spine, around an empty grey area. Something large must fill this area. This is a space-occupying lesion of the lower pole, as seen in renal cell carcinoma.",
+   "key": "IVU: pushed or stretched calyces and ureter = mass in the kidney tissue (RCC); filling defect = tumour inside (TCC).",
+   "slides": [
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Intravenous urogram"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 60-year-old man had a 10 cm renal cell carcinoma found last month. He is now losing weight. Contrast CT of the upper abdomen is shown. What do the arrows mark?",
+   "correct": "Blood-borne metastases in the liver",
+   "wrong": [
+    {
+     "t": "Enlarged nodes beside the abdominal aorta",
+     "why": "These lie next to the aorta in front of the spine; the arrows are inside a solid organ."
+    },
+    {
+     "t": "Direct growth of tumour into the pancreas",
+     "why": "Direct spread is possible, but the pancreas is not marked here."
+    },
+    {
+     "t": "Metastases at the bases of both lungs",
+     "why": "The lungs are black on this CT; the marked lesions are in the grey liver."
+    }
+   ],
+   "why": "The arrows point to several dark, irregular areas inside the liver. Renal cell carcinoma spreads by blood to the lungs, liver and bones, by lymph to the para-aortic nodes, and directly to neighbouring organs such as the colon, pancreas and liver.",
+   "key": "RCC spreads by blood to lung, liver and bone, and by lymph to para-aortic nodes.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Contrast CT of the upper abdomen, axial section"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 66-year-old man with a large left renal cell carcinoma has pain in the back, ribs and hips. A whole body scan is shown. What is the best interpretation?",
+   "correct": "Bone metastases in many places",
+   "wrong": [
+    {
+     "t": "Normal uptake of the tracer",
+     "why": "Normal uptake is light and even; here there are many separate dark spots."
+    },
+    {
+     "t": "Lymph node metastases only",
+     "why": "Para-aortic nodes lie in the midline of the abdomen, not in the ribs, skull and limbs."
+    },
+    {
+     "t": "Healing fractures of the ribs",
+     "why": "Fractures give a few spots in a line, not spots over the whole skeleton."
+    }
+   ],
+   "why": "This is a radionuclide bone scan. It shows many dark spots in the skull, spine, ribs, shoulders, pelvis and upper femurs. In a patient with renal cell carcinoma this means blood-borne spread to bone.",
+   "key": "Many hot spots on a bone scan in a cancer patient = bone metastases.",
+   "slides": [
+    11
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "Radionuclide whole body bone scan"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 65-year-old smoker has painless haematuria. CT shows no stone and no spread. The ureteroscopic view of the lower ureter is shown. The lesion is single and small, and biopsy shows superficial disease. What is the most appropriate treatment?",
+   "correct": "Endoscopic resection of the lesion",
+   "wrong": [
+    {
+     "t": "Radical nephrectomy, leaving the ureter",
+     "why": "This is for a large renal cell carcinoma and would leave this lesion behind."
+    },
+    {
+     "t": "Nephroureterectomy with a bladder cuff",
+     "why": "This is for multiple tumours or a late, big, invasive tumour of the upper tract."
+    },
+    {
+     "t": "Cystectomy with urinary diversion",
+     "why": "This is for bladder cancer that has invaded the muscle layer."
+    }
+   ],
+   "why": "The view shows a tumour made of many small pink fronds, which is the papillary form of transitional cell carcinoma. Papillary tumours with a pedicle are usually early and superficial. A small, single, superficial tumour can be resected through the ureteroscope.",
+   "key": "Upper tract TCC: small, single, superficial = endoscopic resection; multiple or invasive = nephroureterectomy.",
+   "slides": [
+    16,
+    20,
+    22
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Ureteroscopic view"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 70-year-old retired dye worker has painless total haematuria. The view at cystoscopy is shown; the dark boxes cover labels. What is the most likely diagnosis?",
+   "correct": "Papillary transitional cell carcinoma",
+   "wrong": [
+    {
+     "t": "Sessile muscle-invasive carcinoma",
+     "why": "Late invasive tumours look nodular, with a broad base and without fronds."
+    },
+    {
+     "t": "Chronic bilharzial cystitis alone",
+     "why": "This is a risk factor for cancer; inflammation does not give a mass with long fronds."
+    },
+    {
+     "t": "Uric acid stone in the bladder",
+     "why": "A stone is a smooth or rough, hard, loose body, not a growth from the wall."
+    }
+   ],
+   "why": "The view shows pale, finger-like fronds growing from the bladder wall into the lumen. This is the papillary form of transitional cell carcinoma, which is usually early and superficial. His work with aniline dyes is a known risk factor. The tumour is biopsied and resected to find its depth.",
+   "key": "Fronds on a stalk = papillary, usually superficial TCC; nodular with a broad base = usually invasive.",
+   "slides": [
+    24,
+    25,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p154c-59"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Cystoscopic view of the bladder"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 21
 }

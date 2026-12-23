@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 19-year-old falls from a bicycle without a helmet. He loses consciousness for a minute, wakes and talks normally. Ninety minutes later he vomits and becomes drowsy. CT shows a temporal biconvex hyperdense collection that stops at the suture lines. Which vessel is most likely torn?",
+   "stem": "A 19-year-old falls from a bicycle without a helmet. He loses consciousness for a minute, wakes and talks normally. Ninety minutes later he vomits and becomes drowsy. His CT is shown. Which vessel is most likely torn?",
    "correct": "Middle meningeal artery",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Tearing of pial vessels gives traumatic subarachnoid blood in the sulci and cisterns."
     }
    ],
-   "why": "Brief loss of consciousness, a lucid interval and then rapid decline is the classic story of epidural hematoma. The lens shape that does not cross sutures confirms it, because the dura is fixed there. The source is usually arterial, from the middle meningeal artery under the temporoparietal skull.",
+   "why": "The CT shows a bright lens-shaped (biconvex) collection under the skull with swelling of the scalp over it: an epidural hematoma. Brief loss of consciousness, a lucid interval and then rapid decline is its classic story. The source is usually arterial, from the middle meningeal artery under the temporoparietal skull. The clot does not cross sutures, because the dura is fixed there.",
    "key": "EDH = lucid interval, biconvex, does not cross sutures, middle meningeal artery.",
    "slides": [
     59,
@@ -35,11 +35,23 @@
     "sh-neurosurgery-04",
     "pr-path3-p007-q8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "CT head without contrast, axial"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s063a",
+     "cap": "Epidural and subdural hematoma compared"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 24-year-old man is hit by a car. He is confused, with GCS 14 and equal reactive pupils. CT shows a right temporal epidural hematoma with a volume of 40 cm³ and a 4 mm midline shift. What is the best next step?",
+   "stem": "A 24-year-old man is hit by a car. He is confused, with GCS 14 and equal reactive pupils. His CT is shown, and the volume of the collection is measured as 40 cm³. What is the best next step?",
    "correct": "Craniotomy to evacuate the clot",
    "wrong": [
     {
@@ -55,7 +67,7 @@
      "why": "Burr holes drain liquid chronic subdural blood; a fresh epidural clot is solid."
     }
    ],
-   "why": "An epidural hematoma larger than 30 cm³ must be removed whatever the GCS. A good GCS should not reassure you, because these patients can talk and then deteriorate. The outcome is good when the clot is evacuated before herniation.",
+   "why": "The CT shows a biconvex bright collection that pushes the brain to the other side: an epidural hematoma. When it is larger than 30 cm³ it must be removed whatever the GCS. A good GCS should not reassure you, because these patients can talk and then deteriorate. The outcome is good when the clot is evacuated before herniation.",
    "key": "EDH > 30 cm³ = craniotomy regardless of GCS.",
    "slides": [
     60,
@@ -65,11 +77,17 @@
    "past": [
     "b3-p030e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 58-year-old man who drinks heavily is found on the floor. GCS is 12. CT shows a left hyperdense crescent-shaped collection, 13 mm thick, that crosses the sutures, with a midline shift of 7 mm. He takes no regular drugs. What is the most appropriate management?",
+   "stem": "A 58-year-old man who drinks heavily is found on the floor. GCS is 12. His CT is shown; the collection is 13 mm thick. He takes no regular drugs. What is the most appropriate management?",
    "correct": "Emergency surgical evacuation",
    "wrong": [
     {
@@ -85,7 +103,7 @@
      "why": "Osmotherapy lowers ICP for a short time but does not remove the mass."
     }
    ],
-   "why": "A crescent that crosses sutures is an acute subdural hematoma. Evacuation is indicated when thickness is over 10 mm or midline shift is over 5 mm, whatever the GCS. He passes both limits.",
+   "why": "The CT shows a bright crescent along the whole side of the brain, with a clear shift of the midline: an acute subdural hematoma. Evacuation is indicated when thickness is over 10 mm or midline shift is over 5 mm, whatever the GCS.",
    "key": "Acute SDH: > 10 mm thick OR > 5 mm shift = evacuate now, any GCS.",
    "slides": [
     62,
@@ -97,7 +115,13 @@
     "g1-p113c",
     "sh-neurosurgery-01"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008b",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
   },
   {
    "n": 4,
@@ -344,7 +368,13 @@
    "past": [
     "pr-path3-p014-q1"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s014a",
+     "cap": "Types of brain herniation"
+    }
+   ]
   },
   {
    "n": 12,
@@ -525,7 +555,7 @@
   },
   {
    "n": 18,
-   "stem": "A 50-year-old man falls backward and hits his occiput. GCS is 14. CT shows small mixed-density hemorrhages in both frontal lobes. The next day he becomes drowsy. What is the most likely reason?",
+   "stem": "A 50-year-old man falls backward and hits the back of his head. GCS is 14. His CT is shown. The next day he becomes drowsy. What is the most likely reason?",
    "correct": "Expansion of the contusions",
    "wrong": [
     {
@@ -541,7 +571,7 @@
      "why": "This follows a second head injury while the patient still has symptoms from the first."
     }
    ],
-   "why": "Frontal and temporal lesions after a blow to the back of the head are contrecoup contusions. They often grow over 24-72 hours, called blossoming. Serial examination and a repeat CT are needed when the patient gets worse.",
+   "why": "The CT shows patchy mixed-density hemorrhages at the front of both frontal lobes. Lesions here after a blow to the back of the head are contrecoup contusions. They often grow over 24-72 hours, called blossoming. Serial examination and a repeat CT are needed when the patient gets worse.",
    "key": "Contusions are frontal and temporal and can blossom over 24-72 h: repeat the CT if worse.",
    "slides": [
     65,
@@ -552,7 +582,13 @@
     "b3-p030b",
     "pr-path3-p026-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s066a",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
   },
   {
    "n": 19,
@@ -609,7 +645,119 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "stem": "A 48-year-old woman has headache and a stiff neck after a car crash. Her CT is shown. Which delayed complication should the team watch for in the next days?",
+   "correct": "Vasospasm with cerebral ischemia",
+   "wrong": [
+    {
+     "t": "Expansion of a brain contusion",
+     "why": "This happens with mixed-density foci inside the frontal or temporal lobes, which are not seen here."
+    },
+    {
+     "t": "Liquefaction of a subdural clot",
+     "why": "This gives a chronic subdural after weeks; there is no crescent over the brain on this CT."
+    },
+    {
+     "t": "Second impact brain swelling",
+     "why": "This follows a second blow while a concussion still has symptoms; the first CT is usually normal."
+    }
+   ],
+   "why": "The CT shows bright blood filling the basal cisterns and the fissures around the brain: subarachnoid hemorrhage. After trauma it comes from sheared pial vessels. The lecture says to monitor for vasospasm, which causes delayed cerebral ischemia, and for hydrocephalus.",
+   "key": "Blood in cisterns, sulci and fissures = SAH: watch for vasospasm and hydrocephalus.",
+   "slides": [
+    8,
+    64
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008c",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 25-year-old man has clear fluid running from his ear and a bruise behind the same ear after a fall. The drawing shows four types of skull fracture. Which one best explains his signs?",
+   "correct": "Fracture D",
+   "wrong": [
+    {
+     "t": "Fracture A",
+     "why": "A is a diastatic fracture, which runs along a suture and opens it."
+    },
+    {
+     "t": "Fracture B",
+     "why": "B is a depressed fracture; it needs surgery if it is more than 5 mm below the inner table."
+    },
+    {
+     "t": "Fracture C",
+     "why": "C is a linear fracture, the most common type and usually benign."
+    }
+   ],
+   "why": "CSF from the ear and a bruise over the mastoid (Battle sign) mean a basilar skull fracture. In the drawing this is D, at the base of the skull behind the ear. Raccoon eyes and CSF from the nose are the other signs.",
+   "key": "Basilar fracture: raccoon eyes, Battle sign, CSF from ear or nose, and no nasogastric tube.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "asked",
+   "past": [
+    "g2-p019a-16",
+    "sh-neurosurgery-05"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Drawing of a skull with four marked fractures"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s012b",
+     "cap": "Names of the four fractures"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 66-year-old man is admitted with a brain hemorrhage after a fall. His CT is shown. Later he becomes drowsy, and a repeat CT shows that both ventricles have become larger. Which procedure is indicated?",
+   "correct": "External ventricular drain",
+   "wrong": [
+    {
+     "t": "Burr-hole subdural drainage",
+     "why": "Burr holes drain a symptomatic chronic subdural hematoma; there is none on this CT."
+    },
+    {
+     "t": "Elevation of the bone flap",
+     "why": "Elevation with dural repair is for a depressed skull fracture, not for this problem."
+    },
+    {
+     "t": "Repeated lumbar punctures",
+     "why": "Lumbar puncture is dangerous with a large mass in the brain, because it can cause herniation."
+    }
+   ],
+   "why": "The CT shows a large bright clot in the brain that has broken into the lateral ventricle (IPH with IVH). Blood in the ventricles can block CSF flow and cause acute hydrocephalus with raised ICP. The treatment is an EVD, which drains the CSF and also lets you measure ICP.",
+   "key": "IVH: risk of acute hydrocephalus, treat with an EVD.",
+   "slides": [
+    67,
+    68,
+    77
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s068a",
+     "cap": "CT head without contrast, axial"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 23
 }

@@ -36,36 +36,43 @@
   },
   {
    "n": 2,
-   "stem": "During a long operation, the breathing circuit becomes disconnected from the tracheal tube while the drapes cover it. The patient is paralysed and was given 60% oxygen. Which monitor will show the problem first?",
-   "correct": "Capnography",
+   "stem": "A paralysed patient is ventilated with 60% oxygen during a long operation. The monitor is shown. The breathing circuit now becomes disconnected from the tracheal tube under the drapes. Which trace will become flat first?",
+   "correct": "The white trace (bottom)",
    "wrong": [
     {
-     "t": "Pulse oximetry",
-     "why": "SpO2 falls late, because the lungs still hold extra oxygen."
+     "t": "The green trace (top)",
+     "why": "This is the ECG; bradycardia and arrest come only after severe hypoxia."
     },
     {
-     "t": "Electrocardiogram",
-     "why": "ECG changes such as bradycardia come only after severe hypoxia."
+     "t": "The red trace (second)",
+     "why": "This is the arterial pressure; it stays normal until hypoxia affects the heart."
     },
     {
-     "t": "Oxygen analyzer",
-     "why": "It measures oxygen in the inspired gas and can stay normal after disconnection."
+     "t": "The yellow trace (third)",
+     "why": "This is the pulse oximeter; saturation falls late because the lungs still hold extra oxygen."
     }
    ],
-   "why": "When ventilation stops reaching the monitor, the CO2 waveform disappears within one breath. This is why capnography is the best continuous monitor of ventilation and detects disconnection or obstruction early. The other monitors change late or not at all.",
+   "why": "The bottom trace on the monitor is the capnogram (EtCO2 32 mmHg). When ventilation no longer reaches the monitor, the CO2 waveform disappears within one breath. This is why capnography is the best continuous monitor of ventilation and detects disconnection or obstruction early.",
    "key": "Disconnection or airway obstruction: capnography changes within one breath, SpO2 changes late.",
    "slides": [
+    6,
     13
    ],
    "tag": "asked",
    "past": [
     "b12-p101a-5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Patient monitor during the operation"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 62-year-old woman is sedated for colonoscopy and breathes oxygen at 6 L/min. She is hard to wake and takes 5 shallow breaths per minute. Her pulse oximeter shows SpO2 of 98%. What does this SpO2 value tell you?",
+   "stem": "A 62-year-old woman is sedated for colonoscopy and breathes oxygen at 6 L/min. She is hard to wake and takes 5 shallow breaths per minute. The device shown is on her finger and reads 98%. What does this reading tell you?",
    "correct": "Hemoglobin saturation is adequate",
    "wrong": [
     {
@@ -81,7 +88,7 @@
      "why": "A pulse signal is needed, but the device does not measure cardiac output."
     }
    ],
-   "why": "Pulse oximetry estimates how much of the arterial hemoglobin carries oxygen. She is clearly hypoventilating, and the added oxygen hides it. She needs capnography and support of her breathing.",
+   "why": "The device is a pulse oximeter. It estimates how much of the arterial hemoglobin carries oxygen. She is clearly hypoventilating, and the added oxygen hides it. She needs capnography and support of her breathing.",
    "key": "Pulse oximeter = oxygen saturation only: not PaO2, not ventilation.",
    "slides": [
     10,
@@ -92,7 +99,13 @@
     "b12-p094a",
     "b12-p088b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "The device used, shown on another person"
+    }
+   ]
   },
   {
    "n": 4,
@@ -270,23 +283,23 @@
   },
   {
    "n": 10,
-   "stem": "A 66-year-old man is cooled and then rewarmed quickly during major cardiac surgery. The anesthesiologist needs a temperature site that stays reliable during these rapid changes. Which site is the best?",
+   "stem": "A 66-year-old man will be cooled and then rewarmed quickly during major cardiac surgery. The anesthesiologist puts in a temperature probe that stays reliable during these rapid changes. The yellow circle marks the probe tip. Which site is this?",
    "correct": "Distal esophagus",
    "wrong": [
     {
-     "t": "Urinary bladder",
-     "why": "It is an intermediate site and changes too slowly during rapid cooling or warming."
+     "t": "Pulmonary artery",
+     "why": "This is also a core site, but it is measured with a catheter inside the heart vessels, in front of this level."
     },
     {
-     "t": "Lower rectal wall",
-     "why": "It is an intermediate site and is unreliable during rapid temperature changes."
+     "t": "Posterior nasopharynx",
+     "why": "This is also a core site, but it lies behind the nose, much higher than the circle."
     },
     {
-     "t": "Forehead skin",
-     "why": "Skin is much cooler than the core and changes with blood flow."
+     "t": "Lower trachea",
+     "why": "The trachea is the ringed tube in front; the probe lies behind it, and it is not on the list of core sites."
     }
    ],
-   "why": "Core sites are reliable even during extreme temperature changes. They are the pulmonary artery, distal esophagus, tympanic membrane and nasopharynx. The mouth, rectum and bladder are intermediate sites and follow rapid changes too late.",
+   "why": "The probe passes behind the trachea and ends behind the heart, in the distal esophagus. This is a core site and is reliable even during extreme temperature changes. The other core sites are the pulmonary artery, tympanic membrane and nasopharynx. Mouth, rectum and bladder are too slow.",
    "key": "Core temperature: pulmonary artery, distal esophagus, tympanic membrane, nasopharynx.",
    "slides": [
     21,
@@ -294,34 +307,46 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Side view of the chest and neck with the probe in place"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 42-year-old woman remembers voices and pain from a previous operation. She now needs surgery with total intravenous anesthesia and a muscle relaxant. Which monitor is best to reduce the risk that this happens again?",
-   "correct": "Bispectral index",
+   "stem": "A 42-year-old woman remembers voices and pain from a previous operation. She now needs surgery with total intravenous anesthesia and a muscle relaxant. The anesthesiologist connects the monitor shown to a sensor strip on her forehead. What does this monitor measure?",
+   "correct": "Depth of anesthesia",
    "wrong": [
     {
-     "t": "Train-of-four count",
-     "why": "It measures muscle relaxation; a paralysed patient can still be awake."
+     "t": "Depth of muscle block",
+     "why": "This is measured by train-of-four stimulation of a nerve, usually at the wrist."
     },
     {
-     "t": "Capnography trace",
-     "why": "It measures ventilation, not the depth of anesthesia."
+     "t": "Brain oxygen content",
+     "why": "The monitor reads the EEG, not oxygen; blood oxygen is followed by pulse oximetry."
     },
     {
-     "t": "Pulse oximetry",
-     "why": "It measures oxygen saturation and does not show awareness."
+     "t": "Core body temperature",
+     "why": "This needs a probe at a core site such as the distal esophagus."
     }
    ],
-   "why": "She had awareness during anesthesia. The bispectral index (BIS) uses processed EEG from the forehead to show the depth of anesthesia on a scale from 0 to 100. It is useful here because the muscle relaxant hides movement, which is one of the clinical signs of light anesthesia.",
+   "why": "The picture shows a bispectral index (BIS) monitor. It uses processed EEG from the forehead and gives a number from 0 to 100 for the depth of anesthesia. She had awareness before, and the muscle relaxant will hide movement, so this monitor is useful for her.",
    "key": "Depth of anesthesia: BIS or entropy; clinical signs are movement and hemodynamic changes.",
    "slides": [
     24
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Monitor connected to a forehead sensor"
+    }
+   ]
   },
   {
    "n": 12,
@@ -350,8 +375,47 @@
    "past": [
     "b12-p088b"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s025b",
+     "cap": "Train-of-four: electrodes over the nerve at the wrist, sensor on the thumb"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "past": [],
+   "note": "",
+   "stem": "A 54-year-old woman received a muscle relaxant during a hysterectomy. At the end of surgery a nerve at the wrist is stimulated four times. The heights of the four muscle twitches are shown. What does this pattern mean?",
+   "correct": "Residual non-depolarising block",
+   "wrong": [
+    {
+     "t": "Residual depolarising block",
+     "why": "After succinylcholine all four twitches are low but equal, without fade."
+    },
+    {
+     "t": "Complete recovery of the muscles",
+     "why": "With full recovery all four twitches are high and equal."
+    },
+    {
+     "t": "Too light depth of anesthesia",
+     "why": "Depth of anesthesia is shown by BIS, movement and hemodynamic changes, not by twitches."
+    }
+   ],
+   "why": "The four bars become smaller from the first twitch (T1) to the fourth (T4). This is called fade. It is typical of a non-depolarising drug such as rocuronium that is still working, so the tube must not be removed yet.",
+   "key": "Train-of-four with fade = non-depolarising block; low but equal = depolarising block.",
+   "slides": [
+    25
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Train-of-four result"
+    }
+   ]
   }
  ],
- "max_n": 12
+ "max_n": 13
 }

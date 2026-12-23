@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 59-year-old woman has had pain in both knees for two years. It is worse at the end of the day and when climbing stairs. The knees are stiff for 10 minutes after sitting. There is crepitus, a small cool effusion and pain at the end of flexion. What is the most likely diagnosis?",
+   "stem": "A 59-year-old woman has had pain in both knees for two years. It is worse at the end of the day and when climbing stairs. The knees are stiff for 10 minutes after sitting. Her standing X-ray is shown. What is the most likely diagnosis?",
    "correct": "Osteoarthritis",
    "wrong": [
     {
@@ -21,13 +21,14 @@
      "why": "This gives sudden attacks of a hot, red joint, often the big toe, before it becomes chronic."
     }
    ],
-   "why": "Pain with use, short stiffness after inactivity, crepitus and pain at the end of the range are typical of osteoarthritis. The knee is one of the most commonly affected sites, and OA in women rises after the menopause.",
+   "why": "The X-ray shows a narrowed medial joint space in both knees with whiter bone under the cartilage and small bone spurs. With pain on use and short stiffness after inactivity, this is osteoarthritis. The knee is one of the most commonly affected sites, and OA in women rises after the menopause.",
    "key": "OA = pain with use + short stiffness (<30 min) + crepitus + cool joint.",
    "slides": [
     9,
     13,
     23,
-    24
+    24,
+    26
    ],
    "tag": "asked",
    "past": [
@@ -35,29 +36,36 @@
     "sh-orthopaedic-surgery-07",
     "pr-path2-p004-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "X-ray of both knees, standing, AP view"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 64-year-old man has suspected knee osteoarthritis. A standing X-ray of both knees is done. Which pair of X-ray findings would best support this diagnosis?",
-   "correct": "Joint space narrowing and osteophytes",
+   "stem": "A 64-year-old man has groin pain when he walks. The X-ray of his right hip is shown. Which pair of changes does it show?",
+   "correct": "Joint space loss and subchondral cysts",
    "wrong": [
     {
-     "t": "Marginal erosions and osteopenia",
-     "why": "These are typical of rheumatoid arthritis."
-    },
-    {
      "t": "Periosteal reaction and bone lysis",
-     "why": "These suggest infection or a bone tumour."
+     "why": "These suggest infection or a bone tumour, and there is no new bone along the shaft here."
     },
     {
-     "t": "Punched-out erosions and soft tophi",
-     "why": "These are typical of long-standing gout."
+     "t": "Marginal erosions and wide osteopenia",
+     "why": "These are typical of rheumatoid arthritis; here the bone next to the joint is dense."
+    },
+    {
+     "t": "Fracture line and shortened neck",
+     "why": "No break crosses the femoral neck in this picture."
     }
    ],
-   "why": "The four cardinal X-ray signs of OA are joint space narrowing, subchondral sclerosis, osteophytes and subchondral cysts. Plain X-ray is the main imaging test; CT and MRI are needed only sometimes.",
-   "key": "OA on X-ray: narrowing, sclerosis, osteophytes, cysts.",
+   "why": "The space at the upper outer part of the hip is lost, the bone next to it is white (sclerosis), and a round cyst is seen above the femoral head. The four cardinal X-ray signs of OA are joint space narrowing, sclerosis, osteophytes and subchondral cysts. In the hip, the superolateral part is the usual site.",
+   "key": "OA on X-ray: narrowing, sclerosis, osteophytes, cysts; hip OA is superolateral.",
    "slides": [
+    9,
     25,
     26
    ],
@@ -66,11 +74,17 @@
     "pr-rad2-p010-q22",
     "b12-p224a-45"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "X-ray of the hip, AP view"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 71-year-old woman with long-standing knee pain has an X-ray. The medial joint space is almost completely lost, with large osteophytes and marked subchondral sclerosis. Which Kellgren-Lawrence grade is this?",
+   "stem": "A 71-year-old woman has long-standing knee pain. Her X-ray is shown. Which Kellgren-Lawrence grade is this?",
    "correct": "Grade 4",
    "wrong": [
     {
@@ -86,20 +100,27 @@
      "why": "This is moderate OA, with moderate reduction of the joint space."
     }
    ],
-   "why": "The Kellgren-Lawrence system grades OA from 1 (doubtful) to 4 (severe). A greatly reduced joint space together with subchondral sclerosis is grade 4.",
+   "why": "The X-ray shows a joint space that is almost completely lost and very white bone under it (marked subchondral sclerosis). The Kellgren-Lawrence system grades OA from 1 (doubtful) to 4 (severe). A greatly reduced joint space together with subchondral sclerosis is grade 4.",
    "key": "KL: 1 doubtful, 2 osteophyte with normal space, 3 moderate narrowing, 4 severe narrowing + sclerosis.",
    "slides": [
+    9,
     27
    ],
    "tag": "asked",
    "past": [
     "sh-orthopaedic-surgery-08"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009b",
+     "cap": "X-ray of the knee, AP view"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 70-year-old woman has severe osteoarthritis of all compartments of the right knee. She has pain at night and can walk only 50 metres. Weight loss, exercise, NSAIDs and two steroid injections in the last year did not help. What is the best treatment now?",
+   "stem": "A 70-year-old woman has pain at night in her right knee and can walk only 50 metres. Weight loss, exercise, NSAIDs and two steroid injections in the last year did not help. Her X-ray is shown; the patellofemoral joint is also affected. What is the best treatment now?",
    "correct": "Total knee arthroplasty",
    "wrong": [
     {
@@ -115,7 +136,7 @@
      "why": "Evidence for benefit is lacking, and she has already failed injections."
     }
    ],
-   "why": "She has severe disease of the whole knee and conservative treatment has failed. This is the main indication for joint replacement. All three compartments are affected, so a total knee replacement is needed.",
+   "why": "The X-ray shows loss of the joint space on both the medial and lateral sides, with osteophytes. She has severe disease of the whole knee and conservative treatment has failed. This is the main indication for joint replacement, and all three compartments are affected, so a total knee replacement is needed.",
    "key": "Severe knee OA + failed conservative treatment = total knee arthroplasty.",
    "slides": [
     29,
@@ -127,11 +148,23 @@
    "past": [
     "b12-p058b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "X-ray of the knee, AP view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s038b",
+     "cap": "The knee before and after the operation"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 42-year-old builder has pain on the inner side of the left knee despite one year of conservative treatment. The knee is stable with 11 degrees of varus. X-rays show OA of the medial compartment, with normal lateral and patellofemoral compartments. What is the best treatment?",
+   "stem": "A 42-year-old builder has pain on the inner side of the left knee despite one year of conservative treatment. The knee is stable, with 11 degrees of varus. His X-ray is shown; the patellofemoral joint is normal. What is the best treatment?",
    "correct": "High tibial osteotomy",
    "wrong": [
     {
@@ -147,7 +180,7 @@
      "why": "It does not correct the varus load and is not recommended in OA."
     }
    ],
-   "why": "He is young and active, with OA in one compartment and a varus deformity. An osteotomy realigns the leg and moves the load to the healthy lateral side. This relieves pain and delays the need for replacement.",
+   "why": "The X-ray shows a narrow medial joint space, while the lateral side is well kept. He is young and active, with OA in one compartment and a varus deformity. An osteotomy realigns the leg and moves the load to the healthy lateral side. This relieves pain and delays the need for replacement.",
    "key": "Young + one compartment + varus + stable knee = high tibial osteotomy.",
    "slides": [
     34,
@@ -157,7 +190,19 @@
    "past": [
     "b12-p067b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "X-ray of the left knee, AP view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s035b",
+     "cap": "The same knee after the operation, with a plate on the tibia"
+    }
+   ]
   },
   {
    "n": 6,
@@ -227,7 +272,7 @@
   },
   {
    "n": 8,
-   "stem": "A 60-year-old overweight man has early osteoarthritis of the knee. In which part of the joint is the cartilage loss most likely to be found?",
+   "stem": "A 72-year-old woman has osteoarthritis of both knees. A photograph of her legs when she stands is shown. In which part of the knee is the cartilage loss most likely to be greatest?",
    "correct": "Medial tibiofemoral compartment",
    "wrong": [
     {
@@ -243,20 +288,27 @@
      "why": "This is not a typical early site of OA."
     }
    ],
-   "why": "In the knee, OA mainly affects the anteromedial part of the tibiofemoral joint and the lateral facet of the patellofemoral joint. Medial loss explains why many patients develop a varus (bow-leg) deformity.",
+   "why": "The photograph shows bow legs (varus deformity): the knees are far apart while the feet are together. The load then falls on the inner side. In the knee, OA mainly affects the anteromedial part of the tibiofemoral joint and the lateral facet of the patellofemoral joint.",
    "key": "Knee OA: medial tibiofemoral and lateral patellar facet; hip OA: superolateral.",
    "slides": [
-    9
+    9,
+    24
    ],
    "tag": "similar",
    "past": [
     "b12-p083c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024b",
+     "cap": "Photograph of the legs, front view"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 66-year-old woman has painful hard swellings at the distal interphalangeal joints of both hands and pain at the base of both thumbs. The metacarpophalangeal joints are normal. Which blood test results are most likely?",
+   "stem": "A 66-year-old woman has hard swellings of the fingers, shown in the photograph, and pain at the base of both thumbs. The knuckles (MCP joints) are normal. Which blood test results are most likely?",
    "correct": "Normal ESR and CRP",
    "wrong": [
     {
@@ -272,10 +324,11 @@
      "why": "This is specific for rheumatoid arthritis, which usually spares the DIP joints."
     }
    ],
-   "why": "DIP joints and the thumb base are the typical hand sites of OA. Blood tests are generally normal in OA. ESR and CRP are useful mainly to separate it from inflammatory arthritis.",
+   "why": "The photograph shows hard bony swellings at the distal interphalangeal joints. DIP joints and the thumb base are the typical hand sites of OA. Blood tests are generally normal in OA. ESR and CRP are useful mainly to separate it from inflammatory arthritis.",
    "key": "OA: DIP + thumb base, normal ESR and CRP. RA: MCP + PIP, raised ESR and CRP.",
    "slides": [
     9,
+    24,
     25
    ],
    "tag": "similar",
@@ -283,7 +336,13 @@
     "b12-p213d",
     "b12-p076b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Photograph of the fingers"
+    }
+   ]
   },
   {
    "n": 10,
@@ -378,7 +437,7 @@
   },
   {
    "n": 13,
-   "stem": "A 65-year-old man with moderate knee osteoarthritis has read about \"washing the joint\" through an arthroscope. His knee has no locking and no loose body. What is the best advice about arthroscopic lavage?",
+   "stem": "A 65-year-old man has moderate knee osteoarthritis, without locking or a loose body. He asks for the procedure shown in the photograph, to have the joint washed out. What is the best advice?",
    "correct": "It is not recommended for lack of proven benefit",
    "wrong": [
     {
@@ -394,18 +453,24 @@
      "why": "Refusing injections does not make an ineffective operation useful."
     }
    ],
-   "why": "Arthroscopic lavage is not recommended in OA, because there is insufficient evidence that it works. Surgical options with a clear role are osteotomy, fusion and joint replacement.",
+   "why": "The photograph shows an arthroscopy: a camera and an instrument are inside the knee through small cuts. Arthroscopic lavage is not recommended in OA, because there is insufficient evidence that it works. Surgical options with a clear role are osteotomy, fusion and joint replacement.",
    "key": "Arthroscopic lavage has no role in simple knee OA.",
    "slides": [
     40
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Photograph of a knee procedure"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 58-year-old man with diabetes for 25 years has a swollen, deformed ankle with only little pain. He cannot feel a monofilament on either foot. X-ray shows severe joint destruction with bone fragments. ESR and white cell count are normal. What is the most likely diagnosis?",
+   "stem": "A 58-year-old man with diabetes for 25 years has a swollen, deformed foot with only little pain. He cannot feel a monofilament on either foot. ESR and white cell count are normal. His X-rays are shown. What is the most likely diagnosis?",
    "correct": "Charcot joint",
    "wrong": [
     {
@@ -421,15 +486,164 @@
      "why": "This gives very painful sudden attacks, and he has little pain."
     }
    ],
-   "why": "Loss of sensation lets repeated small injuries destroy the joint without pain. This severe variant of OA in neurological disease is the Charcot (neuropathic) joint. Diabetic neuropathy is the classic cause.",
+   "why": "The X-rays show severe destruction of the joints of the hindfoot and midfoot, with bone fragments and loss of the normal shape. Loss of sensation lets repeated small injuries destroy the joint without much pain. This severe variant of OA in neurological disease is the Charcot (neuropathic) joint.",
    "key": "Destroyed joint + little pain + neuropathy = Charcot joint.",
    "slides": [
     17
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "X-rays of the ankle and foot, two views"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "A 62-year-old woman has pain and hard swelling in the finger joints of both hands for three years. Morning stiffness lasts 15 minutes, and she has no rash. ESR and CRP are normal. Her X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Osteoarthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This affects the MCP joints and wrists, which are normal here, and stiffness lasts over an hour."
+    },
+    {
+     "t": "Psoriatic arthritis",
+     "why": "This is inflammatory, with long stiffness and usually skin or nail disease."
+    },
+    {
+     "t": "Chronic tophaceous gout",
+     "why": "This gives punched-out erosions with soft tissue lumps, not lost joint space in many fingers."
+    }
+   ],
+   "why": "The X-ray shows narrowed interphalangeal joints with bone spurs and central damage in several fingers of both hands. The MCP joints and wrists look normal. This pattern with short stiffness and normal ESR and CRP is osteoarthritis. When the centre of the joint is eroded ('gull-wing' shape), it is called erosive osteoarthritis.",
+   "key": "OA of the hand: finger IP joints and thumb base; RA: MCP joints and wrists.",
+   "slides": [
+    9,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p067a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s009c",
+     "cap": "X-ray of both hands"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 57-year-old woman has pain on the inner side of the knee, and conservative treatment has failed. Her X-rays before (left) and after (right) the operation are shown. Which operation was done?",
+   "correct": "Partial knee arthroplasty",
+   "wrong": [
+    {
+     "t": "Total knee arthroplasty",
+     "why": "In this operation both sides of the femur and the whole top of the tibia are covered by metal."
+    },
+    {
+     "t": "High tibial osteotomy",
+     "why": "In this operation the tibia is cut and held with a plate and screws."
+    },
+    {
+     "t": "Fusion of the knee joint",
+     "why": "After a fusion the femur and tibia are one bone, and no joint space is left."
+    }
+   ],
+   "why": "The second X-ray shows metal parts only on the medial side of the knee, and the lateral side is her own joint. This is a partial (unicompartmental) joint replacement. It is an option when only one compartment is worn.",
+   "key": "Metal in one compartment only = partial arthroplasty; metal over the whole joint = total arthroplasty.",
+   "slides": [
+    37,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "X-rays of the knee before and after the operation"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 71-year-old woman had severe pain in both hips, and she could not sleep. Her pelvic X-rays before and after treatment are shown. What was done?",
+   "correct": "Total hip arthroplasty on both sides",
+   "wrong": [
+    {
+     "t": "Partial hip arthroplasty on both sides",
+     "why": "This replaces only the femoral head; here the socket also has a new cup."
+    },
+    {
+     "t": "Internal fixation of both femoral necks",
+     "why": "This uses screws across the neck, and the patient keeps the femoral head."
+    },
+    {
+     "t": "Realignment osteotomy of both hips",
+     "why": "This cuts and turns the bone, held by a plate, and keeps the joint."
+    }
+   ],
+   "why": "The first X-ray shows hips with lost joint space. In the second one, each side has a metal stem and head in the femur and a cup in the acetabulum. Both sides of the joint are replaced, so this is a total arthroplasty. It is used for severe OA when conservative treatment has failed.",
+   "key": "Stem + head + cup = total hip arthroplasty; stem + head only = partial.",
+   "slides": [
+    34,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039b",
+     "cap": "X-ray of the pelvis before treatment"
+    },
+    {
+     "f": "s039a",
+     "cap": "X-ray of the pelvis after treatment"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 55-year-old man had severe pain in the big toe joint with every step. X-rays of his foot before (A) and after (B) the operation are shown. He is now free of pain. What did he lose because of this operation?",
+   "correct": "Movement at the first MTP joint",
+   "wrong": [
+    {
+     "t": "Feeling in the skin of the big toe",
+     "why": "This would need a nerve injury, which is not the aim or the usual result."
+    },
+    {
+     "t": "Weight bearing on the front of the foot",
+     "why": "After healing, the stiff joint is strong and he can walk on it."
+    },
+    {
+     "t": "Blood supply to the first metatarsal head",
+     "why": "This describes avascular necrosis, which would give pain and collapse."
+    }
+   ],
+   "why": "Picture A shows osteoarthritis of the first metatarsophalangeal joint, with no joint space. In picture B a plate and screw hold the two bones together. This is a joint fusion (arthrodesis). It gives good pain relief, but the joint can no longer move.",
+   "key": "Fusion = pain relief and stability, but no movement; the first MTP joint is a common OA site.",
+   "slides": [
+    9,
+    34,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "X-rays of the foot before (A) and after (B) the operation"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 18
 }

@@ -5,23 +5,23 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 55-year-old woman scratched her left leg four days ago. The leg is now warm, swollen and painful, with stretched shiny skin and redness that fades gradually into normal skin. Temperature is 38.4 C and the groin nodes are tender. There is no pus. What is the diagnosis?",
+   "stem": "A 55-year-old woman injured her left big toe four days ago. She now has pain in the leg and a temperature of 38.4 C. Her legs are shown. The groin nodes are tender, the edge of the redness cannot be felt, and there is no pus. What is the diagnosis?",
    "correct": "Cellulitis",
    "wrong": [
     {
-     "t": "Erysipelas",
-     "why": "This is more superficial, so its border is raised and sharply demarcated. Here the redness fades gradually."
+     "t": "Deep vein thrombosis",
+     "why": "This also gives one swollen leg, but it does not explain the toe wound, the tender nodes and the spreading redness."
     },
     {
      "t": "Skin abscess",
      "why": "This is a localized collection of pus with fluctuation. Here the infection is spreading, with no pus."
     },
     {
-     "t": "Deep vein thrombosis",
-     "why": "This also gives one swollen leg, but it does not explain the scratch, the tender nodes and the spreading redness."
+     "t": "Erysipelas",
+     "why": "This is more superficial, so its border is raised and sharply demarcated. Here no edge can be felt."
     }
    ],
-   "why": "Cellulitis is a non-suppurative spreading infection of the subcutaneous tissue that starts from a break in the skin. Warm, swollen, shiny skin with fever and enlarged tender regional nodes is the typical picture, and the diagnosis is made clinically.",
+   "why": "The picture shows a left leg that is red and swollen from the foot upwards, with a dressing on the injured toe. Cellulitis is a non-suppurative spreading infection of the subcutaneous tissue that starts from a break in the skin. Fever and tender regional nodes complete the picture, and the diagnosis is made clinically.",
    "key": "Cellulitis: spreading, no pus, unclear border. Erysipelas: raised, sharp border.",
    "slides": [
     31,
@@ -35,7 +35,19 @@
     "b12-p048g-1",
     "b12-p048h-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038b",
+     "cap": "Both legs, seen from the front"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s050a",
+     "cap": "Depth of cellulitis, erysipelas and abscess compared"
+    }
+   ]
   },
   {
    "n": 2,
@@ -96,30 +108,37 @@
   },
   {
    "n": 4,
-   "stem": "A 47-year-old man is admitted with cellulitis of the calf and starts intravenous cefazolin. Which simple step at the bedside is best to show tomorrow if the treatment is working?",
-   "correct": "Mark the edge of the redness on the skin",
+   "stem": "A 47-year-old man is admitted with an infection of the lower leg and starts intravenous cefazolin. The doctor then draws the black line seen in the picture. What is the purpose of this line?",
+   "correct": "To see if the redness spreads or shrinks",
    "wrong": [
     {
-     "t": "Measure the calf circumference every day",
-     "why": "Swelling changes with leg position and elevation, so it does not show the spread of infection well."
+     "t": "To plan the incision for drainage of pus",
+     "why": "Cellulitis has no collection of pus, so there is nothing to drain, and the line follows the redness."
     },
     {
-     "t": "Take a new swab from the skin every day",
-     "why": "There is no pus, and a skin swab grows normal flora. It does not show the response."
+     "t": "To show where to place a compression bandage",
+     "why": "The leg is rested and elevated. Compression is not a part of the early treatment."
     },
     {
-     "t": "Repeat the ultrasound of the calf every day",
-     "why": "This is useful if an abscess is suspected, but not for daily follow-up of simple cellulitis."
+     "t": "To mark the course of a vein with a clot",
+     "why": "The line follows the border of the red skin, not a vein."
     }
    ],
-   "why": "Outline the area of erythema when treatment starts. If the redness moves beyond the line, the treatment is failing or the infection is deeper. Also rest and elevate the leg, and control the blood sugar if the patient is diabetic.",
+   "why": "The picture shows red, shiny skin with a line drawn along the edge of the redness. The erythema is outlined when treatment starts. If the redness moves beyond the line, the treatment is failing or the infection is deeper. Also rest and elevate the leg, and control the blood sugar if the patient is diabetic.",
    "key": "Cellulitis care: antibiotic, elevation, sugar control, and a line around the redness.",
    "slides": [
+    38,
     40
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Lower leg on the day of admission"
+    }
+   ]
   },
   {
    "n": 5,
@@ -151,7 +170,13 @@
    "past": [
     "sh-general-surgery-16"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s008a",
+     "cap": "Skin infections by depth: necrotizing fasciitis is the deepest"
+    }
+   ]
   },
   {
    "n": 6,
@@ -358,7 +383,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s062a",
+     "cap": "From a skin breach to bullae and necrosis of all layers"
+    }
+   ]
   },
   {
    "n": 13,
@@ -416,7 +447,90 @@
     "f1-p032c"
    ],
    "note": ""
+  },
+  {
+   "n": 15,
+   "past": [
+    "b12-p055a-3",
+    "sh-general-surgery-13"
+   ],
+   "note": "",
+   "stem": "A 44-year-old woman has fever and a tender skin lesion that appeared two days ago. It feels raised above the normal skin, and there is no pus. The lesion is shown. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Close view of the skin"
+    }
+   ],
+   "correct": "Erysipelas",
+   "wrong": [
+    {
+     "t": "Cellulitis",
+     "why": "This is deeper, in the subcutaneous tissue, so its border is flat and not clear."
+    },
+    {
+     "t": "Carbuncle",
+     "why": "This is a hard, painful mass with several openings that drain pus."
+    },
+    {
+     "t": "Folliculitis",
+     "why": "This gives many small pustules around hairs, without fever."
+    }
+   ],
+   "why": "The picture shows a bright red patch with a sharp edge. A raised, tender, bright red lesion with a well-defined border is erysipelas. It is an infection of the dermis and superficial lymphatics, typically caused by group A beta-hemolytic streptococcus. The sharp border separates it from cellulitis.",
+   "key": "Erysipelas: dermis, raised, sharp border, group A strep; treat with penicillin or amoxicillin.",
+   "slides": [
+    42,
+    44,
+    46,
+    47,
+    49
+   ],
+   "tag": "asked"
+  },
+  {
+   "n": 16,
+   "past": [],
+   "note": "",
+   "stem": "A 60-year-old diabetic man has a painful red mass on the back of his neck for ten days. Pus comes from several openings. The left drawing shows a single infected follicle; his lesion is the right drawing. What is it called?",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Drawings of two skin lesions, in section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s011b",
+     "cap": "Folliculitis, furuncle and carbuncle compared"
+    }
+   ],
+   "correct": "Carbuncle",
+   "wrong": [
+    {
+     "t": "Furuncle",
+     "why": "This is the left drawing: one deep hair follicle with one collection of pus."
+    },
+    {
+     "t": "Folliculitis",
+     "why": "This is a superficial infection of a hair follicle, a small pustule and not a mass."
+    },
+    {
+     "t": "Antibioma",
+     "why": "This is an old abscess with a tough wall, after poor drainage and wrong use of antibiotics."
+    }
+   ],
+   "why": "The right drawing shows several collections of pus joined in one lesion. A carbuncle is a deep infection of multiple hair follicles that forms connected abscesses with several sinus tracts. The nape of the neck is the most typical site and diabetes is a risk factor. It needs incision and drainage with a search for all pockets.",
+   "key": "Furuncle = one follicle; carbuncle = several joined furuncles with multiple sinuses, often on the nape.",
+   "slides": [
+    11,
+    12,
+    15,
+    16,
+    17
+   ],
+   "tag": "similar"
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

@@ -1,0 +1,30 @@
+{
+ "checked": 26,
+ "blind_correct": 26,
+ "changed": [
+  {
+   "q": 24,
+   "problem": "'most common cancer of this type' was unclear and gave the diagnosis",
+   "fix": "sentence removed"
+  },
+  {
+   "q": 20,
+   "problem": "stem gave the definition ('abnormal keratinization of individual cells')",
+   "fix": "definition removed, only the cells are pointed out"
+  },
+  {
+   "q": 18,
+   "problem": "picture shows a cutaneous horn, stem said 'scaly patches'",
+   "fix": "changed to 'rough lesions'"
+  },
+  {
+   "q": [
+    5,
+    8
+   ],
+   "problem": "slide of the picture missing from the slide list",
+   "fix": "slides added: 19, 32"
+  }
+ ],
+ "open": []
+}

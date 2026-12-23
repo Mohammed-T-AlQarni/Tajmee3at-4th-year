@@ -1,0 +1,11 @@
+use neurology-02 s011-1 neurology-02 s011a crop=0,0,1,.55 mask=0,.10,.11,.19
+use neurology-02 s011-1 neurology-02 s011b crop=0,.62,1,.96
+use neurology-02 s011-1 neurology-02 s011c crop=0,0,1,.55
+use neurology-02 s020-1 neurology-02 s020a crop=0,0,.485,.50
+use neurology-02 s020-1 neurology-02 s020b crop=0.02,.535,.98,1 mask=.06,.555,.38,.61 mask=.06,.81,.38,.865
+slide neurology-02 11 neurology-02 s011a crop=0.6752,0.2293,0.8510,0.5062 mask=0.6928,0.2801,0.7192,0.3487
+slide neurology-02 11 neurology-02 s011b crop=0.6770,0.5570,0.8492,0.7043
+slide neurology-02 11 neurology-02 s011c crop=0.6752,0.2293,0.8510,0.5062
+slide neurology-02 20 neurology-02 s020a crop=0.6821,0.2448,0.7657,0.4841
+slide neurology-02 20 neurology-02 s020b crop=0.6821,0.5073,0.8631,0.7389 mask=0.6880,0.5073,0.7549,0.5381 mask=0.6880,0.6231,0.7549,0.6617
+slide neurology-02 20 neurology-02 s020a crop=0.6722,0.2448,0.8690,0.4841

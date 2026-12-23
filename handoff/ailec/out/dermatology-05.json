@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 35-year-old man has salmon-pink, well-demarcated plaques with thick silvery scale on both elbows and knees. The doctor gently scrapes the scale from one plaque. Which finding is expected?",
+   "stem": "A 35-year-old man has had the lesions shown on his knees for three years, and similar ones on both elbows. The doctor gently scrapes the surface of one lesion. Which finding is expected?",
    "correct": "Pinpoint bleeding points",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Greasy yellow scale is typical of seborrheic dermatitis."
     }
    ],
-   "why": "Silvery scale on salmon-pink plaques over the extensors is psoriasis vulgaris. When the scale is removed, small bleeding points appear. This is the Auspitz sign.",
+   "why": "The photograph shows well-demarcated plaques with thick silvery-white scale over both knees. On the extensor surfaces this is psoriasis vulgaris. When the scale is removed, small bleeding points appear. This is the Auspitz sign.",
    "key": "Scrape the scale, see bleeding points = Auspitz sign = psoriasis.",
    "slides": [
     5,
@@ -34,27 +34,39 @@
     "b12-p235a-3",
     "sh-dermatology-17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Clinical photograph, both knees"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "A psoriatic plaque after some scale was removed: bleeding points (Auspitz sign)"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A biopsy is taken from a chronic scaly plaque on the elbow of a 44-year-old man. It shows regular acanthosis, a thin granular layer and neutrophils collected in the epidermis. Which additional finding is expected?",
-   "correct": "Nuclei retained in the stratum corneum",
+   "stem": "A biopsy is taken from a chronic scaly plaque on the elbow of a 44-year-old man. The microscopy is shown. Which finding is expected in the stratum corneum at higher magnification?",
+   "correct": "Retained nuclei of keratinocytes",
    "wrong": [
     {
-     "t": "Fluid collected between keratinocytes",
-     "why": "This is spongiosis, the main finding of eczema."
+     "t": "Fungal hyphae between the cells",
+     "why": "These are found in tinea, which has a ring shape with an active edge."
     },
     {
-     "t": "Fungal hyphae in the stratum corneum",
-     "why": "This is found in tinea, which has a ring shape with an active edge."
+     "t": "A basket-weave pattern of keratin",
+     "why": "This is the normal stratum corneum, without nuclei."
     },
     {
-     "t": "Keratinocytes separated by acantholysis",
-     "why": "This is seen in pemphigus vulgaris, with intraepidermal blisters."
+     "t": "Fluid pushing the cells apart",
+     "why": "This is spongiosis, the main finding of eczema; it lies in the living epidermis."
     }
    ],
-   "why": "Regular acanthosis, hypogranulosis and neutrophil collections (Munro abscesses) are psoriasis. The expected partner is parakeratosis, which means nuclei remain in the stratum corneum. It happens because the cells reach the surface too quickly.",
+   "why": "The section shows regular acanthosis with rete ridges at the same level, a thin granular layer and dilated vessels in the dermal papillae. This is psoriasis. The expected change of the stratum corneum is parakeratosis: nuclei remain because the cells reach the surface too quickly.",
    "key": "Psoriasis histology: parakeratosis, regular acanthosis, hypogranulosis, Munro abscesses.",
    "slides": [
     4,
@@ -66,11 +78,23 @@
    "past": [
     "b12-p226a-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Skin biopsy, H&E"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020a",
+     "cap": "The same section with the features labelled"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 16-year-old girl suddenly develops many small scaly pink papules, 2-6 mm wide, on the trunk. Two weeks ago she had fever and a painful throat with tonsillar exudate. What is the most likely diagnosis?",
+   "stem": "A 22-year-old man suddenly develops the rash shown on his trunk and limbs. Each lesion is 2-6 mm wide. Two weeks ago he had fever and a painful throat with tonsillar exudate. What is the most likely diagnosis?",
    "correct": "Guttate psoriasis",
    "wrong": [
     {
@@ -86,7 +110,7 @@
      "why": "It gives large thick chronic plaques on the scalp and extensors."
     }
    ],
-   "why": "A sudden shower of small drop-like scaly papules on the trunk of a young person is guttate psoriasis. It typically follows streptococcal pharyngitis by 1-3 weeks.",
+   "why": "The photograph shows many small, separate, drop-like red papules with fine scale. A sudden eruption of this kind in a young person is guttate psoriasis. It typically follows streptococcal pharyngitis by 1-3 weeks.",
    "key": "Strep throat, then 1-3 weeks later drop-like papules on the trunk = guttate psoriasis.",
    "slides": [
     9,
@@ -97,11 +121,17 @@
     "b12-p235a-3",
     "b12-p240a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "Clinical photograph, limb"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 58-year-old man with chronic plaque psoriasis stopped all his treatment suddenly one month ago. He is now shivering, with redness and scaling of the face, trunk and limbs covering about 95% of his body. Which type of psoriasis is this?",
+   "stem": "A 58-year-old man with chronic plaque psoriasis stopped all his treatment suddenly one month ago. He is now shivering. His trunk and arms are shown, and his face, back and legs look the same. Which type of psoriasis is this?",
    "correct": "Erythrodermic psoriasis",
    "wrong": [
     {
@@ -117,7 +147,7 @@
      "why": "This is limited to body folds such as the axillae and groin."
     }
    ],
-   "why": "Redness and scaling over more than 90% of the body surface is erythroderma. In psoriasis it is a severe form. Stopping treatment abruptly is a typical trigger.",
+   "why": "The photograph shows continuous redness with scaling and no normal skin between lesions. When more than 90% of the body surface is involved, this is erythroderma. In psoriasis it is a severe form, and stopping treatment abruptly is a typical trigger.",
    "key": "Erythema and scale over >90% of body surface = erythroderma.",
    "slides": [
     9,
@@ -128,11 +158,17 @@
     "b12-p235a-2",
     "b12-p235c-4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Clinical photograph, trunk and arms"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 42-year-old woman with plaque psoriasis has fever and sheets of small sterile pustules on red skin over the trunk. Cultures are negative. Which recent event most likely triggered this?",
+   "stem": "A 42-year-old woman with plaque psoriasis has had fever and the rash shown on her neck and trunk for two days. Cultures from the lesions are negative. Which recent event most likely triggered this?",
    "correct": "Rapid tapering of oral prednisolone",
    "wrong": [
     {
@@ -148,18 +184,24 @@
      "why": "Diet is not one of the known triggers of this form."
     }
    ],
-   "why": "Sterile pustules on red skin with fever are generalized pustular psoriasis. Known triggers are rapid steroid tapering, pregnancy, hypocalcaemia and infection. This is one reason to avoid systemic steroids in psoriasis.",
+   "why": "The photograph shows many small pustules on red skin, some joining together. Sterile pustules with fever in a patient with psoriasis are generalized pustular psoriasis. Known triggers are rapid steroid tapering, pregnancy, hypocalcaemia and infection. This is one reason to avoid systemic steroids in psoriasis.",
    "key": "Pustular psoriasis triggers: steroid withdrawal, pregnancy, hypocalcaemia, infection.",
    "slides": [
     13
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Clinical photograph, side of the neck"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 50-year-old woman has bright red, shiny, sharply demarcated plaques under both breasts and in the gluteal cleft, with small fissures and almost no scale. She has nail pitting. There are no satellite lesions and Wood lamp is negative. What is the diagnosis?",
+   "stem": "A 50-year-old woman has had the rash shown in both armpits for one year, and a similar one in the gluteal cleft. She also has pitted fingernails. Wood lamp is negative and KOH microscopy shows no fungus. What is the diagnosis?",
    "correct": "Inverse psoriasis",
    "wrong": [
     {
@@ -175,7 +217,7 @@
      "why": "It also affects folds but has greasy yellow scale and does not cause nail pitting."
     }
    ],
-   "why": "Psoriasis in body folds loses its scale because of moisture, so it looks shiny and red. The sharp border and nail pitting support psoriasis. This is inverse psoriasis.",
+   "why": "The photograph shows a red, shiny, sharply demarcated plaque with almost no scale and no satellite lesions. Psoriasis in body folds loses its scale because of moisture. The sharp border and nail pitting support it. This is inverse psoriasis.",
    "key": "Shiny, sharply bordered red plaque in a fold with little scale = inverse psoriasis.",
    "slides": [
     14,
@@ -186,11 +228,17 @@
     "b12-p236b",
     "sh-dermatology-08"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014b",
+     "cap": "Clinical photograph, armpit"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 47-year-old man has small pits in several fingernails and separation of the nail plate from the nail bed. One nail has a yellow-brown spot like a drop of oil. Which skin lesion should you look for?",
+   "stem": "A 47-year-old man asks about the change in his fingernails shown in the picture. It started one year ago. He takes no medicines, and nail clippings show no fungus. Which skin lesion should you look for?",
    "correct": "Silvery scaly plaque on the scalp",
    "wrong": [
     {
@@ -206,8 +254,8 @@
      "why": "This is chronic atopic dermatitis, a disease of the flexures."
     }
    ],
-   "why": "Pitting, onycholysis and the oil drop sign together are characteristic of nail psoriasis. Hidden sites such as the scalp, sacrum and extensors should be examined for plaques.",
-   "key": "Pitting + onycholysis + oil drop = psoriasis.",
+   "why": "The photograph shows small pits in the nail plates and whitish-yellow separation of the nail ends from the nail bed (onycholysis). Together these are characteristic of nail psoriasis. Hidden sites such as the scalp, sacrum and extensors should be examined for plaques.",
+   "key": "Pitting + onycholysis (+ oil drop) = psoriasis.",
    "slides": [
     8,
     15,
@@ -218,11 +266,17 @@
     "b12-p229b",
     "pr-path2-p084-q90"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Clinical photograph, fingernails"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 40-year-old woman has had scaly plaques on her knees for 12 years. For three months she has had swollen finger joints and morning stiffness lasting 90 minutes. Her fingernails are pitted, and rheumatoid factor is negative. What is the most likely cause of her joint pain?",
+   "stem": "A 58-year-old woman has had a skin disease for 12 years. For several months she has had painful hands with morning stiffness lasting 90 minutes. Her hand is shown. Rheumatoid factor is negative. What is the most likely cause of her joint pain?",
    "correct": "Psoriatic arthritis",
    "wrong": [
     {
@@ -238,7 +292,7 @@
      "why": "It gives sudden severe attacks, often in the big toe."
     }
    ],
-   "why": "Long morning stiffness and swelling in a patient with psoriasis is psoriatic arthritis. It is seronegative and can affect up to 30% of patients. Most of these patients have nail changes.",
+   "why": "The photograph shows swollen, deformed finger joints, red scaly plaques over the knuckles and thick yellow nails. Long morning stiffness and joint swelling with psoriasis is psoriatic arthritis. It is seronegative and can affect up to 30% of patients. Most of these patients have nail changes.",
    "key": "Psoriasis + nail changes + stiffness for more than 1 hour, RF negative = psoriatic arthritis.",
    "slides": [
     10,
@@ -250,11 +304,17 @@
     "sh-dermatology-18",
     "b12-p218a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Clinical photograph, hand"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 29-year-old man has three small psoriatic plaques on the elbows, covering about 1% of his body. His joints and nails are normal. What is the most appropriate first treatment?",
+   "stem": "A 29-year-old man has had the lesion shown on one elbow for five months. There is one small similar lesion on the other elbow. His joints and nails are normal. What is the most appropriate first treatment?",
    "correct": "Topical steroid with calcipotriol",
    "wrong": [
     {
@@ -270,7 +330,7 @@
      "why": "This suits seborrheic dermatitis, not thick plaques on the elbows."
     }
    ],
-   "why": "Small localized plaques are treated topically. Options are corticosteroids, vitamin D analogues such as calcipotriol, coal tar and salicylic acid. Phototherapy, systemic drugs and biologics are kept for more extensive disease.",
+   "why": "The photograph shows a localized plaque with silvery scale at the elbow: psoriasis vulgaris. Small localized plaques are treated topically. Options are corticosteroids, vitamin D analogues such as calcipotriol, coal tar and salicylic acid. Phototherapy, systemic drugs and biologics are kept for more extensive disease.",
    "key": "Psoriasis ladder: topical, then phototherapy, then systemic, then biologic.",
    "slides": [
     22,
@@ -279,11 +339,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008b",
+     "cap": "Clinical photograph, elbow"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 52-year-old man has plaque psoriasis over 25% of his body. Topical treatment and a full course of narrowband UVB have failed. Liver and kidney tests are normal. Which oral drug is a suitable next treatment?",
+   "stem": "A 52-year-old man has had the skin disease shown for ten years. His back and limbs look the same. Topical treatment and a full course of narrowband UVB have failed. Liver and kidney tests are normal. Which oral drug is a suitable next treatment?",
    "correct": "Methotrexate",
    "wrong": [
     {
@@ -299,7 +365,7 @@
      "why": "It is an antifungal for tinea capitis and has no effect on psoriasis."
     }
    ],
-   "why": "Extensive psoriasis that fails topical treatment and phototherapy needs a systemic drug. The classic choices are methotrexate, cyclosporine and acitretin. Biologics are a later or alternative step.",
+   "why": "The photograph shows many well-demarcated red scaly plaques over a large area: extensive plaque psoriasis. When topical treatment and phototherapy fail, a systemic drug is needed. The classic choices are methotrexate, cyclosporine and acitretin. Biologics are a later or alternative step.",
    "key": "Systemic psoriasis drugs: methotrexate, cyclosporine, acitretin. Not prednisolone.",
    "slides": [
     13,
@@ -309,7 +375,13 @@
    "past": [
     "b12-p235c-2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Clinical photograph, trunk"
+    }
+   ]
   },
   {
    "n": 11,
@@ -395,7 +467,7 @@
   },
   {
    "n": 14,
-   "stem": "A 31-year-old woman with psoriasis scratches her forearm on a thorn bush. Ten days later a line of red scaly papules appears exactly along the scratch. What best explains this?",
+   "stem": "A 31-year-old man with a chronic skin disease scratched his forearm on a thorn bush. Ten days later the lesions shown appeared along the scratch. They are not painful. What best explains this?",
    "correct": "Isomorphic response to trauma",
    "wrong": [
     {
@@ -411,7 +483,7 @@
      "why": "This gives a ring that spreads outwards, not a line along the scratch."
     }
    ],
-   "why": "Typical lesions of a disease that appear at a site of injury are the Koebner phenomenon, also named the isomorphic response. Psoriasis is a classic example, and trauma is one of its triggers.",
+   "why": "The photograph shows red scaly plaques in a straight line, with a few separate round plaques nearby. Typical lesions of a disease at a site of injury are the Koebner phenomenon, also named the isomorphic response. Psoriasis is a classic example, and trauma is one of its triggers.",
    "key": "Koebner phenomenon = isomorphic response = psoriasis at the site of injury.",
    "slides": [
     3,
@@ -419,8 +491,122 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Clinical photograph, forearm"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "A 39-year-old woman with scaly plaques on her elbows has a new painless spot under one fingernail. It is shown in the picture. She had no injury. What is the sign marked by the arrow?",
+   "correct": "Oil drop sign",
+   "wrong": [
+    {
+     "t": "Splinter haemorrhage",
+     "why": "This is a thin dark red line along the length of the nail."
+    },
+    {
+     "t": "Beau line",
+     "why": "This is a transverse groove across the whole nail after a severe illness."
+    },
+    {
+     "t": "Nail pitting",
+     "why": "These are many tiny holes in the surface of the nail plate."
+    }
+   ],
+   "why": "The photograph shows a round salmon to yellow-brown spot seen through the nail plate. This is the oil drop sign. It is a feature of nail psoriasis, together with pitting, onycholysis and subungual hyperkeratosis.",
+   "key": "Round salmon-brown spot under the nail = oil drop = psoriasis.",
+   "slides": [
+    15,
+    16
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p229b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s016c",
+     "cap": "Clinical photograph, fingernail"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 46-year-old woman has had the lesions shown on both palms and both soles for five months. She has no fever, and the rest of her skin is clear. Repeated cultures and fungal tests of the fluid are negative. Which diagnosis is most likely?",
+   "correct": "Palmoplantar pustular psoriasis",
+   "wrong": [
+    {
+     "t": "Generalized pustular psoriasis",
+     "why": "It gives sheets of pustules over the trunk and limbs, usually with fever."
+    },
+    {
+     "t": "Dermatophyte infection of the palms",
+     "why": "Fungal tests would be positive, and it often affects one hand with dry scale."
+    },
+    {
+     "t": "Impetiginized contact dermatitis",
+     "why": "It gives itchy vesicles and honey-coloured crusts, and cultures grow bacteria."
+    }
+   ],
+   "why": "The photograph shows yellow pustules of different ages and brown dried spots on red skin of the palm. Sterile pustules limited to palms and soles are the palmoplantar variant of pustular psoriasis. The other variant is generalized.",
+   "key": "Sterile pustules: palms and soles only = palmoplantar; whole skin + fever = generalized.",
+   "slides": [
+    9,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Clinical photograph, palm"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 41-year-old woman has had the scalp lesion shown for two years. It extends beyond the hairline. She also has pitted fingernails. She has no hair loss, and her nasolabial folds are clear. What is the most likely diagnosis?",
+   "correct": "Psoriasis",
+   "wrong": [
+    {
+     "t": "Seborrheic dermatitis",
+     "why": "It gives greasy yellow scale with ill-defined redness, often also in the nasolabial folds."
+    },
+    {
+     "t": "Tinea capitis",
+     "why": "It gives patches of broken or lost hair, mostly in children."
+    },
+    {
+     "t": "Atopic dermatitis",
+     "why": "It gives itchy ill-defined eczema, mostly in the flexures."
+    }
+   ],
+   "why": "The photograph shows a sharply demarcated pink plaque with silvery-white scale along the hairline behind the ear. The scalp is one of the favourite sites of psoriasis. The sharp border, silvery scale and nail pitting separate it from seborrheic dermatitis.",
+   "key": "Sharp silvery plaque passing the hairline + nail pits = scalp psoriasis.",
+   "slides": [
+    8,
+    10,
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235a-1",
+    "b12-p235a-3"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008d",
+     "cap": "Clinical photograph, scalp behind the ear"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 17
 }

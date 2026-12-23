@@ -92,7 +92,13 @@
    "past": [
     "sh-colorectal-and-hepatobiliary-surgery-03"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s042a",
+     "cap": "Lateral internal sphincterotomy: only the internal sphincter is cut, away from the fissure"
+    }
+   ]
   },
   {
    "n": 4,
@@ -360,11 +366,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s057a",
+     "cap": "Goodsall's rule: posterior openings have curved tracts, anterior openings straight tracts"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "MRI is done in a 37-year-old man with a perianal fistula. The tract starts at the dentate line, passes through both the internal and the external sphincter below the puborectalis, and crosses the ischioanal fat to reach the skin. Which type of fistula is this?",
+   "stem": "A 37-year-old man has pus coming from a small opening beside the anus. MRI maps the tract, and the black line in the drawing shows its course from the dentate line to the skin. Which type of fistula is this?",
    "correct": "Transsphincteric",
    "wrong": [
     {
@@ -380,7 +392,7 @@
      "why": "This runs outside both sphincters from the rectum above the levator."
     }
    ],
-   "why": "The type is named by the relation of the tract to the sphincter muscles. A tract that goes through both sphincters is transsphincteric. The relation to the puborectalis matters because it shows how much muscle would be cut at surgery.",
+   "why": "In the drawing the tract starts at the dentate line, goes through the internal and then the external sphincter below the puborectalis, and runs down to the skin. A tract that crosses both sphincters is transsphincteric. The relation to the puborectalis matters because it shows how much muscle would be cut at surgery.",
    "key": "Between the sphincters = inter; through both = trans; over puborectalis = supra; from the rectum outside all = extra.",
    "slides": [
     54,
@@ -390,7 +402,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Drawing of the anal canal in coronal section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055b",
+     "cap": "A intersphincteric, B transsphincteric, C suprasphincteric, D extrasphincteric"
+    }
+   ]
   },
   {
    "n": 14,
@@ -478,7 +502,156 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "past": [],
+   "note": "",
+   "stem": "A 48-year-old man with fever has deep throbbing pain beside the anus. The drawing shows the possible sites of pus in green. His collection is the large green area, lateral to the external sphincter. What is this abscess called?",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Drawing of the anal canal, half of a coronal section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s046b",
+     "cap": "The four sites of anorectal abscess"
+    }
+   ],
+   "correct": "Ischioanal abscess",
+   "wrong": [
+    {
+     "t": "Perianal abscess",
+     "why": "This is a small superficial collection just under the skin at the anal verge."
+    },
+    {
+     "t": "Supralevator abscess",
+     "why": "This lies above the levator ani muscle; the large area here is below it."
+    },
+    {
+     "t": "Intersphincteric abscess",
+     "why": "This is the thin green area between the internal and external sphincters."
+    }
+   ],
+   "why": "The large green area fills the fat lateral to the external sphincter and below the levator ani, which is the ischioanal space. All anorectal abscesses start from a blocked anal gland, and pus then spreads to one of four sites. All of them need incision and drainage.",
+   "key": "Under the skin = perianal; between sphincters = intersphincteric; lateral fat = ischioanal; above levator = supralevator.",
+   "slides": [
+    45,
+    46,
+    49
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 18,
+   "past": [],
+   "note": "",
+   "stem": "During anoscopy in a 55-year-old man, a biopsy is taken from the zone marked by the short double-headed arrow (its label is covered). Which lining is expected in this zone?",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Drawing of the anal canal in coronal section"
+    }
+   ],
+   "correct": "A mixture of columnar, transitional and squamous cells",
+   "wrong": [
+    {
+     "t": "Only squamous cells with hair follicles and sweat glands",
+     "why": "This is the skin outside the anal verge, below the marked zone."
+    },
+    {
+     "t": "Only columnar cells like those of the upper rectum",
+     "why": "Pure columnar mucosa lies higher, above the marked zone."
+    },
+    {
+     "t": "Only squamous cells without hair or sweat glands",
+     "why": "This is the anoderm, which lies below the dentate line."
+    }
+   ],
+   "why": "The short arrow marks the strip just above the dentate line. This is the anal transitional zone, 6-12 mm long. The change from columnar to squamous epithelium is gradual here, so columnar, transitional or squamous cells may all be found.",
+   "key": "Above the zone = columnar; 6-12 mm above the dentate line = transitional zone; below the dentate line = squamous.",
+   "slides": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "The drawing shows an office procedure in three steps, A to C. No anaesthesia is needed because it is done above the dentate line. Which patient is the best candidate for it?",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Drawing of an office procedure, steps A to C"
+    }
+   ],
+   "correct": "Bleeding grade II haemorrhoids after a failed diet change",
+   "wrong": [
+    {
+     "t": "Chronic posterior anal fissure after failed topical nitrate",
+     "why": "This needs lateral internal sphincterotomy; a band beside a fissure would be very painful."
+    },
+    {
+     "t": "Fluctuant perianal swelling with fever for three days",
+     "why": "This is an abscess and needs incision and drainage."
+    },
+    {
+     "t": "Low perianal fistula with an opening at the skin",
+     "why": "This is treated by fistulotomy or a sphincter-saving method, not by this procedure."
+    }
+   ],
+   "why": "The drawing shows an instrument that pulls the internal haemorrhoid in and releases a tight ring at its base. This is rubber band ligation, the first office treatment listed. It is used for internal haemorrhoids that still bleed or prolapse after dietary and lifestyle change.",
+   "key": "Rubber band ligation: office treatment of internal haemorrhoids, placed above the dentate line.",
+   "slides": [
+    74,
+    75,
+    76
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 20,
+   "past": [],
+   "note": "",
+   "stem": "A 51-year-old man with prolapsing haemorrhoids is prepared for theatre. The instrument shown is the main device for the planned operation. Which operation will he have?",
+   "pics": [
+    {
+     "f": "s080a",
+     "cap": "Surgical instrument"
+    }
+   ],
+   "correct": "Circular stapled anoplasty",
+   "wrong": [
+    {
+     "t": "Ferguson haemorrhoidectomy",
+     "why": "This closed technique uses a scalpel or scissors and sutures the wound."
+    },
+    {
+     "t": "Milligan-Morgan haemorrhoidectomy",
+     "why": "This open technique cuts out the haemorrhoids and leaves the wounds open."
+    },
+    {
+     "t": "Whitehead haemorrhoidectomy",
+     "why": "This older operation removes a ring of mucosa by hand and sutures the edge."
+    }
+   ],
+   "why": "The picture shows a circular stapler with a cone-shaped head and a firing handle. It is used for stapled anoplasty (also called stapled haemorrhoidopexy). It is passed through the anal canal and joins the mucosa with a ring of staples.",
+   "key": "Circular stapler = stapled anoplasty; open wound = Milligan-Morgan; closed wound = Ferguson.",
+   "slides": [
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "tag": "high-yield"
   }
  ],
- "max_n": 16
+ "max_n": 20
 }

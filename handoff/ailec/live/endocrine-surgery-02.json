@@ -65,7 +65,7 @@
   },
   {
    "n": 3,
-   "stem": "Four hours after a thyroidectomy, a 48-year-old woman is restless and short of breath. Her neck is tense and swollen under the dressing, and she has stridor. Oxygen saturation is 89%. What should be done first?",
+   "stem": "Four hours after a thyroidectomy, a 48-year-old man is restless and short of breath, and he has stridor. Oxygen saturation is 89%. His neck is shown, and it feels tense. What should be done first?",
    "correct": "Open the wound at the bedside",
    "wrong": [
     {
@@ -73,7 +73,7 @@
      "why": "The diagnosis is clinical; imaging wastes time while the airway is closing."
     },
     {
-     "t": "Take her to the operating room",
+     "t": "Take him to the operating room",
      "why": "This is the second step, for proper hemostasis, after the clot has been released at the bedside."
     },
     {
@@ -81,14 +81,20 @@
      "why": "Hypocalcemia can cause laryngospasm, but it comes later and does not give a tense neck."
     }
    ],
-   "why": "A tense swelling with breathlessness soon after surgery is a hematoma. It causes venous engorgement, tracheal compression and laryngeal edema. The clot is evacuated at the bedside at once, and then the patient goes to the operating room to stop the bleeding.",
+   "why": "The picture shows a full, swollen neck with bruising above the fresh wound. With breathlessness soon after surgery this is a hematoma. It causes venous engorgement, tracheal compression and laryngeal edema. The clot is evacuated at the bedside at once, and then the patient goes to the operating room to stop the bleeding.",
    "key": "Post-thyroidectomy neck hematoma: open at bedside first, then theatre.",
    "slides": [
     31
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Front of the neck after the operation"
+    }
+   ]
   },
   {
    "n": 4,
@@ -101,14 +107,14 @@
     },
     {
      "t": "Rapid drop in thyroid hormone after gland removal",
-     "why": "Hypothyroidism appears over weeks and does not cause a positive Chvostek sign."
+     "why": "Hypothyroidism appears over weeks and does not cause spasm of the hand."
     },
     {
      "t": "Stretching of one recurrent laryngeal nerve",
      "why": "This causes a hoarse, breathy voice, and her voice is normal."
     }
    ],
-   "why": "Perioral and fingertip tingling with a positive Chvostek sign is hypocalcemia. It follows removal of the parathyroid glands or infarction from damage to their end arteries. Most cases appear 2-5 days after surgery and are treated with oral or IV calcium.",
+   "why": "Twitching of the face when you tap in front of the ear is Chvostek sign. With perioral and fingertip tingling this is hypocalcemia. It follows removal of the parathyroid glands or infarction from damage to their end arteries. Most cases appear 2-5 days after surgery and are treated with oral or IV calcium.",
    "key": "Tingling 2-5 days after thyroidectomy = hypocalcemia from parathyroid damage; give calcium.",
    "slides": [
     30
@@ -330,7 +336,7 @@
   },
   {
    "n": 12,
-   "stem": "A 38-year-old woman has weight loss, tremor and a pulse of 112/min. There are no eye signs. A 3 cm lump is felt in the left lobe. TSH is suppressed. The radioiodine scan shows strong uptake in the lump and almost none in the rest of the gland. What is the diagnosis?",
+   "stem": "A 38-year-old woman has weight loss, tremor and a pulse of 112/min. There are no eye signs. A 3 cm lump is felt in the left lobe. TSH is suppressed. Her radioiodine scan is shown. What is the diagnosis?",
    "correct": "Solitary toxic nodule",
    "wrong": [
     {
@@ -346,7 +352,7 @@
      "why": "It can release hormone and cause thyrotoxicosis, but it does not make one hot lump."
     }
    ],
-   "why": "She has hyperthyroidism with a single palpable lump. One hot area with the rest of the gland switched off means that this nodule makes hormone by itself and has suppressed TSH. The scan is the test that separates the causes of hyperthyroidism.",
+   "why": "The scan shows one very bright area in the left lobe, and the right lobe is hardly seen. This nodule makes hormone by itself and has suppressed TSH, so the rest of the gland is switched off. The scan is the test that separates the causes of hyperthyroidism.",
    "key": "One hot nodule, the rest suppressed = solitary toxic nodule.",
    "slides": [
     15,
@@ -357,7 +363,13 @@
     "b4-p024c-214",
     "b4-p026a-66"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Radioiodine scan of the neck, four views"
+    }
+   ]
   },
   {
    "n": 13,
@@ -420,7 +432,7 @@
   },
   {
    "n": 15,
-   "stem": "A 12-year-old boy has a smooth, round 2 cm swelling in the midline of the neck, just below the hyoid bone. It moves up when he puts out his tongue. Ultrasound shows a cyst and a normal thyroid gland. Which treatment is most suitable?",
+   "stem": "A 29-year-old man has a painless swelling in the neck, shown in the picture. It is smooth and soft, and it moves up when he puts out his tongue. Ultrasound shows a cyst and a normal thyroid gland. Which treatment is most suitable?",
    "correct": "Sistrunk operation",
    "wrong": [
     {
@@ -436,7 +448,7 @@
      "why": "Leaving the tract through the hyoid behind leads to recurrence."
     }
    ],
-   "why": "The thyroid descends from the foramen caecum of the tongue, and the thyroglossal duct passes close to the hyoid bone. A remaining part of the duct forms a midline cyst that moves with the tongue. The Sistrunk operation removes the cyst together with its tract and the middle of the hyoid.",
+   "why": "The picture shows a rounded swelling at the front of the neck, just below the level of the hyoid. A swelling here that moves with the tongue is a thyroglossal cyst, because the duct runs from the foramen caecum of the tongue past the hyoid. The Sistrunk operation removes the cyst together with its tract and the middle of the hyoid.",
    "key": "Midline cyst moving with the tongue = thyroglossal cyst: Sistrunk operation.",
    "slides": [
     7,
@@ -445,11 +457,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "The slide spells it 'Sistruck'; the correct name is Sistrunk."
+   "note": "The slide spells it 'Sistruck'; the correct name is Sistrunk.",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Front of the neck, chin at the top"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 59-year-old man has had a multinodular goiter for years. He now has breathlessness when lying flat and difficulty swallowing. The neck veins become distended when he raises both arms. CT shows the goiter extending behind the sternum and narrowing the trachea. He is euthyroid. What is the best treatment?",
+   "stem": "A 69-year-old man has had the neck swelling shown for years. He now has breathlessness when lying flat and difficulty swallowing. The neck veins become distended when he raises both arms. CT shows that the gland extends behind the sternum and narrows the trachea. He is euthyroid. What is the best treatment?",
    "correct": "Total thyroidectomy",
    "wrong": [
     {
@@ -465,7 +483,7 @@
      "why": "They help to prevent endemic goiter but do not shrink a large nodular goiter."
     }
    ],
-   "why": "The goiter is compressing the trachea, esophagus and great veins. Compression and suspicion of cancer are the two reasons for surgery in goiter. Medical options such as iodine, thyroxine and radioiodine are usually not effective.",
+   "why": "The picture shows a large nodular goiter that reaches down to the sternum. It is compressing the trachea, esophagus and great veins. Compression and suspicion of cancer are the two reasons for surgery in goiter. Medical options such as iodine, thyroxine and radioiodine are usually not effective.",
    "key": "Goiter with compression or suspicion of cancer = thyroidectomy.",
    "slides": [
     10,
@@ -475,7 +493,13 @@
    "past": [
     "b4-p019e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Right side of the neck and upper chest"
+    }
+   ]
   },
   {
    "n": 17,
@@ -534,7 +558,111 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "After a thyroid lobectomy, a 44-year-old singer wakes up with a hoarse, breathy voice, but she breathes normally. The back of the pharynx and the thyroid are shown in the drawing. A structure whose name is covered by a black box was injured on one side. Where will the vocal cord on that side be found?",
+   "correct": "Fixed in the paramedian position",
+   "wrong": [
+    {
+     "t": "Moving normally but without tension",
+     "why": "This is injury of the external branch of the superior laryngeal nerve: weak voice, no high notes."
+    },
+    {
+     "t": "Fixed far out in full abduction",
+     "why": "The cord does not rest in a wide open position after an injury of this nerve."
+    },
+    {
+     "t": "Fixed against the other cord in spasm",
+     "why": "Spasm of the larynx comes from low calcium and affects both sides, with stridor."
+    }
+   ],
+   "why": "The covered labels point to the yellow nerves that run up beside the trachea and esophagus: the recurrent laryngeal nerves. Injury on one side leaves the cord in the paramedian position and the voice is hoarse and breathy. Injury on both sides blocks the airway.",
+   "key": "One RLN injured = hoarse, breathy voice. Both injured = airway obstruction.",
+   "slides": [
+    3,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s003a",
+     "cap": "Drawing of the thyroid region seen from behind"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 57-year-old woman had pressure symptoms from a neck swelling for 10 years. She was euthyroid. The whole thyroid gland was removed and is shown. What was the most likely disease?",
+   "correct": "Multinodular goiter",
+   "wrong": [
+    {
+     "t": "Diffuse toxic goiter",
+     "why": "In Graves' disease the gland is enlarged evenly with a smooth surface, and she would be hyperthyroid."
+    },
+    {
+     "t": "Solitary follicular nodule",
+     "why": "Only one lump in one lobe is expected, and the rest of the gland would look normal."
+    },
+    {
+     "t": "Riedel's thyroiditis",
+     "why": "This gland is hard and white, and the fibrosis sticks to the muscles around it."
+    }
+   ],
+   "why": "The specimen shows two very large lobes joined by the isthmus, with many round nodules of different size on the surface. This is a multinodular goiter. Surgery is done for compression or for suspicion of cancer.",
+   "key": "Both lobes large with many nodules = multinodular goiter; operate for compression or suspicion of cancer.",
+   "slides": [
+    11,
+    12,
+    14,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Thyroidectomy specimen"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A surgeon draws the front of the trachea after a thyroid operation to explain it to a patient. The dotted ovals are thyroid tissue, and the black dots are the parathyroid glands. Which operation was done?",
+   "correct": "Subtotal thyroidectomy",
+   "wrong": [
+    {
+     "t": "Total thyroidectomy",
+     "why": "No thyroid tissue would be left; only the parathyroid glands would remain."
+    },
+    {
+     "t": "Thyroid lobectomy",
+     "why": "One complete lobe would remain on one side, and the other side would be empty."
+    },
+    {
+     "t": "Isthmusectomy alone",
+     "why": "Both complete lobes would remain, with only the bridge between them removed."
+    }
+   ],
+   "why": "A small piece of thyroid is left on both sides of the trachea, beside the parathyroid glands. This is a subtotal thyroidectomy. The remnant protects the parathyroids, but thyroid function must still be checked 4-6 weeks after surgery.",
+   "key": "Total = nothing left; subtotal = remnant on both sides; lobectomy = one whole lobe left.",
+   "slides": [
+    28,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Drawing of the larynx and trachea after the operation"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 21
 }

@@ -35,7 +35,7 @@
   },
   {
    "n": 2,
-   "stem": "A 38-year-old woman had a catheter passed from her groin into both uterine arteries and small particles were injected. Three months later her fibroids are smaller and her periods are lighter. How did this treatment shrink the fibroids?",
+   "stem": "A 38-year-old woman with heavy periods is treated by a radiologist. The angiogram at the start of the treatment is shown. Small particles are then injected through the catheters into both uterine arteries. How does this treatment make her pelvic mass smaller?",
    "correct": "Selective block of their arterial supply",
    "wrong": [
     {
@@ -51,7 +51,7 @@
      "why": "This is myomectomy; in UAE the fibroid stays in place and shrinks."
     }
    ],
-   "why": "Particles were injected into the uterine arteries, so the mechanism is vascular. UAE treats leiomyomas by selectively blocking the blood vessels that feed them. Without blood flow, the fibroid shrinks.",
+   "why": "The angiogram shows a large round mass in the pelvis, full of dark twisted arteries: a fibroid with a rich blood supply. Uterine artery embolisation treats leiomyomas by selectively blocking the vessels that feed them. Without blood flow, the fibroid shrinks.",
    "key": "UAE = selective embolisation of the arteries feeding the fibroid.",
    "slides": [
     22,
@@ -61,32 +61,38 @@
    "past": [
     "pr-rad1-p003-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Pelvic angiogram"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 27-year-old man has a pelvic fracture after a car crash. CT angiography shows contrast leaking from a branch of the internal iliac artery. The interventional radiologist places coils in this branch. What is the purpose of this step?",
-   "correct": "To occlude the injured vessel on purpose",
+   "stem": "A 38-year-old woman has chronic pelvic pain from a wide left ovarian vein with backward flow. The X-ray at the end of her treatment is shown. What is the purpose of the dark material on the left side of her abdomen?",
+   "correct": "To occlude the abnormal vessel on purpose",
    "wrong": [
     {
-     "t": "To widen the lumen of the injured vessel",
-     "why": "Widening a vessel is the aim of angioplasty and would make this bleeding worse."
-    },
-    {
-     "t": "To dissolve clot inside the injured vessel",
-     "why": "Clot dissolving is thrombolysis, which is dangerous in a bleeding trauma patient."
+     "t": "To widen the lumen of the abnormal vessel",
+     "why": "Widening is the aim of angioplasty or a stent, and it would make the backward flow worse."
     },
     {
      "t": "To improve the contrast in the next images",
-     "why": "Coils are a treatment; contrast medium, not coils, improves the images."
+     "why": "The material is a treatment and stays in the body; contrast medium is what improves the images."
+    },
+    {
+     "t": "To dissolve clot inside the abnormal vessel",
+     "why": "Clot is dissolved with thrombolytic drugs; this material makes the vessel clot."
     }
    ],
-   "why": "The leak of contrast means active arterial bleeding. Coils are embolic material. Embolisation blocks a vessel intentionally to control a disease process, here bleeding from a traumatic arterial injury.",
-   "key": "Embolisation = intentional vessel occlusion, for example to stop bleeding.",
+   "why": "The X-ray shows a long column of metal coils inside the left ovarian vein. Coils are embolic material. Embolisation blocks a vessel intentionally to control a disease process: here backward flow, in other patients bleeding from a mesenteric or injured artery.",
+   "key": "Embolisation = intentional vessel occlusion, for example to stop bleeding or backward flow.",
    "slides": [
     18,
     19,
-    20
+    21
    ],
    "tag": "asked",
    "past": [
@@ -94,7 +100,13 @@
     "pr-rad1-p008-q20",
     "b12-p010b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "X-ray (fluoroscopy) of the abdomen and pelvis after the procedure"
+    }
+   ]
   },
   {
    "n": 4,
@@ -129,7 +141,7 @@
   },
   {
    "n": 5,
-   "stem": "A 66-year-old smoker has right buttock and thigh pain on walking. Angiography shows a short atherosclerotic narrowing of the right common iliac artery. A wire is passed across the narrowing and a balloon is inflated to widen it. What is this technique called?",
+   "stem": "A 66-year-old smoker has right buttock and thigh pain on walking. Two pictures from his treatment are shown. In the left one the upper arrow marks the abnormal part of the artery. In the right one the arrowheads mark a device that was opened there. What is this technique called?",
    "correct": "Angioplasty",
    "wrong": [
     {
@@ -145,7 +157,7 @@
      "why": "Thrombectomy removes a clot from a blocked vessel, not an atherosclerotic narrowing."
     }
    ],
-   "why": "Balloon dilatation of an atherosclerotic vessel is angioplasty. It is used mainly in coronary and peripheral vascular disease. A metal stent can then be placed to hold the lumen open.",
+   "why": "The left picture shows a short stenosis of the common iliac artery with a wire passed through it. The right picture shows a balloon inflated at the same place. Balloon dilatation of an atherosclerotic vessel is angioplasty. A metal stent can then be placed to hold the lumen open.",
    "key": "Balloon opens = angioplasty; metal mesh holds open = stenting; plaque removed = atherectomy.",
    "slides": [
     9,
@@ -157,11 +169,23 @@
    "past": [
     "b12-p274a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Angiograms before and during the treatment"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s011b",
+     "cap": "Left: the stenosis. Right: the inflated balloon catheter"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 71-year-old woman has sudden left-sided weakness. CT angiography shows a clot blocking the right middle cerebral artery. A device is passed from the groin, traps the clot and pulls it out, and the artery fills again. Which procedure was done?",
+   "stem": "A 71-year-old woman has sudden left-sided weakness. CT angiography shows a blocked right middle cerebral artery. A device is passed from the groin into this artery and then pulled out. The device after removal is shown. Which procedure was done?",
    "correct": "Thrombectomy",
    "wrong": [
     {
@@ -177,7 +201,7 @@
      "why": "This blocks a vessel on purpose, which would make the ischaemia worse."
     }
    ],
-   "why": "The device removed a clot from a blocked artery and flow returned. That is thrombectomy: removal of a thrombus or embolus to re-establish blood flow.",
+   "why": "The picture shows a wire mesh with a dark red clot caught inside it. The clot was removed from the blocked artery so that blood can flow again. That is thrombectomy: removal of a thrombus or embolus to re-establish blood flow.",
    "key": "Remove the clot, restore the flow = thrombectomy.",
    "slides": [
     27,
@@ -185,11 +209,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "The device after removal"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 52-year-old woman has a sudden severe headache. Catheter angiography shows a round outpouching from an intracranial artery with a narrow neck. The team chooses to treat it from inside the vessel. What should be placed in the outpouching?",
+   "stem": "A 52-year-old woman has a sudden severe headache. The angiogram of her brain arteries is shown. The team chooses to treat the lesion marked with the red star from inside the vessel. What should be placed in it?",
    "correct": "Prothrombotic metal coils",
    "wrong": [
     {
@@ -205,7 +235,7 @@
      "why": "Cement is used in vertebroplasty to stabilise a fractured vertebra."
     }
    ],
-   "why": "The angiogram describes a cerebral aneurysm. In coil embolisation, coils are released inside the aneurysm. They cause clotting and seal it off from the circulation.",
+   "why": "The angiogram shows a dark sac that bulges from the side of a brain artery: a cerebral aneurysm. In coil embolisation, coils are released inside the aneurysm. They cause clotting and seal it off from the circulation.",
    "key": "Brain aneurysm treated from inside = coils that clot and seal the sac.",
    "slides": [
     13,
@@ -213,11 +243,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Cerebral angiogram"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s014b",
+     "cap": "Left: before treatment. Right: the sac is filled with coils and no longer fills with blood"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 72-year-old hypertensive smoker has a 5.8 cm infrarenal abdominal aortic aneurysm with suitable anatomy. He has severe COPD. Through both groins, a stent graft is opened inside the aorta and extends into both iliac arteries. What is this procedure?",
+   "stem": "A 72-year-old hypertensive smoker with severe COPD has a pulsating mass. He is treated through both groins. Angiograms before (A) and after (B) the treatment are shown. What is this procedure?",
    "correct": "EVAR",
    "wrong": [
     {
@@ -233,7 +275,7 @@
      "why": "This stent joins the portal and hepatic veins to treat portal hypertension."
     }
    ],
-   "why": "The aneurysm is in the abdominal aorta and it was repaired from inside the vessel. This is endovascular aortic aneurysm repair (EVAR). The stent may go down into the iliac arteries, depending on how far the aneurysm extends.",
+   "why": "Picture A shows a very large aneurysm of the abdominal aorta, below the renal arteries. Picture B shows a metal stent graft that goes from the aorta into both iliac arteries. This is endovascular aortic aneurysm repair (EVAR). How far the stent goes down depends on the extent of the aneurysm.",
    "key": "Abdominal aortic aneurysm + stent graft through the groin = EVAR.",
    "slides": [
     15,
@@ -243,11 +285,17 @@
    "past": [
     "b12-p049d-13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Angiograms before (A) and after (B) the treatment"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 60-year-old man has a large aneurysm of the descending aorta that starts just after the left subclavian artery. The surgeon and the radiologist decide on a stent graft placed through the femoral artery. Which procedure is planned?",
+   "stem": "A 60-year-old man has a large aneurysm of the aorta. It is treated through the femoral artery. The angiogram at the end of the procedure is shown. Which procedure was done?",
    "correct": "Thoracic endovascular repair",
    "wrong": [
     {
@@ -263,7 +311,7 @@
      "why": "Balloon dilatation opens a narrowed vessel; an aneurysm is already too wide."
     }
    ],
-   "why": "The disease is in the descending thoracic aorta, beyond the left subclavian artery. A stent graft placed there from the groin is thoracic endovascular aortic repair (TEVAR). It gives the blood a new channel and excludes the aneurysm.",
+   "why": "The picture shows a metal stent graft that starts in the aortic arch and runs down in the chest, in the descending thoracic aorta. This is thoracic endovascular aortic repair (TEVAR). The graft gives the blood a new channel and excludes the aneurysm.",
    "key": "Descending thoracic aorta = TEVAR; abdominal aorta = EVAR.",
    "slides": [
     17
@@ -273,11 +321,17 @@
     "b12-p007a-1",
     "b12-p255b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Angiogram at the end of the procedure"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 68-year-old woman had a deep vein thrombosis and cannot take anticoagulants because of a recent brain bleed. An abdominal X-ray later shows a thin metal umbrella-like device just to the right of the lumbar spine. What is the purpose of this device?",
+   "stem": "A 68-year-old woman had a deep vein thrombosis and cannot take anticoagulants because of a recent brain bleed. Her abdominal X-ray after a procedure is shown. What is the purpose of the device marked by the arrow?",
    "correct": "To lower the risk of massive pulmonary embolism",
    "wrong": [
     {
@@ -293,7 +347,7 @@
      "why": "Bleeding arteries are closed with coils, gelfoam or glue."
     }
    ],
-   "why": "An umbrella-like device in the position of the inferior vena cava is an IVC filter. It stops large emboli from the legs from reaching the lungs. It is used when anticoagulation is contraindicated or fails.",
+   "why": "The X-ray shows a thin, umbrella-like metal device just to the right of the lumbar spine, where the inferior vena cava lies. This is an IVC filter. It stops large emboli from the legs from reaching the lungs. It is used when anticoagulation is contraindicated or fails.",
    "key": "Umbrella-like device right of the lumbar spine = IVC filter, prevents massive PE.",
    "slides": [
     25,
@@ -304,11 +358,85 @@
     "b12-p047h",
     "b4-p086e"
    ],
-   "note": "The slide text says the filter breaks large emboli into smaller pieces. Its main action is to trap them, as the figure on the next slide says (prevents passage of large emboli to the lungs)."
+   "note": "The slide text says the filter breaks large emboli into smaller pieces. Its main action is to trap them, as the figure on the next slide says (prevents passage of large emboli to the lungs).",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Abdominal X-ray"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 47-year-old woman is receiving chemotherapy for colon cancer. A device was placed under image guidance some months ago. She feels well. Her chest X-ray is shown. Which device is seen in the right upper chest?",
+   "correct": "Implanted venous port",
+   "wrong": [
+    {
+     "t": "Cardiac pacemaker box",
+     "why": "It is larger, holds a battery and has wires that end in the heart."
+    },
+    {
+     "t": "Pigtail chest drain",
+     "why": "It is a tube that comes out through the chest wall and has a curl in the pleural space."
+    },
+    {
+     "t": "Tunnelled dialysis line",
+     "why": "It is a thick tube that comes out through the skin; it has no round chamber under the skin."
+    }
+   ],
+   "why": "The X-ray shows a small round chamber under the skin of the right chest, joined to a thin tube that goes to a central vein. This is a venous port. Ports and tunnelled lines are placed under image guidance for long-term drugs such as chemotherapy, antibiotics and parenteral nutrition.",
+   "key": "Small round chamber under the skin + thin line to a central vein = venous port.",
+   "slides": [
+    33,
+    35
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 58-year-old man has a tube placed under image guidance. He goes home with the tube in place. His chest X-ray is shown. The tube crosses the right clavicle and then runs down beside the spine. What is it used for?",
+   "correct": "Long-term central venous access",
+   "wrong": [
+    {
+     "t": "Drainage of air from the pleura",
+     "why": "A chest drain lies at the edge of the lung, in the pleural space, not beside the spine."
+    },
+    {
+     "t": "Feeding into the stomach",
+     "why": "A nasogastric tube runs in the midline and passes below the diaphragm."
+    },
+    {
+     "t": "Pacing of the right ventricle",
+     "why": "A pacemaker has thin wires and a metal battery box under the skin."
+    }
+   ],
+   "why": "The X-ray shows a tunnelled line: it goes over the right clavicle into the jugular vein and down the superior vena cava to the right atrium. Tunnelled lines are used for haemodialysis, and for long-term antibiotics, chemotherapy and parenteral nutrition.",
+   "key": "Tunnelled line: over the clavicle, into the jugular vein, tip near the right atrium; for long-term treatment.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 55-year-old man with cirrhosis has repeated bleeding from oesophageal varices despite endoscopic treatment. A radiologist enters the right internal jugular vein and places a metal stent inside the liver. Which two vessels does this stent connect?",
+   "stem": "A 55-year-old man with cirrhosis has repeated bleeding from oesophageal varices despite endoscopic treatment. A radiologist enters the right internal jugular vein and makes a new channel inside the liver. The final picture is shown. Which two vessels does the channel connect?",
    "correct": "Portal vein and hepatic vein",
    "wrong": [
     {
@@ -324,7 +452,7 @@
      "why": "This would be an arteriovenous fistula and would not lower portal pressure."
     }
    ],
-   "why": "The case describes TIPS, a transjugular intrahepatic portosystemic shunt, for portal hypertension. The stent joins the portal vein to a hepatic vein. Portal blood then bypasses the liver and the portal pressure falls.",
+   "why": "The picture shows contrast that flows from the wide vein below, through a curved channel in the liver, into the vein above. This is TIPS, a transjugular intrahepatic portosystemic shunt, for portal hypertension. A metal stent joins the portal vein to a hepatic vein. Portal blood then bypasses the liver and the portal pressure falls.",
    "key": "TIPS = metal stent from portal vein to hepatic vein, for portal hypertension.",
    "slides": [
     31,
@@ -332,11 +460,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Contrast study at the end of the procedure"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s032b",
+     "cap": "The channel goes from the left portal branch up to the hepatic vein"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 63-year-old man with cirrhosis has a 7 cm hepatocellular carcinoma that cannot be removed. A catheter is placed in the branch of the hepatic artery that feeds the tumour. Doxorubicin mixed with small particles is injected. Which treatment is this?",
+   "stem": "A 63-year-old man with cirrhosis has a hepatocellular carcinoma that cannot be removed. A radiologist passes a catheter from the groin and takes the picture shown. The tumour will be treated through this same catheter. Which treatment is planned?",
    "correct": "Transcatheter chemoembolisation",
    "wrong": [
     {
@@ -352,7 +492,7 @@
      "why": "TIPS joins two veins to reduce portal pressure and gives no chemotherapy."
     }
    ],
-   "why": "Two things happen together: the tumour's blood supply is blocked and chemotherapy is given directly into it. This is TACE, used for example in liver malignancies.",
+   "why": "The angiogram shows the catheter in the hepatic artery and a dark, round tumour that is fed by one of its branches. Through this artery the doctor blocks the blood supply and gives chemotherapy directly into the tumour. This is TACE, used for example in liver malignancies.",
    "key": "TACE = chemotherapy + embolisation through the artery feeding the tumour.",
    "slides": [
     29,
@@ -360,11 +500,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Angiogram of the liver"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 70-year-old woman has a single 2 cm liver metastasis and is not fit for surgery. Under CT guidance a probe is placed into the lesion and radiofrequency waves are applied. How does this treatment destroy the tumour?",
+   "stem": "A 70-year-old woman has a small liver metastasis (arrow in picture a) and is not fit for surgery. CT images before (a), during (b) and after (c) treatment are shown. Radiofrequency waves are sent through the device in picture b. How does this destroy the tumour?",
    "correct": "It raises the temperature around the probe",
    "wrong": [
     {
@@ -380,7 +526,7 @@
      "why": "Local chemotherapy with embolisation is TACE."
     }
    ],
-   "why": "In radiofrequency ablation, the waves heat the tissue near the probe. The heat kills the tumour in a targeted way. It is used in tumours of the lung, liver, kidney, breast and bone.",
+   "why": "Picture b shows a probe pushed through the skin into the liver lesion. In radiofrequency ablation, the waves heat the tissue near the probe, and the heat kills the tumour in a targeted way. Picture c shows the dark destroyed area (arrows). It is used in tumours of the lung, liver, kidney, breast and bone.",
    "key": "RFA = probe in the tumour + radiofrequency waves = death by heat.",
    "slides": [
     46,
@@ -388,11 +534,85 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "CT of the liver before (a), during (b) and after (c) the treatment"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 64-year-old man who worked with asbestos has weight loss and chest pain. He lies prone in the CT scanner, and the picture shown is taken during a procedure. The arrow marks the lesion. What is the main aim of this procedure?",
+   "correct": "To get tissue for diagnosis",
+   "wrong": [
+    {
+     "t": "To drain infected fluid",
+     "why": "The lesion is solid, and a drain is a curved soft tube, not a straight needle."
+    },
+    {
+     "t": "To heat and kill the tumour",
+     "why": "Ablation is done after the diagnosis is known, and it needs a special probe."
+    },
+    {
+     "t": "To inject bone cement",
+     "why": "Cement is injected into a vertebra; here the needle is in a mass beside the ribs."
+    }
+   ],
+   "why": "The CT shows a straight needle that passes between the ribs into a solid pleural mass. This is a CT-guided biopsy. Most parts of the body can be biopsied under image guidance to get a tissue diagnosis.",
+   "key": "New solid mass + straight needle under CT = image-guided biopsy for tissue diagnosis.",
+   "slides": [
+    37,
+    38
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "CT of the chest, patient lying prone"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 59-year-old man has fever and right lower abdominal pain 8 days after bowel surgery. CT images are shown: A is before the procedure (the arrows mark the lesion), and B, C and D are taken during it. Which procedure was done?",
+   "correct": "Percutaneous drainage",
+   "wrong": [
+    {
+     "t": "Core needle biopsy",
+     "why": "A biopsy needle is taken out after sampling; here a curled tube stays inside."
+    },
+    {
+     "t": "Radiofrequency ablation",
+     "why": "It destroys solid tumours with heat; fever after surgery points to an abscess."
+    },
+    {
+     "t": "Percutaneous gastrostomy",
+     "why": "The tube would lie in the stomach, in the left upper abdomen."
+    }
+   ],
+   "why": "Picture A shows a fluid collection near the right iliac bone. A needle enters it (B), and a tube with a curled end is left inside (C and D). Fever after bowel surgery suggests an abscess. Fluid collections in most parts of the body can be drained under image guidance.",
+   "key": "Collection + fever = image-guided percutaneous drain (pigtail tube stays inside).",
+   "slides": [
+    39,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "CT of the lower abdomen before (A) and during (B-D) the procedure"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A doctor is placing a femoral arterial catheter with the Seldinger technique. The needle is in the artery and the guidewire has been passed through the needle into the lumen. What is the next step?",
+   "stem": "A doctor is placing a femoral arterial catheter with the Seldinger technique. The drawing shows the present step. What is the next step?",
    "correct": "Remove the needle and leave the wire",
    "wrong": [
     {
@@ -408,7 +628,7 @@
      "why": "A balloon is used later, on a catheter, if a narrowing needs angioplasty."
     }
    ],
-   "why": "The order is needle, wire, needle out, catheter. The guidewire keeps the path into the vessel while the needle is removed. The catheter then slides over the wire.",
+   "why": "The drawing shows the needle in the vessel and the guidewire passed through it into the lumen. The order is needle, wire, needle out, catheter. The guidewire keeps the path into the vessel while the needle is removed. The catheter then slides over the wire.",
    "key": "Seldinger: needle in, wire in, needle out, catheter over the wire.",
    "slides": [
     4,
@@ -416,11 +636,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Drawing of the present step"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "All four steps of the Seldinger technique"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 69-year-old man has painless jaundice from a mass in the head of the pancreas. ERCP has failed. Ultrasound shows dilated bile ducts inside the liver. Which image-guided procedure can both show the obstruction and relieve it with a stent?",
+   "stem": "A 69-year-old man has painless jaundice from a mass in the head of the pancreas. ERCP has failed. A radiologist passes a needle through the skin of the right upper abdomen, injects contrast and takes the picture shown. A stent can be placed in the same session. Which procedure is this?",
    "correct": "Percutaneous transhepatic cholangiography",
    "wrong": [
     {
@@ -436,7 +668,7 @@
      "why": "This tube enters the stomach for feeding or decompression, not the biliary tree."
     }
    ],
-   "why": "The problem is biliary obstruction with dilated ducts. In PTC, a needle and wire pass through the liver into the bile ducts. It shows the level of the block and allows dilatation, a stent or a drain in the same session.",
+   "why": "The picture shows wide bile ducts inside the liver that end suddenly: the common duct is blocked. In PTC, a needle and wire pass through the liver into the bile ducts. It shows the level of the block and allows dilatation, a stent or a drain in the same session.",
    "key": "Obstructed bile ducts and ERCP failed = PTC with stent or drain.",
    "slides": [
     53,
@@ -445,11 +677,57 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Contrast study of the right upper abdomen"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055a",
+     "cap": "Next step in another patient: a wire and a stent pass through the bile duct into the duodenum"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 62-year-old man with motor neurone disease cannot swallow safely. A tube is placed through the skin under X-ray guidance, and contrast is injected through it. The picture is shown. Which type of tube is this?",
+   "correct": "Gastrostomy tube",
+   "wrong": [
+    {
+     "t": "Nephrostomy tube",
+     "why": "The contrast would fill the calyces and the renal pelvis beside the spine."
+    },
+    {
+     "t": "Jejunostomy tube",
+     "why": "The contrast would fill narrow small bowel loops lower in the abdomen."
+    },
+    {
+     "t": "Biliary drain tube",
+     "why": "The contrast would fill thin branching ducts in the liver, on the right side."
+    }
+   ],
+   "why": "The picture shows a tube with a curled end and bright contrast in the fundus of the stomach (f), with typical gastric folds. This is a percutaneous gastrostomy. It is used for enteral feeding, and also in gastric outlet or proximal small bowel obstruction.",
+   "key": "Cannot swallow, bowel works = percutaneous gastrostomy; contrast must fill the stomach.",
+   "slides": [
+    51,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "X-ray of the left upper abdomen with contrast"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 48-year-old woman has fever, left flank pain and a stone at the left pelviureteric junction. Ultrasound shows a dilated renal pelvis. The urologist cannot pass a stent from below. Which image-guided procedure will relieve the obstruction quickly?",
+   "stem": "A 48-year-old woman has fever, left flank pain and a stone that blocks the left ureter. The urologist cannot pass a stent from below. She is treated under image guidance, and the picture shown is taken. Which procedure was done?",
    "correct": "Percutaneous nephrostomy",
    "wrong": [
     {
@@ -465,7 +743,7 @@
      "why": "This injects cement into a fractured vertebra."
     }
    ],
-   "why": "Fever with a blocked, dilated kidney needs urgent drainage. A nephrostomy tube goes through the skin into the renal collecting system. It relieves a pyeloureteral obstruction and can also drain a renal abscess.",
+   "why": "The picture shows wide, dark calyces on the left (hydronephrosis) and a thin tube that comes through the skin into the lower calyx. This is a nephrostomy. It relieves the obstruction quickly, which is urgent when there is fever, and it can also drain a renal abscess.",
    "key": "Blocked infected kidney = drain first (nephrostomy); PCNL later for the stone.",
    "slides": [
     56,
@@ -473,11 +751,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "X-ray with contrast, taken during the procedure"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 45-year-old man has repeated kidney stones. A plain abdominal X-ray shows a thin tube that runs from the right renal area down to the bladder, with a curl at each end. Which device is this?",
+   "stem": "A 45-year-old man has repeated kidney stones. His plain abdominal X-ray after a procedure is shown. Which device does the arrow on the left side of the picture mark?",
    "correct": "JJ ureteric stent",
    "wrong": [
     {
@@ -493,7 +777,7 @@
      "why": "It is a short umbrella-like device beside the lumbar spine."
     }
    ],
-   "why": "A tube with a curl at both ends (double pigtail) between the renal pelvis and the bladder is a JJ stent. It keeps the ureter open and helps in the management of urinary stones.",
+   "why": "The X-ray shows a thin tube that runs from the renal pelvis down to the bladder, with a curl at each end (double pigtail). This is a JJ stent. It keeps the ureter open and helps in the management of urinary stones.",
    "key": "Double pigtail from renal pelvis to bladder = JJ stent.",
    "slides": [
     56,
@@ -501,11 +785,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Plain abdominal X-ray"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 78-year-old woman with osteoporosis has severe back pain that does not settle with analgesia. MRI shows a recent compression fracture of L1 with no nerve compression. Which interventional procedure can stabilise the bone and reduce her pain?",
+   "stem": "A 78-year-old woman with osteoporosis had severe back pain from a vertebral compression fracture. Analgesia did not help. A lateral picture of her spine after treatment is shown. Which procedure was done?",
    "correct": "Vertebroplasty with bone cement",
    "wrong": [
     {
@@ -521,18 +811,24 @@
      "why": "Drains are for fluid collections, and there is no collection here."
     }
    ],
-   "why": "She has a painful vertebral compression fracture. In vertebroplasty, bone cement is injected into the vertebral body to stabilise the fracture and relieve pain. It is also used for painful bone tumours of the spine.",
+   "why": "The picture shows dense dark material inside one vertebral body: this is bone cement. In vertebroplasty, cement is injected into the vertebral body to stabilise the fracture and relieve pain. It is also used for painful bone tumours of the spine.",
    "key": "Painful compression fracture = vertebroplasty (cement into the vertebra).",
    "slides": [
     59
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s061a",
+     "cap": "Lateral X-ray (fluoroscopy) of the spine after the procedure"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 76-year-old man has a 3-day history of abdominal distension and constipation. CT shows an obstructing cancer of the sigmoid colon with large liver metastases. The tumour is not resectable. What is the role of a metal colonic stent in this patient?",
+   "stem": "A 76-year-old man has a 3-day history of abdominal distension and constipation. CT shows a blocking cancer of the left colon with large liver metastases. The tumour is not resectable. His X-ray after a procedure is shown. What is the role of the device marked by the arrowheads?",
    "correct": "Palliative relief of the obstruction",
    "wrong": [
     {
@@ -548,7 +844,7 @@
      "why": "Fistula closure is a use of oesophageal stents in tracheo-oesophageal fistula."
     }
    ],
-   "why": "The cancer cannot be resected and the bowel is blocked. A colonic stent passed through the rectum opens the lumen and is a palliative option. In other patients it is used for a short time to decompress an acute obstruction.",
+   "why": "The X-ray shows a tube of wire mesh in the left colon: a colonic stent, passed through the rectum. It opens the blocked lumen. The cancer cannot be resected, so the stent is a palliative option. In other patients it is used for a short time to decompress an acute obstruction.",
    "key": "Colonic stent: temporary decompression, or palliation if the cancer is unresectable.",
    "slides": [
     49,
@@ -556,8 +852,14 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Abdominal X-ray after the procedure"
+    }
+   ]
   }
  ],
- "max_n": 19
+ "max_n": 24
 }

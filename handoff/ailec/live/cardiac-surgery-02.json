@@ -38,7 +38,7 @@
   },
   {
    "n": 2,
-   "stem": "A 52-year-old man has fatigue and dyspnea. Echocardiography with color Doppler shows a wide turbulent jet passing from the left ventricle back into a dilated left atrium during systole. Which valve lesion does this describe?",
+   "stem": "A 52-year-old man has fatigue and dyspnea. His echocardiogram in systole is shown, first in black and white and then with color Doppler (LV left ventricle, LA left atrium, RV right ventricle, RA right atrium). Which valve lesion does it show?",
    "correct": "Severe mitral regurgitation",
    "wrong": [
     {
@@ -54,7 +54,7 @@
      "why": "The jet would go forward from the left ventricle into the aorta through calcified cusps."
     }
    ],
-   "why": "Valves keep blood moving one way. Here blood goes backwards from the left ventricle to the left atrium in systole, so the mitral valve is leaking. A large jet filling a dilated atrium means it is severe.",
+   "why": "The color picture shows a wide turbulent jet passing from the left ventricle back into the left atrium. Valves keep blood moving one way, so a backward jet in systole means the mitral valve is leaking. A large jet that fills most of the atrium means it is severe.",
    "key": "Color jet LV to LA in systole = mitral regurgitation.",
    "slides": [
     3,
@@ -65,7 +65,13 @@
    "past": [
     "b12-p277a-28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Echocardiogram, apical four-chamber view, without and with color Doppler"
+    }
+   ]
   },
   {
    "n": 3,
@@ -200,7 +206,7 @@
   },
   {
    "n": 7,
-   "stem": "A 49-year-old man received a bileaflet mechanical mitral valve six months ago and feels well. He asks which medicine he needs to protect the valve and for how long. What is the correct advice?",
+   "stem": "A 49-year-old man received the prosthetic mitral valve shown six months ago and feels well. He asks which medicine he needs to protect the valve and for how long. What is the correct advice?",
    "correct": "Take warfarin for life",
    "wrong": [
     {
@@ -216,7 +222,7 @@
      "why": "Direct oral anticoagulants such as dabigatran are not used for mechanical valves; they had more clots and bleeding."
     }
    ],
-   "why": "The metal and carbon surfaces of a mechanical valve are thrombogenic. A clot can block the leaflets or cause a stroke. So the patient needs lifelong anticoagulation, and the drug used is a vitamin K antagonist with INR monitoring.",
+   "why": "The picture shows a bileaflet mechanical valve: two rigid leaflets in a ring. Its surfaces are thrombogenic. A clot can block the leaflets or cause a stroke. So the patient needs lifelong anticoagulation, and the drug used is a vitamin K antagonist with INR monitoring.",
    "key": "Mechanical valve = lifelong warfarin.",
    "slides": [
     24,
@@ -228,11 +234,17 @@
     "b12-p005e",
     "sh-cardiac-surgery-16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Prosthetic heart valve"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 71-year-old woman had aortic valve replacement with a stented tissue valve 13 years ago. She now has progressive dyspnea without fever. Echocardiography shows thick, calcified prosthetic leaflets that open poorly. What is the most likely cause?",
+   "stem": "A 71-year-old woman had valve replacement 13 years ago with the type of prosthesis shown. She now has progressive dyspnea without fever. Echocardiography shows thick, calcified prosthetic leaflets that open poorly. What is the most likely cause?",
    "correct": "Structural valve degeneration",
    "wrong": [
     {
@@ -248,7 +260,7 @@
      "why": "Rheumatic disease affects native valves, not the leaflets of a prosthesis."
     }
    ],
-   "why": "The main weakness of biological valves is short durability. After years the leaflets calcify and degenerate, and the valve becomes stenotic or leaks. She may need a new valve.",
+   "why": "The picture shows a biological (tissue) valve: soft yellow leaflets on a cloth-covered frame. The main weakness of biological valves is short durability. After years the leaflets calcify and degenerate, and the valve becomes stenotic or leaks. She may need a new valve.",
    "key": "Tissue valve problem = durability (calcifies and degenerates); mechanical valve problem = clotting.",
    "slides": [
     19,
@@ -260,7 +272,13 @@
     "f1-p082a-23",
     "sh-cardiac-surgery-17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017b",
+     "cap": "Prosthetic heart valve"
+    }
+   ]
   },
   {
    "n": 9,
@@ -292,7 +310,13 @@
     "b12-p008a-14",
     "sh-cardiac-surgery-04"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s014a",
+     "cap": "Mitral repair: the damaged segment is removed and a ring supports the valve"
+    }
+   ]
   },
   {
    "n": 10,
@@ -320,7 +344,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s015b",
+     "cap": "Annuloplasty: the ring size is measured and the ring is sewn in, so the leaflets meet"
+    }
+   ]
   },
   {
    "n": 11,
@@ -353,7 +383,7 @@
   },
   {
    "n": 12,
-   "stem": "A 79-year-old man has severe aortic stenosis. He has no history of rheumatic fever and had a normal heart examination at age 60. His other valves are normal. At surgery the three aortic cusps contain large calcium deposits. What is the most likely cause?",
+   "stem": "A 79-year-old man has severe aortic stenosis. He has no history of rheumatic fever and had a normal heart examination at age 60. His aortic valve, seen from above, is shown. What is the most likely cause of his valve disease?",
    "correct": "Senile degeneration",
    "wrong": [
     {
@@ -369,7 +399,7 @@
      "why": "It dilates the aortic root and causes regurgitation, not stenosis."
     }
    ],
-   "why": "The three principal causes of valve stenosis are congenital, rheumatic and senile. Late onset, a three-cusp valve, isolated aortic disease and heavy calcium all fit senile (age-related) degeneration.",
+   "why": "The picture shows a valve with three cusps, separate commissures and large calcium nodules (arrows) in the pockets of the cusps. The three principal causes of valve stenosis are congenital, rheumatic and senile. Late onset, three cusps and heavy calcium all fit senile (age-related) degeneration.",
    "key": "Causes of stenosis: congenital, rheumatic, senile. Old age + calcium + 3 cusps = senile.",
    "slides": [
     6,
@@ -377,27 +407,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Aortic valve, seen from above"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "Four patients come to the clinic after valve surgery done in other hospitals. Their reports name the prosthesis used. Which prosthesis tells you that the patient must stay on anticoagulation for life?",
-   "correct": "Caged ball valve",
+   "stem": "A 74-year-old woman had aortic valve replacement in another country many years ago. She has no report, but the type of prosthesis she received is shown. What should you conclude about her valve?",
+   "correct": "Mechanical; needs lifelong anticoagulation",
    "wrong": [
     {
-     "t": "Stented porcine valve",
-     "why": "This is a biological valve mounted on a frame; it does not need lifelong anticoagulation by itself."
+     "t": "Mechanical; needs no anticoagulation",
+     "why": "The type is right, but all mechanical valves are thrombogenic and need lifelong warfarin."
     },
     {
-     "t": "Stentless tissue valve",
-     "why": "This is a biological valve without a frame; its main problem is durability."
+     "t": "Biological; needs lifelong anticoagulation",
+     "why": "A biological valve has soft tissue leaflets, and it does not need lifelong warfarin by itself."
     },
     {
-     "t": "Transcutaneous valve",
-     "why": "The TAVI valve is a bioprosthesis; its leaflets are animal tissue inside a metal stent."
+     "t": "Biological; limited mainly by durability",
+     "why": "This is true for stented, stentless and transcutaneous tissue valves, not for this ball in a cage."
     }
    ],
-   "why": "Mechanical valves are the caged ball, monoleaflet and bileaflet types. Stented, stentless and transcutaneous valves are bioprosthetic. Only the mechanical group needs lifelong anticoagulation because of the valve itself.",
+   "why": "The picture shows a caged ball valve. Mechanical valves are the caged ball, monoleaflet and bileaflet types. Stented, stentless and transcutaneous valves are bioprosthetic. The mechanical group needs lifelong anticoagulation because of the valve itself.",
    "key": "Mechanical: caged ball, monoleaflet, bileaflet. Bioprosthetic: stented, stentless, transcutaneous.",
    "slides": [
     18,
@@ -405,11 +441,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Prosthetic heart valve"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s018b",
+     "cap": "Mechanical and bioprosthetic heart valves"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "An 82-year-old woman with severe calcific aortic stenosis is having transcatheter valve implantation through the femoral artery. Her daughter asks what will happen to the old, calcified valve. What is the correct explanation?",
+   "stem": "An 82-year-old woman with severe calcific aortic stenosis is having the procedure shown, through the femoral artery. Her daughter asks what will happen to the old, calcified valve. What is the correct explanation?",
    "correct": "It is pushed aside by the new valve",
    "wrong": [
     {
@@ -425,7 +473,7 @@
      "why": "A ring is used in mitral annuloplasty, not in this aortic procedure."
     }
    ],
-   "why": "A balloon first opens the narrowed valve. The new tissue valve, folded inside a metal stent, is then expanded inside it. The old cusps stay in place and are pressed against the aortic wall, so no open surgery is needed.",
+   "why": "The drawing shows transcatheter aortic valve implantation (TAVI). A tissue valve, folded inside a metal stent, is brought by catheter through the aorta and expanded inside the narrowed valve. The old cusps stay in place and are pressed against the aortic wall, so no open surgery is needed.",
    "key": "TAVI: tissue valve in a stent, expanded inside the native valve, which is not removed.",
    "slides": [
     23,
@@ -434,8 +482,116 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Drawing of the procedure"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "The heart team has four patients with valve disease. For which one is the prosthesis shown the best choice?",
+   "correct": "A frail 85-year-old with calcific aortic stenosis",
+   "wrong": [
+    {
+     "t": "A fit 40-year-old with calcific aortic stenosis",
+     "why": "He can have open surgery; his age and need for durability favour a mechanical valve."
+    },
+    {
+     "t": "A fit 35-year-old with mitral leaflet prolapse",
+     "why": "The valve should be repaired: resection of the segment and a ring."
+    },
+    {
+     "t": "A frail 80-year-old with mild aortic stenosis",
+     "why": "Mild stenosis is followed with echocardiography; no valve is implanted yet."
+    }
+   ],
+   "why": "The picture shows a tissue valve inside a wire stent, the transcatheter (transcutaneous) type. It is folded into a catheter and expanded inside the diseased aortic valve. TAVI is used for severe calcific aortic stenosis in old, frail patients or those with other serious diseases.",
+   "key": "Tissue valve in a wire stent = TAVI valve: severe calcific AS in old, frail or co-morbid patients.",
+   "slides": [
+    25,
+    27
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p007a-2"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025b",
+     "cap": "Prosthetic heart valve"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 38-year-old woman has increasing dyspnea and a mid-diastolic rumble at the apex. Her echocardiogram (long-axis view) is shown. Which chamber is the very large dark space in the middle of the picture?",
+   "correct": "Left atrium",
+   "wrong": [
+    {
+     "t": "Left ventricle",
+     "why": "It lies on the other side of the mitral valve and is small here; it is protected in mitral stenosis."
+    },
+    {
+     "t": "Right atrium",
+     "why": "It is not seen in this long-axis view of the left heart."
+    },
+    {
+     "t": "Right ventricle",
+     "why": "It is the small space at the top of the picture, nearest to the probe."
+    }
+   ],
+   "why": "The large dark space lies behind the thick mitral leaflets, so it is a hugely dilated left atrium. In severe mitral stenosis blood cannot pass easily into the left ventricle, and pressure and volume build up in the left atrium. This leads to dyspnea and atrial fibrillation.",
+   "key": "Severe mitral stenosis = big left atrium with a small or normal left ventricle.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Echocardiogram, long-axis view"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 50-year-old man is having mitral valve repair because of severe regurgitation. The drawing shows the technique that the surgeon uses. Which problem does this technique correct?",
+   "correct": "Torn or stretched chordae",
+   "wrong": [
+    {
+     "t": "A dilated mitral annulus",
+     "why": "This is corrected with a prosthetic ring (annuloplasty)."
+    },
+    {
+     "t": "Fused, narrowed commissures",
+     "why": "This is mitral stenosis, treated with commissurotomy, balloon or replacement."
+    },
+    {
+     "t": "A calcified, immobile leaflet",
+     "why": "Such a valve usually cannot be repaired and needs replacement."
+    }
+   ],
+   "why": "The drawing shows new threads that join the edge of the leaflet to the papillary muscles. These are artificial chordae. They replace torn or stretched chordae, so the leaflet no longer falls back into the left atrium.",
+   "key": "Mitral repair: resection for a prolapsed segment, artificial chordae for torn chordae, ring for a dilated annulus.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Drawing of a mitral valve operation"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 17
 }

@@ -1,0 +1,13 @@
+use neurosurgery-02 s018-2 neurosurgery-02 s018a
+use neurosurgery-02 s018-1 neurosurgery-02 s018b
+use neurosurgery-02 s020-1 neurosurgery-02 s020a
+use neurosurgery-02 s022-2 neurosurgery-02 s022a crop=.0,.12,1,.95 mask=0,0,.38,.27
+use neurosurgery-02 s022-1 neurosurgery-02 s022b
+use neurosurgery-02 s001-2 neurosurgery-02 s001a
+use neurosurgery-02 s023-1 neurosurgery-02 s023a
+use neurosurgery-02 s024-1 neurosurgery-02 s024a
+use neurosurgery-02 s025-1 neurosurgery-02 s025a mask=.7,.78,1,1
+use neurosurgery-02 s026-1 neurosurgery-02 s026a
+slide neurosurgery-02 23 neurosurgery-02 s023a crop=.655,.258,.80,.82
+slide neurosurgery-02 25 neurosurgery-02 s025a crop=.668,.212,.86,.93 mask=.81,.80,.9,.97
+use neurosurgery-02 s022-2 neurosurgery-02 s022a crop=0,.24,1,.93

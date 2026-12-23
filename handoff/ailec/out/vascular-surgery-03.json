@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 66-year-old man with diabetes smokes and gets calf pain after walking 100 m. He now has painful ulcers at the tips of two toes. The foot is cold, pale and hairless with shiny skin, and there are no calluses. Pedal pulses cannot be felt. What type of ulcer is this?",
+   "stem": "A 66-year-old man with diabetes smokes and gets calf pain after walking 100 m. His toes now hurt, mostly at night. His foot is shown. Capillary refill takes 6 seconds. Which type of ulcer does he have?",
    "correct": "Ischemic ulcer",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This lies over bony points such as the heel in a patient who does not move."
     }
    ],
-   "why": "Claudication, cold shiny hairless skin and absent pulses show arterial disease. Ischemic ulcers are painful and sit at the tips of the toes, where the blood supply is poorest. Capillary refill is delayed and the ABI is less than 0.9.",
+   "why": "The picture shows necrotic ulcers at the tips of two toes, where the blood supply is poorest. Pain, claudication and slow capillary refill show arterial disease, so these are ischemic ulcers. Such a foot is usually cold and shiny, without callus or palpable pulses, and the ABI is less than 0.9.",
    "key": "Painful ulcer + tips of toes + cold foot + no pulses = ischemic ulcer.",
    "slides": [
     16,
@@ -34,27 +34,33 @@
     "b4-p091a-24",
     "b12-p050a-15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Toes of the affected foot"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 61-year-old woman with type 2 diabetes for 15 years has a punched-out ulcer under the first metatarsal head. She found it only when she saw blood on her sock. Which other finding fits best with this ulcer?",
-   "correct": "Callus around it and normal pulses",
+   "stem": "A 61-year-old woman with type 2 diabetes for 15 years noticed blood on her socks. She feels no pain. The soles of her feet are shown. Which other finding fits best with these ulcers?",
+   "correct": "Warm foot with normal pulses",
    "wrong": [
     {
-     "t": "Loss of hair and shiny pale skin",
-     "why": "These are signs of poor arterial supply, as in an ischemic ulcer."
-    },
-    {
      "t": "Severe pain at night in the toes",
-     "why": "Rest pain means critical ischemia; her ulcer is painless."
+     "why": "Rest pain means critical ischemia; her ulcers are painless."
     },
     {
-     "t": "Brown skin and veins at the ankle",
-     "why": "These belong to a venous ulcer in the gaiter area."
+     "t": "Brown skin with ankle edema",
+     "why": "These belong to a venous ulcer, which lies in the gaiter area above the ankle."
+    },
+    {
+     "t": "Shiny skin with loss of hair",
+     "why": "These are signs of poor arterial supply, as in an ischemic ulcer at the tips of the toes."
     }
    ],
-   "why": "A painless ulcer on a plantar pressure area is a neuropathic (neurotrophic) ulcer. She cannot feel the pressure. The skin around it has callus and is dry and warm, and pulses and capillary refill are normal if there is no arterial disease.",
+   "why": "The picture shows round, punched-out ulcers under the metatarsal heads of both feet, each with a rim of thick callus. A painless ulcer on a plantar pressure area is a neuropathic (neurotrophic) ulcer. She cannot feel the pressure. The foot is dry and warm, and pulses and capillary refill are normal if there is no arterial disease.",
    "key": "Neuropathic ulcer: painless, plantar pressure point, callus, warm, pulses present.",
    "slides": [
     27,
@@ -69,7 +75,13 @@
     "b12-p050c-25",
     "b12-p050a-18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Soles of both feet"
+    }
+   ]
   },
   {
    "n": 3,
@@ -103,7 +115,7 @@
   },
   {
    "n": 4,
-   "stem": "A 55-year-old woman with type 1 diabetes for 30 years has a deformed right foot. The arch has collapsed and the sole is convex like the base of a rocking chair. She has no pain. X-ray shows destroyed, dislocated midfoot joints. What is the most likely diagnosis?",
+   "stem": "A 55-year-old woman with type 1 diabetes for 30 years has a swollen, deformed right foot. She has no pain and walks on it. There is no ulcer or fever. X-rays of the foot are shown. What is the most likely diagnosis?",
    "correct": "Chronic Charcot foot",
    "wrong": [
     {
@@ -119,12 +131,13 @@
      "why": "This gives painful attacks and tophi, with punched-out erosions."
     }
    ],
-   "why": "The joint has lost pain and position sense, so repeated small injuries destroy it. The result is a painless, deformed joint. Midfoot collapse with a rocker-bottom foot is the hallmark. Diabetic neuropathy is a common cause; others are tabes dorsalis, syringomyelia and leprosy.",
+   "why": "The X-rays show destruction and dislocation of the midfoot joints, with dense, fragmented bone and collapse of the arch. The joint has lost pain and position sense, so repeated small injuries destroy it without pain. Midfoot collapse (rocker-bottom foot) is the hallmark. Diabetic neuropathy is a common cause; others are tabes dorsalis, syringomyelia and leprosy.",
    "key": "Painless deformed foot + rocker-bottom + joint destruction on X-ray = Charcot foot.",
    "slides": [
     32,
     33,
     34,
+    35,
     38,
     39
    ],
@@ -134,7 +147,23 @@
     "b4-p089b-126",
     "b4-p016c-217"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "X-ray of the foot, front view"
+    },
+    {
+     "f": "s035b",
+     "cap": "X-ray of the foot, side view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s037a",
+     "cap": "Normal foot and Charcot foot"
+    }
+   ]
   },
   {
    "n": 5,
@@ -295,7 +324,13 @@
    "past": [
     "g4-p050a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s023a",
+     "cap": "Loss of autonomic nerves opens the AV shunt, and the skin capillaries receive less blood"
+    }
+   ]
   },
   {
    "n": 10,
@@ -330,7 +365,7 @@
   },
   {
    "n": 11,
-   "stem": "A 64-year-old woman with diabetes has a black, dry second toe. The line between black and healthy skin is clear. The rest of the foot is pink and warm, and she has no fever. Which Wagner grade is this foot lesion?",
+   "stem": "A 64-year-old woman with diabetes shows her toes, as in the picture. The rest of the foot is pink and warm, and she has no fever. Which Wagner grade is this foot lesion?",
    "correct": "Grade 4",
    "wrong": [
     {
@@ -346,7 +381,7 @@
      "why": "This is gangrene of the whole foot with systemic effects."
     }
    ],
-   "why": "Black tissue is gangrene, which means grade 4 or 5. It is limited to one toe, so it is grade 4. Grade 5 is extensive gangrene of the complete foot.",
+   "why": "The picture shows black dead tissue at the tip of the big toe. Black tissue is gangrene, which means grade 4 or 5. It is limited to one part of the foot, so it is grade 4. Grade 5 is extensive gangrene of the complete foot.",
    "key": "Wagner: 0 at risk, 1 superficial, 2 deep, 3 abscess/bone, 4 limited gangrene, 5 whole foot.",
    "slides": [
     45,
@@ -354,7 +389,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "In the slide table, the text for grade 3 repeats the text of grade 4 by mistake. In the Wagner classification, grade 3 is a deep ulcer with abscess or osteomyelitis."
+   "note": "In the slide table, the text for grade 3 repeats the text of grade 4 by mistake. In the Wagner classification, grade 3 is a deep ulcer with abscess or osteomyelitis.",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Toes of the affected foot"
+    }
+   ]
   },
   {
    "n": 12,
@@ -480,7 +521,83 @@
     "b4-p084e"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 60-year-old man with diabetes for 20 years has the toe deformity in the drawing. The skin over the metatarsal heads is thick and hard. Damage to which nerve fibers causes this shape of the toes?",
+   "correct": "Motor fibers to the small foot muscles",
+   "wrong": [
+    {
+     "t": "Sensory fibers from the sole of the foot",
+     "why": "Loss of these hides injury and pressure, but it does not change the position of the toes."
+    },
+    {
+     "t": "Autonomic fibers to the sweat glands",
+     "why": "Loss of these gives dry, cracked skin and open AV shunts."
+    },
+    {
+     "t": "Sympathetic fibers to the foot arteries",
+     "why": "Loss of these makes the vessels wide and the foot warm, without a deformity."
+    }
+   ],
+   "why": "The drawing shows claw toes: the metatarsophalangeal joint is bent up, and the two interphalangeal joints are bent down. Motor neuropathy wastes the small foot muscles, so the long flexors and extensors are out of balance. The metatarsal heads and the tips of the toes then carry more pressure, which leads to callus and ulcers.",
+   "key": "Claw toe (MTP up, IP joints down) = motor neuropathy; look for callus and ulcers under the metatarsal heads.",
+   "slides": [
+    25,
+    27,
+    41,
+    43
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Drawing of the foot, side view"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 54-year-old man with diabetes is examined for loss of sensation. The drawing shows the skin areas of the foot nerves, dorsal side on the left and plantar side on the right. He cannot feel touch in area 2 only. Which nerve is affected?",
+   "correct": "Deep peroneal nerve",
+   "wrong": [
+    {
+     "t": "Superficial peroneal nerve",
+     "why": "It supplies most of the dorsum of the foot, which is area 3."
+    },
+    {
+     "t": "Saphenous nerve",
+     "why": "It supplies the medial side of the ankle and foot, which is area 1."
+    },
+    {
+     "t": "Medial plantar nerve",
+     "why": "It supplies the medial part of the sole and the first toes, which is area 4."
+    }
+   ],
+   "why": "Area 2 is the small patch of skin between the first and second toes on the dorsum. It is supplied by the deep peroneal nerve. The rest of the dorsum belongs mainly to the superficial peroneal nerve, and the sole belongs to branches of the tibial nerve.",
+   "key": "First web space = deep peroneal nerve; most of the dorsum = superficial peroneal nerve.",
+   "slides": [
+    6,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Skin areas of the foot nerves"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s010b",
+     "cap": "The same drawing with names"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

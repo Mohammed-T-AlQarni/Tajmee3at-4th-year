@@ -69,7 +69,7 @@
   },
   {
    "n": 3,
-   "stem": "A 67-year-old woman has had 5 short nosebleeds from the left side this month. She is not bleeding now. Her blood count and clotting tests are normal. Anterior rhinoscopy shows one prominent vessel with a small clot on the front of the left septum. What is the most suitable treatment?",
+   "stem": "A 67-year-old woman has had 5 short nosebleeds from the left side this month. She is not bleeding now. Her blood count and clotting tests are normal. The front of her left septum is shown. What is the most suitable treatment?",
    "correct": "Silver nitrate cautery",
    "wrong": [
     {
@@ -85,7 +85,7 @@
      "why": "This operation corrects a deviated septum. It does not treat a visible bleeding vessel."
     }
    ],
-   "why": "The bleeding is anterior and the exact point has been found. This is the situation for cautery: numb the area with a topical anaesthetic, then touch the vessel with silver nitrate. Packing is not needed because she is not bleeding now.",
+   "why": "The picture shows dilated superficial vessels on the front of the septum (Little's area), so the bleeding source is anterior and can be seen. This is the situation for cautery: numb the area with a topical anaesthetic, then touch the vessel with silver nitrate. Packing is not needed because she is not bleeding now.",
    "key": "Recurrent anterior epistaxis with a visible point: cauterize with silver nitrate.",
    "slides": [
     18
@@ -94,7 +94,13 @@
    "past": [
     "g3-p009c-24"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Anterior rhinoscopy, left side of the nasal septum"
+    }
+   ]
   },
   {
    "n": 4,
@@ -250,7 +256,7 @@
   },
   {
    "n": 9,
-   "stem": "A 16-year-old boy was hit on the nose during football yesterday. Now both sides of his nose are completely blocked. Examination shows a large, smooth, soft, fluctuant swelling of the septum on both sides. He has no fever. What is the most appropriate treatment?",
+   "stem": "A 22-year-old man was hit on the nose during football yesterday. Since then both sides of his nose have been completely blocked. He has no fever. His nostrils are shown, and the swelling feels soft when touched with a probe. What is the most appropriate treatment?",
    "correct": "Incision, drainage and nasal packing",
    "wrong": [
     {
@@ -266,7 +272,7 @@
      "why": "These shrink swollen mucosa, but this swelling is a collection of blood."
     }
    ],
-   "why": "Trauma followed by blockage of both sides with a soft fluctuant septal swelling is a septal haematoma. A large one is incised and drained, and both sides are packed so blood does not collect again. Systemic antibiotics are given to prevent a septal abscess.",
+   "why": "The picture shows a smooth red swelling of the septum bulging into both nostrils. After trauma, with blockage of both sides and a soft swelling, this is a septal haematoma. A large one is incised and drained, and both sides are packed so blood does not collect again. Systemic antibiotics are given to prevent a septal abscess.",
    "key": "Septal haematoma = bilateral blockage after trauma: drain now, pack both sides, give antibiotics.",
    "slides": [
     40,
@@ -277,13 +283,29 @@
     "b3-p116a-5",
     "b3-p116c-15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "View of both nostrils from below"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s039b",
+     "cap": "Where the blood collects: between the septal cartilage and its perichondrium"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 25-year-old man was hit on the nasal bridge by a ball two days ago and had a short nosebleed. The bridge is now deviated to the left, and marked oedema hides its shape. There is no septal swelling and the eyes are normal. When should closed reduction be done?",
+   "stem": "A 25-year-old man was hit on the nasal bridge by a ball two days ago and had a short nosebleed. Marked oedema now hides the shape of his nose. There is no septal swelling and the eyes are normal. His X-ray is shown. When should closed reduction be done?",
    "correct": "About 5-7 days after the injury",
    "wrong": [
+    {
+     "t": "Not at all, as no bone is displaced",
+     "why": "The X-ray shows a displaced fragment. Only simple fractures without displacement need no treatment."
+    },
     {
      "t": "Today, while the oedema is marked",
      "why": "Oedema hides the shape and prevents accurate reduction. Reduction is done before oedema appears or after it goes."
@@ -291,13 +313,9 @@
     {
      "t": "About 3-4 weeks after the injury",
      "why": "The bones heal by about 2 weeks, so closed reduction is difficult by this time."
-    },
-    {
-     "t": "Not at all, as it heals straight",
-     "why": "Only simple fractures without displacement need no treatment. His nose is deviated."
     }
    ],
-   "why": "Nasal trauma with epistaxis and a deviated bridge means a displaced nasal bone fracture. The best time for reduction is before oedema appears or after it settles, usually at 5-7 days. After 2 weeks the bones have healed; children heal faster and need it earlier.",
+   "why": "The X-ray shows a fracture of the nasal bone with the lower fragment displaced. The best time for reduction is before oedema appears or after it settles, usually at 5-7 days. After 2 weeks the bones have healed; children heal faster and need it earlier.",
    "key": "Displaced nasal fracture: reduce before oedema or at 5-7 days, before 2 weeks.",
    "slides": [
     22,
@@ -307,7 +325,13 @@
    "past": [
     "g3-p004b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Lateral X-ray of the nose"
+    }
+   ]
   },
   {
    "n": 11,
@@ -343,7 +367,7 @@
   },
   {
    "n": 12,
-   "stem": "A 29-year-old man hears a whistling sound when he breathes through his nose. He also has crusts and small nosebleeds. Examination shows a small hole in the front of the nasal septum. He had no surgery or injury. Which part of the history is most likely to show the cause?",
+   "stem": "A 29-year-old man hears a whistling sound when he breathes through his nose. He also has crusts and small nosebleeds. The front of his nasal septum is shown. He had no surgery or injury. Which part of the history is most likely to show the cause?",
    "correct": "Intranasal use of recreational drugs",
    "wrong": [
     {
@@ -359,7 +383,7 @@
      "why": "Adenoids block the nasopharynx and do not affect the anterior septal cartilage."
     }
    ],
-   "why": "Whistling is typical of a small anterior septal perforation. Causes are trauma (including surgery), chronic disease, and drugs and chemicals such as cocaine, which cut the blood supply to the cartilage. The cause must be found before treatment, sometimes with a biopsy of the edge.",
+   "why": "The picture shows a round hole in the front of the septum: a septal perforation. Whistling is typical of a small anterior one. Causes are trauma (including surgery), chronic disease, and drugs and chemicals such as cocaine, which cut the blood supply to the cartilage. The cause must be found before treatment, sometimes with a biopsy of the edge.",
    "key": "Whistling nose = small septal perforation: ask about cocaine, trauma and surgery.",
    "slides": [
     36,
@@ -370,11 +394,17 @@
     "g3-p005c",
     "sh-ent-15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035b",
+     "cap": "Anterior nasal septum seen through a nasal speculum"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 20-year-old man has a small, very painful red swelling just inside his right nostril after plucking nasal hairs. The tip of the nose is red. There is no fluctuation. He wants to squeeze it. Which serious complication is the main reason to forbid this?",
+   "stem": "A 20-year-old man has had severe pain at the tip of his nose since he plucked his nasal hairs three days ago. There is no fluctuation. His nose is shown. He wants to squeeze the lesion. Which serious complication is the main reason to forbid this?",
    "correct": "Cavernous sinus thrombosis",
    "wrong": [
     {
@@ -390,7 +420,7 @@
      "why": "This is a Pseudomonas infection of the ear and skull base in diabetic patients."
     }
    ],
-   "why": "This is a furuncle of the nasal vestibule, a hair follicle infection by Staphylococcus aureus. It lies in the danger triangle, where the veins have no valves and connect to the cavernous sinus. Squeezing or early incision can push infection into it, so use warm compresses, analgesics and antistaphylococcal antibiotics.",
+   "why": "The picture shows a red swelling inside the nostril with redness of the nasal tip: a furuncle of the vestibule, a hair follicle infection by Staphylococcus aureus. It lies in the danger triangle, where the veins have no valves and connect to the cavernous sinus. Squeezing or early incision can push infection into it, so use warm compresses, analgesics and antistaphylococcal antibiotics.",
    "key": "Never squeeze a nasal furuncle: valveless veins lead to the cavernous sinus.",
    "slides": [
     9,
@@ -399,7 +429,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "The nose seen from below"
+    }
+   ]
   },
   {
    "n": 14,
@@ -457,7 +493,304 @@
     "sh-ent-16"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "The diagram shows the paranasal sinuses from the side. A patient has disease limited to the bright pink sinus at the back (left side of the diagram). Where does this sinus normally open?",
+   "correct": "Sphenoethmoidal recess",
+   "wrong": [
+    {
+     "t": "Superior nasal meatus",
+     "why": "The posterior ethmoidal cells open here. They lie just in front of the pink sinus."
+    },
+    {
+     "t": "Middle nasal meatus",
+     "why": "This drains the anterior group: maxillary, frontal and anterior ethmoidal sinuses."
+    },
+    {
+     "t": "Inferior nasal meatus",
+     "why": "No paranasal sinus opens here; it receives the nasolacrimal duct."
+    }
+   ],
+   "why": "The pink sinus lies at the back, behind the red ethmoid cells: it is the sphenoid sinus. It belongs to the posterior group and opens in the sphenoethmoidal recess, above the superior turbinate.",
+   "key": "Sphenoid sinus opens in the sphenoethmoidal recess; posterior ethmoid in the superior meatus.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p117c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Diagram of the paranasal sinuses, side view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "The same diagram with the names of the sinuses"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 23-year-old woman has had a blocked, runny nose for 5 months. She has no fever and no facial pain. The endoscopic view of her inferior turbinate is shown. What would a nasal smear most likely show?",
+   "correct": "A large number of eosinophils",
+   "wrong": [
+    {
+     "t": "A large number of neutrophils",
+     "why": "Neutrophils and pus go with bacterial infection, where the mucosa is red."
+    },
+    {
+     "t": "Branching fungal hyphae",
+     "why": "This suggests fungal sinusitis, mostly in recurrent disease or poor immunity."
+    },
+    {
+     "t": "Malignant epithelial cells",
+     "why": "A tumour is usually a one-sided mass with bleeding, not a smooth pale turbinate."
+    }
+   ],
+   "why": "The picture shows a pale, swollen inferior turbinate, the typical look of allergic rhinitis. In infective rhinitis the turbinate is red. In allergic rhinitis the nasal smear shows many eosinophils, and skin prick tests find the allergen.",
+   "key": "Pale swollen turbinate = allergic rhinitis: eosinophils on nasal smear.",
+   "slides": [
+    53,
+    54
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p117a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Nasal endoscopy: inferior turbinate"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "The device in picture A is placed in the nose as in picture B, and its balloons are then filled. Which patient needs it most?",
+   "correct": "Man of 68, heavy bleeding deep in the nose despite a front pack",
+   "wrong": [
+    {
+     "t": "Boy of 9, short bleeding after nose picking, stops with pressure",
+     "why": "This is anterior bleeding from Little's area. Pinching the nose is enough."
+    },
+    {
+     "t": "Woman of 30, one visible bleeding point on the front septum",
+     "why": "A visible anterior point is treated with silver nitrate cautery."
+    },
+    {
+     "t": "Man of 25, blocked nose with a soft septal swelling after a punch",
+     "why": "This is a septal haematoma, which needs incision and drainage first."
+    }
+   ],
+   "why": "The picture shows a nasal balloon tube. In B it fills the nose from front to back, so it presses on bleeding from the back of the nose. Posterior epistaxis is severe, occurs mostly after 40 years, and often needs a posterior pack.",
+   "key": "Severe posterior epistaxis, or failure of an anterior pack: use a posterior pack or balloon.",
+   "slides": [
+    16,
+    18,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p118b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "A: the device. B: the device in place"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 28-year-old man has had one-sided nasal blockage and headaches since an old injury. Steroid spray for 3 months did not help. The endoscopic view of his right nasal cavity is shown. Which operation treats the cause?",
+   "correct": "Septoplasty",
+   "wrong": [
+    {
+     "t": "Polypectomy",
+     "why": "There is no pale grape-like polyp here. The bulge is part of the septum itself."
+    },
+    {
+     "t": "Turbinectomy",
+     "why": "The inferior turbinate is on the other side of this view. It is not the main cause of the narrowing."
+    },
+    {
+     "t": "Rhinoplasty",
+     "why": "This changes the outer shape of the nose and does not by itself straighten the septum."
+    }
+   ],
+   "why": "The view shows the septum bulging towards the lateral wall and narrowing the airway: a deviated nasal septum. Surgery is indicated only when it causes symptoms. Septoplasty is the conservative operation: only the most deviated parts are removed.",
+   "key": "Symptomatic deviated septum: septoplasty, usually after 17 years. No symptoms: no treatment.",
+   "slides": [
+    30,
+    31,
+    32,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Endoscopic view, right nasal cavity"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030b",
+     "cap": "The septum bulges into the airway, below the middle turbinate"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 30-year-old woman has fever, swelling of the left eyelids and double vision after a week of nasal congestion. Her axial CT with contrast is shown. Infection of which sinus is the source?",
+   "correct": "Left ethmoid sinus",
+   "wrong": [
+    {
+     "t": "Left frontal sinus",
+     "why": "This sinus lies above this level. Its infection spreads to the dura and the frontal lobe."
+    },
+    {
+     "t": "Left maxillary sinus",
+     "why": "This sinus lies below the orbit and is not seen on this level."
+    },
+    {
+     "t": "Right ethmoid sinus",
+     "why": "The right ethmoid cells are black, which means they contain air."
+    }
+   ],
+   "why": "On the CT the air cells beside the left orbit are filled with grey material, while the right ones contain air. A collection lies along the medial wall of the left orbit and pushes the eye forward. Severe ethmoid sinusitis spreads to the orbit through its thin wall and causes orbital cellulitis or abscess.",
+   "key": "Ethmoid sinusitis spreads to the orbit; frontal sinusitis spreads to the brain.",
+   "slides": [
+    59
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Axial CT of the orbits with contrast"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 66-year-old man with hypertension has severe bleeding from the back of his nose. The diagram shows the arteries of the nasal septum. Which artery gives the vessel marked by the line on the right?",
+   "correct": "Sphenopalatine artery",
+   "wrong": [
+    {
+     "t": "Anterior ethmoidal artery",
+     "why": "This branch of the internal carotid enters from above and in front."
+    },
+    {
+     "t": "Superior labial artery",
+     "why": "This vessel comes from the upper lip and supplies the front lower septum."
+    },
+    {
+     "t": "Posterior ethmoidal artery",
+     "why": "This vessel enters from the roof of the nose, not from its back wall."
+    }
+   ],
+   "why": "The marked vessel enters at the back of the septum and runs forward. It is the septal branch of the sphenopalatine artery, which comes from the external carotid. It is the main source of posterior epistaxis, and it can be ligated when packing fails.",
+   "key": "Roof of the nose = ethmoidal arteries (internal carotid); back of the nose = sphenopalatine (external carotid).",
+   "slides": [
+    7,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s007b",
+     "cap": "Diagram of the arteries of the nasal septum; the front of the nose is on the left"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s007a",
+     "cap": "The same diagram with the names of the arteries"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 34-year-old man has a blocked right nostril and clear discharge from the same side. His coronal CT is shown. The yellow arrow marks the mass and the black arrow marks the skull base. What is the best next step?",
+   "correct": "MRI to look for a link with the brain",
+   "wrong": [
+    {
+     "t": "Punch biopsy of the mass in the clinic",
+     "why": "Biopsy before the brain and vessels are excluded can cause a CSF leak, meningitis or heavy bleeding."
+    },
+    {
+     "t": "Endoscopic removal as a simple polyp",
+     "why": "The mass reaches the skull base, so it must be defined first."
+    },
+    {
+     "t": "Steroid spray and review in 3 months",
+     "why": "This is for allergy or polyps on both sides. A one-sided mass must be investigated."
+    }
+   ],
+   "why": "The CT shows a one-sided mass that fills the right nasal cavity and reaches up to the skull base, where the bone looks interrupted. An intracranial lesion such as a meningoencephalocele can look like this. CT with contrast and MRI must exclude an intracranial or vascular lesion before any biopsy.",
+   "key": "One-sided nasal mass near the skull base: MRI first, biopsy later.",
+   "slides": [
+    63
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-ent-16"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s063b",
+     "cap": "Coronal CT of the nose and sinuses"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A thin silicone disc is shown in picture A. Picture B shows the inside of a patient's nose before it is fitted, and picture C shows it in place. Which condition is it used for?",
+   "correct": "Perforation of the nasal septum",
+   "wrong": [
+    {
+     "t": "Deviation of the nasal septum",
+     "why": "This is corrected by septoplasty; a disc cannot straighten cartilage."
+    },
+    {
+     "t": "Haematoma of the nasal septum",
+     "why": "This is drained and the nose is packed on both sides."
+    },
+    {
+     "t": "Collapse of the nasal valve",
+     "why": "The valve is in the side wall of the nose. The disc is fitted in the septum."
+    }
+   ],
+   "why": "Picture B shows a hole in the septum. The disc in picture A is a silastic button, and in picture C it closes the hole. Options for a septal perforation are flaps or a silastic button, after the cause has been found.",
+   "key": "Septal perforation: find the cause, then flap repair or silastic button.",
+   "slides": [
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "A: the disc. B: before fitting. C: after fitting"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 23
 }

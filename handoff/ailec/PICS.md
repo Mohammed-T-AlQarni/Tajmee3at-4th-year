@@ -37,5 +37,8 @@ Crop or mask diagnosis words, labels, arrows with names, file names and slide ti
 - No clinical photographs of children, except a close-up of a limb or a skin patch without the face. X-rays and scans are fine.
 - Keep out needlessly shocking pictures (severe trauma, dead bodies). Gross pathology specimens are fine.
 
+## Stock photographs
+Never use a picture with the watermark of a stock-photo company (Shutterstock, Adobe Stock, Getty, iStock, Alamy, Science Photo Library, Dreamstime). A small credit of a hospital, university or textbook may stay.
+
 ## Report (under 120 words)
 Per lecture: questions now / with pictures / added / deleted. Any picture you were not sure about.

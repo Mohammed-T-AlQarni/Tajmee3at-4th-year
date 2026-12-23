@@ -68,7 +68,7 @@
   },
   {
    "n": 3,
-   "stem": "CT in a 55-year-old man with sudden chest pain shows an intimal flap that begins just above the aortic valve and stops before the aortic arch. The arch and descending aorta are normal. How is this dissection classified?",
+   "stem": "A 55-year-old man has sudden severe chest pain. The drawing shows the extent of the aortic dissection seen on his CT; the dark area is the false lumen. How is this dissection classified?",
    "correct": "Stanford type A, DeBakey type II",
    "wrong": [
     {
@@ -84,7 +84,7 @@
      "why": "This is a dissection limited to the descending thoracic aorta."
     }
    ],
-   "why": "Stanford asks one question: is the ascending aorta involved? Here it is, so type A. DeBakey describes the extent: only the ascending aorta is type II.",
+   "why": "In the drawing the false lumen is only in the ascending aorta; the arch and the descending aorta are normal. Stanford asks one question: is the ascending aorta involved? Here it is, so type A. DeBakey describes the extent: only the ascending aorta is type II.",
    "key": "Stanford A = ascending involved (DeBakey I, II). Stanford B = not involved (DeBakey IIIa, IIIb).",
    "slides": [
     23,
@@ -92,11 +92,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Drawing of the aorta"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s023b",
+     "cap": "DeBakey and Stanford classification"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 62-year-old man has an acute dissection involving the ascending aorta. He is conscious with a blood pressure of 100/60 mmHg. The heart team wants to prevent rupture into the pericardium. What is the most appropriate definitive treatment?",
+   "stem": "A 62-year-old man has sudden tearing chest pain. He is conscious, with a blood pressure of 100/60 mmHg. His contrast CT at the level of the pulmonary artery is shown. The heart team wants to prevent rupture into the pericardium. What is the most appropriate definitive treatment?",
    "correct": "Open replacement with a graft",
    "wrong": [
     {
@@ -112,7 +124,7 @@
      "why": "This treats severe aortic stenosis; it does not repair a torn aorta."
     }
    ],
-   "why": "Dissection of the ascending aorta is Stanford type A. It can rupture, cause acute aortic valve leak or block branches to the brain. The torn segment is replaced by a tube graft in an open emergency operation.",
+   "why": "The CT shows a thin intimal flap in the ascending aorta (in front) and another in the descending aorta (beside the spine). A dissection that involves the ascending aorta is Stanford type A, also when the descending aorta is involved. It can rupture, cause acute aortic valve leak or block branches to the brain. The torn segment is replaced by a tube graft in an open emergency operation.",
    "key": "Type A (ascending) dissection = emergency open graft repair.",
    "slides": [
     24,
@@ -124,7 +136,13 @@
    "past": [
     "b12-p037b-25"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Contrast CT of the chest, axial view"
+    }
+   ]
   },
   {
    "n": 5,
@@ -157,7 +175,13 @@
     "b12-p007a-1",
     "sh-cardiac-surgery-13"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s037a",
+     "cap": "A stent-graft, and an angiogram with the stent-graft in the descending aorta"
+    }
+   ]
   },
   {
    "n": 6,
@@ -249,7 +273,7 @@
   },
   {
    "n": 9,
-   "stem": "Two months after a chest injury, a 40-year-old man has a localized swelling of the descending aorta on CT. The wall of the sac is made of adventitia and surrounding tissue around a thrombus, and the intima and media are broken. What is this lesion?",
+   "stem": "Two months after a chest injury, a 40-year-old man has a localized swelling of the descending aorta on CT. The drawing shows a cross-section of the aorta (left) with the sac (right). What is this lesion?",
    "correct": "False aneurysm",
    "wrong": [
     {
@@ -265,7 +289,7 @@
      "why": "This is blood inside the media with no outpouching beyond the wall."
     }
    ],
-   "why": "The number of wall layers separates the two types. A true aneurysm contains intima, media and adventitia. Here only adventitia and nearby tissue hold the clot, so it is a pseudoaneurysm, which often follows trauma.",
+   "why": "In the drawing the aortic wall keeps its normal shape but has a hole, and the thin sac beside it contains no intima or media. Such a sac is a thrombus held by adventitia and surrounding tissue: a false aneurysm (pseudoaneurysm). It often follows trauma. A true aneurysm is an outpouching of all three layers.",
    "key": "True aneurysm = all 3 layers; false aneurysm = clot held by adventitia and surrounding tissue.",
    "slides": [
     11,
@@ -273,7 +297,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Drawing: cross-section of the aorta and the sac"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s011b",
+     "cap": "Top: all layers form the sac. Bottom: the wall is broken and the sac lies outside it"
+    }
+   ]
   },
   {
    "n": 10,
@@ -389,7 +425,7 @@
   },
   {
    "n": 14,
-   "stem": "A 72-year-old hypertensive woman has sudden severe back pain. CT shows a crescent of blood inside the wall of the descending aorta. There is no intimal tear, no flap and no ulcer. Which acute aortic syndrome is this?",
+   "stem": "A 72-year-old hypertensive woman has sudden severe back pain. The drawing shows a cross-section of her descending aorta as seen on CT; blood is red, and the thick wavy line is the intima. Which acute aortic syndrome is this?",
    "correct": "Intramural hematoma",
    "wrong": [
     {
@@ -405,7 +441,7 @@
      "why": "The aorta would be dilated with blood outside the wall, not only inside it."
     }
    ],
-   "why": "Acute aortic syndrome includes dissection, penetrating ulcer, intramural hematoma and leaking aneurysm. All give similar sudden pain, so CT separates them. Blood within the media without a tear is an intramural hematoma.",
+   "why": "The drawing shows a crescent of blood inside the wall, and the intima is complete, so there is no opening to the lumen. Blood within the media without a tear is an intramural hematoma. Acute aortic syndrome also includes dissection, penetrating ulcer and leaking aneurysm. All give similar sudden pain, so CT separates them.",
    "key": "Blood in the wall with no tear = intramural hematoma; tear + flap = dissection; crater in plaque = penetrating ulcer.",
    "slides": [
     20,
@@ -414,8 +450,88 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Drawing: cross-section of the aorta"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s021b",
+     "cap": "Left: intramural hematoma. Middle: penetrating ulcer. Right: dissection"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "A 60-year-old woman with a slowly growing ascending aortic aneurysm asks when an operation will become necessary. The graph shows the risk of complications for different aneurysm sizes. At which diameter does the risk for her type of aneurysm rise steeply?",
+   "correct": "About 6 cm",
+   "wrong": [
+    {
+     "t": "About 4 cm",
+     "why": "At this size the curves are still flat, and the yearly rupture risk is only about 0.3%."
+    },
+    {
+     "t": "About 5 cm",
+     "why": "The risk is still low on both curves at this size."
+    },
+    {
+     "t": "About 7 cm",
+     "why": "This is where the curve of the descending aorta rises, not the curve of the ascending aorta."
+    }
+   ],
+   "why": "The curve of the ascending aorta is flat until just below 6 cm and then rises steeply to more than 30%. The curve of the descending aorta does the same at about 7 cm. This is why ascending aneurysms are operated on at a smaller size, before they reach these limits.",
+   "key": "Risk rises steeply at about 6 cm in the ascending and 7 cm in the descending aorta; operate before that.",
+   "slides": [
+    16,
+    15
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "Current guidelines (ACC/AHA 2022) advise surgery earlier, at about 5.5 cm for the ascending aorta, and at smaller sizes in Marfan syndrome.",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Graph: risk of complications by aneurysm size"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 64-year-old man had an elective operation for a thoracic aortic aneurysm. The drawing shows his aorta before and after the operation. Which procedure was done?",
+   "correct": "Open ascending aortic replacement",
+   "wrong": [
+    {
+     "t": "Aortic root and valve replacement",
+     "why": "The root with its sinuses and coronary origins is still his own; the graft starts above it."
+    },
+    {
+     "t": "Total aortic arch replacement",
+     "why": "The arch and the origins of its three branches are unchanged in the drawing."
+    },
+    {
+     "t": "Endovascular stent-graft repair",
+     "why": "A stent-graft lies inside the aorta, usually the descending part; here a segment is replaced and sewn in."
+    }
+   ],
+   "why": "Before surgery the ascending aorta is dilated. Afterwards a white tube graft is sewn in between the aortic root and the arch. This is open surgical replacement of the ascending aorta. Endovascular repair is the other option, used mainly for the descending aorta.",
+   "key": "Ascending aorta = open replacement with a tube graft; descending aorta = often endovascular stent-graft.",
+   "slides": [
+    27,
+    28
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Drawing of the aorta before and after the operation"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

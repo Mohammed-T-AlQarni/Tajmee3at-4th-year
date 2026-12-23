@@ -421,7 +421,113 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 55-year-old man is on day 3 of acute pancreatitis. Hemoglobin has fallen from 14.1 to 10.6 g/dL, and he has not had an injury. His back is shown. What does this skin change tell you about his attack?",
+   "correct": "It is severe, with retroperitoneal bleeding",
+   "wrong": [
+    {
+     "t": "It is mild, with bruising from injections",
+     "why": "Injection sites give small bruises on the abdomen or arms, not wide patches on both flanks."
+    },
+    {
+     "t": "It is severe, with bacterial skin infection",
+     "why": "Infected skin is red, warm and spreading. This is dark purple blood under the skin."
+    },
+    {
+     "t": "It is mild, with a reaction to a drug",
+     "why": "A drug rash is widespread and red, and it does not lower the hemoglobin."
+    }
+   ],
+   "why": "The picture shows large dark purple patches over the flanks. This is Grey-Turner sign: blood from around the pancreas moves along the tissue planes behind the peritoneum to the skin of the flanks. It is uncommon and goes with severe necrotizing pancreatitis. Cullen sign is the same change around the umbilicus.",
+   "key": "Flank bruising in pancreatitis = Grey-Turner = retroperitoneal blood = severe necrotizing disease.",
+   "slides": [
+    10,
+    11
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p046a-72"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Lower back and flanks"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 43-year-old woman has a first attack of acute pancreatitis. She does not drink alcohol. Calcium and triglycerides are normal. Her ultrasound of the right upper quadrant is shown. What is the most likely cause of her attack?",
+   "correct": "Gallstone disease",
+   "wrong": [
+    {
+     "t": "Pancreas divisum",
+     "why": "This is a congenital duct variant. It is seen on MRCP and not in the gallbladder."
+    },
+    {
+     "t": "Gallbladder cancer",
+     "why": "This is an irregular mass that grows from the wall. It has soft tissue brightness and no clean shadow."
+    },
+    {
+     "t": "Autoimmune disease",
+     "why": "This gives a swollen, sausage-shaped pancreas, and the gallbladder is normal."
+    }
+   ],
+   "why": "The ultrasound shows a black, bile-filled gallbladder with a round, bright object lying in it and a dark shadow behind it. This is a gallstone with an acoustic shadow. Gallstones are the commonest cause of acute pancreatitis in Saudi Arabia, so every patient needs an ultrasound within 24 hours.",
+   "key": "Bright focus + acoustic shadow in the gallbladder = gallstone, the first cause of pancreatitis to look for.",
+   "slides": [
+    5,
+    20
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p057b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Ultrasound of the right upper quadrant"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 50-year-old man has had severe epigastric pain and vomiting since last night. Lipase is 1,900 U/L (normal up to 60). His plain abdominal film is shown. The arrow marks the key finding, in the transverse colon. What is this sign called?",
+   "correct": "Colon cut-off sign",
+   "wrong": [
+    {
+     "t": "Sentinel loop sign",
+     "why": "This is one short dilated loop of small bowel near the inflamed pancreas."
+    },
+    {
+     "t": "Coffee bean sign",
+     "why": "This is a huge bent loop that rises out of the pelvis in sigmoid volvulus."
+    },
+    {
+     "t": "Lead pipe sign",
+     "why": "This is a smooth, narrow colon without haustra in chronic ulcerative colitis."
+    }
+   ],
+   "why": "The film shows a transverse colon full of gas, which ends abruptly near the splenic flexure (arrow), with no gas beyond it. Inflammation spreads from the pancreas to the colon at this point and causes spasm. This is the colon cut-off sign. Like the sentinel loop, it is nonspecific and does not confirm pancreatitis alone.",
+   "key": "Plain film in pancreatitis: sentinel loop or colon cut-off sign; both are nonspecific.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Plain abdominal film"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 17
 }

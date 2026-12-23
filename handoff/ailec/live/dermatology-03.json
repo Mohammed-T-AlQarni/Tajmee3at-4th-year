@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A mother brings her 4-year-old son with a relapsing rash in the elbow and knee folds since he was 8 months old. His brother has asthma. Which feature is essential for the diagnosis of atopic dermatitis?",
+   "stem": "A mother brings her 4-year-old son with a relapsing rash since he was 8 months old. The backs of his knees are shown. His brother has asthma. Which feature is essential for the diagnosis of this disease?",
    "correct": "Persistent itching",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "These pale facial macules are an associated feature, not a core one."
     }
    ],
-   "why": "Atopic dermatitis is a clinical diagnosis. Its core features are itching, a chronic relapsing course, onset in infancy, and personal or family atopy. Itching is the feature that must be there.",
+   "why": "The photograph shows red, scratched, eczematous plaques in both popliteal folds. With onset in infancy, relapses and family atopy this is atopic dermatitis. It is a clinical diagnosis, and itching is the feature that must be there.",
    "key": "No itch, no atopic dermatitis. High IgE is only supportive.",
    "slides": [
     4,
@@ -32,7 +32,13 @@
    "past": [
     "b12-p239d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "Clinical photograph, backs of the knees"
+    }
+   ]
   },
   {
    "n": 2,
@@ -127,7 +133,7 @@
   },
   {
    "n": 5,
-   "stem": "An 8-year-old boy with atopic dermatitis has pale areas on both cheeks. They have ill-defined edges and very fine scale, and they do not itch. Hairs inside them are of normal colour. What is the most likely diagnosis?",
+   "stem": "An 8-year-old boy with atopic dermatitis has the lesions shown on his cheek. They feel slightly dry but do not itch, and the fine hairs inside them have a normal colour. What is the most likely diagnosis?",
    "correct": "Pityriasis alba",
    "wrong": [
     {
@@ -143,7 +149,7 @@
      "why": "It gives a red ring-shaped plaque with a scaly raised edge."
     }
    ],
-   "why": "Ill-defined, slightly scaly, hypopigmented (not white) macules on the face of an atopic child are pityriasis alba. It is one of the associated features of atopic dermatitis.",
+   "why": "The photograph shows pale patches with ill-defined edges; they are lighter than the skin but not completely white. On the cheek of an atopic child this is pityriasis alba. It is one of the associated features of atopic dermatitis.",
    "key": "Atopic child + ill-defined pale cheeks + fine scale = pityriasis alba.",
    "slides": [
     11,
@@ -154,11 +160,17 @@
     "b12-p228c",
     "b12-p228b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Clinical photograph, close-up of the cheek"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 2-year-old boy with atopic dermatitis has had fever for one day. Many small painful monomorphic vesicles and punched-out erosions appeared suddenly on his eczema areas. Which complication is most likely?",
+   "stem": "A 28-year-old woman with atopic dermatitis has had fever and painful skin for one day. The rash shown appeared suddenly over her eczema areas. Which complication is most likely?",
    "correct": "Eczema herpeticum",
    "wrong": [
     {
@@ -174,8 +186,8 @@
      "why": "It gives redness and scaling of almost the whole skin, not vesicles."
     }
    ],
-   "why": "Sudden fever with uniform vesicles and punched-out erosions over eczema is eczema herpeticum. It is a herpes simplex infection of atopic skin and needs antiviral treatment without delay. HSV can also reach the eye and cause corneal ulcers.",
-   "key": "Atopic child + fever + punched-out erosions = eczema herpeticum = antiviral now.",
+   "why": "The photograph shows many small, uniform, punched-out erosions and crusts, some in groups. With sudden fever over eczema this is eczema herpeticum, a herpes simplex infection of atopic skin. It needs antiviral treatment without delay. HSV can also reach the eye and cause corneal ulcers.",
+   "key": "Atopic patient + fever + punched-out erosions = eczema herpeticum = antiviral now.",
    "slides": [
     15,
     16
@@ -185,11 +197,17 @@
     "f3-p034a",
     "sh-dermatology-01"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Clinical photograph, side of the neck"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 5-year-old girl with atopic dermatitis has 10 firm, pearly, dome-shaped papules on her trunk for six weeks. Each papule is 3 mm wide with a small central dimple. She has no fever. What is the most likely diagnosis?",
+   "stem": "A 5-year-old girl with atopic dermatitis has had the skin lesions shown on her trunk for six weeks. Each one is about 3 mm wide. They are firm, and she has no fever. What is the most likely diagnosis?",
    "correct": "Molluscum contagiosum",
    "wrong": [
     {
@@ -205,7 +223,7 @@
      "why": "It gives pustules around hairs, not firm pearly papules."
     }
    ],
-   "why": "Firm pearly papules with a central dimple (umbilicated) are molluscum contagiosum. This viral infection is one of the recognised complications of atopic dermatitis.",
+   "why": "The photograph shows dome-shaped, pearly papules, some with a small central dimple (umbilicated). This is molluscum contagiosum. This viral infection is one of the recognised complications of atopic dermatitis.",
    "key": "Pearly umbilicated papules = molluscum contagiosum.",
    "slides": [
     15
@@ -214,11 +232,17 @@
    "past": [
     "b12-p235b-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015c",
+     "cap": "Clinical photograph, close-up of the skin"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A biopsy is taken from an acute oozing eczematous plaque on the arm of a 30-year-old woman. There is fluid between the keratinocytes, which are pushed apart, with lymphocytes in the dermis. What is this finding called?",
+   "stem": "A biopsy is taken from an acute oozing eczematous plaque on the arm of a 30-year-old woman. The microscopy is shown. What is the main change in the epidermis called?",
    "correct": "Spongiosis",
    "wrong": [
     {
@@ -234,7 +258,7 @@
      "why": "This is thickening of the epidermis, seen in chronic rubbed lesions."
     }
    ],
-   "why": "Oedema between keratinocytes is spongiosis. It is the characteristic microscopic finding of eczema, and it explains the small vesicles and oozing in the acute stage.",
+   "why": "The section shows clear spaces between the keratinocytes, which are pushed apart by fluid, with lymphocytes. Oedema between keratinocytes is spongiosis. It is the characteristic microscopic finding of eczema and explains the small vesicles and oozing.",
    "key": "Eczema under the microscope = spongiosis.",
    "slides": [
     18
@@ -243,11 +267,17 @@
    "past": [
     "f3-p037b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018b",
+     "cap": "Skin biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 32-year-old woman has intensely itchy, well-demarcated redness and vesicles on both hands two days after applying black henna for a wedding. Previous henna caused no problem. Which test best confirms the cause?",
+   "stem": "A 32-year-old woman develops the intensely itchy rash shown on her forearm two days after a black henna design was put there. Previous henna caused no problem. Which test best confirms the cause?",
    "correct": "Patch test",
    "wrong": [
     {
@@ -263,7 +293,7 @@
      "why": "It looks for fungus in scaly lesions, which does not fit this case."
     }
    ],
-   "why": "An itchy eczematous rash limited to the area of contact, two days after exposure, is allergic contact dermatitis. Allergens are placed under patches on the back to show the delayed reaction. This identifies the exact allergen.",
+   "why": "The photograph shows a red patch covered with tiny papules and vesicles, limited to one area. An eczematous rash at the site of contact, two days after exposure, is allergic contact dermatitis. Allergens are placed under patches on the back to show the delayed reaction and to identify the exact allergen.",
    "key": "Allergic contact dermatitis = patch test. Immediate allergy = prick test.",
    "slides": [
     26,
@@ -274,11 +304,17 @@
    "past": [
     "f3-p038a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Clinical photograph, forearm"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 21-year-old man develops an itchy vesicular rash below the navel, exactly where his new metal belt buckle touches the skin. He has worn similar buckles for years. Which mechanism explains the rash?",
+   "stem": "A 21-year-old woman has the itchy rash shown. It started two days after she put on new metal hanging earrings. She has worn similar earrings for years. Which mechanism explains the rash?",
    "correct": "Delayed T-cell mediated hypersensitivity",
    "wrong": [
     {
@@ -294,7 +330,7 @@
      "why": "This mechanism causes vasculitis, not a rash limited to the contact area."
     }
    ],
-   "why": "Nickel in the buckle is a common contact allergen. Allergic contact dermatitis is a delayed, cell-mediated reaction. The person is first sensitized, and then T cells home to the skin where the allergen is present again.",
+   "why": "The photograph shows redness, papules and crusts exactly where the earring touches the skin. Nickel is a common contact allergen. Allergic contact dermatitis is a delayed, cell-mediated reaction: the person is first sensitized, and then T cells home to the skin where the allergen is present again.",
    "key": "Allergic contact = delayed, T cells, needs sensitization. Irritant = direct damage.",
    "slides": [
     14,
@@ -306,7 +342,13 @@
     "b12-p228a",
     "b12-p241a-61"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028b",
+     "cap": "Clinical photograph, ear region"
+    }
+   ]
   },
   {
    "n": 11,
@@ -341,7 +383,7 @@
   },
   {
    "n": 12,
-   "stem": "A 45-year-old cleaner has dry, cracked, red skin on both hands for months. It improves on holiday and returns when she works with detergents. Patch testing is negative. What is the most likely mechanism?",
+   "stem": "A 45-year-old cleaner has had the skin problem shown on both hands for months. It improves on holiday and returns when she works with detergents. Patch testing is negative. What is the most likely mechanism?",
    "correct": "Cumulative direct damage to skin cells",
    "wrong": [
     {
@@ -357,7 +399,7 @@
      "why": "This gives scaly ring-shaped lesions and does not follow work exposure."
     }
    ],
-   "why": "Hand dermatitis with repeated detergent exposure and a negative patch test is irritant contact dermatitis. Repeated contact damages the skin cells directly, without any allergy. The hands are the most common site, and gloves are part of treatment.",
+   "why": "The photograph shows dry, scaly, cracked and red fingers. With repeated detergent exposure and a negative patch test this is irritant contact dermatitis. Repeated contact damages the skin cells directly, without any allergy. The hands are the most common site, and gloves are part of treatment.",
    "key": "Irritant contact dermatitis: hands, repeated cleaning agents, direct damage, no allergy.",
    "slides": [
     22,
@@ -367,11 +409,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Clinical photograph, fingers"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 52-year-old man with Parkinson disease has redness with greasy yellowish scale in the eyebrows, nasolabial folds and behind the ears. He also has heavy dandruff. What is the most likely diagnosis?",
+   "stem": "A 52-year-old man with Parkinson disease has the rash shown behind his ears. He has the same changes in the eyebrows and nasolabial folds, and heavy dandruff. What is the most likely diagnosis?",
    "correct": "Seborrheic dermatitis",
    "wrong": [
     {
@@ -387,7 +435,7 @@
      "why": "It gives a malar rash that spares the nasolabial folds."
     }
    ],
-   "why": "Greasy yellow scale in areas with active sebaceous glands is seborrheic dermatitis. Common sites are the scalp, eyebrows, nasolabial folds and retroauricular skin. It is more frequent in Parkinson disease and HIV.",
+   "why": "The photograph shows redness with greasy yellow-brown scale and crust in the fold behind the ear. This picture in areas with active sebaceous glands is seborrheic dermatitis. Common sites are the scalp, eyebrows, nasolabial folds and retroauricular skin. It is more frequent in Parkinson disease and HIV.",
    "key": "Greasy yellow scale on eyebrows, nasolabial folds and scalp = seborrheic dermatitis.",
    "slides": [
     32,
@@ -399,7 +447,13 @@
     "b12-p235a-1",
     "b12-p235c-3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034b",
+     "cap": "Clinical photograph, behind the ear"
+    }
+   ]
   },
   {
    "n": 14,
@@ -459,7 +513,153 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 9-year-old boy has had itchy atopic dermatitis for years and rubs his hands all day. The back of his hand is shown. What is the skin change over his knuckles and wrist called?",
+   "correct": "Lichenification",
+   "wrong": [
+    {
+     "t": "Excoriation",
+     "why": "This is a linear or punctate loss of skin made by scratching, not a thick plaque."
+    },
+    {
+     "t": "Impetiginization",
+     "why": "This gives honey-coloured crusts from bacterial infection of the eczema."
+    },
+    {
+     "t": "Skin atrophy",
+     "why": "The skin becomes thin and shiny, for example after long use of strong topical steroids."
+    }
+   ],
+   "why": "The photograph shows thick plaques with exaggerated normal skin lines. This is lichenification. It comes from long rubbing and scratching and marks the chronic stage of eczema.",
+   "key": "Thick skin + accentuated skin lines = lichenification = chronic eczema.",
+   "slides": [
+    8
+   ],
+   "tag": "asked",
+   "past": [
+    "f3-p039a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008c",
+     "cap": "Clinical photograph, back of the hand"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 34-year-old man with chronic hand eczema has had more pain and oozing for three days. His fingers are shown. He has no fever. Which organism is the most likely cause of this change?",
+   "correct": "Staphylococcus aureus",
+   "wrong": [
+    {
+     "t": "Herpes simplex virus",
+     "why": "It gives grouped vesicles and punched-out erosions, often with fever."
+    },
+    {
+     "t": "Malassezia yeast",
+     "why": "It is linked to seborrheic dermatitis, with greasy scale on the face and scalp."
+    },
+    {
+     "t": "Molluscum poxvirus",
+     "why": "It gives firm pearly papules with a central dimple, not crusts."
+    }
+   ],
+   "why": "The photograph shows thick honey-coloured crusts over red eczematous skin. This is secondary bacterial infection (impetiginized eczema). Staphylococcus aureus is the usual cause, and treating the infection is part of the management.",
+   "key": "Honey-coloured crust on eczema = secondary Staphylococcus aureus infection.",
+   "slides": [
+    15,
+    19
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p240b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Clinical photograph, fingers"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "The test shown was placed on the back of a 35-year-old woman. The skin under it will be read after two days. Which patient history is the best reason for this test?",
+   "correct": "Itchy rash under a metal watch strap",
+   "wrong": [
+    {
+     "t": "Wheals minutes after eating peanuts",
+     "why": "This is an immediate IgE reaction, where a skin prick test is used."
+    },
+    {
+     "t": "Ring-shaped rash after owning a cat",
+     "why": "This suggests a dermatophyte infection, which is confirmed with KOH microscopy."
+    },
+    {
+     "t": "Greasy scale of scalp and eyebrows",
+     "why": "This is seborrheic dermatitis, which is a clinical diagnosis."
+    }
+   ],
+   "why": "The photograph shows rows of small chambers with allergens taped to the back: a patch test. It detects delayed, T-cell mediated reactions. It is used to find the allergen in allergic contact dermatitis, such as nickel in a watch strap.",
+   "key": "Patch test on the back = delayed allergy = allergic contact dermatitis.",
+   "slides": [
+    14,
+    26,
+    27,
+    29
+   ],
+   "tag": "similar",
+   "past": [
+    "f3-p038a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Photograph of a test applied to the back"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 38-year-old man with HIV infection has had an itchy scalp for four months. His scalp is shown. There is no hair loss, and his nasolabial folds are also red and flaky. An abnormal immune response to which organism may be the cause?",
+   "correct": "Malassezia yeast",
+   "wrong": [
+    {
+     "t": "Trichophyton fungus",
+     "why": "It causes tinea capitis, with patches of broken or lost hair, mostly in children."
+    },
+    {
+     "t": "Candida yeast",
+     "why": "It causes moist red patches with satellite pustules in the body folds."
+    },
+    {
+     "t": "Staphylococcus",
+     "why": "It causes honey-coloured crusts or follicular pustules."
+    }
+   ],
+   "why": "The photograph shows yellowish greasy scale on the scalp. With red, flaky nasolabial folds and HIV this is seborrheic dermatitis. Its cause is not fully known, but it may be an abnormal immune response to Malassezia (Pityrosporum) yeast. This is why ketoconazole helps.",
+   "key": "Seborrheic dermatitis: Malassezia, more common in HIV and Parkinson disease.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p235a-1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Clinical photograph, scalp"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

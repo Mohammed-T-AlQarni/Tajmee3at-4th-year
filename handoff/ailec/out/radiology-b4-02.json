@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 9-year-old girl with sickle cell disease has a skull X-ray after a fall. There is no fracture. The diploic space is wide, the outer table is thin, and fine vertical striations stand up from the skull. What causes this appearance?",
+   "stem": "A 20-year-old man with sickle cell disease has a skull X-ray after a fall. There is no fracture. The X-ray is shown with a close view. Look at how thick the vault is. What causes the abnormal appearance of the skull vault?",
    "correct": "Marrow hyperplasia from chronic hemolysis",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "High parathyroid hormone gives a salt-and-pepper skull, not vertical striations."
     }
    ],
-   "why": "The picture is the hair-on-end appearance. Red cells are destroyed all the time, so the marrow grows to make more. It widens the diploic space, thins the outer table and stretches the trabeculae into vertical lines.",
+   "why": "The X-ray shows a thick vault: the diploic space is wide, the outer table is thin, and faint vertical lines stand up from the skull. This is the hair-on-end appearance. Red cells are destroyed all the time, so the marrow grows to make more, and it widens the diploic space.",
    "key": "Hair-on-end skull = marrow hyperplasia in chronic hemolytic anemia (sickle cell disease and thalassemia).",
    "slides": [
     6,
@@ -34,11 +34,27 @@
     "pr-rad4-p022-q4",
     "pr-rad4-p004-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Lateral X-ray of the skull"
+    },
+    {
+     "f": "s006c",
+     "cap": "Close view of the skull vault from the same X-ray"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "For comparison: a normal skull. The vault is thin and both tables are clear"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 26-year-old man with thalassemia has mild back discomfort and no fever. Chest X-ray shows a lobulated shadow on each side of the lower thoracic spine. CT shows smooth soft-tissue masses beside the vertebrae, which have expanded marrow. What is the most likely diagnosis?",
+   "stem": "A 26-year-old woman with thalassemia has mild back discomfort and no fever. Her chest X-ray and CT are shown. What is the most likely diagnosis?",
    "correct": "Extramedullary hematopoiesis",
    "wrong": [
     {
@@ -54,7 +70,7 @@
      "why": "Lymphoma can form chest masses, but chronic hemolytic anemia points to blood-forming tissue."
     }
    ],
-   "why": "When the marrow cannot make enough red cells, blood is formed outside it. The usual sign is smooth paraspinal soft-tissue masses, often on both sides. This is seen in both thalassemia and sickle cell disease.",
+   "why": "The X-ray shows smooth lobulated shadows beside the upper spine. The CT shows smooth soft-tissue masses on both sides of a vertebra with coarse, expanded marrow. When the marrow cannot make enough red cells, blood is formed outside it, often beside the spine. This is seen in both thalassemia and sickle cell disease.",
    "key": "Paraspinal masses + chronic hemolytic anemia = extramedullary hematopoiesis.",
    "slides": [
     6,
@@ -69,11 +85,21 @@
     "pr-rad4-p031-q28",
     "pr-rad4-p049-q84"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007b",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s007a",
+     "cap": "Axial CT of the chest, soft-tissue window"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 19-year-old man has repeated attacks of severe back and limb pain since childhood. A lateral spine X-ray shows square, step-like depressions in the center of the upper and lower endplates of several vertebrae. Which disease does he most likely have?",
+   "stem": "A 19-year-old man has had repeated attacks of severe back and limb pain since childhood. The lateral spine X-ray is shown. Which disease does he most likely have?",
    "correct": "Sickle cell disease",
    "wrong": [
     {
@@ -89,7 +115,7 @@
      "why": "Leukemia can collapse whole vertebrae in a child, without this step-like central shape."
     }
    ],
-   "why": "Central step-like endplate depressions give the H-shaped vertebra. The center of the endplate is infarcted and stops growing while the edges continue. With recurrent painful attacks since childhood, this is typical of sickle cell disease.",
+   "why": "The X-ray shows depressions in the center of the upper and lower endplates of many vertebrae, while the edges keep their height. This gives the H-shaped vertebra. The center of the endplate is infarcted and stops growing. With recurrent painful attacks since childhood, this is typical of sickle cell disease.",
    "key": "H-shaped vertebrae = endplate infarction = sickle cell disease.",
    "slides": [
     8,
@@ -100,28 +126,40 @@
     "pr-rad4-p025-q15",
     "pr-rad4-p049-q82"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Lateral X-ray of the lumbar spine"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s009b",
+     "cap": "For comparison: normal vertebrae with flat endplates"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 22-year-old woman with sickle cell disease has had right groin pain for 3 months. She has no fever, and her CRP is normal. Pelvic X-ray shows a flattened, patchy sclerotic right femoral head with a normal joint space. What is the most likely diagnosis?",
-   "correct": "Osteonecrosis of the femoral head",
+   "stem": "A 22-year-old woman with sickle cell disease has had left shoulder pain for 3 months. She has no fever or injury, and her CRP is normal. The X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Osteonecrosis of the humeral head",
    "wrong": [
     {
-     "t": "Septic arthritis of the right hip",
+     "t": "Septic arthritis of the shoulder",
      "why": "Infection gives fever, high CRP and loss of joint space."
     },
     {
-     "t": "Slipped upper femoral epiphysis",
-     "why": "This occurs in teenagers with open growth plates. The head slips but does not become sclerotic."
+     "t": "Anterior shoulder dislocation",
+     "why": "The humeral head would lie below the coracoid, out of the glenoid. Here it is in place."
     },
     {
-     "t": "Leukemic deposit in the femur",
-     "why": "Leukemic bone lesions are lucent, not sclerotic with collapse."
+     "t": "Leukemic deposit in the humerus",
+     "why": "Leukemic bone lesions are lucent, not a sclerotic band in the head."
     }
    ],
-   "why": "Sickled cells block small vessels and the bone dies. The proximal femur, proximal humerus and vertebral bodies are often affected. Sclerosis with flattening of the head and a preserved joint space is typical of osteonecrosis.",
-   "key": "Sickle cell + hip or shoulder pain + sclerotic, flattened head = osteonecrosis (avascular necrosis).",
+   "why": "The X-ray shows an uneven sclerotic (white) band in the humeral head, and the joint space is normal. Sickled cells block small vessels and the bone dies. The proximal humerus, proximal femur and vertebral bodies are often affected. In the hip the same process gives a sclerotic, flattened femoral head.",
+   "key": "Sickle cell + shoulder or hip pain + sclerotic head on X-ray = osteonecrosis (avascular necrosis).",
    "slides": [
     8
    ],
@@ -129,7 +167,13 @@
    "past": [
     "pr-rad4-p033-q34"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "AP X-ray of the left shoulder"
+    }
+   ]
   },
   {
    "n": 5,
@@ -161,7 +205,7 @@
   },
   {
    "n": 6,
-   "stem": "A 30-year-old man with sickle cell disease has an abdominal CT for a kidney stone. In the left upper abdomen there is only a tiny, densely calcified remnant where a solid organ should be. He has never had surgery. What explains this finding?",
+   "stem": "A 30-year-old man with sickle cell disease has an abdominal CT for vague abdominal pain. He has never had surgery. The CT is shown. What explains the finding in the left upper abdomen, behind the stomach?",
    "correct": "Repeated infarction of the spleen",
    "wrong": [
     {
@@ -177,7 +221,7 @@
      "why": "Sickle nephropathy gives wedge-shaped renal infarcts, but the kidney is lower and further back."
     }
    ],
-   "why": "Sickled cells block the splenic vessels again and again. The spleen shrinks, scars and calcifies until it no longer works. This is called auto-splenectomy.",
+   "why": "The CT shows only a tiny, white, calcified remnant in the place of the spleen. Sickled cells block the splenic vessels again and again. The spleen shrinks, scars and calcifies until it no longer works. This is called auto-splenectomy.",
    "key": "Small calcified spleen in sickle cell disease = auto-splenectomy.",
    "slides": [
     14,
@@ -185,11 +229,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Axial CT of the upper abdomen with contrast"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s015b",
+     "cap": "For comparison: a normal spleen on the right side of the image"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 12-year-old boy with sickle cell disease has had two episodes of sudden arm weakness. MR angiography shows narrow internal carotid arteries at the base of the brain, with a tangle of tiny collateral vessels around them. What is the most likely diagnosis?",
+   "stem": "A 12-year-old boy with sickle cell disease has had two episodes of sudden arm weakness. The MR angiogram is shown. What is the most likely diagnosis?",
    "correct": "Moyamoya syndrome",
    "wrong": [
     {
@@ -205,7 +261,7 @@
      "why": "An AVM has a nest of vessels with large feeding arteries, not narrow carotids."
     }
    ],
-   "why": "Sickle cell disease damages the large arteries at the base of the brain. As the carotids narrow, tiny collateral vessels grow around them, and this is moyamoya. Cortical infarction and brain atrophy can follow.",
+   "why": "The MR angiogram shows that the main arteries after the carotids are narrow or missing, with a tangle of tiny collateral vessels around the base of the brain. Sickle cell disease damages these large arteries, and tiny vessels grow around them. This is moyamoya. Cortical infarction and brain atrophy can follow.",
    "key": "Sickle cell child + stroke + narrow carotids with tiny collaterals on MRA = moyamoya.",
    "slides": [
     16,
@@ -213,11 +269,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "MR angiography of the brain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017b",
+     "cap": "For comparison: a normal MR angiogram with wide, clear arteries"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 10-year-old boy is pale and small for his age. Hemoglobin is 6.5 g/dL with a low MCV, and both parents are carriers of the same disorder. A hand X-ray shows diffuse osteopenia, wide medullary spaces and a lace-like trabecular pattern. What is the most likely diagnosis?",
+   "stem": "A 24-year-old man has been pale since childhood. Hemoglobin is 6.5 g/dL (normal 13-17) with a low MCV, and both parents are carriers of the same disorder. The hand X-ray is shown. What is the most likely diagnosis?",
    "correct": "Thalassemia",
    "wrong": [
     {
@@ -233,7 +301,7 @@
      "why": "Expect subperiosteal resorption on the radial side of the phalanges."
     }
    ],
-   "why": "Low MCV with two carrier parents suggests an autosomal recessive microcytic anemia. The marrow grows, expands the small bones and thins the cortex. This leaves osteopenia with a lace-like trabecular pattern.",
+   "why": "The X-ray shows osteopenic bones with wide medullary spaces, a thin cortex and a lace-like trabecular pattern. The marrow has grown and expanded the small bones. Low MCV with two carrier parents suggests an autosomal recessive microcytic anemia. This is thalassemia.",
    "key": "Osteopenic hand with wide medullary spaces and lace-like trabeculae = thalassemia.",
    "slides": [
     19,
@@ -243,7 +311,13 @@
    "past": [
     "pr-rad4-p013-q29"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "X-ray of the right hand"
+    }
+   ]
   },
   {
    "n": 9,
@@ -277,7 +351,7 @@
   },
   {
    "n": 10,
-   "stem": "A 20-year-old woman with thalassemia has pain in the right upper abdomen after meals. Ultrasound shows several bright foci in the gallbladder, each with a dark shadow behind it. What is the main reason she has this problem at a young age?",
+   "stem": "A 20-year-old woman with thalassemia has pain in the right upper abdomen after meals. The ultrasound is shown. What is the main reason she has this problem at a young age?",
    "correct": "Long-standing breakdown of red cells",
    "wrong": [
     {
@@ -293,7 +367,7 @@
      "why": "Infarction is a feature of sickle cell disease and does not make bright shadowing foci."
     }
    ],
-   "why": "Bright foci with shadowing are gallstones. In chronic hemolytic anemia, red cell breakdown makes a lot of bilirubin, which forms pigment stones. The stones may also show on plain X-ray and CT.",
+   "why": "The ultrasound shows bright foci in the gallbladder with dark shadows behind them. These are gallstones. In chronic hemolytic anemia, red cell breakdown makes a lot of bilirubin, which forms pigment stones. The stones may also show on plain X-ray and CT.",
    "key": "Chronic hemolysis (thalassemia, sickle cell) = pigment gallstones at a young age; ultrasound shows them.",
    "slides": [
     19,
@@ -301,16 +375,28 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Ultrasound of the right upper abdomen"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "CT of a similar case: many white (calcified) stones in the gallbladder"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 28-year-old man has painless swelling in the neck. He has no fever, sweating or weight loss. Contrast CT shows enlarged left cervical and mediastinal lymph nodes. The abdomen and pelvis are normal, and biopsy shows Hodgkin lymphoma. What is the Ann Arbor stage?",
+   "stem": "A 28-year-old woman has painless enlarged nodes in the neck. She has no fever, sweating or weight loss. Biopsy of a neck node shows Hodgkin lymphoma. The chest CT is shown. CT of the abdomen and pelvis is normal. What is the Ann Arbor stage?",
    "correct": "Stage IIA",
    "wrong": [
     {
      "t": "Stage IA",
-     "why": "Stage I means only one lymph node area. He has two."
+     "why": "Stage I means only one lymph node area. The CT shows a second area in the mediastinum."
     },
     {
      "t": "Stage IIB",
@@ -321,17 +407,24 @@
      "why": "Stage III needs nodes on both sides of the diaphragm."
     }
    ],
-   "why": "Cervical and mediastinal nodes are two areas, and both lie above the diaphragm, so the stage is II. He has no fever, night sweats or weight loss over 10%, so the letter is A.",
+   "why": "The CT shows a large soft-tissue mass of nodes in the left upper mediastinum. So the neck and the mediastinum are affected. These are two or more areas above the diaphragm, and the stage is II. She has no fever, night sweats or weight loss over 10%, so the letter is A.",
    "key": "Ann Arbor: I one area, II two or more on one side of the diaphragm, III both sides, IV distant organ; A no, B yes for general symptoms.",
    "slides": [
-    25
+    25,
+    26
    ],
    "tag": "asked",
    "past": [
     "pr-rad4-p049-q83",
     "pr-rad4-p022-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Coronal CT of the chest with contrast"
+    }
+   ]
   },
   {
    "n": 12,
@@ -453,7 +546,7 @@
   },
   {
    "n": 16,
-   "stem": "A 52-year-old man has weight loss and vague abdominal pain. He is not vomiting and passes stool normally. CT shows a long segment of small bowel with a very thick wall and a dilated lumen. The bowel above it is not distended. What is the most likely diagnosis?",
+   "stem": "A 52-year-old man has weight loss and vague abdominal pain. He is not vomiting and passes stool normally. The CT is shown. Look at the bowel in the left lower abdomen. What is the most likely diagnosis?",
    "correct": "Lymphoma of the small bowel",
    "wrong": [
     {
@@ -469,7 +562,7 @@
      "why": "A volvulus gives twisted vessels and acute obstruction."
     }
    ],
-   "why": "A thick wall normally narrows the bowel. Here the lumen is dilated and there is no obstruction. This is aneurysmal dilatation, which is typical of gastrointestinal lymphoma. The main differential is adenocarcinoma.",
+   "why": "The CT shows a bulky bowel segment with a very thick wall. A thick wall normally narrows the bowel, but here the lumen stays wide and the bowel above it is not obstructed. This is aneurysmal dilatation, which is typical of gastrointestinal lymphoma. The main differential is adenocarcinoma.",
    "key": "Thick bowel wall + dilated lumen + no obstruction = GI lymphoma (aneurysmal dilatation).",
    "slides": [
     27
@@ -478,11 +571,17 @@
    "past": [
     "pr-rad4-p025-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Coronal CT of the abdomen"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 6-year-old girl has bone pain, tiredness and fever for 3 weeks. She has bruises, a large liver and a large spleen. X-rays of both forearms show lucent bands across the metaphyses, and the spine shows several collapsed vertebrae. What is the most likely diagnosis?",
+   "stem": "A 6-year-old girl has had bone pain, tiredness and fever for 3 weeks. She has bruises, a large liver and a large spleen. The X-ray is shown. What is the most likely diagnosis?",
    "correct": "Acute leukemia",
    "wrong": [
     {
@@ -498,7 +597,7 @@
      "why": "It mostly presents with painless enlarged nodes, not with metaphyseal bands."
     }
    ],
-   "why": "Bruises, fever and tiredness suggest marrow failure. In children the growing skeleton is the main site of leukemia. Lucent metaphyseal bands, lucent bone lesions and collapsed vertebrae are the typical signs.",
+   "why": "The X-ray shows a lucent band across the metaphysis of the radius and ulna, and lucent lesions in the metacarpal bones. Bruises, fever and tiredness suggest marrow failure. In children the growing skeleton is the main site of leukemia. Collapsed vertebrae are another typical sign.",
    "key": "Child + bone pain + bruising + lucent metaphyseal bands = acute leukemia.",
    "slides": [
     34,
@@ -508,7 +607,13 @@
    "past": [
     "pr-rad4-p024-q10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "X-ray of both hands and wrists. The arrows mark the abnormal areas"
+    }
+   ]
   },
   {
    "n": 18,
@@ -539,8 +644,182 @@
     "pr-rad4-p010-q18",
     "pr-rad4-p005-q8"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s037a",
+     "cap": "Contrast CT of another patient: granulocytic sarcoma can also grow in the brain (two bright masses)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 29-year-old man with sickle cell disease has had several attacks of leg pain. He is well now, with no fever and no swelling. The X-ray of the knee is shown. What do the lesions in the femur and tibia represent?",
+   "correct": "Old bone infarcts",
+   "wrong": [
+    {
+     "t": "Osteosarcomas",
+     "why": "This is one aggressive lesion that destroys the cortex and has a periosteal reaction."
+    },
+    {
+     "t": "Enchondromas",
+     "why": "These give dots, rings and arcs of cartilage calcification, usually in one small bone of the hand."
+    },
+    {
+     "t": "Bone abscesses",
+     "why": "Infection gives a lucent area with fever and pain, often with a periosteal reaction."
+    }
+   ],
+   "why": "The X-ray shows white, winding (serpiginous) lines inside the medullary cavity of the lower femur and upper tibia. The cortex is normal. Sickled cells block the marrow vessels, the bone dies, and the edge of the dead area becomes sclerotic. Bone infarcts typically affect the medullary cavities and epiphyses.",
+   "key": "Sickle cell + serpiginous sclerotic lines in the medullary cavity = bone infarct.",
+   "slides": [
+    8,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "X-ray of the knee, AP and lateral views"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 24-year-old woman with sickle cell disease has had fever, cough and chest pain for two days. Her oxygen saturation is 89% on room air. The CT of the chest is shown. What is the most likely diagnosis?",
+   "correct": "Acute chest syndrome",
+   "wrong": [
+    {
+     "t": "Extramedullary hematopoiesis",
+     "why": "This gives smooth masses beside the spine, without fever or lung opacities."
+    },
+    {
+     "t": "Miliary tuberculosis",
+     "why": "This gives many tiny nodules of the same size in both lungs, with a slow onset."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "why": "This gives black air around a collapsed lung and pushes the heart to the other side."
+    }
+   ],
+   "why": "The CT shows dense opacities (consolidation) in the lower parts of both lungs. A new lung opacity with fever, cough and chest pain in sickle cell disease is acute chest syndrome. The cause is infarction or infection. The work-up is a plain X-ray first, then CT.",
+   "key": "Sickle cell + fever, cough, chest pain + new lung consolidation = acute chest syndrome.",
+   "slides": [
+    5,
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Axial CT of the chest, lung window, two levels"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 33-year-old man with sickle cell disease has right flank pain and hematuria. He has no fever, and the urine culture is negative. The contrast CT is shown. What does the arrow mark?",
+   "correct": "Renal infarct",
+   "wrong": [
+    {
+     "t": "Renal abscess",
+     "why": "This is a round fluid collection with a bright rim, and the patient has fever."
+    },
+    {
+     "t": "Simple renal cyst",
+     "why": "This is round and sharply defined, with water density."
+    },
+    {
+     "t": "Renal cell carcinoma",
+     "why": "This is a round mass that takes up contrast unevenly and bulges from the kidney."
+    }
+   ],
+   "why": "The arrow marks a dark, wedge-shaped area at the edge of the right kidney. This part of the kidney takes up little contrast because its blood supply is blocked. It is an infarct. Multiple renal infarcts are part of sickle cell nephropathy.",
+   "key": "Wedge-shaped dark area in the kidney on contrast CT = renal infarct (sickle cell nephropathy).",
+   "slides": [
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Axial CT of the abdomen with contrast"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "An 11-year-old boy with acute leukemia has a platelet count of 8,000/uL (normal 150,000-450,000). He has a sudden severe headache and then becomes unconscious. The CT of the brain without contrast is shown. Which complication does it show?",
+   "correct": "Cerebral hemorrhage",
+   "wrong": [
+    {
+     "t": "Leukemic meningitis",
+     "why": "This gives enhancement of the meninges after contrast, not a large white area in the brain."
+    },
+    {
+     "t": "Granulocytic sarcoma",
+     "why": "This is a solid mass that grows over days to weeks. It does not cause sudden coma."
+    },
+    {
+     "t": "Cortical infarction",
+     "why": "An infarct is dark on CT, not white."
+    }
+   ],
+   "why": "The CT shows a very large white (hyperdense) area in the left side of the brain. It pushes the midline to the other side. Fresh blood is white on CT without contrast. Bleeding is most common in acute leukemia, because of low platelets or disseminated intravascular coagulation.",
+   "key": "Acute leukemia + low platelets + sudden coma + white area on plain CT = cerebral hemorrhage.",
+   "slides": [
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Axial CT of the brain without contrast"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 68-year-old man feels well, but a routine blood test shows chronic lymphocytic leukemia. His neck looks full on both sides. The CT of the neck is shown. What does it show?",
+   "correct": "Enlarged lymph nodes on both sides",
+   "wrong": [
+    {
+     "t": "Enlarged thyroid lobes on both sides",
+     "why": "The thyroid lies close to the airway and is bright on CT. These round nodules extend far to the sides and back."
+    },
+    {
+     "t": "Swollen parotid glands on both sides",
+     "why": "The parotid glands lie higher, in front of the ears. This image is at the level of the larynx."
+    },
+    {
+     "t": "Abscesses in the neck on both sides",
+     "why": "Abscesses have a fluid center with a bright rim, and the patient has fever and pain."
+    }
+   ],
+   "why": "The CT shows many round soft-tissue nodules on both sides of the neck, along the vessels and behind them. These are enlarged lymph nodes. Up to half of patients with CLL have no symptoms. Imaging may show enlarged nodes, a large spleen and a large liver.",
+   "key": "CLL: often no symptoms; imaging shows lymphadenopathy, splenomegaly and hepatomegaly.",
+   "slides": [
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Axial CT of the neck"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 23
 }

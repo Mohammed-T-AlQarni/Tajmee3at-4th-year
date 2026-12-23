@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 23-year-old tall, thin man has sudden right chest pain. Chest X-ray shows a right pneumothorax, and CT shows apical bullae. He was treated with a chest tube for the same problem on the same side five months ago. After the lung is expanded, what is the best definitive treatment?",
+   "stem": "A 23-year-old tall, thin man has sudden left chest pain and dyspnea. He was treated with a chest tube for the same problem on the same side five months ago. His CT today is shown. After the lung is expanded, what is the best definitive treatment?",
    "correct": "VATS bullectomy with pleurodesis",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "The disease is limited to small bullae, so removing a whole lobe is not needed."
     }
    ],
-   "why": "This is a second episode on the same side with bullae on CT. Drainage treats the episode but not the cause. The bullae are removed by VATS, and the pleural surfaces are made to stick (pleurodesis or pleurectomy) to prevent another collapse.",
+   "why": "The CT shows air around the collapsed left lung (pneumothorax) and small thin-walled bullae at the edge of the lung, in the back. This is a second episode on the same side. Drainage treats the episode but not the cause. The bullae are removed by VATS, and the pleural surfaces are made to stick (pleurodesis or pleurectomy) to prevent another collapse.",
    "key": "Recurrent pneumothorax or bullae = VATS bullectomy + pleurodesis.",
    "slides": [
     30,
@@ -34,7 +34,19 @@
     "b12-p038c",
     "sh-thoracic-surgery-07"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029b",
+     "cap": "CT of the chest, lung window"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033a",
+     "cap": "Specimen from such an operation: the piece of lung with the bullae"
+    }
+   ]
   },
   {
    "n": 2,
@@ -160,7 +172,7 @@
   },
   {
    "n": 6,
-   "stem": "A 68-year-old man has two weeks of dyspnea. The left base is dull with reduced breath sounds. Chest X-ray and ultrasound confirm a moderate left pleural effusion of unknown cause. He is stable. What is the most appropriate next step?",
+   "stem": "A 68-year-old man has two weeks of dyspnea. The left base is dull with reduced breath sounds. His chest X-ray is shown, and ultrasound confirms the finding. The cause is unknown, and he is stable. What is the most appropriate next step?",
    "correct": "Thoracentesis with fluid analysis",
    "wrong": [
     {
@@ -176,7 +188,7 @@
      "why": "Nothing here points to infection, and treatment without a diagnosis delays finding a cancer."
     }
    ],
-   "why": "After an effusion has been seen on imaging, the next step is usually to sample it. Thoracentesis helps the diagnosis and also relieves dyspnea. The fluid goes for culture, cell count, cytology, protein, LDH, glucose and pH.",
+   "why": "The X-ray shows a dense white opacity in the lower left chest that hides the diaphragm and the costophrenic angle and climbs along the chest wall: a pleural effusion. After an effusion has been seen on imaging, the next step is usually to sample it. Thoracentesis helps the diagnosis and also relieves dyspnea. The fluid goes for culture, cell count, cytology, protein, LDH, glucose and pH.",
    "key": "New effusion: history and exam, imaging, then thoracentesis.",
    "slides": [
     42,
@@ -186,7 +198,13 @@
    "past": [
     "b12-p110c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 7,
@@ -285,7 +303,7 @@
   },
   {
    "n": 10,
-   "stem": "A fit 45-year-old man has a stage II empyema on the right with many loculations. A chest tube drained only 50 mL and he is still febrile on antibiotics. CT shows no thick pleural peel. What is the best next treatment?",
+   "stem": "A fit 45-year-old man has had pneumonia for 10 days. His pleural fluid is purulent with a low pH. A chest tube drained only 50 mL, and he is still febrile on antibiotics. His ultrasound is shown. CT shows no thick pleural peel. What is the best next treatment?",
    "correct": "VATS debridement of the pleura",
    "wrong": [
     {
@@ -301,7 +319,7 @@
      "why": "Antibiotics alone can treat stage I; they do not break loculations."
     }
    ],
-   "why": "The chest tube failed because the pus is divided into pockets. VATS breaks the loculations and removes the infected fibrin. There is no organized peel yet, so the operation is called debridement and not decortication.",
+   "why": "The ultrasound shows fluid crossed by bright bands: septations that divide the pus into pockets. This is stage II, and it explains why the chest tube failed. VATS breaks the loculations and removes the infected fibrin. There is no organized peel yet, so the operation is called debridement and not decortication.",
    "key": "Stage II, fit patient = VATS debridement. Stage III = decortication.",
    "slides": [
     64,
@@ -313,7 +331,13 @@
     "b12-p017b",
     "sh-thoracic-surgery-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s072a",
+     "cap": "Ultrasound of the pleural space"
+    }
+   ]
   },
   {
    "n": 11,
@@ -349,7 +373,7 @@
   },
   {
    "n": 12,
-   "stem": "A 60-year-old man had pneumonia seven weeks ago. He now has low-grade fever and dyspnea. CT shows a thick pleural peel around a loculated collection, narrowed left intercostal spaces and a lung that cannot expand. He is fit for surgery. What is the best treatment?",
+   "stem": "A 60-year-old man had pneumonia seven weeks ago. He now has low-grade fever and dyspnea, and the left side of his chest hardly moves. His contrast CT is shown. He is fit for surgery. What is the best treatment?",
    "correct": "Decortication of the lung",
    "wrong": [
     {
@@ -365,7 +389,7 @@
      "why": "The lung itself is healthy; it is only held down by the thick pleura."
     }
    ],
-   "why": "After 2-3 weeks the fibrin becomes a collagen peel that traps the lung. This is stage III. Removing the peel is the only way to free the lung and to prevent repeated infection and permanent restriction.",
+   "why": "The CT shows a small left hemithorax with ribs close together, a thick pleura around a collection and a lung that cannot expand. After 2-3 weeks the fibrin becomes a collagen peel that traps the lung. This is stage III. Removing the peel is the only way to free the lung and to prevent repeated infection and permanent restriction.",
    "key": "Thick pleura + trapped lung = stage III = decortication (mostly open, can be VATS).",
    "slides": [
     62,
@@ -378,7 +402,19 @@
     "b12-p016a",
     "b12-p022b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s068a",
+     "cap": "Contrast CT of the chest, axial view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s081a",
+     "cap": "Decortication: the thick peel is stripped from the lung"
+    }
+   ]
   },
   {
    "n": 13,
@@ -444,7 +480,7 @@
   },
   {
    "n": 15,
-   "stem": "A 57-year-old diabetic man had an empyema that was not treated completely. Two months later he has a soft, tender swelling on the anterior chest wall. It becomes larger when he coughs and then opens and drains pus. What is this complication called?",
+   "stem": "A 57-year-old diabetic man had a pleural infection that was not treated completely. Two months later he has a soft, tender swelling on the chest wall that becomes larger when he coughs. His chest wall now looks as shown. What is this complication called?",
    "correct": "Empyema necessitans",
    "wrong": [
     {
@@ -460,7 +496,7 @@
      "why": "This is a scarred, tight chest with narrow intercostal spaces and no swelling."
     }
    ],
-   "why": "Untreated pus in the pleural space can track through the chest wall and appear under the skin. The cough impulse shows that the swelling communicates with the pleural cavity.",
+   "why": "The picture shows swelling and several openings (sinuses) in the skin of the chest wall that drain pus. Untreated pus in the pleural space can track through the chest wall and appear under the skin. The cough impulse shows that the swelling communicates with the pleural cavity.",
    "key": "Pus from the pleura pointing through the chest wall = empyema necessitans.",
    "slides": [
     67,
@@ -468,7 +504,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s068b",
+     "cap": "Skin of the chest wall"
+    }
+   ]
   },
   {
    "n": 16,
@@ -527,7 +569,75 @@
     "b12-p039b"
    ],
    "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "An elderly woman with previous heart surgery has mild left chest pain and dyspnea after a procedure on the left side of the neck. Her upright chest X-ray is shown. What do the arrows mark?",
+   "correct": "Edge of the visceral pleura",
+   "wrong": [
+    {
+     "t": "Medial border of the scapula",
+     "why": "This border is straight and can be followed outside the lung; lung vessels are seen on both sides of it."
+    },
+    {
+     "t": "Edge of a cavity in the lung",
+     "why": "A cavity has a complete wall with lung tissue around it."
+    },
+    {
+     "t": "Fold of skin on the film",
+     "why": "A skin fold often continues outside the chest, and lung vessels are seen beyond it."
+    }
+   ],
+   "why": "The arrows mark a thin curved line that runs parallel to the chest wall, with no lung vessels above it. This line is the visceral pleura of a partly collapsed lung, with air in the pleural space at the apex: a left pneumothorax. After a central line it is iatrogenic. Chest X-ray is the first imaging test, and CT is used when more detail is needed.",
+   "key": "Thin pleural line with no lung markings beyond it = pneumothorax.",
+   "slides": [
+    29,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Chest X-ray, upright"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 20-year-old man had sudden right chest pain, and a procedure was done in the emergency room. The chest X-ray taken after the procedure is shown (R = right). What does it show on the right side?",
+   "correct": "Chest tube in place, lung still collapsed",
+   "wrong": [
+    {
+     "t": "Chest tube in place, lung fully expanded",
+     "why": "The tube is there, but at the right base there is a black area without lung vessels, so the lung is not fully expanded."
+    },
+    {
+     "t": "Central line in place, lung still collapsed",
+     "why": "A central line is thin and ends in the superior vena cava; this tube enters from the side and lies in the pleural space."
+    },
+    {
+     "t": "Central line in place, lung fully expanded",
+     "why": "The tube does not follow a vein, and the lung edge can still be seen away from the chest wall."
+    }
+   ],
+   "why": "A straight tube enters through the lateral chest wall and ends at the right apex: a chest tube. The black area without vessels at the right base and beside the lung edge shows that air is still present. Tube thoracostomy is the standard treatment of a large pneumothorax. If the lung stays collapsed, check the tube and look for an air leak.",
+   "key": "After every chest tube: X-ray to check the position of the tube and the expansion of the lung.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 19
 }

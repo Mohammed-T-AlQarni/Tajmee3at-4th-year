@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A newborn boy has noisy, difficult breathing that is worse when he lies on his back. The lower jaw is small and set back, and the tongue falls into the throat. The face is otherwise normal and there are no lip pits. What is the most likely diagnosis?",
+   "stem": "A newborn boy has noisy, difficult breathing that is worse when he lies on his back and better when he lies prone. There are no lip pits, and his heart and limbs are normal. The drawing shows his airway. What is the most likely diagnosis?",
    "correct": "Pierre Robin sequence",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This is a minor notch or furrow of the lip without airway problems."
     }
    ],
-   "why": "The triad is a small or retruded jaw (micrognathia), a tongue that falls back (glossoptosis) and airway obstruction. This is Pierre Robin sequence. A cleft palate is common in it but is not needed for the diagnosis.",
+   "why": "The drawing shows a chin that lies far behind the normal line and a tongue that falls back and closes the throat. The triad of a small or retruded jaw (micrognathia), glossoptosis and airway obstruction is Pierre Robin sequence. A cleft palate is common in it but is not needed for the diagnosis.",
    "key": "Pierre Robin = micrognathia + glossoptosis + airway obstruction; cleft palate is common but not essential.",
    "slides": [
     33
@@ -31,7 +31,19 @@
     "g2-p024a",
     "sh-plastic-surgery-05"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Drawing of the baby's airway from the side. The dotted line is the normal profile"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033b",
+     "cap": "The same drawing with labels"
+    }
+   ]
   },
   {
    "n": 2,
@@ -150,7 +162,7 @@
   },
   {
    "n": 6,
-   "stem": "A 10-year-old boy with a repaired cleft lip and palate still has a bony gap in the upper gum, and the canine tooth has not erupted. Which operation is planned at this age?",
+   "stem": "A 10-year-old boy had his cleft lip and palate repaired in early childhood. His upper canine tooth has not erupted. The X-ray of his upper jaw is shown. Which operation is planned at this age?",
    "correct": "Alveolar bone grafting",
    "wrong": [
     {
@@ -166,7 +178,7 @@
      "why": "Surgery for velopharyngeal insufficiency is for hypernasal speech, at 4-6 years."
     }
    ],
-   "why": "The gap is in the alveolus. It is filled with a bone graft at 9-11 years, before the canine erupts, so that the tooth can come through bone. The graft also supports the dental arch.",
+   "why": "The X-ray shows a dark gap in the bone between the upper teeth: the alveolar cleft is still open. It is filled with a bone graft at 9-11 years, before the canine erupts, so that the tooth can come through bone. The graft also supports the dental arch.",
    "key": "Alveolar cleft: bone graft at 9-11 years, before the canine erupts.",
    "slides": [
     45,
@@ -174,7 +186,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Dental X-ray of the upper front teeth"
+    }
+   ]
   },
   {
    "n": 7,
@@ -201,11 +219,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s054a",
+     "cap": "A small cut in the eardrum and a ventilation tube let the fluid drain"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 30-week fetus has a cleft of the left upper lip on ultrasound. The mother asks how it happened. Failure of contact between which two structures explains this defect?",
+   "stem": "A 32-year-old woman has an ultrasound at 30 weeks of pregnancy. The picture is shown. The jaw and the limbs of the fetus are normal. The mother asks how this happened. Failure of contact between which two structures explains this defect?",
    "correct": "Medial nasal and maxillary processes",
    "wrong": [
     {
@@ -221,7 +245,7 @@
      "why": "Failure here gives the rare median cleft of the upper lip."
     }
    ],
-   "why": "The upper lip forms in weeks 4-7 when the medial nasal process meets the maxillary process. If they do not meet on one side, the baby has a cleft lip on that side.",
+   "why": "The ultrasound shows a gap in the upper lip on one side: a cleft lip. The upper lip forms in weeks 4-7 when the medial nasal process meets the maxillary process. If they do not meet on one side, the baby has a cleft lip on that side.",
    "key": "Cleft lip = medial nasal process fails to meet the maxillary process (weeks 4-7).",
    "slides": [
     16,
@@ -230,11 +254,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "3D ultrasound of the fetus"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017a",
+     "cap": "Face at 8 weeks: the yellow part (medial nasal) must join the orange part (maxillary)"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A newborn girl has a normal lip and gum, but there is a midline cleft of the soft palate and the back part of the hard palate. Which event in development has failed?",
+   "stem": "A newborn girl has a cleft that follows only the green line on the diagram. Her lip and gum are normal. Which event in development has failed?",
    "correct": "Fusion of the lateral palatal shelves",
    "wrong": [
     {
@@ -250,7 +286,7 @@
      "why": "This forms the forehead and nose and does not form the secondary palate."
     }
    ],
-   "why": "The defect is behind the incisive foramen, so it is a cleft of the secondary palate. This part forms when the lateral palatal processes turn from vertical to horizontal and fuse from front to back, in weeks 5-12.",
+   "why": "The green line starts at the incisive foramen and runs back through the hard and soft palate, so this is a cleft of the secondary palate. This part forms when the lateral palatal processes turn from vertical to horizontal and fuse from front to back, in weeks 5-12.",
    "key": "Incisive foramen is the landmark: in front = primary palate (lip, alveolus); behind = secondary palate.",
    "slides": [
     18,
@@ -259,7 +295,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Diagram of the palate from below"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020b",
+     "cap": "The primary palate lies in front of the incisive foramen, the secondary palate behind it"
+    }
+   ]
   },
   {
    "n": 10,
@@ -343,11 +391,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s052a",
+     "cap": "A squeezable bottle with a long soft nipple for babies with cleft palate"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 4-year-old boy has nasal speech. The palate looks covered, but the uvula is split, there is a pale bluish line in the midline of the soft palate, and a notch is felt at the back edge of the hard palate. What is the diagnosis?",
+   "stem": "A 4-year-old boy has nasal speech. He has had no operation. His palate is shown. A notch is felt at the back edge of the hard palate. What is the diagnosis?",
    "correct": "Submucous cleft palate",
    "wrong": [
     {
@@ -363,14 +417,20 @@
      "why": "A fistula is a hole after repair, and he has had no operation."
     }
    ],
-   "why": "A bifid uvula, a thin midline zone without muscle (zona pellucida) and a bony notch are the signs of a submucous cleft. The mucosa is intact, so the diagnosis is often missed until speech becomes nasal.",
+   "why": "The picture shows a palate covered by mucosa, with a thin bluish zone in the midline (zona pellucida) and a split uvula. Together with the bony notch these are the signs of a submucous cleft. The mucosa is intact, so the diagnosis is often missed until speech becomes nasal.",
    "key": "Bifid uvula + zona pellucida + notch in hard palate = submucous cleft palate.",
    "slides": [
     50
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "The palate and uvula seen through the open mouth"
+    }
+   ]
   },
   {
    "n": 14,
@@ -425,7 +485,123 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 3-week-old boy is seen in the cleft clinic. The drawing shows the defect of his upper lip. The palate is intact. How should this lip be described?",
+   "correct": "Complete unilateral cleft lip",
+   "wrong": [
+    {
+     "t": "Incomplete unilateral cleft lip",
+     "why": "An incomplete cleft leaves a bridge of tissue below the nostril. Here the gap enters the nostril."
+    },
+    {
+     "t": "Microform unilateral cleft lip",
+     "why": "This is only a furrow, a notch in the vermilion or a fault in the white roll, without an open gap."
+    },
+    {
+     "t": "Complete bilateral cleft lip",
+     "why": "The other side of the lip and nostril is normal in the drawing."
+    }
+   ],
+   "why": "The gap goes through the whole height of the lip and into the floor of the nostril, on one side only. This is a complete unilateral cleft lip. In a partial (incomplete) cleft some tissue remains between the gap and the nose. Left-sided unilateral clefts are the most common form.",
+   "key": "Gap reaches the nostril = complete; tissue remains under the nostril = incomplete; notch or furrow only = microform.",
+   "slides": [
+    10,
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Drawing of the nose and lips"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s027b",
+     "cap": "Partial and complete cleft lip compared"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "The picture shows the hard palate from below. During palate repair the surgeon must protect the two large arteries that enter at the back, beside the last molars, and run forward to the incisive foramen. Which arteries are they?",
+   "correct": "Greater palatine arteries",
+   "wrong": [
+    {
+     "t": "Lesser palatine arteries",
+     "why": "These small vessels go backwards to the soft palate."
+    },
+    {
+     "t": "Superior labial arteries",
+     "why": "These are branches of the facial artery in the upper lip."
+    },
+    {
+     "t": "Ascending pharyngeal arteries",
+     "why": "These run up the side wall of the throat and do not lie on the hard palate."
+    }
+   ],
+   "why": "The two long vessels leave the greater palatine foramen at the back of the hard palate and run forward near the teeth. They are the greater palatine arteries, the main blood supply of the hard palate. The flaps used in palate repair live on them.",
+   "key": "Hard palate: greater palatine artery and vein, greater palatine and nasopalatine nerves.",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Hard palate and its arteries, seen from below"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 14-year-old boy with a repaired cleft lip and palate is unhappy with his bite. He is still growing. His lateral skull X-ray is shown. When should surgery to correct the jaws be planned?",
+   "correct": "After the mandible stops growing",
+   "wrong": [
+    {
+     "t": "Now, with fixed dental braces",
+     "why": "Braces prepare the teeth, but if the jaw is moved now, later growth brings the problem back."
+    },
+    {
+     "t": "Before the canine teeth erupt",
+     "why": "This is the timing of the alveolar bone graft, at 9-11 years."
+    },
+    {
+     "t": "At the time of nasal surgery",
+     "why": "Nasal reconstruction is done at 12-18 years and does not decide the timing of jaw surgery."
+    }
+   ],
+   "why": "The X-ray shows the upper jaw set back and the lower teeth in front of the upper teeth. Midface hypoplasia and malocclusion are late complications after cleft repair. Orthognathic surgery waits until the mandible has finished growing, after 16 years.",
+   "key": "Orthognathic surgery in cleft patients: only after mandibular growth is complete (> 16 years).",
+   "slides": [
+    56,
+    57,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Lateral skull X-ray"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s065b",
+     "cap": "Before (left) and after (right) surgery on both jaws"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

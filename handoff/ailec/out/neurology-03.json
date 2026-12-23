@@ -191,7 +191,7 @@
   },
   {
    "n": 7,
-   "stem": "A 69-year-old right-handed man suddenly has weakness of the right face and arm; the leg is almost normal. He speaks slowly with much effort, in single words, and looks frustrated. He follows two-step commands correctly but cannot repeat a sentence. Which vessel is most likely occluded?",
+   "stem": "A 69-year-old right-handed man suddenly has weakness of the right face and arm; the leg is almost normal. He follows two-step commands correctly but cannot repeat a sentence, and he looks frustrated. His MRI is shown. Which vessel is most likely occluded?",
    "correct": "Superior division of the left MCA",
    "wrong": [
     {
@@ -207,7 +207,7 @@
      "why": "This would cause visual loss and alexia without agraphia, not arm weakness."
     }
    ],
-   "why": "Non-fluent, effortful speech with good comprehension and poor repetition is Broca aphasia. Broca's area is in the inferior frontal gyrus, close to the motor area for face and arm. Both are supplied by the superior division of the MCA in the dominant hemisphere.",
+   "why": "The MRI shows a bright infarct in the lateral part of the left frontal lobe (the left side of the brain is on the right of the picture). This area holds Broca's area and the motor area for face and arm. Good comprehension with poor repetition fits Broca aphasia. The superior division of the MCA in the dominant hemisphere supplies all of this.",
    "key": "Broca = broken speech + face/arm weakness = superior MCA division. Wernicke = wordy, no understanding = inferior division.",
    "slides": [
     33,
@@ -219,7 +219,13 @@
    "past": [
     "b3-p021a-28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s062a",
+     "cap": "MRI brain, axial FLAIR"
+    }
+   ]
   },
   {
    "n": 8,
@@ -254,7 +260,13 @@
     "b3-p010b-12",
     "sh-neurology-17"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s069a",
+     "cap": "Cross-section of the medulla: lateral and medial areas"
+    }
+   ]
   },
   {
    "n": 9,
@@ -344,7 +356,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s076a",
+     "cap": "Sites of the lacunar syndromes"
+    }
+   ]
   },
   {
    "n": 12,
@@ -412,7 +430,7 @@
   },
   {
    "n": 14,
-   "stem": "A 68-year-old man had a small right hemisphere infarct 10 days ago with good recovery. CT angiography shows 80% stenosis of the right internal carotid artery at its origin. He is already on aspirin and a high-intensity statin, and his BP is controlled. What should be added?",
+   "stem": "A 68-year-old man had a small hemisphere infarct 10 days ago with good recovery. An angiogram of the neck artery on the side of the infarct is shown; the narrowing is measured as 80%. He is already on aspirin and a high-intensity statin, and his BP is controlled. What should be added?",
    "correct": "Carotid endarterectomy",
    "wrong": [
     {
@@ -428,7 +446,7 @@
      "why": "This may suit asymptomatic stenosis; his stenosis is severe and has caused a stroke."
     }
    ],
-   "why": "The narrowed artery supplies the area of his stroke, so the stenosis is symptomatic. For symptomatic stenosis of 70-99%, carotid endarterectomy is recommended in addition to best medical therapy. Below 50%, medical therapy alone is used.",
+   "why": "The angiogram shows a tight narrowing at the start of the internal carotid artery, just above the point where the common carotid divides. It supplies the area of his stroke, so the stenosis is symptomatic. For symptomatic stenosis of 70-99%, carotid endarterectomy is recommended in addition to best medical therapy. Below 50%, medical therapy alone is used.",
    "key": "Symptomatic carotid stenosis: 70-99% = endarterectomy; 50-69% = consider it; <50% = medical therapy only.",
    "slides": [
     91,
@@ -436,11 +454,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s090a",
+     "cap": "Angiogram of the neck arteries"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 59-year-old man with untreated hypertension has sudden headache, vomiting and left hemiplegia. CT shows a haemorrhage in the right basal ganglia. BP is 205/110 mmHg, and he takes no anticoagulants. Which blood pressure plan is best?",
+   "stem": "A 59-year-old man with untreated hypertension has sudden headache, vomiting and left hemiplegia. His CT is shown. BP is 205/110 mmHg, and he takes no anticoagulants. Which blood pressure plan is best?",
    "correct": "IV nicardipine to a systolic of about 140 mmHg",
    "wrong": [
     {
@@ -456,7 +480,7 @@
      "why": "Leaving BP high is an approach for some infarcts; in a bleed it lets the haematoma expand."
     }
    ],
-   "why": "High pressure in the first hours makes the haematoma grow. When systolic BP is 150-220 mmHg, the target is about 140 with smooth control (130-150). IV labetalol or nicardipine is used, in an ICU or stroke unit.",
+   "why": "The CT shows a bright, fresh haemorrhage deep in the right hemisphere (basal ganglia) that has reached the ventricles. High pressure in the first hours makes the haematoma grow. When systolic BP is 150-220 mmHg, the target is about 140 with smooth control (130-150). IV labetalol or nicardipine is used, in an ICU or stroke unit.",
    "key": "Acute ICH: lower systolic BP to about 140 mmHg with IV labetalol or nicardipine; avoid <130.",
    "slides": [
     102,
@@ -468,7 +492,13 @@
     "g1-p113b",
     "b3-p008a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s100a",
+     "cap": "CT brain without contrast, axial"
+    }
+   ]
   },
   {
    "n": 16,
@@ -559,23 +589,23 @@
   },
   {
    "n": 19,
-   "stem": "A 70-year-old man with atrial fibrillation suddenly keeps bumping into things on his left. Power, sensation and speech are normal. Field testing shows loss of the left half of vision in both eyes, but the centre of vision is kept. Where is the infarct?",
-   "correct": "Right occipital lobe",
+   "stem": "A 70-year-old man with atrial fibrillation suddenly keeps bumping into things. Power, sensation and speech are normal. His CT is shown. What will visual field testing most likely show?",
+   "correct": "Left hemianopia in both eyes",
    "wrong": [
     {
-     "t": "Right temporal lobe",
-     "why": "Damage to Meyer's loop here gives only a left upper quadrant loss (\"pie in the sky\")."
+     "t": "Right hemianopia in both eyes",
+     "why": "This follows a lesion of the left visual cortex; the dark area here is on the patient's right side."
     },
     {
-     "t": "Right parietal lobe",
-     "why": "The optic radiation here carries the lower field, so the loss would be a left lower quadrant (\"pie on the floor\")."
+     "t": "Loss of both temporal fields",
+     "why": "Bitemporal hemianopia comes from the centre of the optic chiasm, for example a pituitary tumour."
     },
     {
-     "t": "Left occipital lobe",
-     "why": "The type of defect fits, but a left-sided lesion causes loss of the right half of vision."
+     "t": "Total loss in the right eye only",
+     "why": "One blind eye means a lesion in front of the chiasm, in the retina or the optic nerve."
     }
    ],
-   "why": "The same half of vision is lost in both eyes, so this is a homonymous hemianopia and the lesion is behind the optic chiasm, on the opposite side. Keeping the centre (macular sparing) points to the visual cortex in the occipital lobe. This area is supplied by the posterior cerebral artery, so normal power and speech fit.",
+   "why": "The CT shows a dark area of infarction at the back of the brain on the patient's right side (the left of the picture): the right occipital lobe, supplied by the posterior cerebral artery. Behind the chiasm the defect is homonymous and on the opposite side, so the left half is lost in both eyes. With a lesion of the visual cortex the centre is often kept (macular sparing).",
    "key": "Behind the chiasm = opposite homonymous defect; with macular sparing = visual cortex (PCA).",
    "slides": [
     40,
@@ -585,8 +615,209 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "CT brain, axial"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 67-year-old woman is examined two days after a stroke. She is asked to copy three drawings. The model is on the left and her copy is on the right. Her vision is normal. Which area is most likely damaged?",
+   "correct": "Right parietal lobe",
+   "wrong": [
+    {
+     "t": "Left parietal lobe",
+     "why": "The left hemisphere deals with language and calculation; neglect of one side of space typically follows a right-sided lesion."
+    },
+    {
+     "t": "Right occipital lobe",
+     "why": "This gives a left hemianopia; she would lose vision but would turn her head to complete the drawing."
+    },
+    {
+     "t": "Left frontal lobe",
+     "why": "This gives right-sided weakness and Broca aphasia, not missing parts in a drawing."
+    }
+   ],
+   "why": "In her copies the left side is missing: the clock has no numbers on the left, and the house and the flower have lost their left parts. This is left hemispatial neglect. Attention to the whole of space belongs to the non-dominant, right hemisphere, mainly the parietal lobe.",
+   "key": "Copies only the right half of a drawing = left neglect = right parietal lobe (non-dominant MCA).",
+   "slides": [
+    16,
+    18,
+    24,
+    62
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Models and copies"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 61-year-old man notices a sudden change in vision. The top row shows a normal view for the left and the right eye. The bottom row shows what he sees with each eye. Where is the lesion?",
+   "correct": "Left optic tract",
+   "wrong": [
+    {
+     "t": "Right optic tract",
+     "why": "A right-sided lesion behind the chiasm removes the left half of the view in both eyes."
+    },
+    {
+     "t": "Left optic nerve",
+     "why": "A lesion of one optic nerve affects the vision of that eye only."
+    },
+    {
+     "t": "Central optic chiasm",
+     "why": "The centre of the chiasm holds the crossing nasal fibres; damage removes the outer half in each eye."
+    }
+   ],
+   "why": "The right half of the view is missing in both eyes: a right homonymous hemianopia. The same half in both eyes means that the lesion is behind the chiasm, on the opposite side. Only the left optic tract fits.",
+   "key": "One eye = in front of the chiasm; both outer halves = chiasm; same half in both eyes = behind the chiasm, opposite side.",
+   "slides": [
+    40,
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Normal view (top) and what the patient sees (bottom); left eye on the left"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 58-year-old hypertensive man has sudden weakness of the shaded side of his body, with loss of position sense on the same side. Face movement is normal. The second drawing shows his tongue when he puts it out. Where is the lesion?",
+   "correct": "Left medial medulla",
+   "wrong": [
+    {
+     "t": "Right medial medulla",
+     "why": "This gives weakness of the left side of the body, and the tongue turns to the right."
+    },
+    {
+     "t": "Left lateral medulla",
+     "why": "The lateral medulla gives ataxia, Horner syndrome and loss of pain and temperature, but no weakness."
+    },
+    {
+     "t": "Left ventral midbrain",
+     "why": "The midbrain holds the third and fourth nerves, so the eye would be affected and not the tongue."
+    }
+   ],
+   "why": "The right arm and leg are weak, and the tongue turns to the patient's left. The tongue turns towards the side of a twelfth nerve lesion. A nerve sign on one side with body signs on the other means brainstem, the twelfth nerve means medulla, and the motor tract and medial lemniscus lie near the midline. This is the medial medullary syndrome (anterior spinal artery).",
+   "key": "Tongue turns to the lesion + weakness of the opposite side = medial medulla (anterior spinal artery).",
+   "slides": [
+    69,
+    72,
+    73,
+    80,
+    81
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "The body seen from the front; the shaded side is affected"
+    },
+    {
+     "f": "s073b",
+     "cap": "The tongue put out, seen from the front"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s069a",
+     "cap": "Cross-section of the medulla: medial and lateral areas"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 64-year-old man has a brain haemorrhage that began two hours ago. His CT angiogram is shown. What does the finding at the tip of the arrow warn of?",
+   "correct": "Early growth of the haematoma",
+   "wrong": [
+    {
+     "t": "Vasospasm after several days",
+     "why": "Vasospasm follows a subarachnoid haemorrhage, mainly on days 3-14; it is not predicted by this sign."
+    },
+    {
+     "t": "Infarction from a large clot",
+     "why": "A blocked large artery is seen as a sudden stop of the contrast in the vessel."
+    },
+    {
+     "t": "Thrombosis of a venous sinus",
+     "why": "This shows as a filling defect in a sinus, not as a dot inside the haematoma."
+    }
+   ],
+   "why": "The arrow points to a small bright dot of contrast inside the haematoma, the spot sign. It means that blood is still leaking. In the lecture case the haematoma grew from about 20 mL to 111 mL in 24 hours. This is why blood pressure control and reversal of anticoagulants must start in the first hour.",
+   "key": "Spot sign on CTA = active bleeding = the haematoma will expand.",
+   "slides": [
+    100,
+    102
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s100b",
+     "cap": "CT angiogram, axial"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s100c",
+     "cap": "First CT, CT angiogram and CT after 24 hours"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 49-year-old woman has a sudden, explosive headache that was at its worst within seconds. She has vomited and her neck is stiff. Her CT, taken after two hours, is shown. Which test should be done next?",
+   "correct": "CT angiography",
+   "wrong": [
+    {
+     "t": "Lumbar puncture",
+     "why": "Lumbar puncture is for a normal CT with continued suspicion; here the CT already shows the diagnosis."
+    },
+    {
+     "t": "Carotid Doppler",
+     "why": "This looks for narrowing in the neck in ischaemic stroke; it does not show an intracranial aneurysm."
+    },
+    {
+     "t": "EEG recording",
+     "why": "EEG is for suspected seizures and does not show the source of bleeding."
+    }
+   ],
+   "why": "The CT shows bright blood in the basal cisterns around the midbrain (arrow): subarachnoid haemorrhage. Once CT confirms it, CTA is done to find the aneurysm, the most important spontaneous cause. If CTA is negative and the suspicion is strong, DSA follows.",
+   "key": "Thunderclap: CT positive = CTA; CT negative = lumbar puncture; CTA negative = DSA.",
+   "slides": [
+    106,
+    108,
+    109
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-neurology-05"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s109a",
+     "cap": "CT brain without contrast, axial"
+    }
+   ]
   }
  ],
- "max_n": 19
+ "max_n": 24
 }

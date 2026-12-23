@@ -1,0 +1,33 @@
+use neurosurgery-01 s013-1 neurosurgery-01 s013a
+use neurosurgery-01 s017-1 neurosurgery-01 s017a
+use neurosurgery-01 s022-3 neurosurgery-01 s022a crop=0,0,1,.49
+use neurosurgery-01 s025-1 neurosurgery-01 s025a
+use neurosurgery-01 s024-2 neurosurgery-01 s024a crop=.25,0,1,.92
+use neurosurgery-01 s030-1 neurosurgery-01 s030a
+use neurosurgery-01 s033-2 neurosurgery-01 s033a
+use neurosurgery-01 s032-2 neurosurgery-01 s032a crop=.1,.12,.9,.88
+use neurosurgery-01 s035-1 neurosurgery-01 s035a crop=.05,.05,.42,.9
+use neurosurgery-01 s035-1 neurosurgery-01 s035b
+use neurosurgery-01 s039-3 neurosurgery-01 s039a
+use neurosurgery-01 s041-2 neurosurgery-01 s041a
+use neurosurgery-01 s041-4 neurosurgery-01 s041b
+use neurosurgery-01 s043-4 neurosurgery-01 s043a
+use neurosurgery-01 s048-2 neurosurgery-01 s048a
+use neurosurgery-01 s049-3 neurosurgery-01 s049a
+use neurosurgery-01 s050-1 neurosurgery-01 s050a crop=0,.05,1,1
+use neurosurgery-01 s049-1 neurosurgery-01 s049b
+use neurosurgery-01 s050-2 neurosurgery-01 s050b
+slide neurosurgery-01 13 neurosurgery-01 s013a crop=.738,.137,.968,.530
+slide neurosurgery-01 17 neurosurgery-01 s017a crop=.031,.225,.488,.912
+slide neurosurgery-01 24 neurosurgery-01 s024a crop=.704,.412,.912,.907
+slide neurosurgery-01 25 neurosurgery-01 s025a crop=.78,.42,.995,.99
+slide neurosurgery-01 32 neurosurgery-01 s032a crop=.05,.12,.345,.86 mask=.026,.04,.13,.22 mask=.24,.04,.37,.235 mask=.31,.04,.37,.4
+slide neurosurgery-01 35 neurosurgery-01 s035a crop=.17,.24,.52,.93
+slide neurosurgery-01 49 neurosurgery-01 s049b crop=.467,.06,.604,.30
+use neurosurgery-01 s041-4 neurosurgery-01 s041b
+slide neurosurgery-01 35 neurosurgery-01 s035a crop=.184,.295,.415,.80 mask=.355,.24,.52,.327 mask=.383,.665,.52,.80
+slide neurosurgery-01 32 neurosurgery-01 s032a crop=.062,.165,.33,.85 mask=.026,.04,.13,.22 mask=.20,.04,.37,.237 mask=.285,.04,.37,.27 mask=.31,.04,.37,.4
+slide neurosurgery-01 24 neurosurgery-01 s024a crop=.704,.412,.912,.855
+slide neurosurgery-01 35 neurosurgery-01 s035a crop=.184,.295,.415,.80 mask=.355,.24,.52,.327 mask=.383,.665,.52,.80 mask=.345,.785,.52,.81
+slide neurosurgery-01 35 neurosurgery-01 s035a crop=.184,.295,.415,.783 mask=.355,.24,.52,.327 mask=.383,.665,.52,.80 mask=.345,.768,.52,.81
+slide neurosurgery-01 35 neurosurgery-01 s035a crop=.184,.295,.415,.80 mask=.355,.24,.52,.327 mask=.383,.665,.52,.80 mask=.321,.784,.52,.81

@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 24-year-old man is hit by a hockey stick above the left ear. He is drowsy on arrival. CT shows a linear fracture of the squamous temporal bone and a bright lens-shaped collection between the skull and the dura. Which vessel is the usual source of this bleeding?",
+   "stem": "A 24-year-old man is hit by a hockey stick above the left ear and dies some hours later. At autopsy the side of the skull is removed. The picture shows what is seen before the dura is opened. Which vessel is the usual source of this bleeding?",
    "correct": "Middle meningeal artery",
    "wrong": [
     {
@@ -21,9 +21,10 @@
      "why": "Their rupture gives a subgaleal haematoma, which lies outside the skull."
     }
    ],
-   "why": "The lens shape between skull and dura is an extradural haematoma. Most occur in the temporal region, where a skull fracture tears the middle meningeal artery. The bleeding is therefore usually arterial.",
+   "why": "The clot lies on top of the dura, so before the skull was removed it was between the skull and the dura. This is an extradural haematoma. Most occur in the temporal region, where a skull fracture tears the middle meningeal artery. The bleeding is therefore usually arterial.",
    "key": "Temporal fracture + lens-shaped clot = extradural haematoma from the middle meningeal artery.",
    "slides": [
+    30,
     31,
     32,
     33
@@ -33,7 +34,13 @@
     "pr-path3-p007-q8",
     "pr-path3-p098-q144"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Autopsy, the skull bone has been removed"
+    }
+   ]
   },
   {
    "n": 2,
@@ -129,7 +136,7 @@
   },
   {
    "n": 5,
-   "stem": "At autopsy of an 80-year-old woman who died after a fall, the skull cap is removed and the outer surface of the dura is clean. When the dura is opened, a large dark clot covers the frontal and parietal lobes. What was the source of this bleeding?",
+   "stem": "An 80-year-old woman dies after a fall. At autopsy the outer surface of the dura is clean. The dura is then opened and removed, and the brain is shown. What was the source of the large dark clot?",
    "correct": "Torn bridging cortical veins",
    "wrong": [
     {
@@ -145,22 +152,27 @@
      "why": "These bleed inside the brain stem, not over the frontal and parietal lobes."
     }
    ],
-   "why": "The clot lies under the dura but over the brain, so it is a subdural haematoma. It forms when shearing forces tear the bridging veins that cross the subdural space to reach a dural sinus. It is almost always venous and is common over the frontal and parietal lobes.",
+   "why": "The clot lies on the surface of the brain but under the dura, so it is a subdural haematoma. It forms when shearing forces tear the bridging veins that cross the subdural space to reach a dural sinus. It is almost always venous and is common over the frontal and parietal lobes.",
    "key": "Subdural = venous = bridging cortical veins torn by a sudden change in head velocity.",
    "slides": [
     42,
-    52,
-    53
+    54
    ],
    "tag": "asked",
    "past": [
     "pr-path3-p104-q159"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Brain at autopsy, side view, dura removed"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "An 82-year-old man with no history of a fall or a blow develops slowly increasing confusion. CT shows marked brain shrinkage and a collection between the dura and the arachnoid. He takes no medicines. What best explains why this bleed could occur without trauma?",
+   "stem": "An 82-year-old man had slowly increasing confusion for weeks before he died. He took no medicines and had no fall or blow to the head. At autopsy the dura was clean outside. The brain is shown after the dura was removed. What best explains this bleeding without trauma?",
    "correct": "Atrophy stretches the bridging veins",
    "wrong": [
     {
@@ -176,17 +188,24 @@
      "why": "Temporal bone injury matters in extradural haematoma after a blow."
     }
    ],
-   "why": "Most subdural haematomas follow trauma, but they can be spontaneous in the elderly with cerebral atrophy. The shrunken brain puts the subdural veins under tension, so they shear easily. The same change adds to the risk in chronic alcoholics.",
+   "why": "The picture shows dark clots over both hemispheres, under the dura. These are subdural haematomas. Most follow trauma, but they can be spontaneous in the elderly with cerebral atrophy. The shrunken brain puts the subdural veins under tension, so they shear easily. Alcoholics have the same risk.",
    "key": "Cerebral atrophy (elderly, alcoholics) stretches subdural veins and allows spontaneous subdural bleeding.",
    "slides": [
     45,
-    46
+    46,
+    55
    ],
    "tag": "similar",
    "past": [
     "pr-path3-p105-q163"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Brain at autopsy, seen from behind, dura removed"
+    }
+   ]
   },
   {
    "n": 7,
@@ -368,35 +387,42 @@
   },
   {
    "n": 13,
-   "stem": "A 49-year-old woman with hypertension develops the worst headache of her life within seconds while cooking. She vomits and becomes confused. There is no history of injury. Lumbar puncture shows blood in the CSF. What is the most common underlying cause?",
+   "stem": "A 49-year-old woman with hypertension develops the worst headache of her life within seconds while cooking. She collapses and dies. There is no history of injury. Her brain is shown after the dura was removed. What is the most common underlying cause of this bleeding?",
    "correct": "Ruptured berry aneurysm",
    "wrong": [
     {
      "t": "Torn bridging vein",
-     "why": "This gives subdural blood with a slow onset, usually after trauma."
+     "why": "This gives a thick subdural clot on top of the brain, usually with a slow onset after trauma."
     },
     {
      "t": "Torn meningeal artery",
-     "why": "This needs trauma, and the blood stays outside the dura and not in the CSF."
+     "why": "This needs trauma, and the blood stays outside the dura."
     },
     {
      "t": "Occult head injury",
      "why": "Trauma can cause this bleed, but there would be a history of severe head injury."
     }
    ],
-   "why": "A thunderclap headache with vomiting, confusion and blood in the CSF is a subarachnoid haemorrhage. Without trauma, the usual cause is rupture of a berry (saccular) aneurysm on the circle of Willis. It is an arterial bleed with a rapid course.",
+   "why": "The picture shows a thin layer of blood that follows the sulci and cannot be lifted off as a clot. This is subarachnoid haemorrhage. Without trauma, the usual cause is rupture of a berry (saccular) aneurysm on the circle of Willis. It is arterial and rapid, and the CSF contains blood.",
    "key": "Thunderclap headache + bloody CSF + no trauma = ruptured berry aneurysm of the circle of Willis.",
    "slides": [
     57,
     58,
     59,
-    61
+    61,
+    67
    ],
    "tag": "asked",
    "past": [
     "pr-path3-p105-q164"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Brain at autopsy, seen from behind, dura removed"
+    }
+   ]
   },
   {
    "n": 14,
@@ -458,35 +484,42 @@
   },
   {
    "n": 16,
-   "stem": "A newborn has a firm swelling over the right parietal bone on the day after a difficult birth. The swelling stops exactly at the suture lines. Between which two layers has the blood collected?",
-   "correct": "Periosteum and skull bone",
+   "stem": "A newborn has a firm swelling over the right parietal bone on the day after a difficult birth. The diagram shows where the blood (asterisk) has collected. What is this swelling called?",
+   "correct": "Cephalohaematoma",
    "wrong": [
     {
-     "t": "Galea and periosteum",
-     "why": "This is a subgaleal haematoma, which can cross the sutures."
+     "t": "Subgaleal haematoma",
+     "why": "Here the blood lies above the periosteum, under the galea, so it can cross the sutures."
     },
     {
-     "t": "Skin and galea aponeurosis",
-     "why": "This is caput succedaneum, which crosses the midline and the sutures."
+     "t": "Caput succedaneum",
+     "why": "Here the fluid lies just under the skin, above the galea. It crosses the midline and the sutures."
     },
     {
-     "t": "Skull bone and dura",
-     "why": "This is an extradural haematoma, which is inside the skull and is not felt as a scalp swelling."
+     "t": "Extradural haematoma",
+     "why": "Here the blood lies on the inner side of the bone, between the skull and the dura."
     }
    ],
-   "why": "A scalp swelling limited by the sutures is a cephalohaematoma. The blood is subperiosteal, and the periosteum is fixed at the sutures, so it cannot spread further. This is how it is separated from a subgaleal haematoma.",
+   "why": "In the diagram the blood lies directly on the bone, under the periosteum of the skull. This is a cephalohaematoma. The periosteum is fixed at the sutures, so the swelling stops there. This is how it is separated from a subgaleal haematoma.",
    "key": "Cephalohaematoma is subperiosteal and does not cross suture lines.",
    "slides": [
+    20,
     21,
     24
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Diagram of the layers of the scalp and skull"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A baby is delivered with a vacuum device. Some hours later the whole scalp is swollen and soft, and the swelling crosses the suture lines. Blood is found in the space between the galea aponeurosis and the periosteum. Which vessels have ruptured?",
+   "stem": "A baby is delivered with a vacuum device. Some hours later the whole scalp is swollen and soft. The diagram shows where the blood (asterisk) has collected. Which vessels have ruptured?",
    "correct": "Emissary veins",
    "wrong": [
     {
@@ -502,15 +535,22 @@
      "why": "These run near the corpus callosum and are compressed in subfalcine herniation."
     }
    ],
-   "why": "Blood between the galea and the periosteum is a subgaleal haematoma, seen most often after vacuum or forceps delivery. It comes from rupture of the emissary veins, which drain the scalp veins into the dural sinuses. It lies above the periosteum, so it can cross sutures.",
+   "why": "In the diagram the blood lies under the galea aponeurosis and above the periosteum. This is a subgaleal haematoma, seen most often after vacuum or forceps delivery. It comes from rupture of the emissary veins, which drain the scalp veins into the dural sinuses. It lies above the periosteum, so it can cross sutures.",
    "key": "Subgaleal haematoma: vacuum or forceps delivery, emissary veins, crosses sutures.",
    "slides": [
+    19,
     21,
     23
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Diagram of the layers of the scalp and skull"
+    }
+   ]
   },
   {
    "n": 18,
@@ -540,7 +580,149 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A newborn has a soft swelling at the top of the head right after a long vaginal birth. The diagram shows where the fluid (asterisk) has collected. What is the usual cause of this swelling?",
+   "correct": "Pressure of the head against the cervix",
+   "wrong": [
+    {
+     "t": "Rupture of the emissary veins of the scalp",
+     "why": "This causes a subgaleal haematoma, which lies under the galea, often after a vacuum delivery."
+    },
+    {
+     "t": "Bleeding between periosteum and bone",
+     "why": "This is a cephalohaematoma. It lies directly on the bone and stops at the sutures."
+    },
+    {
+     "t": "Tear of the middle meningeal artery",
+     "why": "This causes an extradural haematoma inside the skull, usually after a temporal fracture."
+    }
+   ],
+   "why": "In the diagram the fluid lies under the skin, above the galea aponeurosis. This is caput succedaneum. It is blood-stained fluid that forms when the presenting part of the skull is pressed against the dilating cervix. It crosses the midline and the suture lines.",
+   "key": "Caput succedaneum: above the galea, crosses the midline and sutures, from pressure at the cervix.",
+   "slides": [
+    18,
+    21,
+    22
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p036-q14"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Diagram of the layers of the scalp and skull"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 60-year-old man is found unconscious at home and dies the same day. His brain is cut and shown at autopsy. Where is the bleeding?",
+   "correct": "Within the brain tissue",
+   "wrong": [
+    {
+     "t": "Within the subdural space",
+     "why": "This clot would lie on the surface of the brain, not inside the cut tissue."
+    },
+    {
+     "t": "Within the subarachnoid space",
+     "why": "This blood would follow the sulci and fill the cisterns on the outside of the brain."
+    },
+    {
+     "t": "Within the extradural space",
+     "why": "This clot would lie outside the dura and would be seen before the brain is taken out."
+    }
+   ],
+   "why": "The cut surface shows a dark clot deep inside one hemisphere, with white matter all around it. This is an intra-cerebral haemorrhage. It is a brain haemorrhage, while extradural, subdural and subarachnoid bleeds are meningeal haemorrhages.",
+   "key": "Clot inside the cut brain = intra-cerebral haemorrhage; clot on the surface = meningeal haemorrhage.",
+   "slides": [
+    27,
+    69,
+    81
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s081a",
+     "cap": "Brain at autopsy, cut surface"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 57-year-old woman falls into deep coma and dies within hours. At autopsy the brain stem is cut across just in front of the cerebellum. The cut surface is shown. What is the diagnosis?",
+   "correct": "Pontine haemorrhage",
+   "wrong": [
+    {
+     "t": "Cerebellar haemorrhage",
+     "why": "The cerebellum is the folded tissue at the top of the picture. It is not cut and shows no clot."
+    },
+    {
+     "t": "Subarachnoid haemorrhage",
+     "why": "This blood lies on the surface of the brain and in the cisterns, not inside the cut brain stem."
+    },
+    {
+     "t": "Diffuse axonal injury",
+     "why": "This is tearing of axons after severe deceleration. It does not give one large clot."
+    }
+   ],
+   "why": "The cut brain stem shows dark blood inside the pale tissue of the pons. The pons contains the pathways for consciousness, so a bleed here causes deep coma very fast. Pontine haemorrhage belongs to the brain haemorrhages, not to the meningeal ones.",
+   "key": "Blood inside the cut pons = pontine haemorrhage, with early deep coma.",
+   "slides": [
+    69,
+    82
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s082a",
+     "cap": "Brain stem at autopsy, cut across"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 45-year-old man has a saccular aneurysm at the base of the brain. It is found on the artery whose name is covered by the black box in the diagram. Which artery is this?",
+   "correct": "Middle cerebral artery",
+   "wrong": [
+    {
+     "t": "Anterior cerebral artery",
+     "why": "This artery runs forwards near the midline. In the diagram it is one of the two vessels at the top."
+    },
+    {
+     "t": "Posterior cerebral artery",
+     "why": "This is the first large branch at the top end of the basilar artery."
+    },
+    {
+     "t": "Posterior communicating artery",
+     "why": "This thin artery joins the internal carotid to the posterior cerebral artery on each side of the circle."
+    }
+   ],
+   "why": "The marked artery is the large vessel that leaves the internal carotid artery and runs outwards to the side of the brain. Berry (saccular) aneurysms form on the arteries of the circle of Willis. When one bursts, it causes a spontaneous subarachnoid haemorrhage.",
+   "key": "Berry aneurysms sit on the circle of Willis; their rupture gives subarachnoid haemorrhage.",
+   "slides": [
+    59,
+    60
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path3-p099-q145"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "Diagram of the arteries at the base of the brain"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 22
 }

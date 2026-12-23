@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 34-year-old woman has weight loss, heat intolerance and palpitations for 4 months. She has bulging eyes, a smooth diffuse goiter with a thrill, and thick waxy skin over the shins. TSH is <0.01 mIU/L (normal 0.4-4.0) and free T4 is high. Which antibody best confirms the diagnosis?",
+   "stem": "A 34-year-old woman has weight loss, heat intolerance and palpitations for 4 months. Her eye and her lower leg are shown. TSH is <0.01 mIU/L (normal 0.4-4.0) and free T4 is high. Which antibody best confirms the diagnosis?",
    "correct": "TSH receptor antibody",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "ANCA may appear as a rare side effect of antithyroid drugs, not as the cause."
     }
    ],
-   "why": "Exophthalmos, diffuse goiter with a thrill and pretibial myxedema are typical of Graves disease. Antibodies bind the TSH receptor and drive the gland. This test has a sensitivity of 97% and a specificity of 99%.",
+   "why": "The eye shows lid retraction with a staring look, and the shin shows a thick, red, raised plaque (pretibial myxedema). With thyrotoxicosis these signs mean Graves disease. Antibodies bind the TSH receptor and drive the gland; the test has a sensitivity of 97% and a specificity of 99%.",
    "key": "Graves = TSH receptor antibody + diffuse uptake; Hashimoto = anti-TPO.",
    "slides": [
     18,
@@ -36,7 +36,17 @@
     "sh-endocrinology-13",
     "b4-p018g"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Close-up of the right eye"
+    },
+    {
+     "f": "s025b",
+     "cap": "Lower leg, with a magnified area"
+    }
+   ]
   },
   {
    "n": 2,
@@ -73,7 +83,7 @@
   },
   {
    "n": 3,
-   "stem": "A 71-year-old woman has weight loss and an irregular pulse. She has had a lumpy neck swelling for 15 years. TSH is suppressed and free T4 is high. The thyroid scan shows several areas of strong uptake in both lobes, with very little uptake between them. What is the diagnosis?",
+   "stem": "A 71-year-old woman has weight loss and an irregular pulse. She has had a neck swelling for 15 years. TSH is suppressed and free T4 is high. Her thyroid scan is shown. What is the diagnosis?",
    "correct": "Toxic multinodular goiter",
    "wrong": [
     {
@@ -89,7 +99,7 @@
      "why": "The scan would show almost no uptake, and long-standing nodules would not be expected."
     }
    ],
-   "why": "Several hot nodules work by themselves and switch off TSH, so the normal tissue between them takes up little tracer. Toxic nodular goiter is the most common cause of hyperthyroidism in elderly people.",
+   "why": "The scan shows several separate areas of strong uptake in both lobes, with very little uptake between them. These hot nodules work by themselves and switch off TSH. Toxic nodular goiter is the most common cause of hyperthyroidism in elderly people.",
    "key": "Scan: diffuse = Graves; one hot spot = adenoma; many hot spots = toxic MNG; no uptake = thyroiditis.",
    "slides": [
     13,
@@ -102,7 +112,13 @@
     "b4-p025c-62",
     "b4-p024c-214"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Radionuclide thyroid scan"
+    }
+   ]
   },
   {
    "n": 4,
@@ -482,7 +498,192 @@
     "b4-p018e"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 45-year-old man has palpitations and heat intolerance. He has no eye signs and takes no drugs. TSH is 0.02 mIU/L (normal 0.4-4.0) and free T4 is high. His thyroid scan is shown. What is the diagnosis?",
+   "correct": "Solitary toxic adenoma",
+   "wrong": [
+    {
+     "t": "Toxic multinodular goiter",
+     "why": "This gives several hot areas of different size, not a single one."
+    },
+    {
+     "t": "Diffuse toxic goiter (Graves)",
+     "why": "Both lobes would be evenly dark and keep the shape of the gland."
+    },
+    {
+     "t": "Subacute thyroiditis",
+     "why": "The scan would be nearly empty, because the damaged gland cannot take up the tracer."
+    }
+   ],
+   "why": "The scan shows one large hot area, while the rest of the gland takes up very little tracer. A single nodule makes hormone by itself and suppresses TSH, so the normal tissue is resting.",
+   "key": "One hot nodule with the rest suppressed = solitary toxic adenoma.",
+   "slides": [
+    29,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p024c-214",
+    "b4-p027a-93",
+    "sh-endocrinology-15"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s038c",
+     "cap": "Radionuclide thyroid scan"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 31-year-old woman, not pregnant, has weight loss and tremor for 3 months. TSH is <0.01 mIU/L (normal 0.4-4.0) and free T4 is high. Liver tests are normal. Her thyroid scan is shown. In addition to a beta blocker, which drug is preferred?",
+   "correct": "Methimazole",
+   "wrong": [
+    {
+     "t": "Propylthiouracil",
+     "why": "It is kept for the first trimester of pregnancy and for thyroid storm."
+    },
+    {
+     "t": "Levothyroxine",
+     "why": "It would add more hormone to a patient who already has too much."
+    },
+    {
+     "t": "Hydrocortisone",
+     "why": "It is part of thyroid storm treatment, but she has no fever or confusion."
+    }
+   ],
+   "why": "The scan shows strong, even uptake in both lobes, so the whole gland is overactive: Graves disease. The gland is making new hormone, so a drug that blocks synthesis works. Methimazole is preferred over PTU in most patients.",
+   "key": "Diffuse high uptake = Graves: beta blocker + methimazole.",
+   "slides": [
+    38,
+    43,
+    45,
+    46
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p020c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s038b",
+     "cap": "Radionuclide thyroid scan"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 28-year-old woman has palpitations and weight loss 4 months after delivery. The thyroid is not tender and she has no eye signs. TSH is <0.01 mIU/L (normal 0.4-4.0) and free T4 is high. She is breastfeeding, so an ultrasound is done instead of a radioiodine scan (shown). What is the most likely diagnosis?",
+   "correct": "Graves hyperthyroidism",
+   "wrong": [
+    {
+     "t": "Postpartum thyroiditis",
+     "why": "The timing fits, but the hormone leaks from a damaged gland, so blood flow is low or normal."
+    },
+    {
+     "t": "Factitious thyrotoxicosis",
+     "why": "With thyroxine tablets the gland is resting, so blood flow is low."
+    },
+    {
+     "t": "Subacute thyroiditis",
+     "why": "This is painful and tender, and blood flow is reduced."
+    }
+   ],
+   "why": "The color Doppler shows very strong blood flow filling both lobes, on each side of the trachea. A gland with greatly increased flow is overactive, as in Graves disease. Thyroid blood flow helps to separate Graves disease from painless thyroiditis.",
+   "key": "Doppler: high thyroid blood flow = Graves; low flow = painless thyroiditis.",
+   "slides": [
+    39,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b4-p018f"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Color Doppler ultrasound of the thyroid, transverse view"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 42-year-old woman has palpitations, anxiety and weight loss for one year. She has a diffuse goiter. She does not smoke, and her heart and lungs are normal. One of her fingers is shown. Which condition explains the finger change?",
+   "correct": "Graves disease",
+   "wrong": [
+    {
+     "t": "Toxic nodular goiter",
+     "why": "It also gives thyrotoxicosis and a goiter, but not this autoimmune finger change."
+    },
+    {
+     "t": "Hashimoto disease",
+     "why": "It is autoimmune too, but it usually gives hypothyroidism, not this picture."
+    },
+    {
+     "t": "Toxic adenoma",
+     "why": "It gives one hot nodule and the general signs of high hormones only."
+    }
+   ],
+   "why": "The picture shows clubbing: the fingertip is swollen and the nail is strongly curved. With thyrotoxicosis this is thyroid acropachy. Like the eye disease and pretibial myxedema, it belongs to Graves disease and not to the other causes of hyperthyroidism.",
+   "key": "Eye disease, pretibial myxedema and acropachy (clubbing) = Graves only.",
+   "slides": [
+    25,
+    72,
+    74
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p018a",
+    "b4-p024c-216"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Side view of a finger"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 42-year-old woman with long-standing hyperthyroidism now has difficulty in breathing and swallowing. TSH is suppressed and free T4 is controlled with methimazole. CT of the neck is shown. Which treatment is most appropriate now?",
+   "correct": "Thyroidectomy",
+   "wrong": [
+    {
+     "t": "Radioactive iodine",
+     "why": "It works slowly over months and may make the gland swell first, which is risky here."
+    },
+    {
+     "t": "Higher methimazole dose",
+     "why": "Her hormones are already controlled; the drug does not remove the pressure."
+    },
+    {
+     "t": "Propranolol alone",
+     "why": "It relieves palpitations and tremor but has no effect on the size of the gland."
+    }
+   ],
+   "why": "The CT shows a very large goiter on both sides that squeezes the trachea into a narrow oval. She has pressure symptoms (dyspnea and dysphagia), so the gland must be removed after her hormones are controlled.",
+   "key": "Large goiter with airway or swallowing symptoms = surgery.",
+   "slides": [
+    43,
+    73,
+    78
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s078a",
+     "cap": "Axial CT of the neck with contrast"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

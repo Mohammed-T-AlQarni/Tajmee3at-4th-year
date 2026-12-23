@@ -474,7 +474,108 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 45-year-old man has office readings around 142/88 mmHg. His doctor gives him the device shown, and he wears it for 24 hours. From which average daytime value is hypertension diagnosed with this method?",
+   "correct": "135/85 mmHg",
+   "wrong": [
+    {
+     "t": "140/90 mmHg",
+     "why": "This is the threshold for BP measured in the office."
+    },
+    {
+     "t": "130/80 mmHg",
+     "why": "This is the threshold for the 24-hour average with the same device."
+    },
+    {
+     "t": "120/70 mmHg",
+     "why": "This is the threshold for the night-time (asleep) average."
+    }
+   ],
+   "why": "The picture shows an arm cuff connected to a small portable monitor: ambulatory BP monitoring (ABPM). It measures BP at set intervals during the day and night. Hypertension is a daytime average of 135/85 mmHg or more, a night average of 120/70 or more, or a 24-hour average of 130/80 or more.",
+   "key": "Office 140/90; home and daytime ABPM 135/85; 24-hour 130/80; night 120/70.",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Device worn by the patient"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 50-year-old woman has 24-hour ambulatory BP monitoring because of one high office reading. Her recording is shown. How is the change in her blood pressure from day to night best described?",
+   "correct": "Normal fall during sleep",
+   "wrong": [
+    {
+     "t": "Abnormal rise during sleep",
+     "why": "The curves would be higher at night than in the day; here both go down."
+    },
+    {
+     "t": "Loss of the night-time fall",
+     "why": "The curves would stay at the daytime level all night."
+    },
+    {
+     "t": "Dangerous night hypotension",
+     "why": "A lower BP during sleep is expected, and her values stay inside the normal bands."
+    }
+   ],
+   "why": "Both the systolic and the diastolic curve fall during the night and rise again in the morning, and they stay inside the normal bands. BP is normally lower during sleep. This is why the night threshold for hypertension (120/70 mmHg) is lower than the daytime one (135/85 mmHg).",
+   "key": "BP normally falls during sleep, so the night-time ABPM limit is lower (120/70).",
+   "slides": [
+    21,
+    22
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021b",
+     "cap": "24-hour ambulatory BP recording"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 58-year-old man has BP above goal on four drugs, and secondary causes have been excluded. He is offered the catheter procedure shown, which gives radiofrequency energy through the wall of the artery. Which structure does it destroy to lower BP?",
+   "correct": "Sympathetic nerves",
+   "wrong": [
+    {
+     "t": "Atheromatous plaque",
+     "why": "Plaque in renal artery stenosis is treated with a balloon and a stent, not with radiofrequency."
+    },
+    {
+     "t": "Juxtaglomerular cells",
+     "why": "These make renin inside the kidney; the catheter tip is in the main artery, outside the kidney."
+    },
+    {
+     "t": "Adrenal cortex tissue",
+     "why": "This makes aldosterone; an adenoma there is removed by surgery."
+    }
+   ],
+   "why": "The drawing shows a catheter passed through the aorta into the renal artery. The energy at its tip ablates the renal sympathetic nerves that run around the vessel. This is renal denervation, a device option for resistant hypertension. Carotid sinus stimulation is another one.",
+   "key": "Renal denervation: radiofrequency in the renal artery ablates the sympathetic nerves; for resistant cases.",
+   "slides": [
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Drawing of a catheter procedure"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 19
 }

@@ -257,24 +257,24 @@
   },
   {
    "n": 9,
-   "stem": "A 16-year-old boy has had sudden jerks of both arms after waking for several months, and he often drops his toothbrush. After a night of little sleep he had a generalised tonic-clonic seizure. Examination and MRI are normal. What will his EEG most likely show?",
-   "correct": "Generalised 3-6 Hz polyspike and wave discharges",
+   "stem": "A 16-year-old boy had his first generalised tonic-clonic seizure after a night of little sleep. For some months he has been clumsy at breakfast. Examination and MRI are normal. His EEG is shown. What is the most likely diagnosis?",
+   "correct": "Juvenile myoclonic epilepsy",
    "wrong": [
     {
-     "t": "Repetitive sharp waves over the left temporal area",
-     "why": "This fits focal temporal lobe epilepsy with automatisms or déjà vu."
+     "t": "Benign rolandic epilepsy",
+     "why": "The EEG shows spikes only over the centrotemporal area, in a younger child with face and speech symptoms at night."
     },
     {
-     "t": "Generalised slow waves with no epileptic discharges",
-     "why": "This suggests encephalopathy, not a primary epilepsy syndrome in a well teenager."
+     "t": "Mesial temporal lobe epilepsy",
+     "why": "The EEG shows repetitive sharp waves over one temporal region, with déjà vu, fear or automatisms."
     },
     {
-     "t": "Centrotemporal spikes that increase during sleep",
-     "why": "This is benign rolandic epilepsy, with face and speech symptoms in a younger child."
+     "t": "Childhood absence epilepsy",
+     "why": "The EEG shows regular 3 Hz spike-and-wave, without polyspikes, in a younger child with short staring spells."
     }
    ],
-   "why": "Morning myoclonic jerks in a teenager, then a tonic-clonic seizure after sleep loss, is juvenile myoclonic epilepsy. The EEG shows generalised spike, polyspike and slow wave discharges at 3-6 Hz. Sleep deprivation is a well-known precipitant.",
-   "key": "Teenager + morning jerks + dropping things + GTC after sleep loss = JME; EEG shows generalised polyspike-wave.",
+   "why": "The EEG is normal, then all channels together show a burst of spikes, polyspikes and slow waves (3-6 Hz), and then it is normal again. This generalised discharge in a teenager is juvenile myoclonic epilepsy. His morning clumsiness is from myoclonic jerks, and sleep loss is a well-known trigger.",
+   "key": "Teenager + morning jerks (drops things) + GTC after sleep loss = JME; EEG shows generalised polyspike-wave.",
    "slides": [
     19,
     23,
@@ -286,7 +286,19 @@
     "b3-p016c",
     "b3-p017e"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "EEG, five channels"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s019b",
+     "cap": "Juvenile myoclonic epilepsy: jerks soon after waking, and the EEG"
+    }
+   ]
   },
   {
    "n": 10,
@@ -564,7 +576,151 @@
     "b3-p017g"
    ],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 27-year-old woman has had focal seizures with impaired consciousness since the age of 13. Three antiseizure drugs have failed. Her coronal MRI (FLAIR) is shown. What is the most likely cause of her epilepsy?",
+   "correct": "Mesial temporal sclerosis",
+   "wrong": [
+    {
+     "t": "Focal cortical dysplasia",
+     "why": "This is a malformation of the cortex; here the bright, small area is the hippocampus, not the outer cortex."
+    },
+    {
+     "t": "Middle cerebral infarction",
+     "why": "This would damage a wide wedge of cortex on the outer side of the brain."
+    },
+    {
+     "t": "Porencephalic brain cyst",
+     "why": "This is a fluid-filled hole in the brain, which would be dark on FLAIR."
+    }
+   ],
+   "why": "The MRI shows a bright hippocampus on one side (left of the picture, which is the patient's right), while the other hippocampus looks normal. This is mesial temporal sclerosis, also called hippocampal sclerosis. It is a common structural cause of temporal lobe seizures that resist drugs.",
+   "key": "Drug-resistant temporal lobe seizures + bright, small hippocampus on MRI = mesial temporal sclerosis.",
+   "slides": [
+    37,
+    47,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "MRI brain, coronal FLAIR"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 63-year-old man had two focal seizures one month apart. He has no fever, and his blood tests are normal. His axial T2 MRI is shown. Which structural cause of epilepsy does it show?",
+   "correct": "Cerebral artery infarct",
+   "wrong": [
+    {
+     "t": "Frontal lobe tumour",
+     "why": "A tumour is a mass with surrounding oedema that crosses arterial borders and pushes the ventricles."
+    },
+    {
+     "t": "Hippocampal sclerosis",
+     "why": "This is a small bright area in the medial temporal lobe, best seen on coronal images."
+    },
+    {
+     "t": "Porencephalic cyst",
+     "why": "This is a cavity with the same signal as CSF, often joined to the ventricle."
+    }
+   ],
+   "why": "The MRI shows a bright, well-defined area in the cortex and white matter of one side (left of the picture, which is the patient's right). It fits the territory of the middle cerebral artery, without a mass effect, so it is a stroke. Stroke is a frequent structural cause of new seizures in older adults.",
+   "key": "New epilepsy in an older adult: look for a structural cause, often an old stroke.",
+   "slides": [
+    37,
+    46,
+    48
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "MRI brain, axial T2"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 33-year-old man is fully awake during an attack while his EEG is recorded, as shown. Odd numbers are electrodes over the left side of the head and even numbers over the right side. What did the staff most likely see during this recording?",
+   "correct": "Rhythmic jerking of his left hand",
+   "wrong": [
+    {
+     "t": "Rhythmic jerking of his right hand",
+     "why": "This needs a discharge over the left central area (C3), and these channels are quiet."
+    },
+    {
+     "t": "Chewing and picking at his clothes",
+     "why": "These automatisms come from the temporal lobe (T3 or T4), with impaired consciousness."
+    },
+    {
+     "t": "Sudden jerks of both of his arms",
+     "why": "Myoclonic jerks of both arms come with a generalised discharge in all channels."
+    }
+   ],
+   "why": "The EEG shows repetitive sharp waves only in the channels F4-C4 and C4-P4, over the right central (motor) area. The motor cortex controls the opposite side of the body, so the left arm and hand jerk. He stays awake, so this is a focal seizure with preserved consciousness.",
+   "key": "Focal motor seizure: the discharge is over the central area OPPOSITE to the jerking limb.",
+   "slides": [
+    13,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "EEG during the attack (F = frontal, C = central, P = parietal, O = occipital)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 41-year-old woman stops talking and does not answer. The EEG recorded at that moment is shown (odd numbers = left side, even numbers = right side). Which feature is most likely to be seen during this attack?",
+   "correct": "Lip wetting and picking at clothes",
+   "wrong": [
+    {
+     "t": "Forced turning of the head and eyes",
+     "why": "This points to the frontal lobe, but the abnormal channels here are temporal."
+    },
+    {
+     "t": "Tingling that spreads up one arm",
+     "why": "This comes from the parietal sensory cortex, usually with preserved consciousness."
+    },
+    {
+     "t": "Flashes and colours in one field",
+     "why": "These simple visual symptoms come from the occipital lobe."
+    }
+   ],
+   "why": "The EEG shows fast repetitive sharp waves in F7-T3 and T3-T5, which lie over the left temporal region. With impaired consciousness this is a focal impaired consciousness (complex partial) seizure. Automatisms such as chewing, wetting the lips and picking at clothes are typical.",
+   "key": "Temporal lobe discharge + not responding = focal impaired consciousness seizure with automatisms.",
+   "slides": [
+    21,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "EEG during the attack (Fp, F = frontal, T = temporal, O = occipital)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s021b",
+     "cap": "Focal impaired consciousness seizures and their signs"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 22
 }

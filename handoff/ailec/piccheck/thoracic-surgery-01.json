@@ -1,0 +1,12 @@
+{
+ "checked": 19,
+ "blind_correct": 19,
+ "changed": [
+  {
+   "q": 18,
+   "problem": "option \"Wall of a cavity\" set off the all-of rule in validate.py",
+   "fix": "option now \"Edge of a cavity in the lung\""
+  }
+ ],
+ "open": []
+}

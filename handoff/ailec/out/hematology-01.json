@@ -348,7 +348,7 @@
   },
   {
    "n": 12,
-   "stem": "A 23-year-old man with sickle cell disease had five admissions for painful crises and two episodes of acute chest syndrome this year. He takes only folic acid. You start the drug that is the mainstay of long-term management. How does this drug mainly work?",
+   "stem": "A 23-year-old man had five admissions this year for severe bone pain and two for fever with new lung infiltrates. He takes only folic acid. His blood film is shown. You start the drug that is the mainstay of long-term management of his disease. How does this drug mainly work?",
    "correct": "It raises the level of fetal hemoglobin",
    "wrong": [
     {
@@ -364,9 +364,10 @@
      "why": "This is an iron chelator. It treats transfusional overload but does not prevent crises."
     }
    ],
-   "why": "The drug is hydroxyurea. HbF does not join the HbS polymer, so there is less sickling and less hemolysis. It can lower the number of pain episodes and acute chest syndrome episodes by 50% or more, and it improves survival.",
+   "why": "The film shows long, thin, pointed red cells (solid arrows) and target cells (dashed arrow): sickle cell disease. The mainstay drug is hydroxyurea. HbF does not join the HbS polymer, so there is less sickling and hemolysis. It can lower pain and acute chest syndrome episodes by 50% or more.",
    "key": "Hydroxyurea: mainstay of SCD, raises HbF, halves vaso-occlusive pain and acute chest syndrome.",
    "slides": [
+    17,
     31,
     32
    ],
@@ -376,28 +377,34 @@
     "sh-hematology-08",
     "sh-hematology-09"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A healthy 25-year-old man has premarital screening in Dammam. Hb is 14.6 g/dL and the blood film is normal. HPLC shows HbA 57%, HbS 39%, HbA2 2.8% and HbF 1%. What is the correct interpretation of these results?",
+   "stem": "A healthy 25-year-old man has premarital screening in Dammam. His Hb is 14.6 g/dL and his blood film is normal. His hemoglobin electrophoresis is shown: his sample is in lane 7, and lane 1 is the control. What is the most likely interpretation?",
    "correct": "Sickle cell trait",
    "wrong": [
     {
-     "t": "Sickle cell anemia",
-     "why": "HbSS has no HbA, and HbS is about 85-95%."
-    },
-    {
      "t": "Beta thalassemia trait",
-     "why": "Here HbA2 would be raised above 3.5% and there would be no HbS."
+     "why": "There would be a strong A band and a slightly stronger A2 band, but no band at the S position."
     },
     {
      "t": "Hemoglobin SC disease",
-     "why": "HbS and HbC would each be about 45-50%, with no HbA."
+     "why": "This gives one band at S and one at C with no HbA, as in lane 11."
+    },
+    {
+     "t": "Sickle cell anemia",
+     "why": "HbSS has no HbA. It gives one thick band at S, as in lane 5."
     }
    ],
-   "why": "He has one normal and one sickle beta gene, so HbA is still the larger part. HbS between 35% and 45% means trait, while more than 45% means disease. Carriers have a normal Hb and film but can pass the gene to their children.",
-   "key": "HbS 35-45% with HbA larger = trait; HbS >45% = sickle cell disease.",
+   "why": "Lane 7 has two bands, one at A and one at S, and the A band is not smaller. So he has one normal and one sickle beta gene. In trait HbS is 35-45%, while more than 45% means disease. Carriers have a normal Hb and film but can pass the gene to their children.",
+   "key": "Bands at A and S = sickle cell trait (HbS 35-45%); S band without A = sickle cell disease.",
    "slides": [
     18,
     19
@@ -406,7 +413,13 @@
    "past": [
     "b4-p047d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Hemoglobin electrophoresis, alkaline pH"
+    }
+   ]
   },
   {
    "n": 14,
@@ -506,30 +519,36 @@
   },
   {
    "n": 17,
-   "stem": "A 26-year-old man with sickle cell disease is admitted with a painful crisis of the ribs and back. He breathes shallowly because of pain. Temperature, SpO2 and chest X-ray are normal. He receives opioids, fluids and enoxaparin. Which added measure lowers his risk of acute chest syndrome during this admission?",
-   "correct": "Regular incentive spirometry",
+   "stem": "A 26-year-old man with sickle cell disease is admitted with a painful crisis of the ribs and back. He breathes shallowly because of pain. Temperature, SpO2 and chest X-ray are normal. Besides opioids, fluids and enoxaparin, he is taught to use the device shown. What is its main benefit for him?",
+   "correct": "It lowers the risk of acute chest syndrome",
    "wrong": [
     {
-     "t": "Elective exchange transfusion",
-     "why": "It is used to treat severe acute chest syndrome, not as routine prevention in a simple crisis."
+     "t": "It lowers the risk of venous thromboembolism",
+     "why": "This is why he gets enoxaparin. Sickle cell disease is a hypercoagulable state."
     },
     {
-     "t": "Continuous mask oxygen",
-     "why": "Oxygen corrects hypoxemia, but his SpO2 is normal and it does not open the lung bases."
+     "t": "It delivers high-flow oxygen to stop sickling",
+     "why": "The device gives no oxygen, and his SpO2 is normal."
     },
     {
-     "t": "Prophylactic antibiotics",
-     "why": "Antibiotics are given as required for suspected infection. He has no fever or infiltrate."
+     "t": "It measures peak flow to detect bronchospasm",
+     "why": "A peak flow meter is blown into. This device is used by breathing in deeply and slowly."
     }
    ],
-   "why": "Rib and back pain make breathing shallow, so the lung bases collapse and local hypoxia increases sickling. Deep breathing with an incentive spirometer reduces the risk. Enoxaparin is given for a different reason: SCD is a hypercoagulable state.",
+   "why": "The picture shows an incentive spirometer: the piston rises with each deep breath in. Rib and back pain make breathing shallow, so the lung bases collapse and local hypoxia increases sickling. Deep breathing with this device reduces the risk of acute chest syndrome.",
    "key": "Admitted SCD patient: analgesia + hydration + incentive spirometry (prevents ACS) + LMWH (prevents VTE).",
    "slides": [
     28
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Bedside device used on the ward"
+    }
+   ]
   },
   {
    "n": 18,
@@ -561,31 +580,38 @@
   },
   {
    "n": 19,
-   "stem": "A 32-year-old woman with sickle cell disease has pneumococcal sepsis. She takes no regular medication and does not remember any vaccines. On examination the spleen is not palpable. What is the main reason that she is highly susceptible to this infection?",
+   "stem": "A 32-year-old woman with a lifelong hemolytic anemia has pneumococcal sepsis. She takes no regular medication and does not remember any vaccines. The spleen is not palpable. Her blood film is shown. What does the red cell inclusion marked by the arrowhead indicate?",
    "correct": "Functional asplenia",
    "wrong": [
     {
-     "t": "Chronic neutropenia",
-     "why": "White cells are usually normal or high in SCD. Low counts may occur with hydroxyurea, which she does not take."
+     "t": "Malaria infection",
+     "why": "Malaria parasites are seen as rings or gametocytes, not as one round, dense, dark dot. The other cells here are sickled."
     },
     {
-     "t": "Complement deficiency",
-     "why": "This inherited defect mainly causes repeated meningococcal infection and is not part of SCD."
+     "t": "Iron overload",
+     "why": "Iron granules in red cells are small, pale and in groups at the edge, and need an iron stain to confirm them."
     },
     {
-     "t": "Transfusional iron overload",
-     "why": "It is a complication of many transfusions and damages organs, but does not explain this risk."
+     "t": "Lead poisoning",
+     "why": "Lead gives many fine blue dots spread over the whole cell (basophilic stippling)."
     }
    ],
-   "why": "Repeated sickling destroys the working tissue of the spleen, which normally clears encapsulated bacteria. This is why vaccines against pneumococcus, meningococcus, Haemophilus influenzae type b, influenza and hepatitis B are a cornerstone of prevention.",
-   "key": "SCD = functional asplenia: vaccinate against pneumococcus, meningococcus and Hib.",
+   "why": "The arrowhead marks a Howell-Jolly body, a round piece of nuclear DNA that a working spleen would remove. The film also shows sickle cells: repeated sickling has destroyed the spleen tissue. The spleen clears encapsulated bacteria, so vaccines against pneumococcus, meningococcus and Hib are a cornerstone of prevention.",
+   "key": "Howell-Jolly body = no working spleen. SCD = functional asplenia: vaccinate against pneumococcus, meningococcus and Hib.",
    "slides": [
+    17,
     34,
     35
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017b",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 20,
@@ -614,7 +640,41 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 24-year-old woman has one or two painful crises a year. Her spleen is palpable and her Hb is 11.0 g/dL. She has never been transfused. Her hemoglobin electrophoresis is shown: her sample is in lane 11, and lane 1 is the control. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Hemoglobin electrophoresis, alkaline pH"
+    }
+   ],
+   "correct": "Hemoglobin SC disease",
+   "wrong": [
+    {
+     "t": "Homozygous sickle cell anemia",
+     "why": "HbSS gives one thick band at S only, as in lane 5."
+    },
+    {
+     "t": "Sickle beta-plus thalassemia",
+     "why": "This gives a strong S band with some HbA. Lane 11 has no band at A, and A2 is never as thick as this lower band."
+    },
+    {
+     "t": "Sickle cell trait",
+     "why": "Trait gives bands at A and S, as in lanes 7 and 9, and it does not cause regular painful crises."
+    }
+   ],
+   "why": "Lane 11 has two strong bands, one at S and one at the C position, and nothing at A. She inherited one S gene and one C gene, so no HbA is made. HbS and HbC are each about half. The course is often milder than HbSS.",
+   "key": "S band + C band with no A = HbSC disease.",
+   "slides": [
+    18,
+    19
+   ],
+   "tag": "high-yield",
+   "n": 21,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 20
+ "max_n": 21
 }

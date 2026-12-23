@@ -155,7 +155,7 @@
   },
   {
    "n": 6,
-   "stem": "A 50-year-old man has severe upper abdominal pain and vomiting. Lipase is 6 times normal. A supine abdominal X-ray shows one dilated loop of jejunum in the left upper quadrant. The rest of the bowel gas is normal. What does this finding represent?",
+   "stem": "A 50-year-old man has severe upper abdominal pain and vomiting. Lipase is 6 times normal. His supine abdominal X-ray is shown. What does the finding at the large arrow represent?",
    "correct": "Local ileus beside an inflamed organ",
    "wrong": [
     {
@@ -171,7 +171,7 @@
      "why": "Free gas collects under the diaphragm on an erect film, not inside a bowel loop."
     }
    ],
-   "why": "A single dilated proximal jejunal loop is the sentinel loop sign. It is a small area of adynamic ileus next to an inflammatory process. In the upper abdomen it suggests acute pancreatitis.",
+   "why": "The arrow points to one short dilated loop of proximal jejunum in the left upper quadrant, while the rest of the bowel gas is normal. This is the sentinel loop sign: a small area of adynamic ileus next to an inflammatory process. In the upper abdomen it suggests acute pancreatitis.",
    "key": "Sentinel loop = one dilated jejunal loop (local ileus). Colon cut-off = gas stops at the splenic flexure.",
    "slides": [
     25,
@@ -179,7 +179,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Supine abdominal X-ray; the large arrow marks the area of interest"
+    }
+   ]
   },
   {
    "n": 7,
@@ -245,7 +251,7 @@
   },
   {
    "n": 9,
-   "stem": "A 37-year-old man had mild acute pancreatitis 6 weeks ago. He now has upper abdominal fullness and vomits after meals. A smooth epigastric mass is palpable. He is afebrile. CT shows an 8 cm round collection of clear fluid with a well-defined wall, next to a pancreas that enhances normally. What is the diagnosis?",
+   "stem": "A 37-year-old man had mild acute pancreatitis 6 weeks ago. He now has upper abdominal fullness and vomits after meals. A smooth epigastric mass is palpable. He is afebrile. His CT is shown. What is the diagnosis?",
    "correct": "Pancreatic pseudocyst",
    "wrong": [
     {
@@ -261,7 +267,7 @@
      "why": "The acute fluid collection of interstitial pancreatitis is seen before 4 weeks and has no defined wall."
     }
    ],
-   "why": "A pseudocyst is amylase-rich fluid inside a wall of fibrous or granulation tissue. It lies outside the pancreas, usually after mild pancreatitis, and needs 4 weeks or more to form. A collection with solid debris after necrotizing disease is walled-off necrosis. Past exam cases used 3 weeks after discharge and still expected pseudocyst.",
+   "why": "The CT shows a large round collection of clear, even fluid with a thin well-defined wall, next to the pancreas. A pseudocyst is amylase-rich fluid inside a wall of fibrous or granulation tissue. It usually follows mild pancreatitis and needs 4 weeks or more to form. Past exam cases used 3 weeks after discharge and still expected pseudocyst.",
    "key": "After 4 weeks: interstitial → pseudocyst, necrotizing → walled-off necrosis.",
    "slides": [
     46,
@@ -274,7 +280,13 @@
     "b3-p057e",
     "pr-path3-p012-q28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Axial CT of the abdomen with contrast"
+    }
+   ]
   },
   {
    "n": 10,
@@ -335,7 +347,7 @@
   },
   {
    "n": 12,
-   "stem": "A 56-year-old man with heavy alcohol use for 25 years has had upper abdominal pain for 3 years, worse after eating. His stools are bulky, oily and difficult to flush. He has lost 9 kg and was recently found to have diabetes. X-ray shows many small calcifications in the upper abdomen at the level of L1-L2. What is the most likely diagnosis?",
+   "stem": "A 56-year-old man has had upper abdominal pain for 3 years, worse after eating. His stools are bulky, oily and difficult to flush. He has lost 9 kg and was recently found to have diabetes. His X-ray and CT are shown. What is the most likely diagnosis?",
    "correct": "Chronic pancreatitis",
    "wrong": [
     {
@@ -344,14 +356,14 @@
     },
     {
      "t": "Coeliac disease",
-     "why": "This gives steatorrhoea and weight loss, but not pancreatic calcification or an alcohol history."
+     "why": "This gives steatorrhoea and weight loss, but not pancreatic calcification or diabetes from gland loss."
     },
     {
      "t": "Chronic cholecystitis",
      "why": "This gives pain after fatty meals, not steatorrhoea or diabetes."
     }
    ],
-   "why": "Long alcohol use, chronic pain, steatorrhoea and diabetes show loss of both exocrine and endocrine function. Calcifications in the line of the pancreas confirm chronic pancreatitis. Repeated acute attacks lead to fibrosis and atrophy.",
+   "why": "Both pictures show many coarse calcifications that follow the line of the pancreas across L1-L2. Steatorrhoea and diabetes show loss of both exocrine and endocrine function. Repeated acute attacks, most often from alcohol, lead to fibrosis, calcification and atrophy.",
    "key": "Alcohol + chronic pain + steatorrhoea + diabetes + pancreatic calcification = chronic pancreatitis.",
    "slides": [
     51,
@@ -366,7 +378,17 @@
     "pr-path3-p011-q24",
     "pr-path4-p051-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Abdominal X-ray; the arrows mark the finding"
+    },
+    {
+     "f": "s053b",
+     "cap": "Axial CT with contrast; the arrow marks the same organ"
+    }
+   ]
   },
   {
    "n": 13,
@@ -425,7 +447,190 @@
     "b3-p056a"
    ],
    "note": ""
+  },
+  {
+   "n": 15,
+   "stem": "A 26-year-old man has had severe epigastric pain and vomiting for 2 days. The pain goes through to his back. BP is 96/60 mmHg. The skin around his umbilicus and over his flank is shown. Which blood test is the most specific to confirm the diagnosis?",
+   "correct": "Serum lipase",
+   "wrong": [
+    {
+     "t": "Serum amylase",
+     "why": "It rises too, but also in parotitis, renal failure, peritonitis and ectopic pregnancy."
+    },
+    {
+     "t": "C-reactive protein",
+     "why": "It helps to judge severity at 48 hours, but it rises in any inflammation."
+    },
+    {
+     "t": "White cell count",
+     "why": "It is used in severity scores and is not specific for one organ."
+    }
+   ],
+   "why": "The left picture shows bruising around the umbilicus (Cullen sign) and the right one bruising of the flank (Grey Turner sign). With this pain they mean severe acute pancreatitis with bleeding behind the peritoneum. Lipase is more specific for the pancreas than amylase and stays high longer.",
+   "key": "Cullen = umbilicus, Grey Turner = flank: haemorrhagic pancreatitis. Lipase is the most specific test.",
+   "slides": [
+    15,
+    16,
+    20,
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p082c-59",
+    "b3-p081a-20"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Left: skin around the umbilicus. Right: skin of the flank"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 47-year-old woman with acute pancreatitis has a distended upper abdomen on day 2. She still passes some gas. Her supine abdominal X-ray is shown; C marks the colon, S the stomach, and the arrowheads show where the colon gas ends. What explains this finding?",
+   "correct": "Inflammation reaching the splenic flexure",
+   "wrong": [
+    {
+     "t": "Twisting of the sigmoid colon on its mesentery",
+     "why": "Sigmoid volvulus gives one huge loop that rises out of the pelvis."
+    },
+    {
+     "t": "A carcinoma blocking the descending colon",
+     "why": "A tumour can stop the gas too, but here acute pancreatitis explains the narrow segment."
+    },
+    {
+     "t": "Local ileus of one jejunal loop only",
+     "why": "This is the sentinel loop, a small bowel loop in the left upper quadrant."
+    }
+   ],
+   "why": "The transverse colon is full of gas, and the gas stops suddenly at the splenic flexure: the colon cut-off sign. Inflammation spreads from the pancreas along the transverse mesocolon to the phrenicocolic ligament and narrows the colon there.",
+   "key": "Colon cut-off sign = gas stops at the splenic flexure in acute pancreatitis.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Supine abdominal X-ray"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 66-year-old woman has had severe epigastric pain for 3 days. Her lipase is only twice normal, so the diagnosis is uncertain and a contrast CT is done (shown). What is the most likely diagnosis?",
+   "correct": "Acute pancreatitis",
+   "wrong": [
+    {
+     "t": "Perforated duodenal ulcer",
+     "why": "CT would show free gas in the peritoneum, and the pancreas would look normal."
+    },
+    {
+     "t": "Ruptured aortic aneurysm",
+     "why": "The aorta in front of the spine has a normal size here, with no blood around it."
+    },
+    {
+     "t": "Acute cholecystitis",
+     "why": "The changes would be around the gallbladder, not across the midline to the left."
+    }
+   ],
+   "why": "The CT shows a swollen pancreas with blurred edges and grey inflammatory fluid around it, mostly on the left side. Two of three criteria are needed for the diagnosis: typical pain, enzymes at least 3 times normal, or typical imaging. Here the pain and the CT make the diagnosis.",
+   "key": "Diagnosis needs 2 of 3: typical pain, lipase or amylase ≥3x normal, typical imaging.",
+   "slides": [
+    20,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p057d"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Axial CT of the abdomen with contrast"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 58-year-old woman with acute gallstone pancreatitis has a dilated common bile duct on ultrasound. Which additional finding makes the procedure shown urgent, within 72 hours?",
+   "correct": "Fever, jaundice and rigors",
+   "wrong": [
+    {
+     "t": "Lipase of 4,000 U/L",
+     "why": "The height of the enzyme does not show severity or a blocked, infected duct."
+    },
+    {
+     "t": "Stones in the gallbladder",
+     "why": "These need cholecystectomy later, not an urgent procedure on the duct."
+    },
+    {
+     "t": "One jejunal loop on X-ray",
+     "why": "The sentinel loop is only a local ileus and needs no procedure."
+    }
+   ],
+   "why": "The film shows an endoscope in the duodenum and contrast filling the bile duct with stones inside: this is ERCP. In gallstone pancreatitis it is done within 72 hours when the attack is severe or there are signs of cholangitis. Fever, jaundice and rigors are those signs.",
+   "key": "Gallstone pancreatitis + cholangitis = early ERCP.",
+   "slides": [
+    29,
+    30,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p058d"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "X-ray taken during a procedure"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 39-year-old woman is recovering from acute pancreatitis. The team wants to look for stones in the bile duct without any instrument inside the body. The result is shown. Which investigation was done?",
+   "correct": "MRCP",
+   "wrong": [
+    {
+     "t": "ERCP",
+     "why": "It gives similar pictures of the ducts, but the endoscope would be seen, and it can itself cause pancreatitis."
+    },
+    {
+     "t": "EUS",
+     "why": "It also needs an endoscope, and it gives a grey ultrasound picture of a small area."
+    },
+    {
+     "t": "PTC",
+     "why": "A needle goes through the liver to inject contrast into the bile ducts."
+    }
+   ],
+   "why": "All fluid is bright on a black background: gallbladder, bile ducts, pancreatic duct and duodenum are seen together, without an endoscope. This is magnetic resonance cholangiopancreatography. It is only diagnostic; ERCP is chosen when treatment such as stone removal is needed.",
+   "key": "MRCP = non-invasive picture of the ducts. ERCP = invasive, used for treatment, can cause pancreatitis.",
+   "slides": [
+    8,
+    27,
+    28,
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Image of the biliary system"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 19
 }

@@ -253,7 +253,7 @@
   },
   {
    "n": 9,
-   "stem": "A 59-year-old man with cirrhosis has increasing breathlessness. Chest X-ray shows a large right pleural effusion. Echocardiography is normal, and the pleural fluid is a transudate. How did the fluid reach the chest?",
+   "stem": "A 59-year-old man with cirrhosis has increasing breathlessness. He has no fever or cough. Echocardiography is normal, and his chest X-ray is shown. The fluid taken from his chest is a transudate. How did this fluid reach the chest?",
    "correct": "Ascitic fluid passed through defects in the diaphragm",
    "wrong": [
     {
@@ -269,10 +269,11 @@
      "why": "This is hepatopulmonary syndrome. It causes hypoxemia and not an effusion."
     }
    ],
-   "why": "This is hepatic hydrothorax: a pleural effusion in cirrhosis without heart or lung disease, usually on the right. Ascitic fluid is sucked through small defects in the diaphragm. The fluid is a transudate with a serum-to-pleural albumin gradient above 1.1.",
+   "why": "The X-ray shows a large right pleural effusion: the right side is white almost to the top, while the left lung is clear. In cirrhosis without heart or lung disease this is hepatic hydrothorax, which is usually on the right. Ascitic fluid is sucked through small defects in the diaphragm. The fluid is a transudate with a serum-to-pleural albumin gradient above 1.1.",
    "key": "Cirrhosis + right transudative effusion + normal heart = hepatic hydrothorax.",
    "slides": [
     33,
+    34,
     35
    ],
    "tag": "asked",
@@ -280,7 +281,19 @@
     "g2-p040a",
     "sh-gastroenterology-08"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s034b",
+     "cap": "CT at the level of the liver: ascites around the liver"
+    }
+   ]
   },
   {
    "n": 10,
@@ -492,7 +505,221 @@
     "b3-p048f"
    ],
    "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 48-year-old man with chronic hepatitis B has vomited blood. The spleen is palpable. His abdomen is shown. What is the name of the sign on the abdominal wall?",
+   "correct": "Caput medusae",
+   "wrong": [
+    {
+     "t": "Cullen's sign",
+     "why": "This is a blue bruise around the umbilicus from bleeding inside the abdomen, as in severe pancreatitis."
+    },
+    {
+     "t": "Grey Turner's sign",
+     "why": "This is bruising of the flanks, also from retroperitoneal bleeding."
+    },
+    {
+     "t": "Sister Mary Joseph nodule",
+     "why": "This is a hard nodule in the umbilicus from an abdominal cancer."
+    }
+   ],
+   "why": "The picture shows wide, twisted veins under the skin around and above the umbilicus. Blood under high pressure in the portal vein leaves through the umbilical vein to the veins of the abdominal wall. Together with the large spleen and the hematemesis, it means portal hypertension.",
+   "key": "Dilated veins around the umbilicus = caput medusae = portal hypertension.",
+   "slides": [
+    7
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p040a-79"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Front of the abdomen"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 41-year-old woman with autoimmune liver disease has two lesions on the arm, marked by the arrows. You press on the middle of the left one with the end of a paper clip. What would you expect to see if it is the typical lesion of cirrhosis?",
+   "correct": "The whole lesion turns pale",
+   "wrong": [
+    {
+     "t": "The lesion stays bright red",
+     "why": "This is seen in petechiae and purpura, where the blood is already outside the vessels."
+    },
+    {
+     "t": "The lesion becomes an itchy wheal",
+     "why": "This happens in urticaria pigmentosa, when the skin is rubbed."
+    },
+    {
+     "t": "The lesion opens and drains pus",
+     "why": "This would be a small skin abscess or a pustule."
+    }
+   ],
+   "why": "The arrows mark spider angiomas: a central red point with fine vessels running out from it. All the vessels are filled by the one in the center, so pressure there makes the whole lesion blanch. They are most common on the upper chest, face and back. They are also seen in pregnancy.",
+   "key": "Spider angioma: press the center and the whole lesion blanches. Petechiae do not blanch.",
+   "slides": [
+    6
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p049f"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Forearm, two lesions marked by arrows"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 53-year-old man with chronic hepatitis C has a liver biopsy. The trichrome stain, which colors collagen blue, is shown. What is the diagnosis?",
+   "correct": "Established cirrhosis",
+   "wrong": [
+    {
+     "t": "Acute viral hepatitis",
+     "why": "This shows swollen and dying hepatocytes with inflammation, but not wide blue bands."
+    },
+    {
+     "t": "Simple steatosis",
+     "why": "This shows round, empty fat droplets in the hepatocytes with normal architecture."
+    },
+    {
+     "t": "Hepatocellular carcinoma",
+     "why": "This shows thick plates of atypical cells without portal tracts, not regular nodules between scars."
+    }
+   ],
+   "why": "The biopsy shows round nodules of liver cells (red) that are completely surrounded by wide bands of collagen (blue). Extensive fibrosis with regenerative nodules is the definition of cirrhosis. The normal architecture is lost, so blood flows through the liver with difficulty and the portal pressure rises.",
+   "key": "Cirrhosis = fibrous bands + regenerative nodules + lost architecture.",
+   "slides": [
+    5,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Liver biopsy, trichrome stain"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 55-year-old woman has had a swollen abdomen for 3 weeks. Her CT scan is shown at two levels; the arrows mark the abnormality. Which measurement best shows whether portal hypertension is the cause?",
+   "correct": "Serum minus ascitic albumin",
+   "wrong": [
+    {
+     "t": "Ascitic fluid total protein",
+     "why": "This is the old exudate-transudate idea. It separates the causes less well than the albumin gradient."
+    },
+    {
+     "t": "Ascitic fluid neutrophil count",
+     "why": "This finds spontaneous bacterial peritonitis. It does not show the cause of the fluid."
+    },
+    {
+     "t": "Ascitic fluid amylase level",
+     "why": "This helps when pancreatic ascites is suspected."
+    }
+   ],
+   "why": "The CT shows a wide gray band of fluid around the liver and spleen and between the bowel loops, which is gross ascites. New ascites needs a diagnostic tap. The serum-to-ascites albumin gradient (SAAG) is calculated from samples of the same day, and 1.1 g/dL or more means portal hypertension with 97% accuracy.",
+   "key": "New ascites: tap it and calculate SAAG; 1.1 or more = portal hypertension.",
+   "slides": [
+    20,
+    21,
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "b3-p048b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "CT of the abdomen, two levels"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 50-year-old man with newly diagnosed cirrhosis has a screening endoscopy. A view of the lower esophagus is shown. What is the direct cause of this finding?",
+   "correct": "Portal venous hypertension",
+   "wrong": [
+    {
+     "t": "Long exposure to gastric acid",
+     "why": "This gives erosions, a stricture or Barrett's mucosa, not large blue-gray swellings."
+    },
+    {
+     "t": "Yeast infection of mucosa",
+     "why": "Candida gives white plaques that can be scraped off."
+    },
+    {
+     "t": "Forceful vomiting with a tear",
+     "why": "A Mallory-Weiss tear is a linear split in the mucosa near the junction."
+    }
+   ],
+   "why": "The endoscopy shows several large, rounded, blue-gray swellings that bulge into the lumen. These are esophageal varices. In cirrhosis the portal pressure rises, and blood takes other routes through the veins of the lower esophagus. They bleed in 25-40% of patients with cirrhosis, so screening gastroscopy is recommended.",
+   "key": "Bulging veins in the lower esophagus = varices = portal hypertension; screen every patient with cirrhosis.",
+   "slides": [
+    31,
+    51
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p052a-52"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Endoscopic view of the lower esophagus"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 64-year-old man with hepatitis C cirrhosis has a new liver lesion on his 6-monthly ultrasound. Contrast CT is shown in the arterial phase (A) and in the venous phase (B). What is the lesion most likely to be?",
+   "correct": "Hepatocellular carcinoma",
+   "wrong": [
+    {
+     "t": "Cavernous hemangioma",
+     "why": "This fills slowly from the edge toward the center and stays bright in the venous phase."
+    },
+    {
+     "t": "Simple hepatic cyst",
+     "why": "This has the density of water and does not enhance in any phase."
+    },
+    {
+     "t": "Regenerative nodule",
+     "why": "This is supplied by the portal vein, so it does not become bright in the arterial phase."
+    }
+   ],
+   "why": "In the arterial phase the lesion (arrow) is brighter than the liver around it. In the venous phase it has lost the contrast and is darker, with a thin bright rim. Fast enhancement and then washout is the characteristic pattern of hepatocellular carcinoma, because the tumor is fed by the hepatic artery.",
+   "key": "Cirrhosis + arterial enhancement + venous washout = HCC, even without a biopsy.",
+   "slides": [
+    40,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p053a-122"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Contrast CT of the liver, two phases"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 22
 }

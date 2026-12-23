@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 47-year-old man has a painless lump in the right upper neck for 2 months. He also has right nasal blockage, blood-stained nasal discharge and reduced hearing on the right. The right drum is dull with fluid behind it. He now sees double when looking to the right. What is the most likely diagnosis?",
+   "stem": "A 47-year-old man has had a painless lump in the right upper neck for 2 months. He also has blood-stained nasal discharge and hears less with the right ear. He sees double when looking to the right. The endoscopic view of his nasopharynx and his right eardrum are shown. What is the most likely diagnosis?",
    "correct": "Nasopharyngeal carcinoma",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Polyps block the nose, usually on both sides, but do not give a neck mass or a VI nerve palsy."
     }
    ],
-   "why": "A neck node is the commonest presentation of nasopharyngeal cancer. The tumour also blocks the nose, bleeds, and closes the Eustachian tube, which gives a one-sided serous effusion. Double vision on looking to the right means a VI nerve palsy, the most common cranial nerve palsy in this cancer.",
+   "why": "The endoscopy shows an irregular red mass filling the nasopharynx, and the eardrum has yellow-brown fluid behind it. A neck node is the commonest presentation of nasopharyngeal cancer. The tumour closes the Eustachian tube, which gives a one-sided serous effusion. Double vision on looking to the right means a VI nerve palsy, the most common cranial nerve palsy in this cancer.",
    "key": "Neck node + unilateral effusion + epistaxis (± VI palsy) = nasopharyngeal carcinoma.",
    "slides": [
     25,
@@ -31,7 +31,17 @@
    "past": [
     "g3-p004a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Endoscopic view of the nasopharynx"
+    },
+    {
+     "f": "s025b",
+     "cap": "Right eardrum"
+    }
+   ]
   },
   {
    "n": 2,
@@ -64,7 +74,7 @@
   },
   {
    "n": 3,
-   "stem": "A 23-year-old man has had a sore throat for 5 days. He now has fever of 39.2 °C, drooling, a muffled voice and difficulty opening his mouth. The left side of the soft palate is swollen and the uvula is pushed to the right. What is the most appropriate management?",
+   "stem": "A 23-year-old man has had a sore throat for 5 days. He now has fever of 39.2 °C, drooling and difficulty opening his mouth. The picture shows what is seen in his throat. What is the most appropriate management?",
    "correct": "Abscess drainage and IV antibiotics",
    "wrong": [
     {
@@ -80,7 +90,7 @@
      "why": "These are used in severe croup. They do not remove a collection of pus."
     }
    ],
-   "why": "Fever, trismus, a hot-potato voice and a uvula pushed to the other side mean peritonsillar abscess (quinsy). Give IV fluids, analgesia and IV antibiotics, and drain the pus by needle aspiration or incision and drainage.",
+   "why": "The picture shows a swelling above and beside one tonsil that pushes the uvula to the other side. With fever, drooling and trismus this is a peritonsillar abscess (quinsy). Give IV fluids, analgesia and IV antibiotics, and drain the pus by needle aspiration or incision and drainage.",
    "key": "Quinsy = trismus + muffled voice + uvula deviated away: drain it and give IV antibiotics.",
    "slides": [
     28,
@@ -93,11 +103,23 @@
     "sh-ent-06",
     "sh-ent-07"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "View of the throat (drawing)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s028a",
+     "cap": "The same condition in a patient: bulging soft palate, the uvula pushed away"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "Pus is aspirated from a peritonsillar abscess in a 30-year-old woman who had untreated tonsillitis last week. The sample is sent for culture before antibiotics are started. Which result is most likely?",
+   "stem": "A 30-year-old woman had untreated tonsillitis last week. Now she has trismus and a muffled voice, and the procedure shown is done. The sample is sent for culture before antibiotics are started. Which result is most likely?",
    "correct": "Mixed aerobic and anaerobic bacteria",
    "wrong": [
     {
@@ -113,7 +135,7 @@
      "why": "This virus causes croup and does not form pus."
     }
    ],
-   "why": "Peritonsillar abscess is usually polymicrobial. Streptococcus pyogenes, Staphylococcus aureus and anaerobes are the usual members, most often growing together. For this reason the antibiotic must cover both aerobes and anaerobes.",
+   "why": "The picture shows needle aspiration through the soft palate beside the tonsil: the drainage of a peritonsillar abscess. This abscess is usually polymicrobial. Streptococcus pyogenes, Staphylococcus aureus and anaerobes are the usual members, most often growing together. For this reason the antibiotic must cover both aerobes and anaerobes.",
    "key": "Deep neck and peritonsillar abscesses are polymicrobial: cover aerobes and anaerobes.",
    "slides": [
     28
@@ -122,7 +144,13 @@
    "past": [
     "b3-p116b-7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028b",
+     "cap": "Procedure in the throat"
+    }
+   ]
   },
   {
    "n": 5,
@@ -142,7 +170,7 @@
      "why": "It is not reliable for clearing group A streptococcus from the throat."
     }
    ],
-   "why": "Pus spots at the crypt openings describe acute follicular tonsillitis, and the usual organism is haemolytic streptococcus. Penicillin is the drug of choice. Clindamycin is the alternative in a patient with penicillin allergy.",
+   "why": "Swollen red tonsils with yellow-white spots of pus at the crypt openings mean acute follicular tonsillitis. The usual organism is haemolytic streptococcus. Penicillin is the drug of choice. Clindamycin is the alternative in a patient with penicillin allergy.",
    "key": "Streptococcal tonsillitis: penicillin first, clindamycin if allergic.",
    "slides": [
     27,
@@ -185,7 +213,7 @@
   },
   {
    "n": 7,
-   "stem": "A 4-year-old girl breathes through her mouth, snores and has a blocked-sounding voice. She has had fluid behind both drums for 4 months. Her face is long with an open mouth, the palatine tonsils are small, and the nose looks normal from the front. What is the most likely cause?",
+   "stem": "A 4-year-old girl breathes through her mouth, snores and has a blocked-sounding voice. She has had fluid behind both drums for 4 months. The palatine tonsils are small, and the nose looks normal from the front. Her X-ray is shown. What is the most likely cause?",
    "correct": "Adenoid hypertrophy",
    "wrong": [
     {
@@ -201,7 +229,7 @@
      "why": "This causes foul discharge from one side only, not effusion in both ears."
     }
    ],
-   "why": "The adenoid grows physiologically until about 6 years of age. When large, it blocks the nasopharynx, which gives mouth breathing, snoring and a hyponasal voice. It also blocks the Eustachian tubes, which gives effusion. Nasopharyngoscopy or X-ray confirms it.",
+   "why": "The X-ray shows soft tissue at the roof and back of the nasopharynx that narrows the air column behind the nose. This is an enlarged adenoid, which grows physiologically until about 6 years of age. It gives mouth breathing, snoring and a hyponasal voice, and it blocks the Eustachian tubes, which gives effusion. Nasopharyngoscopy or X-ray confirms it.",
    "key": "Mouth breathing + snoring + hyponasal voice + bilateral effusion in a child = adenoids.",
    "slides": [
     22
@@ -210,11 +238,23 @@
    "past": [
     "b3-p121a-22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Lateral X-ray of the head and neck"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "Nasal endoscopy in another child: the mass at the back of the nose"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 5-year-old boy of normal weight and normal facial shape snores loudly and stops breathing for short periods at night. He is hyperactive, wets the bed and has fallen to a lower growth percentile. His tonsils almost touch in the midline. What is the treatment of choice?",
+   "stem": "A 5-year-old boy of normal weight and normal facial shape snores loudly and stops breathing for short periods at night. He is hyperactive, wets the bed and has fallen to a lower growth percentile. His throat is shown. What is the treatment of choice?",
    "correct": "Adenoidectomy and tonsillectomy",
    "wrong": [
     {
@@ -230,7 +270,7 @@
      "why": "He is not overweight. Lifestyle changes are first steps in adult sleep apnoea."
     }
    ],
-   "why": "In children, obstructive sleep apnoea is usually due to large tonsils and adenoids. It causes growth delay, bedwetting and behaviour problems. The diagnosis is mainly clinical, and the treatment is adenotonsillectomy.",
+   "why": "The picture shows large tonsils that almost meet in the midline. In children, obstructive sleep apnoea is usually due to large tonsils and adenoids. It causes growth delay, bedwetting and behaviour problems. The diagnosis is mainly clinical, and the treatment is adenotonsillectomy.",
    "key": "Child with sleep apnoea: remove tonsils and adenoids. Adult: CPAP.",
    "slides": [
     31,
@@ -241,7 +281,13 @@
     "b3-p121c",
     "b3-p122a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "View of the throat"
+    }
+   ]
   },
   {
    "n": 9,
@@ -299,7 +345,13 @@
    "past": [
     "b3-p122a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s030a",
+     "cap": "Continuous positive airway pressure (CPAP) through a mask"
+    }
+   ]
   },
   {
    "n": 11,
@@ -397,7 +449,7 @@
   },
   {
    "n": 14,
-   "stem": "A 2-year-old girl swallowed a small round object 2 hours ago. She is drooling and refuses food but breathes normally. X-ray shows a round density with a double rim in the upper oesophagus, typical of a disc battery. What is the best management?",
+   "stem": "A 2-year-old girl swallowed a small round object 2 hours ago. She is drooling and refuses food but breathes normally. The object lies in the oesophagus, as shown on the X-ray. What is the best management?",
    "correct": "Urgent endoscopic removal",
    "wrong": [
     {
@@ -413,7 +465,7 @@
      "why": "Vomiting risks aspiration and a second burn, and it rarely removes the object."
     }
    ],
-   "why": "A disc battery in the oesophagus leaks alkali and causes liquefaction necrosis. Mucosal damage starts in 1 hour, muscle damage in 2-4 hours and perforation in 8-12 hours. It is therefore removed at once by oesophagoscopy under general anaesthesia.",
+   "why": "The X-ray shows a round object with a double ring (halo): a disc battery, not a coin. In the oesophagus it leaks alkali and causes liquefaction necrosis. Mucosal damage starts in 1 hour, muscle damage in 2-4 hours and perforation in 8-12 hours. It is therefore removed at once by oesophagoscopy under general anaesthesia.",
    "key": "Disc battery in the oesophagus = emergency: burns in 1 h, perforation in 8-12 h.",
    "slides": [
     44,
@@ -421,7 +473,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Chest X-ray, close view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s045b",
+     "cap": "A coin is evenly white. A battery has a double ring (halo)"
+    }
+   ]
   },
   {
    "n": 15,
@@ -451,8 +515,201 @@
    "past": [
     "b3-p116a-4"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s010a",
+     "cap": "Closed port: normal. Open port: air escapes through the nose"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 3-year-old girl started to cough suddenly while eating nuts this morning. She now has a wheeze. Her chest X-rays in inspiration and in expiration are shown. Where is the foreign body most likely lodged?",
+   "correct": "Left main bronchus",
+   "wrong": [
+    {
+     "t": "Right main bronchus",
+     "why": "The right lung becomes smaller and whiter in expiration, so air leaves it normally."
+    },
+    {
+     "t": "Upper trachea",
+     "why": "A tracheal object affects both lungs equally and gives stridor or an audible slap."
+    },
+    {
+     "t": "Upper oesophagus",
+     "why": "An oesophageal object causes drooling and dysphagia, not air trapping in one lung."
+    }
+   ],
+   "why": "In expiration the left lung stays large and black, and the heart moves to the right. Air enters past the object but cannot leave, so the left lung is overinflated (a valve effect). Nuts are radiolucent, so this air trapping is the only sign. The object is removed by rigid bronchoscopy under general anaesthesia.",
+   "key": "Radiolucent bronchial foreign body: compare inspiration and expiration; the blocked side stays black.",
+   "slides": [
+    35,
+    36,
+    37,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Chest X-rays in inspiration (left) and in expiration (right)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "The drawing shows a side view of the nose and throat. Four lines mark the parts of a ring of lymphoid tissue. Which part does the top line mark?",
+   "correct": "Pharyngeal tonsil",
+   "wrong": [
+    {
+     "t": "Tubal tonsil",
+     "why": "This is the second line, beside the opening of the Eustachian tube."
+    },
+    {
+     "t": "Palatine tonsil",
+     "why": "This is the third line, at the side of the oropharynx behind the soft palate."
+    },
+    {
+     "t": "Lingual tonsil",
+     "why": "This is the lowest line, on the base of the tongue."
+    }
+   ],
+   "why": "The top line points to the roof and back wall of the nasopharynx. This is the pharyngeal tonsil, called the adenoid when it is enlarged. With the tubal, palatine and lingual tonsils it forms Waldeyer's ring.",
+   "key": "From top to bottom: pharyngeal (adenoid), tubal, palatine, lingual tonsils.",
+   "slides": [
+    14
+   ],
+   "tag": "similar",
+   "past": [
+    "g3-p006a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Drawing of the nose and throat, side view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s014b",
+     "cap": "The names of the four parts"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 3-year-old boy put something in his mouth an hour ago. He is drooling and refuses to eat, but he has no cough or stridor. His chest X-ray is shown. Where is the object?",
+   "correct": "In the oesophagus",
+   "wrong": [
+    {
+     "t": "In the trachea",
+     "why": "A tracheal object causes cough, stridor or wheeze, and a coin there is usually seen from its edge."
+    },
+    {
+     "t": "In the right bronchus",
+     "why": "The object lies in the midline above the level of the carina, not over the right lung."
+    },
+    {
+     "t": "In the stomach",
+     "why": "The stomach is under the left diaphragm. This object is at the level of the clavicles."
+    }
+   ],
+   "why": "The X-ray shows a round, evenly white object in the midline at the level of the clavicles, seen flat from the front. This is the typical look of a coin in the upper oesophagus. Drooling and dysphagia without breathing problems also fit. A recent blunt object may be observed, but an impacted one is removed by endoscopy.",
+   "key": "Round coin seen flat on the front view + drooling = oesophagus.",
+   "slides": [
+    40,
+    42,
+    43,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 45-year-old man feels something stuck in his throat after eating fish. The endoscopic view of his larynx and hypopharynx is shown, with a white object on the right side of the picture. In which space does it lie?",
+   "correct": "Pyriform fossa",
+   "wrong": [
+    {
+     "t": "Vallecula",
+     "why": "This space is in front of the epiglottis, at the base of the tongue."
+    },
+    {
+     "t": "Postcricoid area",
+     "why": "This is in the midline behind the larynx, above the opening of the oesophagus."
+    },
+    {
+     "t": "Laryngeal inlet",
+     "why": "The vocal cords and the airway between them are clear in this picture."
+    }
+   ],
+   "why": "The open vocal cords and the trachea are in the centre of the view. The object lies at the side of the larynx, in the pyriform fossa, which is part of the hypopharynx. Foreign bodies also lodge in the tonsils, the base of tongue or vallecula, the posterior pharyngeal wall and the oesophagus.",
+   "key": "Pyriform fossa = the groove at each side of the larynx, a usual place for a foreign body.",
+   "slides": [
+    12,
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040b",
+     "cap": "Endoscopic view of the larynx and hypopharynx"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s012a",
+     "cap": "Normal hypopharynx: 1 pyriform sinuses, 2 posterior pharyngeal wall, 3 postcricoid area"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 9-year-old boy has breathed through his mouth for years. The adenoids were removed, but the mouth breathing continues. The orthodontist fits the device shown. What is its purpose?",
+   "correct": "To widen a narrow hard palate",
+   "wrong": [
+    {
+     "t": "To push the lower jaw forward",
+     "why": "This is done by a mandibular advancement appliance, used in some adults with sleep apnoea."
+    },
+    {
+     "t": "To close a gap in the soft palate",
+     "why": "A gap in the soft palate is treated by surgery. This device is fixed to the upper teeth."
+    },
+    {
+     "t": "To hold the tongue off the palate",
+     "why": "The tongue should rest against the hard palate, as this helps the palate to grow."
+    }
+   ],
+   "why": "The picture shows a metal expander with a screw in the midline, fixed to the upper teeth on both sides. Mouth breathing takes the tongue away from the hard palate, so the palate stays narrow. Rapid maxillary expansion widens it and is done before 15 years of age.",
+   "key": "Mouth breathing gives a narrow palate: rapid maxillary expansion before 15 years.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Upper teeth and palate with the device in place"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

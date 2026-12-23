@@ -8,3 +8,12 @@ use pathology-b3-03 s020-1 pathology-b3-03 s020a
 use pathology-b3-03 s081-1 pathology-b3-03 s081a mask=0.71,0.86,0.87,0.95
 use pathology-b3-03 s082-1 pathology-b3-03 s082a mask=0.72,0.86,0.87,0.95
 use pathology-b3-03 s060-1 pathology-b3-03 s060a
+use pathology-b3-03 s082-1 pathology-b3-03 s082a crop=.2,.02,.88,.84
+use pathology-b3-03 s081-1 pathology-b3-03 s081a crop=.06,.13,.99,.99 mask=.71,.86,.87,.95
+use pathology-b3-03 s054-1 pathology-b3-03 s054a crop=.1,0,.85,.93
+use pathology-b3-03 s055-1 pathology-b3-03 s055a crop=.18,0,.86,.95
+use pathology-b3-03 s060-1 pathology-b3-03 s060a crop=0,.1,.5,1 mask=.0,.0,.45,.12 mask=.355,.17,.52,.34
+slide pathology-b3-03 60 pathology-b3-03 s060a crop=.25,.425,.535,.955 mask=.452,.43,.56,.53
+slide pathology-b3-03 30 pathology-b3-03 s030a crop=.2,.4,.82,.88
+slide pathology-b3-03 60 pathology-b3-03 s060a crop=.25,.425,.512,.935 mask=.452,.43,.56,.53
+slide pathology-b3-03 30 pathology-b3-03 s030a crop=.274,.4,.767,.866

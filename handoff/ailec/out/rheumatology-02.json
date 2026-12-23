@@ -67,23 +67,23 @@
   },
   {
    "n": 3,
-   "stem": "A 29-year-old man with ankylosing spondylitis says he can no longer touch his toes. You want to measure the loss of forward flexion in his lumbar spine. Which bedside test should you do?",
-   "correct": "Modified Schober's test",
+   "stem": "A 29-year-old man with ankylosing spondylitis is examined at a routine visit. Two marks are made on his back, and the test shown in the picture is done. What does this test measure?",
+   "correct": "Forward bending of the lumbar spine",
    "wrong": [
     {
-     "t": "FABER (Patrick's) test",
-     "why": "FABER stresses the hip and sacroiliac joint and does not measure lumbar flexion."
+     "t": "Expansion of the ribs on breathing",
+     "why": "This is measured with a tape around the chest at the end of expiration and inspiration."
     },
     {
-     "t": "Occiput to wall distance",
-     "why": "This measures the forward stoop of the upper back and neck."
+     "t": "Stoop of the upper back and the neck",
+     "why": "This is measured by the distance from the occiput to the wall."
     },
     {
-     "t": "Chest expansion measurement",
-     "why": "This shows stiffness of the ribs and thoracic spine, not lumbar flexion."
+     "t": "Pain from stress of the pelvic joints",
+     "why": "The FABER test and pelvic compression look for sacroiliac pain."
     }
    ],
-   "why": "The modified Schober's test marks the skin over the lumbar spine and measures how much the distance increases when the patient bends forward. Reduced lengthening means reduced lumbar flexion.",
+   "why": "The picture shows the modified Schober's test. Marks are made 5 cm below and 10 cm above the lumbosacral level, and the distance is measured again when the patient bends forward. Little lengthening means reduced lumbar flexion.",
    "key": "Schober = lumbar flexion; occiput-to-wall = thoracic/cervical; FABER = SI joint.",
    "slides": [
     12
@@ -93,11 +93,17 @@
     "sh-rheumatology-11",
     "b12-p205a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Bedside test: standing (A) and bending (B)"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 34-year-old man with ankylosing spondylitis has had good control of his back pain for 2 years. He now has one day of pain in the left eye, with redness, photophobia and blurred vision. What is the most likely cause?",
+   "stem": "A 34-year-old man with ankylosing spondylitis has had good control of his back pain for 2 years. He now has one day of pain and blurred vision in one eye, and light hurts it. The eye is shown. What is the most likely diagnosis?",
    "correct": "Acute uveitis",
    "wrong": [
     {
@@ -113,7 +119,7 @@
      "why": "Dry eyes are gritty on both sides and go with RA or Sjögren's syndrome."
     }
    ],
-   "why": "Uveitis occurs in 25-40% of patients with AS. It is acute and unilateral, with pain, photophobia and blurry vision. It does not follow disease activity, so it can appear while the back is quiet.",
+   "why": "The picture shows a red eye with an irregular pupil, because the inflamed iris sticks to the lens. This is acute anterior uveitis, which occurs in 25-40% of patients with AS. It is acute and unilateral, and it does not follow the activity of the back disease.",
    "key": "AS + painful red eye with photophobia = acute unilateral uveitis, even when the back is controlled.",
    "slides": [
     8
@@ -122,7 +128,13 @@
    "past": [
     "b12-p215b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Close-up of the affected eye"
+    }
+   ]
   },
   {
    "n": 5,
@@ -184,7 +196,7 @@
   },
   {
    "n": 7,
-   "stem": "A 67-year-old obese man with type 2 diabetes has stiffness of the upper back. X-ray shows thick, flowing calcification along the front of six thoracic vertebrae. Both sacroiliac joints and CRP are normal. What is the most likely diagnosis?",
+   "stem": "A 67-year-old obese man with type 2 diabetes has stiffness of the upper back. Both sacroiliac joints and CRP are normal. The CT of his spine is shown. What is the most likely diagnosis?",
    "correct": "Diffuse idiopathic skeletal hyperostosis",
    "wrong": [
     {
@@ -200,7 +212,7 @@
      "why": "This gives leg pain on walking and does not explain calcification in front of thoracic vertebrae."
     }
    ],
-   "why": "DISH affects older men with diabetes, obesity and abnormal lipids. It calcifies the anterior longitudinal ligament and bridges at least four vertebrae, typically thoracic. Normal sacroiliac joints separate it from AS.",
+   "why": "The CT shows thick, flowing new bone along the front of several vertebrae (arrows), which is calcification of the anterior longitudinal ligament. DISH affects older men with diabetes, obesity and abnormal lipids. Normal sacroiliac joints separate it from AS.",
    "key": "Old, diabetic, obese + flowing anterior ligament calcification + normal SI joints = DISH.",
    "slides": [
     17,
@@ -208,7 +220,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Sagittal CT of the spine"
+    }
+   ]
   },
   {
    "n": 8,
@@ -239,7 +257,7 @@
   },
   {
    "n": 9,
-   "stem": "A 39-year-old man has 4 months of pain and swelling in the distal interphalangeal joints of both hands. His nails show pitting and onycholysis, and there is a pink scaly plaque on the right elbow. Which X-ray change is most characteristic of his disease?",
+   "stem": "A 39-year-old man with psoriasis has had painful fingers and toes for two years. The X-ray is shown. Which change does the lower arrow mark?",
    "correct": "Pencil-in-cup deformity",
    "wrong": [
     {
@@ -255,8 +273,8 @@
      "why": "Calcified cartilage suggests calcium pyrophosphate disease."
     }
    ],
-   "why": "DIP arthritis with nail changes and a scaly plaque is psoriatic arthritis. Bone is lost and formed at the same time, so one bone end becomes sharp and fits into a widened neighbour. This is the pencil-in-cup deformity.",
-   "key": "DIP arthritis + nail pitting + scaly plaque = PsA; X-ray shows pencil-in-cup.",
+   "why": "At the lower arrow, one bone end is worn to a narrow tip and the neighbour is widened around it. This is the pencil-in-cup deformity of psoriatic arthritis, where bone is lost and formed at the same time.",
+   "key": "Psoriasis + digit X-ray with a sharpened bone in a widened one = pencil-in-cup of PsA.",
    "slides": [
     24,
     26,
@@ -267,11 +285,17 @@
     "b12-p218a",
     "b12-p224a-44"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031b",
+     "cap": "X-ray of the digits"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 36-year-old woman has a sausage-like swelling of the left third toe, Achilles pain and swollen DIP joints. RF is negative. She says that she has no skin disease, but her sister has psoriasis. Where should you look most carefully for hidden lesions?",
+   "stem": "A 36-year-old woman has a painful foot, shown in the picture, and pain at the Achilles tendon. RF is negative. She says that she has no skin disease, but her sister has psoriasis. Where should you look most carefully for hidden lesions?",
    "correct": "Scalp and gluteal cleft",
    "wrong": [
     {
@@ -287,7 +311,7 @@
      "why": "Painful nodules here suggest erythema nodosum, which is not psoriasis."
     }
    ],
-   "why": "Dactylitis, enthesitis, DIP disease and an affected first-degree relative suggest psoriatic arthritis. Psoriasis can be hidden, so the scalp, hairline, gluteal cleft, groin and nails must be checked. In about 15% the arthritis comes before the skin disease.",
+   "why": "The picture shows a toe swollen along its whole length (dactylitis, sausage toe) and a damaged big toenail. With enthesitis and an affected sister this suggests psoriatic arthritis. Psoriasis can be hidden, so check the scalp, hairline, gluteal cleft, groin and nails. In about 15% the arthritis comes first.",
    "key": "Possible PsA without a rash: check scalp, gluteal cleft, groin and nails.",
    "slides": [
     23,
@@ -297,7 +321,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027b",
+     "cap": "The painful foot"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s024a",
+     "cap": "Scaly plaque hidden under the hair"
+    }
+   ]
   },
   {
    "n": 11,
@@ -360,7 +396,7 @@
   },
   {
    "n": 13,
-   "stem": "A 28-year-old man has knee and heel pain 3 weeks after an episode of urethritis. He also has red eyes and thick, waxy, scaly lesions on both soles. RF is negative. What is this skin lesion?",
+   "stem": "A 28-year-old man has knee and heel pain 3 weeks after an episode of urethritis. He also has red eyes. RF is negative. His soles are shown. What is this skin lesion?",
    "correct": "Keratoderma blennorrhagica",
    "wrong": [
     {
@@ -376,7 +412,7 @@
      "why": "This gives tender deep nodules on the shins, not scaly lesions on the soles."
     }
    ],
-   "why": "Urethritis, arthritis and conjunctivitis form the old Reiter's triad of reactive arthritis. Keratoderma blennorrhagica affects the palms and soles in about 20% of patients.",
+   "why": "The picture shows many brown, thick, scaly and crusted lesions on both soles: keratoderma blennorrhagica. Urethritis, arthritis and conjunctivitis form the old Reiter's triad of reactive arthritis. The lesion affects the palms and soles in about 20% of patients.",
    "key": "Reactive arthritis skin: keratoderma on palms/soles, circinate balanitis on the glans.",
    "slides": [
     36,
@@ -386,7 +422,13 @@
    "past": [
     "b12-p196b-52"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "The soles of the feet"
+    }
+   ]
   },
   {
    "n": 14,
@@ -474,7 +516,7 @@
   },
   {
    "n": 17,
-   "stem": "A 50-year-old man who never smoked has had ankylosing spondylitis for 24 years. He has no cough. Chest expansion is 1.5 cm (normal about 5 cm), FVC is 64% of predicted and FEV1/FVC is 85%. Which chest X-ray finding would best fit the lung disease seen in this condition?",
+   "stem": "A 50-year-old man who never smoked has had ankylosing spondylitis for 24 years. He has no cough or fever. FVC is 64% of predicted and FEV1/FVC is 85%. His chest X-ray is shown. What does it show?",
    "correct": "Fibrosis in both upper lobes",
    "wrong": [
     {
@@ -490,7 +532,7 @@
      "why": "Pleural effusions suggest lupus, rheumatoid arthritis or heart failure."
     }
    ],
-   "why": "The low FVC with a normal ratio is a restrictive pattern, caused by a stiff spine and ribs. Long-standing AS can also cause interstitial lung disease with fibrosis of the upper lobes, and most patients have no symptoms from it.",
+   "why": "The X-ray shows streaky shadows with loss of volume in the upper zones on both sides, while the lower zones are clear. Long-standing AS can cause interstitial lung disease with upper lobe fibrosis, mostly without symptoms. The stiff spine and ribs add a restrictive pattern.",
    "key": "AS and the lung: upper lobe fibrosis + restriction from a stiff chest wall.",
    "slides": [
     9,
@@ -499,8 +541,185 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "stem": "A 23-year-old man has 6 months of back pain with an hour of morning stiffness. His pelvic X-ray is normal, so an MRI is done and is shown. What do the arrows mark?",
+   "correct": "Bone marrow edema beside the joints",
+   "wrong": [
+    {
+     "t": "Fluid in the bursae of both hips",
+     "why": "The arrows are at the sacroiliac joints, not beside the hip joints."
+    },
+    {
+     "t": "Complete fusion of both the joints",
+     "why": "Fusion is a late change: the joint line would no longer be seen."
+    },
+    {
+     "t": "Metastatic deposits in the pelvis",
+     "why": "These would not lie evenly along both sacroiliac joints in a young man."
+    }
+   ],
+   "why": "The MRI shows bright areas in the bone next to both sacroiliac joints. This is bone marrow edema, the sign of active sacroiliitis. MRI also shows joint fluid and erosions, and it is used when the X-ray is normal or unclear.",
+   "key": "Normal X-ray + bright marrow beside the SI joints on MRI = active sacroiliitis.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "MRI of the sacroiliac joints"
+    }
+   ]
+  },
+  {
+   "stem": "A 44-year-old man has pain and swelling at the ends of his fingers for a year. RF is negative and uric acid is normal. His hand is shown. What is the most likely diagnosis?",
+   "correct": "Psoriatic arthritis",
+   "wrong": [
+    {
+     "t": "Rheumatoid arthritis",
+     "why": "This spares the DIP joints and does not destroy the nails."
+    },
+    {
+     "t": "Nodal osteoarthritis",
+     "why": "This gives hard DIP nodes in older people, and the nails stay normal."
+    },
+    {
+     "t": "Chronic tophaceous gout",
+     "why": "This gives hard white deposits with a high uric acid."
+    }
+   ],
+   "why": "The picture shows red, swollen distal finger joints with thick, crumbling yellow nails. DIP arthritis with nail disease is typical of psoriatic arthritis. Nail changes include pitting, onycholysis and crumbling.",
+   "key": "DIP arthritis + nail dystrophy = psoriatic arthritis.",
+   "slides": [
+    24,
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p218a"
+   ],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "The patient's hand"
+    }
+   ]
+  },
+  {
+   "stem": "A 38-year-old woman with a swollen finger joint is asked about her nails, which are shown. Look at the pale yellow part at the end of each nail. What is this change called?",
+   "correct": "Onycholysis",
+   "wrong": [
+    {
+     "t": "Koilonychia",
+     "why": "The nail is spoon-shaped, typically in iron deficiency anemia."
+    },
+    {
+     "t": "Leukonychia",
+     "why": "White nails or white lines, for example with low albumin."
+    },
+    {
+     "t": "Clubbing",
+     "why": "The nail base angle is lost and the finger tip is bulky, as in endocarditis or IBD."
+    }
+   ],
+   "why": "The picture shows nails lifted from their bed at the free end, with a yellow colour: onycholysis. Together with pitting and crumbling it is a typical nail change of psoriasis and a clue to psoriatic arthritis.",
+   "key": "Psoriatic nails: pitting, onycholysis, crumbling.",
+   "slides": [
+    24
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s024b",
+     "cap": "The patient's nails"
+    }
+   ]
+  },
+  {
+   "stem": "A 45-year-old man has 5 months of asymmetric arthritis in one knee and two toes, with heel pain. The skin of his elbows is shown. Which type of psoriasis is this, the type most often linked to his arthritis?",
+   "correct": "Plaque psoriasis",
+   "wrong": [
+    {
+     "t": "Guttate psoriasis",
+     "why": "This gives many small drop-like spots, often after a throat infection."
+    },
+    {
+     "t": "Pustular psoriasis",
+     "why": "This gives small sterile pustules, often on the palms and soles."
+    },
+    {
+     "t": "Inverse psoriasis",
+     "why": "This gives smooth red areas in skin folds such as the groin."
+    }
+   ],
+   "why": "The picture shows large, raised, red plaques with thick silvery scale on the outer side of the elbows. This is plaque psoriasis, the type most commonly associated with psoriatic arthritis. Psoriasis comes before the arthritis in about 70%.",
+   "key": "Large scaly plaques on the elbows = plaque psoriasis, the usual type with PsA.",
+   "slides": [
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Skin of both elbows and forearms"
+    }
+   ]
+  },
+  {
+   "stem": "A 27-year-old woman has a swollen ankle and knee two weeks after an episode of bloody diarrhea. She also has tender lesions on both legs, shown in the picture. What is the skin lesion?",
+   "correct": "Erythema nodosum",
+   "wrong": [
+    {
+     "t": "Livedo reticularis",
+     "why": "This is a net-like purple pattern without tender lumps."
+    },
+    {
+     "t": "Pyoderma gangrenosum",
+     "why": "This is an open, painful ulcer with a purple edge."
+    },
+    {
+     "t": "Palpable purpura",
+     "why": "These are small raised spots of bleeding, as in small-vessel vasculitis."
+    }
+   ],
+   "why": "The picture shows several dusky, poorly defined nodules on the front of both legs: erythema nodosum. It is one of the skin signs of reactive arthritis, together with keratoderma, circinate balanitis and painless oral ulcers. The arthritis follows a gut infection by 1-4 weeks.",
+   "key": "Tender dusky nodules on the shins + arthritis after diarrhea = erythema nodosum in reactive arthritis.",
+   "slides": [
+    36,
+    39
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s039b",
+     "cap": "Both lower legs"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 22
 }

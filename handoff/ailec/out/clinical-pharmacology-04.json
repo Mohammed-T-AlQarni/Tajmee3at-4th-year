@@ -326,7 +326,48 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 12,
+   "past": [],
+   "note": "",
+   "stem": "A wrong drug order passes the doctor, the pharmacist and the nurse, and a patient is harmed. The safety team explains the event with the drawing shown. One label is covered. What do the yellow slices stand for in a hospital?",
+   "correct": "Safeguards such as a formulary policy",
+   "wrong": [
+    {
+     "t": "Patients who were harmed by a drug",
+     "why": "Harm to the patient is the accident at the end of the arrow."
+    },
+    {
+     "t": "Mistakes made by the staff on the ward",
+     "why": "Mistakes of staff are active failures, which are shown as holes in the slices."
+    },
+    {
+     "t": "Weak points such as an absent policy",
+     "why": "Weak points in the system are latent conditions, which are also shown as holes."
+    }
+   ],
+   "why": "The slices are the layers of defence between the hazard and the accident. In medication use these are the safeguards: the P&T committee, the formulary, restrictions and the unlicensed-use process. Harm happens when the holes in all slices are in one line.",
+   "key": "Swiss cheese model: slices = safeguards, holes = latent conditions and active failures.",
+   "slides": [
+    24,
+    26,
+    27
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Drawing used by the safety team, one label covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s026b",
+     "cap": "The covered label: layers of defences"
+    }
+   ]
   }
  ],
- "max_n": 11
+ "max_n": 12
 }

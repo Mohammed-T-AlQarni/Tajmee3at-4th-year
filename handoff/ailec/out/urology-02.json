@@ -193,11 +193,17 @@
     "b12-p149c",
     "sh-urology-09"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s023a",
+     "cap": "Drawing: the open passage lets peritoneal fluid reach the scrotum"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 48-year-old man has a painless, slowly developing left scrotal swelling. It is cystic, lies in front of the testis, and the examiner's fingers can get above it. It does not change with straining and it transilluminates. What is the most likely diagnosis?",
+   "stem": "A 48-year-old man has a painless, slowly developing left scrotal swelling. It does not change in size through the day or with straining, and the examiner's fingers can get above it. Ultrasound of the left side is shown. What is the most likely diagnosis?",
    "correct": "Non-communicating hydrocele",
    "wrong": [
     {
@@ -213,21 +219,26 @@
      "why": "A varicocele feels like a bag of worms around the cord, not a cystic swelling in front of the testis."
     }
    ],
-   "why": "Getting above the swelling shows that it starts in the scrotum and not in the groin. Positive transillumination shows that it contains clear fluid. No change with straining means no connection with the peritoneum, so the hydrocele is non-communicating.",
-   "key": "Can get above it + transilluminates = hydrocele; cannot get above it + cough impulse = hernia.",
+   "why": "The ultrasound shows a normal grey testis with black fluid around it. Fluid between the layers of the tunica vaginalis is a hydrocele. Getting above the swelling shows that it starts in the scrotum and not in the groin. No change with straining means no connection with the peritoneum, so the hydrocele is non-communicating.",
+   "key": "Can get above it + fluid around the testis = hydrocele; cannot get above it + cough impulse = hernia.",
    "slides": [
     25,
     26,
-    27,
-    37,
-    38
+    28,
+    37
    ],
    "tag": "asked",
    "past": [
     "sh-urology-09",
     "b12-p151a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Ultrasound of the left scrotum"
+    }
+   ]
   },
   {
    "n": 8,
@@ -254,7 +265,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s031a",
+     "cap": "Drawing: fluid trapped along the cord, above the testis"
+    }
+   ]
   },
   {
    "n": 9,
@@ -281,7 +298,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s032a",
+     "cap": "Drawing: cyst at the head of the epididymis"
+    }
+   ]
   },
   {
    "n": 10,
@@ -382,7 +405,7 @@
   },
   {
    "n": 13,
-   "stem": "A 15-year-old boy has sudden severe right testicular pain that began during sleep. The testis is swollen, lies transversely, and the cremasteric reflex is absent. Which anatomical abnormality most likely predisposed him to this condition?",
+   "stem": "A 15-year-old boy wakes from sleep with sudden severe left testicular pain. Colour Doppler of both testes is shown; the painful left testis is on the right of the picture. Which anatomical abnormality most likely predisposed him to this condition?",
    "correct": "Poor fixation of the testis to the tunica vaginalis",
    "wrong": [
     {
@@ -398,40 +421,53 @@
      "why": "This explains a retractile testis; in torsion the cremasteric reflex is absent."
     }
    ],
-   "why": "Sudden pain waking him from sleep, a transverse lie and an absent cremasteric reflex are typical of torsion. In the bell-clapper deformity the lower pole of the testis is not fixed properly to the tunica vaginalis. The testis can then twist around the axis of the cord.",
+   "why": "The normal testis shows blue and red flow, but the painful one shows none, so this is testicular torsion. Sudden pain that wakes the patient fits. In the bell-clapper deformity the lower pole of the testis is not fixed properly to the tunica vaginalis. The testis can then twist around the axis of the cord.",
    "key": "Bell-clapper deformity = poor fixation of the testis → torsion.",
    "slides": [
     54,
     55,
-    56
+    56,
+    57
    ],
    "tag": "asked",
    "past": [
     "b12-p168b",
     "sh-urology-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Colour Doppler ultrasound of both testes"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055a",
+     "cap": "Normal testis, bell-clapper deformity and torsion"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 34-year-old man has right scrotal pain that has increased gradually over three days, with burning on urination and frequency. The testis is swollen and tender but has a normal lie, and the cremasteric reflex is present. What is Doppler ultrasound most likely to show?",
-   "correct": "Increased blood flow to the testis",
+   "stem": "A 34-year-old man has left scrotal pain that has increased over three days. The testis is swollen and tender. Colour Doppler of both testes is shown; the painful left testis is on the right of the picture. What is the most likely diagnosis?",
+   "correct": "Epididymo-orchitis",
    "wrong": [
     {
-     "t": "Absent blood flow in the testis",
-     "why": "This is the finding in torsion, with sudden pain, transverse lie and an absent reflex."
+     "t": "Testicular torsion",
+     "why": "Torsion gives sudden pain, and Doppler shows reduced or absent flow in the painful testis."
     },
     {
-     "t": "Solid mass within the testis",
-     "why": "A tumour is usually a painless nodule without voiding symptoms."
+     "t": "Testicular tumour",
+     "why": "This is usually a painless nodule, seen on ultrasound as a lesion inside the testis."
     },
     {
-     "t": "Dilated veins around the testis",
-     "why": "This is a varicocele, which causes a dull ache on standing."
+     "t": "Left varicocele",
+     "why": "This gives dilated veins around the cord and a dull ache on standing, not a tender testis."
     }
    ],
-   "why": "Slow onset, voiding symptoms, normal lie and an intact cremasteric reflex point to epididymo-orchitis. Inflammation brings more blood, so the testis looks heterogeneous with increased flow. Torsion also gives a heterogeneous testis, but with reduced or absent flow.",
-   "key": "Slow pain + voiding symptoms + reflex present + increased flow = epididymo-orchitis.",
+   "why": "The painful testis is full of red, yellow and blue signals, much more than the other side. Inflammation brings more blood, so the testis looks heterogeneous with increased flow. The slower course also fits. The lie of the testis is normal and the cremasteric reflex is present in this condition.",
+   "key": "Slow pain + increased flow = epididymo-orchitis; sudden pain + no flow = torsion.",
    "slides": [
     56,
     58
@@ -441,11 +477,17 @@
     "b12-p150d",
     "b12-p152b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Colour Doppler ultrasound of both testes"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 27-year-old man, who had an orchidopexy as a child, finds a hard painless nodule in his left testis. It does not transilluminate. Ultrasound shows a solid intratesticular lesion. CT of the abdomen and pelvis and a chest X-ray are done for staging. What is the most appropriate surgical procedure?",
+   "stem": "A 27-year-old man, who had an orchidopexy as a child, finds a hard painless nodule in his left testis. It does not transilluminate. Ultrasound of the testis is shown. CT of the abdomen and pelvis and a chest X-ray are done for staging. What is the most appropriate surgical procedure?",
    "correct": "Radical orchiectomy through the groin",
    "wrong": [
     {
@@ -461,7 +503,7 @@
      "why": "Fixation of the testes treats torsion; it does not treat a tumour."
     }
    ],
-   "why": "A hard intratesticular mass is malignant until proved otherwise, and past cryptorchidism raises the risk even after orchidopexy. The treatment is open radical inguinal orchiectomy. The testis and cord are removed with high ligation at the internal ring and sent for histopathology.",
+   "why": "The ultrasound shows a darker, uneven area inside the testis, marked by the dotted measuring lines. A hard intratesticular mass is malignant until proved otherwise, and past cryptorchidism raises the risk even after orchidopexy. The treatment is open radical inguinal orchiectomy. The testis and cord are removed with high ligation at the internal ring and sent for histopathology.",
    "key": "Testicular mass: ultrasound → staging CT and chest X-ray → radical INGUINAL orchiectomy.",
    "slides": [
     62,
@@ -474,8 +516,121 @@
     "b12-p171a-28",
     "sh-urology-18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Ultrasound of the left testis"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 24-year-old man had his right testis removed through the groin. The testis, cut in two halves, is shown. How did this patient most likely first present?",
+   "correct": "A painless hard lump that he found himself",
+   "wrong": [
+    {
+     "t": "A sudden severe pain that woke him at night",
+     "why": "This is torsion; the whole testis would be dark and dead, without a separate mass."
+    },
+    {
+     "t": "A soft swelling that emptied on lying down",
+     "why": "This is a primary varicocele, which affects the veins of the cord and not the testis."
+    },
+    {
+     "t": "A cystic swelling that glowed with a torch",
+     "why": "This is a hydrocele, where clear fluid lies around a normal testis."
+    }
+   ],
+   "why": "The cut testis shows a pale, uneven mass with small bleeding areas inside normal brown testicular tissue. This is a testicular tumour. Most present as a palpable mass or nodule found by the patient, a parent or a physician; pain is only occasional. Most of these tumours in young adults are malignant.",
+   "key": "Testicular tumour = painless hard lump in a young man; removed whole by radical inguinal orchiectomy.",
+   "slides": [
+    62,
+    63,
+    66
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p171a-28"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s066a",
+     "cap": "Cut specimen of the removed testis"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "The drawing shows positions where a testis can be found when the scrotum is empty. The dark red positions follow the normal line of descent. A 10-month-old boy has his testis at one of the light pink positions. What is this called?",
+   "correct": "Ectopic testis",
+   "wrong": [
+    {
+     "t": "Retractile testis",
+     "why": "This testis has descended fully and moves between the scrotum and the groin."
+    },
+    {
+     "t": "Vanishing testis",
+     "why": "No testis is found, only thin, blind-ending vessels at exploration."
+    },
+    {
+     "t": "Undescended testis",
+     "why": "This one stops along the normal line of descent, at the dark red positions."
+    }
+   ],
+   "why": "The pink positions are off the normal course: in the groin beside the canal, near the base of the penis, in the thigh, across the scrotum or in the perineum. The testis leaves the external inguinal ring and is then misdirected. The most common ectopic site is the superficial inguinal pouch.",
+   "key": "On the line of descent = undescended; off the line = ectopic (most often the superficial inguinal pouch).",
+   "slides": [
+    7,
+    9,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Drawing of the groin and scrotum"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 26-year-old man has a dull ache in the scrotum on standing. Examination shows a primary varicocele on the left, the side usually affected. The veins of both testes are drawn in the picture. Which feature of the left testicular vein helps to explain this?",
+   "correct": "It drains into the left renal vein",
+   "wrong": [
+    {
+     "t": "It drains directly into the vena cava",
+     "why": "This is the course of the right testicular vein, which has easier drainage."
+    },
+    {
+     "t": "It drains into the left common iliac vein",
+     "why": "The vein crosses the iliac vessels but does not join them."
+    },
+    {
+     "t": "It drains into the inferior mesenteric vein",
+     "why": "This vein drains the left colon, not the testis."
+    }
+   ],
+   "why": "In the drawing the left testicular vein runs up to the left renal vein, while the right one enters the vena cava directly. The left vein is longer and its pressure is higher. Higher venous pressure with incompetent valves leads to pooling of blood and dilated veins.",
+   "key": "Left testicular vein → left renal vein: higher pressure, so primary varicocele is more common on the left.",
+   "slides": [
+    43,
+    45,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Drawing of the veins of the kidneys and testes"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

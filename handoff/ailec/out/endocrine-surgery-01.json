@@ -248,7 +248,7 @@
   },
   {
    "n": 9,
-   "stem": "A 60-year-old man has symptomatic primary hyperparathyroidism. Ultrasound shows a 1.5 cm nodule behind the lower right thyroid lobe, and the sestamibi scan shows a single focus at the same place. There is no family history of endocrine tumors. Which operation is most suitable?",
+   "stem": "A 60-year-old man has symptomatic primary hyperparathyroidism. His neck ultrasound is shown, and the sestamibi scan shows a single focus at the same place. There is no family history of endocrine tumors. Which operation is most suitable?",
    "correct": "Focused removal of the one abnormal gland",
    "wrong": [
     {
@@ -264,7 +264,7 @@
      "why": "The thyroid is normal, so there is no reason to remove a lobe."
     }
    ],
-   "why": "Two studies agree on one enlarged gland, which fits a single adenoma. A focused, minimally invasive parathyroidectomy is suitable, with success above 95% when the gland is localized. Exploring both sides is kept for multi-gland or non-localized disease.",
+   "why": "The arrow marks one oval, dark, well-defined nodule behind the right thyroid lobe, next to the trachea: an enlarged parathyroid gland. Two studies agree on one gland, which fits a single adenoma. A focused, minimally invasive parathyroidectomy is suitable, with success above 95% when the gland is localized.",
    "key": "One localized adenoma = focused parathyroidectomy, success above 95%.",
    "slides": [
     13,
@@ -272,7 +272,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Transverse ultrasound of the neck; the arrow marks the lesion"
+    }
+   ]
   },
   {
    "n": 10,
@@ -537,7 +543,42 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 54-year-old woman has recurrent kidney stones. Calcium is 11.7 mg/dL (8.5-10.2) and PTH 156 pg/mL (15-65). Neck ultrasound shows a normal thyroid and nothing else. A sestamibi scan fused with CT is shown. What does the bright focus most likely represent?",
+   "correct": "A parathyroid adenoma",
+   "wrong": [
+    {
+     "t": "A metastatic lymph node",
+     "why": "Nothing suggests cancer, and in malignancy PTH would be low."
+    },
+    {
+     "t": "A toxic thyroid nodule",
+     "why": "The thyroid is normal on ultrasound, and the focus lies deep, close to the spine."
+    },
+    {
+     "t": "A brown tumor of the rib",
+     "why": "The focus is in soft tissue beside the trachea and esophagus, not in bone."
+    }
+   ],
+   "why": "The scan shows one hot spot where the neck meets the chest, deep and just beside the midline in front of the spine. Sestamibi stays in overactive parathyroid tissue. With high calcium and high PTH this is the abnormal gland, and it can now be removed by a focused operation.",
+   "key": "Single focus on sestamibi in proven PHPT = the adenoma: focused parathyroidectomy.",
+   "slides": [
+    6,
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Sestamibi scan fused with CT: axial (left) and coronal (right) views"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

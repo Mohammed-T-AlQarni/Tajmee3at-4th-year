@@ -66,7 +66,7 @@
   },
   {
    "n": 3,
-   "stem": "A 38-year-old man has had bouts of severe right orbital pain every October for 4 years. This bout began last week, with one 60-minute attack each night, tearing and drooping of the right eyelid. Oxygen stops each attack. Which drug should be started to prevent further attacks?",
+   "stem": "A 38-year-old man has had bouts of severe right-sided headache every October for 4 years. This bout began last week, with one 60-minute attack each night. The picture shows the area of the pain and the eye during an attack. Oxygen stops each attack. Which drug should be started to prevent further attacks?",
    "correct": "Verapamil",
    "wrong": [
     {
@@ -82,7 +82,7 @@
      "why": "This is the first drug for trigeminal neuralgia, where the pain is electric and lasts only seconds."
     }
    ],
-   "why": "Attacks grouped in time, at the same season each year, with ipsilateral autonomic signs are typical of cluster headache. The lecture gives calcium channel blockers (verapamil) and lithium for prophylaxis. Oxygen is already treating his acute attacks.",
+   "why": "The picture shows pain around one eye with a drooping lid and a tear on the same side. With attacks of about an hour, grouped in time at the same season each year, this is cluster headache. The lecture gives calcium channel blockers (verapamil) and lithium for prophylaxis. Oxygen is already treating his acute attacks.",
    "key": "Preventive drug of choice in cluster headache = verapamil (a calcium channel blocker).",
    "slides": [
     34
@@ -92,7 +92,13 @@
     "b3-p003a",
     "sh-neurology-03"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Eye during an attack; the dotted area is where the pain is felt"
+    }
+   ]
   },
   {
    "n": 4,
@@ -277,7 +283,7 @@
   },
   {
    "n": 10,
-   "stem": "A 29-year-old woman sees shimmering zigzag lines that slowly move across her vision for 15 minutes. After this she develops a left-sided throbbing headache with vomiting. Which process explains her visual symptoms?",
+   "stem": "A 29-year-old woman has a visual disturbance that lasts half an hour, and then a left-sided throbbing headache with vomiting. She draws what she sees while looking at a clock. Which process explains her visual symptoms?",
    "correct": "A slow wave of cortical depolarisation from the occipital lobe",
    "wrong": [
     {
@@ -293,7 +299,7 @@
      "why": "This explains the pain phase of migraine; the aura comes from the cortex."
     }
    ],
-   "why": "Zigzag lines (fortification spectra) that develop over 5-20 minutes before the headache are a visual aura. Aura is caused by cortical spreading depression, a wave of depolarisation followed by reduced activity that moves forward from the occipital region. CGRP and the trigeminal system then cause the headache.",
+   "why": "The drawings show bright zigzag lines (fortification spectra) that grow and move over the minutes and leave a patch of lost vision. This is a visual aura. Aura is caused by cortical spreading depression, a wave of depolarisation followed by reduced activity that moves forward from the occipital region. CGRP and the trigeminal system then cause the headache.",
    "key": "Aura = cortical spreading depression; headache = trigeminovascular activation with CGRP release.",
    "slides": [
     18,
@@ -305,7 +311,19 @@
    "past": [
     "g1-p123a-40"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Drawings of the same clock, a to d, ten minutes apart"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s019a",
+     "cap": "The wave starts at the back of the brain and moves forward"
+    }
+   ]
   },
   {
    "n": 11,
@@ -451,7 +469,45 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 23-year-old woman has had the same attack five times this year. For about 20 minutes, with either eye covered, she sees the room as in the picture. Then her vision returns and a throbbing one-sided headache with nausea begins. Her examination is normal. What is the most likely diagnosis?",
+   "correct": "Migraine with aura",
+   "wrong": [
+    {
+     "t": "Retinal migraine",
+     "why": "Retinal migraine affects one eye only; she loses the same half of vision with each eye covered."
+    },
+    {
+     "t": "Persistent aura",
+     "why": "A persistent aura lasts one week or more; hers clears in about 20 minutes."
+    },
+    {
+     "t": "Cluster headache",
+     "why": "Cluster headache gives orbital pain with tearing and a blocked nose, without loss of half the visual field."
+    }
+   ],
+   "why": "The picture shows loss of the right half of the view. It is present with each eye, so it is a hemianopia that comes from the brain, not from one eye. A focal symptom that lasts 5-60 minutes and is followed by a migraine headache is an aura. The visual type is the most common one.",
+   "key": "Aura = focal symptom, 5-20 min to build up, under 60 min, then headache; visual is the most common.",
+   "slides": [
+    25,
+    26,
+    27,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "g1-p123a-40"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "What the patient sees during the attack"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 16
 }

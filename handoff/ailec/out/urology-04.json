@@ -124,34 +124,41 @@
   },
   {
    "n": 5,
-   "stem": "A 42-year-old man has had three calcium oxalate stones. A 24-hour urine collection shows normal calcium and oxalate but low citrate, and he is advised to eat more lemons and oranges. How does low urinary citrate lead to his stones?",
-   "correct": "Loss of an inhibitor of crystal formation",
+   "stem": "A 42-year-old man has had three renal stones, all visible on KUB. Urine pH is normal and urine culture is negative. A 24-hour urine collection shows normal calcium and oxalate. Microscopy of his urine is shown. A low urinary level of which substance best explains his stones?",
+   "correct": "Citrate",
    "wrong": [
     {
-     "t": "Loss of the acid needed to dissolve oxalate",
-     "why": "Citrate is a buffer that makes urine less acidic; it does not act by adding acid."
+     "t": "Cystine",
+     "why": "Cystine crystals are flat hexagons, and it is a high level of cystine that causes stones."
     },
     {
-     "t": "Increase of oxalate absorption from the gut",
-     "why": "This happens when dietary calcium is too low, or in bowel disease."
+     "t": "Uric acid",
+     "why": "A high level in acidic urine causes stones, and these are not visible on KUB."
     },
     {
-     "t": "Increase of urease activity in the bladder",
-     "why": "Urease comes from bacteria and causes struvite stones, not oxalate stones."
+     "t": "Ammonium",
+     "why": "Ammonium is raised by urease-producing bacteria in struvite stones; his culture is negative."
     }
    ],
-   "why": "Urine contains natural inhibitors of stone formation: citrate, magnesium and glycosaminoglycans. Citrate is an important inhibitor of calcium oxalate deposition. It binds urinary calcium, so less calcium is free to join with oxalate. Lemons and oranges raise dietary citrate.",
-   "key": "Citrate inhibits calcium oxalate stones by binding calcium; low citrate = more stones.",
+   "why": "The crystals look like small envelopes with a cross on them, which is typical of calcium oxalate. Urine contains natural inhibitors of stone formation: citrate, magnesium and glycosaminoglycans. Citrate binds urinary calcium, so less calcium is free to join with oxalate. Lemons and oranges raise dietary citrate.",
+   "key": "Envelope crystals = calcium oxalate. Citrate inhibits these stones by binding calcium; low citrate = more stones.",
    "slides": [
     3,
     13,
+    24,
     43
    ],
    "tag": "asked",
    "past": [
     "b12-p169b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Urine microscopy"
+    }
+   ]
   },
   {
    "n": 6,
@@ -279,7 +286,7 @@
   },
   {
    "n": 10,
-   "stem": "A 31-year-old man has right renal colic controlled by one dose of an NSAID. He is afebrile, not vomiting, and his renal function is normal. CT shows a 5 mm stone in the distal right ureter with mild hydronephrosis. What is the most appropriate management?",
+   "stem": "A 31-year-old man has left renal colic controlled by one dose of an NSAID. He is afebrile, not vomiting, and his renal function is normal. Ultrasound shows only mild left hydronephrosis. His plain X-ray is shown; the marked opacity measures 5 mm. What is the most appropriate management?",
    "correct": "Tamsulosin, an NSAID and oral fluids",
    "wrong": [
     {
@@ -295,9 +302,10 @@
      "why": "Open surgery is rarely needed and never for a small stone likely to pass."
     }
    ],
-   "why": "A small distal stone with controlled pain and no complication can pass by itself. Medical expulsive therapy combines an alpha-blocker or calcium channel blocker with an NSAID. He should drink up to 2 L a day and strain his urine to catch the stone for analysis.",
+   "why": "The X-ray shows a small white opacity on the left side of the pelvis, on the line of the distal ureter. A small distal stone with controlled pain and no complication can pass by itself. Medical expulsive therapy combines an alpha-blocker or calcium channel blocker with an NSAID. He should drink up to 2 L a day and strain his urine to catch the stone for analysis.",
    "key": "Small uncomplicated ureteral stone = medical expulsive therapy + fluids + strain the urine.",
    "slides": [
+    24,
     25,
     26,
     29
@@ -307,29 +315,36 @@
     "b12-p170a",
     "b12-p158b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024b",
+     "cap": "Plain X-ray of the pelvis"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 45-year-old man has dull right loin pain. CT shows a dense 2.6 cm stone in the lower pole of the right kidney, reaching the renal pelvis, with mild hydronephrosis. Urine culture is negative and renal function is normal. What is the treatment of choice?",
+   "stem": "A 45-year-old man has dull right loin pain. His plain X-ray is shown. On plain CT the lesion is dense and measures 2.4 cm, and there is mild hydronephrosis. Urine culture is negative and renal function is normal. What is the treatment of choice?",
    "correct": "Percutaneous nephrolithotomy (PCNL)",
    "wrong": [
     {
      "t": "Extracorporeal lithotripsy (ESWL)",
-     "why": "ESWL works poorly for a large stone and for stones in the lower pole."
+     "why": "ESWL works poorly for a large stone; many fragments remain and can block the ureter."
     },
     {
      "t": "Medical expulsive therapy (MET)",
-     "why": "MET helps small ureteral stones to pass; a 2.6 cm stone cannot pass."
+     "why": "MET helps small ureteral stones to pass; a 2.4 cm stone cannot pass."
     },
     {
      "t": "Open surgery (pyelolithotomy)",
      "why": "Open surgery is now used only when less invasive methods fail or are unsuitable."
     }
    ],
-   "why": "The choice depends on size, site, type and complications. A stone larger than 2 cm is in the large group, and PCNL is the minimally invasive way to remove large or staghorn stones. The lower pole position is another point against ESWL.",
+   "why": "The X-ray shows a round, very white shadow over the right kidney, which is a renal stone. The choice of treatment depends on size, site, type and complications. A stone larger than 2 cm is in the large group, and PCNL is the minimally invasive way to remove large or staghorn stones.",
    "key": "Renal stone >2 cm or staghorn = PCNL.",
    "slides": [
+    24,
     25,
     30,
     31
@@ -339,7 +354,13 @@
     "f3-p003a",
     "sh-urology-01"
    ],
-   "note": "The slide says ESWL is ideal for stones <3 cm outside the lower pole. EAU and AUA guidelines use 2 cm as the limit: PCNL is first choice above 2 cm, and past exams follow this."
+   "note": "The slide says ESWL is ideal for stones <3 cm outside the lower pole. EAU and AUA guidelines use 2 cm as the limit: PCNL is first choice above 2 cm, and past exams follow this.",
+   "pics": [
+    {
+     "f": "s024c",
+     "cap": "Plain X-ray of the abdomen (KUB)"
+    }
+   ]
   },
   {
    "n": 12,
@@ -374,7 +395,7 @@
   },
   {
    "n": 13,
-   "stem": "A 36-year-old woman has had left colic for two weeks. CT shows a 9 mm stone in the proximal left ureter that has not moved despite tamsulosin. She is afebrile with normal renal function. What is the most appropriate next step?",
+   "stem": "A 36-year-old woman has had left colic for two weeks. Her plain X-ray is shown; the marked opacity measures 9 mm. It has not moved despite tamsulosin. She is afebrile with normal renal function. What is the most appropriate next step?",
    "correct": "Ureteroscopic lithotripsy",
    "wrong": [
     {
@@ -390,9 +411,10 @@
      "why": "A nephrostomy only drains the kidney and does not remove the stone."
     }
    ],
-   "why": "A 9 mm stone that has not moved after two weeks of medical therapy is unlikely to pass. Ureteroscopy gives a direct view and allows laser fragmentation of the stone. It is the expected answer for a 9 mm proximal ureteral stone.",
+   "why": "The arrow marks a white opacity beside the lumbar spine, on the line of the proximal left ureter. A 9 mm stone that has not moved after two weeks of medical therapy is unlikely to pass. Ureteroscopy gives a direct view and allows laser fragmentation of the stone.",
    "key": "9 mm proximal ureteral stone = ureteroscopy with laser lithotripsy.",
    "slides": [
+    24,
     26,
     31
    ],
@@ -401,7 +423,13 @@
     "b12-p170a",
     "sh-urology-02"
    ],
-   "note": "EAU guidelines also accept ESWL for proximal ureteral stones under 10 mm. The past exam answer is ureteroscopy."
+   "note": "EAU guidelines also accept ESWL for proximal ureteral stones under 10 mm. The past exam answer is ureteroscopy.",
+   "pics": [
+    {
+     "f": "s024d",
+     "cap": "Plain X-ray of the abdomen and pelvis (KUB)"
+    }
+   ]
   },
   {
    "n": 14,
@@ -434,12 +462,12 @@
   },
   {
    "n": 15,
-   "stem": "A 70-year-old man has long-standing hesitancy and a weak stream due to an enlarged prostate. For two months he has had burning micturition and frequency. Imaging shows three bladder stones, the largest 4 cm. What is the most appropriate definitive management?",
-   "correct": "Surgery for the stones and the prostate",
+   "stem": "A 70-year-old man has long-standing hesitancy and a weak stream due to an enlarged prostate. For two months he has had burning micturition and frequency. His pelvic X-ray is shown. What is the most appropriate definitive management?",
+   "correct": "Surgery for the bladder and the prostate",
    "wrong": [
     {
      "t": "Alpha-blocker with an antimuscarinic drug",
-     "why": "Drugs may ease symptoms but do not remove large stones or the obstruction."
+     "why": "Drugs may ease symptoms but do not remove a large stone or the obstruction."
     },
     {
      "t": "Shock waves followed by free drainage",
@@ -447,10 +475,10 @@
     },
     {
      "t": "Long-term indwelling urethral catheter",
-     "why": "A catheter drains urine but leaves both the stones and the cause."
+     "why": "A catheter drains urine but leaves both the stone and its cause."
     }
    ],
-   "why": "Bladder stones cause irritative symptoms such as frequency and burning. They usually form because of poor emptying, here from the enlarged prostate. Big stones and associated pathology are the two indications for surgery, which should also correct the obstruction.",
+   "why": "The X-ray shows a large, oval, white shadow just above the symphysis pubis, which is a big bladder stone. Bladder stones cause irritative symptoms such as frequency and burning. They usually form because of poor emptying, here from the enlarged prostate. Big stones and associated pathology are the two indications for surgery, which should also correct the obstruction.",
    "key": "Bladder stones + BPH = surgery that treats both the stones and the obstruction.",
    "slides": [
     35,
@@ -462,11 +490,17 @@
     "f3-p003b",
     "sh-urology-14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Plain X-ray of the pelvis"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 30-year-old man has sudden acute retention of urine a few days after an attack of renal colic. A hard lump is felt in the penile urethra. X-ray shows a radiopaque shadow below the symphysis pubis. At urethroscopy the stone is firmly impacted. What is the best treatment?",
+   "stem": "A 30-year-old man has sudden acute retention of urine a few days after an attack of renal colic. His X-ray is shown. At urethroscopy the cause is seen, but it is firmly impacted and cannot be moved. What is the best treatment?",
    "correct": "Endoscopic laser fragmentation in place",
    "wrong": [
     {
@@ -482,7 +516,7 @@
      "why": "The stone is impacted and he is in retention, so waiting is unsafe."
     }
    ],
-   "why": "A stone that has passed the bladder neck can block the urethra and cause acute retention. The treatment depends on mobility: a small mobile stone is grasped and removed, while an impacted stone anywhere in the urethra is broken endoscopically by laser. The urethra is never opened for a stone.",
+   "why": "The X-ray shows an oval white shadow below the symphysis pubis, so the stone is in the urethra. A stone that has passed the bladder neck can block the urethra and cause acute retention. A small mobile stone is grasped and removed, while an impacted stone anywhere in the urethra is broken endoscopically by laser. The urethra is never opened for a stone.",
    "key": "Urethral stone: mobile = forceps; prostatic = push back and crush; impacted = laser in situ; never open.",
    "slides": [
     34,
@@ -496,8 +530,122 @@
     "b12-p155b-73",
     "b12-p154c-56"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Plain X-ray centred below the pubis"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 48-year-old woman has left flank pain, rigors and a temperature of 39.3 °C. White cells are 19 ×10⁹/L (normal 4-11). Her plain CT is shown; dark boxes cover labels. The team drains the kidney and gives antibiotics, but does not break the stone now. What is the main reason?",
+   "correct": "Bacteria in the stone may cause sepsis",
+   "wrong": [
+    {
+     "t": "The stone will dissolve with antibiotics",
+     "why": "Antibiotics do not dissolve stones; only uric acid stones dissolve, with alkaline urine."
+    },
+    {
+     "t": "The stone is too small to be broken",
+     "why": "It is large enough to block the ureter, and size is not the reason for waiting."
+    },
+    {
+     "t": "The stone is likely to pass with fluids",
+     "why": "Expulsive treatment is for uncomplicated stones, not for an infected blocked kidney."
+    }
+   ],
+   "why": "The CT shows a white stone in the left ureter with a swollen collecting system above it. With fever and a high white cell count this is an infected, obstructed kidney, which needs urgent drainage by a stent or nephrostomy. Bacteria often live inside the stone. Breaking it now could release them and make the urosepsis worse.",
+   "key": "Infected obstructed kidney = drain first; do not break the stone until the infection is controlled.",
+   "slides": [
+    24,
+    27,
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024e",
+     "cap": "Plain CT, coronal section"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 27-year-old woman at 22 weeks of pregnancy has right-sided colic. Ultrasound along the ureter is shown. The red arrow points to the finding; the dark box covers a letter. What does the picture show?",
+   "correct": "A stone with an acoustic shadow",
+   "wrong": [
+    {
+     "t": "A blood clot with fluid behind it",
+     "why": "A clot is grey and soft and does not block the sound waves."
+    },
+    {
+     "t": "A gas bubble inside the bowel loop",
+     "why": "Gas gives a dirty, uneven grey shadow and moves with the bowel."
+    },
+    {
+     "t": "A fluid-filled, dilated ureter",
+     "why": "Fluid is black by itself and has no bright white surface above it."
+    }
+   ],
+   "why": "The arrow points to a bright white spot with a dark band below it. A stone reflects almost all of the sound, so its surface is bright white. No sound passes behind it, which leaves a dark band called the acoustic shadow. Ultrasound is not very sensitive for ureteral stones, but it is the test of choice in pregnancy.",
+   "key": "Ultrasound: bright spot + dark shadow behind it = stone.",
+   "slides": [
+    23,
+    24,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024f",
+     "cap": "Ultrasound along the ureter"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 62-year-old man with gout has had urgency and frequency for three months. A plain X-ray of the pelvis is normal. His cystogram is shown, and small arrows mark the edges of the finding. Plain CT shows a dense, free, round body in the bladder. What is it most likely made of?",
+   "correct": "Uric acid",
+   "wrong": [
+    {
+     "t": "Calcium oxalate",
+     "why": "These stones are radio-opaque and would be seen on the plain X-ray."
+    },
+    {
+     "t": "Calcium phosphate",
+     "why": "This contains calcium, so it would be seen on the plain X-ray."
+    },
+    {
+     "t": "Struvite",
+     "why": "This forms in infected, alkaline urine and is usually visible on X-ray."
+    }
+   ],
+   "why": "The cystogram shows a large round gap inside the white contrast, which is a filling defect. A free, dense body on CT that is invisible on plain X-ray is a radiolucent stone. With gout, uric acid is the most likely type. A bladder tumour also gives a filling defect, but it is fixed to the wall.",
+   "key": "Filling defect + normal plain X-ray + dense on CT = uric acid stone.",
+   "slides": [
+    14,
+    23,
+    36
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p148b",
+    "sh-urology-04"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036b",
+     "cap": "Cystogram"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 19
 }

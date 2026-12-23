@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 38-year-old woman has had left loin-to-groin pain for two days. Temperature is 38.9 °C and creatinine is 185 µmol/L (normal 45-90). Plain CT shows a 7 mm stone in the upper left ureter with hydronephrosis. Fluids, antibiotics and analgesia are started. What is the best next step?",
+   "stem": "A 38-year-old woman has had left loin-to-groin pain for two days. Temperature is 38.9 °C and creatinine is 185 µmol/L (normal 45-90). Her plain CT is shown. Fluids, antibiotics and analgesia are started. What is the best next step?",
    "correct": "Drain the kidney with a ureteric stent",
    "wrong": [
     {
@@ -21,9 +21,10 @@
      "why": "Conservative care suits simple colic; fever and impaired renal function are reasons to intervene."
     }
    ],
-   "why": "She has two of the danger signs in renal colic: fever and impaired renal function. These, together with continuous pain, are the indications for emergency intervention. The aim now is only to drain the kidney, by a stent or a nephrostomy. The stone itself is treated later by ESWL or endoscopy.",
+   "why": "The CT shows a white stone in the upper left ureter, just below a swollen, obstructed left kidney. She also has two danger signs: fever and impaired renal function. These, together with continuous pain, are the indications for emergency intervention. The aim now is only to drain the kidney; the stone is treated later by ESWL or endoscopy.",
    "key": "Renal colic + fever, impaired RFT or continuous pain = drain first (stent or nephrostomy), treat the stone later.",
    "slides": [
+    8,
     9,
     10
    ],
@@ -31,11 +32,17 @@
    "past": [
     "b12-p158b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Plain CT, coronal section"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 70-year-old man with a weak stream for a year cannot pass urine and has a tender suprapubic bulge. A Nelaton catheter is passed, 900 mL is drained and it is removed. Eight hours later the same picture returns. What is the most appropriate management now?",
+   "stem": "A 70-year-old man with a weak stream for a year has severe lower abdominal pain and has passed no urine since last night. His abdomen, seen from the side, is shown. A Nelaton catheter drains 900 mL and is removed. Eight hours later the same picture returns. What is the most appropriate management now?",
    "correct": "Leave an indwelling catheter and look for the cause",
    "wrong": [
     {
@@ -51,15 +58,22 @@
      "why": "This is for a urethral injury, where a urethral catheter must be avoided; his catheter passed easily."
     }
    ],
-   "why": "Suprapubic pain with a tender bulge is acute retention. The first treatment is immediate emptying with an in-and-out Nelaton catheter. Because it came back, he needs continuous drainage with an indwelling catheter while the cause is found and treated.",
+   "why": "The photograph shows a bulge below the umbilicus, which is a full bladder. With pain and no urine this is acute retention. The first treatment is immediate emptying with an in-and-out Nelaton catheter. Because it came back, he needs continuous drainage with an indwelling catheter while the cause is found and treated.",
    "key": "Acute retention: in-and-out catheter first; if it recurs, indwelling catheter and treat the cause.",
    "slides": [
     12,
-    14
+    14,
+    55
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Abdomen seen from the side"
+    }
+   ]
   },
   {
    "n": 3,
@@ -92,7 +106,7 @@
   },
   {
    "n": 4,
-   "stem": "Two days after a hysterectomy, a 47-year-old woman has constant left loin pain. She still passes urine. Ultrasound shows a dilated left collecting system, and a retrograde ureterogram shows complete obstruction of the lower left ureter at the level of the uterine artery. What is the most appropriate immediate management?",
+   "stem": "Two days after a hysterectomy, a 47-year-old woman has constant left loin pain. She still passes urine. Ultrasound shows a dilated left collecting system. A left retrograde ureterogram is shown. What is the most appropriate immediate management?",
    "correct": "Left nephrostomy now, with ureteral repair after 3-6 months",
    "wrong": [
     {
@@ -108,7 +122,7 @@
      "why": "A recently blocked kidney can be saved by drainage; nephrectomy is not part of this plan."
     }
    ],
-   "why": "The ureter can be clamped or tied with the uterine artery during hysterectomy, giving renal pain after surgery. When ligation is found post-operatively, the kidney is drained at once by nephrostomy. The damaged segment is resected and joined end to end after 3-6 months.",
+   "why": "The contrast goes up the lower ureter and stops completely at the arrow, so the ureter is tied. It can be clamped or tied with the uterine artery during hysterectomy, giving renal pain after surgery. When ligation is found post-operatively, the kidney is drained at once by nephrostomy. The damaged segment is resected and joined end to end after 3-6 months.",
    "key": "Ureter ligation: found during surgery = immediate anastomosis; found after surgery = nephrostomy, then repair at 3-6 months.",
    "slides": [
     37,
@@ -120,11 +134,17 @@
    "past": [
     "b12-p154c-58"
    ],
-   "note": "EAU guidelines: when a ureteral injury is found late, first divert the urine with a nephrostomy or a JJ stent, and repair it later if this fails. The slide teaches nephrostomy, then repair at 3-6 months."
+   "note": "EAU guidelines: when a ureteral injury is found late, first divert the urine with a nephrostomy or a JJ stent, and repair it later if this fails. The slide teaches nephrostomy, then repair at 3-6 months.",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Retrograde ureterogram, left side"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 24-year-old man falls from a motorcycle onto his right side. He has right loin pain and red urine. BP is 124/78 mmHg and pulse 82/min, unchanged over four hours. CT shows a tear limited to the renal cortex and medulla with a small, non-expanding retroperitoneal haematoma. What is the best management?",
+   "stem": "A 24-year-old man falls from a motorcycle onto his left side. He has left loin pain and red urine. BP is 124/78 mmHg and pulse 82/min, unchanged over four hours. His contrast CT is shown, and a repeat scan shows no change. What is the best management?",
    "correct": "Observation with conservative care",
    "wrong": [
     {
@@ -140,10 +160,11 @@
      "why": "A non-expanding haematoma is left alone; opening it can restart bleeding."
     }
    ],
-   "why": "Two facts decide the treatment of renal trauma: vital signs and whether the haematoma is expanding. He is stable and the haematoma is not growing, so he is managed conservatively. The presence of a parenchymal tear on CT is not itself a reason to operate.",
+   "why": "The arrow marks a tear in the cortex and medulla of the left kidney, with a small collection of blood around it. Two facts decide the treatment of renal trauma: vital signs and whether the haematoma is expanding. He is stable and the haematoma is not growing, so he is managed conservatively. A tear on CT is not itself a reason to operate.",
    "key": "Stable vital signs + non-expanding haematoma = conservative management of renal trauma.",
    "slides": [
     31,
+    33,
     34
    ],
    "tag": "asked",
@@ -151,7 +172,13 @@
     "b12-p154a",
     "sh-urology-22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Contrast CT of the abdomen, axial section"
+    }
+   ]
   },
   {
    "n": 6,
@@ -186,7 +213,7 @@
   },
   {
    "n": 7,
-   "stem": "A 27-year-old man is brought in after a high-speed crash. Despite rapid fluids and blood, BP stays 78/45 mmHg and pulse 138/min. The left flank is becoming more swollen, and scanning shows an enlarging haematoma around a deeply lacerated left kidney. No other bleeding source is found. What is the most appropriate management?",
+   "stem": "A 27-year-old man is brought in after a high-speed crash. His pressure rises briefly with fluids and a contrast CT is done, which is shown. Soon after, BP is 78/45 mmHg and pulse 138/min despite rapid blood transfusion, and the left flank is more swollen. No other bleeding source is found. What is the most appropriate management?",
    "correct": "Surgical exploration to control bleeding",
    "wrong": [
     {
@@ -202,9 +229,10 @@
      "why": "Nephrostomy relieves obstruction; it does not treat a bleeding renal laceration."
     }
    ],
-   "why": "He remains unstable after resuscitation and his haematoma is expanding. Both are indications for exploration. The surgeon controls the bleeding and repairs the kidney, and removes it only if bleeding cannot be controlled or the lacerations are massive.",
+   "why": "The CT shows a left kidney broken into pieces with blood around it; the right kidney is normal. He remains unstable after resuscitation and the flank swelling is growing. Both are indications for exploration. The surgeon controls the bleeding and repairs the kidney, and removes it only if bleeding cannot be controlled or the lacerations are massive.",
    "key": "Unstable patient or expanding haematoma = explore; nephrectomy only if bleeding is uncontrolled or lacerations are massive.",
    "slides": [
+    33,
     34
    ],
    "tag": "similar",
@@ -212,11 +240,17 @@
     "b12-p154a",
     "b12-p154b-52"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033b",
+     "cap": "Contrast CT of the abdomen, axial section"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 41-year-old man is hit by a car and has a fractured pelvic bone, lower pelvic pain and total haematuria. A retrograde cystogram shows contrast leaking into the tissues around the bladder and staying within the pelvis; no bowel loops are outlined. What is the diagnosis?",
+   "stem": "A 41-year-old man is hit by a car and has a fractured pelvic bone, lower pelvic pain and total haematuria. His retrograde cystogram is shown. What is the diagnosis?",
    "correct": "Extraperitoneal bladder rupture",
    "wrong": [
     {
@@ -232,7 +266,7 @@
      "why": "This also follows pelvic fracture but gives urethral bleeding with retention, and is seen on a urethrogram."
     }
    ],
-   "why": "A sharp piece of broken pelvic bone can perforate the bladder close to its neck, where there is no peritoneal cover. Urine and contrast then collect in the perivesical and pelvic spaces. This is the cystogram picture of extraperitoneal rupture.",
+   "why": "The cystogram shows contrast leaking in streaks below and beside the bladder, and it stays low in the pelvis. No bowel loops are outlined. A sharp piece of broken pelvic bone can perforate the bladder close to its neck, where there is no peritoneal cover. Urine and contrast then collect in the perivesical and pelvic spaces.",
    "key": "Pelvic fracture + contrast around the bladder = extraperitoneal rupture; contrast in the peritoneal cavity = intraperitoneal.",
    "slides": [
     42,
@@ -245,7 +279,13 @@
     "b12-p154b-54",
     "sh-urology-21"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Retrograde cystogram"
+    }
+   ]
   },
   {
    "n": 9,
@@ -279,7 +319,7 @@
   },
   {
    "n": 10,
-   "stem": "A 22-year-old man with a full bladder is punched hard in the lower abdomen. He develops lower abdominal pain, guarding and total haematuria. The pelvis is not fractured. A retrograde cystogram shows contrast between loops of bowel. What is the definitive treatment?",
+   "stem": "A 22-year-old man with a full bladder is punched hard in the lower abdomen. He develops lower abdominal pain, guarding and total haematuria. The pelvis is not fractured. His retrograde cystogram is shown. What is the definitive treatment?",
    "correct": "Surgical repair of the bladder and peritoneum",
    "wrong": [
     {
@@ -295,7 +335,7 @@
      "why": "Drainage without closing the hole does not stop urine entering the peritoneal cavity."
     }
    ],
-   "why": "A strong blow on a full bladder bursts the dome, which is the part covered by peritoneum. Contrast between bowel loops proves that urine is in the peritoneal cavity. Treatment is surgical drainage of this urine and suturing of the bladder wall and peritoneum; delay leads to acute peritonitis.",
+   "why": "The cystogram shows contrast high above the bladder, spread between the bowel loops, so urine is in the peritoneal cavity. A strong blow on a full bladder bursts the dome, the part covered by peritoneum. Treatment is surgical drainage of this urine and suturing of the bladder wall and peritoneum; delay leads to acute peritonitis.",
    "key": "Blow to a full bladder → dome tear → intraperitoneal rupture → surgical repair.",
    "slides": [
     42,
@@ -308,11 +348,17 @@
    "past": [
     "b12-p169c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Retrograde cystogram"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 29-year-old construction worker falls from a height and fractures his pelvis. He has blood at the tip of the penis, cannot pass urine, and has a tender suprapubic swelling. BP is 118/74 mmHg. Which investigation should be done first to assess the lower urinary tract injury?",
+   "stem": "A 29-year-old construction worker falls from a height. He has blood at the tip of the penis, cannot pass urine, and has a tender suprapubic swelling. BP is 118/74 mmHg. His pelvic X-ray is shown. Which investigation should be done first to assess the lower urinary tract injury?",
    "correct": "Retrograde urethrogram",
    "wrong": [
     {
@@ -328,7 +374,7 @@
      "why": "This images the ureter, which is usually injured during surgery, not by pelvic fracture."
     }
    ],
-   "why": "Pelvic fracture, bleeding per urethra and acute retention together mean urethral injury until proved otherwise. Contrast injected from the meatus shows whether the urethra is intact or leaking. This must come before any catheter is passed.",
+   "why": "The arrows on the X-ray mark fractures of the pubic bones on both sides. Pelvic fracture, bleeding per urethra and acute retention together mean urethral injury until proved otherwise. Contrast injected from the meatus shows whether the urethra is intact or leaking. This must come before any catheter is passed.",
    "key": "Pelvic fracture + blood at the meatus = retrograde urethrogram before any catheter.",
    "slides": [
     54,
@@ -339,16 +385,22 @@
    "past": [
     "sh-urology-20"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "X-ray of the pelvis"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 33-year-old man with a pelvic fracture has bleeding per urethra and painful acute retention. Contrast imaging shows partial disruption of the posterior urethra. What is the most appropriate way to relieve his retention?",
+   "stem": "A 33-year-old man with a pelvic fracture has bleeding per urethra and painful acute retention. His retrograde urethrogram is shown. What is the most appropriate way to relieve his retention?",
    "correct": "Suprapubic cystostomy",
    "wrong": [
     {
      "t": "Urethral catheterisation",
-     "why": "A catheter can turn the partial injury into a complete one."
+     "why": "A catheter can turn a partial tear into a complete one."
     },
     {
      "t": "Immediate urethroplasty",
@@ -359,20 +411,28 @@
      "why": "A stent drains the kidney to the bladder; it does not empty a blocked bladder."
     }
    ],
-   "why": "The bladder must be emptied without touching the torn urethra, so it is drained from above by suprapubic cystostomy. Endoscopic realignment follows 2-10 days after the injury. Urethroplasty at 3-6 months is for cases where realignment fails.",
+   "why": "The contrast fills the front part of the urethra, then leaks into the tissues at the back part and does not fill the bladder normally. This is a posterior urethral injury. The bladder must be emptied without touching the torn urethra, so it is drained from above by suprapubic cystostomy. Endoscopic realignment follows 2-10 days after the injury; urethroplasty at 3-6 months is for failure.",
    "key": "Urethral injury: no urethral catheter; suprapubic cystostomy → realignment (2-10 days) → urethroplasty (3-6 months) if it fails.",
    "slides": [
+    55,
+    56,
     57
    ],
    "tag": "similar",
    "past": [
     "sh-urology-20"
    ],
-   "note": "EAU guidelines allow a gentle catheter attempt by experienced staff in selected cases, such as an unstable patient. For the exam, follow the slide: no urethral catheterisation."
+   "note": "EAU guidelines allow a gentle catheter attempt by experienced staff in selected cases, such as an unstable patient. For the exam, follow the slide: no urethral catheterisation.",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Retrograde urethrogram"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 16-year-old boy wakes at 3 a.m. with severe left testicular pain and vomiting. Two hours later the testis is swollen and very tender, and the epididymis is felt in front of it. Doppler ultrasound shows no blood flow in the left testis. What is the best next step?",
+   "stem": "A 16-year-old boy wakes at 3 a.m. with severe left testicular pain and vomiting. Two hours later the testis is swollen and very tender, and the epididymis is felt in front of it. Colour Doppler of the left testis is shown. What is the best next step?",
    "correct": "Emergency scrotal exploration",
    "wrong": [
     {
@@ -388,7 +448,7 @@
      "why": "Fixation is needed, but only as part of the emergency operation after detorsion."
     }
    ],
-   "why": "Sudden pain, an epididymis lying anterior to the testis and absent flow on Doppler indicate testicular torsion. The twisted artery causes ischaemia, then gangrene if treatment is delayed. The scrotum must be explored immediately.",
+   "why": "The Doppler shows no colour at all inside the testis, which means loss of blood flow. With sudden pain and an epididymis lying anterior to the testis, this is testicular torsion. The twisted artery causes ischaemia, then gangrene if treatment is delayed. The scrotum must be explored immediately.",
    "key": "Torsion: Doppler shows loss of flow; epididymo-orchitis: increased flow. Torsion = immediate exploration.",
    "slides": [
     59,
@@ -403,7 +463,13 @@
     "b12-p151c",
     "sh-urology-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s061a",
+     "cap": "Colour Doppler ultrasound of the left testis"
+    }
+   ]
   },
   {
    "n": 14,
@@ -464,7 +530,153 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 28-year-old man has severe right testicular pain with nausea and fever. The testis is swollen and very tender, and examination cannot separate the two likely causes. Colour Doppler of the painful testis is shown. What is the most appropriate treatment?",
+   "correct": "Antibiotic treatment",
+   "wrong": [
+    {
+     "t": "Bilateral orchiopexy",
+     "why": "Fixation prevents another torsion; the good blood flow here excludes torsion."
+    },
+    {
+     "t": "Surgical detorsion",
+     "why": "Untwisting is for torsion, where Doppler shows loss of flow in the testis."
+    },
+    {
+     "t": "Right orchiectomy",
+     "why": "Removal is for a black, gangrenous testis; this one has a rich blood supply."
+    }
+   ],
+   "why": "The Doppler shows many red and blue signals inside the testis, which means increased vascularity. This is acute epididymo-orchitis. It looks like torsion on examination because both give severe pain, tenderness, nausea and vomiting. Doppler ultrasound separates them, and epididymo-orchitis is treated with antibiotics.",
+   "key": "Painful testis: more colour on Doppler = epididymo-orchitis (antibiotics); no colour = torsion (explore now).",
+   "slides": [
+    61,
+    63
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p152b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s061b",
+     "cap": "Colour Doppler ultrasound of the right testis"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 64-year-old man who smokes has had painless total haematuria with small clots for three weeks. Urine culture is negative. A contrast film of his bladder is shown, and the red arrows mark an abnormal area. What is the most important next investigation?",
+   "correct": "Flexible cystoscopy",
+   "wrong": [
+    {
+     "t": "Repeat urine culture",
+     "why": "Culture looks for infection; it does not explain a mass-like defect in the bladder."
+    },
+    {
+     "t": "Retrograde urethrogram",
+     "why": "This is for a suspected urethral injury after trauma, not for a bladder lesion."
+    },
+    {
+     "t": "Renal function test",
+     "why": "This is useful in the work-up but cannot tell what the lesion in the bladder is."
+    }
+   ],
+   "why": "The arrows surround a dark area inside the white, contrast-filled bladder. This is a filling defect, where something takes the place of contrast. In a smoker with painless haematuria it must be taken as a bladder tumour until proved otherwise. Cystoscopy lets you see the lesion directly.",
+   "key": "Painless haematuria + bladder filling defect = suspect a tumour, look with cystoscopy.",
+   "slides": [
+    15,
+    16,
+    20,
+    21
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p154c-59",
+    "sh-urology-19"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Contrast film of the bladder"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 45-year-old man has right renal colic and now also has urinary frequency. Plain CT is shown, and the arrow marks a white spot. Where is the stone?",
+   "correct": "Lower right ureter",
+   "wrong": [
+    {
+     "t": "Lower left ureter",
+     "why": "The right side of the patient is on the left side of a CT picture."
+    },
+    {
+     "t": "Middle right ureter",
+     "why": "This part lies beside the lumbar spine; here the section passes through the hip bones and bladder."
+    },
+    {
+     "t": "Bladder cavity",
+     "why": "A stone in the bladder would lie inside the grey bladder, not outside its back wall."
+    }
+   ],
+   "why": "The large grey structure in the centre is the bladder. The stone lies just behind and beside it, on the right side of the patient, so it is in the lowest part of the right ureter. A stone here irritates the bladder, which explains the frequency.",
+   "key": "Lower ureteric stone = seen behind the bladder on CT, and gives bladder symptoms.",
+   "slides": [
+    6,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008b",
+     "cap": "Plain CT of the pelvis, axial section"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "During a difficult ureteroscopy for a left ureteric stone, the surgeon feels a sudden loss of resistance. Contrast is injected into the left ureter and the film is shown. What has happened to the ureter?",
+   "correct": "It is torn, and contrast leaks outside it",
+   "wrong": [
+    {
+     "t": "It is tied, and contrast stops at one point",
+     "why": "Ligation gives a sharp stop with no leak, typically after hysterectomy."
+    },
+    {
+     "t": "It is blocked by a stone, with no leak",
+     "why": "Contrast would stop at the stone or outline it, and stay inside the ureter."
+    },
+    {
+     "t": "It is intact, and contrast fills the kidney",
+     "why": "A normal film shows a thin ureter leading to cup-shaped calyces, not a shapeless pool."
+    }
+   ],
+   "why": "The film shows a large, shapeless white pool of contrast beside the spine, with no normal ureter or calyces above. The contrast has escaped into the retroperitoneum. This is avulsion of the ureter, an iatrogenic injury. When it is discovered during the operation, the treatment is immediate end-to-end anastomosis.",
+   "key": "Shapeless pool of contrast on ureterogram = torn ureter; sharp stop without a leak = tied ureter.",
+   "slides": [
+    37,
+    39,
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p154c-58"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039b",
+     "cap": "Retrograde ureterogram, left side"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 19
 }

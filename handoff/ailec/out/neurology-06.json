@@ -5,12 +5,12 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 20-year-old university student living in a dormitory returns from Umrah with fever and severe headache. Within six hours he becomes stuporous. He has neck stiffness, purple spots on the legs that do not blanch, and blood pressure of 82/48 mmHg. Which organism is most likely?",
+   "stem": "A 20-year-old university student living in a dormitory returns from Umrah with fever and severe headache. Within six hours he becomes stuporous. He has neck stiffness and a blood pressure of 82/48 mmHg. The skin of his legs is shown; the spots do not fade on pressure. Which organism is most likely?",
    "correct": "Neisseria meningitidis",
    "wrong": [
     {
      "t": "Haemophilus influenzae",
-     "why": "Most cases are in children under 5 years, usually after an ear or respiratory infection."
+     "why": "It affects older adults, alcoholics or splenectomized patients, and this type of rash is not typical."
     },
     {
      "t": "Listeria monocytogenes",
@@ -21,7 +21,7 @@
      "why": "It affects older adults, alcoholics or splenectomized patients, and a petechial rash is not typical."
     }
    ],
-   "why": "The clues are young age, crowded living, very rapid course, petechial or purpuric rash and shock. This is meningococcal meningitis. The rash is present in about half of the patients, and stupor can appear within hours.",
+   "why": "The picture shows many small red-purple spots (petechiae) on both legs. With young age, crowded living, a very rapid course and shock, this is meningococcal meningitis. The rash is present in about half of the patients, and stupor can appear within hours.",
    "key": "Young adult + crowding or Umrah + petechial rash + shock = meningococcus.",
    "slides": [
     7,
@@ -36,11 +36,17 @@
     "b3-p004e",
     "sh-neurology-14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Skin of the lower legs"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 19-year-old soldier is being treated for proven meningococcal meningitis. His roommate, who is 20 years old and healthy, shared the same small room with him for the last week. The roommate has no symptoms. What should the roommate receive?",
+   "stem": "A 19-year-old soldier has bacterial meningitis. The gram-negative organism from his CSF is shown. His roommate, who is 20 years old and healthy, shared the same small room with him for the last week and has no symptoms. What should the roommate receive?",
    "correct": "Single dose of ciprofloxacin",
    "wrong": [
     {
@@ -56,9 +62,10 @@
      "why": "Ampicillin can treat sensitive disease but does not clear the bacteria from the nasopharynx of contacts."
     }
    ],
-   "why": "People exposed to meningococcal meningitis need prophylaxis even when they feel well. Ciprofloxacin or rifampicin is used. A vaccine is also available for infants, for outbreaks and before travel to endemic areas.",
-   "key": "Close contact of meningococcal meningitis = ciprofloxacin (or rifampicin) prophylaxis.",
+   "why": "The picture shows cocci in pairs (diplococci). Gram-negative diplococci in the CSF are Neisseria meningitidis. People exposed to meningococcal meningitis need prophylaxis even when they feel well: ciprofloxacin or rifampicin. A vaccine is also available for infants, for outbreaks and before travel to endemic areas.",
+   "key": "Gram-negative diplococci = meningococcus: give close contacts ciprofloxacin (or rifampicin).",
    "slides": [
+    24,
     28
    ],
    "tag": "similar",
@@ -66,7 +73,13 @@
     "b3-p004c",
     "b3-p006a-2"
    ],
-   "note": "The slide lists both drugs as a single dose. In CDC guidance ciprofloxacin (or IM ceftriaxone) is a single dose, but rifampicin is given twice daily for 2 days. Where ciprofloxacin-resistant strains are found, another drug is used."
+   "note": "The slide lists both drugs as a single dose. In CDC guidance ciprofloxacin (or IM ceftriaxone) is a single dose, but rifampicin is given twice daily for 2 days. Where ciprofloxacin-resistant strains are found, another drug is used.",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Organism, scanning electron micrograph"
+    }
+   ]
   },
   {
    "n": 3,
@@ -102,7 +115,7 @@
   },
   {
    "n": 4,
-   "stem": "A 59-year-old woman on chemotherapy for lymphoma has fever and headache for three days. She now has ataxia, facial weakness and difficulty swallowing. CSF culture grows a gram-positive bacillus. Which antibiotic is the drug of choice?",
+   "stem": "A 59-year-old woman on chemotherapy for lymphoma has fever and headache for three days. She now has ataxia, facial weakness and difficulty swallowing. The Gram stain of the organism grown from her CSF is shown. Which antibiotic is the drug of choice?",
    "correct": "Ampicillin",
    "wrong": [
     {
@@ -118,8 +131,8 @@
      "why": "It is used as prophylaxis for contacts of meningococcal meningitis."
     }
    ],
-   "why": "Lymphoma, a gram-positive bacillus and ataxia with cranial nerve palsies (rhombencephalitis) point to Listeria monocytogenes. The treatment is ampicillin or penicillin G, with or without an aminoglycoside, for 14 to 21 days.",
-   "key": "Listeria: old, very young or immunosuppressed; rhombencephalitis; ampicillin.",
+   "why": "The Gram stain shows short purple rods, which are gram-positive bacilli. With lymphoma and with ataxia and cranial nerve palsies (rhombencephalitis), this is Listeria monocytogenes. The treatment is ampicillin or penicillin G, with or without an aminoglycoside, for 14 to 21 days.",
+   "key": "Gram-positive rods in CSF = Listeria (old, very young, immunosuppressed): ampicillin.",
    "slides": [
     21,
     22,
@@ -129,7 +142,13 @@
    "past": [
     "b3-p003c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Gram stain of the culture"
+    }
+   ]
   },
   {
    "n": 5,
@@ -327,7 +346,7 @@
   },
   {
    "n": 11,
-   "stem": "A 52-year-old man has fever, headache and neck stiffness since yesterday. He had a seizure in the ambulance. GCS is 11 and there is papilledema. Blood cultures have been taken. Which order of the next steps is correct?",
+   "stem": "A 52-year-old man has fever, headache and neck stiffness since yesterday. He is alert, with no seizures and no weakness. Both fundi are shown. Blood cultures have been taken. Which order of the next steps is correct?",
    "correct": "Antibiotics, then CT, then lumbar puncture",
    "wrong": [
     {
@@ -336,16 +355,17 @@
     },
     {
      "t": "Lumbar puncture, then antibiotics, then CT",
-     "why": "LP without imaging can cause herniation when papilledema and low GCS are present."
+     "why": "LP without imaging can cause herniation when the intracranial pressure is raised."
     },
     {
      "t": "Antibiotics, then lumbar puncture, then CT",
      "why": "Treatment is early, but CT must come before the LP in this patient."
     }
    ],
-   "why": "Seizure, reduced consciousness and papilledema suggest raised intracranial pressure, so CT must come before the LP. The antimicrobial treatment cannot wait for these tests. Blood cultures are taken quickly and empirical therapy starts at once; LP is done if the CT shows no contraindication.",
+   "why": "Both optic discs are swollen, with blurred margins and full veins: papilledema from raised intracranial pressure. CT must therefore come before the LP. The antimicrobial treatment cannot wait for these tests, so empirical therapy starts at once. LP is done if the CT shows no contraindication.",
    "key": "Seizure, low GCS, papilledema or focal signs: cultures, antibiotics, CT, then LP.",
    "slides": [
+    8,
     14,
     17,
     40
@@ -354,7 +374,13 @@
    "past": [
     "sh-neurology-10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Fundus photographs of both eyes"
+    }
+   ]
   },
   {
    "n": 12,
@@ -415,7 +441,13 @@
    "past": [
     "b3-p022a-56"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s016a",
+     "cap": "Lateral position; the arrows show the L3-L4 and L4-L5 spaces"
+    }
+   ]
   },
   {
    "n": 14,
@@ -500,7 +532,79 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A 24-year-old man has fever, headache and vomiting for one day. The doctor does the bedside test in the drawing; the dashed lines show the position before the test. Which sign is positive?",
+   "correct": "Brudzinski sign",
+   "wrong": [
+    {
+     "t": "Kernig sign",
+     "why": "Here the hip and knee are first bent to 90 degrees, and then straightening the knee is painful."
+    },
+    {
+     "t": "Babinski sign",
+     "why": "This is an upgoing big toe when the sole is stroked, from an upper motor neuron lesion."
+    },
+    {
+     "t": "Lhermitte sign",
+     "why": "This is an electric shock down the spine on neck flexion, without movement of the legs."
+    }
+   ],
+   "why": "The drawing shows that the examiner lifts the head (passive neck flexion), and the patient bends the hips and knees without wanting to. This is the Brudzinski sign. Together with the Kernig sign and neck stiffness it shows irritation of the meninges.",
+   "key": "Neck flexion makes hips and knees bend = Brudzinski; painful knee extension with bent hip = Kernig.",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Drawing of the bedside test"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s006b",
+     "cap": "Kernig and Brudzinski signs"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 36-year-old man has had headache, night sweats and low fever for five weeks. Today he is drowsy and has a squint. A smear with a special stain is shown, and the arrows mark the organisms. Which organism causes his disease?",
+   "correct": "Mycobacterium tuberculosis",
+   "wrong": [
+    {
+     "t": "Listeria monocytogenes",
+     "why": "Listeria is a short rod that stains purple with the Gram stain and gives an acute illness."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "why": "This is a tiny gram-negative coccobacillus that causes acute disease, mostly in small children."
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "why": "This is a gram-positive coccus in pairs, with an illness of hours to days."
+    }
+   ],
+   "why": "The smear shows thin pink-red rods on a blue background. These are acid-fast bacilli on Ziehl-Neelsen stain. With an illness of several weeks and a cranial nerve palsy, this is tuberculous meningitis.",
+   "key": "Red rods on blue background (Ziehl-Neelsen) + weeks of illness = tuberculous meningitis.",
+   "slides": [
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Smear with a special stain"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 18
 }

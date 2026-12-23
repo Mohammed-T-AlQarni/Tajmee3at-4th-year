@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 4-year-old unvaccinated boy was well this morning. Now he has a temperature of 39.8 °C, looks very ill, sits leaning forward and drools because swallowing hurts. He has soft inspiratory stridor and no cough. What is the most likely diagnosis?",
+   "stem": "A 4-year-old unvaccinated boy was well this morning. Now he has a temperature of 39.8 °C, looks very ill and has soft inspiratory stridor without cough. He refuses to swallow. His neck X-ray is shown. What is the most likely diagnosis?",
    "correct": "Acute epiglottitis",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This starts suddenly with choking and has no high fever or toxic look at the beginning."
     }
    ],
-   "why": "Sudden high fever, a toxic look, drooling and the tripod position are the picture of acute epiglottitis. It is a bacterial infection of the supraglottic area, classically by Haemophilus influenzae type b. The lateral neck X-ray shows the thumb sign.",
+   "why": "The arrow on the X-ray points to a thick, rounded epiglottis: the thumb sign. With sudden high fever, a toxic look and painful swallowing this is acute epiglottitis, a bacterial infection of the supraglottic area, classically by Haemophilus influenzae type b. In a typical case the child also drools and leans forward, and the airway comes before any X-ray.",
    "key": "Drooling + tripod + high fever + no cough = epiglottitis (Hib, thumb sign).",
    "slides": [
     22,
@@ -34,7 +34,19 @@
     "b3-p124d",
     "sh-ent-10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Lateral X-ray of the neck"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "A: normal epiglottis and larynx. B: swollen red epiglottis"
+    }
+   ]
   },
   {
    "n": 2,
@@ -69,7 +81,7 @@
   },
   {
    "n": 3,
-   "stem": "A 20-month-old boy had a runny nose for 2 days. Tonight he woke with a barking cough, hoarse voice and stridor when he cries. His temperature is 37.9 °C. He drinks well and has no drooling. A neck X-ray shows narrowing below the glottis like a steeple. What is the most likely cause?",
+   "stem": "A 20-month-old boy had a runny nose for 2 days. Tonight he woke with a hoarse voice and stridor when he cries. His temperature is 37.9 °C. He drinks well and has no drooling. His X-ray is shown. What is the most likely cause?",
    "correct": "Parainfluenza virus",
    "wrong": [
     {
@@ -85,7 +97,7 @@
      "why": "This is a risk factor for nasopharyngeal cancer and causes infectious mononucleosis, not croup."
     }
    ],
-   "why": "A cold followed at night by barking cough, hoarseness and stridor with mild fever is croup (laryngotracheobronchitis). The swelling is subglottic, which gives the steeple sign. Parainfluenza virus is the main cause; influenza, RSV and adenovirus are others.",
+   "why": "The X-ray shows the air column below the glottis narrowing to a point, like a steeple. A cold followed at night by hoarseness and stridor with mild fever is croup (laryngotracheobronchitis), usually with a barking cough. The swelling is subglottic. Parainfluenza virus is the main cause; influenza, RSV and adenovirus are others.",
    "key": "Croup = barking cough + mild fever + steeple sign, caused by parainfluenza virus.",
    "slides": [
     23,
@@ -96,7 +108,13 @@
     "b3-p116b-9",
     "sh-ent-11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Frontal X-ray of the neck and upper chest"
+    }
+   ]
   },
   {
    "n": 4,
@@ -130,7 +148,7 @@
   },
   {
    "n": 5,
-   "stem": "A 3-month-old boy has had noisy breathing in since the age of 5 weeks. It is louder when he lies on his back, sleeps or feeds, and softer when he lies prone. His cry is normal, he has no fever, and he is gaining weight well. What is the most likely diagnosis?",
+   "stem": "A 3-month-old boy has had noisy breathing in since the age of 5 weeks. It is louder when he sleeps or feeds. His cry is normal, he has no fever, and he is gaining weight well. The view of his larynx during inspiration is shown. What is the most likely diagnosis?",
    "correct": "Laryngomalacia",
    "wrong": [
     {
@@ -146,7 +164,7 @@
      "why": "This gives a weak cry or serious respiratory distress and does not improve in the prone position."
     }
    ],
-   "why": "Laryngomalacia is the most common cause of persistent stridor in infants. Soft supraglottic structures fall in during inspiration, so the noise is inspiratory and worse when supine, asleep or feeding. The cry is normal. Flexible laryngoscopy confirms it.",
+   "why": "The picture shows soft supraglottic tissue folding inwards over the airway, with only a small opening left. This is laryngomalacia, the most common cause of persistent stridor in infants. The noise is inspiratory and worse when supine, asleep or feeding, and the cry is normal. Flexible laryngoscopy confirms it.",
    "key": "Infant + inspiratory stridor from 4-6 weeks, worse supine, normal cry = laryngomalacia.",
    "slides": [
     16
@@ -155,7 +173,13 @@
    "past": [
     "b3-p121a-19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Flexible laryngoscopy during inspiration"
+    }
+   ]
   },
   {
    "n": 6,
@@ -188,7 +212,7 @@
   },
   {
    "n": 7,
-   "stem": "A 4-month-old girl has had increasing stridor for 3 weeks, worse when she cries. Her cry is clear. She has a raised bright red lesion on her chin. Direct laryngoscopy shows a reddish-blue mass below the vocal cords. Which drug is a suitable treatment?",
+   "stem": "A 4-month-old girl has had increasing stridor for 3 weeks, worse when she cries. Her cry is clear and she has no fever. She has a raised bright red lesion on her chin. Her laryngoscopy is shown. Which drug is a suitable treatment?",
    "correct": "Systemic propranolol",
    "wrong": [
     {
@@ -204,18 +228,24 @@
      "why": "This opens the small bronchi. The obstruction here is a mass in the subglottis."
     }
    ],
-   "why": "A reddish-blue subglottic mass with a skin haemangioma is a subglottic haemangioma. It grows at 3-6 months, and crying makes the obstruction worse because the veins fill. Options include systemic propranolol, steroids, laser and tracheostomy.",
+   "why": "The picture shows a smooth red mass bulging into the airway below the vocal cords. With a skin haemangioma, this is a subglottic haemangioma. It grows at 3-6 months, and crying makes the obstruction worse because the veins fill. Options include systemic propranolol, steroids, laser and tracheostomy.",
    "key": "Stridor from 3-6 months + skin haemangioma = subglottic haemangioma: propranolol.",
    "slides": [
     20
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Direct laryngoscopy; the arrow points to the lesion below the vocal cords"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 4-year-old boy was intubated for 3 weeks after a severe head injury. Two months after going home he has biphasic stridor and shortness of breath when running. He has no fever. Laryngoscopy shows normal moving vocal cords. Where is the narrowing most likely to be?",
+   "stem": "A 4-year-old boy was intubated for 3 weeks after a severe head injury. Two months after going home he has biphasic stridor and shortness of breath when running. He has no fever. His laryngoscopy is shown. Where is the narrowing?",
    "correct": "At the level of the cricoid",
    "wrong": [
     {
@@ -224,14 +254,14 @@
     },
     {
      "t": "At the level of the glottis",
-     "why": "The vocal cords are the glottis, and they are seen to be normal and moving."
+     "why": "The vocal cords are the glottis. In the picture they are open, and the narrow part lies below them."
     },
     {
      "t": "In the nasopharyngeal space",
      "why": "Obstruction here gives snoring (stertor), not biphasic stridor."
     }
    ],
-   "why": "Long intubation injures the mucosa and causes a scar, which gives acquired subglottic stenosis. The most common site is the cricoid cartilage, a complete ring and the narrowest part of a child's airway. Prevention is a small uncuffed tube and avoiding long intubation; treatment is dilatation or reconstruction.",
+   "why": "The vocal cords are open and look normal, but below them the airway is a small round hole. Long intubation injures the mucosa and causes a scar, which gives acquired subglottic stenosis. The most common site is the cricoid cartilage, a complete ring and the narrowest part of a child's airway. Prevention is a small uncuffed tube and avoiding long intubation; treatment is dilatation or reconstruction.",
    "key": "Stridor after prolonged intubation = subglottic stenosis at the cricoid.",
    "slides": [
     11,
@@ -241,7 +271,19 @@
    "past": [
     "sh-ent-09"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Laryngoscopy: view from above (left) and closer view (right)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017b",
+     "cap": "One treatment: widening the narrow segment with a balloon"
+    }
+   ]
   },
   {
    "n": 9,
@@ -276,7 +318,7 @@
   },
   {
    "n": 10,
-   "stem": "A 66-year-old man who smokes and drinks alcohol has had hoarseness for 7 months, painful swallowing and 9 kg weight loss. Laryngoscopy shows an irregular white mass on the left vocal cord, and a biopsy is taken. Which histology is most likely?",
+   "stem": "A 66-year-old man who smokes and drinks alcohol has had hoarseness for 7 months, painful swallowing and 9 kg weight loss. His laryngoscopy is shown, and a biopsy of the lesion is taken. Which histology is most likely?",
    "correct": "Squamous cell carcinoma",
    "wrong": [
     {
@@ -292,7 +334,7 @@
      "why": "Lymphoma can involve the tonsil or neck nodes, but it is rare on the vocal cord."
     }
    ],
-   "why": "Long hoarseness, odynophagia and weight loss in a smoker who drinks alcohol suggest laryngeal cancer. About 95% of head and neck cancers are squamous cell carcinomas. After biopsy, contrast CT shows the stage, and treatment depends on the site and stage.",
+   "why": "The picture shows an irregular white mass on one vocal cord. With long hoarseness, odynophagia and weight loss in a smoker who drinks alcohol, this suggests laryngeal cancer. About 95% of head and neck cancers are squamous cell carcinomas. After biopsy, contrast CT shows the stage, and treatment depends on the site and stage.",
    "key": "Head and neck cancer is squamous cell carcinoma in about 95%; smoking and alcohol are key risks.",
    "slides": [
     29,
@@ -302,7 +344,13 @@
    "past": [
     "b3-p121a-78"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Laryngoscopy: the vocal cords"
+    }
+   ]
   },
   {
    "n": 11,
@@ -331,7 +379,13 @@
    "past": [
     "b3-p121a-21"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s006a",
+     "cap": "Course of the recurrent laryngeal nerves beside the trachea, behind the thyroid"
+    }
+   ]
   },
   {
    "n": 12,
@@ -392,7 +446,13 @@
    "past": [
     "b3-p116c-14"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s029b",
+     "cap": "Vocal fold nodules: small swellings facing each other on both cords"
+    }
+   ]
   },
   {
    "n": 14,
@@ -426,7 +486,7 @@
   },
   {
    "n": 15,
-   "stem": "A 3-year-old boy had a throat infection last week. He now has spiking fever, drooling, a muffled voice and a stiff neck that he will not extend. The uvula is central and the tonsils are not enlarged. Lateral neck X-ray shows wide soft tissue in front of the vertebrae. What is the most likely diagnosis?",
+   "stem": "A 3-year-old boy had a throat infection last week. He now has spiking fever, a muffled voice and a stiff neck that he will not extend. The uvula is central and the tonsils are not enlarged. His neck X-ray is shown. What is the most likely diagnosis?",
    "correct": "Retropharyngeal abscess",
    "wrong": [
     {
@@ -442,15 +502,133 @@
      "why": "This gives swelling of the floor of the mouth and under the chin, usually from a tooth."
     }
    ],
-   "why": "Infection of the adenoids or nasopharynx can spread to the retropharyngeal lymph nodes, which form pus in young children. A stiff neck and wide prevertebral tissue are the main clues. The space reaches the mediastinum, so mediastinitis is feared. Treat with drainage, antibiotics and airway care.",
+   "why": "The X-ray shows very wide soft tissue between the vertebrae and the airway, which is pushed forward. Infection of the adenoids or nasopharynx can spread to the retropharyngeal lymph nodes, which form pus in young children. A stiff neck is another clue. The space reaches the mediastinum, so mediastinitis is feared. Treat with drainage, antibiotics and airway care.",
    "key": "Young child + fever + stiff neck + wide prevertebral tissue = retropharyngeal abscess.",
    "slides": [
     36
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Lateral X-ray of the neck; the arrows mark the back wall of the pharynx"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s036b",
+     "cap": "Compare with a normal child: the tissue in front of the vertebrae is much wider"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "The laryngoscopy of a healthy volunteer is shown. What is this person most likely doing at this moment?",
+   "correct": "Taking a deep breath in",
+   "wrong": [
+    {
+     "t": "Saying a long vowel sound",
+     "why": "In phonation the cords meet in the midline and vibrate."
+    },
+    {
+     "t": "Swallowing a sip of water",
+     "why": "In swallowing the larynx closes to protect the lower airways."
+    },
+    {
+     "t": "Lifting a very heavy box",
+     "why": "In heavy lifting the cords close to fix the chest."
+    }
+   ],
+   "why": "The two white vocal cords are wide apart and the tracheal rings are seen between them. The cords open like this in inspiration. They close for phonation, for protection of the lower airways and for fixation of the chest.",
+   "key": "Vocal cords: open to breathe, closed to speak, swallow and lift.",
+   "slides": [
+    7,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Laryngoscopy: normal vocal cords"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s007b",
+     "cap": "Left: cords closed. Right: cords open"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 61-year-old man who smokes 20 cigarettes a day and drinks alcohol has had a sore on the side of his tongue for 7 weeks. It has not healed after dental treatment. The lesion is shown. What is the most appropriate next step?",
+   "correct": "Biopsy from the lesion",
+   "wrong": [
+    {
+     "t": "Antifungal mouth gel",
+     "why": "Candida gives white patches that wipe off, not a single ulcer with a raised edge."
+    },
+    {
+     "t": "Topical steroid paste",
+     "why": "This is for aphthous ulcers, which are painful and heal within about two weeks."
+    },
+    {
+     "t": "Review after 3 months",
+     "why": "A persistent oral ulcer is a red flag. Waiting allows a cancer to spread."
+    }
+   ],
+   "why": "The picture shows a single ulcer with a raised white edge on the side of the tongue. An oral ulcer that does not heal is a red flag for head and neck cancer, mainly in people who smoke and drink alcohol. The work-up is a full ENT examination, biopsy and CT with contrast.",
+   "key": "Oral ulcer that does not heal + smoking or alcohol = biopsy.",
+   "slides": [
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Side of the tongue"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 57-year-old woman has had the device shown for 3 weeks after a long stay in intensive care. This morning she suddenly has severe difficulty in breathing, and no air passes through the tube. Before this her secretions were thick. What is the most likely cause?",
+   "correct": "Mucus plug in the tube",
+   "wrong": [
+    {
+     "t": "Vocal cord paralysis",
+     "why": "The tube opens below the vocal cords, so paralysed cords do not block it."
+    },
+    {
+     "t": "Acute epiglottitis",
+     "why": "Swelling above the glottis is bypassed by this tube."
+    },
+    {
+     "t": "Subglottic stenosis",
+     "why": "This is a slow scar at the cricoid. It does not block the tube suddenly."
+    }
+   ],
+   "why": "The picture shows a tracheostomy tube held by a neck strap. It opens into the trachea below the larynx, so problems above it do not stop the air. Chronic mucous plugging is a known risk, and an obstructed tube can cause death. Clear or change the tube at once.",
+   "key": "Tracheostomy + sudden breathing difficulty = blocked tube until excluded.",
+   "slides": [
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Front of the neck"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

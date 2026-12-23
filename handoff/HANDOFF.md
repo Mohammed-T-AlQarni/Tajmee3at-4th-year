@@ -31,7 +31,7 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 - `status.py` prints what is left and ready prompts for this job too.
 - Pictures without a second check are NOT in this public repo. Get the slides (section 3), run `python3 ailec/pics.py list <src folder>`, then `python3 ailec/pics.py redo <id>`, which makes them again from `ailec/recipes/<id>.txt`.
 - `tools/pub_checked.sh` keeps the last published version (`ailec/live/`) of every lecture that is changed but not checked, so publishing is always safe.
-- Never change a question's number `n`: students' saved answers depend on it. `ailec/order.json` keeps the option order of published questions.
+- Never change a question's number `n`: students' saved answers depend on it. `ailec/versions.json` keeps the published options: the builder gives a question a new revision (id ends in r2, r3) when its options change, so old saved answers disappear only there.
 
 ## 3. How to continue
 1. Run `status.py` (see above).

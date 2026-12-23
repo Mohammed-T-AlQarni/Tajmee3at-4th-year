@@ -91,7 +91,7 @@
   },
   {
    "n": 4,
-   "stem": "A 58-year-old man noticed a bright red patch on the white of his left eye this morning. He has no pain, discharge or trauma. Vision, pupil and fundus are normal, and his blood pressure is 128/78 mmHg. What is the best plan?",
+   "stem": "A 58-year-old man noticed the change shown in his eye this morning. He has no pain, discharge or trauma. Vision, pupil and fundus are normal, and his blood pressure is 128/78 mmHg. What is the best plan?",
    "correct": "Reassurance without treatment",
    "wrong": [
     {
@@ -107,7 +107,7 @@
      "why": "This is needed when a penetrating injury is suspected; there was no trauma here."
     }
    ],
-   "why": "A flat red patch with no pain and normal vision is a subconjunctival hemorrhage. It can be spontaneous or follow minor trauma or hypertension, so the blood pressure and fundus are checked. It resolves by itself.",
+   "why": "The photograph shows a flat, bright red patch under the conjunctiva with a sharp edge, and a normal cornea. With no pain and normal vision this is a subconjunctival hemorrhage. It can be spontaneous or follow minor trauma or hypertension, so the blood pressure and fundus are checked. It resolves by itself.",
    "key": "Subconjunctival hemorrhage: painless, normal vision = check BP and fundus, then reassure.",
    "slides": [
     7
@@ -117,11 +117,17 @@
     "b3-p134d",
     "sh-ophthalmology-13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 26-year-old carpenter worked without goggles and feels something in his eye. A small wood particle lies on the surface of the cornea. The rest of the eye has been examined and there is no intraocular foreign body. After anesthetic drops, what is used to remove the particle?",
+   "stem": "A 26-year-old carpenter worked without goggles and has had irritation of one eye since then. When the upper lid is everted, a small dark wood particle is seen on the conjunctiva. The rest of the eye has been examined and the cornea is normal. After anesthetic drops, what is the best tool for treatment?",
    "correct": "Moist cotton-tipped applicator",
    "wrong": [
     {
@@ -129,18 +135,19 @@
      "why": "Forceps are for a foreign body that is deeply embedded, not one on the surface."
     },
     {
-     "t": "Anterior chamber paracentesis",
-     "why": "This removes aqueous from inside the eye and is used in retinal artery occlusion."
+     "t": "Blade to remove loose epithelium",
+     "why": "Debridement is done for loose epithelium in a corneal abrasion."
     },
     {
-     "t": "Debridement of the epithelium",
-     "why": "This is done for loose epithelium in a corneal abrasion."
+     "t": "Needle for chamber paracentesis",
+     "why": "This removes aqueous from inside the eye and is used in retinal artery occlusion."
     }
    ],
-   "why": "The particle is superficial, so a moist cotton-tipped applicator is enough. The whole eye must first be examined to rule out an intraocular foreign body. After removal, give topical antibiotics, ointment and a cycloplegic, with or without a patch.",
+   "why": "This foreign body lies on the conjunctiva of the upper lid. It is superficial, so a moist cotton-tipped applicator is enough. The whole eye must first be examined to rule out an intraocular foreign body. After removal, give topical antibiotics, ointment and a cycloplegic, with or without a patch.",
    "key": "Superficial foreign body = moist cotton tip; deep = forceps; first rule out an intraocular one.",
    "slides": [
     8,
+    9,
     10
    ],
    "tag": "high-yield",
@@ -149,7 +156,7 @@
   },
   {
    "n": 6,
-   "stem": "A 30-year-old mother was scratched in the eye by her baby's fingernail. She has pain, tearing and photophobia. The cornea is clear with no infiltrate, and fluorescein shows a green stained area 3 mm wide. The anterior chamber is quiet. What is the best treatment?",
+   "stem": "A 30-year-old mother was scratched in the eye by her baby's fingernail. She has pain, tearing and photophobia. The cornea has no white infiltrate, and the anterior chamber is quiet. The eye after fluorescein drops is shown. What is the best treatment?",
    "correct": "Antibiotic ointment with cycloplegic",
    "wrong": [
     {
@@ -165,7 +172,7 @@
      "why": "This is for a ruptured globe, with a flat chamber or prolapsed tissue."
     }
    ],
-   "why": "Trauma followed by pain and a fluorescein-stained defect is a corneal abrasion. No infiltrate means there is no keratitis yet. Loose epithelium is removed, antibiotic prevents infection and the cycloplegic relieves pain; patching is optional.",
+   "why": "The picture shows a bright green stained area on the cornea: the epithelium is missing there. After trauma this is a corneal abrasion. No infiltrate means there is no keratitis yet. Loose epithelium is removed, antibiotic prevents infection and the cycloplegic relieves pain; patching is optional.",
    "key": "Corneal abrasion: fluorescein uptake; antibiotic + cycloplegic, no steroid.",
    "slides": [
     11,
@@ -173,11 +180,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "Eye after fluorescein, blue light"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 17-year-old boy from the Eastern Province was hit in the eye by a football. Vision is reduced, and a level of blood fills one third of the anterior chamber. The eye pressure is 31 mmHg. Which blood disorder must be ruled out, because it changes the decision for early surgical wash-out?",
+   "stem": "A 17-year-old boy from the Eastern Province was hit in the eye by a football. Vision is reduced, and the eye is shown. The eye pressure is 31 mmHg. Which blood disorder must be ruled out, because it changes the decision for early surgery?",
    "correct": "Sickle cell anemia",
    "wrong": [
     {
@@ -193,7 +206,7 @@
      "why": "It causes hemolysis but it is not an indication for wash-out of the blood."
     }
    ],
-   "why": "Blood in the anterior chamber after blunt trauma is a hyphema, usually from a tear in the anterior face of the ciliary body. Sickle cell anemia must be ruled out, and it is one of the indications for surgical wash-out. Sickled cells block the outflow of aqueous, and the optic nerve is easily damaged by the pressure.",
+   "why": "The photograph shows a level of blood in the lower part of the anterior chamber: a hyphema. After blunt trauma it usually comes from a tear in the anterior face of the ciliary body. Sickle cell anemia must be ruled out, and it is one of the indications for surgical wash-out. Sickled cells block the outflow of aqueous, and the optic nerve is easily damaged by the pressure.",
    "key": "Hyphema: always check for sickle cell; it lowers the threshold for surgical wash-out.",
    "slides": [
     13,
@@ -204,11 +217,17 @@
    "past": [
     "b3-p139b-63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 34-year-old man was injured while cutting wire. Vision is hand motion. The pupil is pulled to one side like a teardrop, brown tissue comes out of a corneal wound and the anterior chamber is flat. What is the correct initial management?",
+   "stem": "A 34-year-old man was injured while cutting wire one hour ago. Vision is hand motion, and the eye is shown. He is in pain and vomits once. What is the correct initial management?",
    "correct": "Eye shield and prepare for surgery",
    "wrong": [
     {
@@ -224,7 +243,7 @@
      "why": "Irrigation for 30 minutes is for chemical burns, not for an open wound."
     }
    ],
-   "why": "A distorted pupil, prolapsed iris and flat anterior chamber mean a ruptured globe. Put a shield over the eye and never a patch. Give tetanus prophylaxis, IV antibiotics, pain relief and antiemetics, consider CT, and ask about the last meal. Delay of the repair increases the risk of endophthalmitis.",
+   "why": "The photograph shows a pupil pulled to one side like a teardrop and brown iris tissue coming out of a wound at the edge of the cornea. This is a ruptured globe. Put a shield over the eye and never a patch. Give tetanus prophylaxis, IV antibiotics, pain relief and antiemetics, consider CT, and ask about the last meal. Delay of the repair increases the risk of endophthalmitis.",
    "key": "Open globe: shield, NOT patch; tetanus, IV antibiotics, fasting, early repair.",
    "slides": [
     16,
@@ -235,11 +254,17 @@
     "sh-ophthalmology-11",
     "b3-p139b-64"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 28-year-old man with chronic low back stiffness that is worse in the morning has a painful red left eye with photophobia. Redness is strongest around the cornea, and the slit lamp shows cells and flare. The iris is stuck to the lens at two points. What is the first-line treatment?",
+   "stem": "A 28-year-old man with chronic low back stiffness that is worse in the morning has a painful red left eye with photophobia. Redness is strongest around the cornea. The eye after a dilating drop is shown. What is the first-line treatment?",
    "correct": "Topical steroid with cycloplegic",
    "wrong": [
     {
@@ -255,8 +280,8 @@
      "why": "This is for acute angle closure, with a shallow chamber and very high pressure."
     }
    ],
-   "why": "Ciliary flush, photophobia, cells and flare and posterior synechiae mean anterior uveitis (iritis). The back stiffness suggests an HLA-B27 disease as the cause. Topical steroid treats the inflammation, and the cycloplegic relieves pain and prevents synechiae. The cause and any secondary glaucoma are also treated.",
-   "key": "Cells + flare + ciliary flush = iritis: topical steroid + cycloplegic, then look for the cause.",
+   "why": "The photograph shows an irregular pupil: the iris is stuck to the lens on one side (posterior synechiae). With ciliary flush and photophobia this is anterior uveitis (iritis). The back stiffness suggests an HLA-B27 disease as the cause. Topical steroid treats the inflammation, and the cycloplegic relieves pain and prevents synechiae.",
+   "key": "Ciliary flush + cells and flare + posterior synechiae = iritis: topical steroid + cycloplegic, then look for the cause.",
    "slides": [
     19,
     20,
@@ -267,11 +292,17 @@
     "b3-p136a-6",
     "g1-p007a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Clinical photograph, eye after a dilating drop"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 62-year-old woman has severe right eye pain, headache and vomiting since last evening. The eye is red, the pupil is mid-dilated and does not react, and the anterior chamber is shallow. The pressure falls from 58 to 20 mmHg after drops and IV medicine. Which procedure is needed next?",
+   "stem": "A 62-year-old woman has had severe right eye pain, headache and vomiting since last evening. The eye is shown; the pupil does not react to light. The pressure falls from 58 to 20 mmHg after drops and IV medicine. Which procedure is needed next?",
    "correct": "Laser peripheral iridotomy",
    "wrong": [
     {
@@ -287,7 +318,7 @@
      "why": "This is for loose epithelium in a corneal abrasion."
     }
    ],
-   "why": "Pain, vomiting, a fixed mid-dilated pupil and a shallow chamber mean acute angle-closure glaucoma. Emergency drops and oral or IV drugs lower the pressure first. The laser then makes a small hole in the iris so that aqueous can pass and the angle opens again.",
+   "why": "The photograph shows a red eye, a hazy cornea and a mid-dilated pupil. With pain, vomiting and very high pressure this is acute angle-closure glaucoma. Emergency drops and oral or IV drugs lower the pressure first. The laser then makes a small hole in the iris so that aqueous can pass and the angle opens again.",
    "key": "Acute angle closure: lower the IOP with medicine, then laser peripheral iridotomy.",
    "slides": [
     23
@@ -297,11 +328,23 @@
     "b3-p134e",
     "b3-p136a-7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Clinical photograph, right eye"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s023b",
+     "cap": "The same picture with the signs labelled"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 22-year-old student swims in her contact lenses. She has severe pain, photophobia and reduced vision in one eye for two days. There is a white infiltrate in the cornea and a white fluid level in the anterior chamber. What should be done before the first antibiotic drop?",
+   "stem": "A 22-year-old student swims in her contact lenses. She has had severe pain, photophobia and reduced vision in one eye for two days. The eye is shown. What should be done before the first antibiotic drop?",
    "correct": "Corneal scrape for stain and culture",
    "wrong": [
     {
@@ -317,7 +360,7 @@
      "why": "This is the priority in angle closure, which has a shallow chamber and hazy cornea without a white infiltrate."
     }
    ],
-   "why": "Contact lens wear with pain, a corneal infiltrate and hypopyon is microbial keratitis, an ocular emergency. Bacteria are the usual cause, and fungi or acanthamoeba are possible. The cornea is scraped for stain and culture, then topical antibiotics are started at once.",
+   "why": "The photograph shows a white infiltrate in the cornea and a white fluid level in the anterior chamber (hypopyon). In a contact lens wearer this is microbial keratitis, an ocular emergency. Bacteria are the usual cause, and fungi or acanthamoeba are possible. The cornea is scraped for stain and culture, then topical antibiotics are started at once.",
    "key": "Contact lens + infiltrate + hypopyon = microbial keratitis: scrape, then topical antibiotics.",
    "slides": [
     24,
@@ -331,7 +374,13 @@
     "sh-ophthalmology-12",
     "b3-p136a-8"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
   },
   {
    "n": 12,
@@ -396,7 +445,7 @@
   },
   {
    "n": 14,
-   "stem": "A 38-year-old woman who smokes and takes oral contraceptive pills wakes with painless blurred vision in the left eye. The fundus shows hemorrhages in all four quadrants, dilated veins and a swollen disc. The right eye is normal. What is the diagnosis?",
+   "stem": "A 38-year-old woman who smokes and takes oral contraceptive pills wakes with painless blurred vision in the left eye. The left fundus is shown. The right eye is normal. What is the diagnosis?",
    "correct": "Central retinal vein occlusion",
    "wrong": [
     {
@@ -412,7 +461,7 @@
      "why": "This has new vessels, usually in both eyes, in a patient with diabetes."
     }
    ],
-   "why": "Diffuse hemorrhages in all quadrants with disc edema and painless loss of vision mean central retinal vein occlusion. Smoking and oral contraceptives are causes, together with hypertension, diabetes, hypercoagulable states and glaucoma. Treat the underlying cause and lower the eye pressure.",
+   "why": "The photograph shows hemorrhages in all parts of the retina, dilated tortuous veins and a swollen disc. With painless loss of vision this is central retinal vein occlusion. Smoking and oral contraceptives are causes, together with hypertension, diabetes, hypercoagulable states and glaucoma. Treat the underlying cause and lower the eye pressure.",
    "key": "Blood in all four quadrants = CRVO; white retina with a cherry red spot = CRAO.",
    "slides": [
     30
@@ -422,11 +471,17 @@
     "b3-p133a-5",
     "b3-p134a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Fundus photograph, left eye"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 45-year-old man with high myopia sees flashes and many floaters. Today a dark curtain covers part of his right visual field. The fundus shows a horseshoe-shaped tear, with a grey raised retina and fluid behind it. What is the diagnosis?",
+   "stem": "A 45-year-old man with high myopia sees flashes and many floaters. Today a dark curtain covers part of his visual field. The fundus is shown; the single line on the left points to a red spot. What is the diagnosis?",
    "correct": "Rhegmatogenous detachment",
    "wrong": [
     {
@@ -442,7 +497,7 @@
      "why": "The choroid is lifted together with the retina, and there is no retinal tear."
     }
    ],
-   "why": "Flashes, floaters and a curtain over the field are the classic symptoms of retinal detachment. A break in the retina lets fluid pass behind it, which defines the rhegmatogenous type. In tractional and exudative detachment the retina is not broken.",
+   "why": "The picture shows raised yellowish folds of retina and a red horseshoe-shaped tear. Flashes, floaters and a curtain over the field are the classic symptoms of retinal detachment. A break in the retina lets fluid pass behind it, which defines the rhegmatogenous type. In tractional and exudative detachment the retina is not broken.",
    "key": "Flashes + floaters + curtain = RD; tear present = rhegmatogenous.",
    "slides": [
     31,
@@ -454,11 +509,23 @@
     "g1-p004c",
     "sh-ophthalmology-16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Fundus photograph"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s032b",
+     "cap": "The same picture with labels"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 64-year-old man with diabetes and hypertension woke with loss of the lower half of vision in his left eye. There is no pain, also with eye movement, and it is the same after three days. The disc is swollen with small splinter hemorrhages. ESR is normal. What is the diagnosis?",
+   "stem": "A 64-year-old man with diabetes and hypertension woke with loss of the lower half of vision in one eye. There is no pain, also with eye movement, and it is the same after three days. The optic disc is shown. ESR is normal. What is the diagnosis?",
    "correct": "Anterior ischemic optic neuropathy",
    "wrong": [
     {
@@ -474,7 +541,7 @@
      "why": "This gives flashes, floaters and a spreading curtain, with a raised retina."
     }
    ],
-   "why": "Sudden, painless, non-progressive loss of vision in one eye with an altitudinal field defect is anterior ischemic optic neuropathy. Diabetes, hypertension and hyperlipidemia are the usual background. The swollen disc later becomes pale. The normal ESR makes giant cell arteritis unlikely.",
+   "why": "The photograph shows a swollen, hyperemic disc with blurred margins and small hemorrhages near it. Sudden, painless, non-progressive loss of vision in one eye with an altitudinal field defect is anterior ischemic optic neuropathy. Diabetes, hypertension and hyperlipidemia are the usual background. The normal ESR makes giant cell arteritis unlikely.",
    "key": "Older vascular patient + painless + altitudinal defect + swollen disc = AION.",
    "slides": [
     34,
@@ -485,8 +552,160 @@
     "b3-p136a-9",
     "b3-p139b-60"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Fundus photograph, optic disc"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s035b",
+     "cap": "The same disease later: the disc has become pale"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 36-year-old worker had a severe alkali burn of one eye eight months ago. Now the eye does not move fully to the side. The inner surface of the eye and lids is shown. Which late complication is this?",
+   "correct": "Conjunctival bands",
+   "wrong": [
+    {
+     "t": "Corneal scarring",
+     "why": "This makes the cornea white and opaque and reduces vision, but it does not limit movement."
+    },
+    {
+     "t": "Eyelid deformity",
+     "why": "This changes the position of the lid edge and lashes."
+    },
+    {
+     "t": "Posterior synechiae",
+     "why": "These join the iris to the lens inside the eye, as in iritis."
+    }
+   ],
+   "why": "The photograph shows bands of conjunctiva that join the eyeball to the eyelids. These bands (symblepharon) hold the eye and limit its movement. Conjunctival bands, eyelid deformities and corneal scarring are the late complications of severe chemical injuries.",
+   "key": "Severe chemical burn, late: conjunctival bands, lid deformities, corneal scar.",
+   "slides": [
+    6
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Clinical photograph, inner corner of the eye"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 33-year-old man has had pain and tearing of one eye for two days, since he used a grinding machine without goggles. The eye is shown. The cornea has no infiltrate. What is the brown ring around the small dark spot?",
+   "correct": "Rust from a metallic particle",
+   "wrong": [
+    {
+     "t": "Copper from a systemic disease",
+     "why": "This gives a brown-green ring at the edge of the whole cornea, on both sides."
+    },
+    {
+     "t": "Blood staining of the cornea",
+     "why": "This is a complication of a large hyphema with high pressure."
+    },
+    {
+     "t": "Pigment from the torn iris",
+     "why": "This is seen with a wound of the globe and a distorted pupil."
+    }
+   ],
+   "why": "The photograph shows a tiny foreign body in the cornea with a brown ring around it. Metallic foreign bodies often leave a rust ring in the surrounding cornea. An intraocular foreign body must be ruled out first; then the particle is removed and topical antibiotics are given.",
+   "key": "Metal grinding + brown corneal ring = rust ring.",
+   "slides": [
+    8,
+    9,
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s009b",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 29-year-old man with recurrent painful mouth and genital ulcers has eye pain, photophobia and blurred vision. The cornea is clear. The eye is shown. What is the name of the sign in the lower part of the anterior chamber?",
+   "correct": "Hypopyon",
+   "wrong": [
+    {
+     "t": "Hyphema",
+     "why": "This is a level of blood, red or dark, usually after blunt trauma."
+    },
+    {
+     "t": "Fibrin clot",
+     "why": "This is a grey-white web or plug in front of the pupil, not a flat level."
+    },
+    {
+     "t": "Iris nodules",
+     "why": "These are small raised spots on the iris, often at the pupil edge."
+    }
+   ],
+   "why": "The photograph shows a flat white level at the bottom of the anterior chamber. This is a hypopyon, a layer of white inflammatory cells. The ulcers suggest Behcet disease, which causes anterior uveitis. The other cause to remember is microbial keratitis, where the cornea has an infiltrate.",
+   "key": "White level = hypopyon; red level = hyphema.",
+   "slides": [
+    19,
+    21,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "g1-p007a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Clinical photograph, eye"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 66-year-old woman with hypertension lost part of her vision suddenly and without pain, first in one eye and a year later in the other. The visual fields of both eyes are shown. Which type of field defect is this?",
+   "correct": "Altitudinal defect",
+   "wrong": [
+    {
+     "t": "Bitemporal hemianopia",
+     "why": "This is loss of the outer half in both eyes, from pressure on the optic chiasm."
+    },
+    {
+     "t": "Homonymous hemianopia",
+     "why": "This is loss of the same side in both eyes, from a lesion behind the chiasm."
+    },
+    {
+     "t": "Central scotoma",
+     "why": "This is a dark area in the centre, as in macular disease or optic neuritis."
+    }
+   ],
+   "why": "The fields show a dark upper half and a nearly normal lower half, with the border on the horizontal line. Loss of the upper or lower half is an altitudinal defect. It is typical of anterior ischemic optic neuropathy, together with sudden painless loss of vision and reduced colour vision.",
+   "key": "Horizontal border = altitudinal = AION; vertical border = hemianopia.",
+   "slides": [
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p136a-9"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Automated visual field test, both eyes"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 20
 }

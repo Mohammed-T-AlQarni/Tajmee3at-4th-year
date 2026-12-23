@@ -458,7 +458,118 @@
     "b3-p039b-24"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 51-year-old man has had epigastric pain for 2 months and refuses endoscopy. A barium meal is done instead, and one view is shown. What does the arrow mark?",
+   "correct": "Benign ulcer crater",
+   "wrong": [
+    {
+     "t": "Fungating gastric mass",
+     "why": "A mass grows into the lumen and pushes the barium away, so it is a dark filling defect with an irregular edge."
+    },
+    {
+     "t": "Submucosal leiomyoma",
+     "why": "This is a smooth, round filling defect. It is dark, unless its surface has a small central ulcer."
+    },
+    {
+     "t": "Pedunculated gastric polyp",
+     "why": "This is a round, dark filling defect on a stalk inside the barium."
+    }
+   ],
+   "why": "The X-ray shows a round white pocket of barium outside the line of the lumen, with folds that run toward its edge. This is barium filling an ulcer crater. Regular folds that reach the crater favor a benign ulcer. A barium meal can show the crater in the stomach or duodenum, but endoscopy is still needed to confirm it and take biopsies.",
+   "key": "Barium: ulcer = white pocket (added barium) with radiating folds; tumor or polyp = dark filling defect.",
+   "slides": [
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Barium meal, spot view"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 62-year-old woman has had upper abdominal pain, poor appetite and a 3 kg weight loss for 6 weeks. Her barium meal is shown. What is the most appropriate next step?",
+   "correct": "Upper GI endoscopy with biopsies",
+   "wrong": [
+    {
+     "t": "Repeat barium meal in 8 weeks",
+     "why": "Barium shows only the outline. It cannot tell a benign from a malignant ulcer, and the wait could delay a cancer diagnosis."
+    },
+    {
+     "t": "Urgent repair of a perforation",
+     "why": "A perforation gives sudden pain, a rigid abdomen and leak of contrast. The folds here run to a contained crater."
+    },
+    {
+     "t": "Antacids without further tests",
+     "why": "This would hide the symptoms. Weight loss at this age needs a tissue diagnosis."
+    }
+   ],
+   "why": "The film shows folds of mucosa that run like the spokes of a wheel to one small white point, which is barium in an ulcer. Endoscopy is recommended to confirm peptic ulcer disease. It shows the ulcer directly and allows biopsies for cancer and for H. pylori, which matters more with her age and weight loss.",
+   "key": "Ulcer on barium = confirm with endoscopy; every gastric ulcer needs biopsy.",
+   "slides": [
+    38,
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p036a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Barium meal, spot view"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "The diagram shows a gastric parietal cell. Its receptors for histamine, acetylcholine and gastrin all act through the structure covered by the dark box. Which drug blocks this structure directly?",
+   "correct": "Omeprazole",
+   "wrong": [
+    {
+     "t": "Famotidine",
+     "why": "This blocks the histamine H2 receptor at the base of the cell. Acetylcholine and gastrin can still stimulate acid."
+    },
+    {
+     "t": "Misoprostol",
+     "why": "This acts on the prostaglandin receptor at the base of the cell and lowers cAMP."
+    },
+    {
+     "t": "Sucralfate",
+     "why": "This coats the ulcer crater. It does not act on the parietal cell."
+    }
+   ],
+   "why": "The covered structure is the H+/K+ ATPase, the proton pump on the side of the lumen. It is the last common step of acid secretion for all three stimuli. PPIs such as omeprazole block it, so they reduce acid more than drugs that block a single receptor.",
+   "key": "PPI blocks the H+/K+ ATPase, the final common step of acid secretion; H2 blockers block only one receptor.",
+   "slides": [
+    7,
+    53
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Diagram of a parietal cell"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s007b",
+     "cap": "The same diagram with the covered part shown"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

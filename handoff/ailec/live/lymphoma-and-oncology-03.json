@@ -38,7 +38,7 @@
   },
   {
    "n": 2,
-   "stem": "A 24-year-old woman has a painless supraclavicular node and a mediastinal mass. Excisional biopsy shows large cells with two nuclei and prominent nucleoli (owl-eye appearance), among many inflammatory cells. Which marker pattern do you expect on these large cells?",
+   "stem": "A 24-year-old woman has a painless supraclavicular node and a mediastinal mass. The excisional biopsy of the node is shown. Which marker pattern do you expect on the large cell in the center?",
    "correct": "CD30 positive, often CD15 positive",
    "wrong": [
     {
@@ -54,7 +54,7 @@
      "why": "These are T-cell markers, seen in T-cell lymphoma."
     }
    ],
-   "why": "Large bilobed owl-eye cells in an inflammatory background are Reed-Sternberg cells, the hallmark of classical Hodgkin lymphoma. They typically express CD30 and often CD15. They come from germinal-center B cells but do not usually show CD45.",
+   "why": "The picture shows a very large cell with two nuclei and prominent nucleoli (owl-eye appearance) among small inflammatory cells. This is a Reed-Sternberg cell, the hallmark of classical Hodgkin lymphoma. It typically expresses CD30 and often CD15, and it does not usually show CD45.",
    "key": "Reed-Sternberg cell of classical Hodgkin: CD30+, CD15+ (often), CD45 negative.",
    "slides": [
     40,
@@ -66,7 +66,13 @@
     "b4-p075c",
     "pr-path4-p082-q75"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Lymph node biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 3,
@@ -163,26 +169,27 @@
   },
   {
    "n": 6,
-   "stem": "A 29-year-old man has classical Hodgkin lymphoma proven by excisional biopsy. He has a normal blood count and normal renal function. Which imaging test is best for baseline staging and for later assessment of response?",
+   "stem": "A 29-year-old man has classical Hodgkin lymphoma proven by excisional biopsy. The scan shown is done before treatment, and it will be repeated to assess the response. Which type of scan is this?",
    "correct": "PET-CT",
    "wrong": [
     {
+     "t": "Whole-body MRI",
+     "why": "MRI gives grey images without a color layer of glucose uptake, and it is not the standard staging test."
+    },
+    {
      "t": "Contrast CT",
-     "why": "It shows size and position, and is used if PET-CT is not available."
+     "why": "This shows size and position in grey only. It is used if PET-CT is not available."
     },
     {
      "t": "Bone scan",
-     "why": "This looks for bone metastases of solid cancers, not for lymphoma."
-    },
-    {
-     "t": "Whole-body MRI",
-     "why": "This is not the standard staging test for Hodgkin lymphoma."
+     "why": "This shows the whole skeleton in front and back views. It looks for bone metastases of solid cancers."
     }
    ],
-   "why": "PET-CT joins anatomy with FDG uptake, so it shows active disease in normal-sized nodes, spleen and marrow. It is used for baseline staging in most patients, and again during and at the end of treatment.",
+   "why": "The picture has CT anatomy in grey with a colored layer on top that shows glucose (FDG) uptake. The active mediastinal mass is bright red. PET-CT finds active disease also in normal-sized nodes, spleen and marrow. It is used for baseline staging and again during and at the end of treatment.",
    "key": "FDG-avid lymphoma (Hodgkin, DLBCL): PET-CT for staging and response.",
    "slides": [
     34,
+    43,
     44,
     46
    ],
@@ -190,11 +197,17 @@
    "past": [
     "pr-rad4-p044-q61"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043c",
+     "cap": "Axial image of the chest"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 9-year-old boy has an abdominal mass that has doubled in size within a week. Biopsy shows sheets of medium-sized cells with many pale macrophages between them, giving a starry-sky pattern. Which genetic change drives this tumour?",
+   "stem": "A 9-year-old boy has an abdominal mass that has doubled in size within a week. The biopsy is shown. Which genetic change drives this tumour?",
    "correct": "MYC rearrangement",
    "wrong": [
     {
@@ -210,7 +223,7 @@
      "why": "This is t(9;22), found in chronic myeloid leukaemia."
     }
    ],
-   "why": "A very fast-growing abdominal mass with a starry-sky pattern is Burkitt lymphoma. It is a highly aggressive mature B-cell lymphoma driven by MYC. The pale macrophages are eating dead tumour cells.",
+   "why": "The biopsy shows sheets of medium-sized dark cells with many pale macrophages between them: the starry-sky pattern. With such fast growth this is Burkitt lymphoma, a highly aggressive mature B-cell lymphoma driven by MYC. The pale macrophages are eating dead tumour cells.",
    "key": "Burkitt = MYC + starry sky + very fast growth + very high tumour lysis risk.",
    "slides": [
     54,
@@ -220,7 +233,13 @@
    "past": [
     "pr-path4-p041-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Biopsy of the mass, H&E stain"
+    }
+   ]
   },
   {
    "n": 8,
@@ -461,7 +480,79 @@
     "b4-p077c"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 26-year-old woman has had a dry cough, severe itching and night sweats for three months. There is a painless rubbery node above the left clavicle. Her chest X-ray and CT are shown. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s043b",
+     "cap": "Chest CT, axial view"
+    }
+   ],
+   "correct": "Hodgkin lymphoma",
+   "wrong": [
+    {
+     "t": "Pulmonary sarcoidosis",
+     "why": "This gives enlarged hilar nodes on both sides that are fairly symmetrical, not one bulky mass in front."
+    },
+    {
+     "t": "Retrosternal goitre",
+     "why": "This extends down from the neck, moves the trachea and does not cause night sweats or a rubbery node."
+    },
+    {
+     "t": "Lung carcinoma",
+     "why": "This is rare at this age, and the mass would start in the lung or hilum and not in the anterior mediastinum."
+    }
+   ],
+   "why": "The X-ray shows a wide upper mediastinum with a lobulated left border (arrow). CT shows a large soft-tissue mass in the anterior mediastinum. In a young adult with a supraclavicular node, itching and B symptoms this suggests classical Hodgkin lymphoma. Excisional biopsy of the node confirms it.",
+   "key": "Young adult + anterior mediastinal mass + painless supraclavicular node ± itching = think of Hodgkin lymphoma.",
+   "slides": [
+    40,
+    43
+   ],
+   "tag": "high-yield",
+   "n": 16,
+   "past": [],
+   "note": ""
+  },
+  {
+   "stem": "A 30-year-old woman has a mediastinal mass and cervical nodes. Reed-Sternberg cells that are CD30 positive are found in the node. A low-power view of the same biopsy is shown. Which subtype of classical Hodgkin lymphoma is this?",
+   "pics": [
+    {
+     "f": "s042c",
+     "cap": "Lymph node biopsy, H&E stain, low power"
+    }
+   ],
+   "correct": "Nodular sclerosis",
+   "wrong": [
+    {
+     "t": "Mixed cellularity",
+     "why": "Many types of inflammatory cells fill the node, but there are no broad collagen bands."
+    },
+    {
+     "t": "Lymphocyte-rich",
+     "why": "Small lymphocytes dominate the background, without broad collagen bands."
+    },
+    {
+     "t": "Lymphocyte-depleted",
+     "why": "This is a rare aggressive type with few lymphocytes and many abnormal cells, without this nodular structure."
+    }
+   ],
+   "why": "Broad pink bands of collagen divide the node into round dark nodules. This is nodular sclerosis, the most common subtype, which is typical of young adults with a mediastinal mass. The subtype is descriptive: stage and risk group decide the first-line treatment.",
+   "key": "Classical Hodgkin with collagen bands and nodules = nodular sclerosis. Stage matters more than subtype for treatment.",
+   "slides": [
+    41,
+    42
+   ],
+   "tag": "high-yield",
+   "n": 17,
+   "past": [],
+   "note": ""
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

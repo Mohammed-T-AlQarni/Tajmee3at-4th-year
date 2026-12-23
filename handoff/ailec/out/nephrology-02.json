@@ -69,23 +69,23 @@
   },
   {
    "n": 3,
-   "stem": "A 34-year-old man is found on the floor 2 days after a drug overdose. His thighs are swollen. Creatinine is 5.8 mg/dL and creatine kinase is 62,000 U/L. The dipstick shows 3+ blood, but no red cells are seen. What will urine microscopy most likely show?",
+   "stem": "A 34-year-old man is found on the floor 2 days after a drug overdose. His thighs are swollen. Creatinine is 5.8 mg/dL and creatine kinase is 62,000 U/L. The dipstick shows 3+ blood. The urine sediment is shown. What does it show?",
    "correct": "Muddy brown granular casts",
    "wrong": [
     {
-     "t": "Tightly packed red cell casts",
-     "why": "These mean glomerulonephritis. No red cells were seen; the dipstick is reacting to myoglobin."
+     "t": "Fatty casts with fat droplets",
+     "why": "These have clear round droplets of different sizes and are seen in nephrotic syndrome."
     },
     {
      "t": "White blood cell casts",
-     "why": "These point to interstitial nephritis or pyelonephritis, not muscle breakdown."
+     "why": "These contain round cells with nuclei and point to interstitial nephritis or pyelonephritis."
     },
     {
-     "t": "Fatty casts with oval bodies",
-     "why": "These are seen in nephrotic syndrome with heavy proteinuria."
+     "t": "Tightly packed red cell casts",
+     "why": "These are full of small round red cells and mean glomerulonephritis. Here the dipstick reacts to myoglobin."
     }
    ],
-   "why": "This is rhabdomyolysis: very high creatine kinase, and a dipstick positive for blood without red cells because of myoglobin. The slides list it as a cause of acute tubular necrosis. The typical sediment of ATN is muddy brown granular casts.",
+   "why": "The sediment is full of dark brown, coarse, rod-shaped casts: muddy brown granular casts. They are typical of acute tubular necrosis. The cause here is rhabdomyolysis, with very high creatine kinase and a dipstick positive for blood because of myoglobin.",
    "key": "Muddy brown granular casts = ATN (septic shock, rhabdomyolysis, severe haemolysis).",
    "slides": [
     20,
@@ -96,11 +96,17 @@
     "b12-p189b",
     "f4-p006a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Urine sediment, microscopy"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 29-year-old man took amoxicillin for a throat infection. Ten days later he has fever and a skin rash. Creatinine has risen from 0.9 to 2.7 mg/dL. BP is 122/76 mmHg with no postural drop. Urine shows white cells and white cell casts, and culture is negative. What is the most likely diagnosis?",
+   "stem": "A 29-year-old man took amoxicillin for a throat infection. Ten days later he has fever and a skin rash. Creatinine has risen from 0.9 to 2.7 mg/dL. BP is 122/76 mmHg with no postural drop. Urine culture is negative. The urine sediment is shown, and the arrow marks blue-stained cells. What is the most likely diagnosis?",
    "correct": "Acute interstitial nephritis",
    "wrong": [
     {
@@ -116,7 +122,7 @@
      "why": "It also gives white cell casts, but with flank pain and a positive culture, and no rash."
     }
    ],
-   "why": "A new drug followed by fever, rash and rising creatinine suggests a drug reaction in the kidney interstitium. White cell casts with a negative culture support this. Medications and infections are the main causes of interstitial nephritis.",
+   "why": "The arrow marks white cells packed inside a cast: a white blood cell cast. With a negative culture this means inflammation of the interstitium. A new drug followed by fever, rash and rising creatinine makes it acute interstitial nephritis. Medications and infections are the main causes.",
    "key": "AKI + rash + fever after a new drug, with WBC casts = acute interstitial nephritis.",
    "slides": [
     20,
@@ -126,27 +132,33 @@
    "past": [
     "f4-p006b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Urine sediment, microscopy, stained"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 26-year-old man has dark urine, a blood pressure of 158/98 mmHg and mild ankle swelling. The dipstick shows 3+ blood. Which urine microscopy finding would prove that the blood is coming from the glomeruli?",
-   "correct": "Red blood cell casts",
+   "stem": "A 26-year-old man has dark urine, a blood pressure of 158/98 mmHg and mild ankle swelling. The dipstick shows 3+ blood. The urine sediment is shown. From which part of the urinary tract is the blood coming?",
+   "correct": "The glomeruli of the kidney",
    "wrong": [
     {
-     "t": "Uniform, round red cells",
-     "why": "Red cells of the same size and shape (monomorphic) suggest a non-glomerular source such as a stone or tumour."
+     "t": "The renal pelvis or ureter",
+     "why": "Bleeding here, for example from a stone, gives free red cells of equal shape without casts."
     },
     {
-     "t": "White blood cell casts",
-     "why": "These show inflammation in the tubules or interstitium, as in pyelonephritis."
+     "t": "The lining of the bladder",
+     "why": "A tumour or cystitis gives free red cells and sometimes clots, but not casts."
     },
     {
-     "t": "Free red cells with clots",
-     "why": "Clots suggest bleeding from the lower urinary tract, not the glomeruli."
+     "t": "The tissue of the prostate",
+     "why": "Benign prostatic enlargement can bleed, but the red cells never form casts."
     }
    ],
-   "why": "Red cells that leak through damaged glomeruli are trapped in the tubules and form casts. Red cell casts are virtually diagnostic of glomerulonephritis or vasculitis. Monomorphic red cells point to a urological source instead.",
+   "why": "The picture shows a long cylinder that is tightly packed with red cells: a red cell cast. Casts are formed inside the tubules, so the blood must come from the glomeruli. Red cell casts are virtually diagnostic of glomerulonephritis or vasculitis, which also fits the hypertension and edema.",
    "key": "RBC casts = glomerulonephritis; monomorphic RBCs = non-glomerular bleeding.",
    "slides": [
     32,
@@ -155,11 +167,15 @@
    ],
    "tag": "asked",
    "past": [
-    "b12-p189d",
-    "b12-p194a-68",
-    "b12-p185b"
+    "b12-p189d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Urine sediment, microscopy"
+    }
+   ]
   },
   {
    "n": 6,
@@ -343,7 +359,7 @@
   },
   {
    "n": 12,
-   "stem": "A 41-year-old man has hypertension and a creatinine of 2.0 mg/dL. A large mass that moves down on inspiration is felt in each flank. His mother needed dialysis at the age of 55. What is the most likely diagnosis?",
+   "stem": "A 41-year-old man has hypertension and a creatinine of 2.0 mg/dL. His abdomen feels full on both sides. His mother needed dialysis at the age of 55. The abdominal CT is shown. What is the most likely diagnosis?",
    "correct": "Polycystic kidney disease",
    "wrong": [
     {
@@ -359,7 +375,7 @@
      "why": "It causes hypertension and a bruit, and the affected kidney becomes small."
     }
    ],
-   "why": "Masses in both flanks that move with breathing are enlarged kidneys. The two causes of bilateral swelling are polycystic disease and hydronephrosis. The family history of kidney failure makes polycystic kidney disease the answer; CT shows cysts replacing both kidneys.",
+   "why": "The CT shows two very large kidneys full of dark round cysts, with almost no normal kidney tissue left. This is polycystic kidney disease, and the family history of kidney failure fits. On examination the two enlarged kidneys can be felt from the loin and move down on inspiration.",
    "key": "Two palpable kidneys + hypertension + family history = polycystic kidney disease.",
    "slides": [
     30,
@@ -369,7 +385,13 @@
    "past": [
     "f4-p007c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Abdominal CT with contrast, axial"
+    }
+   ]
   },
   {
    "n": 13,
@@ -481,7 +503,268 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "past": [
+    "b12-p189b"
+   ],
+   "note": "",
+   "stem": "A 56-year-old man has had red urine twice this month without pain. His blood pressure and creatinine are normal, and there is no protein in the urine. The urine sediment is shown; the arrows mark two white cells. What do the other cells suggest?",
+   "correct": "Bleeding from a non-glomerular source",
+   "wrong": [
+    {
+     "t": "Bleeding from inflamed glomeruli",
+     "why": "Glomerular red cells have different sizes and shapes and are often found inside casts."
+    },
+    {
+     "t": "Bleeding into the renal interstitium",
+     "why": "Interstitial nephritis gives mainly white cells and white cell casts, with a rising creatinine."
+    },
+    {
+     "t": "Breakdown of red cells in the blood",
+     "why": "Hemolysis gives a red dipstick reaction without red cells under the microscope."
+    }
+   ],
+   "why": "The other cells are red cells, and all have the same size and round shape: monomorphic red cells. They have not been squeezed through a damaged glomerulus. The source is in the urinary tract, for example a stone or a tumour, so the tract must be examined.",
+   "key": "Monomorphic red cells = urological (non-glomerular) bleeding; red cell casts = glomerular.",
+   "slides": [
+    23,
+    37
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Urine sediment, microscopy"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "past": [
+    "b12-p180e"
+   ],
+   "note": "",
+   "stem": "A 31-year-old woman has frothy urine and swelling of her face and legs for three weeks. The urine sediment is shown. The droplets in the cast have very different sizes and shine under polarised light. Which finding do you expect in her blood tests?",
+   "correct": "Low albumin with high cholesterol",
+   "wrong": [
+    {
+     "t": "High creatine kinase with high potassium",
+     "why": "This is rhabdomyolysis, which gives muddy brown casts and tubular necrosis."
+    },
+    {
+     "t": "High eosinophils with normal albumin",
+     "why": "This suggests a drug reaction with interstitial nephritis and white cell casts."
+    },
+    {
+     "t": "Low sodium with high urea and creatinine",
+     "why": "This does not explain frothy urine and generalised edema."
+    }
+   ],
+   "why": "The picture shows a fatty cast: fat droplets of variable size inside a cylinder. Fat in the urine appears with heavy proteinuria in nephrotic syndrome. This syndrome has proteinuria above 3.5 g/day, low albumin, edema and hyperlipidemia.",
+   "key": "Fatty casts + frothy urine + edema = nephrotic syndrome: low albumin, high lipids.",
+   "slides": [
+    33,
+    40
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Urine sediment, microscopy"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 45-year-old man has a transplanted kidney. His urine output has fallen over two days and creatinine has risen from 1.2 to 3.4 mg/dL. The ultrasound of the transplant is shown; CS marks the collecting system. What is the cause of his kidney injury?",
+   "correct": "Urinary tract obstruction",
+   "wrong": [
+    {
+     "t": "Acute tubular necrosis",
+     "why": "In tubular necrosis the collecting system is not dilated on ultrasound."
+    },
+    {
+     "t": "Renal artery stenosis",
+     "why": "This makes the kidney small and needs Doppler or angiography; it does not dilate the collecting system."
+    },
+    {
+     "t": "Acute interstitial nephritis",
+     "why": "The kidney may be swollen, but the collecting system stays closely bunched together."
+    }
+   ],
+   "why": "The ultrasound shows a wide, black (fluid-filled) collecting system: this is hydronephrosis. Normally the collecting structures are closely bunched together. This is a post-renal kidney injury, and the obstruction must be relieved quickly.",
+   "key": "Dilated collecting system on ultrasound = hydronephrosis = post-renal AKI.",
+   "slides": [
+    21,
+    45
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Renal ultrasound"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "past": [],
+   "note": "",
+   "stem": "A 38-year-old woman has a blood pressure of 190/110 mmHg in spite of three drugs. Her creatinine rose after an ACE inhibitor was started. The arteries were studied with contrast, and the picture is shown. Which sign is most likely on examination?",
+   "correct": "A bruit over the abdomen or flank",
+   "wrong": [
+    {
+     "t": "A palpable mass in both flanks",
+     "why": "This is found in polycystic disease or hydronephrosis of both kidneys."
+    },
+    {
+     "t": "A dull area above the pubic bone",
+     "why": "This is a full bladder from outlet obstruction; it is not a disease of the arteries."
+    },
+    {
+     "t": "A friction rub over the precordium",
+     "why": "This is pericarditis, for example in severe uremia."
+    }
+   ],
+   "why": "The arrow marks a short narrow segment of the left renal artery with a wide part behind it: renal artery stenosis. The right renal artery is normal and its kidney fills with contrast earlier. Turbulent flow through the narrow segment can be heard as a renal bruit.",
+   "key": "Resistant hypertension + renal bruit + creatinine rise on ACE inhibitor = renal artery stenosis.",
+   "slides": [
+    28,
+    47
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Aortogram, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "past": [
+    "b12-p181f"
+   ],
+   "note": "",
+   "stem": "A 7-year-old boy has generalised edema and 4+ protein in the urine. Light microscopy of the renal biopsy looks normal. The electron micrograph is shown; the arrows point to the outer side of the basement membrane. What do the arrows mark?",
+   "correct": "Fused foot processes of epithelial cells",
+   "wrong": [
+    {
+     "t": "Immune deposits under epithelial cells",
+     "why": "These are dense dark lumps in membranous nephropathy, with a thick basement membrane."
+    },
+    {
+     "t": "Immune deposits in the mesangium",
+     "why": "These are typical of IgA nephropathy and lie between the capillaries, not on the outer wall."
+    },
+    {
+     "t": "Splitting of the basement membrane",
+     "why": "The basement membrane (GBM) in this picture is one smooth layer of normal thickness."
+    }
+   ],
+   "why": "The arrows mark a continuous layer of epithelial cell cytoplasm where separate foot processes should be seen. The basement membrane is normal and there are no deposits. This is minimal change disease, the usual nephrotic syndrome of children, which responds well to steroids.",
+   "key": "Child + nephrotic + normal light microscopy + fused foot processes = minimal change disease.",
+   "slides": [
+    33,
+    49,
+    50
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Renal biopsy, electron microscopy"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s049a",
+     "cap": "Light microscopy of the same disease: the glomerulus looks normal"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "past": [
+    "b12-p190a-52"
+   ],
+   "note": "",
+   "stem": "A 33-year-old man has leg edema, 6 g of protein in the urine per day and an albumin of 2.1 g/dL. One of the affected glomeruli in his renal biopsy is shown; other glomeruli are normal. The arrow marks hyaline material. What is the diagnosis?",
+   "correct": "Focal segmental glomerulosclerosis",
+   "wrong": [
+    {
+     "t": "Minimal change disease",
+     "why": "In this disease all glomeruli look normal on light microscopy."
+    },
+    {
+     "t": "Membranous nephropathy",
+     "why": "Here the capillary walls of all glomeruli are evenly thick, without a scarred segment."
+    },
+    {
+     "t": "Diffuse proliferative nephritis",
+     "why": "This shows too many cells in most glomeruli and usually gives a nephritic picture."
+    }
+   ],
+   "why": "The upper left part of the glomerulus is a solid pink scar with collapsed capillaries, while the lower right part is nearly normal. Only a segment of some glomeruli is affected: this is focal segmental glomerulosclerosis. Hyaline deposits (arrow) are often present.",
+   "key": "FSGS: some glomeruli (focal), part of each (segmental), with sclerosis and hyaline.",
+   "slides": [
+    33,
+    51
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "Renal biopsy, light microscopy"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "past": [
+    "b12-p184a"
+   ],
+   "note": "",
+   "stem": "A 58-year-old man with lung cancer develops edema and heavy proteinuria. A silver stain of his renal biopsy is shown. The arrows mark the outer side of the capillary walls. What is the diagnosis?",
+   "correct": "Membranous nephropathy",
+   "wrong": [
+    {
+     "t": "Minimal change disease",
+     "why": "The capillary walls are normal on light microscopy, also with silver stain."
+    },
+    {
+     "t": "Membranoproliferative disease",
+     "why": "Silver stain shows a double contour (tram-track), not separate small projections."
+    },
+    {
+     "t": "Focal segmental sclerosis",
+     "why": "This shows a scar in one part of the glomerulus, not a change of all capillary walls."
+    }
+   ],
+   "why": "The arrows mark many small black projections on the capillary walls: the spike appearance. The spikes are new basement membrane that grows between immune deposits under the epithelial cells. This is membranous nephropathy, a common nephrotic syndrome of adults, which is linked to cancer.",
+   "key": "Thick capillary walls + spikes on silver stain = membranous nephropathy.",
+   "slides": [
+    52,
+    53
+   ],
+   "tag": "asked",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Renal biopsy, silver stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s052a",
+     "cap": "Light microscopy of the same disease: thick capillary walls (long arrows)"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 23
 }

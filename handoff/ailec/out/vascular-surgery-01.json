@@ -183,7 +183,13 @@
     "b4-p083a",
     "sh-vascular-surgery-03"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s050a",
+     "cap": "Use of the Fogarty balloon catheter"
+    }
+   ]
   },
   {
    "n": 7,
@@ -213,7 +219,13 @@
    "past": [
     "b12-p049d-12"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s051a",
+     "cap": "The four closed compartments of the leg"
+    }
+   ]
   },
   {
    "n": 8,
@@ -246,31 +258,44 @@
   },
   {
    "n": 9,
-   "stem": "A 55-year-old man who smokes heavily has pain in both buttocks and thighs when he walks. It is relieved by rest. He also reports erectile dysfunction for one year. Both femoral pulses are absent. Where is the most likely site of arterial occlusion?",
-   "correct": "The aortic bifurcation",
+   "stem": "A 55-year-old man who smokes heavily has pain in the legs after walking 50 m. The pain goes away when he stops. His catheter angiogram is shown; the two thin lines are guidewires passed up from the groins. Which other findings are most likely?",
+   "correct": "Erectile dysfunction and absent femoral pulses",
    "wrong": [
     {
-     "t": "Both superficial femoral arteries",
-     "why": "This would give calf pain with normal femoral pulses."
+     "t": "Isolated calf pain and normal femoral pulses",
+     "why": "This fits a superficial femoral artery lesion in the thigh, below the area shown."
     },
     {
-     "t": "Both popliteal arteries",
-     "why": "This would give calf or foot pain, with normal pulses in the groin."
+     "t": "Pain after meals and progressive weight loss",
+     "why": "This is chronic mesenteric ischemia, from narrowing of at least two mesenteric arteries."
     },
     {
-     "t": "Both internal iliac arteries",
-     "why": "This could cause erectile dysfunction, but the femoral pulses would remain."
+     "t": "Bounding pulses and pulsatile abdominal mass",
+     "why": "This suggests an abdominal aortic aneurysm; here the aorta is blocked and not dilated."
     }
    ],
-   "why": "Bilateral proximal claudication, erectile dysfunction and absent femoral pulses form Leriche syndrome. The cause is chronic occlusion at the aortic bifurcation, usually from atherosclerosis. Erectile dysfunction comes from low flow in the internal iliac arteries.",
+   "why": "Contrast fills the aorta and then stops: the distal aorta is occluded, and neither iliac artery is seen. This gives Leriche syndrome: claudication of the buttocks and thighs, erectile dysfunction (low flow in the internal iliac arteries) and absent femoral pulses. The usual cause is atherosclerosis.",
    "key": "Leriche = buttock claudication + erectile dysfunction + absent femoral pulses (aortoiliac).",
    "slides": [
     29,
-    30
+    30,
+    40
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Catheter angiogram of the abdominal aorta"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s040b",
+     "cap": "A: occluded distal aorta. B: after stenting of the aortic bifurcation"
+    }
+   ]
   },
   {
    "n": 10,
@@ -302,7 +327,13 @@
     "b4-p085c",
     "b12-p048a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s032a",
+     "cap": "Cuff and sensor on the big toe for the toe pressure"
+    }
+   ]
   },
   {
    "n": 11,
@@ -577,7 +608,181 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 67-year-old man with long-standing diabetes has a cool foot with weak pulses. The lateral X-ray of his ankle is shown. How will the finding in the soft tissues most likely affect his ankle-brachial index?",
+   "correct": "It makes the index falsely high",
+   "wrong": [
+    {
+     "t": "It makes the index falsely low",
+     "why": "Calcium stops the cuff from closing the artery, so the measured pressure goes up and not down."
+    },
+    {
+     "t": "It has no effect on the index",
+     "why": "The index depends on compressing the ankle arteries, which is not possible here."
+    },
+    {
+     "t": "It makes the index vary daily",
+     "why": "The calcium is permanent, so the error is always in the same direction."
+    }
+   ],
+   "why": "The X-ray shows thin, parallel white lines in the soft tissue in front of and behind the tibia. These are calcified arteries, the \"pipe-stem\" pattern of medial (Mönckeberg) calcification, common in diabetes and renal failure. The rigid arteries cannot be compressed, so the ankle pressure and the index are falsely high.",
+   "key": "Pipe-stem arteries on X-ray (diabetes, CKD) = ABI falsely high; do a toe-brachial index.",
+   "slides": [
+    10,
+    13,
+    15,
+    25
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p085c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "X-ray of the ankle, lateral view"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 48-year-old man has leg pain on standing. His pulses are easy to feel. The duplex scan of his superficial femoral artery is shown. How should the waveform be described?",
+   "correct": "Triphasic flow in a normal artery",
+   "wrong": [
+    {
+     "t": "Biphasic flow in a stiff artery",
+     "why": "In biphasic flow the third small forward wave is lost; here it is still seen."
+    },
+    {
+     "t": "Monophasic flow after a stenosis",
+     "why": "Monophasic flow is only above the baseline, wide and low; it is seen in severe disease."
+    },
+    {
+     "t": "Turbulent flow within a stenosis",
+     "why": "A stenosis gives very high speeds and mixed colours; here the peak is only about 50 cm/s."
+    }
+   ],
+   "why": "Each beat has three parts: a tall forward wave, a short reversed wave below the baseline, and a small forward wave. This is a triphasic waveform. The colour fills the whole lumen, and the speed is normal. With increasing arterial disease the wave becomes biphasic, then monophasic, then absent.",
+   "key": "Duplex waveform: triphasic (normal), then biphasic, then monophasic, then absent as disease gets worse.",
+   "slides": [
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Duplex ultrasound of the superficial femoral artery"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 65-year-old smoker has left calf pain after walking 150 m. The duplex scan of his superficial femoral artery above the knee is shown. The scale is in cm/s (normal peak below about 125). What does the scan show?",
+   "correct": "Tight stenosis with fast, disturbed flow",
+   "wrong": [
+    {
+     "t": "Complete occlusion with no blood flow",
+     "why": "In an occlusion there is no colour and no waveform at that site."
+    },
+    {
+     "t": "Normal artery with triphasic waveform",
+     "why": "A normal wave has a reversed part below the baseline and a much lower peak speed."
+    },
+    {
+     "t": "Femoral vein thrombosis with slow flow",
+     "why": "A vein shows slow flow that changes with breathing, not sharp peaks with each heartbeat."
+    }
+   ],
+   "why": "At the arrow the colour column becomes very narrow, and beyond it the colours are mixed, which means turbulent flow. The peak speed is over 400 cm/s. Blood moves faster through a narrow point, so this is a significant stenosis. It explains his calf claudication.",
+   "key": "Duplex stenosis = narrow lumen + high peak velocity + mixed colours (turbulence) beyond it.",
+   "slides": [
+    34,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034b",
+     "cap": "Duplex ultrasound of the superficial femoral artery"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 62-year-old man with rest pain has a long occlusion of the infrarenal aorta and of both common iliac arteries. His heart and lungs are healthy. The photograph shows his operation, and the arrows marked 2 point to parts that run down to the groins. Which operation is this?",
+   "correct": "Aortobifemoral bypass",
+   "wrong": [
+    {
+     "t": "Axillobifemoral bypass",
+     "why": "This graft runs under the skin from the armpit; it is for patients who cannot have abdominal surgery."
+    },
+    {
+     "t": "Femoral-femoral bypass",
+     "why": "This is a single tube between the two groins, used when one iliac system is healthy."
+    },
+    {
+     "t": "Aortoiliac endarterectomy",
+     "why": "This removes the plaque from the artery without a long graft, for localized disease."
+    }
+   ],
+   "why": "The photograph shows a synthetic Y-shaped graft in the open abdomen: one wide body (1) joined to the aorta and two limbs (2). This is an aortobifemoral bypass, the most durable repair for extensive (TASC C/D) aortoiliac disease in a fit patient.",
+   "key": "Extensive aortoiliac occlusion (TASC D) in a fit patient = aortobifemoral bypass (Y graft).",
+   "slides": [
+    38,
+    39,
+    41
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Operative photograph"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 72-year-old woman had weakness of the right hand for 30 minutes. Ten days later she has an operation on the left side of her neck. The tissue that was removed is shown. Which operation was done?",
+   "correct": "Carotid endarterectomy",
+   "wrong": [
+    {
+     "t": "Carotid artery stenting",
+     "why": "Stenting is done from inside the artery, and no tissue is taken out."
+    },
+    {
+     "t": "Carotid balloon embolectomy",
+     "why": "This would bring out a soft dark clot, not a hard yellow wall with branches."
+    },
+    {
+     "t": "Carotid body tumour excision",
+     "why": "This gives a round, firm, reddish-brown mass that lies between the two branches."
+    }
+   ],
+   "why": "The specimen is a hard yellow plaque with the Y shape of the carotid bifurcation, with rough, ulcerated and bloody areas. Direct removal of the plaque from the opened carotid artery is carotid endarterectomy. It is the standard treatment for symptomatic stenosis of 50% or more, within 2 weeks of the event.",
+   "key": "Y-shaped yellow plaque from the neck = carotid endarterectomy specimen; do it within 2 weeks of a TIA.",
+   "slides": [
+    68,
+    74
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Operative specimen"
+    }
+   ]
   }
  ],
- "max_n": 19
+ "max_n": 24
 }

@@ -1,0 +1,10 @@
+use endocrine-surgery-02 s008-2 endocrine-surgery-02 s008a crop=0.05,0.2,0.95,0.84
+use endocrine-surgery-02 s017-1 endocrine-surgery-02 s017a mask=0,0,1,0.02 mask=0,0.12,0.012,0.35 mask=0,0.47,0.06,0.5 mask=0.5,0.47,0.56,0.5 mask=0,0.96,0.06,1 mask=0.5,0.96,0.56,1 mask=0.6,0.345,0.75,0.385
+use endocrine-surgery-02 s011-1 endocrine-surgery-02 s011a crop=0.06,0.12,0.9,0.98
+use endocrine-surgery-02 s030-1 endocrine-surgery-02 s030a crop=0.45,0.19,0.92,0.75 mask=0.55,0.12,0.75,0.185 mask=0.6,0.67,0.79,0.73
+use endocrine-surgery-02 s031-1 endocrine-surgery-02 s031a crop=0,0.09,1,0.85
+use endocrine-surgery-02 s003-1 endocrine-surgery-02 s003a mask=0.765,0.48,0.96,0.56
+use endocrine-surgery-02 s003-1 endocrine-surgery-02 s003a mask=0.758,0.48,0.96,0.56 mask=0.08,0.755,0.225,0.835
+slide endocrine-surgery-02 28 endocrine-surgery-02 s028a crop=0.435,0.44,0.655,0.955
+slide endocrine-surgery-02 10 endocrine-surgery-02 s010a crop=0.176,0.612,0.409,0.83
+use endocrine-surgery-02 s003-1 endocrine-surgery-02 s003a mask=0.758,0.48,0.96,0.56 mask=0.08,0.755,0.236,0.835

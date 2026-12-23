@@ -69,7 +69,7 @@
   },
   {
    "n": 3,
-   "stem": "A 14-year-old boy has many blackheads and whiteheads on the forehead and nose. There are no papules, pustules or scars. What is the most appropriate first-line treatment?",
+   "stem": "A 19-year-old man has had the facial lesions shown for one year. They are not painful, and he has no pustules, nodules or scars. He has used no treatment. What is the most appropriate first-line treatment?",
    "correct": "Topical tretinoin",
    "wrong": [
     {
@@ -85,7 +85,7 @@
      "why": "It reduces bacteria in inflammatory acne and should not be used alone."
     }
    ],
-   "why": "Only comedones are present, so this is mild comedonal acne. A topical retinoid is first line because it corrects the abnormal keratinization that blocks the follicle. No antimicrobial is needed yet.",
+   "why": "The photograph shows many open comedones (blackheads) and small skin-coloured closed comedones. Only comedones are present, so this is mild comedonal acne. A topical retinoid is first line because it corrects the abnormal keratinization that blocks the follicle. No antimicrobial is needed yet.",
    "key": "Mild comedonal acne = topical retinoid (tretinoin).",
    "slides": [
     35,
@@ -96,11 +96,17 @@
     "b12-p237b-2",
     "sh-dermatology-10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Clinical photograph, close-up of the cheek"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "An 18-year-old man has many papules and pustules on the face and back, without nodules. A topical retinoid with benzoyl peroxide for three months did not help enough. What is the best next step?",
+   "stem": "An 18-year-old man has had the lesions shown on his face and back for a year. There are no nodules. A topical retinoid with benzoyl peroxide for three months did not help enough. What is the best next step?",
    "correct": "Add oral doxycycline to topical treatment",
    "wrong": [
     {
@@ -116,7 +122,7 @@
      "why": "Antibiotic courses should not be longer than about three months."
     }
    ],
-   "why": "This is moderate papulopustular acne. The first-line plan is an oral antibiotic together with a topical retinoid, with or without benzoyl peroxide. The antibiotic is limited to about three months.",
+   "why": "The photograph shows many inflamed papules and pustules. This is moderate papulopustular acne. The first-line plan is an oral antibiotic together with a topical retinoid, with or without benzoyl peroxide. The antibiotic is limited to about three months.",
    "key": "Oral antibiotics in acne: never alone, not longer than 3 months.",
    "slides": [
     36,
@@ -127,7 +133,13 @@
     "b12-p237b-2",
     "sh-dermatology-10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Clinical photograph, cheek"
+    }
+   ]
   },
   {
    "n": 5,
@@ -186,7 +198,7 @@
   },
   {
    "n": 7,
-   "stem": "A 16-year-old boy started full-dose isotretinoin three weeks ago. He suddenly has painful ulcerated nodules on the chest, with fever, joint pain and leukocytosis. What is the most appropriate treatment?",
+   "stem": "A 16-year-old boy with severe acne started full-dose isotretinoin three weeks ago. The painful lesions shown appeared suddenly on his chest, with fever, joint pain and leukocytosis. What is the most appropriate treatment?",
    "correct": "Oral corticosteroid with low-dose isotretinoin",
    "wrong": [
     {
@@ -202,7 +214,7 @@
      "why": "This is for mild acne and cannot control systemic disease."
     }
    ],
-   "why": "Sudden ulcerated nodules with fever and arthralgia early in isotretinoin treatment are acne fulminans. It is treated with oral corticosteroids and a low dose of isotretinoin, so his full dose must not be continued. Starting with a low dose helps prevent it.",
+   "why": "The photograph shows many inflamed nodules, some of them ulcerated and bleeding. With fever and arthralgia early in isotretinoin treatment this is acne fulminans. It is treated with oral corticosteroids and a low dose of isotretinoin, so his full dose must not be continued. Starting with a low dose helps prevent it.",
    "key": "Acne + ulcers + fever = acne fulminans = oral steroid + low-dose isotretinoin.",
    "slides": [
     21,
@@ -211,11 +223,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Clinical photograph, chest skin"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 45-year-old woman with SLE received high-dose steroids. Two weeks later many red papules and pustules appear suddenly on her chest and back. They all look the same, and there are no comedones. What is the most likely diagnosis?",
+   "stem": "A 45-year-old woman with SLE received high-dose steroids. Two weeks later the lesions shown appeared suddenly on her chest and back. She never had acne before. What is the most likely diagnosis?",
    "correct": "Steroid-induced acne",
    "wrong": [
     {
@@ -231,18 +249,24 @@
      "why": "It affects the central face and not the trunk."
     }
    ],
-   "why": "Abrupt, monomorphous papules and pustules on the trunk without comedones are an acneiform drug eruption. Corticosteroids by any route are the classic cause.",
+   "why": "The photograph shows red papules and small pustules that all look the same (monomorphous), without comedones. A sudden eruption like this on the trunk is an acneiform drug eruption. Corticosteroids by any route are the classic cause.",
    "key": "Sudden, monomorphous, no comedones, on the trunk = steroid acne.",
    "slides": [
     24
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Clinical photograph, chest skin"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 22-year-old man has taken an oral drug for acne for many months. Blue-grey discoloration has appeared inside his old acne scars. Which drug is responsible?",
+   "stem": "A 22-year-old man has taken an oral drug for acne for many months. The skin change shown has appeared slowly at the site of his old acne scars. It is not painful. Which drug is responsible?",
    "correct": "Minocycline",
    "wrong": [
     {
@@ -258,7 +282,7 @@
      "why": "It is an alternative oral antibiotic and does not stain scars."
     }
    ],
-   "why": "Bluish discoloration of scars is a known side effect of minocycline. It can also cause autoimmune hepatitis and a lupus-like reaction.",
+   "why": "The photograph shows blue-grey discoloration in the acne scars of the cheek. This is a known side effect of minocycline. It can also cause autoimmune hepatitis and a lupus-like reaction.",
    "key": "Blue scars = minocycline. Sunburn = doxycycline. Dry lips = isotretinoin.",
    "slides": [
     38,
@@ -266,7 +290,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Clinical photograph, cheek"
+    }
+   ]
   },
   {
    "n": 10,
@@ -299,7 +329,7 @@
   },
   {
    "n": 11,
-   "stem": "A 42-year-old fair-skinned woman has repeated facial flushing with persistent redness and fine telangiectasia on the central face. It gets worse with spicy food, tea and sun. No comedones are seen. What is the most likely diagnosis?",
+   "stem": "A 42-year-old fair-skinned woman has had the change shown on both cheeks for two years. It gets worse with spicy food, hot tea and sun. It does not itch. What is the most likely diagnosis?",
    "correct": "Rosacea",
    "wrong": [
     {
@@ -315,7 +345,7 @@
      "why": "It spares the nasolabial folds and does not flush with food."
     }
    ],
-   "why": "Flushing with persistent central redness and telangiectasia in a fair middle-aged woman is rosacea. Common triggers are spicy food, hot drinks, alcohol, sun and heat.",
+   "why": "The photograph shows persistent redness with many fine dilated vessels (telangiectasia) and no comedones. In a fair middle-aged woman with these triggers this is rosacea. Common triggers are spicy food, hot drinks, alcohol, sun and heat.",
    "key": "Flushing + telangiectasia + triggers, no comedones = rosacea.",
    "slides": [
     43,
@@ -326,27 +356,33 @@
    "past": [
     "b12-p241a-63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Clinical photograph, cheek"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 50-year-old woman has papulopustular rosacea. Which symptom is most important to ask about, because it shows a complication that can threaten her sight?",
-   "correct": "Dry, gritty and red eyes",
+   "stem": "A 60-year-old woman has had facial flushing and red cheeks with papules for years. For two months her eyes have felt dry and gritty. One eye is shown. Which complication of her disease can threaten her sight?",
+   "correct": "Keratitis",
    "wrong": [
     {
-     "t": "Itching of the scalp",
-     "why": "This goes with seborrheic dermatitis, not with a complication of rosacea."
+     "t": "Glaucoma",
+     "why": "It is not a complication of this disease; long steroid use can cause it."
     },
     {
-     "t": "Painful mouth ulcers",
-     "why": "This suggests lupus or pemphigus rather than rosacea."
+     "t": "Cataract",
+     "why": "It is linked to age and steroid use, and it does not give a gritty feeling."
     },
     {
-     "t": "Thinning of the eyebrows",
-     "why": "This is not a recognised feature of rosacea."
+     "t": "Uveal melanoma",
+     "why": "It is a tumour of the eye with no link to this disease."
     }
    ],
-   "why": "Rosacea can involve the eyes, with or without skin changes. Patients have a dry gritty feeling, blepharitis and conjunctivitis. Keratitis and scleritis are rare but serious, so eye symptoms must be asked about in every patient.",
+   "why": "The photograph shows red, inflamed lid margins and mild redness of the eye. With flushing and papules on the cheeks this is ocular rosacea. Blepharitis and conjunctivitis are common. Keratitis, scleritis and iritis are rare but serious, so eye symptoms must be asked about in every patient with rosacea.",
    "key": "Rosacea: always exclude eye involvement.",
    "slides": [
     49,
@@ -356,11 +392,17 @@
    "past": [
     "b12-p227b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s049b",
+     "cap": "Clinical photograph, one eye"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 28-year-old woman has used a strong steroid cream on her face for two months. She now has tiny red papules and pustules around the mouth, with a clear rim of normal skin next to the lips. What is the most likely diagnosis?",
+   "stem": "A 28-year-old woman has had the rash shown for six weeks. Before that she used a strong steroid cream on her face for two months. The rash burns a little but does not itch much. What is the most likely diagnosis?",
    "correct": "Periorificial dermatitis",
    "wrong": [
     {
@@ -376,7 +418,7 @@
      "why": "It gives painful grouped vesicles on the lip itself."
     }
    ],
-   "why": "Tiny papulopustules around the mouth that spare the skin next to the vermilion border are periorificial dermatitis. Topical or inhaled steroids are the classic history. The steroid is a cause and not the treatment.",
+   "why": "The photograph shows red skin with tiny papules around the mouth and a clear rim of normal skin next to the lips. This is periorificial dermatitis. Topical or inhaled steroids are the classic history. The steroid is a cause and not the treatment.",
    "key": "Perioral papulopustules + spared lip border + steroid use = periorificial dermatitis.",
    "slides": [
     51,
@@ -386,27 +428,33 @@
    "past": [
     "b12-p239b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "Clinical photograph, mouth and chin"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 26-year-old woman has a red rash across both cheeks and the nasal bridge that worsens in the sun. The doctor suspects cutaneous lupus rather than rosacea. Which finding supports lupus?",
-   "correct": "Sparing of the nasolabial folds",
+   "stem": "A 26-year-old woman has had joint pains for two months. The rash shown appeared on both cheeks and the nose after a day at the beach. Hot food and drinks do not change it. What is the most likely diagnosis?",
+   "correct": "Cutaneous lupus",
    "wrong": [
     {
-     "t": "Pustules within the red areas",
-     "why": "Pustules point to rosacea and are absent in lupus."
+     "t": "Papulopustular rosacea",
+     "why": "It has pustules or telangiectasia and flushing after hot drinks or spicy food."
     },
     {
-     "t": "Thick nodular skin on the nose",
-     "why": "This is rhinophyma, a phymatous change of rosacea."
+     "t": "Seborrheic dermatitis",
+     "why": "It has greasy yellow scale and prefers the nasolabial folds."
     },
     {
-     "t": "Redness after hot spicy meals",
-     "why": "This trigger is typical of rosacea."
+     "t": "Periorificial dermatitis",
+     "why": "It has tiny papules around the mouth, usually after steroid use."
     }
    ],
-   "why": "Both diseases give red cheeks and get worse with sun. In lupus the nasolabial folds are spared, there are no pustules, and other body parts may be affected.",
+   "why": "The photograph shows red plaques over the cheeks and nasal bridge that spare the nasolabial fold, without pustules. With photosensitivity and joint pain this is the malar rash of lupus. It is an important differential diagnosis of rosacea, and other body parts may be affected.",
    "key": "Malar rash that spares the nasolabial folds, no pustules = lupus.",
    "slides": [
     45,
@@ -417,11 +465,17 @@
    "past": [
     "b12-p241a-64"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053b",
+     "cap": "Clinical photograph, nose and cheek"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 47-year-old woman has a few inflamed papules and pustules on a red central face, diagnosed as mild rosacea. She already uses sunscreen, moisturizer and avoids triggers. What is the most suitable treatment to add?",
+   "stem": "A 47-year-old woman has had the facial change shown for three months, with flushing after hot drinks. Some of the small bumps contain pus. She already uses sunscreen and moisturizer and avoids triggers. What is the most suitable treatment to add?",
    "correct": "Topical metronidazole",
    "wrong": [
     {
@@ -437,7 +491,7 @@
      "why": "It treats redness and telangiectasia, not papules and pustules."
     }
    ],
-   "why": "Mild papulopustular rosacea is treated topically. Options are metronidazole, azelaic acid and ivermectin. Oral tetracyclines are added for more severe disease.",
+   "why": "The photograph shows red cheeks with small inflamed papules and no comedones. With flushing this is mild papulopustular rosacea, which is treated topically. Options are metronidazole, azelaic acid and ivermectin. Oral tetracyclines are added for more severe disease.",
    "key": "Rosacea: avoid triggers + topical metronidazole, azelaic acid or ivermectin; never steroids.",
    "slides": [
     50,
@@ -450,11 +504,17 @@
    "past": [
     "b12-p241a-63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047b",
+     "cap": "Clinical photograph, cheek and nose"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 27-year-old obese man who smokes has had recurrent painful nodules in both axillae and the groin since puberty. There are double comedones, draining sinuses and scars. Several courses of antibiotics gave only short relief. What is the most likely diagnosis?",
+   "stem": "A 27-year-old obese man who smokes has had recurrent painful nodules in both armpits and the groin since puberty, with draining sinuses. The skin near the nodules is shown. Several courses of antibiotics gave only short relief. What is the most likely diagnosis?",
    "correct": "Hidradenitis suppurativa",
    "wrong": [
     {
@@ -470,7 +530,7 @@
      "why": "It gives severe nodules on the face, chest and back, not mainly in the folds."
     }
    ],
-   "why": "Recurrent abscesses in apocrine areas with double comedones, sinus tracts and scars are hidradenitis suppurativa. It starts at or after puberty. Smoking and obesity are the main modifiable risk factors.",
+   "why": "The photograph shows double comedones: two or more black openings joined together. With recurrent abscesses and sinuses in apocrine areas this is hidradenitis suppurativa. It starts at or after puberty. Smoking and obesity are the main modifiable risk factors.",
    "key": "Axilla and groin + double comedones + sinus tracts = hidradenitis suppurativa.",
    "slides": [
     60,
@@ -480,11 +540,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Clinical photograph, close-up of the skin"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 33-year-old woman with hidradenitis suppurativa has two recurrent abscesses in the right axilla. They are widely separated, each with a sinus tract and a scar, and the skin between them is normal. What is her Hurley stage?",
+   "stem": "A 33-year-old woman with hidradenitis suppurativa has recurrent abscesses in her right armpit, shown in the picture. Probing finds a few short sinus tracts that do not connect with each other. What is her Hurley stage?",
    "correct": "Stage II",
    "wrong": [
     {
@@ -500,7 +566,7 @@
      "why": "The Hurley system has only three stages."
     }
    ],
-   "why": "Hurley staging uses tracts, scars and extent. She has sinus tracts and scars, so she is beyond stage I. The lesions are separate and not joined, so this is not stage III.",
+   "why": "The photograph shows separate nodules and scars with normal skin between them. Hurley staging uses tracts, scars and extent. She has sinus tracts and scars, so she is beyond stage I. The lesions are separate and not joined, so this is not stage III.",
    "key": "Hurley: I = abscess only; II = separate lesions with tracts and scars; III = connected tracts.",
    "slides": [
     64,
@@ -510,8 +576,156 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s066a",
+     "cap": "Clinical photograph, armpit"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 28-year-old man has had the painful lesions shown on his neck and cheeks for a year, and they leave scars. Two courses of doxycycline with a topical retinoid failed. What is the best next treatment?",
+   "correct": "Oral isotretinoin, low starting dose",
+   "wrong": [
+    {
+     "t": "Oral isotretinoin, high starting dose",
+     "why": "A high early dose can trigger acne fulminans in this severe form."
+    },
+    {
+     "t": "Oral minocycline for one year",
+     "why": "Antibiotics should not be used for longer than about three months or alone."
+    },
+    {
+     "t": "Topical clindamycin as single drug",
+     "why": "It is too weak here, and antibiotic monotherapy leads to resistance."
+    }
+   ],
+   "why": "The photograph shows large inflamed nodules and cysts: nodulocystic acne. Severe nodulocystic acne that resists treatment is the indication for oral isotretinoin. It is started at a low dose to avoid a flare or acne fulminans, and then increased.",
+   "key": "Severe nodulocystic acne = isotretinoin, start low.",
+   "slides": [
+    21,
+    36,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Clinical photograph, side of the neck"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 24-year-old man has had the disease shown on his back for four years. He takes no medicines. He feels well, has no fever or joint pain, and his white cell count is normal. What is the most likely diagnosis?",
+   "correct": "Acne conglobata",
+   "wrong": [
+    {
+     "t": "Acne fulminans",
+     "why": "It starts suddenly, with ulcers, fever, joint pain and leukocytosis."
+    },
+    {
+     "t": "Steroid-induced acne",
+     "why": "It gives small papules and pustules that all look the same, without scars."
+    },
+    {
+     "t": "Acne mechanica",
+     "why": "It gives comedones and small papules under a helmet, mask or collar."
+    }
+   ],
+   "why": "The photograph shows joined nodules with extensive thick scarring over the whole back. This is a severe form of nodulocystic acne without systemic signs: acne conglobata. It belongs to the follicular occlusion tetrad with hidradenitis suppurativa, dissecting cellulitis and pilonidal cysts.",
+   "key": "Severe scarring nodules, patient well = conglobata; with fever and ulcers = fulminans.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p241a-62"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Clinical photograph, back"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 48-year-old factory worker has had the lesions shown behind both ears for two months. He has similar lesions in the armpits. He had no acne as a teenager. Exposure to which substances at work is the most likely cause?",
+   "correct": "Chlorinated hydrocarbons",
+   "wrong": [
+    {
+     "t": "Nickel and chromium salts",
+     "why": "They cause allergic contact dermatitis, with itching and vesicles."
+    },
+    {
+     "t": "Alkaline cleaning agents",
+     "why": "They cause irritant dermatitis, with dry cracked hands."
+    },
+    {
+     "t": "Natural rubber latex",
+     "why": "It causes contact allergy or wheals, not blocked follicles."
+    }
+   ],
+   "why": "The photograph shows many blackheads and small closed comedones behind the ear. Comedones that appear after weeks of work exposure, also in covered areas, are occupational acne (chloracne). Chlorinated aromatic hydrocarbons such as dioxins, and petroleum products, block the follicles.",
+   "key": "Adult + many comedones behind the ears = chloracne.",
+   "slides": [
+    29
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Clinical photograph, behind the ear"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 64-year-old man had facial flushing for many years. His nose has slowly taken the shape shown over eight years. It is not painful, and there is no ulcer. Which treatment is most suitable to correct this change?",
+   "correct": "Carbon dioxide laser",
+   "wrong": [
+    {
+     "t": "Metronidazole gel",
+     "why": "It treats papules and pustules but does not remove thick tissue."
+    },
+    {
+     "t": "Pulsed dye laser",
+     "why": "It treats redness and telangiectasia, not thick skin."
+    },
+    {
+     "t": "Brimonidine gel",
+     "why": "It narrows vessels for a few hours and only reduces redness."
+    }
+   ],
+   "why": "The photograph shows a thick, bulbous nose with large pores: rhinophyma, the phymatous change of rosacea, mostly in men. The extra tissue is removed with carbon dioxide laser, surgical excision or electrosurgery. Isotretinoin is the drug option.",
+   "key": "Rhinophyma = phymatous rosacea in men = CO2 laser or surgery.",
+   "slides": [
+    43,
+    48,
+    56,
+    57
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p241a-63"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s048b",
+     "cap": "Clinical photograph, nose"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 21
 }
