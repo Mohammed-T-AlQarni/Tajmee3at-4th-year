@@ -35,6 +35,9 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 - `tools/pub_checked.sh` keeps the last published version (`ailec/live/`) of every lecture that is changed but not checked, so publishing is always safe.
 - Never change a question's number `n`: students' saved answers depend on it. `ailec/versions.json` keeps the published options: the builder gives a question a new revision (id ends in r2, r3) when its options change, so old saved answers disappear only there.
 
+## 2c. Pictures in the past-year questions (finished)
+Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
+
 ## 3. How to continue
 1. Run `status.py` (see above).
 2. Start one agent for each printed WRITER prompt. Each lecture is saved when finished, so a stop loses little.
