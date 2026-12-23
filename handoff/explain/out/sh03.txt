@@ -1,14 +1,14 @@
 @sh-gastroenterology-14
 C Burning behind the sternum | Heartburn: acid touches the oesophagus, which has no thick mucus to protect it.
-C After meals | A full stomach has more acid and more pressure, so reflux is easier.
+C After meals | A full stomach has more pressure, so reflux is easier.
 C On lying down | Gravity no longer keeps the acid in the stomach.
 C Sour taste | Regurgitation: stomach acid has reached the mouth.
 L The lower oesophageal sphincter is a ring of muscle that closes the entrance of the stomach. In gastro-oesophageal reflux disease (GERD) it relaxes at the wrong time or is weak. Hiatus hernia, obesity and pregnancy make this worse.
 L Heartburn plus regurgitation is enough for a clinical diagnosis when there are no alarm features. Alarm features are dysphagia, weight loss, bleeding, anaemia and repeated vomiting. If any is present, endoscopy comes first.
 L Without alarm features, start lifestyle advice (lose weight, avoid late meals, raise the head of the bed) and a proton pump inhibitor (PPI) once daily before breakfast for about 8 weeks. A good response supports the diagnosis.
 D A Biliary colic is a steady pain in the right upper abdomen or epigastrium after fatty food, lasting up to a few hours. It gives no sour taste.
-D B Achalasia causes difficulty swallowing both solids and liquids, with undigested food coming back.
-D C Stable angina is a tight, heavy chest pain on effort, relieved by rest or nitrates within minutes.
+D B Achalasia causes difficulty swallowing both solids and liquids, with undigested food coming back. Here swallowing is normal.
+D C Stable angina is a tight, heavy chest pain on effort, relieved by rest or nitrates within minutes. Here the trigger is food and posture.
 N In an older patient or one with cardiac risk factors, exclude heart disease with an ECG before you call chest pain reflux.
 N Long-term reflux can lead to stricture, Barrett oesophagus and adenocarcinoma.
 
@@ -389,10 +389,10 @@ N If boils return or do not improve, take a swab and think of MRSA (methicillin-
 @sh-hematology-05
 C Boy | Haemophilia A and B are X-linked. Boys have one X chromosome, so one faulty gene gives the disease.
 C Knee full of blood | Bleeding into a joint (haemarthrosis) is deep bleeding. This means a clotting factor problem.
-C Minor trauma | Normal clotting would stop this easily. Bleeding that is too much for the injury means a bleeding disorder.
+C Minor trauma | Bleeding that is too much for the injury means a bleeding disorder.
 L Stopping a bleed has two steps. First, platelets make a plug. If this fails, bleeding is on the surface and starts at once: petechiae, nose, gums, heavy periods. Second, clotting factors make fibrin. If this fails, bleeding is deep and may be delayed: joints and muscles.
 L Two tests check the factors. PT (prothrombin time) checks the extrinsic pathway, mainly factor VII. PTT (partial thromboplastin time) checks the intrinsic pathway: XII, XI, IX and VIII. Both include the common pathway: X, V, II and fibrinogen. Haemophilia lacks VIII or IX, so only PTT is long. Platelet count is normal.
-L The next test is a factor VIII and IX level. Treatment is to replace the missing factor quickly.
+L Next, measure factor VIII and IX, and replace the missing one quickly.
 D A Long PT with normal PTT points to factor VII deficiency, or early vitamin K deficiency or warfarin, because factor VII falls first.
 D B Both long means a problem in the common pathway or many factors: liver failure, disseminated intravascular coagulation, or marked vitamin K deficiency.
 D C Normal clotting tests with low platelets fit immune thrombocytopenia. You would see petechiae and mucosal bleeding, not blood in a joint.
@@ -402,7 +402,7 @@ N Avoid aspirin, NSAIDs and intramuscular injections in haemophilia.
 @sh-hematology-02
 C Low MCV and MCH (normal MCV 80-100 fL, MCH 27-33 pg) | The red cells are small and pale, so too little haemoglobin is made in each cell.
 C Mentzer index 11 | MCV divided by red cell count. Below 13 suggests thalassaemia, above 13 suggests iron deficiency.
-C Normal ferritin | Iron stores are good. This makes iron deficiency unlikely.
+C Normal ferritin | Iron stores are good, so iron deficiency is unlikely.
 C Raised HbA2 (normal about 2-3.5%) | The body makes more delta chains because beta chains are few.
 L Haemoglobin needs iron, haem and globin chains. If one is missing, the cells are small. In beta-thalassaemia trait one of the two beta genes is weak. The marrow answers by making many small cells, so the red cell count is normal or high.
 L This explains the index. Example: MCV 62 divided by 5.6 million cells gives 11. In iron deficiency the marrow has no material, so the count is low: MCV 72 divided by 4.0 gives 18.
@@ -411,7 +411,6 @@ D B Anaemia of chronic disease has normal or high ferritin, but there is a chron
 D C Sideroblastic anaemia shows high iron and ferritin, with ring sideroblasts in the marrow. Alcohol, lead or isoniazid can cause it. HbA2 is not raised.
 D D Iron deficiency has low ferritin, high iron-binding capacity, wide variation in cell size and an index above 13.
 N Iron deficiency can lower HbA2 and hide the trait. Correct the iron first, then repeat the test.
-N Alpha-thalassaemia trait has a normal HbA2, so it needs a gene test.
 
 @sh-hematology-06
 L G6PD (glucose-6-phosphate dehydrogenase) makes NADPH. NADPH keeps glutathione active, and glutathione protects the red cell from oxidant damage. Red cells have no other source of NADPH. Without it, haemoglobin is damaged and forms Heinz bodies, and the spleen bites them out (bite cells).
@@ -504,8 +503,7 @@ N Acute crisis: strong pain relief within 30-60 minutes, fluids, warmth, and oxy
 N Stem cell transplant can cure the disease, and gene therapy is now available in some centres.
 
 @sh-hematology-12
-C Urgent | Without treatment about 90% of patients die. Start when you suspect it, before the enzyme result returns.
-L TTP is caused by an antibody against ADAMTS13, the enzyme that cuts long strings of von Willebrand factor. Plasma exchange does two jobs. It takes out the patient's plasma with the antibody and the long strings. It puts in donor plasma, which contains fresh enzyme.
+L Without treatment about 90% of patients die, so start when you suspect the disease, before the enzyme result returns. TTP is caused by an antibody against ADAMTS13, the enzyme that cuts long strings of von Willebrand factor. Plasma exchange does two jobs. It takes out the patient's plasma with the antibody and the long strings. It puts in donor plasma, which contains fresh enzyme.
 L It is done every day until platelets stay above 150 x10⁹/L for at least two days. If exchange is not available at once, give a plasma infusion as a bridge and transfer the patient.
 L Prednisolone is started on the same day to reduce the antibody. Rituximab removes the B cells that make it and lowers relapse. Caplacizumab stops platelets from sticking to von Willebrand factor.
 D A Platelet transfusion may give more material for clots in the brain and heart. It is right for bleeding from low production, for example after chemotherapy.
@@ -523,4 +521,467 @@ D C Penicillin V protects small children from pneumococcus, because their spleen
 D D Deferasirox removes iron after many transfusions. It is right for high ferritin, but it does not change the number of crises.
 N Match drug and goal: hydroxyurea for crises, penicillin and vaccines for infection, deferasirox for iron, transfusion to prevent stroke when the brain Doppler is abnormal.
 N Stop hydroxyurea before pregnancy, and use contraception while taking it.
+
+@sh-infectious-disease-01
+C 14 days old | A neonate (under 28 days). The immune system is immature, and the organisms come from the mother or the hospital.
+C Normal vaginal delivery | The baby met the bacteria of the mother's bowel and vagina.
+C Febrile, lethargic, feeding poorly | In a newborn these general signs can be the only signs of sepsis or meningitis. Neck stiffness is usually absent.
+L In meningitis and sepsis, age tells you the organism. Birth to 1 month: group B Streptococcus, Escherichia coli and, less often, Listeria. From 1 month to young adult: Streptococcus pneumoniae and Neisseria meningitidis. Over 50 years: pneumococcus, meningococcus and Listeria again.
+L E. coli strains with the K1 capsule are good at entering the brain of a newborn, because this capsule hides them from the immune system.
+L Any fever of 38 °C or more in the first month needs a full search: blood culture, urine culture, lumbar puncture and admission. Start antibiotics at once: ampicillin plus gentamicin, or ampicillin plus cefotaxime if meningitis is suspected.
+D A Haemophilus influenzae type b affects children from about 3 months to 5 years who are not vaccinated. It is now rare because of the vaccine.
+D B Neisseria meningitidis affects older infants, teenagers and crowded groups such as pilgrims. A purple rash that does not fade is the typical clue.
+D C Streptococcus pneumoniae is the main cause after the first months of life and in adults, often after ear, sinus or lung infection.
+N Avoid ceftriaxone in newborns, above all with jaundice. It pushes bilirubin off albumin and can form deposits with calcium.
+
+@sh-infectious-disease-03
+C 68 years old | Older adults most often have pneumococcal meningitis. Listeria must also be remembered after 50.
+C Bacterial meningitis | Typical fluid: many neutrophils, low glucose and high protein.
+C CSF grows Streptococcus | The organism is known, so treatment can be narrowed to it.
+L A drug for meningitis needs two properties. It must pass into the cerebrospinal fluid (CSF) in a high amount, and it must kill the bacteria, not only stop their growth. Ceftriaxone, a third-generation cephalosporin, does both. It blocks cell wall production. For meningitis the dose is high: 2 g every 12 hours.
+L Before culture results, more drugs are needed. Vancomycin is added because some pneumococci resist cephalosporins. Ampicillin is added after 50 because cephalosporins do not kill Listeria.
+L Dexamethasone is given just before or with the first antibiotic dose. It reduces inflammation, hearing loss and death in pneumococcal meningitis.
+D A Ciprofloxacin is weak against streptococci. In this field it is used as a single dose for close contacts of meningococcal disease.
+D B Azithromycin enters the CSF poorly and only stops bacterial growth. It is right for atypical pneumonia or chlamydia.
+D C Metronidazole enters the brain well but kills only anaerobes and some parasites. It is added for a brain abscess.
+N Never delay antibiotics for a CT scan. Take blood cultures, give the drugs, then do the scan and lumbar puncture.
+N Do a CT first if there is reduced consciousness, a new focal sign, a seizure, papilloedema or a weak immune system.
+
+@sh-infectious-disease-02
+C Hajj | Many people from many countries live very close together, so droplets pass easily from throat to throat.
+C Fever and neck stiffness | Irritated meninges. This is meningitis until proved otherwise.
+L Neisseria meningitidis is a Gram-negative diplococcus. Many healthy people carry it in the throat. In crowded places it spreads by droplets, and in a few people it enters the blood. There it can cause meningitis, sepsis with a purple rash, or both. Groups A and W135 caused large outbreaks linked to Hajj.
+L The other clue to look for is a rash that does not fade when you press a glass on it. It means small skin vessels are damaged.
+L Act quickly: blood culture, ceftriaxone, then lumbar puncture. Put the patient in droplet isolation until 24 hours of treatment is complete. Close contacts need protection with one dose of ciprofloxacin or ceftriaxone, or two days of rifampicin.
+D A Cryptococcus neoformans causes slow meningitis over weeks in advanced HIV (CD4 below 100). India ink stain or cryptococcal antigen finds it.
+D C Escherichia coli causes meningitis in newborns, or after brain surgery. It would not spread between healthy adult pilgrims.
+D D Listeria monocytogenes comes from soft cheese and cold meat. It affects newborns, pregnant women, people over 50 and those with weak immunity.
+N Pilgrims need the quadrivalent ACWY vaccine at least 10 days before arrival.
+N Meningococcal sepsis can destroy the adrenal glands by bleeding (Waterhouse-Friderichsen syndrome): shock with low sodium and high potassium.
+
+@sh-infectious-disease-14
+C Healthy contact | No symptoms, so active disease is unlikely. Recent contact means a higher risk of disease in the next two years.
+C Tuberculin test 18 mm | For a close contact, 5 mm or more is already positive.
+C Normal chest X-ray | No sign of disease in the lungs. Together with no symptoms this means latent infection.
+L In latent tuberculosis (TB) the immune system holds a small number of living bacteria inside granulomas. The person is not ill and cannot infect others. About 5-10% become ill during life, half of them in the first two years.
+L Few bacteria need few drugs. Options are isoniazid plus rifapentine once a week for 12 weeks, rifampicin daily for 4 months, or isoniazid daily for 6-9 months. Shorter courses are better because more people finish them.
+L The cut-off depends on risk. 5 mm: HIV, close contact, transplant or anti-TNF drugs. 10 mm: diabetes, kidney failure, health workers, people from high-burden countries. 15 mm: no risk.
+D A No treatment would be right if the test was negative and stayed negative when repeated 8-10 weeks after the contact.
+D C Streptomycin is an injection used rarely in active or resistant TB. Two weeks is never enough for any form of TB.
+D D Four drugs for 2 months, then two for 4 months, treat active disease: cough, fever, weight loss or an abnormal X-ray.
+N Always exclude active TB before treating latent TB. One or two drugs in active disease cause resistance.
+N Check liver tests in people at risk, and give vitamin B6 (pyridoxine) with isoniazid to prevent neuropathy.
+
+@sh-infectious-disease-11
+C Cough and night sweats | Long-lasting symptoms suggest tuberculosis (TB) until tests show something else.
+C Cavity in the upper lobe | TB bacteria like oxygen, and the upper lobe has the most. A cavity contains huge numbers of bacteria, so the patient is very infectious.
+L When a patient with TB coughs, very small particles (under 5 micrometres) stay in the air for hours and reach the alveoli of other people. Droplets from influenza are larger and fall within about 1-2 metres. This size difference decides the type of isolation.
+L Airborne isolation has three parts: a single room with negative pressure so that air does not flow into the corridor, a closed door, and an N95 mask for staff. The patient wears a simple surgical mask when leaving the room.
+L Isolation comes first because it protects others immediately. Next, collect three sputum samples for stain, PCR and culture, then start treatment. Isolation ends when TB is excluded, or when the patient has had about two weeks of effective treatment, is better and has negative smears.
+D B A standard ward puts other patients in danger. It would be fine for latent TB, because this is not infectious.
+D C Droplet precautions use a surgical mask and a single room. They are right for influenza, meningococcus and whooping cough.
+D D Contact precautions use gloves and a gown. They are right for MRSA, scabies and Clostridioides difficile.
+N Airborne diseases to remember: tuberculosis, measles and chickenpox.
+N TB must be reported to the health authority, and close contacts must be tested.
+
+@sh-infectious-disease-15
+L HIV infects CD4 T cells and makes copies of itself every day. In the past, treatment was delayed until the CD4 count was low. Large trials then showed that people who start early have fewer serious infections and fewer deaths, even with a high CD4 count.
+L Early treatment also protects others. When the virus stays undetectable in blood, the person does not pass HIV through sex (U=U: undetectable = untransmittable).
+L The usual first treatment is an integrase inhibitor (dolutegravir) with two drugs that block reverse transcriptase (tenofovir plus lamivudine or emtricitabine). Before or at the start, take CD4 count, viral load, resistance test, hepatitis B and C tests, kidney function, and check for tuberculosis. Do not wait for the results unless meningitis is suspected.
+D A Waiting for symptoms means that the immune system is already damaged. HIV can be silent for about 10 years while it still spreads.
+D B CD4 below 200 defines AIDS. At this level you also add co-trimoxazole to prevent Pneumocystis pneumonia, but treatment should have started earlier.
+D C Antibiotics treat or prevent bacterial infections. They do not act on the virus. They are added to antiretroviral therapy when an infection is present.
+N In practice confirm first: a fourth-generation test (antigen plus antibody), then a second test. Treatment can start the same day.
+N After a needle injury or risky contact, post-exposure prophylaxis must start within 72 hours and lasts 28 days.
+
+@sh-infectious-disease-13
+C Before a biologic | These drugs block parts of the immune system. This is the best time to find silent infection.
+C No symptoms and normal chest X-ray | Active tuberculosis (TB) is unlikely.
+C Positive IGRA | The patient's T cells recognise TB proteins, so infection is present. BCG vaccine does not cause this result.
+L TB bacteria can sleep for years inside granulomas. Tumour necrosis factor (TNF) keeps the wall of the granuloma strong. Infliximab and adalimumab block TNF. The wall opens and the bacteria escape, often as TB outside the lungs or in many organs.
+L So the order is: ask about cough, fever and weight loss, do an IGRA (interferon-gamma release assay) or tuberculin test, and do a chest X-ray. If only the test is positive, give preventive treatment, for example isoniazid plus rifapentine weekly for 12 weeks or rifampicin for 4 months. Wait at least about one month before starting the biologic.
+D A Four drugs treat active TB. They would be right with cough, night sweats, a cavity or a positive sputum test.
+D C Repeating the test wastes time. A positive IGRA often stays positive for life, also after treatment. A yearly test is for people who were negative and remain at risk.
+D D Starting at once gives a high risk of severe TB in the first months. It is possible only when TB and hepatitis B screening are negative.
+N Also screen for hepatitis B before anti-TNF drugs or rituximab, because it can wake up too.
+N IGRA and the tuberculin test show infection. They cannot separate latent from active TB.
+
+@sh-infectious-disease-16
+L Influenza virus changes its surface proteins, haemagglutinin and neuraminidase, a little every year. This is antigenic drift. Old antibodies no longer fit well, and protection also falls within months. So a new vaccine is needed every year, best before the winter season. A large sudden change is antigenic shift, and it can cause a pandemic.
+L High-risk groups are people over 65, pregnant women, small children, patients with heart, lung, kidney or liver disease, diabetes or weak immunity, and health workers who can infect them. Pilgrims to Hajj are also advised to take it.
+L The injected vaccine contains no living virus, so it cannot cause influenza. It is safe in every part of pregnancy, and it also protects the baby in the first months. The nasal vaccine is live and is not for pregnant women or patients with weak immunity.
+D B Vitamin C does not prevent influenza in the general population. It treats scurvy, which gives bleeding gums and poor wound healing.
+D C Antibiotics act on bacteria, not on viruses. They are right only when bacterial pneumonia follows influenza.
+D D Staying indoors does not help, because the virus spreads easily between people in closed rooms. Staying at home is useful for the person who is already ill.
+N Oseltamivir works best within 48 hours of the first symptoms. Give it to high-risk or hospital patients even later.
+N Feeling better and then worse again with high fever suggests bacterial pneumonia, often from pneumococcus or Staphylococcus aureus.
+
+@sh-infectious-disease-12
+L To prove active tuberculosis (TB) you must find the organism in a sample. Three tests on sputum work together.
+L The acid-fast bacilli (AFB) stain is quick and cheap. It shows who is very infectious, but it needs many bacteria, so a negative stain does not exclude TB. PCR (for example Xpert MTB/RIF) finds TB genes within hours and also shows rifampicin resistance. Culture is the reference test. It finds the smallest number of bacteria and shows which drugs work, but it needs 2-8 weeks.
+L Send three samples, at least one from the early morning. If the patient cannot cough, use inhaled salt water or bronchoscopy. In strong suspicion, start four drugs (rifampicin, isoniazid, pyrazinamide, ethambutol) and do not wait for culture. Keep the patient in airborne isolation meanwhile.
+D A A tuberculin skin test shows contact with TB at some time. BCG vaccine can make it positive, and severe illness can make it negative. It is for finding latent infection.
+D B IGRA is a blood test for TB infection that BCG does not affect. It is right for contacts or before biologics, not for proving active disease.
+D C ESR and CRP rise in any inflammation. They can help to follow a disease but never name the organism.
+N Always offer an HIV test to every patient with TB.
+N Drug harms: isoniazid - neuropathy and liver, rifampicin - orange urine, pyrazinamide - high uric acid, ethambutol - eyes.
+
+@sh-infectious-disease-08
+C Farmer | Contact with animals, above all sheep, goats, cows and camels.
+C Raw camel milk | Brucella leaves the animal in milk. Boiling or pasteurising kills it.
+C Weeks of fever and sweating | A slow infection. The fever can go up and down (undulant fever), and the sweat may smell bad.
+C Back pain | The bacteria settle in the spine and sacroiliac joints, the most common local complication.
+L Brucella is a small Gram-negative coccobacillus. It lives inside macrophages, so the immune system does not easily reach it. It travels to organs with many macrophages: liver, spleen, lymph nodes and bone marrow. This explains the large spleen, tiredness and long course. It can also cause epididymo-orchitis and, rarely, endocarditis, the main cause of death.
+L Confirm with blood culture and use the standard agglutination test to support the diagnosis. A titre of 1:160 or more with symptoms is suggestive. Treat with doxycycline for 6 weeks plus streptomycin, gentamicin or rifampicin. Spine disease needs at least 12 weeks.
+D B Typhoid gives fever that climbs daily, abdominal pain, constipation or diarrhoea, and rose spots after contaminated food or water. Back pain is not typical.
+D C Q fever comes from breathing dust from birth products of sheep and goats. It gives pneumonia, hepatitis or endocarditis with negative cultures.
+D D Pulmonary tuberculosis gives long cough, blood in sputum, weight loss and an upper lobe shadow. Bone TB usually affects the thoracic spine.
+N In Saudi Arabia, long fever with back or joint pain: ask about raw milk first.
+
+@sh-infectious-disease-04
+C Fever and diarrhoea | Fever suggests that bacteria are entering the bowel wall, not only making a toxin.
+C Undercooked meat | Heat did not kill the bacteria. Chicken suggests Campylobacter or Salmonella, and beef suggests toxin-producing E. coli.
+L Match the test to the place of the disease. The bacteria are in the bowel, so the sample is stool.
+L Time helps to guess the cause. Vomiting 1-6 hours after food means a ready toxin, from Staphylococcus aureus or Bacillus cereus. Diarrhoea after 1-3 days with fever or blood suggests Salmonella, Shigella or Campylobacter. Watery diarrhoea without fever suggests a virus or enterotoxin E. coli.
+L Most patients get better with oral fluids and need no test. Send stool culture when there is high fever, blood, severe illness, weak immunity, a long course or an outbreak. Antibiotics, such as azithromycin, are only for severe disease or patients at risk.
+D A A blood film finds malaria. It would be right for fever with chills after travel to a malaria area, even if there is some diarrhoea.
+D B Sputum culture is for a chest infection with cough, sputum and a shadow on X-ray.
+D D Urine culture is for burning, frequent passing of urine or flank pain with fever.
+N Bloody diarrhoea without fever after beef: think of E. coli O157. Do not give antibiotics or loperamide, because of the risk of haemolytic uraemic syndrome.
+N Weakness that climbs up the legs 1-3 weeks later suggests Guillain-Barré syndrome after Campylobacter.
+
+@sh-infectious-disease-05
+C Fever that rose stepwise over a week | Each day the peak is higher. Bacteria multiply slowly inside macrophages and enter the blood more and more.
+C Faint pink spots on the abdomen | Rose spots: small groups of bacteria in skin vessels. They fade when pressed and appear around the end of the first week.
+L Salmonella Typhi lives only in humans and spreads by food and water with human faeces. It passes through Peyer patches in the ileum, travels in macrophages to the liver, spleen and marrow, and then returns to the blood.
+L Follow the weeks. Week 1: rising fever, headache, slow pulse for the height of fever, often constipation. Week 2: rose spots, large spleen, abdominal pain. Week 3: Peyer patches can bleed or perforate. This is the dangerous time.
+L Blood culture confirms it. Ceftriaxone or azithromycin is used, because resistance to ciprofloxacin is common, above all from South Asia.
+D B Dengue starts suddenly with high fever, pain behind the eyes, strong muscle pain, a rash and low platelets. The fever lasts about 2-7 days.
+D C Brucellosis gives fever for weeks with sweating, back and joint pain after raw milk. Rose spots are not expected.
+D D Malaria gives attacks of chills, high fever and sweating, with anaemia and a large spleen, but no rash. A blood film proves it.
+N Some patients become carriers in the gallbladder, more often with gallstones, and infect others for years.
+N White cells are usually normal or low in typhoid, although the infection is bacterial.
+
+@sh-infectious-disease-07
+C Back from India | A country with much typhoid, and many strains are resistant to ciprofloxacin.
+C Fever, abdominal pain, diarrhoea | The infection is in the bowel wall and in the blood.
+C Rose spots | Pink spots on the trunk. In a febrile traveller they point strongly to typhoid.
+L For fever after travel, use three questions: where, when and what signs. The time between infection and illness (incubation) removes many diagnoses. Under 7-10 days: dengue or simple food infection. About 1-3 weeks: typhoid. From 1 week up to months: malaria. 2-6 weeks: hepatitis A.
+L Malaria must be excluded in every febrile traveller from a risk area, whatever the other signs, because it kills quickly. So send a blood film or rapid test together with blood cultures.
+L Start ceftriaxone in hospital, or azithromycin in mild disease. For strains with very wide resistance (reported from Pakistan) use azithromycin or a carbapenem.
+D A Viral diarrhoea of travellers is watery, comes with vomiting and ends within a few days. There are no rose spots.
+D B Hepatitis A gives a few days of fever and nausea, then jaundice, dark urine and very high ALT. Diarrhoea is not the main sign.
+D C Amoebic liver abscess gives fever with pain in the right upper abdomen and a tender liver, often weeks to months later. Ultrasound shows the abscess.
+N The typhoid vaccine gives only partial protection, so a vaccinated traveller can still have typhoid.
+N Sudden severe pain in week 3 means perforation of the ileum and needs surgery.
+
+@sh-infectious-disease-09
+L Blood culture is the reference test because it finds the living organism. Sensitivity is best early in the acute disease and falls later. Bone marrow culture finds more cases, but it is painful and kept for difficult cases.
+L Brucella grows slowly. Modern machines often need several days, and older methods needed weeks. Always write "suspected Brucella" on the request. Laboratory staff can become infected by breathing it in.
+L Because culture takes time, serology helps. The standard agglutination test is positive at 1:160 or more in a patient with symptoms. In areas where brucellosis is common, healthy farmers may have low titres, so repeat after 2-4 weeks and look for a four-fold rise. The Rose Bengal test is a fast screen.
+D A Sputum smear with acid-fast stain looks for tuberculosis. It would be right for cough, night sweats and an upper lobe cavity.
+D B Stool culture finds Salmonella, Shigella or Campylobacter in diarrhoea. Brucella enters through the gut but is not looked for in stool.
+D D Chest X-ray shows pneumonia or tuberculosis. It is usually normal in brucellosis and cannot name an organism.
+N A very high antibody level can give a false negative agglutination test (prozone effect). Ask the laboratory to dilute the sample.
+N Back pain in a patient with brucellosis needs an MRI of the spine to look for spondylodiscitis.
+
+@sh-infectious-disease-10
+L Brucella hides inside macrophages. Many antibiotics do not enter these cells, or do not work in their acid. Bacteria that survive come back after treatment ends. This is a relapse, usually within 6 months, and it is usually not caused by resistance.
+L So treatment needs two drugs and a long time. Doxycycline enters cells well and blocks protein production. It is taken for 6 weeks. Streptomycin, an injection, kills the bacteria outside the cells in the first 2-3 weeks. Gentamicin for 7-10 days can replace it.
+L Doxycycline plus rifampicin for 6 weeks uses only tablets and is easier, but relapse is somewhat more common. For spine disease or endocarditis, three drugs for at least 3 months are used.
+D A Doxycycline alone reaches the cells but relapse is clearly more frequent. It is the base of treatment and always needs a partner here.
+D B Ciprofloxacin alone fails often, and resistance develops. A quinolone may be a second or third drug when the first choices cannot be used.
+D D Amoxicillin enters macrophages poorly and is not a treatment for brucellosis. It fits streptococcal tonsillitis or otitis media.
+N Streptomycin and gentamicin can damage hearing, balance and kidneys. Check kidney function.
+N In pregnancy and in children under 8 years, avoid doxycycline. Rifampicin plus co-trimoxazole is commonly used. Avoid co-trimoxazole near delivery.
+
+@sh-infectious-disease-06
+C First week | The time decides which sample contains the bacteria.
+L Follow the path of Salmonella Typhi. It enters through the ileum, multiplies in the liver, spleen and marrow, and then pours into the blood. So blood is the best sample in week 1. Later the bacteria pass with bile into the bowel, and stool becomes positive in weeks 2-3. Urine may also become positive then.
+L Blood culture finds about 40-80% of cases. To increase this, take enough blood (large volume) before any antibiotic. Bone marrow culture is the most sensitive test, about 90%, and stays positive even after some days of antibiotics. It is rarely needed.
+L Culture also tells you which antibiotic works. This is now very important, because many strains are resistant.
+D A Stool culture is often negative in the first week. It is useful from the second week and for finding carriers after recovery.
+D C The Widal test measures antibodies, which appear only after about a week. Old infection, vaccination and other Salmonella types can make it falsely positive.
+D D Urine culture is positive in few patients and only later in the illness. It is the right test for a urinary tract infection.
+N Memory word BASU, in order of weeks: Blood, Antibody, Stool, Urine.
+N A negative blood culture does not exclude typhoid. If suspicion is high, treat and repeat the culture.
+
+@sh-internal-medicine-09
+C One leg only | A local problem in that leg: lymph vessels or veins. Diseases of the heart, liver or kidney affect both legs.
+C Chronic | Months or years. A clot or infection would be fast and painful.
+C Does not pit | Pressing leaves no hole, because the tissue is thick with protein and fibrous tissue.
+L Fluid always leaves the capillaries. Lymph vessels carry the extra fluid and all the protein back to the blood. If they are blocked or missing, protein stays in the tissue. It pulls in water and also stimulates fibroblasts, so the skin becomes thick and hard. Early lymphoedema can still pit. Later it does not.
+L Primary lymphoedema is present from birth or starts in young people. Secondary is more common: cancer, removal of lymph nodes, radiotherapy, repeated erysipelas, or filariasis, the main cause worldwide.
+L A useful sign is Stemmer: you cannot lift a fold of skin at the base of the second toe. Treatment is compression, massage by a trained person, skin care and exercise.
+D B Nephrotic syndrome gives soft pitting oedema of both legs and swelling around the eyes, with more than 3.5 g of protein in urine daily.
+D C Liver cirrhosis gives pitting oedema on both sides with ascites, jaundice and spider naevi, because of low albumin and portal hypertension.
+D D Heart failure gives pitting oedema on both sides that is worse in the evening, with raised JVP and breathlessness.
+N Pretibial myxoedema in Graves disease also does not pit.
+N New lymphoedema in an adult without a clear reason: look for a tumour in the pelvis or abdomen.
+
+@sh-internal-medicine-10
+L The spleen lies under the left ribs 9-11. When it grows, it moves down and towards the right iliac fossa. It must be about two to three times larger than normal before you can feel it. So percussion can find it earlier.
+L Traube space is the area over the stomach bubble (left sixth rib, midaxillary line, costal margin). It normally sounds hollow. Dullness means a large spleen, but also a full stomach or a pleural effusion. For Castell, percuss the lowest intercostal space in the left anterior axillary line. It should stay resonant in deep inspiration. For Nixon, the patient lies on the right side, and dullness of more than 8 cm above the costal margin is positive.
+L Homans sign belongs to the leg. The foot is bent upwards and the calf hurts. It is weak: it is absent in many clots and present in other calf problems.
+D A Nixon sign is a true splenic percussion method, done with the patient lying on the right side, so it belongs to the group.
+D B Dullness in Traube space is a true sign, because the big spleen replaces the air-filled stomach. It would not fit only if caused by food or pleural fluid.
+D D Castell sign is a true sign: the note changes to dull at the end of a deep breath in, when the spleen moves down.
+N Spleen or kidney? The spleen has a notch, moves with breathing towards the right iliac fossa, is dull, and you cannot get above it.
+N Start palpation in the right iliac fossa, or you can miss a massive spleen. Ultrasound confirms the size.
+
+@sh-internal-medicine-11
+C Isolated right heart failure | Only the right ventricle is weak. The left side pumps normally, so pressure in the lung veins is normal.
+L Think of where the blood waits. The right ventricle receives blood from the body. If it fails, blood waits in the body veins: neck veins become full, the liver swells and hurts, and fluid collects in the legs and abdomen.
+L The left ventricle receives blood from the lungs. If it fails, blood waits in the lungs. Fluid enters the alveoli and gives basal crepitations, breathlessness when lying flat and waking at night without air.
+L The most common cause of right failure is left failure, so many patients have both. Isolated right failure has other causes: pulmonary embolism, chronic lung disease (cor pulmonale), pulmonary hypertension or right ventricular infarction.
+D A Pitting ankle oedema is expected. High pressure in the veins pushes fluid into the lowest parts of the body, mostly the feet, or the sacrum in bed patients.
+D C Raised JVP is expected and is the most useful sign. The jugular vein shows the pressure of the right atrium directly.
+D D A tender liver is expected. Blood fills the liver and stretches its capsule. Pressing on it makes the neck veins rise (hepatojugular reflux).
+N Right ventricular infarction: low blood pressure, raised JVP and clear lungs, with an inferior heart attack. Give fluids carefully and avoid nitrates.
+N If crepitations are present in a patient with right failure, look for left failure or lung disease.
+
+@sh-internal-medicine-04
+C Rapidly enlarging | It grows in days. Venous or arterial ulcers grow slowly.
+C Painful | The pain is strong, more than the look of the ulcer.
+C Violet undermined edge | The skin edge is purple and hangs over the ulcer, because the tissue below is destroyed first.
+L Pyoderma gangrenosum starts as a small pustule or red lump and quickly becomes a deep ulcer. In spite of its name, it is not an infection and not gangrene. Neutrophils enter the skin without bacteria, because the immune system is overactive.
+L About half of the patients have another disease: inflammatory bowel disease, rheumatoid arthritis or a blood disease such as acute myeloid leukaemia. So ask about bloody diarrhoea, joint pain and tiredness, and do a blood count.
+L There is no single test. A biopsy excludes infection, vasculitis and cancer. Treatment is steroids or ciclosporin, and infliximab when bowel disease is also active.
+D A Coeliac disease is linked with dermatitis herpetiformis: very itchy small blisters on elbows, knees and buttocks. It is not a deep ulcer.
+D C Diverticulosis has no skin disease. It is silent, or gives painless bleeding or left-sided pain when inflamed.
+D D Peptic ulcer disease affects the stomach and duodenum only. It gives epigastric pain or bleeding, with no link to leg ulcers.
+N Never cut away the edge of this ulcer. Surgery makes it larger, because injury starts new lesions (pathergy).
+N Erythema nodosum (painful red lumps on the shins) follows bowel activity. Pyoderma gangrenosum may not.
+
+@sh-internal-medicine-01
+C Sudden | Hours to days. This is a new event, such as a clot.
+C Painful swelling of one calf | Blood cannot leave through the blocked deep vein of that leg.
+C A week after a long flight | Sitting for hours slows the blood in the calf, and this helps clots to form.
+L Virchow's three factors explain every clot: slow blood flow (flight, bed rest, plaster), damaged vessel wall (surgery, injury), and blood that clots easily (cancer, pregnancy, oestrogen pills, inherited disease).
+L The danger is that a piece breaks off and goes to the lungs (pulmonary embolism). So ask about breathlessness and chest pain.
+L Use the Wells score to choose the test. Low probability: do a D-dimer. If it is negative, a clot is excluded. High probability: go directly to compression ultrasound. A vein that cannot be pressed flat contains a clot. Treat with a direct oral anticoagulant, such as apixaban or rivaroxaban, for at least 3 months.
+D A Heart failure gives slow pitting swelling of both legs, with raised JVP and breathlessness. Pain is not a main sign.
+D B Lymphoedema develops over months, is firm and painless. It follows cancer treatment or repeated skin infection.
+D D Nephrotic syndrome gives painless swelling of both legs and around the eyes with foamy urine. It also makes clots more likely, so remember both.
+N A high D-dimer does not prove a clot. It also rises in infection, cancer, pregnancy and after surgery.
+N Similar picture: a ruptured Baker cyst or cellulitis. Ultrasound separates them from a clot.
+
+@sh-internal-medicine-06
+C Fever | An infection is present in the blood.
+C New murmur | A valve is being damaged, and blood leaks back through it.
+C Finger clubbing | The angle between nail and skin is lost. In endocarditis this needs weeks, so the disease is subacute.
+L In infective endocarditis, bacteria stick to a damaged or artificial valve and build a vegetation of platelets, fibrin and bacteria. Pieces break off and block vessels: stroke, kidney or spleen infarcts, and Janeway lesions (painless spots on palms). Immune complexes give Osler nodes (painful finger lumps), Roth spots in the eye and glomerulonephritis.
+L Subacute disease is often due to viridans streptococci from the mouth. Acute disease is usually Staphylococcus aureus, often in people who inject drugs or have lines.
+L First take three sets of blood cultures from different places, before antibiotics. Then do echocardiography. Transoesophageal echo is more sensitive than the chest-wall method. Treatment is intravenous antibiotics for 4-6 weeks.
+D A Stable angina gives chest tightness on effort that goes with rest. It gives no fever, no new murmur and no nail change.
+D B Rheumatic fever gives fever and a murmur 2-4 weeks after tonsillitis, with moving joint pain, in a child. Clubbing does not occur.
+D C Acute pericarditis gives sharp chest pain that is better when sitting forward, a friction rub and ST elevation in most leads.
+N Rule: fever plus a new murmur is endocarditis until proved otherwise.
+N Other causes of clubbing: lung cancer, bronchiectasis, lung fibrosis, cyanotic heart disease, cirrhosis and inflammatory bowel disease.
+
+@sh-internal-medicine-03
+C 65 years old | An S3 can be normal in children, young adults and pregnancy. At this age it is a sign of disease.
+C Breathlessness | Pressure in the left ventricle goes back to the lungs, and fluid makes them stiff.
+C Third heart sound | It comes just after S2, in early diastole, when blood rushes into a ventricle that is already too full.
+L The heart has two extra sounds. S3 comes early in filling: the ventricle is large and overloaded, as in heart failure with low ejection fraction or severe mitral regurgitation. S4 comes late, just before S1: the atrium pushes blood into a stiff ventricle, as in long hypertension, aortic stenosis or ischaemia. S4 is absent in atrial fibrillation, because the atrium does not contract.
+L Listen for S3 with the bell at the apex, with the patient on the left side.
+L Next steps are an ECG, a natriuretic peptide test (BNP), a chest X-ray and echocardiography, which measures the ejection fraction. Diuretics remove fluid, and four drug groups make life longer.
+D B Cardiac tamponade gives low blood pressure, raised JVP and quiet heart sounds (Beck triad). Filling is blocked, so S3 is not heard.
+D C Aortic stenosis gives an ejection murmur going to the neck, a slow-rising pulse and often an S4 because of the thick ventricle.
+D D Mitral valve prolapse gives a click in the middle of systole, often followed by a late murmur, usually in a healthy younger person.
+N The four drug groups: ACE inhibitor or sacubitril-valsartan, beta-blocker, spironolactone or eplerenone, and SGLT2 inhibitor.
+N S3 = too full. S4 = too stiff.
+
+@sh-internal-medicine-07
+L In half-and-half nails, the part near the finger is white and the far part is red, pink or brown, with a sharp line between them. When you press, the brown part does not fade fully. The white part comes from swelling of the nail bed, and the brown part probably from more small vessels and melanin pigment. The change does not depend on how bad the kidney function is, and dialysis usually does not remove it. A kidney transplant can.
+L Learn the nails together. Half-and-half: chronic kidney disease. White almost to the tip: cirrhosis. Two white lines across the nail (Muehrcke): low albumin. One white line on all nails (Mees): arsenic or other poison. A groove across all nails (Beau): severe illness some weeks ago.
+L Other skin signs of kidney failure are dry skin, itching, yellow-pale colour and bruises. Check creatinine, urea and urine protein.
+D A Hyperthyroidism lifts the nail from its bed (onycholysis, Plummer nails). Look for warm wet hands, tremor and fast pulse.
+D B Infective endocarditis gives clubbing and splinter haemorrhages: thin red-brown lines along the nail, with fever and murmur.
+D D Iron deficiency anaemia gives thin, spoon-shaped nails with pale skin, a sore tongue and cracks at the mouth corners.
+N Do not mix the two white nails. If the coloured band takes 20-60% of the nail, think kidney. If it is only a narrow band at the tip, think liver.
+
+@sh-internal-medicine-05
+L In koilonychia the nail is thin and curved up at the edges, so a drop of water can stay on it. Cells that divide fast need iron: nails, tongue and mouth lining. When iron is low for a long time, these tissues become thin and weak. Other signs are a smooth sore tongue, cracks at the mouth corners, hair loss and pica, the wish to eat ice or earth.
+L Blood shows low haemoglobin, low MCV (small cells), low ferritin and high iron-binding capacity. Ferritin is the best single test. It can look normal in inflammation, because it rises with inflammation.
+L Iron deficiency is not a final diagnosis. Find the cause. In young women it is often heavy periods. In men and women after menopause, look for bleeding in the bowel with endoscopy and colonoscopy, because cancer can be the reason. Treat with oral iron and continue about 3 months after haemoglobin is normal.
+D B Vitamin B12 deficiency gives large red cells, a smooth red tongue, numb feet and loss of position sense. Nails may become darker, not spoon-shaped.
+D C Chronic kidney disease gives half-and-half nails. Its anaemia has normal cell size, because erythropoietin is low.
+D D Psoriasis gives pits, oil-drop spots and nails that lift off, together with scaly plaques on elbows and knees.
+N Spoon nails can be normal in babies and can also occur in haemochromatosis.
+N Iron deficiency with difficult swallowing and an oesophageal web is Plummer-Vinson syndrome.
+
+@sh-internal-medicine-02
+L In chronic myeloid leukaemia (CML), chromosomes 9 and 22 exchange pieces. This Philadelphia chromosome makes the BCR-ABL1 protein, an enzyme that is always active. Myeloid cells multiply without control. Millions of these cells fill the spleen, and it also begins to make blood. This is why it can cross the midline.
+L The patient feels tired, sweats at night, loses weight and feels full after small meals. White cells are very high, often above 100 x10⁹/L, with all stages of granulocytes on the film and many basophils.
+L PCR or FISH for BCR-ABL1 proves the disease. Imatinib and similar tablets block the enzyme, and most patients then live almost as long as other people.
+D A Infectious mononucleosis gives a spleen that is only a little or moderately large, with fever, sore throat and neck nodes in a teenager. The spleen may rupture, so avoid contact sport.
+D B Iron deficiency anaemia does not normally enlarge the spleen. If a patient has small cells and a large spleen, think of thalassaemia.
+D C Immune thrombocytopenia has a normal spleen size. If the spleen is large, look for another cause of low platelets, such as cirrhosis or lymphoma.
+N List for a massive spleen: CML, myelofibrosis, hairy cell leukaemia, visceral leishmaniasis (kala-azar), malaria, Gaucher disease and thalassaemia major.
+N CML or infection? A leukaemoid reaction has a high leukocyte alkaline phosphatase (LAP) score. In CML it is low.
+
+@sh-internal-medicine-08
+C White nail with a narrow pink band at the tip | More than about 80% of the nail bed is white and the lunula (half-moon) cannot be seen.
+C Low albumin is the link (normal 35-50 g/L) | The liver makes albumin, so a sick liver cannot keep the level.
+L The nail plate itself is clear. The colour comes from the nail bed under it. In Terry nails the bed has more connective tissue and fewer small vessels, so it looks like ground glass. Cirrhosis is the classic cause. Heart failure, diabetes, kidney failure and old age can also give it.
+L Use it as a reason to look for more signs of chronic liver disease: spider naevi, red palms, large breasts in men, jaundice, ascites and bruises. Then check what the liver produces: albumin and prothrombin time (INR). ALT shows cell damage, not function.
+L Low albumin also has causes outside the liver: loss in urine (nephrotic syndrome), loss in the bowel, malnutrition and long inflammation.
+D A Hyperkalaemia (potassium above 5.0 mmol/L) gives weakness and ECG changes: tall narrow T waves, then a wide QRS. It has no nail sign.
+D B Hypercalcaemia gives kidney stones, bone pain, constipation, thirst and confusion. The nails are normal.
+D C Iron overload (haemochromatosis) gives bronze skin, diabetes, joint pain and liver disease. Koilonychia is sometimes seen, not a white nail with a pink band.
+N Muehrcke lines, two white lines across the nail, are the sign most directly linked to low albumin. They disappear when albumin returns to normal.
+
+@sh-lymphoma-and-oncology-08
+L Hodgkin lymphoma has two families. Classic Hodgkin has Reed-Sternberg cells: big cells with two nuclei like the eyes of an owl. It has four subtypes: nodular sclerosis (most common), mixed cellularity, lymphocyte-rich and lymphocyte-depleted. The second family is nodular lymphocyte-predominant. It is about 5% of all cases.
+L In this second family the tumour cell has a large folded nucleus with many lobes, like a piece of popcorn. It is called the LP cell. It is a B cell that still shows B-cell markers such as CD20.
+L The patient is often a man of 30-50 years with one group of nodes in the neck, armpit or groin for a long time, and he feels well. Early disease is often treated with radiotherapy alone, and the outlook is very good. Late relapse is possible.
+D A Burkitt lymphoma grows very fast. Macrophages eating dead cells look like stars in a dark sky. It has MYC translocation, and jaw or abdominal tumours.
+D C Mantle cell lymphoma shows small to medium B cells with cyclin D1 and t(11;14), usually in older men with advanced disease.
+D D Nodular sclerosis has bands of fibrous tissue and lacunar cells. It is typical in young adults with a mass in the mediastinum.
+N Popcorn = CD20 positive. Owl eyes = CD15 and CD30 positive.
+N Remove a whole lymph node for diagnosis. A fine needle sample does not show the structure of the node.
+
+@sh-lymphoma-and-oncology-12
+C Autoimmune thyroiditis | Hashimoto disease. T cells and antibodies against thyroid peroxidase destroy the gland slowly, usually in a middle-aged woman with low thyroid function.
+C Hürthle cell change | Follicle cells become large and pink because they are full of mitochondria. This is a reaction to long inflammation.
+L The normal thyroid has no lymphoid tissue. In Hashimoto disease, lymphocytes enter and build follicles with germinal centres. This new tissue is called MALT (mucosa-associated lymphoid tissue). B cells there divide for years, and one clone can become a lymphoma.
+L The same idea explains other places. Stomach: Helicobacter pylori. Salivary glands: Sjögren syndrome. Eye: possibly Chlamydia psittaci. Long stimulation leads to marginal zone lymphoma. In the stomach, treating Helicobacter pylori alone can make the lymphoma disappear.
+L Suspect thyroid lymphoma when an old Hashimoto goitre grows quickly in weeks, with hoarse voice or trouble in swallowing. Take a core biopsy.
+D A Hodgkin lymphoma gives painless neck nodes in a young adult, with Reed-Sternberg cells. It is linked to Epstein-Barr virus, not thyroiditis.
+D C Mantle cell lymphoma has cyclin D1 and t(11;14). It affects nodes, marrow and bowel in older men, without earlier autoimmune disease.
+D D Burkitt lymphoma has MYC translocation and grows within days. It is linked to Epstein-Barr virus and HIV, and it affects jaw or abdomen.
+N The most common primary thyroid lymphoma is diffuse large B-cell type. It can develop from MALT lymphoma.
+
+@sh-lymphoma-and-oncology-10
+L Prognostic factors show how much disease there is and how well the body can carry treatment. Older patients tolerate chemotherapy less well and more often have an aggressive subtype. This is why age counts against them.
+L The International Prognostic Score for advanced disease gives one point for each of seven factors: age 45 or more, male sex, stage IV, albumin below 40 g/L, haemoglobin below 105 g/L, white cells 15 x10⁹/L or more, and low lymphocytes. More points means a lower chance of cure. Low albumin and anaemia show strong inflammation from the tumour.
+L In early disease, look at different points: a large mass in the chest, high ESR, B symptoms (fever, night sweats, weight loss) and many node areas. Standard chemotherapy is ABVD: doxorubicin, bleomycin, vinblastine, dacarbazine.
+D A Stage I means one group of nodes, so the outlook is very good. Stage IV, with spread to marrow, liver or lung, would be a bad factor.
+D B Female sex is a favourable factor. Male sex would be the poor one and scores one point.
+D C Normal albumin (35-50 g/L) means little inflammation. A level below 40 g/L in this score would be the poor factor.
+N The age limit of 30 is from an old question bank. In current scores it is 45 for advanced disease and 50 for early disease.
+N Even with poor factors, most patients with Hodgkin lymphoma are cured.
+
+@sh-lymphoma-and-oncology-11
+L Epstein-Barr virus (EBV) infects B cells and the lining cells of the throat. It stays there for life. Its proteins, such as LMP1, tell the cell to divide and not to die. With other factors, for example salted fish in childhood and family genes, cancer can develop in the nasopharynx.
+L This cancer is common in southern China, South-East Asia and North Africa. It is hidden behind the nose, so the first sign is often a painless lump high in the neck. Other signs are blocked nose, nosebleeds, and fluid in one middle ear with hearing loss. An adult with fluid in one ear needs a look at the nasopharynx.
+L Radiotherapy is the main treatment, with chemotherapy in later stages. EBV DNA in blood helps to follow the patient.
+D B Bladder carcinoma is linked to smoking and dye chemicals. Schistosoma haematobium causes the squamous type. Painless blood in urine is the main sign.
+D C Hepatocellular carcinoma is linked to hepatitis B, hepatitis C, cirrhosis and aflatoxin. Alpha-fetoprotein may be high.
+D D Cervical carcinoma is caused by human papillomavirus, mainly types 16 and 18. Vaccination and screening prevent it.
+N Pairs to learn: HPV - cervix and throat, HHV-8 - Kaposi sarcoma, HTLV-1 - adult T-cell leukaemia, Helicobacter pylori - stomach.
+N EBV also causes infectious mononucleosis, and lymphoma after organ transplant.
+
+@sh-lymphoma-and-oncology-06
+L Many lymphomas begin when a piece of one chromosome moves next to the antibody heavy chain gene on chromosome 14. This gene is always very active in B cells, so the gene that lands beside it becomes active too.
+L In mantle cell lymphoma the gene is CCND1 on chromosome 11, also called BCL1. Its protein, cyclin D1, pushes the cell from the resting phase (G1) into DNA copying (S phase). Too much of it means division without stop.
+L The patient is usually a man over 60 with many large nodes, large spleen, marrow disease and sometimes many polyps in the bowel. The cells carry CD20 and CD5, but usually not CD23. Chronic lymphocytic leukaemia also has CD5, but it has CD23 and no cyclin D1.
+D A Burkitt lymphoma has t(8;14), which activates MYC. It would fit a child with a fast-growing jaw or abdominal mass and a starry-sky picture.
+D B Follicular lymphoma has t(14;18), which activates BCL2. This protein stops cell death. It would fit slow, painless nodes that come and go.
+D C Marginal zone lymphoma may have t(11;18). It would fit a stomach tumour with Helicobacter pylori, or thyroid disease after Hashimoto thyroiditis.
+N Learn as pairs: 11;14 - mantle - cyclin D1. 14;18 - follicular - BCL2. 8;14 - Burkitt - MYC. 9;22 - CML - BCR-ABL1.
+N Mantle cell lymphoma is usually more aggressive than follicular lymphoma, and it often relapses.
+
+@sh-lymphoma-and-oncology-09
+L CD markers are proteins on the cell surface. The pathologist stains them to find out which family the cell comes from. CD45 is on almost all white cells. CD20 and CD79a are on B cells. CD3 and CD5 are on T cells. CD15 and CD30 are the usual markers of classic Reed-Sternberg cells.
+L The LP cell of nodular lymphocyte-predominant Hodgkin lymphoma still behaves like a normal B cell from the germinal centre, so it keeps CD45, CD20, CD79a and BCL6. The classic Reed-Sternberg cell also came from a B cell, but it has lost most of its B-cell program. It is negative for CD45, and CD20 is absent or weak.
+L This has a use in treatment. Rituximab, an antibody against CD20, can work in the lymphocyte-predominant type. Brentuximab vedotin attacks CD30 and is used in classic disease.
+D A CD15 and CD30 positive with CD20 and CD45 negative is classic Hodgkin lymphoma, for example nodular sclerosis in a young adult with a chest mass.
+D B CD3 and CD5 positive without CD20 is a T-cell pattern. It would fit a peripheral T-cell lymphoma.
+D D CD5 with cyclin D1 is mantle cell lymphoma, which is a B-cell lymphoma, so CD20 is also positive.
+N Epstein-Barr virus is often found in classic disease, above all mixed cellularity, but usually not in the lymphocyte-predominant type.
+N CD30 is also positive in anaplastic large cell lymphoma, so one marker alone is never enough.
+
+@sh-lymphoma-and-oncology-07
+L Follicular lymphoma is the most common slow-growing (indolent) lymphoma. The translocation t(14;18) makes too much BCL2, so the cells do not die. They collect slowly. Chemotherapy works best on cells that divide fast, so some slow cells always survive, and the disease returns.
+L The patient is often about 60 and has painless nodes that grow and shrink over years. Most have advanced disease with marrow involvement at diagnosis, but many live 15-20 years or more.
+L Treat only when there is a reason: symptoms, large nodes, low blood counts or pressure on an organ. Then give an antibody against CD20 (rituximab or obinutuzumab) with bendamustine or CHOP. Without such reasons, watch and wait is safe. Early disease in one area can have radiotherapy and may be cured.
+D B Death within weeks without treatment fits very aggressive tumours, such as Burkitt lymphoma or acute leukaemia. Follicular disease moves over years.
+D C Many patients can wait, but most need treatment at some time. "Never" would only be true for a few older people with little disease.
+D D Cure after one course of chemotherapy is typical of many cases of Hodgkin lymphoma and diffuse large B-cell lymphoma, which grow fast.
+N Fast growth of one node, high LDH or new B symptoms suggests change to diffuse large B-cell lymphoma. About 2-3% per year do this. Take a new biopsy.
+N Paradox to remember: slow lymphoma - long life but hard to cure. Fast lymphoma - dangerous but curable.
+
+@sh-lymphoma-and-oncology-01
+L Plasma cell diseases form a line with three steps. MGUS (monoclonal gammopathy of undetermined significance): M protein below 30 g/L, marrow plasma cells below 10%, no damage. Smouldering myeloma: M protein 30 g/L or more, or marrow plasma cells 10-59%, still no damage. Multiple myeloma: 10% or more plasma cells, or a plasmacytoma, plus at least one myeloma-defining event.
+L The defining events are the CRAB signs (high calcium, renal failure, anaemia, bone lesions) and three markers called SLiM: plasma cells 60% or more, free light chain ratio 100 or more, and more than one focal lesion on MRI.
+L So "smouldering" means enough tumour cells, but no harm yet. Amyloidosis must also be absent, because it means that light chains already damage organs. Risk of change to myeloma is about 10% per year in the first five years.
+D A Plasma cells in the marrow are part of the diagnosis at 10-59%. Below 10% with a small M protein, the name would be MGUS.
+D B A monoclonal protein is usually present, and a level of 30 g/L or more is one of the criteria. It does not exclude the disease.
+D D Age is not a criterion. Most patients are over 60, and the diagnosis is made at any adult age.
+N Smouldering disease is usually followed with regular blood tests. High-risk patients may be offered early treatment.
+N MGUS changes to myeloma in about 1% per year.
+
+@sh-lymphoma-and-oncology-04
+L Myeloma cells live in the marrow and send signals that wake up osteoclasts, the cells that break bone. They also block osteoblasts, the cells that build bone. Bone melts away, and calcium goes into the blood. So calcium is high (normal 2.2-2.6 mmol/L), never low as a typical feature.
+L High calcium gives thirst, much urine, constipation and confusion. It also dries and injures the kidney. Treat it with intravenous saline first, then a bisphosphonate such as zoledronic acid. Treat the myeloma at the same time.
+L Because osteoblasts are quiet, alkaline phosphatase is usually normal, and a bone scan can miss the lesions. Use low-dose whole-body CT, MRI or PET-CT instead.
+D A Renal impairment is a true feature. Light chains form casts in the tubules, and high calcium, dehydration and NSAIDs make it worse.
+D B Lytic bone lesions are a true feature. They look like punched-out holes in the skull, spine and ribs, and cause back pain and fractures.
+D C Anaemia is a true feature, usually with normal cell size. Plasma cells take the place of normal marrow, and kidney damage lowers erythropoietin.
+N Low calcium with bone pain suggests vitamin D deficiency or chronic kidney disease, not myeloma.
+N Avoid NSAIDs for bone pain in myeloma, because they can cause acute kidney failure.
+
+@sh-lymphoma-and-oncology-03
+L One wrong clone of plasma cells explains all signs. The clone fills the marrow: anaemia with tiredness. It activates osteoclasts: holes in bone, back pain, fractures and high calcium. It makes one useless antibody (M protein), mostly IgG or IgA, and free light chains. Light chains block the kidney tubules: renal failure. Normal antibodies are low: repeated infections, above all pneumonia, a common cause of death.
+L Think of myeloma in a patient over 60 with back pain, anaemia and high creatinine. A blood film may show red cells in stacks like coins (rouleaux), and ESR is very high.
+L Order these tests: serum protein electrophoresis with immunofixation, serum free light chains, then bone marrow biopsy and whole-body CT. The usual treatment is a combination with bortezomib, lenalidomide and dexamethasone, often with an anti-CD38 antibody, then autologous stem cell transplant in fit patients.
+D B Neutrophilia, fever and dense bones do not fit. Dense (sclerotic) lesions suggest prostate cancer spread, and fever with neutrophilia suggests infection.
+D C Low calcium, tetany and cataracts fit hypoparathyroidism, for example after thyroid surgery. In myeloma calcium goes up.
+D D High red cell mass, large spleen and itching after a bath fit polycythaemia vera with a JAK2 mutation. Myeloma causes anaemia.
+N The urine dipstick finds albumin but misses light chains. So a normal dipstick with a high total urine protein is a clue.
+N A pathological fracture or weak legs may mean spinal cord compression: urgent MRI.
+
+@sh-lymphoma-and-oncology-05
+L A myeloma-defining event is a sign that the disease must be treated. Learn the exact numbers. Calcium: more than 2.75 mmol/L (11 mg/dL), or more than 0.25 mmol/L above the upper limit. Renal: creatinine above 177 µmol/L (2 mg/dL) or clearance below 40 mL/min. Anaemia: haemoglobin below 10 g/dL, or more than 2 g/dL below normal. Bone: one or more lytic lesions on X-ray, CT or PET-CT.
+L Three more events count even without organ damage, because these patients become ill very soon: marrow plasma cells 60% or more, ratio of involved to uninvolved free light chains 100 or more, and more than one focal lesion of 5 mm or larger on MRI.
+L One event is enough when marrow plasma cells are 10% or more, or a plasmacytoma is proved by biopsy.
+D A Hypercalcaemia is the C of CRAB. It would count when it is above 2.75 mmol/L and no other cause, such as hyperparathyroidism, explains it.
+D B Haemoglobin of 8 g/dL is below the limit of 10 g/dL, so it counts as the A of CRAB when the myeloma causes it.
+D D One lytic lesion of 5 mm or more on CT is enough for the B of CRAB, even if the patient has no pain.
+N Each event must be caused by the plasma cell disease. Creatinine that is high from old diabetes does not count.
+N No event, but enough M protein or plasma cells: smouldering myeloma.
+
+@sh-lymphoma-and-oncology-02
+L ESR (erythrocyte sedimentation rate) and CRP (C-reactive protein) measure inflammation. Infection, rheumatoid arthritis, cancer and even age can raise them. They tell you that something is wrong, not what it is.
+L In myeloma, ESR is very high because the extra antibody makes red cells stick together in stacks and fall quickly. CRP is often normal or only a little high. An ESR above 100 mm/hour in an older patient with back pain should make you look for myeloma, infection, vasculitis or cancer.
+L The specific tests look for one clone. Electrophoresis separates the blood proteins. Many normal antibodies give a wide, low hill, and one clone gives a tall, narrow peak (M spike). Free light chains show whether kappa or lambda dominates. Marrow biopsy counts the plasma cells.
+D A Bone marrow biopsy is a main part of the diagnosis. Clonal plasma cells of 10% or more, plus a defining event, prove myeloma.
+D C Serum protein electrophoresis shows the M spike directly. It is usually the first specific test, and immunofixation then names the type, such as IgG kappa.
+D D Serum free light chains find myeloma that makes only light chains, which electrophoresis can miss. The ratio also helps to follow treatment.
+N A few patients have no M protein in blood or urine (non-secretory myeloma). Marrow and imaging then make the diagnosis.
+N Beta-2 microglobulin, albumin and LDH do not diagnose myeloma. They are used for staging and prognosis.
+
+@sh-nephrology-03
+C Creatinine 520 µmol/L (normal about 60-110) | Kidney function is very low, but the number does not say for how long.
+C No previous results | An old creatinine would be the best way to decide. Without it, you must look for signs of time.
+L In acute kidney injury (AKI) the kidney is damaged within hours or days. Its size stays normal, or it swells. In chronic kidney disease (CKD) nephrons die over months and years and are replaced by scar tissue. The cortex becomes thin and the kidney shrinks, usually below about 9 cm. A scar cannot form in some days, so a small kidney proves long disease.
+L Other signs of long disease: normocytic anaemia, high phosphate with high parathyroid hormone, bone disease, and more than three months of abnormal results. They are helpful but less certain, because anaemia and high phosphate can also appear in AKI.
+L Ultrasound has a second use here. It shows hydronephrosis, a blockage that can be treated.
+D A Low urine output is more typical of AKI. It can also occur in the last stage of CKD, so it does not prove a chronic problem.
+D C High potassium occurs in both, when the kidney cannot remove it. It tells you about danger and urgency, not about time.
+D D High urea occurs in both, and also in dehydration and gastrointestinal bleeding. It cannot show how old the disease is.
+N CKD with normal or large kidneys: diabetes, polycystic disease, amyloidosis, myeloma and HIV nephropathy.
+N Both can occur together: "acute on chronic". Look for a reversible cause also when the kidneys are small.
+
+@sh-nephrology-04
+L GFR (glomerular filtration rate) is the volume of plasma that both kidneys filter in one minute. In a healthy young adult it is about 90-120 mL/min/1.73 m². It is estimated (eGFR) from creatinine, age and sex.
+L Learn the stages. G1: 90 or more, with other signs of damage. G2: 60-89, with signs of damage. G3a: 45-59. G3b: 30-44. G4: 15-29. G5: below 15, kidney failure. The change must last more than three months. Albumin in the urine is graded too, A1 to A3, because it predicts loss of function and heart disease.
+L Each level has a job. In G3 slow the disease: control blood pressure, give an ACE inhibitor or ARB and an SGLT2 inhibitor, and look for anaemia and bone disease. In G4 prepare for transplant, fistula or peritoneal dialysis. In G5 dialysis or transplant is often needed.
+D A Below 60 is the point where chronic kidney disease can be diagnosed by GFR alone, if it lasts over three months. This is stage 3.
+D B 45 divides stage 3 into 3a (45-59) and 3b (30-44). Below 45, complications such as anaemia become more common.
+D C Below 30 is the start of stage 4. A kidney specialist should follow the patient, and metformin must be stopped.
+N Stage 5 does not mean dialysis today. Start for symptoms (uraemia, pericarditis), fluid overload, or high potassium or acidosis that drugs cannot control.
+N Creatinine depends on muscle. A thin old patient can have low GFR with normal creatinine.
+
+@sh-nephrology-05
+L Blood enters the glomerulus by the afferent arteriole and leaves by the efferent one. The pressure between them pushes water and small molecules through a wall with three layers: endothelium with pores, basement membrane with negative charge, and podocytes with slits. Cells and most proteins stay in the blood.
+L The kidneys filter about 180 litres each day, but urine is only 1-2 litres. So about 99% is taken back in the tubules.
+L This helps you to read urine. Protein or red cells with casts in the urine means that the filter is damaged: glomerulonephritis. It also explains drug effects. NSAIDs narrow the afferent arteriole, and ACE inhibitors open the efferent one. Both lower the filtration pressure, so together, with dehydration, they can cause acute kidney injury.
+D B The collecting duct makes the final urine. Antidiuretic hormone opens water channels here, and aldosterone controls sodium and potassium. It would be the answer for final concentration.
+D C The proximal tubule takes back most of the filtrate: about two thirds of sodium and water, and nearly all glucose and amino acids.
+D D The loop of Henle makes the medulla salty, so that urine can be concentrated. Furosemide works here, on the thick ascending limb.
+N Glucose appears in urine when blood glucose is above about 10 mmol/L, because the proximal tubule cannot take back more.
+N Thiazides act on the distal tubule, and spironolactone acts on the collecting duct.
 
