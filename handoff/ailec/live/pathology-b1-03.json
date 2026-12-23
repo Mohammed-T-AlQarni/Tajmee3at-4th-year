@@ -66,7 +66,13 @@
     "pr-path1-p011-q31",
     "pr-path1-p025-q82"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s051z",
+     "cap": "Time line of a transmural infarct"
+    }
+   ]
   },
   {
    "n": 3,
@@ -368,23 +374,23 @@
   },
   {
    "n": 13,
-   "stem": "A 14-year-old boy with acute rheumatic fever has a new mitral murmur. If the mitral valve could be seen now, how would its vegetations most likely look?",
-   "correct": "Tiny firm beads along the closure line",
+   "stem": "A 14-year-old boy has a new mitral murmur. If his valve could be seen now, it would look like the drawing. Which illness in the past weeks best explains this?",
+   "correct": "Sore throat, then migratory joint pain",
    "wrong": [
     {
-     "t": "Large crumbly masses over the cusps",
-     "why": "This is infective endocarditis; the masses can spread onto the chordae and destroy the valve."
+     "t": "Fever and rigors after a skin abscess",
+     "why": "This suggests acute infective endocarditis: large crumbly masses that spread onto the chordae."
     },
     {
-     "t": "Flat plaques on the outflow surface",
-     "why": "Fibrous endocardial thickening is seen in carcinoid heart disease, without true vegetations."
+     "t": "Facial rash with protein in the urine",
+     "why": "This suggests lupus; Libman-Sacks vegetations sit on either or both sides of the leaflets."
     },
     {
-     "t": "Medium clumps on both leaflet sides",
-     "why": "This is Libman-Sacks endocarditis in systemic lupus erythematosus."
+     "t": "Weight loss from a pancreatic cancer",
+     "why": "This leads to marantic endocarditis: a few small bland clots, and it is very unlikely at 14."
     }
    ],
-   "why": "In the acute phase the valve is inflamed and small warty fibrin vegetations (verrucae) sit in a row on the line of closure. They stay attached, so embolism is not typical. Later the inflammation heals by fibrosis.",
+   "why": "The drawing shows many tiny warty beads in a row along the line of closure. These are the verrucae of acute rheumatic fever, which follows a group A streptococcal sore throat. They stay attached, so embolism is not typical. Later the inflammation heals by fibrosis.",
    "key": "Rheumatic vegetations: small, warty, in a row on the line of closure.",
    "slides": [
     77,
@@ -398,7 +404,13 @@
     "pr-path1-p042-q3",
     "pr-path1-p050-q18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s093a",
+     "cap": "Drawing of the mitral valve and chordae"
+    }
+   ]
   },
   {
    "n": 14,
@@ -500,7 +512,7 @@
   },
   {
    "n": 17,
-   "stem": "A 64-year-old woman with advanced mucinous carcinoma of the pancreas suddenly has right-sided weakness. She has no fever, and three blood cultures are negative. Echocardiography shows 3 mm nodules on the mitral closure line. What are these nodules most likely made of?",
+   "stem": "A 64-year-old woman with advanced mucinous carcinoma of the pancreas suddenly has right-sided weakness. She has no fever, and three blood cultures are negative. The drawing shows how her mitral valve looks. What are the lesions most likely made of?",
    "correct": "Bland fibrin and platelets",
    "wrong": [
     {
@@ -516,7 +528,7 @@
      "why": "These are found in Libman-Sacks endocarditis in lupus, on either side of the leaflets."
     }
    ],
-   "why": "Cancer, especially mucinous adenocarcinoma, makes the blood hypercoagulable. Small sterile thrombi form loosely on the closure line without inflammation: non-bacterial thrombotic (marantic) endocarditis. They detach easily, and here one caused a stroke.",
+   "why": "The drawing shows a few small, separate nodules on the line of closure. Cancer, especially mucinous adenocarcinoma, makes the blood hypercoagulable, so small sterile thrombi form loosely there without inflammation: non-bacterial thrombotic (marantic) endocarditis. They detach easily, and here one caused a stroke.",
    "key": "Mucinous cancer + sterile small vegetations + stroke = NBTE (marantic endocarditis).",
    "slides": [
     89,
@@ -526,11 +538,17 @@
    "past": [
     "pr-path1-p060-q63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s095a",
+     "cap": "Drawing of the mitral valve and chordae"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 29-year-old woman with a facial rash, joint pain and protein in the urine has a soft murmur. Echocardiography shows small sterile vegetations on the upper and lower surfaces of the mitral leaflets. The valve tissue is inflamed. What is the most likely diagnosis?",
+   "stem": "A 29-year-old woman has joint pain, tiredness and a soft murmur. Blood cultures are negative. The drawing shows how her mitral valve looks. What is the most likely diagnosis?",
    "correct": "Libman-Sacks endocarditis",
    "wrong": [
     {
@@ -546,7 +564,7 @@
      "why": "It is infective, so fever and positive cultures are expected."
     }
    ],
-   "why": "The rash, arthritis and kidney disease suggest systemic lupus erythematosus. Its endocarditis is caused by immune complex deposition. The clue is sterile vegetations on either or both sides of the leaflets with fibrinoid necrosis and inflammation.",
+   "why": "The drawing shows small and medium vegetations on both sides of the leaflet: one on the upper surface and several on the lifted under-surface. This is the clue to Libman-Sacks endocarditis, the endocarditis of systemic lupus erythematosus. It is sterile, caused by immune complex deposition, with fibrinoid necrosis and inflammation of the valve.",
    "key": "Vegetations on both sides of the leaflet in SLE = Libman-Sacks.",
    "slides": [
     90,
@@ -556,7 +574,13 @@
    "past": [
     "pr-path1-p047-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s096a",
+     "cap": "Drawing of the mitral valve; one leaflet is lifted"
+    }
+   ]
   },
   {
    "n": 19,
@@ -614,7 +638,132 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "stem": "A 48-year-old man has a new murmur and is very ill. The drawing shows how his mitral valve looks. Which test result is most expected?",
+   "correct": "Bacteria in repeated blood cultures",
+   "wrong": [
+    {
+     "t": "Antinuclear antibodies in the serum",
+     "why": "This points to lupus, whose vegetations are small and sit on both leaflet surfaces."
+    },
+    {
+     "t": "Rising streptococcal antibody titers",
+     "why": "This supports rheumatic fever, with tiny firm beads along the line of closure."
+    },
+    {
+     "t": "High serotonin level in the blood",
+     "why": "Carcinoid heart disease thickens the endocardium and has no such masses."
+    }
+   ],
+   "why": "The drawing shows a large irregular mass on the cusp that extends onto the chordae, and some chordae are destroyed. This is infective endocarditis. The vegetations contain thrombotic debris and organisms, so repeated blood cultures are usually positive. Pieces break off as septic emboli.",
+   "key": "Large, irregular vegetations reaching the chordae = infective endocarditis.",
+   "slides": [
+    81,
+    82,
+    92,
+    94
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p010-q30"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s094a",
+     "cap": "Drawing of the mitral valve and chordae"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s092z",
+     "cap": "The four forms side by side: RHD = rheumatic, IE = infective, NBTE = marantic, LSE = Libman-Sacks"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 59-year-old man dies 2 days after an ST-elevation infarct. The drawing shows a cross-section of his ventricles, with the posterior wall at the top. The dark area is the infarct. Which artery was blocked?",
+   "correct": "Left anterior descending",
+   "wrong": [
+    {
+     "t": "Left circumflex branch",
+     "why": "This supplies the lateral wall of the left ventricle, on the outer side of the drawing."
+    },
+    {
+     "t": "Right coronary artery",
+     "why": "This supplies the posterior wall and posterior septum, at the top of the drawing."
+    },
+    {
+     "t": "Small intramural branches",
+     "why": "Blocked small vessels give several tiny infarcts scattered in the wall."
+    }
+   ],
+   "why": "The dark area takes the full thickness of the anterior wall of the left ventricle and the anterior part of the septum. This is the territory of the left anterior descending branch. A permanent occlusion of one epicardial artery gives a transmural infarct of its territory.",
+   "key": "Anterior wall + anterior septum = LAD; lateral = circumflex; posterior wall + posterior septum = RCA.",
+   "slides": [
+    43,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Drawing of the ventricles in cross-section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s046z",
+     "cap": "Infarct patterns after occlusion of each artery"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 60-year-old smoker has had chest pain at rest several times today, each longer than the last. Repeated troponin tests are normal. The drawing shows the coronary artery during the pain. What is the diagnosis?",
+   "correct": "Unstable angina",
+   "wrong": [
+    {
+     "t": "Stable angina",
+     "why": "Here the drawing would show a plaque with a smooth intact cap; pain comes with the same exertion and stops at rest."
+    },
+    {
+     "t": "Variant angina",
+     "why": "The lumen would be narrowed by spasm alone, with no plaque."
+    },
+    {
+     "t": "NSTEMI",
+     "why": "The clot can look the same, but dead myocytes would release troponin."
+    }
+   ],
+   "why": "The drawing shows a disrupted plaque covered by platelets and a thrombus that leaves part of the lumen open. A partially occlusive thrombus with increasing pain at rest is unstable angina. There is no myocyte necrosis, so troponin stays normal; this separates it from NSTEMI.",
+   "key": "Partial thrombus: normal troponin = unstable angina; raised troponin = NSTEMI. Complete occlusion = STEMI.",
+   "slides": [
+    32,
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Drawing of the coronary artery in cross-section"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s032z",
+     "cap": "The coronary lumen in each angina syndrome"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 23
 }

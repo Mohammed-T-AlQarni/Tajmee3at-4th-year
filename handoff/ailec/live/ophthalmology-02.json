@@ -62,7 +62,13 @@
    "past": [
     "sh-ophthalmology-09"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s039b",
+     "cap": "Testing the eye muscles: RSO marks the right superior oblique, seen when the right eye looks down and towards the nose"
+    }
+   ]
   },
   {
    "n": 3,
@@ -190,30 +196,36 @@
   },
   {
    "n": 7,
-   "stem": "A 40-year-old woman woke with weakness of the left side of the face. She cannot close her left eye, and the lower part of the cornea is dry. Which muscle has failed, and which nerve supplies it?",
-   "correct": "Orbicularis oculi, facial nerve",
+   "stem": "A 40-year-old woman wakes up with paralysis of the muscle marked 1 in the drawing. Which nerve is affected, and what is the result?",
+   "correct": "Facial nerve; the eye cannot be closed",
    "wrong": [
     {
-     "t": "Levator muscle, oculomotor nerve",
-     "why": "This muscle opens the upper lid; its failure causes ptosis, not an open eye."
+     "t": "Oculomotor nerve; the upper lid droops a lot",
+     "why": "The third nerve supplies the levator, marked 2, which opens the lid."
     },
     {
-     "t": "Orbicularis oculi, trigeminal nerve",
-     "why": "The muscle is correct, but the fifth nerve gives sensation (V1), not lid closure."
+     "t": "Sympathetic nerves; the lid droops by 2 mm",
+     "why": "The sympathetic nerves supply the Müller muscle; the result is the mild ptosis of Horner syndrome."
     },
     {
-     "t": "Müller muscle, sympathetic nerves",
-     "why": "This muscle helps to keep the lid open; its failure gives a mild ptosis."
+     "t": "Trigeminal nerve; the eye cannot be closed",
+     "why": "The fifth nerve gives the sensation of the lid (V1), not its closure."
     }
    ],
-   "why": "Facial weakness with an eye that cannot close is Bell's palsy with lagophthalmos. The orbicularis oculi is the sphincter muscle that closes the eyelids. It is supplied by the seventh nerve, while V1 supplies the sensation.",
+   "why": "Number 1 is the large ring of muscle around the eye, the orbicularis oculi. It is the sphincter that closes the eyelids, and it is supplied by the seventh nerve. In Bell's palsy it fails and the eye stays open: lagophthalmos.",
    "key": "VII closes the eye (orbicularis), III opens it (levator), sympathetic adds 2 mm (Müller).",
    "slides": [
     6
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Drawing of the eyelid: side view and front view"
+    }
+   ]
   },
   {
    "n": 8,
@@ -240,34 +252,46 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s003a",
+     "cap": "The tear drainage system: the duct ends at the valve of Hasner, in the inferior meatus"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 50-year-old man has burning eyes that are worse in air conditioning. His tears evaporate quickly because the outer oily layer of the tear film is poor. Which structures produce this layer?",
-   "correct": "Meibomian glands",
+   "stem": "A 50-year-old man has burning eyes that are worse in air conditioning. The glands marked by the two lines in the lower lid are blocked. Which part of the tear film is missing?",
+   "correct": "The outer lipid layer",
    "wrong": [
     {
-     "t": "Lacrimal glands",
-     "why": "They produce the middle aqueous layer and reflex tears."
+     "t": "The middle aqueous layer",
+     "why": "It comes from the lacrimal glands, above the outer part of the eye."
     },
     {
-     "t": "Conjunctival goblet cells",
-     "why": "They produce the inner mucin layer, which lies on the cornea."
+     "t": "The inner mucin layer",
+     "why": "It comes from the goblet cells of the conjunctiva."
     },
     {
-     "t": "Small conjunctival glands",
-     "why": "They give the basic tear secretion, not the oily layer."
+     "t": "The reflex tear secretion",
+     "why": "It comes from the lacrimal gland, for example when the eye is irritated."
     }
    ],
-   "why": "The tear film has three layers. The outer lipid layer comes from the Meibomian glands in the lids and slows evaporation. The aqueous layer comes from the lacrimal glands and the mucin from the goblet cells.",
+   "why": "The lines in the drawing point to the row of Meibomian glands in the lid. They make the outer lipid layer, which slows the evaporation of tears. Without it the tears dry quickly, more so in dry air.",
    "key": "Tear film: lipid = Meibomian, aqueous = lacrimal, mucin = goblet cells.",
    "slides": [
     4
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Drawing of the eye and its glands"
+    }
+   ]
   },
   {
    "n": 10,
@@ -297,27 +321,33 @@
     "g1-p007a",
     "b3-p136a-6"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s056a",
+     "cap": "Slit lamp beam: cells are the specks, flare is the smoky haze"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 24-year-old woman was scratched in the eye by her baby. A drop of fluorescein is placed and the slit lamp is ready. Which setting of the slit lamp will make the corneal epithelial defect stand out?",
-   "correct": "Cobalt blue filter",
+   "stem": "A 24-year-old woman was scratched in the eye by her baby. Fluorescein is put in the eye. The two slit lamp photos show her injury, first in white light and then with the cobalt blue filter. What are the bright patches beside the arrows?",
+   "correct": "Loss of corneal epithelium",
    "wrong": [
     {
-     "t": "Narrow white slit",
-     "why": "It gives a section of the cornea and the chamber depth, but the dye does not glow."
+     "t": "Clouding of the lens cortex",
+     "why": "A cataract lies behind the pupil and does not take up fluorescein."
     },
     {
-     "t": "Wide white slit",
-     "why": "It gives a general view of the surface; a small epithelial defect is easy to miss."
+     "t": "Pus in the anterior chamber",
+     "why": "Pus settles as a level at the bottom of the chamber and is not stained by the drop."
     },
     {
-     "t": "Highest magnification",
-     "why": "It enlarges details, but without blue light the stained area does not stand out."
+     "t": "New vessels on the cornea",
+     "why": "Vessels look like red branching lines and grow in from the edge of the cornea."
     }
    ],
-   "why": "Fluorescein collects where the epithelium is missing and glows bright green in blue light. The cobalt blue filter is one of the three useful features of the slit lamp. The other two are magnification and three-dimensional information.",
+   "why": "The photos show patches that are yellow-green in white light and glow in blue light. Fluorescein collects where the epithelium is missing. The cobalt blue filter makes these defects stand out; it is one of the three useful features of the slit lamp.",
    "key": "Fluorescein + cobalt blue light = shows corneal epithelial defects in green.",
    "slides": [
     47,
@@ -325,7 +355,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050b",
+     "cap": "Slit lamp, white light"
+    },
+    {
+     "f": "s050a",
+     "cap": "Slit lamp, cobalt blue filter"
+    }
+   ]
   },
   {
    "n": 12,
@@ -385,7 +425,7 @@
   },
   {
    "n": 14,
-   "stem": "A 30-year-old man has a tiny retinal scar in the right eye, about 3 mm to the temporal side of the optic disc and level with it. The rest of the retina is normal. What will he lose in this eye?",
+   "stem": "A 30-year-old man has a tiny retinal scar in the right eye. It lies exactly inside the small circle on the left side of the fundus photo. The rest of the retina is normal. What will he lose in this eye?",
    "correct": "Sharp central vision",
    "wrong": [
     {
@@ -401,7 +441,7 @@
      "why": "A tiny scar leaves most of the retina and the whole optic nerve working."
     }
    ],
-   "why": "The optic disc is 1.5 mm wide and the fovea lies about 2 disc diameters to its temporal side, so about 3 mm away. The scar is therefore on the fovea. The fovea contains only cones and gives the central and sharpest vision.",
+   "why": "The circle is on the fovea: about 2 disc diameters to the temporal side of the optic disc, in the darker macula. The fovea contains only cones and gives the central and sharpest vision. A tiny scar here is enough to lose it.",
    "key": "Fovea: 2 disc diameters temporal to the disc, only cones, sharpest vision.",
    "slides": [
     19,
@@ -410,7 +450,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Fundus photograph of a normal right eye"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s063b",
+     "cap": "The same photo with the names of the structures"
+    }
+   ]
   },
   {
    "n": 15,
@@ -440,7 +492,254 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 74-year-old man has had a red, watering and gritty left eye for months. The eye is shown. What is wrong with the lower lid?",
+   "correct": "Entropion",
+   "wrong": [
+    {
+     "t": "Ectropion",
+     "why": "The lid margin would be turned outwards, with the red inner surface of the lid visible."
+    },
+    {
+     "t": "Chalazion",
+     "why": "It would be one round firm swelling in the lid, with a normal lid position."
+    },
+    {
+     "t": "Blepharitis",
+     "why": "The lid margin would be red with scales on the lashes, but not turned."
+    }
+   ],
+   "why": "The photo shows the lower lid margin turned inwards, so the lashes touch the surface of the eye. This is entropion. The rubbing of the lashes explains the red, gritty eye.",
+   "key": "Entropion = lid margin turns inwards; ectropion = lid margin turns outwards.",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Close-up of the eye"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s036b",
+     "cap": "For comparison, ectropion: the lower lid turns outwards"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 19-year-old student has had a painful spot on the lower lid for 3 days. Vision and eye movements are normal. The eye is shown. What is the most likely diagnosis?",
+   "correct": "Stye (hordeolum)",
+   "wrong": [
+    {
+     "t": "Blepharitis",
+     "why": "It affects the whole lid margin with redness and scales, not one tender lump."
+    },
+    {
+     "t": "Entropion",
+     "why": "The lid margin would be turned inwards, with the lashes touching the eye."
+    },
+    {
+     "t": "Preseptal cellulitis",
+     "why": "The whole lid would be swollen, red and warm, not one small spot."
+    }
+   ],
+   "why": "The photo shows one small red swelling at the margin of the lower lid. This is an inflammatory lesion of the lid, a stye. A chalazion is the similar lesion that lasts longer and is usually painless.",
+   "key": "One small inflamed lump on the lid = stye (painful, new) or chalazion (painless, lasts weeks).",
+   "slides": [
+    35,
+    36
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s036c",
+     "cap": "Close-up of the eye"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 35-year-old man has had several attacks of a painful, red eye with photophobia. Today the eye is quiet. The eye is shown. What best explains the shape of the pupil?",
+   "correct": "Iris stuck to the lens",
+   "wrong": [
+    {
+     "t": "Paralysis of the sphincter",
+     "why": "The pupil would be large and round, as in a third nerve palsy."
+    },
+    {
+     "t": "Loss of sympathetic supply",
+     "why": "The pupil would be small but round, as in Horner syndrome."
+    },
+    {
+     "t": "Contraction of the dilator",
+     "why": "This makes a larger round pupil, as in dim light."
+    }
+   ],
+   "why": "The photo shows an irregular pupil with corners. His attacks fit iritis, which leaves posterior synechiae: the iris sticks to the front of the lens. The other causes in the lecture are angle closure glaucoma, trauma and surgery.",
+   "key": "Irregular pupil: think of synechiae after iritis, trauma, angle closure or surgery.",
+   "slides": [
+    32
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p136a-6"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Close-up of the eye"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "The drawing shows the iris of a healthy person in a dark room. The arrows show the movement of its edge. Which muscle and nerve supply cause this change?",
+   "correct": "Dilator pupillae, sympathetic nerves",
+   "wrong": [
+    {
+     "t": "Dilator pupillae, parasympathetic nerves",
+     "why": "The muscle is right, but the parasympathetic fibres go to the sphincter."
+    },
+    {
+     "t": "Sphincter pupillae, parasympathetic nerves",
+     "why": "This pair makes the pupil small, for example in bright light."
+    },
+    {
+     "t": "Sphincter pupillae, sympathetic nerves",
+     "why": "The sphincter makes the pupil small, and its supply is parasympathetic."
+    }
+   ],
+   "why": "The drawing shows a large pupil: the radial fibres of the iris pull its edge outwards. These fibres are the dilator pupillae, supplied by the sympathetic nerves. When this supply is lost, the pupil stays small, as in Horner syndrome.",
+   "key": "Dilator = sympathetic (mydriasis); sphincter = parasympathetic (miosis).",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p129a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Drawing of the iris, front view"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 29-year-old man has had pain, watering and a gritty feeling in one eye since yesterday. Vision is 6/6. The eye is shown. What is the cause of his symptoms?",
+   "correct": "Corneal foreign body",
+   "wrong": [
+    {
+     "t": "Bacterial corneal ulcer",
+     "why": "It would be a white or grey area on the cornea, often with reduced vision."
+    },
+    {
+     "t": "Posterior synechiae",
+     "why": "They change the shape of the pupil, but this pupil is round."
+    },
+    {
+     "t": "Subconjunctival haemorrhage",
+     "why": "It is a flat bright red area over the white of the eye, and it is painless."
+    }
+   ],
+   "why": "The photo shows a small dark brown spot with a rusty ring on the cornea, away from the pupil, in a red eye. This is a foreign body on the cornea. The slit lamp helps to look for keratitis, opacities and foreign bodies.",
+   "key": "Small dark spot on the cornea + pain and watering = corneal foreign body.",
+   "slides": [
+    54
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Close-up of the eye"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 63-year-old woman needs dilating drops. First, the doctor puts a narrow slit beam at the edge of the cornea and looks at the dark gap marked by the arrow. What is the doctor checking?",
+   "correct": "Anterior chamber depth",
+   "wrong": [
+    {
+     "t": "Pressure inside the eye",
+     "why": "It is measured with a tonometer; the slit beam alone gives no pressure."
+    },
+    {
+     "t": "Clarity of the lens",
+     "why": "It is judged by putting the beam through the pupil, not at the edge of the cornea."
+    },
+    {
+     "t": "Flare in the aqueous",
+     "why": "It is looked for as a haze inside the beam in front of the dark pupil."
+    }
+   ],
+   "why": "In the photo one thin line of light is on the cornea and the other is on the iris. The gap between them is the depth of the anterior chamber at its edge. A very small gap means a shallow chamber.",
+   "key": "Narrow slit at the edge of the cornea = screening of the anterior chamber depth.",
+   "slides": [
+    51,
+    55
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Slit lamp, narrow beam"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "During a visual field test, a healthy 26-year-old man cannot see the light at one small point in each eye. Which statement about the bright round structure in the photo explains this?",
+   "correct": "It has no photoreceptors",
+   "wrong": [
+    {
+     "t": "It contains only cones",
+     "why": "This is the fovea, which gives the sharpest vision."
+    },
+    {
+     "t": "It contains only rods",
+     "why": "Rods are found mainly in the peripheral retina, where they serve night vision."
+    },
+    {
+     "t": "It has no blood vessels",
+     "why": "The photo shows the retinal vessels coming out of it."
+    }
+   ],
+   "why": "The photo shows the optic disc, where the retinal vessels enter and about one million axons leave the eye. There are no rods or cones here. The disc therefore corresponds to the normal blind spot.",
+   "key": "Optic disc = blind spot, because it has no photoreceptors.",
+   "slides": [
+    19,
+    21
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Fundus photograph"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 22
 }

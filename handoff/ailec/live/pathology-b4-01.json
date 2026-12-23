@@ -129,24 +129,24 @@
   },
   {
    "n": 5,
-   "stem": "A 59-year-old woman has tingling feet, an unsteady walk and a sore red tongue. Hb is 8.1 g/dL (12-15) and MCV 119 fL (80-100). The smear shows oval macrocytes and neutrophils with six lobes. Serum has antibodies against parietal cells. Which process explains her anemia?",
-   "correct": "Gastric atrophy with loss of intrinsic factor",
+   "stem": "A 59-year-old woman has had tingling feet, an unsteady walk and a sore tongue for 5 months. Her Hb is 8.1 g/dL (12-15). Her peripheral blood smear is shown. What is the most likely cause of her anemia?",
+   "correct": "Lack of gastric intrinsic factor",
    "wrong": [
     {
-     "t": "Ileal inflammation with loss of B12 receptors",
-     "why": "This is Crohn's disease. It also lowers B12, but it does not cause parietal cell antibodies."
+     "t": "Slow loss of iron from the bowel",
+     "why": "Iron deficiency gives small pale red cells and no nerve signs. Here the red cells are large and oval."
     },
     {
-     "t": "Pancreatic failure with intact R-binder complex",
-     "why": "In chronic pancreatitis enzymes cannot free B12 from R factor. The antibodies do not fit."
+     "t": "IgG against red cell antigens",
+     "why": "Warm autoimmune hemolysis shows small round spherocytes, not large oval cells with a hypersegmented neutrophil."
     },
     {
-     "t": "Tapeworm infection with uptake of dietary B12",
-     "why": "Diphyllobothrium latum competes for B12, but it is not an autoimmune disease."
+     "t": "Reduced beta globin production",
+     "why": "Beta thalassemia gives small pale red cells and target cells, and it does not cause neuropathy."
     }
    ],
-   "why": "Macro-ovalocytes, hypersegmented neutrophils and nerve signs point to vitamin B12 deficiency. Antibodies against parietal cells or intrinsic factor mean pernicious anemia. The stomach mucosa is atrophic, no intrinsic factor is made, and B12 cannot be absorbed.",
-   "key": "Pernicious anemia = autoimmune gastric atrophy, no intrinsic factor, B12 deficiency with neuropathy.",
+   "why": "The smear shows large oval red cells (macro-ovalocytes) and a neutrophil with more than five lobes. This is megaloblastic anemia, and the nerve signs point to vitamin B12 rather than folate. The most common cause is pernicious anemia: antibodies against parietal cells and intrinsic factor, gastric atrophy, and no B12 absorption.",
+   "key": "Macro-ovalocytes + hypersegmented neutrophil + neuropathy = B12 deficiency, most often pernicious anemia (no intrinsic factor).",
    "slides": [
     37,
     38,
@@ -158,33 +158,40 @@
     "pr-path4-p014-q47",
     "pr-path4-p025-q86"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "f1s039b",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 25-year-old woman who is 18 weeks pregnant and takes phenytoin for epilepsy has fatigue and a smooth red tongue. She eats meat, eggs and milk daily. Neurological examination is normal. Hb is 8.8 g/dL (11-14) and MCV 117 fL (80-100). The smear shows hypersegmented neutrophils. Which deficiency is most likely?",
+   "stem": "A 25-year-old woman is 18 weeks pregnant and takes phenytoin for epilepsy. She is tired and pale. She eats meat, eggs and milk daily, and her neurological examination is normal. Hb is 8.8 g/dL (11-14). Red cell precursors from her bone marrow aspirate are shown. Which deficiency is most likely?",
    "correct": "Folic acid",
    "wrong": [
     {
+     "t": "Erythropoietin",
+     "why": "Its lack in renal failure gives a normocytic anemia. The red cell precursors are not enlarged."
+    },
+    {
      "t": "Vitamin B12",
-     "why": "It gives the same smear, but she eats animal products and has no neuropathy."
+     "why": "It gives the same marrow picture, but she eats animal products and has no neuropathy."
     },
     {
      "t": "Ferrous iron",
-     "why": "Pregnancy raises the need for iron, but iron deficiency gives a low MCV."
-    },
-    {
-     "t": "Erythropoietin",
-     "why": "Its lack in renal failure gives a normocytic anemia with burr cells."
+     "why": "Pregnancy raises the need for iron, but iron deficiency does not cause large precursors with open chromatin."
     }
    ],
-   "why": "The smear shows a megaloblastic anemia, so the choice is B12 or folate. Pregnancy increases the need for folate, and anticonvulsants are a listed cause of folate deficiency. Folate is absorbed in the jejunum, so jejunal resection does the same. Low folate also risks a neural tube defect in the baby.",
-   "key": "Megaloblastic anemia without nerve signs + pregnancy, anticonvulsant or jejunal disease = folate deficiency.",
+   "why": "The marrow shows megaloblasts: very large red cell precursors with open, immature chromatin and a lot of cytoplasm. So the choice is B12 or folate. Pregnancy increases the need for folate, and anticonvulsants are a listed cause of folate deficiency. Low folate also risks a neural tube defect in the baby.",
+   "key": "Megaloblasts without nerve signs + pregnancy, anticonvulsant or jejunal disease = folate deficiency.",
    "slides": [
     33,
     36,
     37,
-    38
+    38,
+    40
    ],
    "tag": "asked",
    "past": [
@@ -192,7 +199,19 @@
     "pr-path4-p054-q25",
     "pr-path4-p087-q90"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "f1s040d",
+     "cap": "Bone marrow aspirate, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "f1s040c",
+     "cap": "For comparison: normal red cell precursors (normoblasts), smaller and with denser chromatin"
+    }
+   ]
   },
   {
    "n": 7,
@@ -226,24 +245,24 @@
   },
   {
    "n": 8,
-   "stem": "A 38-year-old man who works with benzene has bruises and repeated infections. Hb is 6.9 g/dL (13-17), WBC 1.4 x10⁹/L (4-11), platelets 14 x10⁹/L (140-400) and reticulocytes 0.1% (0.5-2.5). The smear has no abnormal cells. Marrow aspiration gives a dry tap. What will the marrow biopsy most likely show?",
-   "correct": "Few blood-forming cells and mostly fat",
+   "stem": "A 38-year-old man works with solvents in a paint factory. He has bruises and repeated infections. Hb is 6.9 g/dL (13-17), WBC 1.4 x10⁹/L (4-11) and platelets 14 x10⁹/L (140-400). Marrow aspiration gives a dry tap. His bone marrow biopsy is shown. What is the most likely diagnosis?",
+   "correct": "Aplastic anemia",
    "wrong": [
     {
-     "t": "Sheets of large blasts replacing the fat",
-     "why": "This is acute leukemia. Abnormal cells are usually seen on the smear."
+     "t": "Acute leukemia",
+     "why": "It can also cause pancytopenia, but the marrow would be packed with blasts."
     },
     {
-     "t": "Nests of cancer cells with dense fibrosis",
-     "why": "This is myelophthisic anemia. It can give a dry tap, but the smear is leukoerythroblastic."
+     "t": "Myelophthisic anemia",
+     "why": "It can also give a dry tap, but the biopsy would show cancer, granulomas or fibrosis."
     },
     {
-     "t": "Many red cell precursors with little fat",
-     "why": "Erythroid hyperplasia is the marrow response to hemolysis, where reticulocytes are high."
+     "t": "Megaloblastic anemia",
+     "why": "It can lower all cell lines, but the marrow is full of large red cell precursors."
     }
    ],
-   "why": "Pancytopenia with very few reticulocytes and no abnormal cells means aplastic anemia. Benzene is a known cause because it damages the myeloid stem cell. More than 90% of the marrow space is filled by fat, which is seen best on a biopsy.",
-   "key": "Aplastic anemia: pancytopenia, low reticulocytes, dry tap, marrow >90% fat.",
+   "why": "The biopsy shows fat cells filling almost all the space between the bone trabeculae, with only a few blood-forming cells left. With pancytopenia this is aplastic anemia. Benzene in solvents is a known cause because it damages the myeloid stem cell. The dry tap is why a biopsy is needed.",
+   "key": "Aplastic anemia: pancytopenia, low reticulocytes, dry tap, marrow >90% fat on biopsy.",
    "slides": [
     48,
     49,
@@ -253,28 +272,34 @@
    "past": [
     "pr-path4-p056-q30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "f1s050a",
+     "cap": "Bone marrow biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 70-year-old man with prostate cancer has back pain and fatigue. Hb is 8.3 g/dL (13-17), MCV 89 fL (80-100) and platelets 88 x10⁹/L (140-400). The smear shows nucleated red cells, myelocytes and metamyelocytes, but no blasts. What is the most likely type of anemia?",
-   "correct": "Myelophthisic anemia",
+   "stem": "A 70-year-old man has had back pain, weight loss and fatigue for 3 months. Hb is 8.3 g/dL (13-17), MCV 89 fL (80-100) and platelets 88 x10⁹/L (140-400). His peripheral blood smear is shown. What is the most likely cause of his anemia?",
+   "correct": "Cancer cells filling the bone marrow",
    "wrong": [
     {
-     "t": "Aplastic anemia",
-     "why": "It also lowers all cell lines, but immature cells are not released into the blood."
+     "t": "Fat replacing the marrow stem cells",
+     "why": "Aplastic anemia also lowers all cell lines, but immature cells are not released into the blood."
     },
     {
-     "t": "Megaloblastic anemia",
+     "t": "Lack of vitamin B12 for DNA synthesis",
      "why": "The MCV would be high, with macro-ovalocytes and hypersegmented neutrophils."
     },
     {
-     "t": "Autoimmune hemolytic anemia",
-     "why": "Nucleated red cells can occur, but with spherocytes and not with myelocytes."
+     "t": "Autoantibodies coating the red cells",
+     "why": "Nucleated red cells can occur, but with spherocytes and not with immature granulocytes."
     }
    ],
-   "why": "Cancer in the bone takes the place of normal marrow and pushes immature red and white cells into the blood. This is called a leukoerythroblastic picture. Metastatic cancer, granulomas such as tuberculosis, and marrow fibrosis are the main causes.",
-   "key": "Known cancer + nucleated RBCs + myelocytes, no blasts = myelophthisic anemia (marrow infiltration).",
+   "why": "The smear shows a nucleated red cell together with immature white cells. This is a leukoerythroblastic picture. It means that something occupies the marrow and pushes young cells out: metastatic cancer, granulomas such as tuberculosis, or fibrosis. Back pain and weight loss in an old man suggest metastases, so this is myelophthisic anemia.",
+   "key": "Nucleated RBCs + immature granulocytes, no blasts = leukoerythroblastic smear = myelophthisic anemia (marrow infiltration).",
    "slides": [
     51
    ],
@@ -283,7 +308,13 @@
     "pr-path4-p023-q77",
     "pr-path4-p056-q29"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "f1s051a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 10,
@@ -318,27 +349,28 @@
   },
   {
    "n": 11,
-   "stem": "A 17-year-old boy has mild jaundice and a palpable spleen. His father had gallstones at age 30. Hb is 10.4 g/dL (13-17), MCHC 37.5 g/dL (32-36) and reticulocytes 8% (0.5-2.5). The smear shows small dense red cells without central pallor. The direct Coombs test is negative. Which result would confirm the diagnosis?",
+   "stem": "A 17-year-old boy has mild jaundice and a palpable spleen. His father had gallstones at age 30. Hb is 10.4 g/dL (13-17) and reticulocytes are 8% (0.5-2.5). The direct Coombs test is negative. His peripheral blood smear is shown. Which result would confirm the diagnosis?",
    "correct": "Reduced eosin-maleimide binding",
    "wrong": [
     {
-     "t": "Reduced CD55 and CD59 on red cells",
-     "why": "This confirms PNH, which is acquired and gives hemoglobinuria, not spherocytes."
+     "t": "Reduced G6PD enzyme activity",
+     "why": "G6PD deficiency gives sudden attacks with bite cells and Heinz bodies."
     },
     {
      "t": "Raised HbA2 on electrophoresis",
      "why": "This confirms beta thalassemia minor, where red cells are small and pale."
     },
     {
-     "t": "Reduced G6PD enzyme activity",
-     "why": "G6PD deficiency gives sudden attacks with bite cells and Heinz bodies."
+     "t": "Reduced CD55 and CD59 on red cells",
+     "why": "This confirms PNH, which is acquired and gives hemoglobinuria, not spherocytes."
     }
    ],
-   "why": "Spherocytes, a large spleen, a positive family history and a negative Coombs test mean hereditary spherocytosis. Ankyrin deficiency weakens the vertical links of the membrane, so the cell loses surface and becomes round. The flow cytometry eosin-maleimide test is low, and osmotic fragility is increased.",
+   "why": "The smear shows many small, round, dense red cells without central pallor: spherocytes. With a large spleen, a positive family history and a negative Coombs test this is hereditary spherocytosis. Ankyrin deficiency weakens the vertical links of the membrane, so the cell loses surface and becomes round. Eosin-maleimide binding on flow cytometry is low, and osmotic fragility is increased.",
    "key": "Spherocytes + negative Coombs = hereditary spherocytosis (ankyrin); spherocytes + positive Coombs = autoimmune.",
    "slides": [
     23,
     24,
+    25,
     26
    ],
    "tag": "asked",
@@ -348,11 +380,23 @@
     "pr-path4-p089-q93"
    ],
    "note": "One slide says the osmotic fragility test shows hemolysis in isotonic solution. The figure on slide 26 is the correct version: spherocytes start to lyse in hypotonic saline at a higher concentration (about 0.68%) than normal cells (about 0.48%).",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s025a",
+     "cap": "Peripheral blood smear"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "f2s026a",
+     "cap": "Osmotic fragility test: spherocytes (lower row) start to lyse at a higher saline concentration than normal cells"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 30-year-old man is found to have an abnormal smear before a minor operation. He is well. Hb is 13.8 g/dL (13-17) and ferritin is normal. Most of his red cells are oval or cigar-shaped with normal central pallor. His mother has the same smear. Which red cell protein is most likely deficient?",
+   "stem": "A 30-year-old man has a blood test before a minor operation. He is well. Hb is 13.8 g/dL (13-17) and ferritin is normal. His peripheral blood smear is shown, and his mother has the same smear. Which red cell protein is most likely deficient?",
    "correct": "Spectrin or protein 4.1",
    "wrong": [
     {
@@ -368,7 +412,7 @@
      "why": "Low globin production is thalassemia, with small pale cells and target cells."
     }
    ],
-   "why": "Many elliptocytes in a healthy person with an affected parent mean hereditary elliptocytosis. It is a horizontal defect of the membrane skeleton caused by deficient spectrin or protein 4.1. It is autosomal dominant and usually gives no symptoms.",
+   "why": "The smear shows that most red cells are oval or cigar-shaped: elliptocytes. In a healthy person with an affected parent and normal ferritin this is hereditary elliptocytosis. It is a horizontal defect of the membrane skeleton caused by deficient spectrin or protein 4.1. It is autosomal dominant and usually gives no symptoms.",
    "key": "Horizontal defect (spectrin, 4.1) = elliptocytosis; vertical defect (ankyrin) = spherocytosis.",
    "slides": [
     23,
@@ -380,11 +424,17 @@
     "pr-path4-p038-q130"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s028a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 6-year-old boy becomes pale and jaundiced and passes dark urine two days after eating fava beans. His maternal uncle had the same problem. Hb is 7.6 g/dL (11.5-15.5) and MCV 86 fL (80-100). The smear shows bite cells, and supravital stain shows Heinz bodies. What is the basic defect in his red cells?",
+   "stem": "A 6-year-old boy becomes pale and jaundiced and passes dark urine during a febrile illness. His maternal uncle has had similar attacks. Hb is 7.6 g/dL (11.5-15.5) and MCV 86 fL (80-100). His routine blood smear and a supravital stain are shown. What is the basic defect in his red cells?",
    "correct": "Low NADPH with too little reduced glutathione",
    "wrong": [
     {
@@ -393,19 +443,20 @@
     },
     {
      "t": "Loss of the anchor for complement inhibitors",
-     "why": "This is PNH, an acquired defect that is not started by food."
+     "why": "This is PNH, an acquired defect that does not run in families."
     },
     {
      "t": "Excess alpha chains damaging the membrane",
      "why": "This is beta thalassemia, where red cells are small and pale from infancy."
     }
    ],
-   "why": "Fava beans are an oxidant stress. G6PD is the first enzyme of the hexose monophosphate shunt and makes NADPH, which keeps glutathione reduced. Without it hemoglobin is oxidized and forms Heinz bodies, and the spleen bites them out. The disease is X-linked, so the uncle on the mother's side fits.",
+   "why": "The routine smear shows blister and bite cells, with a piece missing at the edge. The supravital stain shows Heinz bodies, the dark dots of oxidized hemoglobin at the membrane. This is G6PD deficiency, set off here by infection. G6PD makes NADPH, which keeps glutathione reduced and protects the cell from oxidants. It is X-linked, so an affected uncle on the mother's side fits.",
    "key": "Oxidant (fava, sulfa, antimalarial, infection) + bite cells + Heinz bodies = G6PD deficiency, X-linked.",
    "slides": [
     32,
     33,
-    34
+    34,
+    35
    ],
    "tag": "asked",
    "past": [
@@ -415,33 +466,44 @@
     "pr-path4-p005-q8"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s035a",
+     "cap": "Peripheral blood smear, routine stain"
+    },
+    {
+     "f": "f2s035b",
+     "cap": "Peripheral blood smear, supravital stain"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 10-month-old girl is pale and is not gaining weight. Her cheek bones are prominent and her liver and spleen are large. Hb is 5.1 g/dL (11-14) and MCV 58 fL (70-86). The smear shows target cells and many nucleated red cells. Electrophoresis shows HbF 95%, HbA2 5% and no HbA. What damages her red cells and their precursors?",
+   "stem": "A 5-year-old girl who has had little medical care is short, with prominent cheek bones and a large liver and spleen. Hb is 5.1 g/dL (11-14) and MCV 58 fL (75-87). Her peripheral blood smear is shown. What damages her red cells and their precursors?",
    "correct": "Precipitation of excess alpha chains",
    "wrong": [
     {
+     "t": "Oxidation of normal globin chains",
+     "why": "This is G6PD deficiency: sudden attacks with bite cells and a normal MCV."
+    },
+    {
      "t": "Precipitation of excess gamma chains",
-     "why": "Excess gamma chains form Hb Bart's in alpha thalassemia. They do not cause this pattern."
+     "why": "Excess gamma chains form Hb Bart's in alpha thalassemia. They do not cause this disease."
     },
     {
      "t": "Polymerization of abnormal beta chains",
-     "why": "This is sickle cell disease. HbS would be seen on electrophoresis."
-    },
-    {
-     "t": "Oxidation of normal globin chains",
-     "why": "This is G6PD deficiency, where hemoglobin electrophoresis is normal."
+     "why": "This is sickle cell disease. The smear would show sickle cells, and the MCV is usually normal."
     }
    ],
-   "why": "No HbA and almost only HbF after infancy starts means beta thalassemia major. No beta chains are made, so free alpha chains collect and precipitate in the erythroblasts. The marrow expands, which gives the facial changes and the hair-on-end skull, and blood is also made in the liver and spleen.",
+   "why": "The smear shows pale red cells of many shapes, target cells and several nucleated red cells. With severe microcytic anemia and expanded facial bones this is beta thalassemia major. No beta chains are made, so free alpha chains collect and precipitate in the erythroblasts. The marrow expands, which also gives the hair-on-end skull, and blood is made in the liver and spleen.",
    "key": "Beta thalassemia major = no beta chains, excess alpha chains precipitate; HbF high, HbA absent.",
    "slides": [
     44,
     45,
     46,
-    48
+    48,
+    50
    ],
    "tag": "asked",
    "past": [
@@ -452,11 +514,23 @@
     "pr-path4-p014-q46"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s050a",
+     "cap": "Peripheral blood smear"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "f2s048b",
+     "cap": "Skull X-ray in the same disease: the arrow marks the hair-on-end appearance"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 24-year-old healthy woman has premarital tests. Hb is 11.7 g/dL (12-15), MCV 65 fL (80-100), red cell count 5.8 x10¹²/L (3.9-5.6), RDW 13.8% (11.5-14.5) and ferritin 75 ng/mL (12-150). The smear shows target cells and basophilic stippling. What is the best next test?",
+   "stem": "A 24-year-old healthy woman has premarital tests. Hb is 11.7 g/dL (12-15), red cell count 5.8 x10¹²/L (3.9-5.6), RDW 13.8% (11.5-14.5) and ferritin 75 ng/mL (12-150). Her peripheral blood smear is shown, with one red cell enlarged at the top right. What is the best next test?",
    "correct": "Hemoglobin electrophoresis",
    "wrong": [
     {
@@ -472,7 +546,7 @@
      "why": "B12 deficiency gives a high MCV with macro-ovalocytes."
     }
    ],
-   "why": "The cells are very small but the red cell count is high and the RDW and ferritin are normal. This suggests a thalassemia trait, not iron deficiency. Electrophoresis or HPLC measures HbA2: above 3.5% means beta thalassemia minor, and below 3.5% suggests alpha or delta-beta trait.",
+   "why": "The smear shows small pale red cells, and the enlarged cell has basophilic stippling. The red cell count is high and the RDW and ferritin are normal, so this suggests a thalassemia trait and not iron deficiency. Electrophoresis or HPLC measures HbA2: above 3.5% means beta thalassemia minor, and below 3.5% suggests alpha or delta-beta trait.",
    "key": "Microcytosis + normal ferritin = electrophoresis; HbA2 >3.5% = beta thalassemia minor.",
    "slides": [
     44,
@@ -485,7 +559,13 @@
     "pr-path4-p086-q85"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s051b",
+     "cap": "Peripheral blood smear with an enlarged cell"
+    }
+   ]
   },
   {
    "n": 16,
@@ -523,23 +603,23 @@
   },
   {
    "n": 17,
-   "stem": "A 14-year-old boy has repeated attacks of bone pain and is short for his age. Hb is 7.8 g/dL (11.5-15.5), MCV 87 fL (80-100) and reticulocytes 9% (0.5-2.5). HPLC shows HbS 87%, HbF 10%, HbA2 2.8% (normal below 3.5%) and no HbA. Which diagnosis fits these results?",
+   "stem": "A 14-year-old boy has repeated attacks of bone pain and is short for his age. Hb is 7.8 g/dL (11.5-15.5), MCV 87 fL (80-100) and reticulocytes 9% (0.5-2.5). HbA2 is 2.8% (normal below 3.5%). His hemoglobin HPLC trace is shown. Which diagnosis fits these results?",
    "correct": "Sickle cell anemia",
    "wrong": [
     {
      "t": "Sickle cell trait",
-     "why": "HbA would be higher than HbS (about 60% and 40%), with no anemia."
-    },
-    {
-     "t": "Sickle beta-plus thalassemia",
-     "why": "Some HbA would be present, and HbA2 would be raised."
+     "why": "There would be a second large peak of HbA, bigger than HbS, and no anemia."
     },
     {
      "t": "Sickle beta-zero thalassemia",
      "why": "HbA is also absent, but HbA2 is raised and the red cells are small."
+    },
+    {
+     "t": "Sickle beta-plus thalassemia",
+     "why": "Some HbA would be present, and HbA2 would be raised."
     }
    ],
-   "why": "HbS with no HbA means that both beta genes are abnormal. The normal HbA2 and normal MCV point to homozygous HbS rather than sickle beta-zero thalassemia. Valine replaces glutamic acid at position 6 of the beta chain, and deoxygenated HbS forms polymers that block small vessels.",
+   "why": "The trace has one very large HbS peak and a small HbF peak, but no HbA peak. So both beta genes are abnormal. The normal HbA2 and normal MCV point to homozygous HbS rather than sickle beta-zero thalassemia. Valine replaces glutamic acid at position 6 of the beta chain, and deoxygenated HbS forms polymers that block small vessels.",
    "key": "No HbA + normal HbA2 = HbSS; HbA > HbS without anemia = sickle trait.",
    "slides": [
     53,
@@ -552,7 +632,13 @@
     "pr-path4-p025-q87"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s063b",
+     "cap": "Hemoglobin HPLC trace"
+    }
+   ]
   },
   {
    "n": 18,
@@ -587,9 +673,13 @@
   },
   {
    "n": 19,
-   "stem": "A 54-year-old woman has taken methyldopa for hypertension for 3 years. She is now pale and jaundiced with a palpable spleen. Hb is 8.7 g/dL (12-15), reticulocytes 9% (0.5-2.5) and haptoglobin is low. The smear shows spherocytes, and the direct Coombs test is positive. How does this drug destroy her red cells?",
+   "stem": "A 54-year-old woman has taken methyldopa for hypertension for 3 years. She is now pale and jaundiced with a palpable spleen. Hb is 8.7 g/dL (12-15), reticulocytes 9% (0.5-2.5) and haptoglobin is low. Her peripheral blood smear is shown. How does this drug destroy her red cells?",
    "correct": "It induces IgG against her own red cell antigens",
    "wrong": [
+    {
+     "t": "It oxidizes hemoglobin inside the red cells",
+     "why": "This is G6PD deficiency, which shows bite cells and has a negative Coombs test."
+    },
     {
      "t": "It coats red cells and IgG attacks the coating",
      "why": "This is the penicillin type, where the antibody is against the drug on the membrane."
@@ -597,17 +687,14 @@
     {
      "t": "It forms immune complexes that fix complement",
      "why": "This is the quinidine and rifampicin type, with intravascular hemolysis."
-    },
-    {
-     "t": "It oxidizes hemoglobin inside the red cells",
-     "why": "This is G6PD deficiency. The Coombs test would be negative."
     }
    ],
-   "why": "Drugs can cause immune hemolysis in three ways. Methyldopa causes a true autoimmune hemolytic anemia: IgG is made against her own Rh antigens and the spleen removes the coated cells. It slowly disappears after the drug is stopped.",
+   "why": "The smear shows small round red cells without central pallor (spherocytes), larger young red cells and a nucleated red cell. This is warm autoimmune hemolytic anemia, and the direct Coombs test would be positive. Methyldopa makes the body form IgG against its own Rh antigens, and the spleen removes the coated cells. It slowly disappears after the drug is stopped.",
    "key": "Methyldopa = true autoantibody; penicillin = drug on membrane; quinidine = immune complex + complement.",
    "slides": [
     68,
     69,
+    70,
     74,
     76
    ],
@@ -617,11 +704,17 @@
     "pr-path4-p055-q27"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s070a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 21-year-old man with infectious mononucleosis has painful blue fingers when he goes out in winter. Hb is 9.2 g/dL (13-17), and reticulocytes and LDH are raised. The blood smear made at room temperature shows large clumps of red cells. Which immune mechanism is responsible?",
+   "stem": "A 21-year-old man had infectious mononucleosis two weeks ago. He is now tired and slightly jaundiced. Hb is 9.2 g/dL (13-17), and reticulocytes and LDH are raised. His blood smear, made at room temperature, is shown. Which immune mechanism is responsible?",
    "correct": "IgM antibodies that fix complement",
    "wrong": [
     {
@@ -637,7 +730,7 @@
      "why": "This is type I allergy. Autoimmune hemolysis is a type II reaction."
     }
    ],
-   "why": "Clumping of red cells and symptoms in the cold mean cold autoimmune hemolytic anemia. IgM binds red cells at low temperature (4-20°C) and fixes complement, so complement is found on the cells. Infectious mononucleosis, other infections and lymphoma are secondary causes.",
+   "why": "The smear shows large irregular clumps of red cells: agglutination. This is cold autoimmune hemolytic anemia. IgM binds red cells at low temperature (4-20°C) and fixes complement, so complement is found on the cells. Infectious mononucleosis, other infections and lymphoma are secondary causes.",
    "key": "Cold = IgM + complement + agglutination (mononucleosis, lymphoma); warm = IgG + spherocytes + spleen.",
    "slides": [
     68,
@@ -650,7 +743,13 @@
     "pr-path4-p024-q80"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s072a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
   },
   {
    "n": 21,
@@ -674,34 +773,41 @@
    "key": "PNH = PIG-A mutation, no GPI anchor, CD55/CD59 absent on flow cytometry; thrombosis is the main killer.",
    "slides": [
     80,
-    81
+    81,
+    82
    ],
    "tag": "asked",
    "past": [
     "pr-path4-p005-q9"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics_after": [
+    {
+     "f": "f2s082a",
+     "cap": "Ham test: the patient's red cells lyse only in acidified serum that contains complement"
+    }
+   ]
   },
   {
    "n": 22,
-   "stem": "A 31-year-old woman with placental abruption starts to bleed from her drip sites. Platelets are 38 x10⁹/L (140-400), PT 24 s (11-14), aPTT 62 s (25-35) and fibrinogen 80 mg/dL (200-400). What will her blood smear most likely show?",
-   "correct": "Schistocytes",
+   "stem": "A 31-year-old woman starts to bleed from her drip sites two hours after a difficult delivery. She has no past bleeding history. Her platelets are 38 x10⁹/L (140-400). Her peripheral blood smear is shown. Which other results are most likely?",
+   "correct": "Long PT and aPTT, low fibrinogen",
    "wrong": [
     {
-     "t": "Spherocytes",
-     "why": "They are typical of warm autoimmune hemolysis and hereditary spherocytosis."
+     "t": "Normal PT and aPTT, high fibrinogen",
+     "why": "Low platelets with normal clotting tests fit TTP or ITP. Bleeding from drip sites after delivery is DIC."
     },
     {
-     "t": "Elliptocytes",
-     "why": "They are typical of an inherited membrane defect and of iron deficiency."
+     "t": "Long PT and normal aPTT, normal fibrinogen",
+     "why": "This is factor VII deficiency or early warfarin effect, which does not break red cells."
     },
     {
-     "t": "Macro-ovalocytes",
-     "why": "They are typical of megaloblastic anemia."
+     "t": "Normal PT and long aPTT, normal fibrinogen",
+     "why": "This is hemophilia. Platelets and the smear are normal there."
     }
    ],
-   "why": "Abruption can start disseminated intravascular coagulation. Coagulation is active in all small vessels, so platelets, factors and fibrinogen are used up. Red cells are cut as they pass through the fibrin strands, and these fragments are schistocytes. D-dimer is raised.",
+   "why": "The smear shows schistocytes, the sharp broken pieces of red cells cut by fibrin strands in small vessels. With low platelets and bleeding after an obstetric problem this is disseminated intravascular coagulation. Platelets, clotting factors and fibrinogen are used up, so PT and aPTT are long and fibrinogen is low. D-dimer is raised.",
    "key": "DIC: low platelets and fibrinogen, long PT and aPTT, high D-dimer, schistocytes.",
    "slides": [
     78,
@@ -714,8 +820,123 @@
     "pr-path4-p024-q83"
    ],
    "note": "",
-   "file": 2
+   "file": 2,
+   "pics": [
+    {
+     "f": "f2s079a",
+     "cap": "Peripheral blood smear"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "past": [
+    "pr-path4-p027-q91"
+   ],
+   "note": "",
+   "stem": "A 34-year-old woman has been tired for 3 months. Hb is 8.6 g/dL (12-15), RDW is 20% (11.5-14.5) and reticulocytes are low. Her peripheral blood smear is shown. What is the most likely diagnosis?",
+   "pics": [
+    {
+     "f": "f1s020a",
+     "cap": "Peripheral blood smear"
+    }
+   ],
+   "correct": "Iron deficiency anemia",
+   "wrong": [
+    {
+     "t": "Hereditary spherocytosis",
+     "why": "The red cells would be small, dense and without central pallor, and reticulocytes would be high."
+    },
+    {
+     "t": "Hereditary elliptocytosis",
+     "why": "A few long pencil cells are seen here, but most cells are round and very pale, not oval. Reticulocytes and Hb do not fit either."
+    },
+    {
+     "t": "Megaloblastic anemia",
+     "why": "The red cells would be large and oval, with hypersegmented neutrophils."
+    }
+   ],
+   "why": "The smear shows red cells with a wide pale center and only a thin rim of hemoglobin, of different sizes, with a few pencil-shaped cells. This is a microcytic hypochromic picture. A high RDW and low reticulocytes fit iron deficiency, the most common cause of anemia.",
+   "key": "Pale cells with a thin rim + pencil cells + high RDW = iron deficiency anemia; confirm with low ferritin.",
+   "slides": [
+    20,
+    27
+   ],
+   "tag": "asked"
+  },
+  {
+   "n": 24,
+   "past": [
+    "pr-path4-p025-q87"
+   ],
+   "note": "",
+   "stem": "A 15-year-old boy comes to the emergency room with sudden chest pain and breathlessness. He has been anemic since early childhood. His peripheral blood smear is shown. Which change causes his disease?",
+   "pics": [
+    {
+     "f": "f2s059c",
+     "cap": "Peripheral blood smear"
+    }
+   ],
+   "correct": "Valine for glutamic acid in the beta chain",
+   "wrong": [
+    {
+     "t": "Deletion of three of the four alpha genes",
+     "why": "This is Hb H disease, with small pale cells and target cells but no sickle cells."
+    },
+    {
+     "t": "Deficiency of ankyrin in the cell membrane",
+     "why": "This is hereditary spherocytosis, with small round dense cells."
+    },
+    {
+     "t": "Point mutation that stops all beta chains",
+     "why": "This is beta-zero thalassemia: target cells and nucleated red cells, but no sickle cells."
+    }
+   ],
+   "why": "The smear shows long, curved red cells with pointed ends: sickle cells. A point mutation puts valine in place of glutamic acid at position 6 of the beta chain and makes HbS. Without oxygen HbS polymerizes, the cells sickle and block small vessels. Chest pain with breathlessness suggests acute chest syndrome.",
+   "key": "Sickle cells = HbS: glutamic acid replaced by valine at position 6 of the beta chain; deoxygenation makes it polymerize.",
+   "slides": [
+    53,
+    54,
+    56,
+    59
+   ],
+   "file": 2,
+   "tag": "asked"
+  },
+  {
+   "n": 25,
+   "past": [],
+   "note": "",
+   "stem": "A 48-year-old woman is tired and has a strong wish to eat ice. Her hands are shown. Which blood test is most likely to be abnormal?",
+   "pics": [
+    {
+     "f": "f1s019b",
+     "cap": "Photograph of both hands"
+    }
+   ],
+   "correct": "Serum ferritin level",
+   "wrong": [
+    {
+     "t": "Serum vitamin B12 level",
+     "why": "B12 deficiency gives a sore tongue and neuropathy, not this nail shape."
+    },
+    {
+     "t": "Serum haptoglobin level",
+     "why": "It is low in hemolysis, which gives jaundice and a large spleen, not nail changes."
+    },
+    {
+     "t": "Hemoglobin A2 level",
+     "why": "It is raised in beta thalassemia minor, which usually has no symptoms or nail changes."
+    }
+   ],
+   "why": "The picture shows flat nails with a hollow center, like a spoon: koilonychia. Together with pica (a wish to eat ice or other unusual things) this is typical of iron deficiency. Ferritin shows the iron stores and is low.",
+   "key": "Spoon nails, pica, angular stomatitis, painless glossitis = iron deficiency; check ferritin.",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "high-yield"
   }
  ],
- "max_n": 22
+ "max_n": 25
 }

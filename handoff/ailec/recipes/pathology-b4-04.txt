@@ -1,0 +1,26 @@
+slide pathology-b4-04 6 pathology-b4-04 s006a crop=0.485,0.37,0.905,0.95
+slide pathology-b4-04 13 pathology-b4-04 s013a crop=0.035,0.5,0.53,0.85
+use pathology-b4-04 s017-1 pathology-b4-04 s017a
+use pathology-b4-04 s028-1 pathology-b4-04 s028a crop=0.3,0.2,1,0.95
+use pathology-b4-04 s028-2 pathology-b4-04 s028b
+use pathology-b4-04 s029-1 pathology-b4-04 s029a crop=0.02,0.02,0.98,0.98
+use pathology-b4-04 s030-1 pathology-b4-04 s030a
+use pathology-b4-04 s034-1 pathology-b4-04 s034a
+use pathology-b4-04 s036-2 pathology-b4-04 s036a crop=0.02,0.02,0.98,0.98
+use pathology-b4-04 s037-2 pathology-b4-04 s037a crop=0,0,1,0.94
+use pathology-b4-04 s041-1 pathology-b4-04 s041a
+use pathology-b4-04 s043-2 pathology-b4-04 s043a
+use pathology-b4-04 s044-6 pathology-b4-04 s044a
+use pathology-b4-04 s044-4 pathology-b4-04 s044b
+use pathology-b4-04 s044-5 pathology-b4-04 s044c
+use pathology-b4-04 s045-5 pathology-b4-04 s045a
+use pathology-b4-04 s045-6 pathology-b4-04 s045b crop=0.02,0.02,0.98,0.72
+use pathology-b4-04 s046-1 pathology-b4-04 s046a
+use pathology-b4-04 s047-2 pathology-b4-04 s047a
+use pathology-b4-04 s048-2 pathology-b4-04 s048a
+use pathology-b4-04 s054-2 pathology-b4-04 s054a crop=0,0.055,1,1
+use pathology-b4-04 s052-2 pathology-b4-04 s052a crop=0,0,1,0.93
+use pathology-b4-04 s053-1 pathology-b4-04 s053a
+use pathology-b4-04 s056-1 pathology-b4-04 s056a crop=0,0.15,1,1
+slide pathology-b4-04 6 pathology-b4-04 s006a crop=0.4975,0.432,0.9,0.94 mask=0.7,0.53,0.895,0.578 mask=0.523,0.82,0.75,0.863
+slide pathology-b4-04 6 pathology-b4-04 s006b crop=0.4975,0.432,0.9,0.94

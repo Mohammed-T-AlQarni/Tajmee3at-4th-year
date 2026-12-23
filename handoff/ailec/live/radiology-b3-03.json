@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A baby girl born at 29 weeks is 3 days old and has a falling hemoglobin and is less active. The neonatal team wants to look at the ventricles at the bedside without radiation. Which feature of her age makes ultrasound of the brain possible?",
+   "stem": "A baby girl born at 29 weeks is 3 days old. Her hemoglobin is falling and she is less active. The neonatal team looks at her ventricles at the bedside with the study shown. Which feature of her age makes this study of the brain possible?",
    "correct": "Unfused gaps between the skull bones",
    "wrong": [
     {
@@ -21,9 +21,10 @@
      "why": "A short distance helps the picture, but the open window is what lets the sound in."
     }
    ],
-   "why": "The clue is a preterm newborn. Her fontanelles are still open, and the probe is placed on them. Bone blocks sound, so the open fontanelle works as an acoustic window. Ultrasound is also portable and has no radiation.",
+   "why": "The picture is a coronal ultrasound of a newborn brain. The fontanelles are still open, and the probe is placed on them. Bone blocks sound, so the open fontanelle works as an acoustic window. Ultrasound is also portable and has no radiation.",
    "key": "Open fontanelle = acoustic window for neonatal brain ultrasound.",
    "slides": [
+    3,
     22,
     23,
     24
@@ -33,11 +34,17 @@
     "pr-rad3-p005-q11",
     "pr-rad3-p007-q17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s003a",
+     "cap": "Bedside study of a newborn brain"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 41-year-old man has a brain scan for seizures. On the axial slice the skull vault is a black line, the fluid in the lateral ventricles is black, and the cortex is darker than the white matter under it. Which study is this?",
+   "stem": "A 41-year-old man has a brain scan for seizures. One axial slice is shown. Which study is this?",
    "correct": "T1-weighted MRI",
    "wrong": [
     {
@@ -53,7 +60,7 @@
      "why": "A bone window shows a white skull and almost no difference between brain tissues."
     }
    ],
-   "why": "Black bone means this is MRI, not CT. Black CSF means T1. On T1 the grey matter is darker than the white matter, like the real colours of the brain, and the difference is clearer than on CT.",
+   "why": "The skull vault is black, so this is MRI and not CT. The fluid in the ventricles is black, which means T1. On T1 the grey matter is darker than the white matter, like the real colours of the brain, and the difference is clearer than on CT.",
    "key": "T1: CSF black, grey matter darker than white matter, bone black.",
    "slides": [
     41,
@@ -64,27 +71,33 @@
    "past": [
     "pr-rad3-p008-q2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Axial brain scan"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 24-year-old man with headache has a smooth extra-axial cyst in the left middle cranial fossa. The radiologist writes that its content behaves exactly like cerebrospinal fluid on MRI. How should the cyst look on the T1 and T2 images?",
-   "correct": "Dark on T1 and bright on T2",
+   "stem": "A 24-year-old man with headache has a smooth extra-axial cyst in the left middle cranial fossa. Its content behaves exactly like cerebrospinal fluid. A slice above the cyst is shown. On this same sequence, how will the cyst look, and which sequence is it?",
+   "correct": "Bright, on a T2-weighted image",
    "wrong": [
     {
-     "t": "Bright on T1 and dark on T2",
-     "why": "This is the reverse pattern. Simple fluid is never bright on T1."
+     "t": "Dark, on a T1-weighted image",
+     "why": "This would be true on T1, but the ventricles in this slice are white, so it is not T1."
     },
     {
-     "t": "Bright on both T1 and T2",
-     "why": "Bright on T1 suggests fat, some blood products or protein, not CSF."
+     "t": "Bright, on a T1-weighted image",
+     "why": "Simple fluid is never bright on T1. Bright on T1 suggests fat, some blood products or protein."
     },
     {
-     "t": "Dark on both T1 and T2",
-     "why": "Bone and air are dark on both. Water becomes white on T2."
+     "t": "Dark, on a T2-weighted image",
+     "why": "The sequence is right, but fluid is white on T2. Bone and air are the dark ones."
     }
    ],
-   "why": "CSF is black on T1 and white on T2. A lesion that follows CSF must do the same on every sequence. This is how a simple CSF cyst, such as an arachnoid cyst, is recognised.",
+   "why": "The ventricles in the picture are white and the skull is black, so this is a T2-weighted MRI. A lesion that follows CSF looks like the ventricles on every sequence: white on T2 and black on T1. This is how a simple CSF cyst, such as an arachnoid cyst, is recognised.",
    "key": "T2 = Water is White (the two Ws).",
    "slides": [
     53,
@@ -95,11 +108,17 @@
     "pr-rad3-p010-q12",
     "pr-rad3-p015-q1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Axial MRI of the brain"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 38-year-old woman is booked for MRI after CT showed a mass in the left frontal lobe. She is worried about radiation and asks how the machine makes its pictures. Which explanation is correct?",
+   "stem": "A 38-year-old woman has a mass in the left frontal lobe on CT and is sent for a second scan. An image from this second type of scan is shown. She asks how the machine makes its pictures. Which explanation is correct?",
    "correct": "A strong magnet lines up protons, and radio waves then excite them",
    "wrong": [
     {
@@ -115,12 +134,13 @@
      "why": "This describes nuclear medicine, which gives function but poor anatomy."
     }
    ],
-   "why": "MRI uses no X-rays. The field aligns the protons, radiofrequency pulses disturb them, and the energy they give back makes the image. The signal depends on the number of protons in the tissue.",
+   "why": "The picture is a sagittal T1-weighted MRI: soft tissue detail is high and the CSF is black. MRI uses no X-rays. The field aligns the protons, radiofrequency pulses disturb them, and the energy they give back makes the image.",
    "key": "MRI = magnetic field + radiofrequency pulses acting on protons, no ionizing radiation.",
    "slides": [
     49,
     51,
-    52
+    52,
+    75
    ],
    "tag": "asked",
    "past": [
@@ -128,7 +148,13 @@
     "pr-rad3-p028-q20",
     "pr-rad3-p029-q25"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s075a",
+     "cap": "Midline sagittal image of the head"
+    }
+   ]
   },
   {
    "n": 5,
@@ -282,7 +308,7 @@
   },
   {
    "n": 10,
-   "stem": "A 33-year-old driver has neck pain after a car crash. The lateral cervical spine X-ray shows normal alignment. The soft tissue in front of C3 is as wide as the C3 vertebral body itself. What does this finding most likely mean?",
+   "stem": "The white stars on this normal film mark a layer of tissue. A 33-year-old driver has neck pain after a car crash. On his film the alignment is normal, but this layer in front of C3 is as wide as the C3 vertebral body itself. What does his finding most likely mean?",
    "correct": "Bleeding from a hidden vertebral fracture",
    "wrong": [
     {
@@ -298,21 +324,27 @@
      "why": "Air would be black on the film. It would not look like thick soft tissue."
     }
    ],
-   "why": "Above C4 the prevertebral soft tissue should be no more than one third of the vertebral body width. Here it is three times too wide. After trauma this means a prevertebral hematoma, which may be the only sign of a fracture.",
+   "why": "The stars mark the prevertebral soft tissue. Above C4 it should be no more than one third of the vertebral body width, so his is three times too wide. After trauma this means a prevertebral hematoma, which may be the only sign of a fracture.",
    "key": "Prevertebral tissue: above C4 up to 1/3 of the body width, below C4 up to one full width.",
    "slides": [
-    12,
+    13,
     14
    ],
    "tag": "high-yield",
    "past": [
     "pr-rad3-p019-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Lateral cervical spine X-ray, normal, with marks"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 71-year-old man hits his forehead in a fall and cannot turn his neck. An open-mouth X-ray shows a dark line across the base of the bony peg that stands between the two lateral masses of the atlas. Which vertebra is fractured?",
+   "stem": "A 71-year-old man hits his forehead in a fall and cannot turn his neck. A normal open-mouth X-ray is shown for comparison. On his own film a dark line crosses the base of the bony peg seen in the midline. Which vertebra is fractured?",
    "correct": "C2",
    "wrong": [
     {
@@ -339,7 +371,19 @@
    "past": [
     "pr-rad3-p029-q23"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017b",
+     "cap": "Open-mouth X-ray of the upper neck, normal"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017a",
+     "cap": "The peg and the body of C2 are coloured; the lateral masses of C1 stand on each side"
+    }
+   ]
   },
   {
    "n": 12,
@@ -375,12 +419,12 @@
   },
   {
    "n": 13,
-   "stem": "MRI of a 39-year-old woman with sciatica shows L4-L5 disc material passing back into the canal. On the axial image the displaced part measures 11 mm across, but it joins the parent disc by a neck only 5 mm wide. How should this disc be reported?",
+   "stem": "MRI of a 39-year-old woman with sciatica shows L4-L5 disc material passing back into the canal. The drawing shows the shape of her disc (blue) on the axial image. How should this disc be reported?",
    "correct": "Extrusion",
    "wrong": [
     {
      "t": "Protrusion",
-     "why": "In a protrusion the base is the widest part. Here the displaced part is wider than the base."
+     "why": "In a protrusion the base is the widest part. Here the neck is narrower than the displaced part."
     },
     {
      "t": "Diffuse bulge",
@@ -391,34 +435,46 @@
      "why": "This is slipping of one vertebra on another, not displaced disc material."
     }
    ],
-   "why": "Compare the displaced part with its base. If the displaced part is wider than the base, it is an extrusion (mushroom shape). If the base is wider, it is a protrusion.",
+   "why": "Compare the displaced part with its base. In the drawing the displaced part is wider than the narrow neck that joins it to the disc, like a mushroom. That is an extrusion. If the base is wider, it is a protrusion.",
    "key": "Head wider than neck = extrusion; base wider = protrusion.",
    "slides": [
     90
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s090b",
+     "cap": "Drawing of an axial lumbar disc"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s090c",
+     "cap": "Protrusion (left) and extrusion (right) side by side"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 68-year-old man has pain in one leg when walking. MRI shows worn, enlarged facet joints with a thick flavum ligament and a mild disc bulge. The nerve is squeezed just below the disc level, before it reaches the opening between the pedicles. Where is the compression?",
+   "stem": "A 68-year-old man has pain in one leg when walking. MRI shows worn, enlarged facet joints with a thick flavum ligament and a mild disc bulge. His nerve root is squeezed at the level of the yellow line on the sagittal image, just below the disc. The axial image is taken there. Where is the compression?",
    "correct": "Lateral recess",
    "wrong": [
     {
      "t": "Disc level",
-     "why": "This is the most common site, usually from a herniated disc. Here the narrowing lies lower."
+     "why": "This is the most common site, usually from a herniated disc. Here the line lies below the disc."
     },
     {
      "t": "Neural foramen",
-     "why": "The foramen is the opening between two pedicles. The nerve has not reached it yet."
+     "why": "The foramen is the opening between two pedicles. The nerve reaches it lower down than this line."
     },
     {
      "t": "Extraforaminal zone",
      "why": "This lies outside the foramen, is uncommon, and comes from a far lateral disc."
     }
    ],
-   "why": "After the disc level the root runs down and outwards through the lateral recess. Facet arthrosis with flavum ligament thickening and disc bulging is the usual cause of narrowing there.",
+   "why": "The yellow line passes just below the disc, through the top of the next vertebral body. After the disc level the root runs down and outwards here, through the lateral recess. Facet arthrosis with flavum ligament thickening and disc bulging is the usual cause of narrowing there.",
    "key": "Facet arthrosis + thick flavum ligament + disc bulge = lateral recess stenosis.",
    "slides": [
     84,
@@ -429,27 +485,39 @@
    "past": [
     "pr-rad3-p012-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s086a",
+     "cap": "Lumbar spine MRI, sagittal and axial T2"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s084a",
+     "cap": "The four levels along the nerve root: disc, lateral recess, foramen, extraforaminal"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 60-year-old man has a small bright area in the left thalamus on non-contrast CT. The radiologist places a cursor on it and reads +78 Hounsfield units. Which material best fits this number?",
-   "correct": "Fresh blood",
+   "stem": "A 60-year-old man with high blood pressure has sudden weakness of the right side. His non-contrast CT is shown. The radiologist places a cursor on the bright area deep in the left hemisphere. Which Hounsfield value is most likely?",
+   "correct": "About +80 HU",
    "wrong": [
     {
-     "t": "Grey matter",
-     "why": "Grey matter measures about +30 to +40, so it looks less bright than this area."
+     "t": "About +35 HU",
+     "why": "This is normal grey matter (+30 to +40), which looks grey and not bright."
     },
     {
-     "t": "Spinal fluid",
-     "why": "CSF is close to water, about 0, and looks black."
+     "t": "About 0 HU",
+     "why": "This is water or CSF. It looks black, like the ventricles."
     },
     {
-     "t": "Fatty tissue",
-     "why": "Fat is negative, about -30 to -70, and looks darker than CSF."
+     "t": "About -50 HU",
+     "why": "This is fat (-30 to -70), which looks even darker than CSF."
     }
    ],
-   "why": "Hounsfield units measure density. Acute hemorrhage lies between about +65 and +95, clearly above brain tissue. Bone is far higher, near +1000, and air is -1000.",
+   "why": "The CT shows a small bright (hyperdense) area in the left thalamus: a fresh bleed. Acute hemorrhage lies between about +65 and +95, clearly above brain tissue. Bone is far higher, near +1000, and air is -1000.",
    "key": "HU: air -1000, fat negative, water 0, brain 20-40, blood 65-95, bone +1000.",
    "slides": [
     42,
@@ -459,11 +527,17 @@
    "past": [
     "pr-rad3-p030-q28"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Axial non-contrast CT of the head"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 48-year-old woman has a subarachnoid hemorrhage on CT. The CT angiogram is not clear, but an aneurysm is still strongly suspected. The team wants the reference test for the cerebral vessels, which would also allow treatment in the same session. Which test should be chosen?",
+   "stem": "A 48-year-old woman has a subarachnoid hemorrhage. Her CT angiogram is not clear, but an aneurysm is still strongly suspected. She has the study shown, and the aneurysm is closed with coils in the same session. Which study is this?",
    "correct": "Digital subtraction angiography",
    "wrong": [
     {
@@ -479,7 +553,7 @@
      "why": "A perfusion scan shows function and blood supply to tissue, with poor anatomy."
     }
    ],
-   "why": "Catheter angiography is the gold standard for cerebral vessels. A catheter goes from the femoral artery to the neck arteries and iodinated contrast is injected. It is invasive, but it can be both diagnostic and therapeutic.",
+   "why": "Only the arteries are seen, very finely, and the skull has been removed from the picture by the computer. This is digital subtraction angiography, the gold standard for cerebral vessels. A catheter goes from the femoral artery to the neck arteries and iodinated contrast is injected. It can diagnose and treat.",
    "key": "Gold standard for cerebral vessels = catheter (digital subtraction) angiography.",
    "slides": [
     58,
@@ -491,11 +565,17 @@
    "past": [
     "pr-rad3-p003-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s060b",
+     "cap": "Study of the cerebral vessels, frontal view"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 70-year-old smoker had 10 minutes of weakness in his right hand yesterday and is now normal. A bruit is heard over the left side of his neck. His doctor wants a non-invasive first test to look for plaque and measure blood flow. Which test is best?",
+   "stem": "A 70-year-old smoker had 10 minutes of weakness in his right hand yesterday and is now normal. A bruit is heard over the left side of his neck. The non-invasive, first-line test for this problem is shown. Which test is it?",
    "correct": "Duplex ultrasound of the carotid arteries",
    "wrong": [
     {
@@ -503,15 +583,15 @@
      "why": "This is the most detailed vessel study, but it is invasive and is not a first test."
     },
     {
-     "t": "CT angiography of the head and neck",
-     "why": "CTA shows stenosis well, but it needs iodinated contrast and radiation. It usually follows a positive ultrasound."
+     "t": "Transcranial Doppler ultrasound study",
+     "why": "This measures flow speed inside the skull through the temporal bone. It does not show a neck vessel wall like this."
     },
     {
      "t": "MR angiography of the neck arteries",
      "why": "MRA is a second-line test. It is slower, costs more and is less available."
     }
    ],
-   "why": "A short attack plus a neck bruit suggests carotid stenosis. Grey-scale ultrasound shows the site and type of plaque. Color and spectral Doppler show where flow is abnormal, without radiation or contrast.",
+   "why": "A short attack plus a neck bruit suggests carotid stenosis. The picture joins a grey-scale image, color flow in the vessel and a spectral trace below: this is duplex ultrasound. Here the color is mixed at the narrow point and the peak flow speed is very high, which means stenosis.",
    "key": "First-line, non-invasive test for the carotid arteries = duplex ultrasound.",
    "slides": [
     28,
@@ -522,11 +602,17 @@
    "past": [
     "pr-rad3-p003-q3"
    ],
-   "note": "In an acute stroke or TIA pathway many centres now go directly to CT angiography. For a non-invasive first-line test the exam answer is duplex ultrasound."
+   "note": "In an acute stroke or TIA pathway many centres now go directly to CT angiography. For a non-invasive first-line test the exam answer is duplex ultrasound.",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Study of a neck vessel"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 22-year-old man has a large bright collection over the right hemisphere on CT after an assault. The right cingulate gyrus and the septum pellucidum are pushed 9 mm to the left, under the midline dural fold. Which type of herniation is this?",
+   "stem": "A 22-year-old man has a large bright collection beside the brain on CT after an assault, and the brain is pushed by it. The drawing shows the ways the brain can move. His CT shows the type marked with arrow 3. Which herniation is this?",
    "correct": "Subfalcine",
    "wrong": [
     {
@@ -542,17 +628,22 @@
      "why": "In transcranial herniation the brain leaves through a defect in the skull."
     }
    ],
-   "why": "The midline fold is the falx cerebri. When one hemisphere is pushed under it, the CT shows midline shift, which is subfalcine herniation. It tells you that the mass effect is dangerous.",
+   "why": "Arrow 3 passes under the midline fold, the falx cerebri, from one side to the other. On CT this is seen as midline shift. It tells you that the mass effect is dangerous.",
    "key": "Midline shift = subfalcine herniation.",
    "slides": [
-    72,
     73
    ],
    "tag": "similar",
    "past": [
     "pr-rad3-p014-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Drawing of brain herniation types, coronal"
+    }
+   ]
   },
   {
    "n": 19,
@@ -584,7 +675,274 @@
     "pr-rad3-p011-q4"
    ],
    "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 26-year-old man has neck pain after a diving accident. Before looking for fractures, the doctor checks the alignment lines on the lateral film shown. What is the name of the red line?",
+   "correct": "Spinolaminar line",
+   "wrong": [
+    {
+     "t": "Anterior longitudinal line",
+     "why": "This is the green line, along the front of the vertebral bodies."
+    },
+    {
+     "t": "Posterior longitudinal line",
+     "why": "This is the orange line, along the back of the vertebral bodies."
+    },
+    {
+     "t": "Interspinous line",
+     "why": "The interspinous ligaments join the spinous processes behind the red line. They are not one of the three lines."
+    }
+   ],
+   "why": "The red line runs behind the spinal cord, along the front edge of the spinous processes, up to the inner edge of the skull. This is the spinolaminar line. All three lines should be smooth, without a step.",
+   "key": "Lateral C-spine lines, front to back: anterior longitudinal, posterior longitudinal, spinolaminar.",
+   "slides": [
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Lateral cervical spine X-ray with coloured lines"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 30-year-old man has a CT of the head after a fight. The same slice can be displayed in different ways, and one of them is shown. Which injury is this display best for?",
+   "correct": "A thin linear skull fracture",
+   "wrong": [
+    {
+     "t": "A small acute subdural bleed",
+     "why": "Thin blood is looked for on brain (and wider blood) windows. Here all the soft tissue looks the same grey."
+    },
+    {
+     "t": "Blood in the basal cisterns",
+     "why": "Subarachnoid blood is seen on the brain window, where it is white against dark CSF."
+    },
+    {
+     "t": "Early swelling of the brain",
+     "why": "The grey and white matter cannot be told apart here. The brain window is needed."
+    }
+   ],
+   "why": "This is the bone window. The two tables of the skull are sharp, but the brain is one flat grey. It is the same scan data, only shown with another window, so the patient gets no extra radiation.",
+   "key": "Bone window for fractures, brain window for blood and brain tissue.",
+   "slides": [
+    40
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p035-q49"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040b",
+     "cap": "Axial CT of the head"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 12-year-old boy has morning headache and vomiting. CT shows two large lateral ventricles because a mass blocks the narrow midline space below them. On this normal labelled slice, one label is covered by a black box. Which space does its line point to?",
+   "correct": "Third ventricle",
+   "wrong": [
+    {
+     "t": "Fourth ventricle",
+     "why": "The fourth ventricle lies lower and further back, between the brainstem and the cerebellum."
+    },
+    {
+     "t": "Suprasellar cistern",
+     "why": "This cistern lies lower, above the sella, and is star-shaped on axial CT."
+    },
+    {
+     "t": "Lateral ventricle",
+     "why": "The lateral ventricles are the paired spaces in front, one on each side."
+    }
+   ],
+   "why": "The line ends in a thin, slit-like midline space between the two thalami. This is the third ventricle. The lateral ventricles drain into it, so a block here makes both of them large.",
+   "key": "Third ventricle = midline slit between the thalami.",
+   "slides": [
+    67,
+    68
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s068b",
+     "cap": "Axial CT of the head, normal, one label covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s068c",
+     "cap": "The same slice with all labels"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 32-year-old woman on oral contraceptives has severe headache and vomiting. A clot is suspected in the vessel marked by the short red line at the top of this normal MR venogram. Which vessel is it?",
+   "correct": "Superior sagittal sinus",
+   "wrong": [
+    {
+     "t": "Inferior sagittal sinus",
+     "why": "This runs in the lower edge of the falx, deep in the midline, not under the skull vault."
+    },
+    {
+     "t": "Transverse sinus",
+     "why": "This runs sideways at the back, from the torcular towards the ear."
+    },
+    {
+     "t": "Straight sinus",
+     "why": "This runs from the vein of Galen down to the torcular, at the back of the brain."
+    }
+   ],
+   "why": "The bright band follows the inner surface of the skull in the midline, from front to back. This is the superior sagittal sinus. It ends at the back in the torcular, where the straight and transverse sinuses meet.",
+   "key": "Superior sagittal sinus: under the vault, midline, front to back.",
+   "slides": [
+    81
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad3-p036-q53"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s081a",
+     "cap": "MR venogram, sagittal view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s081b",
+     "cap": "The dural sinuses and deep veins with labels"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A newborn boy has a soft mass over his lower back, and a gap can be felt between the spinous processes. The first imaging study of the spinal cord at this age is shown, from a normal baby. Which study is it?",
+   "correct": "Ultrasound of the spine",
+   "wrong": [
+    {
+     "t": "CT scan of the spine",
+     "why": "CT shows bone as white and gives a high radiation dose. It is not the first study in a newborn."
+    },
+    {
+     "t": "MRI of the spine",
+     "why": "MRI shows the whole spine in a smooth picture. It is a good second test, but it often needs sedation."
+    },
+    {
+     "t": "X-ray of the spine",
+     "why": "An X-ray shows only bones. The cord and nerve roots cannot be seen."
+    }
+   ],
+   "why": "The picture has the speckled grey layers of ultrasound, with dark shadows under the bony arches. In a newborn, sound can pass between the soft posterior arches, so the conus and cauda equina are seen. It uses no radiation.",
+   "key": "Newborn with a back mass: spinal ultrasound first.",
+   "slides": [
+    26,
+    27
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p037-q59"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Longitudinal image of a newborn spine"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s027b",
+     "cap": "The same image with labels"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 23-year-old woman has a scan of the brain after her first seizure. One image is shown. Which plane and sequence is it?",
+   "correct": "Coronal T1-weighted MRI",
+   "wrong": [
+    {
+     "t": "Coronal T2-weighted MRI",
+     "why": "The plane is right, but on T2 the ventricles would be white."
+    },
+    {
+     "t": "Axial T1-weighted MRI",
+     "why": "The sequence is right, but an axial slice is horizontal and does not show both the top of the head and the neck."
+    },
+    {
+     "t": "Sagittal T1-weighted MRI",
+     "why": "A sagittal slice shows the head from the side, with the face on one end."
+    }
+   ],
+   "why": "The slice shows the head from the front: both hemispheres, both ears and the brainstem going down. This is the coronal plane. The fluid in the ventricles is black and the white matter is brighter than the grey matter, so it is T1.",
+   "key": "Coronal = front view; axial = horizontal; sagittal = side view.",
+   "slides": [
+    36,
+    38,
+    53,
+    76
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p032-q39",
+    "pr-rad3-p015-q1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Image of the brain"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 35-year-old man is found unconscious in the street. His first scan is shown and is reported as normal. Which study was done?",
+   "correct": "Non-contrast CT",
+   "wrong": [
+    {
+     "t": "Contrast-enhanced CT",
+     "why": "With contrast the vessels and dural sinuses would be bright white."
+    },
+    {
+     "t": "T1-weighted MRI",
+     "why": "CSF is also black on T1, but bone would be black and grey matter darker than white matter."
+    },
+    {
+     "t": "T2-weighted MRI",
+     "why": "On T2 the ventricles would be white and the bone black."
+    }
+   ],
+   "why": "The skull is thick and white, so this is CT. The CSF is black and the vessels are not bright, so no contrast was given. It is the usual first scan in an emergency because it is fast and easy to get.",
+   "key": "White bone = CT; no bright vessels = no contrast.",
+   "slides": [
+    31,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad3-p016-q5",
+    "pr-rad3-p018-q1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Axial scan of the head"
+    }
+   ]
   }
  ],
- "max_n": 19
+ "max_n": 26
 }

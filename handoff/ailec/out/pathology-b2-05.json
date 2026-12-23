@@ -5,12 +5,12 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 33-year-old man has scaly plaques on both elbows. In the biopsy, the flat cells of the stratum corneum still contain small dark nuclei. The pathologist notes that this would be normal in the mouth but not on the elbow. What is this change called?",
+   "stem": "A 33-year-old man has scaly plaques on both elbows. A biopsy is shown. Look at the cells of the stratum corneum: this pattern would be normal in the mouth, but not on the elbow. What is it called?",
    "correct": "Parakeratosis",
    "wrong": [
     {
      "t": "Hyperkeratosis",
-     "why": "This is a thickened stratum corneum; nuclei are not part of the definition."
+     "why": "The layer is thick here, but this word means only the thickness. The pattern that is normal in the mouth is the keeping of nuclei."
     },
     {
      "t": "Dyskeratosis",
@@ -21,7 +21,7 @@
      "why": "This is hyperplasia (thickening) of the epidermis itself."
     }
    ],
-   "why": "Normal skin loses its nuclei before the cells reach the stratum corneum. When nuclei are kept there, the change is parakeratosis. It is normal on mucous membranes and common in psoriasis and eczema.",
+   "why": "The picture shows a thick stratum corneum whose flat cells still contain small dark nuclei. Normal skin loses its nuclei before the cells reach this layer. Nuclei kept there are called parakeratosis, which is normal only on mucous membranes.",
    "key": "Parakeratosis = nuclei kept in the stratum corneum; hyperkeratosis = thick stratum corneum.",
    "slides": [
     10,
@@ -35,11 +35,17 @@
     "pr-path2-p052-q13",
     "pr-path2-p019-q65"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 40-year-old woman has rubbed an itchy patch on her ankle for two years. The skin is thick with deep skin lines. Biopsy shows a markedly thickened epidermis with many more layers of prickle cells and long rete ridges. Which term describes this epidermal change?",
+   "stem": "A 40-year-old woman has a thick, itchy patch of skin that has not healed for two years. A low-power view of the biopsy is shown. Which term describes the main change in the epidermis?",
    "correct": "Acanthosis",
    "wrong": [
     {
@@ -55,7 +61,7 @@
      "why": "This is upward projection of the dermal papillae."
     }
    ],
-   "why": "Hyperplasia of the epidermis is acanthosis. It appears in chronic eczema when the skin is rubbed for a long time, together with signs of excoriation.",
+   "why": "The picture shows an epidermis with many more layers of keratinocytes than normal and long rete ridges that reach deep into the dermis. Epidermal hyperplasia is called acanthosis. It is seen in chronic eczema and in psoriasis.",
    "key": "Acanthosis = thick epidermis; acantholysis = keratinocytes come apart.",
    "slides": [
     12,
@@ -68,11 +74,17 @@
    "past": [
     "pr-path2-p081-q77"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Skin biopsy, H&E stain, low power"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 26-year-old woman has an itchy, red, oozing rash with small vesicles under the metal button of her jeans. A biopsy is taken in this early stage. Which microscopic change is most characteristic?",
+   "stem": "A 26-year-old woman has had an itchy, red, oozing rash for four days. A biopsy is shown. What is the main change in the epidermis?",
    "correct": "Edema between the keratinocytes",
    "wrong": [
     {
@@ -88,7 +100,7 @@
      "why": "This is the pattern of erythema multiforme."
     }
    ],
-   "why": "The rash is allergic contact dermatitis, a member of the eczema family. Its key change is spongiosis: fluid separates the keratinocytes and can form vesicles. A superficial perivascular lymphocytic infiltrate and parakeratosis are also seen.",
+   "why": "The picture shows pale spaces between the keratinocytes that join to form a small vesicle under the stratum corneum. This is spongiosis, intercellular edema, the key change of eczema. Lymphocytes around the superficial vessels are also expected.",
    "key": "Eczema = spongiosis + lymphocytes; no neutrophils.",
    "slides": [
     16,
@@ -101,28 +113,34 @@
     "pr-path2-p081-q76",
     "f3-p037b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 30-year-old man develops eczema on the wrist from a nickel watch strap that he wore for months without trouble. During the first weeks, one cell type in the epidermis took up the antigen and carried it to the lymph node. Which cell was this?",
-   "correct": "Langerhans cell",
+   "stem": "A 30-year-old man develops eczema under a nickel watch strap. In the first weeks, one type of epidermal cell took up the antigen and carried it to the lymph node. The diagram shows the normal epidermis. Which cells did this?",
+   "correct": "The blue branched cells",
    "wrong": [
     {
-     "t": "Merkel cell",
-     "why": "It lies in the basal layer, mainly in lips and fingertips, and does not present antigen to T cells."
+     "t": "The black branched cells",
+     "why": "These are melanocytes. They sit on the basal layer and give melanin to keratinocytes."
     },
     {
-     "t": "Melanocyte",
-     "why": "It makes melanin and gives it to nearby keratinocytes."
+     "t": "The red basal cells",
+     "why": "These are Merkel cells, found mainly in the lips and fingertips."
     },
     {
-     "t": "Memory T cell",
-     "why": "It acts later: on re-exposure it releases the cytokines that cause the rash."
+     "t": "The pink polygonal cells",
+     "why": "These are keratinocytes, 90-95% of the epidermis; they are not the antigen-presenting cells."
     }
    ],
-   "why": "Eczema of this kind is type IV hypersensitivity. Langerhans cells process the antigen and present it to naive T cells in the lymph node. After re-exposure, memory T cells release cytokines that bring inflammatory cells and edema.",
-   "key": "Contact eczema: Langerhans cell sensitizes, memory T cell reacts = type IV hypersensitivity.",
+   "why": "The blue branched cells within the prickle cell layer are Langerhans cells. They process the antigen and present it to naive T cells in the lymph node. After re-exposure, memory T cells release cytokines and cause the rash: type IV hypersensitivity.",
+   "key": "Langerhans cell = branched cell in the mid-epidermis that presents antigen; melanocyte = branched cell on the basal layer.",
    "slides": [
     8,
     24
@@ -131,11 +149,17 @@
    "past": [
     "b12-p228a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Diagram of the normal epidermis"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 23-year-old woman develops many raised, pink, itchy swellings on the trunk one hour after eating shrimp. Each lesion fades within a few hours while new ones appear elsewhere. By the next day the skin is normal. Which mechanism explains the lesions?",
+   "stem": "A 23-year-old woman developed the itchy rash in the pictures yesterday afternoon. Each spot faded within a few hours while new ones appeared elsewhere. Today her skin is normal. Which mechanism explains the lesions?",
    "correct": "An IgE-mediated immediate reaction",
    "wrong": [
     {
@@ -151,7 +175,7 @@
      "why": "This is type II, as in pemphigus, which gives blisters."
     }
    ],
-   "why": "Short-lived wheals after food are urticaria, a type I (IgE-mediated) reaction. Each lesion lasts less than 24 hours. Biopsy shows only a sparse perivascular infiltrate of lymphocytes, eosinophils and rare neutrophils.",
+   "why": "The pictures show many raised, pink, edematous wheals. Wheals that last less than 24 hours are urticaria, a type I (IgE-mediated) reaction to foods, drugs, pollens or physical stimuli. Biopsy shows only a sparse perivascular infiltrate.",
    "key": "Wheals that disappear in under 24 hours = urticaria = type I, IgE.",
    "slides": [
     18,
@@ -162,11 +186,21 @@
    "past": [
     "pr-path2-p010-q23"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019b",
+     "cap": "Skin of the trunk"
+    },
+    {
+     "f": "s019a",
+     "cap": "Skin of the neck and shoulder"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 29-year-old man had cold sores on his lip ten days ago. He now has round red spots on the palms and feet, each with a dark center and paler rings around it. What will a skin biopsy most likely show?",
+   "stem": "A 29-year-old man had cold sores on his lip ten days ago. He now has the rash shown on his feet and hands. What will a skin biopsy most likely show?",
    "correct": "Necrotic keratinocytes and epidermal lymphocytes",
    "wrong": [
     {
@@ -182,7 +216,7 @@
      "why": "This is melanoma, a single pigmented lesion."
     }
    ],
-   "why": "Target lesions after herpes simplex are erythema multiforme, a self-limited hypersensitivity response to infections or drugs. The keratinocytes die, and lymphocytes lie in the epidermis and around the superficial vessels.",
+   "why": "The picture shows round red lesions with a darker center and paler rings: target lesions. After herpes simplex this is erythema multiforme, a self-limited hypersensitivity response to infections or drugs. The keratinocytes die, and lymphocytes lie in the epidermis and around the superficial vessels.",
    "key": "Target lesions after HSV or a drug = erythema multiforme = necrotic keratinocytes.",
    "slides": [
     20,
@@ -196,7 +230,13 @@
     "pr-path2-p083-q85",
     "pr-path2-p084-q93"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Skin of the foot"
+    }
+   ]
   },
   {
    "n": 7,
@@ -229,7 +269,7 @@
   },
   {
    "n": 8,
-   "stem": "A 38-year-old man has had well-defined pink plaques with loose silvery scale on the knees and scalp for five years. A biopsy is taken from the edge of a plaque. Which finding is most likely?",
+   "stem": "A 38-year-old man has had the skin lesions shown for five years. They come and go, and his brother has the same disease. A biopsy is taken from the edge of one lesion. Which finding is most likely?",
    "correct": "Thin granular layer with neutrophil abscesses",
    "wrong": [
     {
@@ -245,7 +285,7 @@
      "why": "This is basal cell carcinoma, a single nodule on sun-exposed skin."
     }
    ],
-   "why": "This is psoriasis. T cells release cytokines and growth factors, so epidermal turnover rises. The result is parakeratosis, a diminished granular layer, regular long rete ridges, tortuous papillary vessels and neutrophils in the epidermis.",
+   "why": "The picture shows well-demarcated pink-red plaques with loose silvery scale: psoriasis. T cells release cytokines and growth factors, so epidermal turnover rises. The result is parakeratosis, a diminished granular layer, regular long rete ridges and neutrophils in the epidermis.",
    "key": "Psoriasis = parakeratosis + thin granular layer + regular long rete ridges + neutrophil abscesses.",
    "slides": [
     29,
@@ -258,11 +298,17 @@
     "pr-path2-p083-q86",
     "b12-p226a-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032b",
+     "cap": "Skin of the upper arm"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 44-year-old woman has painful swelling of several finger joints. Her nails show small pits, yellow-brown \"oil\" spots and separation from the nail bed. Which skin finding should be looked for to explain both problems?",
+   "stem": "A 44-year-old woman has painful swelling of several finger joints. Her nails are shown. Which skin finding should be looked for to explain both problems?",
    "correct": "Silvery scaly plaques on the elbows",
    "wrong": [
     {
@@ -278,7 +324,7 @@
      "why": "This is atopic dermatitis, which is not linked with arthritis."
     }
    ],
-   "why": "Pitting, oil-slick color and onycholysis are the nail changes of psoriasis, and psoriasis may be associated with arthritis. Elbows, knees, scalp and the lumbosacral area are the usual sites of the plaques.",
+   "why": "The picture shows rough, pitted nails with yellow-brown discoloration and separation from the nail bed (onycholysis). These are the nail changes of psoriasis, which may be associated with arthritis. The plaques are usually on the elbows, knees, scalp and lumbosacral area.",
    "key": "Pits + oil spots + onycholysis + arthritis = think psoriasis.",
    "slides": [
     29,
@@ -291,11 +337,17 @@
     "sh-dermatology-18",
     "pr-path2-p084-q90"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Fingernails"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 47-year-old woman has very itchy, shiny, violet, flat-topped papules on both wrists and white lines inside the cheeks. Biopsy shows hyperkeratosis and dying basal keratinocytes. What else is expected at the dermoepidermal junction?",
+   "stem": "A 47-year-old woman has had very itchy papules on both wrists for three months. The inside of her cheek is shown. A wrist papule is biopsied. What is expected at the dermoepidermal junction?",
    "correct": "Dense lymphocytes with a sawtooth outline",
    "wrong": [
     {
@@ -311,7 +363,7 @@
      "why": "This is psoriasis, which has silvery scale and parakeratosis."
     }
    ],
-   "why": "Pruritic, purple, polygonal papules with mucosal lesions are lichen planus. T cells attack the basal layer, leaving dead keratinocytes (Civatte bodies), a dense lymphocytic band and a sawtooth interface. It usually settles in 1-2 years.",
+   "why": "The picture shows white lace-like lines on the buccal mucosa. With itchy papules on the wrists this is lichen planus. T cells attack the basal layer, leaving dead keratinocytes (Civatte bodies), a dense lymphocytic band and a sawtooth interface.",
    "key": "Lichen planus = purple flat papules + Civatte bodies + lymphocyte band + sawtooth.",
    "slides": [
     35,
@@ -325,11 +377,17 @@
     "b12-p226a-2",
     "sh-dermatology-19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036b",
+     "cap": "Inside of the cheek"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 20-year-old man has a 4-mm, evenly brown, dome-shaped papule on the back. Microscopy shows nests of bland cells at the tips of the rete ridges and also in the dermis. The deeper cells are smaller and contain less pigment. What is the diagnosis?",
+   "stem": "A 20-year-old man has a 4-mm, evenly brown, dome-shaped papule on the back that has not changed for years. The excised lesion is shown. What is the diagnosis?",
    "correct": "Compound nevus",
    "wrong": [
     {
@@ -345,7 +403,7 @@
      "why": "It shows atypia and is often larger, with uneven color."
     }
    ],
-   "why": "Nests in both places make it compound: junctional plus dermal. Cells, nests and pigment decrease with depth, which is called maturation and is a sign of a benign lesion.",
+   "why": "The picture shows nests of nevus cells at the junction and also nests and cords in the dermis, so it is compound: junctional plus dermal. The cells have no atypia and become smaller with depth. This maturation is a sign of a benign lesion.",
    "key": "Junctional = epidermis, dermal = dermis, compound = both; maturation with depth = benign.",
    "slides": [
     42,
@@ -360,11 +418,17 @@
     "pr-path2-p082-q84",
     "pr-path2-p048-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 57-year-old woman has a dark lesion on the calf that has become wider and changed color over five months. Microscopy shows large melanocytes with irregular nuclei and red nucleoli. Which additional finding best supports malignancy over a benign nevus?",
+   "stem": "A 57-year-old woman has a dark lesion on the calf that has become wider and changed color over five months. The biopsy is shown. Which feature seen here best supports malignancy over a benign nevus?",
    "correct": "Single atypical cells in the upper epidermis",
    "wrong": [
     {
@@ -380,7 +444,7 @@
      "why": "This also belongs to maturation in a benign nevus."
     }
    ],
-   "why": "Upward movement of atypical melanocytes through the epidermis is pagetoid spread, a sign of melanoma. The cells also fail to become smaller with depth (loss of maturation).",
+   "why": "The picture shows large atypical cells scattered singly and in nests at all levels of the epidermis, up to the surface. This upward movement is pagetoid spread, a sign of melanoma. The cells also stay large in the dermis (loss of maturation).",
    "key": "Melanoma = large cells, red nucleoli, pagetoid spread, loss of maturation.",
    "slides": [
     43,
@@ -391,11 +455,17 @@
     "pr-path2-p080-q75",
     "pr-path2-p053-q16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 61-year-old man has a 12-mm black and brown lesion on the back with an irregular, asymmetrical outline. Over the last few months it has darkened and become raised. Excision confirms the suspected cancer. Which feature in the report is most important for his prognosis?",
+   "stem": "A 61-year-old man has the lesion shown on his back. Over the last few months it has darkened and become raised. Excision confirms the suspected cancer. Which feature in the report is most important for his prognosis?",
    "correct": "Depth of invasion",
    "wrong": [
     {
@@ -411,7 +481,7 @@
      "why": "An irregular border is a clinical warning sign, not a prognostic measure."
     }
    ],
-   "why": "Asymmetry, irregular border, color change, large diameter and elevation point to melanoma. Prognosis depends on how deep it invades, together with mitotic rate, ulceration and tumor-infiltrating lymphocytes.",
+   "why": "The picture shows a large, asymmetrical, raised lesion with an irregular border and several colors, which points to melanoma. Prognosis depends on how deep it invades, together with mitotic rate, ulceration and tumor-infiltrating lymphocytes.",
    "key": "Melanoma: ABCDE to suspect it, depth of invasion to predict it.",
    "slides": [
     51,
@@ -423,7 +493,13 @@
     "pr-path2-p083-q88",
     "pr-path2-p053-q16"
    ],
-   "note": "The slide gives E as \"elevation\". The American Academy of Dermatology now uses E for \"evolving\" (any change over time)."
+   "note": "The slide gives E as \"elevation\". The American Academy of Dermatology now uses E for \"evolving\" (any change over time).",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Skin of the back with a ruler in mm"
+    }
+   ]
   },
   {
    "n": 14,
@@ -455,7 +531,7 @@
   },
   {
    "n": 15,
-   "stem": "A 69-year-old farmer has a pearly nodule beside the nose that has grown slowly for three years. Biopsy shows islands of dark basaloid cells. The outer cells stand side by side like a fence, with clefts between the islands and the stroma. How does this tumor usually behave if untreated?",
+   "stem": "A 69-year-old farmer has a nodule on the face that has grown slowly for three years. The biopsy is shown. How does this tumor usually behave if untreated?",
    "correct": "Local destruction, rare metastasis",
    "wrong": [
     {
@@ -471,7 +547,7 @@
      "why": "This tumor keeps growing and may ulcerate."
     }
    ],
-   "why": "Peripheral palisading and clefting identify basal cell carcinoma, the most common invasive cancer in humans. It grows slowly and rarely metastasizes, but advanced lesions can ulcerate and invade bone and facial sinuses.",
+   "why": "The picture shows rounded islands of dark basaloid cells in the dermis. The outer cells stand side by side like a fence (palisading), and clefts separate the islands from the stroma. This is basal cell carcinoma: it grows slowly and rarely metastasizes, but it can ulcerate and invade bone and facial sinuses.",
    "key": "BCC = palisading + clefts + mucinous stroma; it destroys locally and rarely metastasizes.",
    "slides": [
     57,
@@ -484,11 +560,17 @@
     "pr-path2-p082-q81",
     "b12-p235c-1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 63-year-old man has a non-healing ulcer with raised edges inside a burn scar he has had since childhood. Biopsy shows irregular nests in the dermis made of cells with pink cytoplasm, intercellular bridges and round whorls of keratin. What is the diagnosis?",
+   "stem": "A 63-year-old man has a nodule with a central ulcer on his forearm. It has grown for eight months and does not heal. The biopsy is shown. What is the diagnosis?",
    "correct": "Squamous cell carcinoma",
    "wrong": [
     {
@@ -504,8 +586,8 @@
      "why": "It has atypical melanocytes with red nucleoli and pagetoid spread."
     }
    ],
-   "why": "Bridges and keratin pearls prove squamous differentiation, and nests in the dermis prove invasion. Old burn scars, chronic ulcers, draining osteomyelitis, arsenic and radiation predispose to it.",
-   "key": "Ulcer in an old scar + keratin pearls = squamous cell carcinoma.",
+   "why": "The picture shows large irregular nests of pink squamous cells growing down from the epidermis into the dermis, with whorls of keratin (keratin pearls). Pearls and intercellular bridges prove squamous differentiation. Old burn scars, chronic ulcers, draining osteomyelitis, arsenic and radiation predispose to it.",
+   "key": "Keratin pearls + nests invading the dermis = squamous cell carcinoma; think of old scars and chronic ulcers.",
    "slides": [
     61,
     62,
@@ -516,7 +598,19 @@
     "pr-path2-p021-q69",
     "pr-path2-p081-q79"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s063b",
+     "cap": "The arrow marks a keratin pearl; the nests have crossed the basement membrane"
+    }
+   ]
   },
   {
    "n": 17,
@@ -547,7 +641,7 @@
   },
   {
    "n": 18,
-   "stem": "A 73-year-old fisherman has several rough, scaly, ill-defined red patches on the forehead and ears. One of them carries a hard, horn-like projection of keratin. Biopsy shows atypical keratinocytes in the epidermis with an intact basement membrane. What is the significance of this lesion?",
+   "stem": "A 73-year-old fisherman has several rough scaly patches on the scalp and ears. One of them is shown. Biopsy shows atypical keratinocytes in the epidermis with an intact basement membrane. What is the significance of this lesion?",
    "correct": "It can precede squamous cell carcinoma",
    "wrong": [
     {
@@ -563,7 +657,7 @@
      "why": "This describes seborrheic keratosis; here there is dysplasia."
     }
    ],
-   "why": "Scaly patches on sun-exposed skin with dysplasia limited to the epidermis are actinic keratosis, a premalignant keratinocytic lesion. Extra keratin may form a cutaneous horn, as in squamous cell carcinoma.",
+   "why": "The picture shows a hard column of keratin on a red base: a cutaneous horn. On sun-exposed skin with dysplasia limited to the epidermis, this is actinic keratosis, a premalignant keratinocytic lesion. The same horn can also grow on a squamous cell carcinoma.",
    "key": "Actinic keratosis = sun-damaged, scaly, precancerous; the step before squamous cell carcinoma.",
    "slides": [
     55,
@@ -573,8 +667,309 @@
    "past": [
     "pr-path2-p081-q80"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Close view of the scalp skin"
+    }
+   ]
+  },
+  {
+   "stem": "A 52-year-old man has fragile blisters on the trunk. A biopsy from the edge of a new blister is shown. Which change has produced the space inside the epidermis?",
+   "correct": "Acantholysis",
+   "wrong": [
+    {
+     "t": "Acanthosis",
+     "why": "The names look alike, but this is thickening of the epidermis and does not make a space."
+    },
+    {
+     "t": "Spongiosis",
+     "why": "This is edema that stretches the gaps, but the cells stay attached to each other. Here they are loose and rounded."
+    },
+    {
+     "t": "Papillomatosis",
+     "why": "This is upward projection of the dermal papillae."
+    }
+   ],
+   "why": "The picture shows rounded keratinocytes that have separated from one another and float in a gap within the epidermis. Loss of the intercellular connections is acantholysis.",
+   "key": "Acantholysis = keratinocytes lose their connections and float; spongiosis = fluid between attached cells.",
+   "slides": [
+    14,
+    16
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 31-year-old woman has a new rash. A high-power view of the biopsy is shown. In the epidermis, single shrunken cells have turned bright pink. Which term is used for this abnormal keratinization of individual cells?",
+   "correct": "Dyskeratosis",
+   "wrong": [
+    {
+     "t": "Parakeratosis",
+     "why": "This is nuclei kept in the stratum corneum, not a change of single cells below it."
+    },
+    {
+     "t": "Hyperkeratosis",
+     "why": "This is a thick stratum corneum; here that layer is thin and loose."
+    },
+    {
+     "t": "Acanthosis",
+     "why": "This is an increase in the number of epidermal cell layers."
+    }
+   ],
+   "why": "The picture shows scattered round, bright pink cells between normal keratinocytes. Early, abnormal keratinization of individual cells is dyskeratosis.",
+   "key": "Dyskeratosis = single pink keratinocytes inside the epidermis; parakeratosis = nuclei in the stratum corneum.",
+   "slides": [
+    13
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p082-q83"
+   ],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Skin biopsy, H&E stain, high power"
+    }
+   ]
+  },
+  {
+   "stem": "A 48-year-old man has a rough, thick area of skin. The biopsy is shown at low power. Which layer is responsible for the thick, bright pink band at the surface?",
+   "correct": "Stratum corneum",
+   "wrong": [
+    {
+     "t": "Stratum granulosum",
+     "why": "This is the thin dark purple line just under the pink band."
+    },
+    {
+     "t": "Stratum spinosum",
+     "why": "This is the purple prickle cell layer under the granular layer; its thickening is acanthosis."
+    },
+    {
+     "t": "Stratum basale",
+     "why": "This is the single row of cells next to the dermis."
+    }
+   ],
+   "why": "The picture shows a very thick layer of pink keratin above the dark granular layer. Thickening of the stratum corneum is hyperkeratosis.",
+   "key": "Hyperkeratosis = thick stratum corneum; acanthosis = thick prickle cell layer.",
+   "slides": [
+    7,
+    10
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p019-q65"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Skin biopsy, H&E stain, low power"
+    }
+   ]
+  },
+  {
+   "stem": "A 35-year-old man has had scaly plaques on the scalp and lower back for several years. A biopsy of one plaque is shown. Which disease is most likely?",
+   "correct": "Psoriasis",
+   "wrong": [
+    {
+     "t": "Lichen planus",
+     "why": "It shows a dense band of lymphocytes with a sawtooth junction and a prominent granular layer."
+    },
+    {
+     "t": "Eczema",
+     "why": "It shows edema between the keratinocytes, without such regular long rete ridges."
+    },
+    {
+     "t": "Urticaria",
+     "why": "The epidermis is normal; only a few cells surround the superficial vessels."
+    }
+   ],
+   "why": "The picture shows long, regular rete ridges, thin epidermis over tall dermal papillae with many small vessels, and mounds of parakeratosis on top. This pattern is psoriasis.",
+   "key": "Regular long rete ridges + parakeratosis + tortuous papillary vessels = psoriasis.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p009-q21",
+    "pr-path2-p084-q90"
+   ],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 17-year-old girl has a flat, evenly brown, 4-mm spot on the arm. The excised lesion is shown. What is the diagnosis?",
+   "correct": "Junctional nevus",
+   "wrong": [
+    {
+     "t": "Compound nevus",
+     "why": "Nests would also be present deeper in the dermis; here the deep dermis is only collagen."
+    },
+    {
+     "t": "Dermal nevus",
+     "why": "All nests would lie in the dermis, under a normal junction."
+    },
+    {
+     "t": "Malignant melanoma",
+     "why": "It has large atypical cells that spread up through the epidermis."
+    }
+   ],
+   "why": "The picture shows rounded nests of nevus cells at the tips of the rete ridges, along the dermoepidermal junction. The dermis below is free. Cells limited to the junction make a junctional nevus.",
+   "key": "Nests only at the tips of the rete ridges = junctional nevus.",
+   "slides": [
+    42,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p082-q84"
+   ],
+   "note": "",
+   "n": 23,
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 74-year-old man has the slowly growing lesion shown on his nose. He worked outdoors all his life. The most common cancer of this type is suspected. Which microscopic feature would confirm it?",
+   "correct": "Peripheral palisading",
+   "wrong": [
+    {
+     "t": "Keratin pearls",
+     "why": "These are seen in well-differentiated squamous cell carcinoma."
+    },
+    {
+     "t": "Pagetoid spread",
+     "why": "This is atypical melanocytes moving up through the epidermis, a sign of melanoma."
+    },
+    {
+     "t": "Nests at rete ridge tips",
+     "why": "This is the pattern of a junctional nevus."
+    }
+   ],
+   "why": "The picture shows a shiny, pearly nodule with small dilated vessels and a crusted center. On sun-exposed skin this suggests basal cell carcinoma, the most common invasive cancer in humans. Its basaloid islands have a fence-like outer row of cells, clefts and mucinous stroma.",
+   "key": "Pearly nodule on the face = BCC = basaloid islands with peripheral palisading.",
+   "slides": [
+    57,
+    58,
+    59
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p082-q81",
+    "pr-path2-p081-q78"
+   ],
+   "note": "",
+   "n": 24,
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Close view of the nose"
+    }
+   ]
+  },
+  {
+   "stem": "A 42-year-old man has had many itchy papules on both wrists and ankles for two months. A biopsy is shown. Which disease is most likely?",
+   "correct": "Lichen planus",
+   "wrong": [
+    {
+     "t": "Psoriasis",
+     "why": "It shows parakeratosis, a thin granular layer and long, regular rete ridges."
+    },
+    {
+     "t": "Erythema multiforme",
+     "why": "It shows necrotic keratinocytes with few lymphocytes and presents with target lesions."
+    },
+    {
+     "t": "Allergic eczema",
+     "why": "It shows edema between keratinocytes and lymphocytes around vessels, not a dense band."
+    }
+   ],
+   "why": "The picture shows hyperkeratosis and a dense band of lymphocytes that hides the dermoepidermal junction. The line after answering follows the sawtooth outline of the junction. This is lichen planus, which usually settles in 1-2 years.",
+   "key": "Dense lymphocyte band hugging a sawtooth junction = lichen planus.",
+   "slides": [
+    35,
+    37
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p083-q87",
+    "pr-path2-p084-q91"
+   ],
+   "note": "",
+   "n": 25,
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Skin biopsy, H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s037b",
+     "cap": "The blue line follows the sawtooth junction; the lower part is a closer view"
+    }
+   ]
+  },
+  {
+   "stem": "A 45-year-old woman has a soft, skin-colored papule on the cheek that has been there for 15 years. It is removed for cosmetic reasons and is shown at low power. All the nests lie under a normal epidermis. What is the nature of this lesion?",
+   "correct": "Benign growth of nevus cells",
+   "wrong": [
+    {
+     "t": "Melanoma confined to the skin",
+     "why": "Its cells are large and atypical and spread up into the epidermis; here the epidermis is normal."
+    },
+    {
+     "t": "Precursor of basal cell cancer",
+     "why": "Basal cell carcinoma does not arise from nevus cells."
+    },
+    {
+     "t": "Precursor of squamous cancer",
+     "why": "That is actinic keratosis, with atypical keratinocytes in the epidermis."
+    }
+   ],
+   "why": "The picture shows a normal, folded epidermis and a dermis filled with small, even cells. This is a dermal nevus, a benign melanocytic lesion without a junctional part.",
+   "key": "Dermal (intradermal) nevus = nests only in the dermis = benign.",
+   "slides": [
+    43,
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p048-q5"
+   ],
+   "note": "",
+   "n": 26,
+   "pics": [
+    {
+     "f": "s045b",
+     "cap": "Skin excision, H&E stain, low power"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 26
 }

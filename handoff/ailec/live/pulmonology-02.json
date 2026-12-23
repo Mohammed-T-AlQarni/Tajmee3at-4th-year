@@ -128,6 +128,44 @@
    "note": "Guidelines (AASM) also accept home sleep apnea testing in uncomplicated adults with a high chance of moderate to severe OSA. Polysomnography is still the gold standard."
   },
   {
+   "stem": "A 51-year-old obese man snores and is sleepy at work. He is awake and breathing comfortably in clinic, with a normal blood gas and clear lungs. His overnight oxygen saturation trace is shown. Which disorder best explains it?",
+   "correct": "Obstructive sleep apnea",
+   "wrong": [
+    {
+     "t": "Obesity hypoventilation",
+     "why": "This gives a long, steady fall in saturation, and the awake PaCO2 would be raised."
+    },
+    {
+     "t": "Narcolepsy with cataplexy",
+     "why": "This causes sleepiness, but breathing and saturation stay normal in sleep."
+    },
+    {
+     "t": "Interstitial lung disease",
+     "why": "This lowers saturation on exertion or all night, without quick repeated dips and recovery."
+    }
+   ],
+   "why": "The trace starts near 95% and shows groups of sharp dips to about 70-75%, each followed by quick recovery. Every dip is one airway closure ended by an arousal. In a sleepy obese snorer with a normal awake blood gas this points to OSA. Polysomnography is needed to confirm it.",
+   "key": "Overnight oximetry: repeated sharp dips with recovery = OSA pattern. A long sustained fall = hypoventilation.",
+   "slides": [
+    9,
+    14,
+    19,
+    26
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p106c"
+   ],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Overnight pulse oximetry"
+    }
+   ]
+  },
+  {
    "n": 5,
    "stem": "A 48-year-old man has a sleep study. He spent 8 hours in bed and slept for 6 hours. The report lists 45 apneas, 75 hypopneas and 60 respiratory effort-related arousals. What are his apnea-hypopnea index (AHI) and severity?",
    "correct": "AHI 20/h, moderate",
@@ -184,12 +222,12 @@
   },
   {
    "n": 7,
-   "stem": "A 60-year-old man has polysomnography. For 25 seconds the airflow trace is flat, while the chest and abdominal belts keep moving with growing effort. Saturation falls to 84%, then he snorts and airflow returns. Which event is shown?",
+   "stem": "A 60-year-old man with loud snoring has polysomnography. Part of the recording is shown. Which event happens between the first two arrows?",
    "correct": "Obstructive apnea",
    "wrong": [
     {
      "t": "Central apnea",
-     "why": "In central apnea the chest and abdominal belts are also flat because there is no effort."
+     "why": "In central apnea the chest and abdominal lines are also flat because there is no effort."
     },
     {
      "t": "Obstructive hypopnea",
@@ -200,7 +238,7 @@
      "why": "Hypoventilation gives a long, sustained fall in saturation without a sudden stop in airflow."
     }
    ],
-   "why": "Airflow is absent for more than 10 seconds, so this is an apnea. The effort continues and increases, which means the patient is trying to breathe against a closed upper airway. The arousal and snort open it again.",
+   "why": "Between the first two arrows the airflow line is flat, so this is an apnea. The chest and abdominal lines keep moving, which means he is trying to breathe against a closed upper airway. Saturation falls afterwards, from 97% to 91%.",
    "key": "No airflow + effort present = obstructive. No airflow + no effort = central.",
    "slides": [
     7,
@@ -213,7 +251,13 @@
     "b12-p106c",
     "b12-p116c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Sleep study: saturation, airflow and breathing effort"
+    }
+   ]
   },
   {
    "n": 8,
@@ -454,7 +498,40 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 30-year-old volunteer sleeps in a sleep laboratory. Part of the EEG is shown, with two typical waveforms in boxes. Which stage of sleep is this?",
+   "correct": "Stage N2",
+   "wrong": [
+    {
+     "t": "Stage N1",
+     "why": "N1 is the short change from waking to sleep, with low theta waves and no such waveforms."
+    },
+    {
+     "t": "Stage N3",
+     "why": "N3 shows large slow delta waves along the whole strip."
+    },
+    {
+     "t": "REM sleep",
+     "why": "REM shows low-voltage sawtooth waves with rapid eye movements and no muscle tone."
+    }
+   ],
+   "why": "The first box marks a sleep spindle, a short burst of fast waves. The second box marks a K complex, one large sharp wave. Together they define stage N2, which takes the largest part of total sleep.",
+   "key": "Sleep spindles + K complexes = stage N2, the largest part of the night.",
+   "slides": [
+    4
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "EEG during sleep"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

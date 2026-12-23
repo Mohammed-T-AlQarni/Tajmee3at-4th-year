@@ -96,7 +96,7 @@
   },
   {
    "n": 4,
-   "stem": "A 17-year-old boy has repeated fractures, anemia and mild facial weakness. X-rays show diffuse, symmetric, dense bones without a medullary canal, and the distal femurs are widened into a bulbous shape. Which defect is the primary cause?",
+   "stem": "A boy has had repeated fractures since early childhood. He is also anemic and has mild weakness of the facial nerve. The X-ray of his legs is shown. Which defect is the primary cause?",
    "correct": "Failure of osteoclasts to acidify the resorption pit",
    "wrong": [
     {
@@ -112,7 +112,7 @@
      "why": "This is the FGFR3 group (achondroplasia, thanatophoric dysplasia), with short limbs and normal bone density."
     }
    ],
-   "why": "Dense brittle bones, absent medullary canal, Erlenmeyer flask deformity, anemia and cranial nerve deficits are osteopetrosis. Osteoclasts cannot acidify the pit, hydroxyapatite is not dissolved and the primary spongiosa fills the marrow space.",
+   "why": "The X-ray shows dense bones without a clear medullary canal and widened, bulbous distal tibias (Erlenmeyer flask deformity). With anemia and nerve deficits this is osteopetrosis. Osteoclasts cannot acidify the pit, hydroxyapatite is not dissolved and the primary spongiosa fills the marrow space.",
    "key": "Dense but brittle bone + Erlenmeyer flask + anemia + nerve palsies = osteopetrosis (osteoclast failure).",
    "slides": [
     22,
@@ -122,11 +122,17 @@
    "past": [
     "pr-path2-p031-q99"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "X-ray of both lower legs"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 31-year-old woman starts estrogen replacement after surgical removal of both ovaries. Her doctor explains that estrogen protects the skeleton through the osteoblasts and stromal cells. Which effect is responsible?",
+   "stem": "A 31-year-old woman starts estrogen replacement after surgical removal of both ovaries. Estrogen protects bone partly by acting on the cells that lie in rows along the bone surface in the picture. Which effect on these cells is responsible?",
    "correct": "Higher OPG expression, so less RANKL reaches RANK",
    "wrong": [
     {
@@ -142,7 +148,7 @@
      "why": "RANKL drives osteoclast formation. Estrogen suppresses its production."
     }
    ],
-   "why": "Sex hormones favor bone formation by increasing osteoprotegerin (OPG). OPG is a decoy receptor: it binds RANKL and prevents RANK activation on osteoclast precursors, so resorption falls.",
+   "why": "The picture shows plump osteoblasts lining new bone matrix. Sex hormones make osteoblasts and stromal cells express more osteoprotegerin (OPG). OPG is a decoy receptor: it binds RANKL and prevents RANK activation on osteoclast precursors, so resorption falls.",
    "key": "Estrogen ↑ OPG and ↓ RANKL. PTH, IL-1 and glucocorticoids push the other way.",
    "slides": [
     14,
@@ -153,7 +159,19 @@
    "past": [
     "pr-path2-p085-q95"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s007a",
+     "cap": "Bone, H&E stain, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "Sex hormones raise OPG, which blocks the binding of RANKL to RANK"
+    }
+   ]
   },
   {
    "n": 6,
@@ -185,7 +203,13 @@
     "pr-path2-p030-q96",
     "pr-path2-p086-q99"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s027b",
+     "cap": "Left: the senile type. Right: the postmenopausal type"
+    }
+   ]
   },
   {
    "n": 7,
@@ -248,7 +272,7 @@
   },
   {
    "n": 9,
-   "stem": "A 44-year-old woman with two recent fractures has calcium 11.9 mg/dL (normal 8.5-10.5), phosphate 2.1 mg/dL (normal 2.5-4.5) and a high parathyroid hormone. By which mechanism does the hormone increase bone resorption?",
+   "stem": "A 44-year-old woman with two recent fractures has a serum calcium of 11.9 mg/dL (normal 8.5-10.5) and a high parathyroid hormone. The large cells next to the bone in the picture are overactive in her skeleton. How does the hormone activate them?",
    "correct": "It raises RANKL on osteoblasts, which activates osteoclasts",
    "wrong": [
     {
@@ -264,7 +288,7 @@
      "why": "PTH increases active vitamin D through renal α1-hydroxylase."
     }
    ],
-   "why": "High calcium, low phosphate and high PTH mean primary hyperparathyroidism. PTH increases RANKL on osteoblasts; RANKL then binds RANK on osteoclast precursors and resorption rises. Calcium is mobilized from bone.",
+   "why": "The picture shows large multinucleated osteoclasts lying in resorption pits. In primary hyperparathyroidism, PTH increases RANKL on osteoblasts. RANKL then binds RANK on osteoclast precursors, resorption rises and calcium is mobilized from bone.",
    "key": "PTH works through the osteoblast: ↑ RANKL → osteoclast activation → resorption.",
    "slides": [
     35,
@@ -275,11 +299,17 @@
     "pr-path2-p023-q76",
     "pr-path2-p008-q19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Bone, H&E stain, high power"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 40-year-old man with untreated parathyroid adenoma has a painful lytic lesion of the jaw. Biopsy shows hemorrhage, many hemosiderin-laden macrophages and reparative fibrous tissue; nearby trabeculae are tunneled by osteoclasts. What is the best way to reverse the bone changes?",
+   "stem": "A 40-year-old man has bone pain, headaches and a painful lytic lesion of the jaw. His serum calcium is 12.4 mg/dL (normal 8.5-10.5) and his phosphate is low. A bone biopsy is shown. What is the best way to reverse the bone changes?",
    "correct": "Parathyroidectomy",
    "wrong": [
     {
@@ -295,8 +325,8 @@
      "why": "Vitamin D treats rickets and osteomalacia; it would raise his calcium further."
     }
    ],
-   "why": "The lesion is a brown tumor: microfractures bleed and are filled by macrophages and fibrous tissue. With osteoclasts tunneling the trabeculae (dissecting osteitis) and fibrosis it forms part of osteitis fibrosa cystica. Removing the source of PTH reverses the bone changes.",
-   "key": "Brown tumor is not a neoplasm: treat the hyperparathyroidism and it regresses.",
+   "why": "The picture shows osteoclasts tunneling into the center of a trabecula (dissecting osteitis), with fibrous tissue in the space. This is the bone disease of primary hyperparathyroidism; the jaw lesion is a brown tumor. Removing the source of PTH reverses the bone changes.",
+   "key": "Osteoclasts tunneling a trabecula + high calcium = hyperparathyroidism. Brown tumor is not a neoplasm: treat the parathyroid and it regresses.",
    "slides": [
     36,
     37
@@ -306,11 +336,17 @@
     "pr-path2-p088-q105",
     "pr-path2-p048-q6"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Bone, H&E stain"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 63-year-old man from the United Kingdom has an incidental lytic area in the skull. Biopsy shows many very large osteoclasts, some with about 100 nuclei, lying in resorption pits; osteoblasts are few. Genetic testing shows an SQSTM1 mutation. Which stage of his disease does the biopsy show?",
+   "stem": "A 63-year-old man from the United Kingdom has an incidental lytic area in the femur. Genetic testing shows an SQSTM1 mutation. The drawing shows what is seen in his biopsy. Which stage of his disease is this?",
    "correct": "Osteolytic phase",
    "wrong": [
     {
@@ -326,7 +362,7 @@
      "why": "Remodeling is the last step of normal fracture healing, not a phase of this disease."
     }
    ],
-   "why": "SQSTM1 mutation and giant osteoclasts in resorption pits indicate Paget disease of bone in its first, osteolytic phase. The mutation raises NF-κB and so osteoclast activity. The mixed and then the osteosclerotic phases follow.",
+   "why": "The drawing shows very large osteoclasts with many nuclei lying in resorption pits of thin trabeculae, and no osteoblasts. With an SQSTM1 mutation this is Paget disease of bone in its first, osteolytic phase. The mixed and then the osteosclerotic phases follow.",
    "key": "Paget order: osteolytic → mixed → burned-out osteosclerotic (mosaic pattern).",
    "slides": [
     40,
@@ -337,7 +373,19 @@
    "past": [
     "pr-path2-p031-q100"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Drawing of the bone lesion under the microscope"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s039b",
+     "cap": "The three phases of Paget disease"
+    }
+   ]
   },
   {
    "n": 12,
@@ -429,7 +477,7 @@
   },
   {
    "n": 15,
-   "stem": "A 34-year-old man has a well-immobilized closed tibial fracture. A sample from the fracture site is examined three weeks after the injury. It shows new bone with many osteocytes and collagen fibers running in random directions. What does this finding mean?",
+   "stem": "A 34-year-old man has a well-immobilized closed tibial fracture. A sample of new bone from the fracture site, taken three weeks after the injury, is shown. What does this finding mean?",
    "correct": "Normal bony callus made of woven bone",
    "wrong": [
     {
@@ -445,7 +493,7 @@
      "why": "Paget disease shows huge osteoclasts and later a mosaic of lamellar bone, not simple random fibers."
     }
    ],
-   "why": "Woven bone is made rapidly, is cellular and has haphazard collagen. Outside fetal life it is expected in fracture repair, where osteoblasts deposit it at about 2-3 weeks. Remodeling later replaces it with lamellar bone.",
+   "why": "The picture shows bone with many osteocytes and collagen fibers running in random directions: woven bone. Outside fetal life it is expected in fracture repair, where osteoblasts deposit it at about 2-3 weeks. Remodeling later replaces it with lamellar bone.",
    "key": "Woven = fast, random, cellular (fetus, callus). Lamellar = slow, parallel, strong (adult bone).",
    "slides": [
     46,
@@ -456,7 +504,19 @@
    "past": [
     "pr-path2-p019-q63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Bone, H&E stain"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s044b",
+     "cap": "Bony callus at 2-3 weeks"
+    }
+   ]
   },
   {
    "n": 16,
@@ -487,7 +547,7 @@
   },
   {
    "n": 17,
-   "stem": "A 29-year-old woman with SLE has taken prednisolone for four years. She has groin pain, first with walking and now also at rest. The resected femoral head shows a pale wedge-shaped area under a viable cartilage surface. Which microscopic finding is expected in this area?",
+   "stem": "A 29-year-old woman with SLE has taken prednisolone for four years. She has groin pain, first with walking and now also at rest. Her resected femoral head is shown. Which microscopic finding is expected in the area marked by the arrow?",
    "correct": "Trabeculae with empty lacunae",
    "wrong": [
     {
@@ -503,7 +563,7 @@
      "why": "These are seen in the late phase of Paget disease."
     }
    ],
-   "why": "Long-term corticosteroids and pain that becomes constant suggest osteonecrosis of the femoral head. The subchondral infarct is wedge-shaped and its dead bone has lacunae without osteocytes. The cartilage survives because synovial fluid nourishes it.",
+   "why": "The picture shows a pale, wedge-shaped area under the cartilage, with a gap where the subchondral bone has started to collapse. This is osteonecrosis from long-term corticosteroids. The dead bone has lacunae without osteocytes. The cartilage survives because synovial fluid nourishes it.",
    "key": "Steroids + hip pain + wedge infarct = osteonecrosis: empty lacunae, cartilage viable; later collapse and osteoarthritis.",
    "slides": [
     49,
@@ -515,7 +575,13 @@
     "pr-path2-p086-q98",
     "pr-path2-p012-q30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Cut surface of the resected femoral head"
+    }
+   ]
   },
   {
    "n": 18,
@@ -548,7 +614,7 @@
   },
   {
    "n": 19,
-   "stem": "A 9-year-old boy had an open tibial fracture one year ago. He now has leg pain and a skin opening that drains pus. The resected bone shows a dead fragment of the original cortex lying inside a shell of living new bone. What is the correct name of the dead fragment?",
+   "stem": "A 9-year-old boy had an open tibial fracture that was sutured without further treatment. One year later he has leg pain and a skin opening that drains pus. The resected bone is shown. What is the name of the piece of bone marked by the yellow arrow?",
    "correct": "Sequestrum",
    "wrong": [
     {
@@ -564,7 +630,7 @@
      "why": "This is a bony outgrowth at the margin of a joint with osteoarthritis."
     }
    ],
-   "why": "A draining sinus one year after an open fracture means chronic osteomyelitis. The infected cortex loses its blood supply and dies (sequestrum), and the lifted periosteum makes new bone around it (involucrum).",
+   "why": "The picture shows a dead piece of the original cortex (yellow arrow) lying inside a shell of living new bone (red arrow) with a drainage opening. This is chronic osteomyelitis. The infected cortex loses its blood supply and dies (sequestrum), and the lifted periosteum makes new bone around it (involucrum).",
    "key": "SEquestrum = SEparated dead bone; INVOLucrum = living bone that INVOLves (wraps) it.",
    "slides": [
     51,
@@ -574,11 +640,17 @@
    "past": [
     "pr-path2-p087-q101"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Resected bone"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 36-year-old man with treated pulmonary tuberculosis has months of back pain, weight loss and low-grade fever. MRI shows destruction of two neighboring thoracic vertebrae and the disc between them, with a psoas collection. How did the infection most likely reach the spine?",
+   "stem": "A 36-year-old man with treated pulmonary tuberculosis has months of back pain, weight loss and low-grade fever. The specimen shows the same spinal disease in another patient. How do the organisms usually reach the spine?",
    "correct": "Through the bloodstream",
    "wrong": [
     {
@@ -594,7 +666,7 @@
      "why": "Ascending urinary infection is not a route of spinal tuberculosis."
     }
    ],
-   "why": "Slow back pain, destruction across the disc and a psoas abscess are typical of tuberculous spondylitis (Pott disease). Mycobacterial bone infection is usually bloodborne; direct extension from the lung or nodes is less common.",
+   "why": "The specimen shows destruction of neighboring vertebral bodies and the disc between them, with a sharp forward bend (kyphosis) that presses on the cord. This is tuberculous spondylitis (Pott disease). Mycobacterial bone infection is usually bloodborne; direct extension from the lung or nodes is less common.",
    "key": "Pott disease: hematogenous spread, crosses the discs, psoas abscess, kyphosis.",
    "slides": [
     54,
@@ -605,8 +677,166 @@
     "pr-path2-p016-q55",
     "pr-path2-p016-q53"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Spine specimen, cut lengthwise"
+    }
+   ]
+  },
+  {
+   "stem": "The pictures show the numbered zones of a normal growth plate. In a newborn with short limbs and a small chest, the FGFR3 receptor is too active. Which zone is directly reduced and disorganized?",
+   "correct": "Zone 2, where cells multiply",
+   "wrong": [
+    {
+     "t": "Zone 1, where cells rest",
+     "why": "This is the reserve zone at the top, with few scattered chondrocytes."
+    },
+    {
+     "t": "Zone 3, where cells enlarge",
+     "why": "This is the hypertrophic zone. It suffers only because fewer cells arrive from zone 2."
+    },
+    {
+     "t": "Zone 4, where matrix mineralizes",
+     "why": "Mineralization fails in vitamin D deficiency, not from FGFR3 signaling."
+    }
+   ],
+   "why": "In zone 2 the chondrocytes form columns because they divide: this is the proliferation zone. Overactive FGFR3 suppresses their proliferation, so endochondral growth stops. This is the defect in thanatophoric dysplasia and, in a milder form, in achondroplasia.",
+   "key": "Growth plate order: reserve, proliferation, hypertrophy, mineralization, primary spongiosa. FGFR3 blocks proliferation.",
+   "slides": [
+    9,
+    10,
+    11,
+    18
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p008-q17"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Growth plate, upper part"
+    },
+    {
+     "f": "s011a",
+     "cap": "Growth plate, lower part"
+    }
+   ]
+  },
+  {
+   "stem": "An 80-year-old woman has lost 6 cm in height. Her vertebral body (right) is compared with a normal one (left). Which description fits the bone on the right?",
+   "correct": "Good mineral content but reduced mass",
+   "wrong": [
+    {
+     "t": "Excess osteoid with poor mineral content",
+     "why": "This is osteomalacia from vitamin D deficiency; the problem there is quality, not amount."
+    },
+    {
+     "t": "Dead trabeculae with many empty lacunae",
+     "why": "This is osteonecrosis, a wedge-shaped local infarct and not a general thinning."
+    },
+    {
+     "t": "Thick trabeculae with mosaic cement lines",
+     "why": "This is the late phase of Paget disease, with thickened and not thinned bone."
+    }
+   ],
+   "why": "The picture shows a vertebral body that has collapsed at both end plates, with thin and widely spaced trabeculae. This is osteoporosis with a compression fracture. The bone that remains is normally formed, but there is too little of it. Serum calcium, phosphorus and alkaline phosphatase are not diagnostic.",
+   "key": "Osteoporosis = too little normal bone; osteomalacia = enough matrix, too little mineral.",
+   "slides": [
+    25,
+    31,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p086-q99"
+   ],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Cut vertebral bodies: normal (left) and patient (right)"
+    }
+   ]
+  },
+  {
+   "stem": "A 61-year-old woman stopped menstruating at the age of 50. She breaks her hip in a simple fall. The bone near the fracture is shown. Her doctor starts an antibody that stops osteoclast activation in this disease. What does the antibody bind?",
+   "correct": "RANKL",
+   "wrong": [
+    {
+     "t": "OPG",
+     "why": "This is the natural decoy receptor that protects bone; blocking it would increase resorption."
+    },
+    {
+     "t": "M-CSF",
+     "why": "It is needed to form osteoclasts, but it is not the target of the drug used for this disease."
+    },
+    {
+     "t": "IL-1",
+     "why": "It rises after the loss of estrogen, but it is not the target of the drug used here."
+    }
+   ],
+   "why": "The picture shows very thin cortical bone and only small, isolated trabeculae in fatty marrow. This is high-turnover, postmenopausal osteoporosis. Denosumab is an anti-RANKL antibody: it prevents RANKL from activating RANK on osteoclast precursors.",
+   "key": "Denosumab = antibody against RANKL = copies the action of OPG.",
+   "slides": [
+    30,
+    32,
+    33
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p030-q96"
+   ],
+   "note": "",
+   "n": 23,
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Bone, H&E stain, low power"
+    }
+   ]
+  },
+  {
+   "stem": "A sample of cortical bone from a healthy 35-year-old man is shown. Compared with the bone found in a fetus or in a fresh callus, what is true of this bone?",
+   "correct": "It is made slowly and is strong",
+   "wrong": [
+    {
+     "t": "It is made rapidly and is weak",
+     "why": "This is woven bone, with its random collagen fibers."
+    },
+    {
+     "t": "It has more cells per unit area",
+     "why": "Woven bone is the more cellular type; here the osteocytes are few."
+    },
+    {
+     "t": "It is a sign of bone disease",
+     "why": "Woven bone in an adult is always abnormal; this pattern is the normal one."
+    }
+   ],
+   "why": "The picture shows collagen in parallel layers with few, small, evenly spaced osteocytes. This is lamellar bone, the normal mature bone of the adult skeleton.",
+   "key": "Lamellar = parallel, slow, few cells, normal in adults. Woven = random, rapid, many cells.",
+   "slides": [
+    4,
+    5
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p019-q63"
+   ],
+   "note": "",
+   "n": 24,
+   "pics": [
+    {
+     "f": "s005b",
+     "cap": "Bone, H&E stain"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 24
 }

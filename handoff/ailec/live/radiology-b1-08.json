@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 61-year-old smoker has lost 9 kg and coughs blood. His frontal chest X-ray shows a dense right upper zone. The lower edge of this opacity is formed by a raised minor fissure laterally and a rounded bulge near the hilum, giving an S-shaped curve. What does this appearance mean?",
+   "stem": "A 61-year-old smoker has lost 9 kg and coughs blood. His chest X-ray is shown. What does the appearance of the right upper zone mean?",
    "correct": "Right upper lobe collapse from a central mass",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Fibrosis can pull the fissure up, but it does not give the rounded bulge at the hilum."
     }
    ],
-   "why": "The raised minor fissure shows volume loss of the right upper lobe. The bulge at the hilum is the mass that blocks the bronchus. Together they make the S sign of Golden.",
+   "why": "The X-ray shows a dense right upper zone. Its lower edge is a raised minor fissure laterally and a rounded bulge near the hilum, so it looks like a reversed S. The raised fissure means volume loss, and the bulge is the mass that blocks the bronchus. This is the S sign of Golden.",
    "key": "S sign of Golden = right upper lobe collapse + obstructing central mass: think of lung cancer.",
    "slides": [
     5,
@@ -34,11 +34,17 @@
     "pr-rad1-p036-q28a",
     "pr-rad1-p036-q28b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 38-year-old woman with cough has a frontal chest X-ray that shows a blurred right heart border. The horizontal fissure cannot be seen in its normal place. On the lateral view there is a thin wedge of opacity with its base towards the sternum and its tip at the hilum. What is the diagnosis?",
+   "stem": "A 38-year-old woman has a chronic cough. On her frontal chest X-ray the right heart border is blurred and the horizontal fissure is not seen. Her lateral view is shown. What is the diagnosis?",
    "correct": "Right middle lobe collapse",
    "wrong": [
     {
@@ -54,7 +60,7 @@
      "why": "Pneumonia fills the lobe without making it thin; the fissures stay in their normal place."
     }
    ],
-   "why": "The middle lobe touches the right heart border, so its collapse blurs this border. On the lateral view it becomes a thin triangle with the base in front and the apex at the hilum, because the minor fissure moves down and the major fissure moves up.",
+   "why": "The lateral view shows a thin white wedge that runs from the hilum down to the front chest wall: base in front, apex at the hilum. The minor fissure has moved down and the major fissure up. The middle lobe touches the right heart border, so its collapse blurs this border.",
    "key": "Middle lobe collapse: lost right heart border + anterior-based triangle on the lateral view.",
    "slides": [
     17,
@@ -66,11 +72,23 @@
    "past": [
     "pr-rad1-p011-q29"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "Chest X-ray, lateral view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020a",
+     "cap": "Lateral view for comparison: normal position of the lobes and fissures"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 65-year-old man with a left hilar tumour has a chest X-ray showing a hazy opacity around the left hilum, the trachea pulled to the left, and a crescent of dark aerated lung between the aortic arch and the opacity. What is the name of this crescent sign?",
+   "stem": "A 65-year-old man has a left hilar tumour with collapse of a lobe. A close view of his chest X-ray is shown. The red dotted line marks the edge of a crescent of dark, aerated lung beside the aortic arch, and the star marks the opacity. What is this sign called?",
    "correct": "Luftsichel sign",
    "wrong": [
     {
@@ -86,7 +104,7 @@
      "why": "This is the curved upper edge of pleural fluid on an erect film."
     }
    ],
-   "why": "These are the features of left upper lobe collapse. The lower lobe overinflates to fill the space, and its superior segment reaches the apex. This aerated lung next to the aortic arch gives the Luftsichel (air crescent) sign.",
+   "why": "This is the Luftsichel (air crescent) sign of left upper lobe collapse. The left lower lobe overinflates to fill the space, and its superior segment reaches the apex and lies next to the aortic arch.",
    "key": "Luftsichel sign = left upper lobe collapse (overinflated lower lobe reaches the apex).",
    "slides": [
     9,
@@ -98,11 +116,17 @@
    "past": [
     "pr-rad1-p017-q50"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Close view of the left upper chest on a frontal X-ray"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 52-year-old man becomes breathless two days after an abdominal operation. His frontal chest X-ray shows a triangular opacity behind the heart on the left, with its apex at the hilum and its base on the medial part of the hemidiaphragm. The left hemidiaphragm is raised and the left heart border is still clear. What is the diagnosis?",
+   "stem": "A 52-year-old man becomes breathless two days after an abdominal operation. He has no fever. His chest X-ray is shown. Look carefully at the shadow of the heart. What is the diagnosis?",
    "correct": "Left lower lobe collapse",
    "wrong": [
     {
@@ -118,7 +142,7 @@
      "why": "The apparent diaphragm looks high with a lateral peak, but there is no triangle behind the heart."
     }
    ],
-   "why": "A collapsed lower lobe folds into a triangle behind the heart, from the hilum to the medial hemidiaphragm. The raised hemidiaphragm shows volume loss. The left heart border is clear because the lower lobe lies behind it and does not touch it.",
+   "why": "The X-ray shows a triangular opacity behind the heart, with its apex at the hilum and its base on the medial part of the hemidiaphragm. The left heart border is still seen, because the lower lobe lies behind the heart and does not touch this border.",
    "key": "Triangle behind the heart + raised hemidiaphragm = left lower lobe collapse.",
    "slides": [
     13,
@@ -129,11 +153,23 @@
    "past": [
     "pr-rad1-p020-q60"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s014b",
+     "cap": "The blue line is the edge of the collapsed lobe; the orange line is the left heart border"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 45-year-old woman is ventilated in intensive care and has thick secretions. Her oxygen level suddenly drops. The chest X-ray shows that the whole left hemithorax is white, and the trachea and heart are pulled to the left. Which mechanism best explains this lung collapse?",
+   "stem": "A 45-year-old woman is ventilated in intensive care and has thick secretions. Her oxygen level suddenly drops. Her chest X-ray is shown. Which mechanism best explains the change in the left lung?",
    "correct": "Resorptive atelectasis",
    "wrong": [
     {
@@ -149,7 +185,7 @@
      "why": "This comes from a space-occupying lesion that squeezes the lung, and it would push the mediastinum away."
     }
    ],
-   "why": "The shift is towards the white side, so the lung has lost volume. In a critically ill patient a mucous plug can block the bronchus completely, and the trapped air is then absorbed. This is resorptive (obstructive) atelectasis.",
+   "why": "The X-ray shows a white left hemithorax, and the heart and trachea are pulled to the left, so the lung has lost volume. In a critically ill patient a mucous plug can block the bronchus completely, and the trapped air is then absorbed. This is resorptive (obstructive) atelectasis.",
    "key": "Blocked airway (mucous plug, tumour, foreign body) = resorptive atelectasis; the mediastinum moves towards the white lung.",
    "slides": [
     21,
@@ -164,27 +200,33 @@
    "past": [
     "pr-rad1-p012-q31"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Portable chest X-ray"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 70-year-old woman with breast cancer has increasing breathlessness for 3 weeks. The right side of her chest is dull to percussion. Her chest X-ray shows a completely white right hemithorax, and the trachea and heart are displaced to the left. What is the most likely cause?",
+   "stem": "A 70-year-old woman with breast cancer has increasing breathlessness for 3 weeks. The left side of her chest is dull to percussion. Her chest X-ray is shown. What is the most likely cause?",
    "correct": "Massive pleural effusion",
    "wrong": [
     {
      "t": "Whole-lung atelectasis",
-     "why": "Loss of volume would pull the trachea and heart to the right, towards the white side."
-    },
-    {
-     "t": "Previous pneumonectomy",
-     "why": "The empty space slowly fills with fluid, but the mediastinum moves towards the operated side."
+     "why": "Loss of volume would pull the trachea and heart to the left, towards the white side."
     },
     {
      "t": "Whole-lung pneumonia",
      "why": "The lung is full but not larger, so the mediastinum usually stays central."
+    },
+    {
+     "t": "Previous pneumonectomy",
+     "why": "The empty space slowly fills with fluid, but the mediastinum moves towards the operated side."
     }
    ],
-   "why": "All four options can make one hemithorax white. The direction of the shift decides. A massive effusion takes up space, so it pushes the mediastinum to the opposite side.",
+   "why": "The X-ray shows a completely white left hemithorax with the heart pushed to the right. All four options can make one side white, and the direction of the shift decides. A massive effusion takes up space, so it pushes the mediastinum to the opposite side.",
    "key": "White hemithorax: shift away = effusion; shift towards = atelectasis or pneumonectomy; no shift = pneumonia.",
    "slides": [
     33,
@@ -197,11 +239,17 @@
     "pr-rad1-p012-q31",
     "pr-rad1-p024-q1"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Chest X-ray, erect AP view"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 58-year-old man with heart failure has mild breathlessness. On the frontal chest X-ray both lateral costophrenic angles are sharp. On the lateral view the posterior costophrenic angle is blunted. About how much pleural fluid is needed to give this finding?",
+   "stem": "A 58-year-old man with heart failure has mild breathlessness. His frontal and lateral chest X-rays are shown, and the arrow marks the only abnormal finding. About how much pleural fluid is needed to give this finding?",
    "correct": "75 mL",
    "wrong": [
     {
@@ -217,7 +265,7 @@
      "why": "At this volume the frontal view would already show clear blunting or a meniscus."
     }
    ],
-   "why": "In an erect patient fluid collects first in the posterior costophrenic angle, which is the deepest part. It is seen on the lateral view at about 75 mL. The frontal view becomes abnormal at about 300 mL.",
+   "why": "On the frontal view both lateral costophrenic angles are sharp. On the lateral view the arrow marks a blunted posterior costophrenic angle. Fluid collects first in this deepest part and is seen there at about 75 mL. The frontal view becomes abnormal at about 300 mL.",
    "key": "Lateral view 75 mL, frontal view 300 mL.",
    "slides": [
     39,
@@ -229,11 +277,17 @@
     "pr-rad1-p011-q30",
     "pr-rad2-p035-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Chest X-ray, frontal and lateral views"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 49-year-old woman with cirrhosis has a chest X-ray. The left hemidiaphragm looks raised, and its highest point lies more lateral than normal. The distance between the gastric bubble and the base of the aerated left lung is 4 cm (normal about 1 cm). What is the most likely explanation?",
+   "stem": "A 49-year-old woman with cirrhosis has the chest X-rays shown. The left hemidiaphragm looks high. The distance between the gas in the stomach and the base of the aerated left lung is 4 cm (normal about 1 cm). What is the most likely explanation?",
    "correct": "Fluid between the lung base and the diaphragm",
    "wrong": [
     {
@@ -249,7 +303,7 @@
      "why": "This is a dark band below the diaphragm and does not separate the stomach from the lung with a white shadow."
     }
    ],
-   "why": "This is a subpulmonic effusion. Fluid under the lung copies the shape of the diaphragm, so the diaphragm seems high with a lateral peak. On the left the gap between the stomach bubble and the lung is wide.",
+   "why": "This is a subpulmonic effusion. Fluid under the lung copies the shape of the diaphragm, so the left side looks high and its highest point lies more lateral than normal. The white gap between the stomach gas and the lung is too wide. On the lateral view the posterior angle is filled.",
    "key": "Subpulmonic effusion: peak of the 'diaphragm' moves laterally; on the left, stomach bubble to lung gap is more than 1 cm.",
    "slides": [
     45,
@@ -261,11 +315,21 @@
    "past": [
     "pr-rad1-p015-q43"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050b",
+     "cap": "Erect chest X-ray, frontal view"
+    },
+    {
+     "f": "s050a",
+     "cap": "Lateral view"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 72-year-old man is admitted with heart failure. His chest X-ray shows a smooth lens-shaped opacity in the right mid zone, in the line of the minor fissure, with pointed ends. After five days of diuretics it has disappeared. What was the opacity?",
+   "stem": "A 72-year-old man with previous heart surgery is admitted with heart failure. His chest X-ray is shown. After five days of diuretics the opacity in the right mid zone has disappeared. What was this opacity?",
    "correct": "Loculated pleural fluid",
    "wrong": [
     {
@@ -281,7 +345,7 @@
      "why": "This is a patchy opacity in a patient with fever, and it does not clear with diuretics alone."
     }
    ],
-   "why": "Fluid trapped in a fissure takes a lens shape and can look like a mass. It disappears when the heart failure is treated, so it is called a pseudotumour or vanishing tumour.",
+   "why": "The X-ray shows a smooth lens-shaped opacity with pointed ends in the line of the minor fissure. This is fluid trapped in the fissure. It can look like a mass but disappears when the heart failure is treated, so it is called a pseudotumour or vanishing tumour.",
    "key": "Lens shape in a fissure that vanishes with diuretics = pseudotumour (loculated effusion).",
    "slides": [
     29,
@@ -292,11 +356,17 @@
    "past": [
     "pr-rad1-p030-q16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s051a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 27-year-old man has had fever, a productive cough and right chest pain for three days. The frontal X-ray shows an opacity in the right lower zone with a straight upper edge, and the right heart border is lost. On the lateral view it fills a wedge between the two fissures, which are in normal position. What is the diagnosis?",
+   "stem": "A 27-year-old man has had fever, a productive cough and right chest pain for three days. His frontal and lateral chest X-rays are shown. What is the diagnosis?",
    "correct": "Middle lobe pneumonia",
    "wrong": [
     {
@@ -312,7 +382,7 @@
      "why": "This lies above the minor fissure, so the opacity would have a straight lower edge."
     }
    ],
-   "why": "Fever with a homogeneous opacity suggests lobar pneumonia. The lost right heart border and the straight upper edge at the minor fissure place it in the middle lobe. Normal fissure position means there is no volume loss.",
+   "why": "The frontal view shows an opacity in the right lower zone with a straight upper edge at the minor fissure. On the lateral view it fills the wedge between the two fissures, in front. The fissures are not pulled together, so there is no volume loss. With fever this is middle lobe pneumonia.",
    "key": "Lost right heart border = middle lobe; fissures in place = pneumonia, fissures moved = collapse.",
    "slides": [
     17,
@@ -324,7 +394,13 @@
     "pr-rad1-p027-q8",
     "pr-rad1-p009-q27"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Chest X-ray, frontal and lateral views"
+    }
+   ]
   },
   {
    "n": 11,
@@ -357,7 +433,7 @@
   },
   {
    "n": 12,
-   "stem": "A 5-year-old boy has had high fever and cough for two days. His chest X-ray shows a well-defined, ball-shaped opacity 4 cm wide in the right lung. There is no cavity and no pleural fluid. What is the most likely diagnosis?",
+   "stem": "A 5-year-old boy has had high fever and cough for two days. His chest X-ray is shown, and the arrows mark the abnormal area. What is the most likely diagnosis?",
    "correct": "Round pneumonia",
    "wrong": [
     {
@@ -373,7 +449,7 @@
      "why": "This is a ball inside a thin-walled upper lobe cavity, with air around it."
     }
    ],
-   "why": "In young children the collateral airways are not well developed, so infection stays as a ball and may look like a mass. It becomes uncommon after the age of eight.",
+   "why": "The arrows mark a ball-shaped opacity in the right lung. In young children the collateral airways are not well developed, so infection stays as a ball and may look like a mass. It becomes uncommon after the age of eight.",
    "key": "Child under 8 with fever and a round opacity: round pneumonia, not a tumour.",
    "slides": [
     27,
@@ -386,11 +462,17 @@
     "pr-rad1-p018-q53",
     "pr-rad1-p033-q22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Chest X-ray of a child, frontal view"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 48-year-old man with poor dental hygiene has had fever and foul-smelling sputum for two weeks. His chest X-ray shows a rounded thick-walled shadow in the left mid zone. Inside it there is a horizontal line, with a dark area above and a white area below. What is the most likely diagnosis?",
+   "stem": "A 48-year-old man with poor dental hygiene has had fever and foul-smelling sputum for two weeks. His chest X-ray is shown. What is the most likely diagnosis?",
    "correct": "Lung abscess",
    "wrong": [
     {
@@ -406,8 +488,8 @@
      "why": "This is a white, lens-shaped shadow without air inside it."
     }
    ],
-   "why": "A rounded cavity with a thick wall and an air-fluid level in a patient with fever and foul sputum is a lung abscess. The pus lies below and the air lies above.",
-   "key": "Round cavity + air-fluid level inside the lung = abscess.",
+   "why": "The X-ray shows a ring shadow in the left mid zone: a dark centre with a thick white wall, which is a cavity inside the lung. With fever and foul sputum this is a lung abscess. An air-fluid level is often seen inside it on an erect film.",
+   "key": "Thick-walled cavity inside the lung, often with an air-fluid level + fever = abscess.",
    "slides": [
     65,
     66,
@@ -418,27 +500,33 @@
     "pr-rad1-p015-q45",
     "pr-rad1-p033-q22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 23-year-old man was stabbed in the right chest. He is very breathless and his blood pressure is 80/50 mmHg. A chest X-ray taken on arrival shows a black right hemithorax without lung markings, a flattened and inverted right hemidiaphragm, and the heart displaced to the left. What is the diagnosis?",
+   "stem": "A 23-year-old man who was stabbed in the right chest is ventilated in intensive care. His oxygen level suddenly falls and his blood pressure is 80/50 mmHg. His chest X-ray is shown. What is the diagnosis?",
    "correct": "Tension pneumothorax",
    "wrong": [
     {
-     "t": "Simple pneumothorax",
-     "why": "In a simple pneumothorax the mediastinum usually does not shift."
+     "t": "Hydropneumothorax",
+     "why": "This shows a straight horizontal air-fluid level in the pleural space, which is not seen here."
     },
     {
-     "t": "Hydropneumothorax",
-     "why": "This shows a straight horizontal air-fluid level in the pleural space, which is not described."
+     "t": "Simple pneumothorax",
+     "why": "In a simple pneumothorax the mediastinum usually does not shift."
     },
     {
      "t": "Pneumomediastinum",
      "why": "This shows thin dark lines along the heart and great vessels, not one completely black side."
     }
    ],
-   "why": "No lung markings on one side means air in the pleural space. An inverted hemidiaphragm and shift of the heart to the opposite side show that the air is under pressure. With hypotension this needs decompression at once.",
+   "why": "The right side is very black without lung markings, the right hemidiaphragm is pushed down (inverted), and the heart is displaced to the left. This means air under pressure in the pleural space. With hypotension it needs decompression at once.",
    "key": "Pneumothorax + shift to the other side + inverted hemidiaphragm = tension.",
    "slides": [
     70,
@@ -450,11 +538,17 @@
     "pr-rad1-p025-q4",
     "pr-rad1-p035-q26"
    ],
-   "note": "In practice tension pneumothorax is a clinical diagnosis: decompress before imaging if the patient is unstable (ATLS)."
+   "note": "In practice tension pneumothorax is a clinical diagnosis: decompress before imaging if the patient is unstable (ATLS).",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Portable chest X-ray"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 31-year-old man is brought in after a motorcycle accident. The chest X-ray is taken while he lies on his back. No pleural line is seen, but the left costophrenic angle is much darker and reaches much lower than the right one. What does this finding suggest?",
+   "stem": "A 31-year-old man is brought in after a motorcycle accident. The chest X-ray shown is taken while he lies on his back. Compare the two costophrenic angles. What does the finding on the left suggest?",
    "correct": "Left pneumothorax",
    "wrong": [
     {
@@ -470,7 +564,7 @@
      "why": "This gives a white triangle behind the heart with a raised hemidiaphragm."
     }
    ],
-   "why": "In a supine patient pleural air rises to the front and collects at the lung base. The costophrenic angle becomes deep and very dark: this is the deep sulcus sign.",
+   "why": "The left costophrenic angle is much darker and reaches much lower than the right one. In a supine patient pleural air rises to the front and collects at the lung base. This is the deep sulcus sign, and a pleural line may not be seen.",
    "key": "Supine trauma film with a deep dark costophrenic angle = pneumothorax (deep sulcus sign).",
    "slides": [
     43,
@@ -481,11 +575,17 @@
     "pr-rad1-p017-q52",
     "pr-rad1-p036-q27"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s075a",
+     "cap": "Supine chest X-ray after trauma"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 19-year-old man has chest pain during a severe asthma attack. His chest X-ray shows thin dark lines beside the heart and the great vessels that continue up into the neck. The diaphragm can be followed as one unbroken line from right to left under the heart. Where is the abnormal air?",
+   "stem": "A 19-year-old man has chest pain during a severe asthma attack, and the skin of his neck feels crackling. His chest X-ray is shown. Look at the diaphragm below the heart. Where is the abnormal air?",
    "correct": "Mediastinum",
    "wrong": [
     {
@@ -501,7 +601,7 @@
      "why": "This air lies under the dome of the diaphragm on an erect film."
     }
    ],
-   "why": "A severe asthma attack can cause a pneumomediastinum. Air between the heart and the diaphragm makes the central part of the diaphragm visible: the continuous diaphragm sign. Air reaching the neck excludes the pericardium.",
+   "why": "The diaphragm can be followed as one unbroken line from right to left under the heart: the continuous diaphragm sign. Normally the heart hides the central part. Air in the mediastinum makes it visible, and it can go up into the neck. A severe asthma attack is a known cause.",
    "key": "Asthma + continuous diaphragm sign + air up to the neck = pneumomediastinum.",
    "slides": [
     77,
@@ -512,11 +612,23 @@
    "past": [
     "pr-rad1-p021-q63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s079a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s079b",
+     "cap": "Coronal CT: a thin black layer of air between the heart and the diaphragm"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 44-year-old man who takes ibuprofen every day has sudden severe upper abdominal pain, and his abdomen is rigid. An erect chest X-ray shows a thin black crescent between the liver and the right hemidiaphragm. The lungs are clear. What is the diagnosis?",
+   "stem": "A 44-year-old man who takes ibuprofen every day has sudden severe upper abdominal pain, and his abdomen is rigid. His erect chest X-ray is shown. What is the diagnosis?",
    "correct": "Pneumoperitoneum",
    "wrong": [
     {
@@ -532,7 +644,7 @@
      "why": "This would show an air-fluid level with fever for several days, not a sudden onset with a thin crescent."
     }
    ],
-   "why": "Air under the right hemidiaphragm on an erect film is free air in the peritoneal cavity. Regular NSAID use and a rigid abdomen suggest a perforated peptic ulcer.",
+   "why": "The X-ray shows dark crescents of air under the diaphragm, clearest on the right between the liver and the thin line of the hemidiaphragm. This is free air in the peritoneal cavity. Regular NSAID use and a rigid abdomen suggest a perforated peptic ulcer.",
    "key": "Black crescent under the diaphragm on an erect chest X-ray = perforated viscus.",
    "slides": [
     81
@@ -541,27 +653,33 @@
    "past": [
     "pr-rad1-p021-q63"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s081a",
+     "cap": "Erect chest X-ray"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 34-year-old driver is brought in after a high-speed road traffic accident. He has chest pain, and his blood pressure is 100/60 mmHg. The supine chest X-ray shows an upper mediastinum 11 cm wide with an unclear aortic outline. The lungs are normal. Which diagnosis must be considered first?",
+   "stem": "A 34-year-old driver is brought in after a high-speed road traffic accident. He has chest pain, and his blood pressure is 100/60 mmHg. The supine scout image is shown. The blue line measures 11 cm. Which diagnosis must be considered first?",
    "correct": "Traumatic aortic injury",
    "wrong": [
+    {
+     "t": "Mediastinal lipomatosis",
+     "why": "This is a harmless fat deposit; it can only be considered after an aortic injury has been excluded."
+    },
     {
      "t": "Mediastinal lymphoma",
      "why": "This also widens the mediastinum, but it grows over weeks and is not linked with trauma."
     },
     {
      "t": "Tension pneumothorax",
-     "why": "This shows a black hemithorax and a shifted mediastinum, not a wide one with normal lungs."
-    },
-    {
-     "t": "Mediastinal lipomatosis",
-     "why": "This is a harmless fat deposit; it can only be considered after an aortic injury has been excluded."
+     "why": "This shows a black hemithorax and a shifted mediastinum, not a wide mediastinum."
     }
    ],
-   "why": "A mediastinum wider than 8 cm on a supine film, or more than 25% of the chest width, is abnormal. After a high-speed accident the dangerous cause is injury of the aorta. Contrast CT confirms it.",
+   "why": "The blue line shows that the mediastinum is very wide. More than 8 cm on a supine film, or more than 25% of the chest width, is abnormal. After a high-speed accident the dangerous cause is injury of the aorta. Contrast CT confirms it.",
    "key": "Trauma + mediastinum > 8 cm on a supine film = aortic injury until proven otherwise.",
    "slides": [
     84,
@@ -574,11 +692,23 @@
     "pr-rad1-p037-q29",
     "pr-rad1-p034-q24"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s087a",
+     "cap": "CT scout image of the chest"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s087b",
+     "cap": "Contrast CT: the aorta is abnormal"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 60-year-old man with a renal tumour has a cough. His chest X-ray shows many well-defined round opacities of different sizes in both lungs and a widened mediastinum. He has no fever. What is the most likely diagnosis?",
+   "stem": "A 60-year-old man with a renal tumour has a cough and has lost weight. He has no fever. His chest X-ray is shown. What is the most likely diagnosis?",
    "correct": "Metastatic disease",
    "wrong": [
     {
@@ -594,7 +724,7 @@
      "why": "This is usually one mass, often with an irregular edge."
     }
    ],
-   "why": "Many well-defined round nodules in both lungs in a patient with a known cancer are typical of metastases. The wide mediastinum is due to enlarged lymph nodes.",
+   "why": "The X-ray shows many well-defined round opacities in both lungs and a widened mediastinum. In a patient with a known cancer this is typical of metastases. The wide mediastinum is due to enlarged lymph nodes.",
    "key": "Multiple round well-defined nodules ('cannonballs') = metastases.",
    "slides": [
     88
@@ -603,11 +733,17 @@
    "past": [
     "pr-rad1-p017-q50"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s088a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 63-year-old man had an open cholecystectomy yesterday. He takes shallow breaths because of pain. He has no fever. His chest X-ray shows two thin horizontal white bands just above the diaphragm. The rest of the film is normal. What is the most likely cause?",
+   "stem": "A 63-year-old man had an open cholecystectomy yesterday. He takes shallow breaths because of pain. He has no fever. The lower part of his chest X-ray is shown. What is the most likely cause of the findings?",
    "correct": "Linear atelectasis",
    "wrong": [
     {
@@ -623,7 +759,7 @@
      "why": "This is collapse of a whole lobe, with fissure shift and a raised hemidiaphragm."
     }
    ],
-   "why": "Patients who do not breathe deeply because of pain ('splinting') often get a very small degree of collapse. It is seen as thin bands near the bases, called linear, plate or discoid atelectasis.",
+   "why": "The X-ray shows thin white bands just above the diaphragm on both sides. Patients who do not breathe deeply because of pain ('splinting') often get a very small degree of collapse. It is called linear, plate or discoid atelectasis.",
    "key": "Post-operative patient, shallow breathing, thin basal bands = linear (plate-like) atelectasis.",
    "slides": [
     27,
@@ -631,8 +767,231 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Lower part of a frontal chest X-ray"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 20-year-old man has had high fever, shivering and right chest pain for two days. His chest X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Right upper lobe pneumonia",
+   "wrong": [
+    {
+     "t": "Right upper lobe collapse",
+     "why": "Collapse would pull the minor fissure up and the trachea to the right; here the lobe keeps its size."
+    },
+    {
+     "t": "Right middle lobe pneumonia",
+     "why": "This lies below the minor fissure, next to the right heart border."
+    },
+    {
+     "t": "Loculated pleural effusion",
+     "why": "Fluid in a fissure has a lens shape; it does not fill the whole upper zone."
+    }
+   ],
+   "why": "The X-ray shows an opacity that fills the right upper zone and stops at a straight lower edge, the minor fissure, which lies near its normal level. With fever this is lobar pneumonia of the right upper lobe.",
+   "key": "Upper zone opacity with a straight lower edge at the minor fissure = right upper lobe pneumonia; fissure pulled up = collapse.",
+   "slides": [
+    5,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p025-q3",
+    "pr-rad1-p031-q17"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 76-year-old man with a cardiac pacemaker has increasing breathlessness for two weeks. Breath sounds are absent at the left base. His erect chest X-ray is shown. What is the name of the sign formed by the upper edge of the left opacity?",
+   "correct": "Meniscus sign",
+   "wrong": [
+    {
+     "t": "Deep sulcus sign",
+     "why": "This is a dark, deep costophrenic angle in a supine patient with pneumothorax."
+    },
+    {
+     "t": "Luftsichel sign",
+     "why": "This is a dark crescent beside the aortic arch in left upper lobe collapse."
+    },
+    {
+     "t": "Golden S sign",
+     "why": "This is the curved edge in right upper lobe collapse caused by a central mass."
+    }
+   ],
+   "why": "The X-ray shows a white left lower chest that hides the hemidiaphragm. Its upper edge is curved and climbs higher along the chest wall. This is the meniscus sign of a pleural effusion on an erect film.",
+   "key": "Erect film: white base with a curved upper edge that climbs the chest wall = meniscus sign of pleural effusion.",
+   "slides": [
+    44
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p024-q1",
+    "pr-rad1-p015-q43"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Erect chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A tall 20-year-old man has sudden left chest pain while sitting in class. He is slightly breathless. His blood pressure is 124/78 mmHg and SpO2 is 95%. His chest X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Simple pneumothorax",
+   "wrong": [
+    {
+     "t": "Tension pneumothorax",
+     "why": "The heart would be pushed to the right, the hemidiaphragm inverted, and the patient usually unstable."
+    },
+    {
+     "t": "Hydropneumothorax",
+     "why": "This needs a straight horizontal fluid level in the pleural space, which is not seen."
+    },
+    {
+     "t": "Pneumomediastinum",
+     "why": "This gives thin dark lines beside the heart that go up into the neck, not a dark area beside the lung."
+    }
+   ],
+   "why": "The left side is dark and has no lung markings in its outer part, and the edge of the lung (visceral pleural line) is visible. The mediastinum is not pushed to the right and the blood pressure is normal, so this is a simple pneumothorax.",
+   "key": "Visceral pleural line + no markings beyond it + no mediastinal shift = simple pneumothorax.",
+   "slides": [
+    70,
+    71,
+    73
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p027-q7",
+    "pr-rad1-p036-q27"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Erect chest X-ray, PA view"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 40-year-old man has several rib fractures after a fall and is being ventilated. A few hours later his face and chest look swollen. His portable chest X-ray is shown. Look at the soft tissues outside the ribs. What is the diagnosis?",
+   "correct": "Subcutaneous emphysema",
+   "wrong": [
+    {
+     "t": "Pneumopericardium",
+     "why": "This air surrounds the heart and does not extend above the aorta and main pulmonary artery."
+    },
+    {
+     "t": "Pneumoperitoneum",
+     "why": "This air lies as a dark crescent under the diaphragm on an erect film."
+    },
+    {
+     "t": "Subpulmonic effusion",
+     "why": "This is fluid under the lung that looks like a high diaphragm; it does not change the chest wall."
+    }
+   ],
+   "why": "The X-ray shows black streaks of air in the soft tissues of the chest wall and the axilla, outside the ribs, clearest on the right. This is subcutaneous emphysema, for example after chest trauma.",
+   "key": "Black streaks in the soft tissues outside the ribs = subcutaneous emphysema.",
+   "slides": [
+    80
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s080a",
+     "cap": "Portable chest X-ray"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 50-year-old smoker has had a cough for 3 weeks and has lost weight. He has no fever. His frontal and lateral chest X-rays are shown. Which description of the abnormality is best?",
+   "correct": "Mass in the right lower lobe",
+   "wrong": [
+    {
+     "t": "Collapse of the right lower lobe",
+     "why": "This gives a triangle behind the heart with a raised hemidiaphragm, not a round shadow."
+    },
+    {
+     "t": "Fluid in the right minor fissure",
+     "why": "This gives a lens shape with pointed ends in the line of the fissure."
+    },
+    {
+     "t": "Pneumonia of the middle lobe",
+     "why": "This has a straight upper edge at the minor fissure, lies in front on the lateral view, and causes fever."
+    }
+   ],
+   "why": "The X-rays show a large round opacity in the right lower zone. On the lateral view it lies at the back, over the spine, which is the lower lobe. In a smoker with weight loss a lung cancer must be suspected, and CT is needed.",
+   "key": "Smoker + round opacity on chest X-ray = lung mass: do CT.",
+   "slides": [
+    82,
+    83
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p034-q23",
+    "pr-rad1-p035-q25"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s082a",
+     "cap": "Chest X-ray, frontal and lateral views"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 36-year-old man had a stab wound of the right chest two days ago. He is still breathless. The lower right part of his erect chest X-ray is shown. What is the diagnosis?",
+   "correct": "Hydropneumothorax",
+   "wrong": [
+    {
+     "t": "Pleural effusion alone",
+     "why": "Fluid alone has a curved upper edge (meniscus), not a straight horizontal line."
+    },
+    {
+     "t": "Simple pneumothorax",
+     "why": "Air alone gives no fluid level at the base."
+    },
+    {
+     "t": "Lung abscess cavity",
+     "why": "Its air-fluid level is short and lies inside a round thick-walled cavity in the lung."
+    }
+   ],
+   "why": "The X-ray shows a perfectly straight horizontal line that reaches the chest wall, with a dark area above and a white area below. A straight level in the pleural space means that both air and fluid are present.",
+   "key": "Curved upper edge = effusion; straight horizontal level across the pleural space = hydropneumothorax.",
+   "slides": [
+    44,
+    76
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p015-q45"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Lower right part of an erect chest X-ray"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 28-year-old man with epilepsy has right shoulder pain after a generalized convulsion. His arm is held in internal rotation. The AP X-ray shows a round humeral head shaped like a light bulb, standing away from the glenoid. What is the most likely diagnosis?",
+   "stem": "A 28-year-old man wakes on the floor of his room with left shoulder pain and does not remember what happened. He holds the arm across his chest in internal rotation. The AP X-ray is shown. What is the most likely diagnosis?",
    "correct": "Posterior shoulder dislocation",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This is typical of an elderly person after a fall, and a fracture line would be seen."
     }
    ],
-   "why": "Convulsions and electric shock are the classic causes of posterior dislocation. The humeral head is medially rotated, so it looks like an electric light bulb, and the glenoid looks empty. An axillary or lateral view is essential to confirm it.",
+   "why": "The X-ray shows a round humeral head shaped like a light bulb, standing away from the glenoid (the arrow marks the gap). This is the empty glenoid sign of posterior dislocation. Waking on the floor suggests a convulsion, which is its classic cause. An axillary or lateral view is essential to confirm it.",
    "key": "Seizure or electric shock + light bulb sign = posterior shoulder dislocation; get an axillary view.",
    "slides": [
     33,
@@ -33,11 +33,17 @@
     "b12-p084c",
     "sh-orthopaedic-surgery-06"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "X-ray of the shoulder, AP view"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 22-year-old football player has an anterior shoulder dislocation. Before reduction he cannot contract his deltoid muscle, and the skin over the outer shoulder is numb. Which nerve is injured?",
+   "stem": "A 22-year-old football player falls on his left arm and cannot move the shoulder. His X-ray before reduction is shown. Which nerve is most often injured in this injury and must be tested before and after reduction?",
    "correct": "Axillary nerve",
    "wrong": [
     {
@@ -53,21 +59,28 @@
      "why": "This supplies supraspinatus and infraspinatus and gives no numb area over the deltoid."
     }
    ],
-   "why": "The deltoid and the skin over it are supplied by the axillary nerve. It is the nerve most often injured in shoulder dislocation, because it runs close to the humeral head. It must be examined before and after reduction.",
+   "why": "The humeral head lies below the coracoid, medial to its socket: this is an anterior shoulder dislocation. The axillary nerve runs close to the humeral head and is the nerve most often injured. Test the deltoid and the skin over it, before and after reduction.",
    "key": "Shoulder dislocation: test the axillary nerve (deltoid and the skin over it).",
    "slides": [
     34,
+    35,
     45
    ],
    "tag": "asked",
    "past": [
     "b12-p072b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "X-ray of the left shoulder, AP view"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 40-year-old man has a spiral fracture at the junction of the middle and distal thirds of the humerus. Before any manipulation you examine the hand. Which finding would you most expect if the nerve at risk is injured?",
+   "stem": "A 40-year-old man falls on his arm. His X-ray is shown. Before any manipulation you examine the hand. Which finding would you most expect if the nerve at risk is injured?",
    "correct": "Weak extension of the wrist",
    "wrong": [
     {
@@ -83,7 +96,7 @@
      "why": "This is an axillary nerve sign, seen with shoulder dislocation or proximal humerus fracture."
     }
    ],
-   "why": "This is a Holstein-Lewis fracture. The radial nerve can be trapped or cut here as it passes through the intermuscular septum. Radial nerve injury gives wrist drop.",
+   "why": "The X-ray shows a spiral fracture at the junction of the middle and distal thirds of the humerus: a Holstein-Lewis fracture. The radial nerve can be trapped or cut here as it passes through the intermuscular septum. Radial nerve injury gives wrist drop.",
    "key": "Holstein-Lewis = distal-third spiral humerus fracture + radial nerve (wrist drop).",
    "slides": [
     51,
@@ -94,42 +107,60 @@
     "b12-p074c-386",
     "b12-p084b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "X-ray of the arm"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 30-year-old man is hit on the back of the forearm with an iron bar. X-ray of the forearm shows an angulated fracture of the proximal third of the ulna, and the report says \"radius not fractured\". Which associated injury must be looked for carefully?",
-   "correct": "Dislocation of the radial head",
+   "stem": "A 30-year-old man is hit on the back of the forearm with an iron bar. His X-ray of the elbow and forearm is shown. What is this injury called?",
+   "correct": "Monteggia fracture",
    "wrong": [
     {
-     "t": "Dislocation of the distal radioulnar joint",
-     "why": "This goes with a fracture of the lower radius (Galeazzi), not the upper ulna."
+     "t": "Galeazzi fracture",
+     "why": "This is a fracture of the lower third of the radius with dislocation of the distal radioulnar joint."
     },
     {
-     "t": "Rupture of the scapholunate ligament",
-     "why": "This is a wrist injury from a fall on the hand, not part of this fracture."
+     "t": "Nightstick fracture",
+     "why": "This is an isolated fracture of the ulnar shaft, with both radioulnar joints normal."
     },
     {
-     "t": "Fracture of the ulnar styloid process",
-     "why": "This often goes with a Colles fracture at the wrist."
+     "t": "Radial head fracture",
+     "why": "Here the radial head is out of place, but it is not broken."
     }
    ],
-   "why": "A proximal ulna fracture with radial head dislocation is a Monteggia fracture. The forearm bones act as a ring, so a break in one part often disturbs another. The dislocation is missed in about 25% of cases, so elbow X-rays are needed.",
+   "why": "The X-ray shows an angulated fracture of the ulna, and the radial head no longer points at the capitellum: it is dislocated. This combination is a Monteggia fracture. The dislocation is missed in about 25% of cases, so always check the line of the radial head. Treatment is ORIF.",
    "key": "Monteggia = proximal ulna fracture + radial head dislocation, often missed.",
    "slides": [
-    67,
     71,
+    72,
     73
    ],
    "tag": "asked",
    "past": [
     "b12-p074c-390"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s072a",
+     "cap": "X-ray of the elbow and forearm, lateral view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s072b",
+     "cap": "After plate fixation the radial head is back in line with the capitellum"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 35-year-old woman falls on her outstretched hand. X-ray shows a displaced fracture of the lower third of the radial shaft, and the distal radioulnar joint is dislocated. What is the correct treatment?",
+   "stem": "A 35-year-old woman falls on her outstretched hand and has pain and deformity just above the wrist. Her X-ray is shown. What is the correct treatment?",
    "correct": "Open reduction and internal fixation",
    "wrong": [
     {
@@ -145,21 +176,34 @@
      "why": "A collar and cuff gives no control of the radius or of the wrist joint."
     }
    ],
-   "why": "Radius fracture with distal radioulnar joint dislocation is a Galeazzi fracture. It is called a \"fracture of necessity\" because surgery is necessary. ORIF restores the radius, and then the joint can be reduced.",
+   "why": "The X-ray shows a displaced fracture of the lower third of the radius, and the distal radioulnar joint is disrupted. This is a Galeazzi fracture, called a \"fracture of necessity\" because surgery is necessary. ORIF restores the radius, and then the joint can be reduced.",
    "key": "Galeazzi = lower radius fracture + DRUJ dislocation = ORIF.",
    "slides": [
     70,
+    72,
     73
    ],
    "tag": "asked",
    "past": [
     "b12-p074c-387"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s072c",
+     "cap": "X-ray of the forearm and wrist"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s072d",
+     "cap": "After open reduction: plate on the radius and a wire across the joint"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 63-year-old woman slips and lands on her outstretched hand. The wrist has a dinner fork shape. X-ray shows a transverse fracture of the distal radius, and the distal fragment is displaced toward the back of the hand. What is this fracture called?",
+   "stem": "A 63-year-old woman slips and lands on her outstretched hand. A photograph and a lateral X-ray of her wrist are shown. What is this fracture called?",
    "correct": "Colles fracture",
    "wrong": [
     {
@@ -175,7 +219,7 @@
      "why": "This is a proximal ulna fracture with a radial head dislocation, near the elbow."
     }
    ],
-   "why": "The dinner fork deformity and the dorsal displacement identify a Colles fracture. It is the most common fracture in adults over 50 and follows a fall on the outstretched hand. Always check the median nerve and the ulnar styloid.",
+   "why": "The photograph shows the dinner fork shape. The X-ray shows a fracture of the distal radius with the distal fragment displaced toward the back of the hand. This is a Colles fracture, the most common fracture in adults over 50. Always check the median nerve and the ulnar styloid.",
    "key": "Distal radius: dorsal displacement = Colles; volar displacement = Smith.",
    "slides": [
     74,
@@ -188,28 +232,38 @@
     "b12-p074c-388",
     "b12-p074c-389"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s078a",
+     "cap": "Photograph of the wrist, side view"
+    },
+    {
+     "f": "s078b",
+     "cap": "X-ray of the wrist, lateral view"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 26-year-old man raises his forearm to protect his face from a stick. X-ray shows an isolated fracture of the ulnar shaft with 4 degrees of angulation and 10% displacement. The elbow and wrist joints are normal. What is the best treatment?",
-   "correct": "Immobilization in a splint",
+   "stem": "A 26-year-old man raises his forearm to protect his face from a stick. His X-ray is shown; the elbow X-ray is normal. What is this injury called?",
+   "correct": "Nightstick fracture",
    "wrong": [
     {
-     "t": "Open reduction with plate fixation",
-     "why": "This is for angulation over 10 degrees or displacement over 50%, which he does not have."
+     "t": "Galeazzi fracture",
+     "why": "This is a fracture of the lower radius with dislocation of the distal radioulnar joint; here the radius is intact."
     },
     {
-     "t": "Intramedullary nail of the ulna",
-     "why": "He has a minor, stable fracture that does not need surgical fixation."
+     "t": "Monteggia fracture",
+     "why": "This also breaks the ulna, but the radial head is dislocated, and his elbow is normal."
     },
     {
-     "t": "Closed reduction under sedation",
-     "why": "The bone is already in an acceptable position, so there is nothing to reduce."
+     "t": "Colles fracture",
+     "why": "This is a fracture of the distal radius after a fall on the outstretched hand."
     }
    ],
-   "why": "An isolated ulnar shaft fracture from a direct blow is a nightstick fracture. It is minimally displaced here, so a splint is enough. Surgery is considered when angulation is more than 10 degrees or displacement is more than 50%.",
-   "key": "Nightstick fracture: splint, unless angulation >10 degrees or displacement >50%, then ORIF.",
+   "why": "The arrows mark a fracture of the ulnar shaft, while the radius and the joints are normal. An isolated ulnar shaft fracture from a direct blow to the raised forearm is a nightstick fracture. A splint is enough if it is not displaced.",
+   "key": "Nightstick = isolated ulnar shaft fracture: splint; ORIF if angulation >10 degrees or displacement >50%.",
    "slides": [
     69
    ],
@@ -217,11 +271,17 @@
    "past": [
     "b12-p074c-385"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s069a",
+     "cap": "X-ray of the forearm and wrist"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 24-year-old cyclist falls on his shoulder. X-ray shows a displaced fracture of the middle third of the clavicle. The bone end pushes the skin up, and the skin over it is white and thin. The pulses and nerves are normal. What is the most appropriate management?",
+   "stem": "A 24-year-old cyclist falls on his left shoulder. A photograph of the shoulder and an X-ray are shown. The skin at the arrow is white and stretched. The pulses and nerves are normal. What is the most appropriate management?",
    "correct": "Operative reduction and fixation",
    "wrong": [
     {
@@ -237,22 +297,32 @@
      "why": "Waiting may let the bone break through the skin and give an open fracture."
     }
    ],
-   "why": "White, stretched skin is skin tenting, which means an impending open fracture. Tenting is an indication for surgery. Others are an open fracture, neurovascular injury, displacement of more than 100% and nonunion.",
+   "why": "The X-ray shows a displaced fracture of the middle third of the clavicle. The photograph shows the bone end pushing up the skin. This is skin tenting, an impending open fracture, and it is an indication for surgery. Others are an open fracture, neurovascular injury, displacement of more than 100% and nonunion.",
    "key": "Most clavicle fractures need a sling; skin tenting needs surgery.",
    "slides": [
+    26,
     27,
-    29,
     31
    ],
    "tag": "similar",
    "past": [
     "b12-p074b-383"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Photograph of the shoulder"
+    },
+    {
+     "f": "s026a",
+     "cap": "X-ray of the left clavicle"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 38-year-old woman falls on her hand and has pain over the lateral elbow. X-ray shows the radial head broken into many pieces. The elbow joint is not dislocated. How is this fracture classified?",
+   "stem": "A 38-year-old woman falls on her hand and has pain over the lateral elbow. The X-ray, with a drawing of the fracture above it, is shown. The elbow joint is not dislocated. How is this fracture classified?",
    "correct": "Mason type III",
    "wrong": [
     {
@@ -268,7 +338,7 @@
      "why": "Type IV is a radial head fracture together with a dislocated elbow."
     }
    ],
-   "why": "The Mason system is used for radial head fractures. Type III is a comminuted radial head. It is treated by fixation if possible or by radial head replacement.",
+   "why": "The picture shows a radial head broken into many pieces. In the Mason system, a comminuted radial head is type III. It is treated by fixation if possible or by radial head replacement.",
    "key": "Mason: I undisplaced, II displaced >2 mm, III comminuted, IV with elbow dislocation.",
    "slides": [
     62,
@@ -278,11 +348,17 @@
    "past": [
     "b12-p074b-384"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s062a",
+     "cap": "X-ray of the elbow with a drawing"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 72-year-old woman cannot stand after a fall at home. Hip X-ray shows a fracture line that runs completely across the femoral neck, and the head is only partially displaced. Which type is this in the usual classification of femoral neck fractures?",
+   "stem": "A 72-year-old woman cannot stand after a fall at home. The drawing shows the position of the bones on her hip X-ray. The fracture is complete, and the two bone ends no longer fit together exactly. Which type is this in the usual classification of these fractures?",
    "correct": "Garden III",
    "wrong": [
     {
@@ -298,7 +374,7 @@
      "why": "This is a complete fracture with full displacement of the head."
     }
    ],
-   "why": "Garden classification is used for femoral neck fractures. A complete fracture with partial displacement is type III. Types III and IV are unstable, and types I and II are stable.",
+   "why": "The drawing shows a complete fracture of the femoral neck in which the head is tilted but still touches the neck: partial displacement. This is Garden type III. Types III and IV are unstable, and types I and II are stable.",
    "key": "Garden: I incomplete, II complete undisplaced, III partly displaced, IV fully displaced.",
    "slides": [
     105,
@@ -308,11 +384,17 @@
    "past": [
     "b12-p074b-380"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s106a",
+     "cap": "Drawing of the upper femur"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A healthy 32-year-old man has a displaced intracapsular fracture of the femoral neck after a car crash two hours ago. He is stable and has no other injuries. What is the best treatment?",
+   "stem": "A healthy 32-year-old man has severe hip pain after a car crash two hours ago. He is stable and has no other injuries. His X-ray is shown. What is the best treatment?",
    "correct": "Urgent open reduction and fixation",
    "wrong": [
     {
@@ -328,9 +410,10 @@
      "why": "Non-operative care has a very limited role and leaves the fracture displaced."
     }
    ],
-   "why": "In a young patient the aim is to save the femoral head. Femoral neck fractures threaten its blood supply, so urgent ORIF (within 6 hours) with anatomical reduction is recommended. Replacement is for elderly patients, in whom fixation often fails.",
+   "why": "The X-ray shows a displaced fracture of the femoral neck: the shaft has moved up and the head has lost its contact with the neck. This threatens the blood supply of the head. In a young patient the aim is to save the head, so urgent ORIF (within 6 hours) is recommended. Replacement is for elderly patients.",
    "key": "Femoral neck fracture: young = urgent ORIF; elderly = usually replacement.",
    "slides": [
+    105,
     107,
     109,
     148
@@ -339,27 +422,33 @@
    "past": [
     "b12-p074b-380"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s105b",
+     "cap": "X-ray of the hip, AP view"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "An 80-year-old woman falls in the bathroom. Her right leg is short and externally rotated. X-ray shows a stable intertrochanteric fracture of the femur. Which operation is the standard choice for this fracture?",
+   "stem": "An 80-year-old woman falls in the bathroom. Her right leg is short and externally rotated, and she has a stable extracapsular hip fracture. The X-ray after her operation is shown. Which implant was used?",
    "correct": "Dynamic hip screw",
    "wrong": [
     {
      "t": "Reconstruction IM nail",
-     "why": "This is chosen for unstable or reverse oblique intertrochanteric fractures."
+     "why": "This rod lies inside the femoral canal; it is chosen for unstable or reverse oblique fractures."
     },
     {
      "t": "Hip hemiarthroplasty",
-     "why": "This is for displaced femoral neck (intracapsular) fractures in the elderly."
+     "why": "This replaces the femoral head with a metal ball; here the patient's own head is still present."
     },
     {
      "t": "Retrograde IM nail",
-     "why": "This enters from the knee and is used for distal femur fractures."
+     "why": "This enters from the knee and lies inside the shaft; it is used for distal femur fractures."
     }
    ],
-   "why": "A short, externally rotated leg is the typical sign of this fracture. The intertrochanteric area is extracapsular, so the head keeps its blood supply and the bone can be fixed. A stable pattern is treated with a dynamic hip screw.",
+   "why": "The X-ray shows a large lag screw in the femoral head joined to a plate on the outer side of the femur: a dynamic hip screw. It is the standard choice for a stable intertrochanteric fracture. The area is extracapsular, so the head keeps its blood supply and the bone can be fixed.",
    "key": "Intertrochanteric: stable = dynamic hip screw; unstable or reverse = IM nail.",
    "slides": [
     110,
@@ -370,11 +459,17 @@
    "past": [
     "pr-path2-p086-q99"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s112a",
+     "cap": "X-ray of the hip after surgery"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 29-year-old driver hits the dashboard with his knee. His right hip is flexed, adducted and internally rotated. X-ray shows a hip dislocation without a fracture. Why must the hip be reduced as an emergency?",
+   "stem": "A 29-year-old driver has severe pain in one hip after a high-speed crash. The thigh is fixed in abduction and external rotation. His pelvic X-ray is shown. Why must this injury be treated as an emergency?",
    "correct": "To lower the risk of avascular necrosis",
    "wrong": [
     {
@@ -390,7 +485,7 @@
      "why": "This follows crush injuries and fractures, not a dislocated hip."
     }
    ],
-   "why": "A flexed, adducted and internally rotated hip is a posterior dislocation. The dislocation stretches and compresses the vessels of the femoral head. Early closed reduction under anaesthesia restores flow and lowers the risk of AVN and later arthritis.",
+   "why": "On the left side of the picture the femoral head is out of its socket: a hip dislocation. Extreme external rotation with abduction means the anterior type; posterior dislocation is flexed, adducted and internally rotated. The vessels of the head are compressed, so early closed reduction lowers the risk of AVN and later arthritis.",
    "key": "Hip dislocation is an emergency: early closed reduction protects the femoral head from AVN.",
    "slides": [
     96,
@@ -398,11 +493,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s096a",
+     "cap": "X-ray of the pelvis, AP view"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 31-year-old man has a knee dislocation that is reduced in the emergency room. He now cannot dorsiflex his foot, and the top of the foot is numb. Which nerve is most likely injured?",
+   "stem": "A 31-year-old man has a severely deformed knee after a motorcycle crash. His X-ray before reduction is shown. Which nerve is injured most often with this injury and must be examined?",
    "correct": "Common peroneal nerve",
    "wrong": [
     {
@@ -411,14 +512,14 @@
     },
     {
      "t": "Femoral nerve",
-     "why": "It supplies the quadriceps, and injury would weaken knee extension."
+     "why": "It lies in front of the hip and thigh and supplies the quadriceps, so it is not the usual nerve at risk."
     },
     {
      "t": "Saphenous nerve",
-     "why": "It is only sensory, for the medial leg, so it cannot cause foot drop."
+     "why": "It is only a sensory nerve for the medial leg and is not the typical injury here."
     }
    ],
-   "why": "Foot drop with numbness on the top of the foot shows a common peroneal nerve injury. After knee dislocation, peroneal injury is much more common than tibial injury.",
+   "why": "The X-ray shows the tibia and femur out of line and overlapping, with the patella displaced: a knee dislocation. The common peroneal nerve is injured much more often than the tibial nerve. Look for foot drop and numbness on the top of the foot.",
    "key": "Knee dislocation: common peroneal nerve (foot drop) and popliteal artery are at risk.",
    "slides": [
     119
@@ -427,7 +528,13 @@
    "past": [
     "b12-p072d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s119a",
+     "cap": "X-ray of the knee, AP view"
+    }
+   ]
   },
   {
    "n": 15,
@@ -460,7 +567,7 @@
   },
   {
    "n": 16,
-   "stem": "A 44-year-old man twists his ankle on the stairs. X-ray shows a fracture of the fibula 5 cm above the syndesmosis, with widening of the ankle mortise. How is this fracture classified?",
+   "stem": "A 44-year-old man twists his ankle on the stairs. The drawing shows the level of the fracture line in his fibula; the short lines mark the syndesmosis. How is this fracture classified?",
    "correct": "Weber C",
    "wrong": [
     {
@@ -476,7 +583,7 @@
      "why": "Garden is the classification of femoral neck fractures, not the ankle."
     }
    ],
-   "why": "Weber (Danis-Weber) classification depends on the level of the fibula fracture. A fracture proximal to the syndesmosis is type C. Injury of the syndesmosis is an indication for surgery.",
+   "why": "In the drawing the fibula is broken above (proximal to) the syndesmosis, so this is Weber type C. The Weber (Danis-Weber) classification depends only on the level of the fibula fracture. Injury of the syndesmosis is an indication for surgery.",
    "key": "Weber: A below, B at, C above the syndesmosis.",
    "slides": [
     142,
@@ -487,11 +594,17 @@
     "b12-p074b-382",
     "pr-rad2-p004-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s142a",
+     "cap": "Drawing of the ankle, front view"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 20-year-old military recruit has had pain in the forefoot for two weeks since starting long marches. A tender lump is felt over the shaft of the second metatarsal. The first X-ray is normal. What is the most likely diagnosis?",
+   "stem": "A 20-year-old military recruit has had pain in the forefoot since he started long marches. The first X-ray was normal. A new X-ray five weeks later is shown. What is the most likely diagnosis?",
    "correct": "Stress fracture",
    "wrong": [
     {
@@ -507,7 +620,7 @@
      "why": "This is an incomplete fracture in a child's soft bone after a single injury."
     }
    ],
-   "why": "Repeated loading in a recruit or runner causes a march fracture, usually of the second metatarsal. The X-ray may be normal at first, while a bone scan already shows activity. Callus is seen after 4-6 weeks.",
+   "why": "The arrow marks a mass of callus around the shaft of the second metatarsal. Repeated loading in a recruit or runner causes a march (stress) fracture there. The X-ray may be normal at first, while a bone scan already shows activity; callus appears after 4-6 weeks.",
    "key": "Recruit or runner + second metatarsal pain + normal X-ray = march (stress) fracture.",
    "slides": [
     17,
@@ -518,7 +631,13 @@
     "b12-p063b",
     "b12-p061c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s147a",
+     "cap": "X-ray of the foot"
+    }
+   ]
   },
   {
    "n": 18,
@@ -552,7 +671,7 @@
   },
   {
    "n": 19,
-   "stem": "A 5-year-old girl falls from a swing on her forearm. X-ray shows a break in one cortex of the radius, while the opposite cortex is only bent and the periosteum is continuous. Which type of fracture is this?",
+   "stem": "A 5-year-old girl falls from a swing on her forearm. Her X-rays are shown, and the arrows mark the injury. The periosteum is still continuous. Which type of fracture is this?",
    "correct": "Greenstick fracture",
    "wrong": [
     {
@@ -568,7 +687,7 @@
      "why": "This happens in weak or diseased bone, often after minimal force."
     }
    ],
-   "why": "In a greenstick fracture the bone is not completely divided and the periosteum stays continuous. It happens in children, because their bones bend before they break.",
+   "why": "The X-rays show a break in one cortex of the distal radius, while the bone is bent and not completely divided. With the periosteum still continuous, this is a greenstick fracture. It happens in children, because their bones bend before they break.",
    "key": "Child + one cortex broken, the other bent = greenstick fracture.",
    "slides": [
     19
@@ -579,11 +698,17 @@
     "pr-rad2-p004-q6",
     "pr-path2-p008-q18"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "X-rays of the forearm and wrist, two views"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 23-year-old man has a closed fracture of the femoral shaft after a car crash. Two days later he becomes breathless and confused, with small petechiae on his chest. His oxygen saturation is 86% on room air. What is the most likely complication?",
+   "stem": "A 23-year-old man has a car crash. His X-ray on admission is shown, and he is waiting for surgery. Two days later he becomes breathless and confused, with small petechiae on his chest. His oxygen saturation is 86% on room air. What is the most likely complication?",
    "correct": "Fat embolism",
    "wrong": [
     {
@@ -599,9 +724,10 @@
      "why": "This gives breathlessness soon after the injury, without a rash or confusion."
     }
    ],
-   "why": "The femur has a large marrow cavity, so a shaft fracture sends fat droplets to the lungs. Breathlessness, confusion and petechiae one to three days after a long bone fracture is the classic picture. It can progress to ARDS.",
+   "why": "The X-ray shows a displaced fracture of the femoral shaft. The femur has a large marrow cavity, so this fracture sends fat droplets to the lungs. Breathlessness, confusion and petechiae one to three days after a long bone fracture is the classic picture. It can progress to ARDS.",
    "key": "Long bone fracture + day 1-3 + hypoxia, confusion, petechiae = fat embolism.",
    "slides": [
+    114,
     116,
     148
    ],
@@ -609,8 +735,233 @@
    "past": [
     "pr-path1-p005-q11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s114a",
+     "cap": "X-ray of the thigh"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 17-year-old boy falls on his outstretched hand during a football match. His elbow is swollen and deformed. A lateral X-ray is shown. What is the diagnosis?",
+   "correct": "Posterior elbow dislocation",
+   "wrong": [
+    {
+     "t": "Anterior elbow dislocation",
+     "why": "Here the forearm bones would lie in front of the humerus, after a direct blow to a flexed elbow."
+    },
+    {
+     "t": "Olecranon fracture",
+     "why": "The olecranon would show a fracture line; here the bones are whole but out of place."
+    },
+    {
+     "t": "Radial head fracture",
+     "why": "The radial head has no fracture line, and this alone would not separate the ulna from the humerus."
+    }
+   ],
+   "why": "The X-ray shows the radius and ulna behind the lower end of the humerus, with no contact between the joint surfaces. Posterior dislocation is the most common elbow dislocation, usually in people aged 10-20 during sport. Check nerves and vessels before and after closed reduction.",
+   "key": "Elbow dislocation: usually posterior, fall on the hand; reduce under sedation, splint at 90 degrees.",
+   "slides": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p077c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "X-ray of the elbow, lateral view"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 45-year-old man falls directly onto his knee. There is a gap in front of the knee, and he cannot raise his straight leg against gravity. A lateral X-ray is shown. What is the best treatment?",
+   "correct": "Open reduction and fixation",
+   "wrong": [
+    {
+     "t": "Knee brace and early walking",
+     "why": "This is right only when he can raise the straight leg, because the extensor mechanism is then intact."
+    },
+    {
+     "t": "Closed reduction and cast",
+     "why": "The quadriceps keeps pulling the pieces apart, so a cast cannot hold them."
+    },
+    {
+     "t": "Retrograde femoral nail",
+     "why": "This fixes a fracture of the distal femur, which is normal in this X-ray."
+    }
+   ],
+   "why": "The X-ray shows the patella broken into several separated pieces. He cannot do a straight leg raise, so the extensor mechanism has failed. This is the indication for ORIF.",
+   "key": "Patella fracture: straight leg raise lost = ORIF; still possible = brace.",
+   "slides": [
+    120,
+    121
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s120a",
+     "cap": "X-ray of the knee, lateral view"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 39-year-old woman is hit on the side of the knee by a car. The knee is swollen and she cannot stand on the leg. A coronal CT image of her knee is shown. Which injury does it show?",
+   "correct": "Tibial plateau fracture",
+   "wrong": [
+    {
+     "t": "Tibial pilon fracture",
+     "why": "This is at the lower end of the tibia and enters the ankle joint, not the knee."
+    },
+    {
+     "t": "Distal femur fracture",
+     "why": "The femur above the joint is intact in this image."
+    },
+    {
+     "t": "Knee joint dislocation",
+     "why": "The femur and the tibia are still in line with each other."
+    }
+   ],
+   "why": "The CT shows a split through one side of the upper tibia, with small sunken pieces at the joint surface. This is a tibial plateau fracture. Examine the peroneal nerve and the vessels, and watch for compartment syndrome. ORIF is used for instability or a joint step of more than 5 mm.",
+   "key": "Tibial plateau fracture: CT for planning, watch for compartment syndrome and peroneal nerve injury.",
+   "slides": [
+    123,
+    124,
+    125,
+    127
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s124a",
+     "cap": "CT of the knee, coronal view"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 50-year-old woman twists her left ankle on a wet floor. The skin is intact and the pulses are normal. Her X-ray is shown. What is the best definitive treatment?",
+   "correct": "Open reduction and fixation",
+   "wrong": [
+    {
+     "t": "Below-knee cast for six weeks",
+     "why": "This is for a stable fracture of one malleolus that is not displaced."
+    },
+    {
+     "t": "Elastic bandage and walking",
+     "why": "This is for a ligament sprain without a fracture."
+    },
+    {
+     "t": "Splint and review in one month",
+     "why": "A splint is only the first step until the soft tissues are ready for surgery."
+    }
+   ],
+   "why": "The X-ray shows fractures of both the medial malleolus and the fibula: a bimalleolar fracture. The ankle is unstable, so this is an indication for surgery. Other indications are trimalleolar, displaced and open fractures and syndesmotic injury.",
+   "key": "Bimalleolar, trimalleolar, displaced, open or syndesmotic ankle injury = surgery.",
+   "slides": [
+    135,
+    143,
+    144
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s144a",
+     "cap": "X-ray of the ankle, AP view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s144b",
+     "cap": "The same ankle after fixation"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 33-year-old builder falls from a roof and lands on his feet. He has severe pain in one heel. The X-ray of the foot is shown. Which other region should also be examined and imaged for a fracture caused by the same force?",
+   "correct": "The spine",
+   "wrong": [
+    {
+     "t": "The elbow",
+     "why": "This is injured by a fall on the outstretched hand, not by landing on the feet."
+    },
+    {
+     "t": "The clavicle",
+     "why": "This usually breaks after a fall on the shoulder."
+    },
+    {
+     "t": "The skull",
+     "why": "Landing on the feet sends the force up the legs; the head is not the typical linked site."
+    }
+   ],
+   "why": "The X-ray shows a fracture of the calcaneus. Talus and calcaneus fractures come from a strong axial load. The same force travels up the leg, so fractures of the spine, hip and pelvis must be ruled out.",
+   "key": "Calcaneus fracture after a fall from height: always look at the spine, hip and pelvis.",
+   "slides": [
+    145
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s145a",
+     "cap": "X-ray of the foot, lateral view"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 36-year-old motorcyclist is brought in after a crash. Pulse is 128/min and blood pressure 86/50 mmHg. There is blood at the tip of the urethra. His pelvic X-ray is shown. What does it show?",
+   "correct": "Wide pubic symphysis",
+   "wrong": [
+    {
+     "t": "Femoral neck fracture",
+     "why": "Both femoral necks are continuous in this X-ray."
+    },
+    {
+     "t": "Dislocated hip joint",
+     "why": "Both femoral heads lie in their sockets."
+    },
+    {
+     "t": "Avulsed iliac spine",
+     "why": "This is a small stable injury in young athletes and would not cause shock."
+    }
+   ],
+   "why": "The X-ray shows a wide gap between the two pubic bones, so the pelvic ring is open in front. When the ring is broken in two places the injury is unstable. It can cause major bleeding and injury of the bladder and urethra. Fluid resuscitation comes first.",
+   "key": "Open pelvic ring = unstable: think of bleeding, bladder and urethra; resuscitate first.",
+   "slides": [
+    85,
+    88,
+    89,
+    92,
+    95
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s088a",
+     "cap": "X-ray of the pelvis, AP view"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

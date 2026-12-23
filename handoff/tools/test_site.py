@@ -325,6 +325,35 @@ try:
                 p2.screenshot(path=f'{SHOTS}/v2_{name}_{w}.png')
                 if name == 'home': p2.evaluate("document.querySelector('.shb').scrollIntoView({block:'center'})"); p2.wait_for_timeout(200); p2.screenshot(path=f'{SHOTS}/v2_cards_{w}.png')
             c2.close()
+        # slide pictures in the AI questions
+        PQ = [q for q in LEC['q'] if q.get('fig')]
+        ok('AI picture questions exist', len(PQ) > 200, len(PQ))
+        miss = [f['src'] for q in LEC['q'] for f in (q.get('fig') or []) + (q.get('fa') or []) if not os.path.exists(os.path.join(ROOT, 'out/site', f['src']))]
+        ok('every AI picture file is there', not miss, miss[:3])
+        ok('picture text does not tell the answer', all(f['alt'] == 'Picture for this question' for q in PQ for f in q['fig']))
+        lid = PQ[0]['lid']; k = [q['i'] for q in LEC['q'] if q['lid'] == lid].index(PQ[0]['i'])
+        def pic_ok(page): return page.wait_for_function("[...document.querySelectorAll('.figs img')].length&&[...document.querySelectorAll('.figs img')].every(i=>i.complete&&i.naturalWidth>50)", timeout=15000)
+        c3 = br.new_context(viewport={'width': 834, 'height': 1100}); p3 = c3.new_page()
+        p3.goto(BASE + '#ai-l-' + lid); p3.wait_for_selector('.opt')
+        for _ in range(k): p3.keyboard.press('ArrowRight'); p3.wait_for_timeout(60)
+        pic_ok(p3); ok('AI picture loads', True)
+        p3.locator('.zoom').first.click(); ok('picture enlarges', p3.locator('dialog.lb').count() == 1)
+        p3.keyboard.press('2'); p3.keyboard.press('Escape'); p3.wait_for_timeout(150)
+        ok('closing the picture returns to the question', p3.locator('dialog.lb').count() == 0 and p3.locator('.opt[aria-checked=true]').count() == 0)
+        c3.close()
+        # the claude.ai copy has no single picture files: the bundle of the rotation must be used
+        c4 = br.new_context(viewport={'width': 834, 'height': 1100}); p4 = c4.new_page()
+        p4.route('**/assets/lec/**', lambda r: r.fulfill(status=404, body=''))
+        p4.route('**/data/pics-*.js', lambda r: r.fulfill(path=os.path.join(ROOT, 'out/packs', r.request.url.split('/')[-1].split('?')[0]), content_type='text/javascript'))
+        seen = {}
+        for q in PQ: seen.setdefault(q['r'], q)
+        for r_, q in seen.items():
+            k = [x['i'] for x in LEC['q'] if x['lid'] == q['lid']].index(q['i'])
+            p4.goto(BASE + '#ai-l-' + q['lid']); p4.wait_for_selector('.opt'); p4.fill('#jmp', str(k + 1)); p4.press('#jmp', 'Enter')
+            try: pic_ok(p4); good = True
+            except Exception: good = False
+            ok('bundled picture shows: ' + r_, good)
+        c4.close()
         ctx.close(); br.close()
 finally:
     srv.terminate()

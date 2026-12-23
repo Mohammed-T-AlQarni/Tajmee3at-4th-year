@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 58-year-old man who smokes has had a blocked feeling and reduced hearing in his right ear for 4 months. He has no pain or fever. The right drum is dull with an amber fluid level behind it. The left ear is normal. What is the most appropriate next step?",
+   "stem": "A 58-year-old man who smokes has had a blocked feeling and reduced hearing in his left ear for 4 months. He has no pain or fever. The right ear is normal. Otoscopy of the left ear is shown. What is the most appropriate next step?",
    "correct": "Fibreoptic nasopharyngoscopy",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Waiting is reasonable for a child after a cold, but in an adult with one-sided effusion it may delay a cancer diagnosis."
     }
    ],
-   "why": "This is otitis media with effusion: fluid without signs of acute infection. In an adult with a one-sided effusion, a nasopharyngeal mass blocking the Eustachian tube must be excluded. The nasopharynx is examined with a fibreoptic scope before treating the ear itself.",
+   "why": "The drum is intact with amber fluid behind it and no redness or bulging, so this is otitis media with effusion. In an adult with a one-sided effusion, a nasopharyngeal mass blocking the Eustachian tube must be excluded. The nasopharynx is examined with a fibreoptic scope before treating the ear itself.",
    "key": "Adult + unilateral middle ear effusion = look at the nasopharynx to exclude cancer.",
    "slides": [
     18,
@@ -32,11 +32,17 @@
     "b3-p113a",
     "b3-p113b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Otoscopy, left ear"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 41-year-old woman has had scanty, foul-smelling discharge from her left ear for a year, with worsening hearing and recent vertigo. Otoscopy shows a marginal perforation in the upper part of the drum filled with white keratin debris. What is the best management plan?",
+   "stem": "A 41-year-old woman has had scanty, foul-smelling discharge from one ear for a year, with worsening hearing and recent vertigo. Otoscopy of this ear is shown. What is the best management plan?",
    "correct": "CT scan, then tympano-mastoidectomy",
    "wrong": [
     {
@@ -52,7 +58,7 @@
      "why": "A hearing aid treats the symptom and leaves a lesion that can cause facial palsy or a brain abscess."
     }
    ],
-   "why": "Scanty foul discharge, a marginal perforation and keratin debris mean cholesteatoma, the dangerous ear. Vertigo suggests erosion into the inner ear. Imaging shows the extent and complications and helps plan surgery, and the definitive treatment is tympano-mastoidectomy.",
+   "why": "Otoscopy shows a perforated drum with a white mass of keratin debris in its upper part. With scanty foul discharge this is cholesteatoma, the dangerous ear. Vertigo suggests erosion into the inner ear. Imaging shows the extent and complications, and the definitive treatment is tympano-mastoidectomy.",
    "key": "Scanty foul discharge + marginal perforation + keratin = cholesteatoma: image it and operate.",
    "slides": [
     27,
@@ -63,11 +69,17 @@
    "past": [
     "b3-p112d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Otoscopy"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 26-year-old man has had repeated copious purulent discharge from his right ear for 5 months, usually after swimming. Otoscopy shows a central perforation of the drum with moist mucosa and no keratin. There is no vertigo and the face moves normally. What is the best initial treatment?",
+   "stem": "A 26-year-old man has had repeated copious purulent discharge from his right ear for 5 months, usually after swimming. There is no vertigo and the face moves normally. Otoscopy of the right ear is shown. What is the best initial treatment?",
    "correct": "Water precautions and antibiotic ear drops",
    "wrong": [
     {
@@ -83,7 +95,7 @@
      "why": "The drum already has a hole, so a tube adds nothing. It is used for effusion behind an intact drum."
     }
    ],
-   "why": "Discharge for more than 3 months through a central perforation, copious and without keratin, is the safe type of chronic suppurative otitis media. First treat it medically: keep the ear dry, give antibiotics (drops or oral) and treat related ENT disease. The perforation can later be closed by tympanoplasty.",
+   "why": "Otoscopy shows a perforation in the central part of the drum, with a rim of drum left around it and no keratin. With copious discharge for more than 3 months this is the safe type of chronic suppurative otitis media. First treat it medically: keep the ear dry, give antibiotics (drops or oral) and treat related ENT disease. The perforation can later be closed by tympanoplasty.",
    "key": "Safe ear = central perforation + copious discharge: keep it dry and give drops first.",
    "slides": [
     26,
@@ -93,11 +105,17 @@
    "past": [
     "b3-p112d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027b",
+     "cap": "Otoscopy, right ear"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 30-year-old man was slapped on his right ear. He has mild hearing loss on that side, and otoscopy shows a perforation of the right drum. The left ear is normal. Which tuning fork result is expected?",
+   "stem": "A 30-year-old man has had reduced hearing in his right ear since repeated ear infections in childhood. The ear is dry now and the left ear is normal. Otoscopy of the right ear is shown. Which tuning fork result is expected?",
    "correct": "Rinne negative on the right, Weber to the right",
    "wrong": [
     {
@@ -113,9 +131,10 @@
      "why": "This is a normal result, or equal hearing on both sides."
     }
    ],
-   "why": "A drum perforation causes conductive hearing loss. Bone conduction becomes better than air conduction, which is a negative Rinne. In conductive loss the Weber sound goes to the diseased ear; in sensorineural loss it goes to the healthy ear.",
+   "why": "Otoscopy shows a large perforation: the middle ear and ossicles are seen directly. A drum perforation causes conductive hearing loss. Bone conduction becomes better than air conduction, which is a negative Rinne. In conductive loss the Weber sound goes to the diseased ear.",
    "key": "Conductive loss: Rinne negative, Weber to the bad ear. Sensorineural: Weber to the good ear.",
    "slides": [
+    14,
     34,
     35
    ],
@@ -124,7 +143,13 @@
     "b3-p112a",
     "sh-ent-02"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Otoscopy, right ear"
+    }
+   ]
   },
   {
    "n": 5,
@@ -160,23 +185,23 @@
   },
   {
    "n": 6,
-   "stem": "A 60-year-old woman has gradual hearing loss and ringing in her left ear for one year, and she feels unsteady. Both drums are normal. Audiometry shows moderate sensorineural loss on the left and normal hearing on the right. Which investigation should be done next?",
+   "stem": "A 60-year-old woman has gradual hearing loss and ringing in one ear for a year, and she feels unsteady. Both drums are normal. Her pure tone audiogram is shown. Which investigation should be done next?",
    "correct": "MRI of the internal auditory canals",
    "wrong": [
+    {
+     "t": "Otoacoustic emission testing",
+     "why": "This tests outer hair cell function and is used for newborn screening. It cannot show a tumour."
+    },
     {
      "t": "CT scan of the temporal bones",
      "why": "CT shows bone well and is used for cholesteatoma. It is poor for small tumours of the nerve."
     },
     {
      "t": "Tympanometry with acoustic reflexes",
-     "why": "This tests the middle ear, which is normal here: the drums look normal and the loss is sensorineural."
-    },
-    {
-     "t": "Otoacoustic emission testing",
-     "why": "This tests outer hair cell function and is used for newborn screening. It cannot show a tumour."
+     "why": "This tests the middle ear, which is normal here: the drums look normal and there is no air-bone gap."
     }
    ],
-   "why": "One-sided or asymmetrical sensorineural hearing loss with tinnitus and imbalance suggests vestibular schwannoma until excluded. MRI is the diagnostic test. Most of these tumours are unilateral; bilateral tumours are diagnostic of NF-2.",
+   "why": "The audiogram shows normal hearing on the right and a sensorineural loss on the left, worse at high frequencies, with air and bone conduction falling together. Asymmetrical sensorineural loss with tinnitus and imbalance suggests vestibular schwannoma until excluded. MRI is the diagnostic test.",
    "key": "Asymmetrical sensorineural loss + tinnitus = MRI for vestibular schwannoma.",
    "slides": [
     49,
@@ -186,11 +211,17 @@
    "past": [
     "b3-p112b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s049a",
+     "cap": "Pure tone audiogram, both ears"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 14-month-old girl has had a cold for 4 days. Today she has a temperature of 39.4 °C, cries and pulls her left ear. The left drum is red and bulging. She has no drug allergy and has taken no antibiotics recently. Which drug is the first choice?",
+   "stem": "A 14-month-old girl has had a cold for 4 days. Today she has a temperature of 39.4 °C, cries and pulls her left ear. Otoscopy is shown. She has no drug allergy and has taken no antibiotics recently. Which drug is the first choice?",
    "correct": "High-dose amoxicillin",
    "wrong": [
     {
@@ -206,7 +237,7 @@
      "why": "It is not a first-line drug for acute otitis media because resistance is common."
     }
    ],
-   "why": "Fever, ear pulling and a red bulging drum after a cold mean acute otitis media. She needs an oral antibiotic now because she is under 2 years old and has a high fever. The first line is high-dose amoxicillin, which covers the usual bacteria: S. pneumoniae, H. influenzae and M. catarrhalis.",
+   "why": "Otoscopy shows a red drum with dilated vessels and a level of pus behind it: acute otitis media. She needs an oral antibiotic now because she is under 2 years old and has a high fever. The first line is high-dose amoxicillin, which covers the usual bacteria: S. pneumoniae, H. influenzae and M. catarrhalis.",
    "key": "Acute otitis media: high-dose amoxicillin first, amoxicillin-clavulanate second.",
    "slides": [
     23
@@ -217,7 +248,19 @@
     "b3-p113c",
     "b3-p116b-6"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Otoscopy"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s023b",
+     "cap": "Another ear with the same disease: labelled thick bulging drum, dilated vessels and pus behind it"
+    }
+   ]
   },
   {
    "n": 8,
@@ -278,7 +321,7 @@
   },
   {
    "n": 10,
-   "stem": "A 70-year-old man with poorly controlled diabetes has had severe deep right ear pain for 3 weeks, worse at night. Ear drops did not help. The canal has discharge and granulation tissue, and his ESR is 90 mm/h. The drum is intact. What is the most likely diagnosis?",
+   "stem": "A 70-year-old man with poorly controlled diabetes has had severe deep ear pain for 3 weeks, worse at night. Ear drops did not help. His ESR is 90 mm/h and the drum is intact. The ear canal is shown. What is the most likely diagnosis?",
    "correct": "Necrotizing otitis externa",
    "wrong": [
     {
@@ -294,7 +337,7 @@
      "why": "This gives painful blisters on the auricle or canal with facial weakness, not granulations."
     }
    ],
-   "why": "A diabetic patient with deep ear pain that is worse at night and granulations in the canal has necrotizing (malignant) otitis externa. It is osteomyelitis of the skull base, not a cancer. The cause is Pseudomonas aeruginosa and the ESR is high.",
+   "why": "The picture shows red granulation tissue in the ear canal. In a diabetic patient with deep ear pain that is worse at night and a high ESR, this is necrotizing (malignant) otitis externa. It is osteomyelitis of the skull base, not a cancer. The cause is Pseudomonas aeruginosa.",
    "key": "Diabetic + deep night ear pain + canal granulations = malignant otitis externa (Pseudomonas).",
    "slides": [
     20,
@@ -306,7 +349,13 @@
     "sh-ent-12",
     "sh-ent-14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "View of the ear canal"
+    }
+   ]
   },
   {
    "n": 11,
@@ -340,7 +389,7 @@
   },
   {
    "n": 12,
-   "stem": "A 52-year-old woman has sudden spinning for less than a minute each time she rolls over in bed or looks up. Between attacks she is well, with normal hearing and no ringing. The Dix-Hallpike test on the right causes vertigo and nystagmus. What is the best treatment?",
+   "stem": "A 52-year-old woman has sudden spinning for less than a minute each time she rolls over in bed or looks up. Between attacks she is well, with normal hearing and no ringing. The bedside test shown causes vertigo and nystagmus on the right side. What is the best treatment?",
    "correct": "Canalith repositioning (Epley) manoeuvre",
    "wrong": [
     {
@@ -356,7 +405,7 @@
      "why": "Surgery is not needed for a condition that a bedside manoeuvre can cure."
     }
    ],
-   "why": "Short attacks set off by head movement with a positive Dix-Hallpike test mean BPPV, the commonest cause of vestibular dizziness. The cause is loose otoconia floating in a semicircular canal, usually the posterior one. The Epley manoeuvre moves them out of the canal.",
+   "why": "The drawing shows the Dix-Hallpike test: the head is turned 45° and the patient is laid back quickly with the head hanging. A positive test with short attacks set off by head movement means BPPV, caused by loose otoconia in a semicircular canal, usually the posterior one. The Epley manoeuvre moves them out of the canal.",
    "key": "BPPV: Dix-Hallpike to diagnose, Epley to treat; otoconia in the posterior canal.",
    "slides": [
     46,
@@ -366,7 +415,13 @@
    "past": [
     "g3-p005a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Drawing of the bedside test"
+    }
+   ]
   },
   {
    "n": 13,
@@ -395,11 +450,17 @@
    "past": [
     "b3-p114a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s048a",
+     "cap": "A: lesion of the facial nerve. B: supranuclear lesion, forehead spared"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 48-year-old man has severe left ear pain for 3 days, followed by weakness of the whole left face and vertigo. There are small blisters on the auricle and in the ear canal. Which treatment is most appropriate?",
+   "stem": "A 68-year-old man has severe left ear pain for a few days, followed by weakness of the whole left face and vertigo. The left ear is shown. Which treatment is most appropriate?",
    "correct": "Antiviral, steroid and eye protection",
    "wrong": [
     {
@@ -415,7 +476,7 @@
      "why": "This treats necrotizing otitis externa, which shows granulations in a diabetic patient."
     }
    ],
-   "why": "Ear blisters with facial palsy and inner ear symptoms mean herpes zoster oticus (Ramsay Hunt syndrome). It is a viral infection, so treatment is an antiviral with a steroid and pain relief. The eye needs protection because the patient cannot close it.",
+   "why": "The picture shows crusted blisters on the auricle, at the canal opening and on the skin in front of the ear. With facial palsy and inner ear symptoms this is herpes zoster oticus (Ramsay Hunt syndrome). It is a viral infection, so treatment is an antiviral with a steroid and pain relief. The eye needs protection because the patient cannot close it.",
    "key": "Ear vesicles + facial palsy = Ramsay Hunt: antiviral + steroid + protect the eye.",
    "slides": [
     20,
@@ -425,7 +486,13 @@
    "past": [
     "b3-p114a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Left ear and the skin in front of it"
+    }
+   ]
   },
   {
    "n": 15,
@@ -456,7 +523,282 @@
     "b3-p112b"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 35-year-old woman who swims every day has had strong itching and a little discharge in one ear for 2 weeks. Antibiotic drops made it worse. The ear canal is shown. What is the best treatment?",
+   "correct": "Canal cleaning and antifungal drops",
+   "wrong": [
+    {
+     "t": "Ear wick with stronger antibiotic drops",
+     "why": "This is for bacterial otitis externa with a swollen canal. Antibiotic drops do not kill fungus and can help it grow."
+    },
+    {
+     "t": "Oral antiviral drug with a steroid",
+     "why": "This treats herpes zoster oticus, which has blisters and facial weakness."
+    },
+    {
+     "t": "Intravenous antipseudomonal antibiotics",
+     "why": "This treats necrotizing otitis externa: deep pain and granulations in a diabetic patient."
+    }
+   ],
+   "why": "The canal is full of debris with black spores and fine threads, which is fungal otitis externa (Aspergillus). Itching is the main symptom. Treatment is debridement, water precautions and antifungal drops.",
+   "key": "Itchy ear + black or white fungal debris = otomycosis: clean, keep dry, antifungal drops.",
+   "slides": [
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "View of the ear canal"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 24-year-old man had many middle ear infections as a child and ventilation tubes twice. He now has no pain or discharge, and his hearing is almost normal. Otoscopy is shown. What explains the appearance of the drum?",
+   "correct": "Scarring within the drum",
+   "wrong": [
+    {
+     "t": "Keratin mass in the attic",
+     "why": "This is cholesteatoma: a mass with foul discharge and a marginal perforation. This drum is intact and dry."
+    },
+    {
+     "t": "Fungal growth on the drum",
+     "why": "This causes itching and discharge, and the debris lies in the canal. He has no symptoms."
+    },
+    {
+     "t": "Pus behind a bulging drum",
+     "why": "This is acute otitis media, with fever, pain and a red drum."
+    }
+   ],
+   "why": "Otoscopy shows chalky white patches in an intact drum: tympanosclerosis. It is firm submucosal scarring and is a complication of otitis media. It often needs no treatment.",
+   "key": "Chalky white patch on an intact drum = tympanosclerosis (scar after otitis media).",
+   "slides": [
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Otoscopy"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 4-year-old boy is seen in the clinic after a small ear operation. His otoscopy is shown. What was the most likely indication for this operation?",
+   "correct": "Effusion for 4 months with speech delay",
+   "wrong": [
+    {
+     "t": "First ear infection with mild fever",
+     "why": "A first uncomplicated acute otitis media is treated with pain control and, if needed, amoxicillin."
+    },
+    {
+     "t": "Dry central perforation of the drum",
+     "why": "A hole in the drum is closed by tympanoplasty. A tube would add nothing."
+    },
+    {
+     "t": "Keratin mass eroding the ossicles",
+     "why": "This is cholesteatoma, which needs tympano-mastoidectomy."
+    }
+   ],
+   "why": "The picture shows a ventilation tube (grommet) in the drum. It is inserted after myringotomy for an effusion that lasts more than 3 months with hearing loss and language delay. Other indications are recurrent, resistant or complicated acute otitis media.",
+   "key": "Ventilation tube: effusion > 3 months with hearing loss or language delay.",
+   "slides": [
+    23,
+    25
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025b",
+     "cap": "Otoscopy"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 38-year-old man has had reduced hearing in his left ear for 2 months, without pain. The pure tone audiogram of this ear is shown. Which condition best explains the result?",
+   "correct": "Middle ear effusion",
+   "wrong": [
+    {
+     "t": "Noise exposure",
+     "why": "Noise damages the inner ear, so bone conduction falls together with air conduction."
+    },
+    {
+     "t": "Acoustic neuroma",
+     "why": "This nerve tumour gives a sensorineural loss without an air-bone gap."
+    },
+    {
+     "t": "Drug ototoxicity",
+     "why": "Drugs damage the inner ear: both lines fall, mostly at high frequencies."
+    }
+   ],
+   "why": "Bone conduction is normal (about 0 dB) but air conduction is at about 40 dB. This air-bone gap means a conductive hearing loss, so the problem is in the outer or middle ear. Of these causes, only an effusion is conductive.",
+   "key": "Normal bone line + low air line (air-bone gap) = conductive loss.",
+   "slides": [
+    34,
+    38,
+    39
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039b",
+     "cap": "Pure tone audiogram, left ear"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 67-year-old man has had left ear discharge on and off for 30 years, and his hearing has become much worse in the last few years. The pure tone audiogram of the left ear is shown. Which type of hearing loss does he have?",
+   "correct": "Mixed",
+   "wrong": [
+    {
+     "t": "Conductive",
+     "why": "The bone line would be normal at all frequencies. Here it also falls to about 50 dB."
+    },
+    {
+     "t": "Sensorineural",
+     "why": "Air and bone lines would lie together. Here there is a clear gap between them."
+    },
+    {
+     "t": "Central",
+     "why": "This is a problem of the brain pathways. The audiogram here shows both a middle ear and an inner ear problem."
+    }
+   ],
+   "why": "Bone conduction falls at high frequencies, which shows inner ear damage. Air conduction is even lower, so there is also an air-bone gap from the middle ear. Both parts together make a mixed loss, as in advanced middle ear disease.",
+   "key": "Bone line low AND a gap to the air line = mixed hearing loss.",
+   "slides": [
+    34,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039d",
+     "cap": "Pure tone audiogram, left ear"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 29-year-old woman with allergic rhinitis has a blocked feeling in her right ear. Her tympanogram is shown; the vertical line marks zero pressure. What is the most likely cause of this result?",
+   "correct": "Eustachian tube dysfunction",
+   "wrong": [
+    {
+     "t": "Ossicular chain discontinuity",
+     "why": "The system is too loose, so the peak is very high (type Ad) and stays at zero pressure."
+    },
+    {
+     "t": "Fixation of the stapes",
+     "why": "The system is stiff in otosclerosis: the peak is low (type As) but stays at zero pressure."
+    },
+    {
+     "t": "Fluid filling the middle ear",
+     "why": "The drum cannot move, so the line is flat with no peak (type B)."
+    }
+   ],
+   "why": "The peak is moved far to the left, to negative pressure: type C. It means that air does not enter the middle ear well because the Eustachian tube does not open. It is common with allergy or a cold.",
+   "key": "Type C (peak to the left) = negative pressure = Eustachian tube dysfunction.",
+   "slides": [
+    40
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s040c",
+     "cap": "Tympanogram"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s040a",
+     "cap": "All types of tympanogram: A normal, Ad loose, As stiff, B flat, C negative pressure"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 23-year-old man comes for a check-up before a diving course. He has no ear symptoms. Otoscopy of one ear is shown. What does the picture show?",
+   "correct": "Normal drum of the right ear",
+   "wrong": [
+    {
+     "t": "Normal drum of the left ear",
+     "why": "In a left ear the cone of light and the short process of the malleus lie on the left side of the picture."
+    },
+    {
+     "t": "Effusion behind the right drum",
+     "why": "Fluid gives an amber or dull drum, a fluid level or bubbles. This drum is clear and pearly."
+    },
+    {
+     "t": "Effusion behind the left drum",
+     "why": "There is no fluid level, bubble or amber colour, and the cone of light is on the right side."
+    }
+   ],
+   "why": "The drum is pearly grey and translucent, and the handle of the malleus, the umbo and the cone of light are all visible, so it is normal. The cone of light lies in the anteroinferior part. Here it points to the lower right of the picture, so this is a right ear.",
+   "key": "Cone of light is anteroinferior: lower right in a right ear, lower left in a left ear.",
+   "slides": [
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Otoscopy"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 55-year-old man has slowly lost hearing in his left ear and has ringing and imbalance. Contrast MRI is shown. The lesion starts from which structure?",
+   "correct": "Vestibular nerve",
+   "wrong": [
+    {
+     "t": "Facial nerve",
+     "why": "A facial nerve schwannoma is rare and usually starts with facial weakness."
+    },
+    {
+     "t": "Arachnoid layer",
+     "why": "A meningioma or arachnoid cyst starts here. They are in the differential diagnosis but are less common."
+    },
+    {
+     "t": "Glomus body",
+     "why": "A glomus tumour causes pulsating tinnitus and a red mass behind the drum."
+    }
+   ],
+   "why": "The MRI shows an enhancing mass at the left cerebellopontine angle that enters the internal auditory canal. With one-sided sensorineural symptoms this is a vestibular schwannoma, a benign tumour of the vestibular nerve. Most are unilateral; bilateral tumours are diagnostic of NF-2.",
+   "key": "Enhancing mass in the internal auditory canal = vestibular schwannoma; bilateral = NF-2.",
+   "slides": [
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s049b",
+     "cap": "MRI of the skull base with contrast, axial view"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 23
 }

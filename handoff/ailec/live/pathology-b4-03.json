@@ -5,24 +5,24 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 38-year-old man has a single painless axillary lymph node for 8 months. He has no fever or weight loss. Biopsy shows vague nodules of small lymphocytes and histiocytes with scattered large cells that have folded, multilobated nuclei. The large cells are positive for CD20, CD45 and EMA and negative for CD30 and CD15. What is the diagnosis?",
-   "correct": "Nodular lymphocyte predominant Hodgkin lymphoma",
+   "stem": "A 38-year-old man has had one painless axillary lymph node for 8 months. He has no fever or weight loss. The node biopsy is shown, and the arrow marks one of the tumor cells. Which marker pattern do these cells have?",
+   "correct": "CD20 and CD45 positive, CD30 negative",
    "wrong": [
     {
-     "t": "Lymphocyte-rich classical Hodgkin lymphoma",
-     "why": "It also has many small lymphocytes, but its tumor cells are CD30 positive and CD20/CD45 negative, like all classical subtypes."
+     "t": "CD30 and CD15 positive, CD45 negative",
+     "why": "This is the pattern of Reed-Sternberg cells in classical Hodgkin lymphoma. Their nuclei look like owl eyes, with large red nucleoli."
     },
     {
-     "t": "Mixed cellularity classical Hodgkin lymphoma",
-     "why": "Its background has eosinophils, plasma cells and neutrophils, and the tumor cells express CD30, not CD45."
+     "t": "CD30 and CD20 positive, CD79a negative",
+     "why": "This mixed pattern fits neither type. Popcorn cells lack CD30 and keep both B-cell markers."
     },
     {
-     "t": "Nodular sclerosis classical Hodgkin lymphoma",
-     "why": "This is typical of a young patient with a mediastinal mass, and its tumor cells are CD30 positive."
+     "t": "CD15 and EMA positive, CD20 negative",
+     "why": "EMA is positive in these cells, but CD15 is negative and CD20 is positive."
     }
    ],
-   "why": "The large cells with multilobated nuclei are popcorn (L&H) cells. They keep the B-cell markers CD20, CD79a and BCL6 with CD45 and EMA, and they lack CD30 and CD15. This profile is the opposite of classical Hodgkin lymphoma. A localized peripheral node in a man of 30-50 years also fits.",
-   "key": "Popcorn cells: CD45+, CD20+, CD79a+, EMA+, BCL6+ but CD30- and CD15-.",
+   "why": "The arrow marks a large cell with a folded, multilobated nucleus and pale cytoplasm: a popcorn (L&H) cell. The background is made of small lymphocytes and histiocytes, without eosinophils or plasma cells. This is nodular lymphocyte predominant Hodgkin lymphoma. Its cells keep CD20, CD79a, CD45, EMA and BCL6 and lack CD30 and CD15.",
+   "key": "Popcorn cells (NLPHL): CD45+, CD20+, CD79a+, EMA+, BCL6+ but CD30- and CD15-.",
    "slides": [
     23,
     25,
@@ -35,11 +35,17 @@
     "pr-path4-p057-q34",
     "pr-path4-p042-q4"
    ],
-   "note": "The International Consensus Classification 2022 renamed this disease nodular lymphocyte predominant B-cell lymphoma. The WHO 5th edition still keeps the Hodgkin name used here."
+   "note": "The International Consensus Classification 2022 renamed this disease nodular lymphocyte predominant B-cell lymphoma. The WHO 5th edition still keeps the Hodgkin name used here.",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Lymph node biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 24-year-old man has painless rubbery cervical nodes and night sweats. Node biopsy shows scattered giant cells with two nuclei, each with a large eosinophilic nucleolus, in a background of small lymphocytes, eosinophils and plasma cells. Which marker is the most reliable one to highlight these giant cells?",
+   "stem": "A 24-year-old man has painless rubbery cervical nodes and night sweats. His lymph node biopsy is shown. Which marker is the most reliable one to highlight the large cell in the center?",
    "correct": "CD30",
    "wrong": [
     {
@@ -55,8 +61,8 @@
      "why": "Leukocyte common antigen is negative in Reed-Sternberg cells, although the reactive lymphocytes around them express it."
     }
    ],
-   "why": "Giant cells with two mirror-image nuclei (owl-eye look) in a mixed inflammatory background are Reed-Sternberg cells of classical Hodgkin lymphoma. They are positive for CD30 and, less often, CD15. They are negative for CD45, CD20, CD79a, EMA and BCL6.",
-   "key": "Classical Hodgkin lymphoma: CD30+ (and usually CD15+), CD45- and CD20-.",
+   "why": "The large cell has two mirror-image nuclei, each with a big red nucleolus (owl-eye look). This is a Reed-Sternberg cell of classical Hodgkin lymphoma, in a mixed inflammatory background. These cells are positive for CD30 and, less often, CD15. They are negative for CD45, CD20, CD79a, EMA and BCL6.",
+   "key": "Owl-eye Reed-Sternberg cell = classical Hodgkin lymphoma: CD30+ (and usually CD15+), CD45- and CD20-.",
    "slides": [
     24,
     31
@@ -68,28 +74,40 @@
     "pr-path4-p083-q77",
     "b4-p075c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Lymph node biopsy, H&E, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s031b",
+     "cap": "CD30 immunostain: the membranes of the Reed-Sternberg and Hodgkin cells are brown"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 63-year-old woman has slowly growing, painless cervical, axillary and inguinal nodes for over a year. CT shows a large spleen and the bone marrow is involved. Node biopsy shows many crowded nodules of uniform cells with faint mantle zones. FISH detects t(14;18). What is the diagnosis?",
+   "stem": "A 63-year-old woman has slowly growing, painless cervical, axillary and inguinal nodes for over a year. CT shows a large spleen, and the bone marrow is involved. Her lymph node biopsy is shown at low power. What is the most likely diagnosis?",
    "correct": "Follicular lymphoma",
    "wrong": [
     {
-     "t": "Mantle cell lymphoma",
-     "why": "It carries t(11;14) with cyclin D1 overexpression, affects mainly elderly men and behaves aggressively."
-    },
-    {
-     "t": "Marginal zone lymphoma",
-     "why": "It usually stays at a chronically inflamed extranodal site, and its translocation on the slides is t(1;14)."
-    },
-    {
      "t": "Small lymphocytic lymphoma",
-     "why": "It is also indolent and widespread, but it shows deletion 13q14 or trisomy 12, not t(14;18)."
+     "why": "It is also indolent and widespread, but it has a diffuse pattern of small uniform cells, without nodules."
+    },
+    {
+     "t": "Diffuse large B-cell lymphoma",
+     "why": "It grows fast and shows sheets of large cells. The nodules are lost."
+    },
+    {
+     "t": "Lymphocyte-rich Hodgkin lymphoma",
+     "why": "It affects young people and usually stays in one group of peripheral nodes."
     }
    ],
-   "why": "The nodular pattern made of one monomorphous cell population, with t(14;18), indicates follicular lymphoma. It is the most common indolent lymphoma of adults, and it is usually disseminated to nodes, spleen and marrow at first diagnosis.",
-   "key": "Indolent, widespread, nodular pattern + t(14;18) = follicular lymphoma.",
+   "why": "The biopsy shows many crowded nodules (follicles) that fill the node, with very faint mantle zones. With slow growth and disease in nodes, spleen and marrow this is follicular lymphoma, the most common indolent lymphoma of adults. FISH would show t(14;18), which switches on BCL2 and blocks apoptosis.",
+   "key": "Indolent, widespread, crowded nodules + t(14;18) with BCL2 = follicular lymphoma.",
    "slides": [
     48,
     54,
@@ -102,7 +120,13 @@
     "pr-path4-p055-q26",
     "pr-path4-p082-q74"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Lymph node biopsy, H&E, low power"
+    }
+   ]
   },
   {
    "n": 4,
@@ -135,7 +159,13 @@
     "pr-path4-p007-q18",
     "pr-path4-p085-q83"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s055b",
+     "cap": "BCL2 immunostain: the reactive center is pale, the lymphoma follicle is brown"
+    }
+   ]
   },
   {
    "n": 5,
@@ -171,7 +201,7 @@
   },
   {
    "n": 6,
-   "stem": "A 60-year-old man has epigastric pain. Endoscopy shows a thick gastric fold, and biopsy shows a dense infiltrate of small lymphoid cells in the lamina propria that destroys glands. Curved bacilli are seen on the surface. Which cytogenetic change is associated with this tumor?",
+   "stem": "A 60-year-old man has epigastric pain. Endoscopy shows a thick gastric fold. The biopsy is shown at low power, together with a high-power view of one gland where the arrow marks organisms. Which cytogenetic change is associated with this tumor?",
    "correct": "t(1;14)",
    "wrong": [
     {
@@ -187,7 +217,7 @@
      "why": "This activates BCL2 in follicular lymphoma, which arises in lymph nodes and not in inflamed mucosa."
     }
    ],
-   "why": "Chronic H. pylori gastritis with an infiltrate of small lymphoid cells is gastric MALT lymphoma, an indolent marginal zone tumor. The slides link it to t(1;14), which involves the BCL10 gene.",
+   "why": "The low-power view shows a dense sheet of small lymphoid cells in the lamina propria that pushes the glands apart. The arrow marks thin curved bacilli in the gland: H. pylori. This is gastric MALT lymphoma, an indolent marginal zone tumor that follows chronic gastritis. It is linked to t(1;14), which involves the BCL10 gene.",
    "key": "H. pylori gastritis → MALT lymphoma → t(1;14), BCL10.",
    "slides": [
     49,
@@ -200,7 +230,17 @@
     "pr-path4-p022-q73",
     "pr-path4-p012-q37"
    ],
-   "note": "The slides call BCL10 a tumor suppressor gene that is mutated. In standard texts, t(1;14) causes overexpression of BCL10, which activates NF-kB."
+   "note": "The slides call BCL10 a tumor suppressor gene that is mutated. In standard texts, t(1;14) causes overexpression of BCL10, which activates NF-kB.",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Gastric biopsy, H&E, low power"
+    },
+    {
+     "f": "s056b",
+     "cap": "Gastric gland, high power"
+    }
+   ]
   },
   {
    "n": 7,
@@ -297,24 +337,24 @@
   },
   {
    "n": 10,
-   "stem": "A 68-year-old man has painless generalized lymphadenopathy, a palpable spleen and lymphocytes 32 x10^9/L (normal 1-4). Node biopsy shows a diffuse infiltrate of small uniform lymphocytes that look almost normal. FISH shows trisomy 12, and the IGHV gene is unmutated. What is the diagnosis?",
-   "correct": "B-cell small lymphocytic lymphoma",
+   "stem": "A 68-year-old man has painless generalized lymphadenopathy, a palpable spleen and lymphocytes 32 x10⁹/L (1-4). He feels well. Cells from one of his lymph nodes are shown, and the arrows mark the tumor cells. What is the most likely diagnosis?",
+   "correct": "Small lymphocytic lymphoma",
    "wrong": [
     {
-     "t": "Mantle cell lymphoma, nodal type",
-     "why": "It also affects older men, but the cytogenetic marker is t(11;14) with cyclin D1."
+     "t": "Diffuse large B-cell lymphoma",
+     "why": "It is made of large cells with open chromatin and several prominent nucleoli, and it grows fast."
     },
     {
-     "t": "Follicular lymphoma, grade 1 and 2",
-     "why": "It is indolent and can enter the blood, but it has a nodular pattern and t(14;18)."
+     "t": "Classical Hodgkin lymphoma",
+     "why": "A few giant Reed-Sternberg cells would lie among mixed inflammatory cells, and the blood is not involved."
     },
     {
-     "t": "Diffuse large B-cell lymphoma, NOS",
-     "why": "It is made of large cells with prominent nucleoli and behaves aggressively."
+     "t": "Burkitt lymphoma, African type",
+     "why": "It is an aggressive tumor of young children in extranodal sites, linked to EBV and malaria."
     }
    ],
-   "why": "Uniform, almost normal lymphocytes in an older man with nodes, spleen and blood involved fit B-SLL. Its genetic changes are deletion 13q14 (with mutated IGHV) or trisomy 12 (with unmutated IGHV).",
-   "key": "Deletion 13q14 or trisomy 12 + IGHV status → B-SLL.",
+   "why": "The cells are small, uniform and look almost like normal lymphocytes. In an older man with nodes, spleen and blood involved this is B-cell small lymphocytic lymphoma (B-SLL), which is indolent. Its genetic changes are deletion 13q14 (with mutated IGHV) or trisomy 12 (with unmutated IGHV).",
+   "key": "Small uniform lymphocytes in an older man with nodes + spleen + blood = B-SLL; deletion 13q14 or trisomy 12.",
    "slides": [
     46,
     50,
@@ -325,7 +365,13 @@
     "pr-path4-p022-q74",
     "pr-path4-p012-q36"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Lymph node cells, stained smear"
+    }
+   ]
   },
   {
    "n": 11,
@@ -360,7 +406,7 @@
   },
   {
    "n": 12,
-   "stem": "A 21-year-old woman has a mild cough. Chest X-ray shows a widened superior mediastinum and CT shows an anterior mediastinal mass. Biopsy shows CD30-positive large cells in nodules separated by broad collagen bands. Which subtype of Hodgkin lymphoma is most likely?",
+   "stem": "A 21-year-old woman has a mild cough and itching for 2 months. Her chest X-ray and chest CT are shown, and the arrows mark the lesion. Biopsy of the lesion shows scattered CD30-positive giant cells. Which subtype of Hodgkin lymphoma is most likely?",
    "correct": "Nodular sclerosis",
    "wrong": [
     {
@@ -376,7 +422,7 @@
      "why": "It is very rare, linked to HIV, and involves the abdomen and bone marrow."
     }
    ],
-   "why": "Nodular sclerosis is the commonest classical subtype (70%). It affects ages 15-34, with males and females equal, and the mediastinum is involved in 80%. It has an indolent course and a better prognosis than the other classical subtypes.",
+   "why": "The X-ray shows a wide superior mediastinum, and the CT shows a large anterior mediastinal mass. The CD30-positive giant cells are Reed-Sternberg cells. Nodular sclerosis is the commonest classical subtype (70%). It affects ages 15-34, males and females equally, and involves the mediastinum in 80%. It has a better prognosis than the other classical subtypes.",
    "key": "Young woman + mediastinal mass + CD30 → nodular sclerosis Hodgkin lymphoma.",
    "slides": [
     22,
@@ -385,7 +431,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Chest X-ray, PA view"
+    },
+    {
+     "f": "s028b",
+     "cap": "Chest CT, axial view"
+    }
+   ]
   },
   {
    "n": 13,
@@ -476,51 +532,58 @@
   },
   {
    "n": 16,
-   "stem": "Genetic study of Reed-Sternberg cells taken from a cervical node shows clonal immunoglobulin gene rearrangement with many somatic hypermutations, but the cells do not make any immunoglobulin. What does this finding indicate about these cells?",
-   "correct": "They come from germinal center B-cells",
+   "stem": "A 29-year-old man has an enlarged cervical node. The biopsy is shown. Genetic study of cells like the one at the arrow finds clonal immunoglobulin gene rearrangement with many somatic hypermutations, but no immunoglobulin is made. What do these results show about this cell?",
+   "correct": "It comes from a germinal center B-cell",
    "wrong": [
     {
-     "t": "They come from thymic cortical T-cells",
-     "why": "T-cells rearrange T-cell receptor genes, not immunoglobulin genes. T-cells only surround the tumor cells as rosettes."
-    },
-    {
-     "t": "They come from tissue macrophages",
-     "why": "Macrophages are part of the reactive background and have no rearranged immunoglobulin genes."
-    },
-    {
-     "t": "They come from naive mantle B-cells",
+     "t": "It comes from a naive mantle B-cell",
      "why": "Naive cells have not yet gone through somatic hypermutation, which happens in the germinal center."
+    },
+    {
+     "t": "It comes from a thymic cortical T-cell",
+     "why": "T-cells rearrange T-cell receptor genes, not immunoglobulin genes. T-cells only surround this cell as rosettes."
+    },
+    {
+     "t": "It comes from a tissue macrophage",
+     "why": "Macrophages are part of the reactive background and have no rearranged immunoglobulin genes."
     }
    ],
-   "why": "Clonal Ig rearrangement proves B-cell origin, and it is found in over 98% of cases. Somatic hypermutation of IGHV shows that the cell has passed through the germinal center. Because it lost its B-cell program and Ig production, it is called a crippled B-cell.",
+   "why": "The arrow marks a Reed-Sternberg cell: a giant cell with two nuclei among many small lymphocytes. Clonal Ig rearrangement proves B-cell origin, and it is found in over 98% of cases. Somatic hypermutation shows that the cell has passed through the germinal center. It has lost Ig production, so it is called a crippled B-cell.",
    "key": "Reed-Sternberg cell = crippled germinal center B-cell.",
    "slides": [
+    30,
     32,
     33
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Lymph node biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 19-year-old student has a tender 2 cm neck node after a throat infection. The node is removed because it persists for 6 weeks. Which microscopic finding best supports a reactive follicle rather than a neoplastic one?",
-   "correct": "Mixed cell types in the center, well-defined mantle",
+   "stem": "A 19-year-old student has a 2 cm neck node that has persisted for 6 weeks. He has no weight loss or night sweats. The node is removed and one of its follicles is shown. What is the best interpretation of this follicle?",
+   "correct": "Reactive follicular hyperplasia",
    "wrong": [
     {
-     "t": "One uniform cell type in the center, faint mantle zone",
-     "why": "This is the description of a neoplastic follicle in follicular lymphoma."
+     "t": "Follicular lymphoma, grade 1",
+     "why": "The follicles would be crowded, with one uniform cell type in the center and a faint mantle zone."
     },
     {
-     "t": "Back-to-back nodules that fill the whole lymph node",
-     "why": "Numerous crowded nodules that replace the node favor follicular lymphoma."
+     "t": "Diffuse large B-cell lymphoma",
+     "why": "The follicles would be lost and replaced by sheets of large cells."
     },
     {
-     "t": "Diffuse sheets of large cells, no mantle left",
-     "why": "Loss of follicles with sheets of large B-cells suggests diffuse large B-cell lymphoma."
+     "t": "Mixed cellularity Hodgkin type",
+     "why": "Reed-Sternberg cells would lie among eosinophils, plasma cells and lymphocytes."
     }
    ],
-   "why": "A reactive germinal center contains a variety of large lymphoid cells, and the mantle zone around it is clear. In follicular lymphoma the center has one monomorphous population and the mantle is faint. In general practice, 90% of enlarged nodes are reactive.",
+   "why": "The follicle has a pale germinal center with a variety of large lymphoid cells, and a clear dark mantle zone of small crowded lymphocytes around it. These are signs of a reactive follicle. In follicular lymphoma the center has one monomorphous population and the mantle is faint. In general practice, 90% of enlarged nodes are reactive.",
    "key": "Variety of cells + clear mantle = reactive; one cell type + faint mantle = neoplastic.",
    "slides": [
     5,
@@ -529,7 +592,13 @@
    ],
    "tag": "similar",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Lymph node biopsy, H&E, one follicle"
+    }
+   ]
   },
   {
    "n": 18,
@@ -562,7 +631,7 @@
   },
   {
    "n": 19,
-   "stem": "A 72-year-old man has a rapidly enlarging neck mass for 6 weeks. Biopsy shows sheets of big lymphoid cells with vesicular nuclei and several prominent nucleoli, and no follicles remain. The cells are CD20 positive and carry a BCL6 rearrangement. What is the diagnosis?",
+   "stem": "A 72-year-old man has a neck mass that has grown quickly over 6 weeks. The biopsy is shown. The tumor cells are CD20 positive, and the whole node looks the same. What is the most likely diagnosis?",
    "correct": "Diffuse large B-cell lymphoma",
    "wrong": [
     {
@@ -578,7 +647,7 @@
      "why": "It has a few scattered CD30-positive giant cells in a reactive background, not sheets of CD20-positive cells."
     }
    ],
-   "why": "Sheets of large B-cells with prominent nucleoli, fast growth and older age describe diffuse large B-cell lymphoma. It is the most common lymphoma of adults. It can carry t(3;14), t(14;18) or t(8;14), with overexpression of BCL6, BCL2 or C-MYC.",
+   "why": "The biopsy shows sheets of large cells with open (vesicular) nuclei, prominent nucleoli and several mitoses. With CD20, fast growth and older age this is diffuse large B-cell lymphoma, the most common lymphoma of adults. It can carry t(3;14), t(14;18) or t(8;14), with overexpression of BCL6, BCL2 or C-MYC.",
    "key": "Older adult, fast mass, sheets of large CD20+ cells → DLBCL, the commonest adult lymphoma.",
    "slides": [
     46,
@@ -587,7 +656,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Lymph node biopsy, H&E, high power"
+    }
+   ]
   },
   {
    "n": 20,
@@ -616,7 +691,111 @@
    "tag": "similar",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "past": [],
+   "note": "",
+   "stem": "A pathologist teaches the normal lymph node with the section shown. A child was born without a thymus. Which cells are missing from the areas marked PC in this child's nodes?",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Normal lymph node, H&E, low power"
+    }
+   ],
+   "correct": "T-lymphocytes",
+   "wrong": [
+    {
+     "t": "B-lymphocytes",
+     "why": "They fill the cortical follicles, with the germinal center (G) and the mantle zone (M)."
+    },
+    {
+     "t": "Plasma cells",
+     "why": "They come from B-cells and home mainly to the bone marrow. They do not need the thymus."
+    },
+    {
+     "t": "Centroblasts",
+     "why": "These are dividing B-cells inside the germinal center, marked G."
+    }
+   ],
+   "why": "PC is the paracortex, the area between the follicles. T-cells mature in the thymus and then settle here. B-cells stay in the follicles of the cortex. So a T-cell defect empties the paracortex, and a B-cell defect removes the follicles.",
+   "key": "Lymph node: follicles (cortex) = B-cells; paracortex / interfollicular area = T-cells.",
+   "slides": [
+    3,
+    4,
+    13
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 22,
+   "past": [],
+   "note": "",
+   "stem": "A 62-year-old man has had itchy red skin plaques for years and now has enlarged lymph nodes. Abnormal lymphoid cells from his blood are shown. Which normal cell does this lymphoma come from?",
+   "pics": [
+    {
+     "f": "s046c",
+     "cap": "Blood smear, abnormal lymphoid cells"
+    }
+   ],
+   "correct": "T-lymphocyte",
+   "wrong": [
+    {
+     "t": "Mantle zone B-cell",
+     "why": "Mantle cell lymphoma involves nodes and the bowel, not the skin."
+    },
+    {
+     "t": "Germinal center B-cell",
+     "why": "Follicular lymphoma comes from this cell. It homes to the follicles of lymph nodes."
+    },
+    {
+     "t": "Marginal zone B-cell",
+     "why": "MALT lymphoma arises in chronically inflamed mucosa or glands, such as the stomach."
+    }
+   ],
+   "why": "The arrows mark large lymphoid cells with deep clefts and folded nuclei. This look belongs to T-cell lymphoma. Tumor cells also go to the same tissues as their normal cells, so cutaneous T-cell lymphoma homes to the skin.",
+   "key": "Lymphoid cells with clefted, folded nuclei + skin disease = (cutaneous) T-cell lymphoma.",
+   "slides": [
+    7,
+    46
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 23,
+   "past": [],
+   "note": "",
+   "stem": "A 45-year-old man has had the painless neck swelling shown for 4 months. He also has night sweats and has lost 6 kg. The swelling feels rubbery. What is the best next step to make the diagnosis?",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Photograph of the neck"
+    }
+   ],
+   "correct": "Surgical biopsy of the node",
+   "wrong": [
+    {
+     "t": "Bone marrow trephine biopsy",
+     "why": "It checks whether the marrow is involved, after the diagnosis is known."
+    },
+    {
+     "t": "PET-CT of the whole body",
+     "why": "It is used for staging of nodes, spleen and liver. It does not give the tissue type."
+    },
+    {
+     "t": "Blood test for EBV antibodies",
+     "why": "EBV is linked to some Hodgkin lymphomas, but antibodies are common in healthy adults."
+    }
+   ],
+   "why": "The picture shows a large swelling on the right side of the neck: cervical lymphadenopathy. Painless rubbery nodes with night sweats and weight loss (B symptoms) suggest lymphoma. The first diagnosis needs a surgical biopsy, with H&E and immunohistochemistry on the tissue. Staging tests come after that.",
+   "key": "Suspected lymphoma: surgical node biopsy with H&E + IHC first, then PET-CT and marrow for staging.",
+   "slides": [
+    26,
+    27,
+    29
+   ],
+   "tag": "high-yield"
   }
  ],
- "max_n": 20
+ "max_n": 23
 }

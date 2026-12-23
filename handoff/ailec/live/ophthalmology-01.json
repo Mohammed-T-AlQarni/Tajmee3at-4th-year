@@ -5,24 +5,24 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 13-year-old boy squeezes his eyes to read the board from the back of the class. He reads his phone without difficulty. Unaided vision is 6/36 in both eyes. When he looks at a distant object without glasses, where does the light focus?",
-   "correct": "In front of the retina",
+   "stem": "A 13-year-old boy squeezes his eyes in class. The drawing shows what he sees without glasses (left) and the path of light in his eye. Which refractive error does he have?",
+   "correct": "Myopia",
    "wrong": [
     {
-     "t": "Behind the retina",
-     "why": "This is hypermetropia, where the eyeball is too small and near work is the main problem."
+     "t": "Hypermetropia",
+     "why": "The near object would be blurred, and the focus point would lie behind the back of the eye."
     },
     {
-     "t": "Exactly on the retina",
-     "why": "This is an eye with no refractive error, which would see the board clearly."
+     "t": "Astigmatism",
+     "why": "Near and distant objects would both be distorted, with no single focus point."
     },
     {
-     "t": "At several separate points",
-     "why": "This describes astigmatism, which distorts the image at every distance, not only far away."
+     "t": "Presbyopia",
+     "why": "It blurs near objects only, and it starts in the 40s."
     }
    ],
-   "why": "Blurred distance vision, clear near vision and squeezing of the eyes point to myopia. The cornea is too curved or the eyeball is too long, so the light comes to a focus before it reaches the retina. The image on the retina itself is therefore not sharp.",
-   "key": "Myopia: long eye or steep cornea, focus in front of the retina, distance vision is poor.",
+   "why": "In the drawing the newspaper in his hands is sharp but the distant city is blurred. The rays meet at a point before they reach the retina. This is myopia: the cornea is too curved or the eyeball is too long.",
+   "key": "Myopia: focus in front of the retina, distance vision is poor, near vision is good.",
    "slides": [
     10,
     11,
@@ -33,7 +33,13 @@
     "b3-p130d",
     "sh-ophthalmology-02"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Drawing: the patient's view and the path of light"
+    }
+   ]
   },
   {
    "n": 2,
@@ -159,23 +165,23 @@
   },
   {
    "n": 6,
-   "stem": "A 26-year-old tailor gets headache and tired eyes when stitching. Vision blurs when she looks from near work to the distance and back. Refraction is S +3.50 in both eyes, with no cylinder. What is the usual cause of this refractive error?",
+   "stem": "A 26-year-old tailor gets headache and tired eyes when stitching. The drawing shows what she sees (left) and the path of light in her eye. What is the usual cause of this refractive error?",
    "correct": "An eyeball smaller than normal",
    "wrong": [
     {
      "t": "An eyeball longer than normal",
-     "why": "This puts the focus in front of the retina and causes myopia, with a minus reading."
+     "why": "This puts the focus in front of the retina and causes myopia, with blurred distant objects."
     },
     {
      "t": "A cornea more curved than normal",
-     "why": "Too much corneal power causes myopia, not a plus refraction."
+     "why": "Too much corneal power brings the focus forward and causes myopia."
     },
     {
      "t": "A lens stiffer than normal for age",
      "why": "Loss of focusing with age is presbyopia, which appears in the 40s."
     }
    ],
-   "why": "Eye strain with near work and a plus refraction mean hypermetropia. The eyeball is usually smaller than normal, so light would focus behind the retina. Plus lenses, contact lenses or refractive surgery correct it.",
+   "why": "In the drawing the near page is blurred, the distant city is clear, and the focus point lies behind the retina. This is hypermetropia. The eyeball is usually smaller than normal. Plus lenses, contact lenses or refractive surgery correct it.",
    "key": "Hypermetropia: small eye, focus behind the retina, plus lens.",
    "slides": [
     14,
@@ -186,7 +192,13 @@
    "past": [
     "b3-p129d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Drawing: the patient's view and the path of light"
+    }
+   ]
   },
   {
    "n": 7,
@@ -216,27 +228,33 @@
    "past": [
     "b3-p130b"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s019a",
+     "cap": "The same error in a drawing: no single focus point, and both near and distant objects are blurred"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 61-year-old man with raised eye pressure needs a visual field test. The team wants a computer-controlled map that can be repeated every year and compared for early loss. Which test is most suitable?",
+   "stem": "A 61-year-old man with raised eye pressure is sent for the test shown. He will repeat it every year to look for early damage. Which test is this?",
    "correct": "Humphrey perimetry",
    "wrong": [
     {
      "t": "Goldmann tonometry",
-     "why": "It measures the eye pressure, not the field; the Goldmann perimeter is a different device."
+     "why": "It measures the eye pressure with a prism that touches the cornea at the slit lamp."
     },
     {
      "t": "Confrontation testing",
-     "why": "It is the simplest bedside check, comparing the examiner's field with the patient's, but gives no computer map."
+     "why": "It is the simplest bedside check: the examiner compares the patient's field with his own, using only the hands."
     },
     {
      "t": "Ishihara plate testing",
-     "why": "It tests colour vision and gives no map of the field."
+     "why": "It tests colour vision with printed plates of coloured dots, not a machine with a bowl."
     }
    ],
-   "why": "Follow-up of glaucoma needs a visual field record that can be compared over time. The Humphrey perimeter is the automatic perimetry in the lecture. Confrontation is only a simple bedside comparison with the examiner's own field.",
+   "why": "The photo shows a patient at the bowl of a machine with a button in the hand, while the computer screen shows the round map of the field. This is automatic perimetry, the Humphrey perimeter. It gives a visual field record that can be compared over time in glaucoma.",
    "key": "Glaucoma visual field = Humphrey (automated) perimetry.",
    "slides": [
     30,
@@ -247,11 +265,17 @@
    "past": [
     "sh-ophthalmology-06"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "The test in the clinic"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "At the slit lamp, a drop of fluorescein and anaesthetic is put in the eye. A small prism with blue light touches the cornea, and the doctor turns a dial until the inner edges of two green half-circles just touch. What is being measured?",
+   "stem": "A 58-year-old woman sits at the slit lamp. Fluorescein and an anaesthetic drop are put in her eye, and a prism touches the cornea. The doctor sees the pattern shown and turns a dial. What is being measured?",
    "correct": "Intraocular pressure",
    "wrong": [
     {
@@ -267,7 +291,7 @@
      "why": "It is judged with the slit beam alone, with no contact."
     }
    ],
-   "why": "The two green half-circles seen through the prism belong to the applanation tonometer. When their inner edges just touch, the reading on the dial is the correct eye pressure. The normal range in the lecture is 9 to 21 mmHg.",
+   "why": "The picture shows two green half-circles under blue light: this is the view through the applanation tonometer. When their inner edges just touch, the reading on the dial is the correct eye pressure. The normal range in the lecture is 9 to 21 mmHg.",
    "key": "Applanation tonometer = eye pressure; end point is inner edges of the rings just touching.",
    "slides": [
     39,
@@ -277,11 +301,23 @@
    "past": [
     "sh-ophthalmology-07"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "View through the slit lamp, blue light"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s040b",
+     "cap": "How to read the rings and find the correct end point"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A doctor wears a light source on the head and holds a 20 D lens in front of the eye of a lying patient to see the fundus. How does the image appear with this method?",
+   "stem": "A doctor examines the fundus with the method shown. How does the image of the fundus appear to the doctor?",
    "correct": "Inverted, magnified about 5 times",
    "wrong": [
     {
@@ -297,7 +333,7 @@
      "why": "This is the direct ophthalmoscope, a small instrument held close to the eye."
     }
    ],
-   "why": "A head-mounted light and a hand-held 20 D lens describe indirect ophthalmoscopy. It gives an inverted, reversed image with low magnification of about 5 times. The direct ophthalmoscope gives an upright image of about 15 times.",
+   "why": "The photo shows a light source worn on the head and a lens held in the hand: this is indirect ophthalmoscopy. It gives an inverted, reversed image with low magnification of about 5 times. The direct ophthalmoscope gives an upright image of about 15 times.",
    "key": "Direct: upright, 15x. Indirect: inverted, 5x, needs a hand-held lens.",
    "slides": [
     34,
@@ -308,7 +344,13 @@
    "past": [
     "b3-p130e"
    ],
-   "note": "The slide gives 5 times for the indirect method. Many textbooks give about 3 times with a 20 D lens. Use 5 times for this lecture; the exam idea (indirect = lower magnification, inverted) does not change."
+   "note": "The slide gives 5 times for the indirect method. Many textbooks give about 3 times with a 20 D lens. Use 5 times for this lecture; the exam idea (indirect = lower magnification, inverted) does not change.",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Doctor ready to examine the fundus"
+    }
+   ]
   },
   {
    "n": 11,
@@ -425,7 +467,7 @@
   },
   {
    "n": 15,
-   "stem": "A colour fundus photo of one eye shows a bright round optic disc on the right side of the picture and the darker macula on the left side. Which eye is this, and why?",
+   "stem": "A normal fundus photo from an eye clinic is shown, but the side was not written on it. Which eye is this, and why?",
    "correct": "Right eye, because the disc is nasal",
    "wrong": [
     {
@@ -441,15 +483,193 @@
      "why": "The eye is correct, but the disc is on the nasal side of the macula."
     }
    ],
-   "why": "The optic disc is on the nasal side of the macula. We look at the photo as if we are facing the patient, so the nose is on the right side of the picture for a right eye. A disc on the right side therefore means a right eye.",
+   "why": "In the photo the bright round optic disc is on the right and the dark macula is on the left. The disc is on the nasal side of the macula. We look at the photo as if we are facing the patient, so for a right eye the nose is on the right side of the picture.",
    "key": "Find the disc: it points to the nose. Disc on the right side of the photo = right eye.",
    "slides": [
     37
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Colour fundus photograph"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 20-year-old student complains of blurred vision when driving. The screen of the auto refractometer is shown. What does the reading mean?",
+   "correct": "Myopia with astigmatism",
+   "wrong": [
+    {
+     "t": "Myopia without astigmatism",
+     "why": "The sphere is negative, but the cylinder is not zero, so astigmatism is also present."
+    },
+    {
+     "t": "Hypermetropia with astigmatism",
+     "why": "The cylinder fits, but in hypermetropia the sphere would be a plus number."
+    },
+    {
+     "t": "Astigmatism without myopia",
+     "why": "The cylinder fits, but the sphere would be zero."
+    }
+   ],
+   "why": "S is the sphere: -1.50 means myopia. C is the cylinder: -1.00 means astigmatism, and A is its axis (180 degrees). Astigmatism is often combined with either myopia or hypermetropia.",
+   "key": "Read S, C, A: minus sphere = myopia, plus sphere = hypermetropia, any cylinder = astigmatism.",
+   "slides": [
+    13,
+    18,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Auto refractometer screen"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 28-year-old man needs new glasses. After the auto refractometer, the instrument shown is placed in front of his eyes, and one eye is tested at a time. What does the result of this step depend on?",
+   "correct": "The patient's answers about each lens",
+   "wrong": [
+    {
+     "t": "The light reflex seen in the pupil",
+     "why": "This is retinoscopy, an objective method that depends on the examiner."
+    },
+    {
+     "t": "The pressure needed to flatten the cornea",
+     "why": "This is applanation tonometry, which measures eye pressure."
+    },
+    {
+     "t": "The power printed from his old glasses",
+     "why": "This is the lensometer, which reads the glasses and not the eye."
+    }
+   ],
+   "why": "The picture shows a phoropter: many lenses that are turned in front of each eye. It is used for subjective refraction. The plus or minus lens is changed until the patient says that the vision is best.",
+   "key": "Phoropter or trial lenses = subjective refraction; retinoscope and auto refractometer = objective.",
+   "slides": [
+    22,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Instrument in front of the patient's eyes"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 66-year-old woman has a mild ache in one eye. After an anaesthetic drop, the device shown is touched to the cornea and gives a reading of 34. What does this result mean?",
+   "correct": "Raised intraocular pressure",
+   "wrong": [
+    {
+     "t": "Normal intraocular pressure",
+     "why": "The normal range is 9 to 21 mmHg, so 34 is too high."
+    },
+    {
+     "t": "Increased corneal thickness",
+     "why": "This device reads pressure, not the thickness of the cornea."
+    },
+    {
+     "t": "High corneal refractive power",
+     "why": "Refractive power is given in dioptres by other instruments, without touching the cornea."
+    }
+   ],
+   "why": "The picture shows a Tono-pen, a small hand-held tonometer that touches the cornea. It gives the eye pressure in mmHg. The normal range is 9 to 21 mmHg, so 34 is raised.",
+   "key": "Tono-pen = hand-held tonometer. Normal eye pressure: 9 to 21 mmHg.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "similar",
+   "past": [
+    "sh-ophthalmology-07"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Hand-held device used on the eye"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 52-year-old teacher has worn glasses for myopia since school. Now she also cannot read her papers with them. She is given the new glasses shown. Which type of glasses is this?",
+   "correct": "Bifocal glasses",
+   "wrong": [
+    {
+     "t": "Progressive glasses",
+     "why": "They also have an intermediate zone, and the power changes slowly without a visible line."
+    },
+    {
+     "t": "Single vision glasses",
+     "why": "The whole lens has one power, so there is no separate part below."
+    },
+    {
+     "t": "Plano-cylinder glasses",
+     "why": "They correct astigmatism alone, and no separate part is seen in the lens."
+    }
+   ],
+   "why": "The picture shows a visible line in the lower part of each lens. The upper part is for distance and the lower part is for near. She needs both because she has myopia and now presbyopia.",
+   "key": "Visible lower segment = bifocal; no line, with distance, intermediate and near zones = progressive.",
+   "slides": [
+    20,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "The new pair she received"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 27-year-old woman sees 6/6 with each eye, but one eye finds the plate shown difficult. The result is written RE 38/38, LE 24/38. Which visual function is reduced in the left eye?",
+   "correct": "Colour vision",
+   "wrong": [
+    {
+     "t": "Visual acuity",
+     "why": "It is tested with the letter chart and is 6/6 in both eyes."
+    },
+    {
+     "t": "Visual field",
+     "why": "It is tested by confrontation or perimetry."
+    },
+    {
+     "t": "Binocular fusion",
+     "why": "It needs both eyes together, but this plate is shown to one eye at a time."
+    }
+   ],
+   "why": "The picture is an Ishihara plate: a number made of coloured dots. The result is recorded for each eye as the number of plates read out of 38. The left eye read only 24, so its colour vision is reduced.",
+   "key": "Ishihara plates = colour vision, recorded for each eye out of 38; 0/38 = failed test.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042b",
+     "cap": "One plate from the test book"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

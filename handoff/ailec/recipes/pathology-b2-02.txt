@@ -1,0 +1,24 @@
+use pathology-b2-02 s018-2 pathology-b2-02 s018a crop=.023,0,.495,1
+use pathology-b2-02 s020-2 pathology-b2-02 s020a crop=0,.05,1,1
+use pathology-b2-02 s019-2 pathology-b2-02 s019a mask=0,0,.13,.2 mask=0,.95,.08,1
+use pathology-b2-02 s024-2 pathology-b2-02 s024a mask=.45,.07,1,.21 mask=.45,.2,.6,.335
+use pathology-b2-02 s024-2 pathology-b2-02 s024b
+use pathology-b2-02 s027-2 pathology-b2-02 s027a
+use pathology-b2-02 s030-2 pathology-b2-02 s030a
+use pathology-b2-02 s038-2 pathology-b2-02 s038a
+use pathology-b2-02 s042-4 pathology-b2-02 s042a
+use pathology-b2-02 s042-6 pathology-b2-02 s042b
+use pathology-b2-02 s046-2 pathology-b2-02 s046a
+use pathology-b2-02 s016-2 pathology-b2-02 s016a
+use pathology-b2-02 s062-2 pathology-b2-02 s062a mask=0,.93,.09,1
+use pathology-b2-02 s064-2 pathology-b2-02 s064a
+use pathology-b2-02 s066-2 pathology-b2-02 s066a
+use pathology-b2-02 s071-2 pathology-b2-02 s071a
+use pathology-b2-02 s075-2 pathology-b2-02 s075a
+use pathology-b2-02 s082-4 pathology-b2-02 s082a
+use pathology-b2-02 s082-2 pathology-b2-02 s082b
+use pathology-b2-02 s083-4 pathology-b2-02 s083a
+slide pathology-b2-02 25 pathology-b2-02 s025a crop=.187,.212,.35,.865
+slide pathology-b2-02 33 pathology-b2-02 s033a crop=.665,.22,.948,.912
+slide pathology-b2-02 41 pathology-b2-02 s041a crop=.72,.205,.957,.915
+slide pathology-b2-02 32 pathology-b2-02 s032a crop=.605,.205,.957,.915

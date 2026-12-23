@@ -1,0 +1,29 @@
+use radiology-b2-01 s022-1 radiology-b2-01 s022a mask=0,.93,.2,1 mask=0,0,.03,.04 crop=0,0,1,1
+use radiology-b2-01 s023-1 radiology-b2-01 s023a
+use radiology-b2-01 s031-1 radiology-b2-01 s031a
+use radiology-b2-01 s074-2 radiology-b2-01 s074a crop=.08,.1,.95,.8
+use radiology-b2-01 s074-1 radiology-b2-01 s074b
+slide radiology-b2-01 75 radiology-b2-01 s075a crop=.495,.653,.743,.958
+use radiology-b2-01 s045-2 radiology-b2-01 s045a crop=0,.1,.75,.88 mask=.7,0,1,.2
+use radiology-b2-01 s082-1 radiology-b2-01 s082a crop=.07,.17,.97,.9
+use radiology-b2-01 s082-2 radiology-b2-01 s082b
+use radiology-b2-01 s047-1 radiology-b2-01 s047a crop=0,.02,1,.92
+use radiology-b2-01 s047-2 radiology-b2-01 s047b crop=0,.02,1,.95
+use radiology-b2-01 s046-2 radiology-b2-01 s046a
+use radiology-b2-01 s056-1 radiology-b2-01 s056a mask=0,.05,.095,.35
+use radiology-b2-01 s056-2 radiology-b2-01 s056b mask=0,.05,.1,.35
+use radiology-b2-01 s106-2 radiology-b2-01 s106a
+use radiology-b2-01 s106-4 radiology-b2-01 s106b
+use radiology-b2-01 s108-1 radiology-b2-01 s108a mask=0,0,.3,.03
+slide radiology-b2-01 107 radiology-b2-01 s107a crop=.144,.32,.432,.832
+use radiology-b2-01 s110-1 radiology-b2-01 s110a mask=.88,.88,1,1
+use radiology-b2-01 s052-2 radiology-b2-01 s052a crop=0,0,1,.99 mask=.85,.88,1,1
+slide radiology-b2-01 130 radiology-b2-01 s130a crop=.127,.256,.334,.572
+slide radiology-b2-01 130 radiology-b2-01 s130b crop=.344,.256,.552,.572
+use radiology-b2-01 s064-1 radiology-b2-01 s064a crop=0,0,.94,1
+use radiology-b2-01 s079-2 radiology-b2-01 s079a mask=0,0,.05,.04 mask=0,.95,.2,1 crop=0,0,.99,1
+use radiology-b2-01 s032-1 radiology-b2-01 s032a crop=.01,.02,1,.94
+use radiology-b2-01 s056-1 radiology-b2-01 s056a mask=0,.05,.2,.13 mask=0,.25,.095,.35
+use radiology-b2-01 s056-2 radiology-b2-01 s056b mask=0,.05,.2,.14 mask=0,.25,.1,.35
+use radiology-b2-01 s032-1 radiology-b2-01 s032a crop=.01,.02,1,1 mask=0,.93,.12,1
+slide radiology-b2-01 113 radiology-b2-01 s113a crop=.487,.24,.905,.9

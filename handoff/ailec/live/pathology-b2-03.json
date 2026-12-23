@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 31-year-old woman has an abnormal screening Pap smear. The cells are small, with a high nuclear-to-cytoplasmic ratio and dark, irregular nuclei. HPV 16 is detected. Which viral action pushes these cells into uncontrolled division?",
+   "stem": "A 31-year-old woman has a routine screening Pap smear, which is shown. HPV 16 is detected in the same sample. Which viral action pushes these cells into uncontrolled division?",
    "correct": "E7 inactivates the RB protein",
    "wrong": [
     {
@@ -21,10 +21,11 @@
      "why": "KRAS is not a target of HPV; it is mutated in mucinous ovarian tumors."
     }
    ],
-   "why": "The smear shows a high-grade squamous lesion caused by high-risk HPV. The virus makes two oncoproteins: E7 switches off RB, so the brake on the cell cycle is lost, and E6 switches off p53, so damaged cells do not die.",
+   "why": "The smear shows a crowded group of small cells with big, dark, irregular nuclei and little cytoplasm (high nuclear-to-cytoplasmic ratio): a high-grade squamous lesion caused by high-risk HPV. E7 switches off RB, so the brake on the cell cycle is lost, and E6 switches off p53, so damaged cells do not die.",
    "key": "HPV: E6 blocks p53, E7 blocks RB (6 before 7, P before R).",
    "slides": [
-    13
+    13,
+    24
    ],
    "tag": "asked",
    "past": [
@@ -33,11 +34,17 @@
     "pr-path2-p035-q111",
     "pr-path2-p023-q77"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024b",
+     "cap": "Cervical smear, Papanicolaou stain"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 27-year-old woman has a cervical biopsy after an abnormal Pap smear. There is mild atypia limited to the lower third of the squamous epithelium, and many superficial cells have dark nuclei with a clear halo. She has no earlier abnormal smears. What is the best management?",
+   "stem": "A 27-year-old woman has a cervical biopsy after an abnormal Pap smear. The biopsy is shown. She has no earlier abnormal smears. What is the best management?",
    "correct": "Careful observation with follow-up",
    "wrong": [
     {
@@ -53,10 +60,11 @@
      "why": "Radiation and chemotherapy help when an invasive cancer cannot be cured by surgery alone."
     }
    ],
-   "why": "Atypia in the lower third plus koilocytes above is LSIL (CIN I). About 60% of these lesions disappear alone and only 10% progress to HSIL, so the patient is watched.",
+   "why": "The biopsy shows crowded, atypical cells only in the lower third of the epithelium, with koilocytes (dark nuclei with a clear halo) near the surface: LSIL (CIN I). About 60% of these lesions disappear alone and only 10% progress to HSIL, so the patient is watched.",
    "key": "LSIL = lower third + koilocytes = observe; HSIL or persistent LSIL = cone biopsy.",
    "slides": [
     15,
+    16,
     17,
     18
    ],
@@ -64,11 +72,17 @@
    "past": [
     "pr-path2-p032-q103"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Cervical biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "Colposcopy of a 34-year-old woman shows an acetowhite area at the transformation zone. Biopsy shows pleomorphic nuclei and atypical mitoses reaching the middle third of the epithelium. The surface cells still mature, with a few koilocytes, and the basement membrane is intact. What is the diagnosis?",
+   "stem": "Colposcopy of a 34-year-old woman shows an acetowhite area at the transformation zone. The biopsy is shown. What is the most accurate diagnosis?",
    "correct": "HSIL (CIN II)",
    "wrong": [
     {
@@ -84,7 +98,7 @@
      "why": "Tumor nests would break through the basement membrane into the stroma."
     }
    ],
-   "why": "Grading depends on how high the atypia rises. Here it reaches the middle third and the surface still differentiates, which is CIN II. CIN II and CIN III together are called HSIL and are treated by excision.",
+   "why": "Grading depends on how high the atypia rises. In this biopsy the dark crowded cells pass the lower third and reach the middle third, but the surface cells still flatten and mature: CIN II. The basement membrane is intact. CIN II and CIN III together are called HSIL and are treated by excision.",
    "key": "CIN I = lower third, CIN II = to the middle third, CIN III = nearly full thickness.",
    "slides": [
     15,
@@ -95,7 +109,51 @@
     "pr-path2-p036-q114",
     "pr-path2-p035-q113"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016b",
+     "cap": "Cervical biopsy, H&E"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 38-year-old woman has a cervical biopsy after two abnormal Pap smears. The biopsy is shown. What does it indicate?",
+   "correct": "CIN III",
+   "wrong": [
+    {
+     "t": "CIN I",
+     "why": "In CIN I the atypia stays in the lower third and koilocytes are seen near the surface."
+    },
+    {
+     "t": "CIN II",
+     "why": "In CIN II the atypia reaches the middle third, but the surface cells still flatten and mature."
+    },
+    {
+     "t": "Normal cervix",
+     "why": "Normal squamous cells become large and pale toward the surface and have small nuclei."
+    }
+   ],
+   "why": "Crowded cells with dark, irregular nuclei fill the epithelium from the basement membrane to the surface, and there is no maturation. This is CIN III, a high-grade lesion (HSIL). The basement membrane is still intact, so it is not invasive, and it is treated by excision (cone biopsy).",
+   "key": "Atypia through the full thickness, with no surface maturation and no koilocytes = CIN III.",
+   "slides": [
+    15,
+    16,
+    18
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p036-q114",
+    "pr-path2-p099-q144"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s016c",
+     "cap": "Cervical biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 4,
@@ -161,6 +219,40 @@
    "note": ""
   },
   {
+   "n": 22,
+   "stem": "A 24-year-old woman has painful blisters and ulcers on the vulva. A cervical smear is shown. She is near the end of her first pregnancy. What is the main danger of this infection for the baby?",
+   "correct": "Severe widespread disease at birth",
+   "wrong": [
+    {
+     "t": "Laryngeal papillomas in childhood",
+     "why": "These are caused by HPV 6 and 11, which make koilocytes and warts, not painful blisters."
+    },
+    {
+     "t": "Trophoblast overgrowth in the uterus",
+     "why": "This describes molar pregnancy, which is a fertilization error, not an infection."
+    },
+    {
+     "t": "Scarred tubes and later infertility",
+     "why": "This is a result of chlamydial or gonococcal infection in the woman herself."
+    }
+   ],
+   "why": "The large dark cell has several nuclei pressed together, with pale ground-glass chromatin: the effect of herpes simplex virus. HSV-2 usually infects the genital mucosa. Passage from mother to infant during childbirth can cause a serious, sometimes fatal, systemic infection.",
+   "key": "Multinucleated cell with ground-glass nuclei on a cervical smear = HSV; fear neonatal herpes.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Cervical smear, Papanicolaou stain"
+    }
+   ]
+  },
+  {
    "n": 6,
    "stem": "A 30-year-old woman has a Pap smear showing large squamous cells with enlarged, wrinkled dark nuclei and a clear zone around the nucleus. Which point in her history is most related to this finding?",
    "correct": "Several sexual partners since age 16",
@@ -193,8 +285,44 @@
    "note": ""
   },
   {
+   "n": 23,
+   "stem": "A 47-year-old woman who has never had a Pap smear bleeds after intercourse. The cervix has a hard, fungating mass. The biopsy is shown. What is the diagnosis?",
+   "correct": "Squamous cell carcinoma",
+   "wrong": [
+    {
+     "t": "Cervical adenocarcinoma",
+     "why": "It would form malignant glands; it is about 20% of cervical cancers."
+    },
+    {
+     "t": "High-grade intraepithelial lesion",
+     "why": "The atypical cells would stay above an intact basement membrane, and there would be no mass."
+    },
+    {
+     "t": "Small cell neuroendocrine carcinoma",
+     "why": "It is rare and shows sheets of small dark cells without keratin."
+    }
+   ],
+   "why": "The biopsy shows nests of atypical squamous cells inside the stroma, and some nests have whorls of pink keratin in the center (keratin pearls). This is a well-differentiated invasive squamous cell carcinoma, which makes about 75% of cervical cancers. It is most often found in women who were never screened.",
+   "key": "Nests of squamous cells in the stroma with keratin pearls = invasive squamous cell carcinoma.",
+   "slides": [
+    19,
+    21,
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Cervical biopsy, H&E"
+    }
+   ]
+  },
+  {
    "n": 7,
-   "stem": "A 32-year-old woman with infertility has severe period pain and pain on defecation. Laparoscopy shows red-brown nodules on the pouch of Douglas and a cyst filled with thick brown fluid in the left ovary. Which finding in a biopsy of a nodule confirms the diagnosis?",
+   "stem": "A 32-year-old woman with infertility has severe period pain and pain on defecation. Laparoscopy shows red-brown nodules on the pouch of Douglas. Her left ovarian cyst is removed and opened, as shown. Which finding in a biopsy of a nodule confirms the diagnosis?",
    "correct": "Endometrial-type glands and stroma",
    "wrong": [
     {
@@ -210,7 +338,7 @@
      "why": "This suggests a mucinous carcinoma, primary or from the bowel."
     }
    ],
-   "why": "Dysmenorrhea, infertility, painful defecation and a chocolate cyst point to endometriosis. The pathologist needs endometrial glands and stroma outside the uterus; hemosiderin from repeated bleeding supports it but is not essential.",
+   "why": "The opened cyst is full of old brown blood (chocolate cyst). With dysmenorrhea, infertility and painful defecation this points to endometriosis. The pathologist needs endometrial glands and stroma outside the uterus; hemosiderin from repeated bleeding supports it but is not essential.",
    "key": "Endometriosis = glands + stroma outside the uterus, with or without hemosiderin. \"Red-brown nodule\" is a gross feature.",
    "slides": [
     30,
@@ -224,11 +352,59 @@
     "pr-path2-p038-q123",
     "pr-path2-p101-q151"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Ovarian cyst, gross specimen, opened"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 36-year-old woman has pain on defecation that gets worse with each period. Colonoscopy shows a small raised lesion in the sigmoid colon. The biopsy is shown at low and higher power; normal colonic glands are at the lower edge of the second picture. What is the diagnosis?",
+   "correct": "Endometriosis of the bowel",
+   "wrong": [
+    {
+     "t": "Tubular adenoma of the colon",
+     "why": "Its crowded dysplastic glands come from the colonic lining and have no cellular stroma of their own."
+    },
+    {
+     "t": "Invasive colonic adenocarcinoma",
+     "why": "Malignant glands would show atypia and a scarred (desmoplastic) stroma, without a monthly pattern."
+    },
+    {
+     "t": "Hyperplastic polyp of the colon",
+     "why": "It has serrated colonic crypts at the surface and does not cause pain with periods."
+    }
+   ],
+   "why": "Next to the normal colonic glands there are glands of a different type, lined by tall dark cells and surrounded by dense, blue, cellular stroma. Endometrial glands with endometrial stroma outside the uterus are endometriosis. The tissue bleeds with the hormonal cycle, so the pain follows the periods.",
+   "key": "Glands plus cellular stroma of endometrial type in the wrong place = endometriosis, even in the bowel.",
+   "slides": [
+    30,
+    32,
+    34,
+    35
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p018-q60"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Colonic biopsy, H&E, low power"
+    },
+    {
+     "f": "s034b",
+     "cap": "Same biopsy, higher power"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 53-year-old woman has irregular vaginal bleeding. Ultrasound shows a thick endometrium and a 7-cm solid mass in the right ovary. Curettage shows crowded endometrial glands with little stroma between them. Which ovarian lesion best explains both findings?",
+   "stem": "A 53-year-old woman has irregular vaginal bleeding. Ultrasound shows a thick endometrium and a 7-cm solid mass in the right ovary. The endometrial curettage is shown. Which ovarian lesion best explains both findings?",
    "correct": "Granulosa cell tumor",
    "wrong": [
     {
@@ -244,20 +420,27 @@
      "why": "It is a large multilocular mucin-filled cyst without estrogen effect."
     }
    ],
-   "why": "More glands than stroma is endometrial hyperplasia, and hyperplasia means estrogen without progestin. Granulosa-theca cell tumors make estrogen. Obesity, failure of ovulation, polycystic ovary syndrome and estrogen tablets act in the same way.",
+   "why": "The curettage shows too many glands for the amount of stroma, without cancer: endometrial hyperplasia. Hyperplasia means estrogen without progestin, and granulosa-theca cell tumors make estrogen. Obesity, failure of ovulation, polycystic ovary syndrome and estrogen tablets act in the same way.",
    "key": "Ovarian mass + endometrial hyperplasia = estrogen-producing granulosa cell tumor.",
    "slides": [
-    37
+    37,
+    38
    ],
    "tag": "asked",
    "past": [
     "pr-path2-p026-q85"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Endometrial curettage, H&E"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 29-year-old woman with obesity and irregular cycles has curettage for heavy bleeding. The endometrium shows crowded glands with cytologic atypia; careful evaluation finds no carcinoma. She has no children and strongly wants a pregnancy. Which treatment is most suitable?",
+   "stem": "A 29-year-old woman with obesity and irregular cycles has curettage for heavy bleeding. The endometrium is shown; careful evaluation finds no carcinoma. She has no children and strongly wants a pregnancy. Which treatment is most suitable?",
    "correct": "High-dose progestin",
    "wrong": [
     {
@@ -273,7 +456,7 @@
      "why": "This treats HSIL of the cervix, not an endometrial lesion."
     }
    ],
-   "why": "Hyperplasia with atypia has a 20-50% risk of carcinoma, so the usual treatment is hysterectomy. In a young woman who wants children, high-dose progestin can be tried to balance the estrogen and keep the uterus.",
+   "why": "The picture shows crowded glands lined by large, rounded, pale nuclei with nucleoli; compare them with the two small dark normal glands. This is hyperplasia with atypia (EIN), with a 20-50% risk of carcinoma, so the usual treatment is hysterectomy. In a young woman who wants children, high-dose progestin can be tried to keep the uterus.",
    "key": "Atypical hyperplasia: hysterectomy if family complete; high-dose progestin if fertility is wanted.",
    "slides": [
     38,
@@ -283,11 +466,17 @@
    "past": [
     "pr-path2-p037-q120"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038b",
+     "cap": "Endometrial curettage, H&E"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A thin 74-year-old woman has postmenopausal bleeding. The uterus is small and atrophic but contains a bulky mass. Biopsy shows papillae lined by very atypical cells, and p53 staining is strong and diffuse. What should the team expect from this tumor?",
+   "stem": "A thin 74-year-old woman has postmenopausal bleeding. The uterus is small and atrophic but contains a bulky mass. The biopsy and a p53 stain are shown. What should the team expect from this tumor?",
    "correct": "Early spread in the peritoneal cavity",
    "wrong": [
     {
@@ -303,7 +492,7 @@
      "why": "These are risk factors of type I, through excess estrogen."
     }
    ],
-   "why": "Old age, thin body, atrophic uterus, papillae and p53 accumulation indicate serous (type II) carcinoma. It is aggressive, spreads through the peritoneum and lymphatics, and is often found at a high stage.",
+   "why": "The biopsy shows papillae covered by very atypical cells, and nearly every nucleus is brown with p53, which means a TP53 mutation. In an old, thin woman with an atrophic uterus this is serous (type II) carcinoma. It is aggressive, spreads through the peritoneum and lymphatics, and is often found at a high stage.",
    "key": "Type II = old, thin, atrophy, TP53, peritoneal spread. Type I = estrogen, obesity, hyperplasia, PTEN.",
    "slides": [
     42,
@@ -318,11 +507,21 @@
     "pr-path2-p038-q121",
     "pr-path2-p007-q14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Biopsy of the mass, H&E"
+    },
+    {
+     "f": "s046b",
+     "cap": "Same tumor, p53 immunostain"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 58-year-old obese woman with diabetes and hypertension has postmenopausal bleeding. Curettage shows a well-differentiated tumor of back-to-back glands that resemble endometrium, next to areas of atypical hyperplasia. Which gene is most often inactivated in this tumor?",
+   "stem": "A 58-year-old obese woman with diabetes and hypertension has postmenopausal bleeding. The curettage is shown. Which gene is most often inactivated in this tumor?",
    "correct": "PTEN",
    "wrong": [
     {
@@ -338,18 +537,25 @@
      "why": "It is lost in clear cell carcinoma of the kidney."
     }
    ],
-   "why": "Obesity, diabetes, hypertension and nearby hyperplasia give type I (endometrioid) carcinoma. PTEN is inactivated in about half of atypical hyperplasias and in more than 70% of endometrioid carcinomas.",
+   "why": "The picture shows back-to-back, branching glands with almost no stroma between them: well-differentiated endometrioid (type I) carcinoma, which fits obesity, diabetes and hypertension. PTEN is inactivated in about half of atypical hyperplasias and in more than 70% of endometrioid carcinomas.",
    "key": "Endometrioid = PTEN; serous = TP53.",
    "slides": [
     39,
-    43
+    43,
+    44
    ],
    "tag": "asked",
    "past": [
     "pr-path2-p038-q122",
     "pr-path2-p100-q148"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Endometrial curettage, H&E"
+    }
+   ]
   },
   {
    "n": 12,
@@ -382,7 +588,7 @@
   },
   {
    "n": 13,
-   "stem": "A 44-year-old woman has heavy periods. Ultrasound shows several well-defined round masses in the uterine wall. One is removed: it is firm and gray-white with a whorled cut surface, and shows bundles of bland smooth muscle. She asks what will happen to the others after menopause. What is the best answer?",
+   "stem": "A 44-year-old woman has heavy periods and her uterus is removed. The opened specimen is shown, and microscopy finds no malignant change. Her sister has the same condition and asks what will happen to it after menopause. What is the best answer?",
    "correct": "They usually become smaller",
    "wrong": [
     {
@@ -398,7 +604,7 @@
      "why": "Lung spread is typical of leiomyosarcoma, not of a benign tumor."
     }
    ],
-   "why": "Circumscribed, firm, whorled masses of bland smooth muscle are leiomyomas (fibroids). Estrogen, and possibly oral contraceptives, stimulate them, so they shrink when estrogen falls.",
+   "why": "The uterus contains many round, sharply circumscribed, pale firm masses: leiomyomas (fibroids). Estrogen, and possibly oral contraceptives, stimulate them, so they shrink when estrogen falls.",
    "key": "Fibroids: estrogen makes them grow, menopause makes them shrink; they do not become sarcoma.",
    "slides": [
     48,
@@ -411,11 +617,17 @@
     "pr-path2-p100-q149",
     "pr-path2-p039-q125"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s049a",
+     "cap": "Uterus, opened, gross specimen"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 60-year-old woman has bleeding and a uterus that has enlarged quickly over three months. The removed uterus contains one soft, hemorrhagic 12-cm mass of spindle cells. Which microscopic finding most supports a malignant smooth muscle tumor rather than a fibroid?",
+   "stem": "A 60-year-old woman has bleeding and a uterus that has enlarged quickly over three months. The removed uterus contains one soft, hemorrhagic 12-cm mass. A section is shown. Which feature in this section most supports a malignant smooth muscle tumor rather than a fibroid?",
    "correct": "Zones of coagulative cell necrosis",
    "wrong": [
     {
@@ -431,7 +643,7 @@
      "why": "A cellular leiomyoma can look like this and is benign."
     }
    ],
-   "why": "A single, soft, hemorrhagic, rapidly growing mass after menopause suggests leiomyosarcoma. The diagnosis rests on three features: tumor coagulative necrosis, cytologic atypia and mitotic activity.",
+   "why": "The section shows a very cellular spindle cell tumor that changes suddenly into a pink area of dead cells (upper right): tumor coagulative necrosis. The diagnosis of leiomyosarcoma rests on three features: coagulative necrosis, cytologic atypia and mitotic activity.",
    "key": "Leiomyosarcoma = coagulative necrosis + atypia + mitoses; it arises de novo and goes to the lungs.",
    "slides": [
     49,
@@ -443,7 +655,13 @@
     "pr-path2-p037-q119",
     "pr-path2-p006-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Uterine mass, H&E, low power"
+    }
+   ]
   },
   {
    "n": 15,
@@ -479,7 +697,7 @@
   },
   {
    "n": 16,
-   "stem": "A 57-year-old woman with a BRCA1 mutation has ascites and bilateral nodular ovarian masses. Biopsy shows complex papillae, marked atypia and psammoma bodies, and a TP53 mutation is found. In which site do most tumors of this type begin?",
+   "stem": "A 57-year-old woman with a BRCA1 mutation has ascites and bilateral nodular ovarian masses. A biopsy of one mass is shown. In which site do most tumors of this type begin?",
    "correct": "Fimbrial end of the fallopian tube",
    "wrong": [
     {
@@ -495,7 +713,7 @@
      "why": "Germ cells give teratomas, mostly in the first decades of life."
     }
    ],
-   "why": "This is high-grade serous carcinoma: rapid, TP53-mutated in over 95% and often linked to BRCA1/2. It starts as serous tubal intraepithelial carcinoma at the fimbria rather than in ovarian epithelium.",
+   "why": "The biopsy shows sheets of cells with large, bizarre nuclei and many mitoses: high-grade serous carcinoma, TP53-mutated in over 95% and often linked to BRCA1/2. It starts as serous tubal intraepithelial carcinoma at the fimbria rather than in ovarian epithelium.",
    "key": "High-grade serous = tubal fimbria + TP53/BRCA; low-grade serous = borderline tumor + KRAS.",
    "slides": [
     56,
@@ -503,11 +721,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Ovarian mass, H&E, high power"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 48-year-old woman has a 27-cm mass of the left ovary; the right ovary is normal. The cut surface shows many cysts filled with sticky, jelly-like material, lined by tall cells with pale cytoplasm. Which gene is most likely mutated?",
+   "stem": "A 48-year-old woman has a 27-cm mass of the left ovary; the right ovary is normal. The cut surface and the lining of the mass are shown. Which gene is most likely mutated?",
    "correct": "KRAS",
    "wrong": [
     {
@@ -523,7 +747,7 @@
      "why": "It is linked to familial high-grade serous carcinoma."
     }
    ],
-   "why": "A very large, multicystic, one-sided tumor full of mucin is a mucinous ovarian tumor, and KRAS is the gene to remember. Metastases from the gut also carry KRAS mutations but are more often bilateral (Krukenberg tumor).",
+   "why": "The mass is made of many cysts, and the lining cells are tall with pale tops full of mucin: a mucinous ovarian tumor. KRAS is the gene to remember. Metastases from the gut also carry KRAS mutations but are more often bilateral (Krukenberg tumor).",
    "key": "Mucinous ovary = big, multicystic, unilateral, KRAS; bilateral mucinous masses = think GI metastasis.",
    "slides": [
     60,
@@ -534,11 +758,21 @@
     "pr-path2-p044-q141",
     "pr-path2-p032-q102"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "Ovarian mass, cut surface"
+    },
+    {
+     "f": "s060b",
+     "cap": "Lining of the mass, H&E"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 23-year-old woman has a 9-cm one-chambered ovarian cyst containing hair, greasy yellow material and a tooth. The wall is lined by skin-type epithelium with sebaceous glands. If a cancer develops in this lesion, which type is most likely?",
+   "stem": "A 23-year-old woman has a 9-cm ovarian cyst removed. The opened specimen is shown. If a cancer develops in this lesion, which type is most likely?",
    "correct": "Squamous cell carcinoma",
    "wrong": [
     {
@@ -554,7 +788,7 @@
      "why": "It arises in mucinous tumors, with solid areas and stromal invasion."
     }
    ],
-   "why": "Hair, sebum and teeth in a unilocular cyst mean a mature cystic teratoma, which is benign. About 1% undergo malignant change, usually squamous cell carcinoma, in keeping with the skin-type lining.",
+   "why": "The cyst has one chamber and contains a ball of matted hair and yellow greasy material: a mature cystic teratoma, which is benign. About 1% undergo malignant change, usually squamous cell carcinoma, in keeping with the skin-type lining.",
    "key": "Mature cystic teratoma: benign in over 90%; 1% turn malignant, usually squamous cell carcinoma.",
    "slides": [
     62,
@@ -562,7 +796,47 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s062a",
+     "cap": "Ovarian cyst, opened, gross specimen"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 29-year-old woman, 7 weeks after her last period, has sudden severe lower abdominal pain, and her blood pressure is 80/50 mmHg. The β-hCG is positive. A swollen fallopian tube is removed at emergency surgery and a section is shown. Which structures in the section prove the diagnosis?",
+   "correct": "Chorionic villi",
+   "wrong": [
+    {
+     "t": "Psammoma bodies",
+     "why": "These round calcifications are seen in serous tumors, which do not present like this."
+    },
+    {
+     "t": "Endometrial glands",
+     "why": "Endometrial glands with stroma in the tube mean endometriosis, with a negative pregnancy test."
+    },
+    {
+     "t": "Neutrophils in folds",
+     "why": "These mean acute salpingitis, with fever and discharge."
+    }
+   ],
+   "why": "The section shows the tubal wall and folds below, and above them fresh blood with many pale, round chorionic villi. Placental villi in the tube prove a tubal ectopic pregnancy. More than 90% of ectopic pregnancies are in the tube, and rupture causes an acute abdomen and shock.",
+   "key": "Ectopic pregnancy: the histologic proof is placental villi (or an embryo) in the tube.",
+   "slides": [
+    66,
+    67
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Section of the fallopian tube, H&E"
+    }
+   ]
   },
   {
    "n": 19,
@@ -596,8 +870,45 @@
    "note": ""
   },
   {
+   "n": 26,
+   "stem": "A 19-year-old woman at 14 weeks of pregnancy has a uterus that is too large for dates, with no fetal heart sounds. The tissue removed by curettage is shown. No fetal parts are found, and all the villi are swollen under the microscope. Which karyotype is most likely?",
+   "correct": "46,XX",
+   "wrong": [
+    {
+     "t": "69,XXY",
+     "why": "This triploid karyotype belongs to a partial mole, with fetal parts and some normal villi."
+    },
+    {
+     "t": "45,X",
+     "why": "This is Turner syndrome; the villi do not form grape-like vesicles."
+    },
+    {
+     "t": "47,XX,+21",
+     "why": "This is Down syndrome, which is compatible with a developing fetus."
+    }
+   ],
+   "why": "The tissue is a mass of thin-walled, clear, grape-like vesicles: swollen chorionic villi. With no fetal parts and all villi affected, this is a complete mole. All chromosomes come from the father, and the karyotype is usually 46,XX (sometimes 46,XY).",
+   "key": "Grape-like vesicles without a fetus = complete mole = 46,XX. With fetal parts = partial mole = 69,XXY.",
+   "slides": [
+    69,
+    70,
+    71
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p032-q101"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "Tissue from the uterine cavity, gross"
+    }
+   ]
+  },
+  {
    "n": 20,
-   "stem": "Four months after evacuation of a complete mole, a 28-year-old woman has brown, bloody discharge and cough. β-hCG is very high and rising. Chest X-ray shows several nodules. Curettage shows necrosis with anaplastic cytotrophoblasts and syncytiotrophoblasts but no villi. What is the main treatment?",
+   "stem": "Four months after evacuation of a complete mole, a 28-year-old woman has brown, bloody discharge and cough. β-hCG is very high and rising, and chest X-ray shows several nodules. The curettage is shown. What is the main treatment?",
    "correct": "Chemotherapy",
    "wrong": [
     {
@@ -613,7 +924,7 @@
      "why": "Curettage cures most moles, but this is an invasive cancer with spread."
     }
    ],
-   "why": "Very high β-hCG after a mole, lung nodules and malignant trophoblast without villi are gestational choriocarcinoma. It spreads early through blood vessels, yet nearly 100% of patients are cured with chemotherapy, even with lung metastases.",
+   "why": "The curettage shows blood, necrosis and sheets of anaplastic cytotrophoblasts and syncytiotrophoblasts, but no villi: gestational choriocarcinoma. It spreads early through blood vessels, yet nearly 100% of patients are cured with chemotherapy, even with lung metastases.",
    "key": "Choriocarcinoma: no villi, very high hCG, early spread to the lungs, but excellent response to chemotherapy.",
    "slides": [
     72,
@@ -621,8 +932,14 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Uterine curettage, H&E"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

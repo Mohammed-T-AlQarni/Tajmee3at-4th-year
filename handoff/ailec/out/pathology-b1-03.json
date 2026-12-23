@@ -34,13 +34,7 @@
     "pr-path1-p017-q56",
     "pr-path1-p027-q89"
    ],
-   "note": "",
-   "pics_after": [
-    {
-     "f": "s046z",
-     "cap": "Infarct patterns: global hypotension gives a circumferential subendocardial infarct"
-    }
-   ]
+   "note": ""
   },
   {
    "n": 2,
@@ -249,13 +243,7 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "",
-   "pics_after": [
-    {
-     "f": "s032z",
-     "cap": "The coronary lumen in each angina syndrome"
-    }
-   ]
+   "note": ""
   },
   {
    "n": 9,
@@ -422,12 +410,6 @@
      "f": "s093a",
      "cap": "Drawing of the mitral valve and chordae"
     }
-   ],
-   "pics_after": [
-    {
-     "f": "s092z",
-     "cap": "The four forms side by side: RHD = rheumatic, IE = infective, NBTE = marantic, LSE = Libman-Sacks"
-    }
    ]
   },
   {
@@ -562,12 +544,6 @@
      "f": "s095a",
      "cap": "Drawing of the mitral valve and chordae"
     }
-   ],
-   "pics_after": [
-    {
-     "f": "s092z",
-     "cap": "The four forms side by side: RHD = rheumatic, IE = infective, NBTE = marantic, LSE = Libman-Sacks"
-    }
    ]
   },
   {
@@ -603,12 +579,6 @@
     {
      "f": "s096a",
      "cap": "Drawing of the mitral valve; one leaflet is lifted"
-    }
-   ],
-   "pics_after": [
-    {
-     "f": "s092z",
-     "cap": "The four forms side by side: RHD = rheumatic, IE = infective, NBTE = marantic, LSE = Libman-Sacks"
     }
    ]
   },
@@ -715,11 +685,11 @@
   },
   {
    "n": 22,
-   "stem": "A 59-year-old man dies 2 days after an ST-elevation infarct. The drawing shows a cross-section of his ventricles, with the anterior wall at the bottom. The dark area is the infarct. Which artery was blocked?",
-   "correct": "Left anterior descending artery",
+   "stem": "A 59-year-old man dies 2 days after an ST-elevation infarct. The drawing shows a cross-section of his ventricles, with the posterior wall at the top. The dark area is the infarct. Which artery was blocked?",
+   "correct": "Left anterior descending",
    "wrong": [
     {
-     "t": "Left circumflex artery",
+     "t": "Left circumflex branch",
      "why": "This supplies the lateral wall of the left ventricle, on the outer side of the drawing."
     },
     {

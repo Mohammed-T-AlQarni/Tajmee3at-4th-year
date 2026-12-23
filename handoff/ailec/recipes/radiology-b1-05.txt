@@ -1,0 +1,30 @@
+slide radiology-b1-05 6 radiology-b1-05 s006a crop=.28,.385,.51,.55
+slide radiology-b1-05 6 radiology-b1-05 s006b crop=.27,.17,.70,.92
+slide radiology-b1-05 11 radiology-b1-05 s011a crop=.245,.232,.725,.74 mask=.37,.365,.466,.408 mask=.62,.24,.715,.325
+slide radiology-b1-05 11 radiology-b1-05 s011b crop=.245,.232,.725,.74
+slide radiology-b1-05 14 radiology-b1-05 s014a crop=.035,.40,.278,.67
+slide radiology-b1-05 14 radiology-b1-05 s014b crop=.03,.395,.58,.68
+use radiology-b1-05 s016-2 radiology-b1-05 s016a
+use radiology-b1-05 s017-2 radiology-b1-05 s017a
+use radiology-b1-05 s020-1 radiology-b1-05 s020a
+slide radiology-b1-05 21 radiology-b1-05 s021a crop=.46,.27,.95,.78 mask=.80,.38,.92,.43
+use radiology-b1-05 s023-1 radiology-b1-05 s023a crop=0,0,.503,1
+slide radiology-b1-05 26 radiology-b1-05 s026a crop=.243,.282,.745,.765
+use radiology-b1-05 s028-1 radiology-b1-05 s028a
+use radiology-b1-05 s030-1 radiology-b1-05 s030a crop=.01,.01,.99,.99
+slide radiology-b1-05 32 radiology-b1-05 s032a crop=.51,.29,.945,.85 mask=.69,.36,.82,.40 mask=.67,.49,.775,.555
+slide radiology-b1-05 32 radiology-b1-05 s032b crop=.51,.29,.945,.85
+use radiology-b1-05 s034-2 radiology-b1-05 s034a mask=0,.38,.13,.52
+use radiology-b1-05 s035-2 radiology-b1-05 s035a
+slide radiology-b1-05 38 radiology-b1-05 s038a crop=.232,.252,.727,.778 mask=.525,.28,.60,.36 mask=.455,.595,.54,.675
+use radiology-b1-05 s040-1 radiology-b1-05 s040a
+use radiology-b1-05 s047-2 radiology-b1-05 s047a
+slide radiology-b1-05 50 radiology-b1-05 s050a crop=.243,.257,.74,.78
+use radiology-b1-05 s052-2 radiology-b1-05 s052a
+slide radiology-b1-05 54 radiology-b1-05 s054a crop=.03,.19,.435,.885
+slide radiology-b1-05 54 radiology-b1-05 s054b crop=.46,.19,.935,.885
+slide radiology-b1-05 55 radiology-b1-05 s055a crop=.285,.265,.642,.79
+use radiology-b1-05 s057-1 radiology-b1-05 s057a
+slide radiology-b1-05 58 radiology-b1-05 s058a crop=.325,.225,.655,.775 mask=.345,.39,.41,.42 mask=.52,.29,.585,.345
+use radiology-b1-05 s060-2 radiology-b1-05 s060a
+use radiology-b1-05 s061-2 radiology-b1-05 s061a mask=0,0,1,.05 mask=0,.05,.05,.12
