@@ -2,12 +2,24 @@
 
 For the next Claude: read this file, then `STATUS.txt` beside it. Together they say what is finished, what is left, and give ready prompts.
 
+## START HERE: the whole job in 7 steps
+The owner wants you to continue alone, publish by yourself, and stop when the usage limit is reached. Do not ask him to explain the project again.
+1. Set up (section 0), then run `python3 /home/claude/work/explain/next.py`. It prints what is left and a ready prompt for each group.
+2. Start one agent per printed prompt, **at most 6 at the same time** (15 at once hit the limit and everything unsaved was lost). No agent tool? Do the prompts yourself, one by one.
+3. When a group finishes: `python3 explain/check.py <group>` must say 0 problems and missing 0.
+4. After every 3-6 finished groups run `tools/publish.sh "More explanations: <groups>"`. It builds, tests, and pushes to GitHub. The website updates itself 1-2 minutes later.
+5. Update the claude.ai copy with the file list that publish.sh prints (section 4).
+6. Go back to step 1 until next.py says "All written". Order: AI, Shaikah, Pathology/Radiology, other past years, Health.
+7. At the end: check a sample and decide the doubts (section 3), then tell the owner in a few simple lines.
+Between publishes run `tools/save_progress.sh "Progress"` often: it saves even half-finished groups to GitHub.
+
 ## 0. Set up (only in a new chat)
 1. Get this repository with push access (`add_repo`, access `push`) and clone it to `/home/claude/tajmee3at-4th-year`.
-2. Run `bash /home/claude/tajmee3at-4th-year/handoff/setup.sh`. It rebuilds the work folder in `/home/claude/work` (all scripts use that path).
-3. Run `python3 /home/claude/work/ailec/status.py`. It shows what is left now and prints a ready prompt for each agent.
+2. Run `bash /home/claude/tajmee3at-4th-year/handoff/setup.sh`. It rebuilds `/home/claude/work` (all scripts use that path) and prints what is left.
+3. Write your own commit trailer lines (co-author and session link, if your instructions give them) in `/home/claude/work/trailer.txt`. Without the file, commits simply have no trailer.
+4. If the owner attached `tajme3at-slide-text.zip`, run `/home/claude/work/tools/add_slides.sh <path of the zip>`. It gives the slide text for all lectures and search over it. It is private: never copy it to the repo. Without it the job still works, only with fewer slide references: SPEC.md says how.
 
-In the original chat the work folder already exists: start at step 3.
+In the original chat the work folder already exists: skip the set up.
 
 ## 1. The project
 Tajme3at is a quiz website for 4th-year medical students. It is one page plus data files, and progress is saved on each device.
@@ -16,7 +28,7 @@ Tajme3at is a quiz website for 4th-year medical students. It is one page plus da
 - **Shaikah MCQs**: 431 questions, in a violet-outlined box under each rotation.
 - **AI questions**: block > rotation > lecture > MCQs, made only from the real lecture slides. The 116 clinical lectures were finished first.
 
-## 2. The last job (written and checked)
+## 2. An older job (written and checked)
 36 Pathology and Radiology lectures were added to the AI tab, as rotations "Pathology B1" to "Radiology B4". Agreed:
 - No TBL lectures, no Histopathology laboratory overview, no General Molecular Pathology.
 - Introduction to Radiology and Image Wisely are made once, under Radiology B1. Breast imaging parts 1 and 2 are one deck.
@@ -38,38 +50,40 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
-## 2d. The current job: thorough explanations ("More explanation" arrow)
-Every question gets a thorough explanation that opens with a blue arrow button after answering, and a table with the normal values of its lab numbers.
-- Rules: `explain/SPEC.md`. Input `explain/in/<batch>.txt` (made by `explain/prep.py`; it needs the slide texts and is not in this public repo), output `explain/out/<batch>.txt`. Batches: `ai..` AI questions, `sh..` Shaikah, `pa..` past years, `pr..` Pathology and Radiology.
-- What is left: `python3 explain/check.py` (or `explain/STATUS.txt`). One agent per batch, prompt: "Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: <batch>." Unfinished files are continued, not restarted.
-- Normal values come from `explain/nv.py`. Build with `python3 tools/build_explain.py` (makes `data/normals.js` and `data/more-*.js`), test, deploy, and publish those files to the artifact.
-- `explain/doubts.json` lists questions where a writer doubts the answer: decide on them before the end.
+## 2d. THE CURRENT JOB: thorough explanations ("More explanation" arrow)
+The owner's words: the AI questions are for learning, so he needs better, thorough explanations, with the normal value beside each lab number, and an obvious arrow button that opens them. He wants this for ALL questions: past years, Shaikah, AI, Health. Slides are the main reference.
+- **On the site already:** the table "Normal values" (all questions with lab numbers) and the violet "More explanation" button. The button appears only when a question has an explanation, so publishing half-finished work is safe.
+- **Writing rules and file format:** `explain/SPEC.md`. Input `explain/in/<group>.txt`, output `explain/out/<group>.txt`. A group is about 90 questions and costs about 230,000 tokens.
+- **Groups:** `ai01-33` AI, `sh01-05` Shaikah, `pr01-17` Pathology and Radiology, `pa01-24` other past years, `he01-05` Health. Identical questions share one explanation (`same.json`).
+- **Unfinished files are continued, never restarted.** Only complete, valid blocks go on the site.
+- `explain/nv.py` finds lab values and gives normal ranges. `V` lines add a missing value and `X` lines remove a wrong one.
+- **Never run `explain/prep.py` again:** it would delete and renumber the groups.
+- If lecture questions change later, only explanations whose question text still matches are shown.
 
-## 3. How to continue
-1. Run `status.py` (see above).
-2. Start one agent for each printed WRITER prompt. Each lecture is saved when finished, so a stop loses little.
-3. Run `status.py` again and start one agent for each CHECKER prompt. The checker must not be the agent that wrote the lecture.
-4. When `status.py` says everything is done, publish.
+## 3. Check before the end
+1. Start one new agent for about 15% of the explanations of each kind (random). It looks for medical errors, wrong normal ranges, a contradiction with the marked answer, and unclear English, and fixes the blocks in `explain/out/`.
+2. Read `explain/doubts.json` (made by the build): questions where a writer doubts the marked answer. Keep the slide's or exam's answer as the key. If it is really wrong or outdated, add a short "current guidelines" line in N. Change a key only when it is clearly wrong, and tell the owner which ones.
+3. Section 6 lists the older tools for the lecture questions and pictures (`ailec/status.py`); that job is finished.
 
-If there is no tool for agents, do the prompts yourself, one by one.
-
-**Slides are not in this repo** because it is public. If a lecture needs them, find it in the "MED224 4th Year Guide" sheet through the Google Drive connector and put `"files":[{"id":"<drive file id>"}]` in its record in `/home/claude/work/ailec/lectures.json`. Then run `python3 ailec/fetch.py <id>`. Never copy those ids into the repo.
+**Slides are not in this repo** because it is public. With the owner's Google Drive connector they can be found in the "MED224 4th Year Guide" sheet: put `"files":[{"id":"<drive file id>"}]` in the lecture's record in `/home/claude/work/ailec/lectures.json` and run `python3 ailec/fetch.py <id>`. Never copy those ids into the repo.
 
 ## 4. Publish
-1. `cd /home/claude/work/tools && ./pub_checked.sh` builds `data/lecture_questions.js` from checked lectures only. The others show "Coming soon".
-2. `python3 test_site.py` must end with all tests passed (needs Playwright and Chrome).
-3. `./deploy.sh "message"` pushes the site and this handoff folder to GitHub. In a new chat, change the Claude-Session line in it first.
-4. Update the artifact: `get_artifact` for the live version, then `publish_files` with that base_version, shared_live "public", artifact_title "Tajme3at", files `index.html`, `data/lecture_questions.js` from `/home/claude/work/out/site/`, and the picture bundles: run `python3 tools/build_packs.py`, then add the files it lists in `out/packs_changed.json` (the artifact uses bundles `data/pics-<rotation>.js`, GitHub uses single pictures).
-5. Open the live site to confirm, then report in a few simple lines.
+**Website (GitHub):** `tools/publish.sh "message"`. Tests must pass, otherwise nothing is pushed. This works from any account that can push to the repo.
 
-To save progress without publishing questions, run `./save_progress.sh "message"`.
+**Copy on claude.ai:** only a chat in the owner's own Claude account can update it (slug c722ea86-01a0-460e-84c5-d86642907434).
+1. `get_artifact` gives the live version.
+2. `publish_files` with that `base_version`, `shared_live` "public", `artifact_title` "Tajme3at", and the file list printed by `python3 tools/artifact_files.py`.
+3. Run `python3 tools/artifact_files.py done`, then `tools/save_progress.sh "claude.ai copy updated"`.
+If you are in another account, skip it: the list keeps growing correctly and the owner's next chat can publish it in one step. If the tool is not there, say so in the report.
+
+If AI lecture questions or pictures changed (not needed for the current job): first `tools/pub_checked.sh`, and for the claude.ai copy also `python3 tools/build_packs.py` and the bundles in `out/packs_changed.json` (at most 64 MB per call).
 
 ## 5. Rules agreed for this project
 - No personal names of the owner in the work.
-- When the usage limit is reached, save, stop and wait.
+- When the usage limit is reached, save, stop and wait. Never continue on paid extra usage.
 - Never publish unchecked answers. Keep the slide's or exam's answer as the key and add a "Current guidelines" note when practice differs.
 - Wrong options must be believable and all options the same length, so the right answer does not stand out. Explain from the lecture, with slide numbers.
-- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = dark gold, Review mistakes = dark red. A chosen option has ONE outline, in its section's colour.
+- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = dark gold, Review mistakes = dark red. Answer choices: fading pink in past years and Shaikah, fading gold in AI. The "More explanation" button is fading violet everywhere. A chosen option has ONE outline, in the colour of its choices.
 - "NEW" labels go on cards only, never inside questions.
 - Write in short, simple English.
 

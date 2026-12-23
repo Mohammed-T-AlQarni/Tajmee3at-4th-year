@@ -145,12 +145,13 @@ def find(s0):
             if name=='eGFR': st='Normal' if v>=90 else 'Slightly low' if v>=60 else 'Low'
             if name=='HbA1c': st='Normal' if v<5.7 else 'Prediabetes range' if v<6.5 else 'High'
             if kid and 'kid' in fl: tx='depends on age ('+('adult: '+tx)+')'; st=''
+            if name=='PaO₂' and re.search(r'L/min|FiO|oxygen (?:by|via|mask|through)|on (?:\d+ ?% )?oxygen|ventilat|intubat',s,re.I) and not re.search('room air',s,re.I): tx='80–100 mmHg on room air (higher is expected on oxygen)'; st='Low' if v<80 else ''
             shown=(raw+(' ' if unit and not unit.startswith('%') else '')+unit).strip()
             out.append((m.start(1),dict(t=name,v=shown,n=tx,s=st))); used.append((m.start(1),m.end(1)))
     if not (kid):
         for m in re.finditer(r'(?:\bBP|blood pressure)'+LINK+r'(\d{2,3})\s*/\s*(\d{2,3})',s,re.I):
-            a1,b1=int(m[1]),int(m[2]); st='Low' if a1<90 else 'High' if a1>=140 or b1>=90 else 'Normal' if a1<120 and b1<80 else 'Slightly high'
-            if not any(m.start(1)<e and m.end(1)>b for b,e in used): out.append((m.start(1),dict(t='Blood pressure',v=f'{a1}/{b1} mmHg',n='below 120/80 mmHg (high: 140/90 or more)',s=st)))
+            a1,b1=int(m[1]),int(m[2]); st='Low' if a1<90 else 'High' if a1>=140 or b1>=90 else 'Slightly low' if a1<100 or b1<60 else 'Normal' if a1<130 and b1<85 else 'Slightly high'
+            if not any(m.start(1)<e and m.end(1)>b for b,e in used): out.append((m.start(1),dict(t='Blood pressure',v=f'{a1}/{b1} mmHg',n='90/60 to 120/80 mmHg (high: 140/90 or more)',s=st)))
     out.sort(key=lambda x:x[0]); r=[]; seen=set()
     for _,d in out:
         k=(d['t'],d['v'])

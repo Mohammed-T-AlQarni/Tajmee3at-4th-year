@@ -1,17 +1,17 @@
 @lec-infectious-disease-04-01
-C 6 days of fever and dry cough | A viral lower respiratory infection is likely. Bacterial pneumonia more often gives a sudden start and yellow or rusty sputum.
+C 6 days of fever and dry cough | A viral lower respiratory infection is likely.
 C Increasing breathlessness | In COVID-19 the lungs often get worse around the end of the first week.
-C Brother has COVID-19 | Close contact raises the chance of this virus before any test is done.
-C Bilateral peripheral ground-glass opacities | Hazy grey areas near the pleura mean that the air spaces are partly filled. This is typical of COVID-19, but influenza and other viruses can look the same.
+C Brother has COVID-19 | Close contact makes this virus likely.
+C Bilateral peripheral ground-glass opacities | Hazy grey areas near the pleura mean that the air spaces are partly filled.
 C CRP 60 mg/L (normal below 5 mg/L) | C-reactive protein shows inflammation. It does not tell the cause.
 L Separate two ideas: evidence that supports a disease and evidence that proves it. History, CT and CRP make COVID-19 very likely. Only a test that finds the virus itself can prove it.
 L RT-PCR (reverse transcription polymerase chain reaction) does this. The virus has an RNA genome. The test copies this RNA into DNA and then multiplies it many times, so even a small amount is found.
 L The sample must come from the place where the virus is. Early, this is the nose and throat. Later, the virus may be mainly in the lungs. So a negative swab in a patient with clear pneumonia does not exclude the disease. Repeat the test, or send sputum, tracheal aspirate or lavage fluid.
 D A This would answer whether he had contact with the virus weeks ago. IgG usually appears about 2 weeks or more after the start of symptoms.
-D B This would be the right request for sudden high fever, purulent sputum and one consolidated lobe, where a bacterium such as pneumococcus is likely.
+D B This would be the right request for sudden high fever, purulent sputum and one consolidated lobe.
 D D A repeat scan helps when the patient gets worse and you look for a complication, such as pulmonary embolism with contrast CT.
 N Trap: a typical CT with a negative first PCR means "repeat the PCR", not "no COVID-19".
-N An approved rapid antigen test in a suspected case can also count as confirmation. A negative rapid test is less reliable.
+N An approved rapid antigen test in a suspected case can also count as confirmation.
 R infectious-disease-04 | 11, 12, 24, 33
 
 @lec-infectious-disease-04-02
@@ -20,8 +20,8 @@ C ARDS | Acute respiratory distress syndrome: inflamed lungs fill with protein-r
 C Needs invasive mechanical ventilation | Her own breathing cannot keep oxygen at a safe level. This is respiratory failure.
 C Blood pressure 110/70 mmHg | The circulation is still good, so she has no septic shock.
 L Ask three questions in order. Is there pneumonia or a need for oxygen? If no, the disease is mild to moderate. If there is pneumonia, is the respiratory rate above 30/min, the saturation below 90% on room air, or is there severe distress? Then it is severe. Is an organ failing? Then it is critical.
-L Critical disease has four possible doors: ARDS, respiratory failure that needs ventilation, sepsis, and septic shock. One open door is enough. A good result in another organ does not close it.
-L The category decides the treatment. Critical patients go to intensive care. They receive a systemic steroid such as dexamethasone, and remdesivir is part of the same protocol. The ventilator uses small breaths to protect the lung. If oxygen stays very low, the next steps are the prone position and then ECMO (oxygenation outside the body).
+L Critical disease has four possible doors: ARDS, respiratory failure that needs ventilation, sepsis, and septic shock. One open door is enough.
+L The category decides the treatment. Critical patients go to intensive care. They receive a systemic steroid such as dexamethasone, and remdesivir is part of the same protocol. If oxygen stays very low, the next steps are the prone position and then ECMO (oxygenation outside the body).
 D A She would breathe fast, for example 34/min, with a saturation of 87% on room air, but would improve with a nasal cannula or mask.
 D B She would have fever, sore throat or cough only, a clear chest and a normal saturation without oxygen.
 D C She would have more symptoms than a mild case, but still no pneumonia and no need for oxygen in this protocol.
@@ -35,10 +35,10 @@ C Respiratory rate 34/min (normal 12-20/min) | He breathes fast to bring in more
 C Oxygen saturation 87% on room air (normal 95-100%) | Below 90% is a second criterion.
 C Improves on nasal oxygen | The lungs still work well enough with a little help. He is not in ventilatory failure.
 C Blood pressure 128/76 mmHg | There is no shock.
-L The virus infects the cells that line the alveoli. Fluid and inflammatory cells fill some air spaces. Blood still flows through these areas but takes up no oxygen. This is called ventilation-perfusion mismatch, and it lowers the saturation. The brain answers with faster breathing.
+L The virus infects the cells that line the alveoli. Fluid and inflammatory cells fill some air spaces. Blood that flows there takes up no oxygen, so the saturation falls. The brain answers with faster breathing.
 L Apply the definition step by step. Pneumonia signs: yes. Then only one of three is needed: rate above 30/min, saturation below 90% on room air, or severe respiratory distress. He has two. Now look for organ failure. Ventilation, ARDS, sepsis and shock are all absent, so the class stops at severe.
 L This class changes the plan. He is admitted, gets oxygen, intravenous remdesivir and dexamethasone, and is watched closely, because he can become critical within hours.
-D B He would be intubated, or have ARDS, or need a vasopressor for septic shock. Failure to improve on simple oxygen would be a warning.
+D B He would be intubated, or have ARDS, or need a vasopressor for septic shock.
 D C His saturation would be normal on room air and there would be no signs of pneumonia, only fever, sore throat, cough or body aches.
 D D The virus would be found by chance, for example during contact screening, and he would have no complaints at all.
 N Always read the saturation on room air. A value of 95% on oxygen can hide severe disease.
@@ -50,18 +50,18 @@ C 69 years old with diabetes and COPD | Three risk factors for severe COVID-19: 
 C Symptoms for 2 days | The virus is still multiplying. This is the time when an antiviral drug can work.
 C Oxygen saturation 97% on room air (normal 95-100%) and a clear chest | No pneumonia and no need for oxygen, so the disease is mild.
 C Normal kidney and liver function | The drug needs a check of both organs, and she passes.
-L COVID-19 has two phases. In the first days the virus copies itself, so antivirals help. In some patients a second phase follows, usually after about a week, when the immune system damages the lungs. Then steroids and tocilizumab help. Match the drug to the phase.
-L Nirmatrelvir blocks the main protease of the virus. This enzyme cuts long viral proteins into working parts, so without it no new virus is made. The liver enzyme CYP3A4 breaks nirmatrelvir down quickly. Ritonavir blocks that enzyme and keeps the level high. It is a "booster" here and does not treat COVID-19 itself.
+L COVID-19 has two phases. In the first days the virus copies itself, so antivirals help. In some patients a second phase follows, usually after about a week, when the immune system damages the lungs. Then steroids and tocilizumab help.
+L Nirmatrelvir blocks the main protease of the virus. This enzyme cuts long viral proteins into working parts, so without it no new virus is made. The liver enzyme CYP3A4 breaks nirmatrelvir down quickly. Ritonavir blocks that enzyme and keeps the level high. It is only a "booster" here.
 L The course is twice daily for 5 days, started within 5 days of the first symptom. Before you prescribe, check three things: drug list, kidney function and liver function.
 D A She would be in hospital on dexamethasone, with oxygen needs rising quickly and a high CRP (normal below 5 mg/L).
 D C The PCR would be positive for influenza, and she would present within about 48 hours in the flu season.
 D D She would have pneumonia and a low saturation, and would need supplemental oxygen in hospital.
-N Trap: steroids in mild COVID-19 without oxygen need bring no benefit and may cause harm. They would also raise her glucose.
+N Trap: steroids in mild COVID-19 without oxygen need bring no benefit and may cause harm.
 N If Paxlovid is not possible, a short course of IV remdesivir is an alternative for high-risk outpatients.
 R infectious-disease-04 | 52, 53, 55, 57, 58
 
 @lec-infectious-disease-04-05
-C 66 years old with hypertension | Both are risk factors for severe COVID-19. This is the reason to treat mild disease.
+C 66 years old with hypertension | Both are risk factors for severe COVID-19.
 C High cholesterol | A clue that he takes a statin. Always ask for the full drug list before this treatment.
 C Nirmatrelvir with ritonavir | Ritonavir is a strong blocker of the liver enzyme CYP3A4. The danger is in the drugs that need this enzyme.
 L Think of CYP3A4 as the exit door for many medicines. Ritonavir closes the door so that nirmatrelvir stays in the body. But every other medicine that uses the same door is also trapped, and its level rises.
@@ -79,12 +79,12 @@ C COVID-19 pneumonia | The virus has reached the lungs, so this is more than mil
 C Oxygen saturation 86% on room air (normal 95-100%) | Below 90% on room air means severe disease.
 C 94% with 4 L/min of oxygen | He needs supplemental oxygen. This need is the switch that turns steroids on.
 C Stable with normal kidney function | He has no rapid decline, and there is no kidney problem that would complicate remdesivir.
-L He is between the two phases of the illness. The virus is still active, and the inflammation has started to injure the lungs. So he gets one drug for each problem.
+L He is between the two phases of the illness. The virus is still active, and the inflammation has started to injure the lungs.
 L Remdesivir is a false building block of RNA. The viral polymerase puts it into the new chain, and copying stops. It works best early. The dose is 200 mg IV on the first day, then 100 mg daily for 5-10 days. Watch the liver enzymes.
 L Dexamethasone calms the immune response. In patients who need oxygen it lowers mortality. The usual dose is 6 mg daily for up to 10 days. Watch the glucose, because it can rise sharply in diabetics.
 L The next step depends on the course. If the oxygen need rises quickly and CRP is high, add tocilizumab. If he improves, stop the drugs at discharge.
 D A Neither drug fits a stable inpatient on low-flow oxygen: one is for outpatients at high risk, and the other is for rapid decline on steroids.
-D C The PCR would be positive for influenza. Even then, steroids are not a routine part of influenza treatment.
+D C The PCR would be positive for influenza.
 D D He would be getting worse within hours and already be on dexamethasone. Tocilizumab without a steroid is not the recommended combination.
 N Decision by oxygen: no oxygen need and high risk = Paxlovid; oxygen need = remdesivir + dexamethasone; fast decline = add tocilizumab.
 R infectious-disease-04 | 52, 55, 56, 57, 58
@@ -126,7 +126,7 @@ D A This would be correct if the item asked for were the last one. The N95 is re
 D C This would be first only if gloves and gown were peeled off together as one piece, which is an accepted alternative method.
 D D This comes after the first hand hygiene, when clean hands can safely reach the head.
 N Memory aid: on = gown, mask, goggles, gloves. Off = gloves, gown, goggles, mask. Hand hygiene comes before touching the face and at the end.
-N Most staff infections happen during removal, not during patient care, so do it slowly.
+N Removal is the step with the highest risk of contaminating yourself, so do it slowly.
 R infectious-disease-04 | 39, 40
 
 @lec-infectious-disease-04-10
@@ -146,11 +146,11 @@ R infectious-disease-04 | 31, 39, 40
 C Camel owner from central Saudi Arabia | Dromedary camels are the animal source of MERS-CoV (Middle East respiratory syndrome coronavirus).
 C Rapidly worsening breathlessness with bilateral pneumonia | MERS often moves quickly to severe pneumonia and ARDS.
 C Creatinine is rising (normal about 0.7-1.3 mg/dL in men) | Acute kidney injury. It is much more typical of MERS than of a common viral infection.
-C SARS-CoV-2 and influenza PCR negative | The two most common viral causes are less likely. A PCR finds only the virus that it was designed for.
+C SARS-CoV-2 and influenza PCR negative | The two most common viral causes are less likely.
 L Seven coronaviruses are known to infect humans. Four cause common colds. Three crossed from animals and can kill: SARS-CoV (2002-2003, China), MERS-CoV (2012, Saudi Arabia) and SARS-CoV-2 (2019, China). The animal and the place in the history tell you which one to think of.
 L MERS-CoV enters cells through a receptor called DPP4. It is found on cells deep in the lung and also in the kidney. This helps to explain pneumonia with renal failure. SARS-CoV-2 uses another receptor, ACE2.
-L Confirm with a MERS-CoV RT-PCR, best on a lower respiratory sample such as sputum or tracheal aspirate. Isolate him at once, because hospital outbreaks are well known. Report the case. Treatment is supportive: oxygen, ventilation, dialysis, and ECMO as a rescue.
-D A He would have contact with a human case, and the PCR would normally be positive. Loss of smell would be a helpful clue.
+L Confirm with a MERS-CoV RT-PCR, best on a lower respiratory sample such as sputum or tracheal aspirate. Isolate him at once, because hospital outbreaks are well known. Treatment is supportive: oxygen, ventilation, dialysis, and ECMO as a rescue.
+D A He would have contact with a human case, and the PCR would normally be positive.
 D B The history would be from the 2002-2003 epidemic in China. No natural outbreak has been reported since 2004.
 D D He would have a runny nose and sore throat for a few days, with a normal chest X-ray and creatinine.
 N In Saudi Arabia, ask every patient with severe pneumonia about camels, raw camel milk and recent hospital contact.
@@ -174,7 +174,7 @@ C R0 of 2.2 at first | One patient infects 2.2 others on average, so the number 
 C Falls to 0.8 after masks and isolation | One patient now infects less than one other person. Each round of cases is smaller than the last.
 L Calculate it. Start with 100 patients. With a value of 2.2, the next rounds have 220, then 484, then about 1,065 cases. With 0.8, they have 80, then 64, then 51 cases. The outbreak becomes smaller, but it does not stop in one day.
 L The number depends on three things: the chance of transmission at each contact, the number of contacts, and how long a patient stays infectious. Masks and hand hygiene lower the first. Distance and isolation lower the second. Early diagnosis and isolation shorten the third.
-L Strictly, R0 is used when nobody is immune and nothing is done. After control measures or vaccination, the correct name is the effective reproduction number (Rt or Re). The rule with the limit of 1 is the same.
+L Strictly, R0 is used when nobody is immune and nothing is done. After control measures or vaccination, the correct name is the effective reproduction number (Rt or Re).
 L Herd immunity uses the same idea. The part of the population that must be immune is 1 - 1/R0. For 2.2 this is 1 - 0.45 = about 55%.
 D A The value would have fallen but would still be above 1, for example from 2.2 to 1.3.
 D C The value would be exactly 1, so each patient is replaced by one new patient. This is an endemic, steady state.
@@ -183,15 +183,15 @@ N Reproduction number = how many people one case infects. Case fatality = how ma
 R infectious-disease-04 | 26
 
 @lec-infectious-disease-04-14r2
-C Previously healthy, 38 years old | He has a good chance to recover if he survives the lung failure. This makes him a suitable candidate.
+C Previously healthy, 38 years old | He has a good chance to recover if he survives the lung failure.
 C Severe ARDS from MERS-CoV | The alveoli are full of fluid, so blood passes the lungs without taking up oxygen.
 C Low oxygen for 24 hours despite optimal ventilation | This is refractory hypoxemia. More pressure from the ventilator would only damage the lung.
 C One dark and one bright red blood line | Dark blood leaves the body without oxygen. Bright blood returns with oxygen.
-L In refractory ARDS, the ventilator can push oxygen in, but the lung cannot pass it to the blood. ECMO goes around the problem. A pump takes blood from a large vein through a thick cannula. In the oxygenator a thin membrane separates blood from gas. Oxygen enters, and carbon dioxide leaves. The warm blood then returns to the patient.
+L In refractory ARDS, the ventilator can push oxygen in, but the lung cannot pass it to the blood. ECMO goes around the problem. A pump takes blood from a large vein through a thick cannula. In the oxygenator a thin membrane separates blood from gas. Oxygen enters, and carbon dioxide leaves.
 L ECMO does not cure the virus. It gives the lungs time to heal, and the ventilator can be set to gentle values. For lung failure alone, blood returns to a vein (veno-venous). If the heart also fails, it returns to an artery (veno-arterial).
 L The main risks are bleeding, because heparin is needed, clots and infection. Results are better in centres with more than 30 cases a year.
 D A You would see a tight face mask and one air tube, with no blood in the lines. It fits COPD with high carbon dioxide or lung oedema.
-D B The blood lines would be thin, and a narrow filter would be connected to clear dialysis fluid. The reason would be high potassium, fluid overload or uraemia.
+D B The blood lines would be thin, and a narrow filter would be connected to clear dialysis fluid.
 D D You would see wide nasal prongs with a heated humidifier. It fits a patient who is awake and only needs more oxygen.
 N Order in severe ARDS: lung-protective ventilation, prone position, then ECMO as a rescue.
 R infectious-disease-04 | 59, 61, 62
@@ -199,8 +199,8 @@ R infectious-disease-04 | 59, 61, 62
 @lec-infectious-disease-04-15
 C Nurse with contact to a COVID-19 patient | She has a high chance of infection and can also infect her patients. She should be isolated until the result.
 C Fever and cough for one day | Very early disease. The virus is mostly in the nose and throat, so an upper respiratory sample is right.
-C Swab along the floor of the nose to the back wall | This is the nasopharyngeal swab. It goes straight back, parallel to the palate, not up.
-L The amount of virus is not the same in every place and on every day. In early disease it is highest in the nasopharynx, but one swab can miss it because of bad technique or a poor sample. A second swab from the back of the throat gives another chance. Both swabs can go into the same tube of transport medium, so they need only one test.
+C Swab along the floor of the nose to the back wall | This is the nasopharyngeal swab.
+L The amount of virus is not the same in every place and on every day. In early disease it is highest in the nasopharynx, but one swab can miss it because of bad technique or a poor sample. A second swab from the back of the throat gives another chance. Both can go into one tube.
 L Later the virus can disappear from the nose while it is still present in the lungs. For a patient with pneumonia, a sample from below gives a better result.
 L So choose the sample by the stage and the place of the disease: early and mild means nose plus throat; productive cough or intubated means sputum, tracheal aspirate or lavage.
 D B She would have a productive cough with pneumonia. Sputum should not be induced by force in suspected COVID-19, because this produces aerosols.
@@ -210,3 +210,1096 @@ N Trap: one negative swab on day 1 does not clear a nurse with symptoms and cont
 N Send the sample cold and take it with N95, gown, gloves and eye protection.
 R infectious-disease-04 | 11, 12
 
+@lec-infectious-disease-05-01
+C Shepherd who makes cheese from raw goat milk | Two risks together: contact with animals and unpasteurised dairy.
+C 3 weeks of fever that comes and goes | Undulant fever. Bacteria are released from cells in waves.
+C Night sweats | Typical in brucellosis, often heavy.
+C Low back pain and a painful knee | Bone and joint disease is the most common focal problem: sacroiliitis, spondylitis and arthritis.
+C Spleen just palpable | The bacteria live in the macrophages of the spleen, liver, marrow and lymph nodes, so these organs may enlarge.
+L Brucella enters through the gut, broken skin, the eye or the lung. Macrophages swallow it but cannot kill it. It multiplies inside them and travels to the organs rich in macrophages. This explains the long wave-like fever, the sweats and the spread to bones.
+L To choose the species, ask which animal. Raw milk and fresh soft cheese stay infectious.
+L The next step is to take blood cultures and an agglutination test before antibiotics. If the back pain is strong, do MRI of the spine, because spondylitis needs longer treatment.
+D B He would have travelled to an area with poor sanitation. The fever would climb day by day, with headache, abdominal pain and perhaps rose spots.
+D C He would work with pigs, for example on a pig farm or in a slaughterhouse in South America or the United States.
+D D He would work with cows. The illness looks the same but is often milder than with the goat and sheep species.
+N Fever for weeks + sweats + back or joint pain in Saudi Arabia: always ask about raw milk and animals.
+N Tuberculosis of the spine is the main differential. It usually affects the thoracic spine; Brucella prefers the lumbar spine.
+R infectious-disease-05 | 11, 13, 17, 21, 22, 26
+
+@lec-infectious-disease-05-02
+C Veterinarian on a farm with cattle only | Work with animals is the main risk group, and the animal gives the species.
+C Removed aborted fetuses without gloves | Placenta, fluid and fetal tissue of infected cows contain huge numbers of bacteria. They enter through small cuts or the eyes.
+C Four weeks later | Inside the incubation period of 5 days to 3 months.
+C Fever, sweating, headache and muscle pain | A non-specific, flu-like start.
+L The name tells the story: abortus means abortion. In a pregnant cow, Brucella grows strongly in the placenta, which contains a sugar alcohol called erythritol. The fetus dies and is aborted. Repeated abortions in a herd are a sign of infection. The human placenta has little erythritol, but infection in pregnancy can still cause fetal loss.
+L The organism is strong outside the body. It can live for months in cool, wet places, such as aborted material, hay and clothes. So gloves, glasses and protective clothing are needed, and the material must be destroyed.
+L A second danger for veterinarians is the live cattle vaccine. A needle accident with it can cause disease. There is no vaccine for humans.
+D A He would handle pigs. This is rare in the Middle East, North Africa and India for religious reasons.
+D B He would handle goats, sheep or camels. This is the species most often found in Saudi patients, and usually the most severe.
+D C He would handle dogs, for example in a breeding kennel. The disease in humans is rare and usually mild.
+N Person-to-person spread is rare. The source is nearly always an animal or its product.
+N After a high-risk exposure, doxycycline plus rifampicin for 3 weeks can be given as prevention.
+R infectious-disease-05 | 4, 11, 14, 15, 16, 17, 18, 20, 36
+
+@lec-infectious-disease-05-03
+C Drinks raw camel milk | Camels carry Brucella, and raw milk is a direct route of infection.
+C Fever, chills and sweating for 10 days | Early acute disease. Antibodies may still be low at this time.
+C Normal examination except temperature 38.6 C (normal 36.1-37.5) | This is common. The symptoms in brucellosis are often stronger than the signs.
+L Specific means "a positive result proves the disease". Growing the organism is the strongest proof, because nothing else can give this result. Antibody tests can be positive from an old infection or from cross-reaction with other bacteria, for example Yersinia enterocolitica O:9.
+L Sensitive means "a negative result excludes it". Here blood culture is weak, with 17-85% positive. The bacteria hide inside cells, grow slowly, and are fewer in the blood when the disease is chronic. So do not stop after one negative culture.
+L In practice you send both at the same time: two or three sets of blood cultures and an agglutination test. Tell the laboratory that you suspect Brucella. The staff must work in a safety cabinet and may keep the bottles longer. Bone marrow culture is more sensitive and helps when the others are negative.
+D A She would have diarrhoea as the main problem, for example after a restaurant meal, and you would look for Salmonella, Shigella or Campylobacter.
+D B It would be chosen as a quick supporting test for early disease, since IgM is the first antibody to rise.
+D D It would be the best answer if cultures were negative and she had been ill for 2-3 weeks, with a titre above 1:160.
+N Read the wording: "most specific" = blood culture; "most sensitive" = bone marrow culture; "supports the diagnosis" = agglutination titre.
+R infectious-disease-05 | 17, 18, 29, 30, 31
+
+@lec-infectious-disease-05-04
+C Farmer with raw sheep milk | A clear exposure to B. melitensis.
+C Fever and joint pain for 3 weeks | Enough time for antibodies to appear, so serology is now useful.
+C Two blood cultures without growth | This does not exclude the disease. Only 17-85% of cases have a positive culture.
+L In a tube agglutination test, the patient's serum is mixed with killed Brucella. If antibodies are present, they join the bacteria into visible clumps. The laboratory dilutes the serum step by step: 1:20, 1:40, 1:80, 1:160, 1:320, 1:640. The titre is the last dilution that still shows clumps. So a larger second number means more antibody.
+L A titre of 1:640 means that the serum can be diluted 640 times and still works. This is strong. In a region where many people meet the organism, low titres such as 1:40 are found in healthy persons. That is why a limit is used. A fourfold rise in two samples taken 2 weeks or more apart is also strong evidence.
+L One trap is the prozone effect. With very much antibody, the first tubes can look falsely negative. The laboratory must test high dilutions.
+D B This would fit an old contact or a very early infection. You would repeat the test after 2 weeks to look for a rise.
+D C This would be used in a well person after typhoid fever, for example a cook, to find out if he is a chronic carrier.
+D D This would point to typhoid fever in a person with travel and rising fever. It is unreliable in endemic areas.
+N After treatment, titres can stay positive for months. Follow the symptoms, not the titre alone.
+R infectious-disease-05 | 17, 29, 30, 63
+
+@lec-infectious-disease-05-05
+C Culture-proven brucellosis | The diagnosis is certain, so the task is only to choose the best regimen.
+C No spine, heart or brain involvement | Uncomplicated disease. The standard length of 6 weeks is enough. Focal disease needs longer treatment.
+C Normal kidney function | An aminoglycoside is safe to use. It can damage the kidney and the inner ear.
+L Brucella hides in macrophages, inside a protected compartment. A drug must enter the cell and stay long enough. Doxycycline does this well. It blocks protein production at the 30S ribosome.
+L The aminoglycoside (streptomycin or gentamicin) enters cells poorly, but it kills the bacteria outside them quickly. So one drug works inside and the other works outside. Together they give fewer relapses than either drug alone.
+L Two numbers to learn: doxycycline 100 mg twice daily for 6 weeks in every regimen, plus streptomycin for 2-3 weeks or gentamicin for 1-2 weeks. Relapse usually comes in the months after treatment. It is mostly due to a short course or missed tablets, not to resistance, and the same drugs can be used again.
+D A The aminoglycoside part is right, but the long partner drug is cut short. No form of brucellosis is treated with only 2 weeks of doxycycline.
+D B A quinolone would have a place only as a partner of rifampicin, when the standard drugs cannot be used.
+D C This would be chosen if he could not come for daily injections, or if his kidney function were poor.
+N Rule: brucellosis = two drugs, at least 6 weeks. One drug or a short course = relapse.
+N Teach him: take doxycycline with much water, avoid strong sun, and do not take it with milk, iron or antacids.
+R infectious-disease-05 | 3, 24, 32, 33
+
+@lec-infectious-disease-05-06
+C 14 weeks pregnant | Fetal teeth, bones, ears and nerves are developing. Each drug must be checked for the fetus.
+C Unpasteurised cheese | A common source of Brucella and also of Listeria. Both are dangerous in pregnancy.
+C Confirmed by blood culture | The infection is active, so treatment cannot wait until after birth.
+L Untreated brucellosis in pregnancy can cause abortion, preterm birth and infection of the baby. So she needs treatment now, but the two best drugs are excluded.
+L Tetracyclines, including doxycycline, bind calcium. After about the fourth month they settle in the fetal teeth and bones, and they can harm the mother's liver. Aminoglycosides cross the placenta and can damage the eighth cranial nerve, which causes deafness. This is best known for streptomycin.
+L Rifampicin (rifampin) enters cells well and is acceptable in pregnancy. TMP-SMX (trimethoprim-sulfamethoxazole) blocks folate use in the bacteria. She needs folic acid with it, especially in early pregnancy. Close to delivery it is avoided, because it can raise bilirubin in the newborn brain (kernicterus). Treatment lasts at least 6 weeks.
+D A She would be a non-pregnant adult with normal kidneys. There this combination is one of the most effective.
+D C She would be a non-pregnant adult who prefers tablets only. It is convenient but less effective than a regimen with an aminoglycoside.
+D D No common group fits this pair. Streptomycin belongs with doxycycline in a non-pregnant adult.
+N In pregnancy avoid: tetracyclines, aminoglycosides (especially streptomycin) and usually quinolones. Penicillins and cephalosporins are safe, but they do not cure brucellosis.
+N Tell her that rifampicin turns urine and tears orange. After birth, breastfeeding waits until treatment is finished.
+R infectious-disease-05 | 28, 32, 33, 34, 36
+
+@lec-infectious-disease-05-07
+C Butcher | He touches raw meat and organs, so he can be infected through small cuts.
+C Untreated for several months | The bacteria return to the blood many times and have time to settle on a valve.
+C New murmur | A new sound means that a valve has changed. With fever, think of endocarditis first.
+C Breathlessness | The damaged valve leaks, and the left ventricle fails.
+C Vegetation on the aortic valve | A mass of bacteria, platelets and fibrin.
+L Endocarditis occurs in fewer than 2% of patients with brucellosis, but it causes most of the deaths. The organism destroys valve tissue slowly and forms abscesses around the valve. The aortic valve then leaks suddenly, blood falls back into the ventricle, and acute heart failure follows. Pieces of the vegetation can also travel to the brain.
+L Two problems make it worse. The bacteria grow slowly in culture, so the diagnosis is late. And antibiotics enter a vegetation poorly. For this reason he needs three or more drugs for months, and most patients also need valve surgery.
+L Compare the frequencies: joints and spine are affected in many patients, the testis in some men, the nervous system in up to 5%, and the heart least often.
+D A This is true for arthritis, sacroiliitis and spondylitis. He would have back or joint pain and a normal heart.
+D C The early picture would be fever, sweats, headache and muscle pain in the first weeks, with a normal echocardiogram.
+D D Relapse would appear as return of fever some months after a short or incomplete course, usually without a valve lesion.
+N Exam trap: "most common" and "most dangerous" are different complications.
+N Brucella is a cause of culture-negative endocarditis. Ask about animals and raw milk.
+R infectious-disease-05 | 17, 18, 24, 26, 27
+
+@lec-infectious-disease-05-08
+C Laboratory technician without a safety cabinet | Brucella spreads easily by aerosol from a culture plate. It is one of the most common laboratory-acquired infections.
+C Grows slowly | Colonies need several days. The laboratory must be warned, or the plates may be thrown away early.
+C Survives inside macrophages | A facultative intracellular organism: it can live inside cells and also outside them.
+L Read the name of the shape in two parts. Coccobacillus means a very short rod, so short that it looks almost round. Gram-negative means a thin wall with an outer membrane, which takes the pink counterstain.
+L Inside the macrophage, Brucella stops the fusion of its vacuole with the lysosome, so it is not digested. This one fact explains much of the clinical picture. The fever is long and returns in waves. The liver and spleen can enlarge. Relapse is common. Drugs that enter cells, such as doxycycline and rifampicin, are needed for weeks.
+L Other small Gram-negative coccobacilli are Haemophilus influenzae, Bordetella pertussis, Francisella tularensis and Pasteurella multocida. Animal contact is the clue for Brucella, Francisella and Pasteurella.
+D A The case would be meningitis with a purpuric rash, or urethral discharge, with kidney-shaped pairs, often inside neutrophils.
+D B The case would be meningitis in an old or pregnant person (Listeria), or a black painless skin ulcer after animal contact (anthrax, Bacillus).
+D C The case would be sudden fever with rusty sputum and lobar pneumonia, with lancet-shaped pairs.
+N Intracellular bacteria to remember: Brucella, Salmonella, Mycobacterium, Listeria, Legionella. They need drugs that enter cells.
+N When you suspect Brucella, write it on the request form to protect the laboratory staff.
+R infectious-disease-05 | 3, 17, 18, 24
+
+@lec-infectious-disease-05-09
+C Returned from India 12 days ago | Typhoid is common there. Incubation is 5-21 days, so infection during travel fits.
+C 9 days of rising fever | He is now in the second week.
+C Headache and mild cough | Both are common in typhoid. Cough occurs in 20-45% and can mislead you to a chest infection.
+C Abdominal pain and palpable spleen | The bacteria spread from the gut to the spleen.
+C Faint salmon-coloured spots on the trunk | Rose spots: small groups of bacteria in skin capillaries. They fade when pressed.
+L Salmonella Typhi enters with food or water contaminated by human stool. Macrophages in the Peyer patches (lymph tissue of the ileum) carry it to the liver, spleen and marrow. There it multiplies silently for 1-2 weeks. Then it enters the blood, and fever starts.
+L This path explains the timeline. Week 1 is bacteraemia: fever and headache. Week 2 is disease of the gut and skin: abdominal pain and rose spots. Week 3 is damage of the swollen Peyer patches: bleeding and perforation.
+L Take blood cultures now, then start ceftriaxone or azithromycin. Always do a malaria film as well, because every fever after travel to India needs it.
+D A He would have attacks of chills and very high fever, anaemia, jaundice and low platelets, without rose spots. The blood film gives the diagnosis.
+D B Fever would last about 5-7 days, with pain behind the eyes, strong muscle pain, a rash and platelets that fall quickly.
+D D He would tell you about raw milk or animals, with sweats, back pain and a wave-like fever for weeks.
+N Fever in a returned traveller: malaria film, blood cultures, CBC and dengue test on the first day.
+N Rose spots are helpful but often absent, and they are hard to see on dark skin.
+R infectious-disease-05 | 38, 48, 49, 51, 52, 53, 54, 57
+
+@lec-infectious-disease-05-10
+C Day 5 | He is in the first week. Use the day of illness to decide which signs can be present.
+C Temperature a little higher every evening, now 39.8 C | The stepwise pattern of typhoid.
+C Constipated | In the first week, constipation is more common than diarrhoea in adults.
+C No abdominal tenderness | There is no sign yet of the gut complications of week 3.
+L Normally the pulse rises with the temperature, about 10 beats/min for each 1 C. At 39.8 C, about 3 C above normal, you expect a pulse near 100-110/min. In typhoid it can be only 80-90/min. This is called relative bradycardia, or pulse-temperature dissociation. The pulse is not low in absolute terms. It is only too slow for this fever.
+L Learn the three weeks as a story. First, bacteria in the blood: fever, chills, headache, slow pulse. Second, bacteria in the skin and gut: abdominal pain, rose spots. Third, dead tissue in the ileum: bleeding, perforation, peritonitis, shock and confusion. The liver and spleen are enlarged.
+L Early antibiotics stop this story. So the diagnosis should be made in the first week, when blood culture is most often positive.
+D B He would be ill for about 3 weeks. The heart rate would rise and the haemoglobin would fall because a vessel in an ulcer is open.
+D C He would be on about day 8-12, with pale pink spots on the trunk and new abdominal pain.
+D D He would be in week 3 with sudden severe pain, a fast pulse and free air on the upright X-ray.
+N Relative bradycardia is also seen in Legionella, brucellosis, Q fever and dengue. It supports the diagnosis but does not prove it.
+V Temperature | 39.8 °C | 36.1-37.5 °C | High
+R infectious-disease-05 | 25, 52, 53, 54
+
+@lec-infectious-disease-05-11
+C Untreated typhoid for 18 days | Third week. This is the time of the intestinal complications.
+C Sudden severe pain with a rigid abdomen | The abdominal muscles contract by reflex because the peritoneum is inflamed. This is peritonitis.
+C Heart rate 130/min (normal 60-100/min) | Sepsis and fluid loss.
+C Free air under the diaphragm | Gas has left the bowel. This proves a hole in the gut.
+L Salmonella Typhi grows in the Peyer patches, which lie in the terminal ileum. By the third week the swollen lymph tissue presses on its own vessels. It dies and falls off, and a deep ulcer remains. If the ulcer reaches a vessel, she bleeds. If it goes through the wall, stool and bacteria enter the peritoneum.
+L Now she has two infections. One is typhoid in the blood. The other is mixed bowel bacteria in the abdomen, with Gram-negative rods and anaerobes. So ceftriaxone is combined with metronidazole, or a broader drug is used.
+L The order of work: IV fluids, blood cultures, IV antibiotics at once, nothing by mouth, a nasogastric tube, then urgent laparotomy. The surgeon closes the hole or removes the damaged segment and washes the abdomen.
+D A She would have delirium, stupor or shock with a soft abdomen and no free air.
+D B This is never the right plan for perforation. Surgery closes the hole but does not treat the bacteraemia.
+D D This would fit intestinal bleeding in a stable patient or abdominal pain without peritonitis or free air.
+N Free air + peritonitis = operating room. Do not wait for CT if the X-ray and the examination are clear.
+N In typhoid, sudden pain, fall in temperature or rise in pulse means perforation or bleeding until proven otherwise.
+R infectious-disease-05 | 54, 64, 66
+
+@lec-infectious-disease-05-12
+C Student from Pakistan | Typhoid is endemic there, and drug-resistant strains are common. The strain must be grown to know which drug will work.
+C 8 days of rising fever | The start of the second week.
+C Splenomegaly and rose spots | Strong clinical evidence of enteric fever.
+C No antibiotics yet | The best time for a culture. After antibiotics the chance of growth falls.
+L Think where the bacteria are in each week. In week 1 and early week 2 they are in the blood, so blood culture is most useful. Later they are shed from the gallbladder and Peyer patches into the stool, so stool culture becomes more often positive. In the marrow they stay the whole time.
+L Even in a good week, the number of bacteria in blood is very low, often fewer than one per mL. This is why sensitivity is only 40-60%. A larger blood volume and two or three sets raise the chance.
+L Culture has a second benefit: it shows which antibiotics work. In Pakistan, strains resistant to ceftriaxone and quinolones exist. For severe disease from there, a carbapenem is often started, and azithromycin is the oral choice.
+D A It would be chosen if he had already taken antibiotics and repeated blood cultures were negative.
+D C It would be used only where culture is not available. A fourfold rise between two samples is more helpful than one value.
+D D It would be the test to look for a chronic carrier a year after the illness, or for diarrhoea from food poisoning.
+N "First" or "initial" test = blood culture. "Most sensitive" = bone marrow culture.
+N Do not wait for the result in a sick patient. Take the cultures, then start treatment.
+R infectious-disease-05 | 53, 61, 62, 63, 65
+
+@lec-infectious-disease-05-13
+C Took ciprofloxacin at home for 4 days | The drug lowers the number of bacteria in the blood, so cultures can be falsely negative.
+C Three negative blood cultures and one negative stool culture | The easy tests are used up, and none of them excludes typhoid.
+C Fever continues | Either the strain is resistant to ciprofloxacin, or the diagnosis is wrong.
+L Salmonella Typhi lives inside macrophages. The bone marrow is full of macrophages, so the bacteria are present there in much larger numbers than in blood. They are also protected inside the cells, so they survive some days of antibiotics. This is why marrow culture remains positive in most patients, about 80% or more, even after treatment has started.
+L Compare the numbers: blood culture 40-60%, stool culture 30-40%, urine culture much lower. Marrow is the best single test, but it needs a needle in the iliac crest.
+L While he waits, the treatment should change, because he has fever after 4 days of a quinolone. Ceftriaxone or azithromycin is suitable. Fever in typhoid can still take 4-6 days to fall after the right drug.
+D A Urine culture would be the first test for dysuria or flank pain. In typhoid, it may show shedding in a carrier.
+D B It would be reasonable if only one small sample had been taken before any antibiotic.
+D C It could help as an addition to other cultures, because bile carries the organism into the duodenum, but alone it finds fewer cases than marrow.
+N The same logic applies to Brucella: an intracellular organism, so marrow culture is more sensitive than blood culture.
+N Fever of unknown origin after travel + negative blood cultures + previous antibiotics: think of marrow culture.
+R infectious-disease-05 | 61, 62, 64, 65
+
+@lec-infectious-disease-05-14
+C Mild typhoid, can take tablets | She does not need hospital or injections. An oral drug is suitable.
+C Acquired in South Asia | Many strains there are resistant to several drugs.
+C Resistant to ciprofloxacin | All fluoroquinolones have the same target, so the whole group is lost.
+C Resistant to the older first-line drugs | These are chloramphenicol, ampicillin or amoxicillin, and TMP-SMX. Resistance to all three is called multidrug resistance.
+L Go through the drug groups. Old drugs: excluded by the culture. Fluoroquinolones: excluded. Third-generation cephalosporins: ceftriaxone works but is an injection. What is left is azithromycin.
+L Azithromycin is a macrolide. It blocks the 50S ribosome and stops protein production. Its great advantage in typhoid is that it collects inside macrophages at a very high level, exactly where the bacteria live. Adults take 1 g on the first day, then 500 mg daily, or 1 g daily, for 5-7 days. The main harms are nausea, diarrhoea and a long QT interval on the ECG.
+L Tell her what to expect. Fever can continue for several days after the right drug. She must come back if she has severe abdominal pain, bleeding or confusion. She should not prepare food for others until she is cured.
+D B It would be used where the strain is proven sensitive and nothing better is available. It can also cause aplastic anaemia.
+D C It would be possible with a proven sensitive strain, for example in pregnancy.
+D D It would be a good choice if the culture showed sensitivity to ciprofloxacin. Then it acts quickly.
+N Resistance is a class effect: resistant to ciprofloxacin = do not use ofloxacin or levofloxacin.
+N Mild and oral = azithromycin. Severe or vomiting = IV ceftriaxone.
+R infectious-disease-05 | 64, 65
+
+@lec-infectious-disease-05-15
+C Suspected enteric fever | The likely organism is Salmonella Typhi or Paratyphi. Both are Gram-negative rods of the Enterobacteriaceae.
+C Blood cultures already taken | The right order: culture first, then antibiotic.
+C LEAST suitable | You search for the one drug that cannot work. Three of the drugs are good choices.
+L Start with the Gram stain, then ask if the drug can reach its target. Vancomycin is a very large molecule. It stops the building of the cell wall by binding to its peptide chains. In Gram-positive bacteria, the wall is on the outside, so the drug reaches it. Gram-negative bacteria have an outer membrane around the wall. Vancomycin is too large to pass through its pores.
+L Cephalosporins of the third generation are smaller. They pass through the pores and block wall synthesis. Azithromycin enters cells and blocks bacterial protein production.
+L Empirical means "before the result is known". So the choice depends on the probable organism, the resistance in the country where he was infected, and how ill he is. When the culture result arrives, change to the narrowest drug that works.
+D A It would be the least suitable for MRSA or Enterococcus infection, which third-generation cephalosporins do not cover.
+D C It would be less suitable if he were vomiting or in shock, or had a long QT interval. Then an IV drug is better.
+D D It would be less suitable if he came from an area with ceftriaxone-resistant typhoid, such as Pakistan.
+N Vancomycin = Gram-positive only: MRSA, Enterococcus, and oral for C. difficile. Never for Gram-negative rods.
+R infectious-disease-05 | 41, 64, 65
+
+@lec-infectious-disease-05-16
+C Culture-proven typhoid on ceftriaxone | The organism is known and an effective drug is running. The problem is now the body's reaction.
+C Delirious and drowsy | Typhoid encephalopathy. It is a sign of severe disease with high mortality.
+C Blood pressure 80/45 mmHg despite fluids | Shock: the organs do not receive enough blood.
+C Normal CT brain | No bleeding, abscess or mass explains the confusion.
+C No abdominal rigidity | Perforation is unlikely, so surgery is not the answer.
+L Salmonella Typhi has endotoxin in its outer membrane. When many bacteria are present, macrophages answer with a flood of cytokines. These widen the vessels, make them leak, and disturb the brain. The antibiotic kills bacteria, but it does not stop the cytokines that are already released.
+L Dexamethasone turns down the cytokine genes. In a trial of patients with severe typhoid (delirium, stupor, coma or shock), high-dose dexamethasone lowered mortality clearly. The classic course is short: 3 mg/kg IV, then 1 mg/kg every 6 hours for 48 hours. Give it only with an effective antibiotic.
+L He also needs intensive care, vasopressors such as norepinephrine, and a check of glucose. Look at the abdomen again and again, because steroids can hide the signs of perforation.
+D B He would have signs of raised intracranial pressure: a dilated pupil, vomiting, high blood pressure with a slow pulse, and swelling or a mass on CT.
+D C He would be severely agitated and dangerous to himself, with a stable circulation. It would be only symptom control.
+D D The culture would show a strain sensitive to it, and better drugs would not be available.
+N Typhoid + brain signs or shock = dexamethasone. Typhoid with a clear mind and stable pressure = no steroid.
+R infectious-disease-05 | 54, 56, 64, 66
+
+@lec-infectious-disease-05-17
+C Cook | She prepares food for many people. A carrier in this job can start an outbreak.
+C Gallstones, woman | The two classic risk factors for the carrier state.
+C Typhoid 15 months ago, now feels well | More than 12 months after the acute illness. She has no disease, but she still sheds the organism.
+C Stool grows Salmonella Typhi sensitive to ciprofloxacin | Shedding is proven, and the drug of choice will work.
+L During acute typhoid, bacteria reach the gallbladder through the bile. On gallstones they build a biofilm, a protective layer of slime. Inside it they survive for years and pass with the bile into the stool. This happens in about 1-6% of patients after typhoid.
+L A short course kills bacteria in the blood but does not clear a biofilm. Fluoroquinolones reach high levels in bile and enter cells, so they are the best choice, for 4 weeks. After the course, stool cultures are repeated to prove that she is clear. If it fails and gallstones are present, removal of the gallbladder (cholecystectomy) with antibiotics may be needed.
+L Until the cultures are negative she should not handle food. Good hand washing is essential. Household contacts can be vaccinated.
+D A This length would fit uncomplicated acute typhoid with a sensitive strain.
+D B This would fit severe acute typhoid, or a strain resistant to quinolones, with fever at present.
+D D Waiting would fit a person who sheds the organism a few weeks after recovery. Many of them clear it without treatment in the first months.
+N Vi antibody ELISA helps to find carriers. It is not useful for acute typhoid.
+N Humans are the only host of S. Typhi. Finding and treating carriers therefore stops transmission.
+R infectious-disease-05 | 48, 58, 59, 63, 67
+
+@lec-infectious-disease-05-18
+C Undercooked eggs | Eggs and chicken are the classic source of Salmonella Enteritidis. Full cooking kills it.
+C 24 hours after the meal | Nontyphoidal Salmonella has an incubation of about 6-72 hours. Typhoid needs 5-21 days.
+C Two friends also ill | A common source outbreak. Food poisoning is the first thought.
+C No rose spots, no travel | Nothing suggests enteric fever.
+L Salmonella can be divided into two clinical groups. Typhoidal types (Typhi, Paratyphi) live only in humans. They cross the gut wall quietly, enter macrophages and cause a long blood infection. Nontyphoidal types (Enteritidis, Typhimurium) live in animals. They stay in the gut wall and call many neutrophils there. The result is fast fever, cramps, vomiting and diarrhoea.
+L In a healthy adult it ends by itself in 4-7 days. Treatment is fluid and salt. Antibiotics do not shorten a mild illness and can prolong shedding.
+L Some patients need antibiotics because the bacteria can enter the blood: babies, old people, HIV or other immune weakness, sickle cell disease, and those with severe illness. In sickle cell disease, Salmonella is a classic cause of osteomyelitis.
+D A He would have travelled, and 1-2 weeks later he would get rising fever and headache, similar to typhoid but usually milder.
+D B He would tell you about raw milk or fresh cheese, with weeks of fever, sweats and back pain.
+D C He would have a slowly rising fever for many days with constipation, headache and perhaps rose spots.
+N Time after the meal: 1-6 hours = toxin (Staphylococcus aureus, Bacillus cereus); about 1-3 days = Salmonella, Shigella, Campylobacter.
+N High risk: low stomach acid, sickle cell disease, immune weakness.
+R infectious-disease-05 | 39, 42, 44, 45, 46, 48, 51
+
+@lec-infectious-disease-05-19
+C Came back from Pakistan | An area where typhoid is common.
+C The curve climbs a little higher each day | The daily peak is higher than the day before. The temperature falls a little in the morning but does not reach normal.
+C It falls slowly after antibiotics | In typhoid the fever needs several days to settle, even when the drug is right.
+L The shape of the curve comes from the biology of the organism. Salmonella Typhi multiplies slowly inside macrophages. Each day more bacteria and more endotoxin enter the blood, so the fever rises in small steps.
+L Compare it with other patterns. In malaria all parasites leave the red cells at the same time, so a short, high attack comes and then the temperature is normal. In brucellosis waves of fever last days to weeks with good periods between them. In dengue there are two peaks.
+L Today many patients take antibiotics or paracetamol early, so the classic curve is seen less often. A missing pattern does not exclude the disease. Blood culture gives the answer.
+D A There would be fever for a few days, 1-2 days without fever, then a second shorter rise. Pain behind the eyes and low platelets would support dengue.
+D B There would be sharp peaks every 48 hours with chills and sweating, and a normal temperature between them. This suggests P. vivax or P. ovale.
+D D There would be slow waves over weeks, with sweats, back pain and a history of raw milk.
+N If fever continues for more than about 5-7 days on treatment, think of a resistant strain, an abscess or a wrong diagnosis.
+N Intermittent = returns to normal each day. Remittent = goes up and down but never reaches normal.
+R infectious-disease-05 | 21, 52, 65
+
+@lec-lymphoma-and-oncology-01-01
+C Feels well, protein found by chance | Many patients are found this way.
+C Serum M protein 3.6 g/dL (normal: none) | One clone of plasma cells makes one identical antibody.
+C Bence Jones protein 600 mg/24 h | These are free light chains in the urine. The level is above the 500 mg limit.
+C Marrow plasma cells 25% (normal below 5%) | Between 10% and 60%.
+C Hb, calcium and creatinine normal | Bone is the one that remains to be checked.
+C Punched-out area in the pelvis | A sharp hole in bone without a white edge: an osteolytic lesion.
+L Two separate questions must be answered. First: how large is the clone? Second: does the clone damage the body, or will it do so very soon? Only the second question separates smoldering from active disease.
+L The events are CRAB: calcium above 11 mg/dL, renal failure with creatinine above 2 mg/dL, anemia with Hb below 10 g/dL, and bone lesions. Three biomarkers also count: plasma cells of 60% or more, a free light chain ratio of 100 or more, and one or more focal MRI lesions of at least 5 mm.
+L Myeloma cells near bone switch on the osteoclasts, which remove bone, and switch off the osteoblasts, which build it. He needs treatment now, before a fracture happens.
+D B It would prove active disease alone if the value were 60% or higher.
+D C It helps to separate MGUS (below 3 g/dL) from smoldering myeloma (3 g/dL or more). No M protein level by itself proves active disease.
+D D Together with high creatinine from light chain kidney damage it would mean active disease. The amount alone does not.
+N If a normal X-ray survey leaves doubt, use whole-body low-dose CT, MRI or PET-CT.
+R lymphoma-and-oncology-01 | 18, 19, 21, 22, 23
+
+@lec-lymphoma-and-oncology-01-02
+C M protein 3.2 g/dL | At or above 3 g/dL, so this is more than MGUS.
+C Marrow plasma cells 14% | Between 10% and 60%, so the myeloma range without the 60% biomarker.
+C Hb, calcium, creatinine and MRI normal | The clone has not damaged any organ.
+C Free light chain ratio 9 (normal 0.26-1.65) | Abnormal, but far below 100, the level that would define active disease.
+C No high-risk cytogenetic change | The risk of fast progression is standard.
+L Smoldering myeloma lies between MGUS and active disease. The risk of progression is about 10% per year in the first 5 years, and then it becomes lower. So many patients live for years without any problem.
+L Why not treat at once? The drugs have real harm: infection, clots, neuropathy, low blood counts and second cancers. In a patient without damage and without high-risk features, this harm is greater than the proven benefit. The aim is to find the change early, before a fracture or kidney failure.
+L Surveillance is an active plan. Every 2-3 months at first, then less often, check CBC, calcium, creatinine, M protein and free light chains. Repeat imaging at intervals or with any new bone pain.
+D A She would have one painful bone or soft tissue mass of plasma cells, with a normal marrow at another site.
+D B She would have a defining event such as Hb below 10 g/dL or a lytic lesion. In high-risk smoldering disease, early lenalidomide may be discussed.
+D D She would be fit, have active myeloma and have responded to induction treatment.
+N High-risk smoldering (the 20-2-20 rule): plasma cells above 20%, M protein above 2 g/dL, free light chain ratio above 20. Two or more mean high risk.
+V Free light chain ratio | 9 | 0.26-1.65 | High
+R lymphoma-and-oncology-01 | 16, 18, 20
+
+@lec-lymphoma-and-oncology-01-03
+C 70 years old with rib pain | Myeloma is a disease of older people. The pain comes from holes and small fractures in bone.
+C Repeated chest infections | The clone makes one useless antibody and suppresses the normal ones. Pneumococcus is a frequent cause.
+C 35% clonal plasma cells (normal below 5%) | Well above the 10% needed for myeloma.
+C Lytic lesions in skull and ribs | Osteoclasts dissolve the bone. The calcium in it goes into the blood.
+C LEAST expected | Look for the result in the opposite direction.
+L Follow the disease from the marrow outward, and each blood result explains itself. Plasma cells fill the marrow, so red cell production falls and hemoglobin is low. They make M protein, so total protein and globulin are high, while albumin is often low. They activate osteoclasts, so calcium is high (normal 8.5-10.5 mg/dL).
+L The kidney is damaged in two main ways. Free light chains form solid casts in the tubules. High calcium narrows the kidney vessels and causes loss of water. So creatinine rises.
+L High calcium has its own symptoms: thirst, much urine, constipation, vomiting and confusion. Treat it with IV saline first, then a bisphosphonate such as zoledronic acid.
+D A This would be least expected if he had early disease without light chains in the urine. In established myeloma it is frequent.
+D C This would be least expected only in MGUS or smoldering disease, where the marrow still works.
+D D This would be least expected in light-chain or non-secretory myeloma, where no complete antibody is in the blood.
+N Low calcium in a myeloma patient suggests another cause: bisphosphonate or denosumab treatment, tumor lysis, or low albumin.
+N Always correct calcium for albumin: measured calcium + 0.8 x (4 - albumin in g/dL).
+R lymphoma-and-oncology-01 | 5, 7, 20, 22, 25, 26
+
+@lec-lymphoma-and-oncology-01-04
+C 67 years old with back pain and fatigue | In an older patient with both, always think of myeloma.
+C Hb 9.3 g/dL (normal 12-16 in women) | Anemia, below the myeloma limit of 10 g/dL.
+C ESR 110 mm/h | Extra protein makes red cells stick together and fall faster.
+C Total protein 10.4 g/dL, albumin 2.8 g/dL | Globulin = 10.4 - 2.8 = 7.6 g/dL (normal about 2-3.5). A large protein gap means too much immunoglobulin.
+C Narrow spike in the gamma region | One clone makes one identical protein, so all molecules travel the same distance.
+L Electrophoresis separates serum proteins by charge and size. Albumin is the first tall peak. Then follow alpha-1, alpha-2, beta and gamma. Antibodies lie mostly in gamma. In infection or liver disease many clones are active, and gamma forms a wide hill. In myeloma one clone wins, and gamma forms a sharp church-tower spike.
+L The next question is "what is this protein?" In immunofixation the serum runs in several lanes. Each lane gets an antibody against IgG, IgA, IgM, kappa or lambda. A sharp band in one heavy-chain lane and one light-chain lane gives the type, for example IgG kappa.
+L Afterwards she needs a marrow biopsy, free light chains, calcium, creatinine and bone imaging.
+D A It would help if you suspected infection or inflammation, where the curve shows a wide gamma hill.
+D B It would show normocytic anemia and red cells in rows like coins (rouleaux). This suggests much protein in the blood but not its type.
+D D It would be used after the diagnosis: above 5.5 mg/L means stage III in the International Staging System.
+N Order of tests: electrophoresis finds and measures the spike, immunofixation names it, marrow counts the plasma cells.
+V Total protein | 10.4 g/dL | 6.0-8.3 g/dL | High
+R lymphoma-and-oncology-01 | 2, 3, 12, 26
+
+@lec-lymphoma-and-oncology-01-05
+C Constipation and confusion | Symptoms of high calcium. It slows the gut and the brain.
+C Calcium 13.4 mg/dL (normal 8.5-10.5) | Severe.
+C Low PTH | The parathyroid glands are healthy and switched off by the high calcium. So the calcium comes from another source.
+C Hb 8.9 g/dL (normal 13-17 in men) | Plasma cells take the space of the red cell precursors.
+C Creatinine 2.6 mg/dL (normal 0.7-1.3) | Light chain casts and high calcium injure the kidney.
+C Normal alkaline phosphatase | This enzyme comes from osteoblasts, the cells that build bone. In myeloma they are switched off.
+L Use PTH first in every patient with high calcium. High or normal PTH means a parathyroid cause. Low PTH means cancer, myeloma, vitamin D excess, sarcoidosis or a drug. Here it is low, so the search goes to malignancy.
+L Then use bone cells to separate the bone diseases. In myeloma only osteoclasts work: pure holes, normal alkaline phosphatase, and often a negative bone scan. In prostate cancer osteoblasts work: white lesions and high alkaline phosphatase. In Paget disease both work too fast: thick, disordered bone and very high alkaline phosphatase.
+L First treatment is IV saline, then a bisphosphonate and dexamethasone. Avoid NSAIDs, because they harm the kidneys. Confirm with electrophoresis, light chains and marrow.
+D A He would have kidney stones or bone pain, a high PTH, low phosphate and usually a normal Hb.
+D B There would be a growing hat size, hearing loss, warm bones and a high alkaline phosphatase with normal calcium.
+D C He would have urinary symptoms, a high PSA, a hard prostate and dense white spots in the spine and pelvis.
+N Bone scan shows osteoblast work, so it can miss myeloma. Choose low-dose CT, MRI or PET-CT.
+V Calcium | 13.4 mg/dL | 8.5-10.5 mg/dL | High
+R lymphoma-and-oncology-01 | 5, 7, 14, 15, 22
+
+@lec-lymphoma-and-oncology-01-06
+C M protein found by chance | He has a plasma cell clone but no complaint from it.
+C Clonal marrow plasma cells 65% (normal below 5%) | At or above 60%. This number alone is a myeloma-defining event.
+C Hb 13.9 g/dL, calcium and creatinine normal | No CRAB damage yet.
+C CT and MRI without bone lesion | Bone is not affected yet. MRI also excludes a focal marrow lesion of 5 mm or more.
+L In the past, doctors started treatment only after organ damage. Studies then showed that some patients without damage almost always became ill within about 2 years. So in 2014 the International Myeloma Working Group added three biomarkers to CRAB.
+L Remember them as SLiM. S is sixty: plasma cells of 60% or more. Li is light chains: a ratio of involved to uninvolved chain of 100 or more. M is MRI: a focal lesion of at least 5 mm. SLiM-CRAB is the full list. One item, together with a clone of 10% or more or a proven plasmacytoma, is enough for active disease.
+L His plan is the same as for a patient with symptoms: genetic tests on the marrow, assessment for transplant, and induction with a combination that contains dexamethasone.
+D B His plasma cells would be 10-59%, with a free light chain ratio below 100 and the same normal organs.
+D C His plasma cells would be below 10% and the M protein below 3 g/dL, with normal organs.
+D D He would have one mass in bone or soft tissue and few or no clonal cells in a marrow sample from another place.
+N Trap: "no symptoms" does not mean smoldering. Check the three SLiM numbers before you decide to wait.
+R lymphoma-and-oncology-01 | 16, 18, 19, 20, 22
+
+@lec-lymphoma-and-oncology-01-07
+C 72 years old, no symptoms | MGUS becomes more common with age. About 3% of people over 50 have it.
+C M protein 1.1 g/dL (limit 3 g/dL) | A small clone.
+C Clonal plasma cells 4% (limit 10%) | Too few for myeloma.
+C Hb, calcium, creatinine and skeletal survey normal | No CRAB damage.
+C No Bence Jones protein | No light chains pass into the urine.
+L The diagnosis of MGUS needs three things together: M protein below 3 g/dL, plasma cells below 10%, and no damage caused by the clone. If one of them fails, look for another name.
+L Nearly all myeloma starts as MGUS, but most MGUS never becomes myeloma. The risk is about 1% per year. The risk is higher when the M protein is above 1.5 g/dL, when the type is not IgG, and when the free light chain ratio is abnormal.
+L So she needs information and follow-up, not drugs. Repeat electrophoresis, CBC, calcium and creatinine after 6 months, then about once a year. She should come earlier with bone pain, tiredness, repeated infections, weight loss or numbness.
+D A She would be very ill, with anemia, low platelets and many plasma cells on the blood film (now defined as 5% or more).
+D C She would have at least one event: Hb below 10 g/dL, high calcium, kidney failure or a lytic lesion.
+D D She would also feel well, but the M protein would be 3 g/dL or more, or the plasma cells 10-60%.
+N Quick sorting: below 3 and below 10 = MGUS. One of them above, but no damage = smoldering. Any damage = active.
+N An IgM protein progresses to lymphoma or Waldenström disease rather than to myeloma.
+R lymphoma-and-oncology-01 | 5, 16, 18, 27
+
+@lec-lymphoma-and-oncology-01-08
+C Pain in one vertebra | A local problem. The vertebral body contains red marrow, where plasma cells live.
+C Biopsy shows clonal plasma cells | The tumor is proven.
+C Normal marrow at another site and no other PET/CT lesion | The disease is in one place only, so it is not multiple myeloma.
+C Hb, calcium and creatinine normal | No CRAB damage.
+C Stable spine, no neurologic signs | Nothing needs mechanical repair, and the cord is safe.
+L First ask if a cancer is local or systemic. A local cancer can be cured by a local treatment. A systemic cancer needs drugs that reach the whole body. This man has one proven focus and a clean marrow, so his disease is local.
+L Plasma cells are very sensitive to radiation. A dose of about 40-50 Gy over several weeks controls the lesion in most patients, and the pain improves.
+L Two forms exist. The bone form often changes to myeloma: about half of the patients within 10 years. The form outside bone, usually in the nose, sinuses or throat, has a better outlook. So after radiation, check the M protein, blood count, calcium and creatinine every few months, and do imaging.
+D B The case would show a fractured, unstable vertebra or weakness of the legs. Radiation is still given after the operation.
+D C The case would show no mass, only an M protein with plasma cells in the marrow and healthy organs.
+D D The case would show several lesions or a marrow clone with anemia, and a good response to induction.
+N One lesion + clean marrow = radiation. Many lesions or CRAB = systemic therapy.
+N An M protein that stays after radiation suggests hidden disease and a higher risk of myeloma.
+R lymphoma-and-oncology-01 | 16
+
+@lec-lymphoma-and-oncology-01-09
+C Known multiple myeloma | The vertebrae are a favorite place, because they contain much red marrow.
+C Increasing thoracic back pain for one week | Pain usually comes first, before weakness.
+C Both legs weak | The motor tracts in the cord are pressed.
+C Loss of sensation below the umbilicus | A sensory level. The umbilicus is supplied by T10, so the lesion is at about this level or somewhat higher.
+L The cord can be pressed in two ways. A vertebra full of holes collapses, and bone moves backward. Or a plasma cell mass grows into the epidural space. In both cases the veins of the cord are blocked, the cord swells, and then its arteries fail. After this point the damage is permanent.
+L So time decides. Patients who can still walk at the start of treatment usually keep walking.
+L Give high-dose IV dexamethasone at once, without waiting for the pictures. It reduces the swelling and also kills myeloma cells. Do MRI of the whole spine, because more than one level can be affected. Then plan urgent radiotherapy, or surgery if the spine is unstable or bone presses on the cord. Check the bladder, because retention is common.
+D A It would be right for a new diagnosis without neurologic signs, to look for lytic lesions.
+D B It would be right for a first look at simple back pain after a small injury. A normal film never excludes compression.
+D C It would be right for staging or for response after treatment in a stable patient.
+N Red flags in cancer: new back pain, worse at night or when lying, weak legs, sensory level, urinary retention.
+N Cannot have MRI (for example some pacemakers)? CT myelography is the alternative.
+R lymphoma-and-oncology-01 | 7, 9, 14, 16
+
+@lec-lymphoma-and-oncology-01-10
+C Known multiple myeloma | The clone can make many free light chains. In some patients these fold wrongly.
+C Numb thumbs and index fingers at night | The median nerve is pressed in the wrist: carpal tunnel syndrome.
+C Purple patches around the eyes after coughing | Amyloid makes small vessels fragile. Coughing raises the pressure, and they break. This is called raccoon-eye purpura.
+C Large tongue with an irregular surface | Macroglossia. With periorbital purpura it is highly typical of light chain amyloidosis.
+L Amyloid is a protein with an abnormal fold. The molecules stack into long, stiff fibers that the body cannot remove. They lie between the cells and make organs thick and stiff. In this type (AL) the protein is an immunoglobulin light chain.
+L The organ tells you the symptom. Kidney: heavy proteinuria and edema. Heart: thick stiff walls, heart failure and low voltage on the ECG. Nerves: numbness and low blood pressure on standing. Liver: enlargement. Tongue, wrist and skin: as in this man.
+L Confirm with a biopsy. Abdominal fat aspiration is simple and safe. Amyloid stains with Congo red and is apple-green under polarized light. The heart decides the prognosis, so check NT-proBNP, troponin and echocardiography. Treatment is aimed at the plasma cells that make the light chains.
+D A He would have cold intolerance, weight gain, dry skin, a slow pulse and a high TSH.
+D B He would have nosebleeds, blurred vision, headache and swollen retinal veins, with a very high M protein.
+D D He would have small red dots on the legs and gum bleeding, with a very low platelet count and a normal tongue.
+N Big tongue + eyelid purpura = AL amyloidosis until proven otherwise.
+N Avoid biopsy of deep organs first, because amyloid vessels bleed easily.
+R lymphoma-and-oncology-01 | 9, 10, 11, 18
+
+@lec-lymphoma-and-oncology-01-11
+C Fit, 54 years old, good heart, lung and kidney function | He can tolerate high-dose treatment. Fitness is more important than age alone.
+C Newly diagnosed and symptomatic | He has defining events, so he must be treated now.
+C Anemia and lytic lesions | Two CRAB features. The disease is spread through the marrow.
+L The treatment has three steps with different aims. Induction makes the tumor small. It uses three or four drugs for about 3-6 cycles, for example bortezomib, lenalidomide and dexamethasone, today often with daratumumab.
+L High-dose treatment kills most of the cells that remain. The drug is melphalan. The dose is so high that it also destroys the normal marrow. For this reason his own stem cells are collected from the blood before, frozen, and returned a day or two after melphalan. The transplant is therefore a rescue of the marrow and not the treatment itself. Blood counts recover in about 2 weeks.
+L Maintenance with low-dose lenalidomide then keeps the disease quiet. Myeloma is usually not cured, but the time without disease becomes longer.
+L Supportive care is also needed: a bisphosphonate after a dental check, aciclovir with bortezomib, vaccines, and aspirin or an anticoagulant with lenalidomide.
+D A He would have one plasmacytoma. In active myeloma, radiation is used only for one painful or dangerous lesion.
+D C He would have another disease, such as high-risk acute leukemia. Donor cells attack the tumor but can also attack his body.
+D D He would have no defining event, only an M protein and 10-60% plasma cells.
+N Avoid melphalan tablets before stem cell collection. They damage the stem cells.
+N Not fit for transplant? Use a combination with daratumumab or bortezomib, lenalidomide and dexamethasone, without high-dose melphalan.
+R lymphoma-and-oncology-01 | 16, 17
+
+@lec-lymphoma-and-oncology-01-12
+C Induction, then autologous transplant | The large tumor mass has been removed. Small numbers of resistant cells usually remain.
+C Three months later | The marrow has recovered. This is the usual time to start maintenance.
+C Very good remission | The M protein has fallen by at least 90%. There is no relapse that needs a new strong treatment.
+L Without further treatment the remaining cells grow slowly, and the M protein returns. A good maintenance drug must be effective at a low dose, easy to take for years, and safe enough for daily life.
+L Lenalidomide changes a protein in the cell called cereblon. The cell then destroys two factors that myeloma cells need (IKZF1 and IKZF3). At the same time T cells and natural killer cells become more active. Studies after transplant show longer remission and longer survival.
+L The main harms are low neutrophils and platelets, venous clots, diarrhea, rash, and a small increase in second cancers. It is related to thalidomide and causes severe birth defects, so strict contraception is needed. In high-risk genetics, bortezomib is used alone or added. Its typical harm is painful neuropathy.
+D A She would have relapsed disease. Her own T cells are changed to attack BCMA on plasma cells. Cytokine release syndrome is the main danger.
+D C She would be 1-2 days before the return of her stem cells. This single high dose destroys the marrow.
+D D She would have relapsed after several treatments. This drug can injure the cornea, so eye checks are needed.
+N Words that decide: "remission" = maintenance; "relapse after many lines" = CAR T-cell or other BCMA therapy; "before transplant" = melphalan.
+N Follow her with M protein and free light chains every 1-3 months.
+R lymphoma-and-oncology-01 | 16, 17
+
+@lec-lymphoma-and-oncology-01-13
+C Nosebleeds with platelets 190,000/µL (normal 150,000-400,000) | The number is normal, so bleeding has another cause. M protein covers the platelets and stops them from working.
+C Blurred vision, dilated retinal veins with hemorrhages | Slow blood stretches the veins until they leak.
+C Headache and drowsiness | Blood moves too slowly through the brain.
+C Normal calcium | High calcium is the other common cause of drowsiness in myeloma. It is excluded.
+C M protein 8.5 g/dL | Extremely high. This is the reason for the thick blood.
+L Think of water that becomes syrup. Immunoglobulins are large molecules. In very high amounts they make plasma thick and make red cells stick together. Flow falls first in the smallest vessels: nose and gum, retina and brain. The triad is bleeding from mucosa, visual loss and neurologic signs.
+L Normal serum viscosity is about 1.4-1.8 times that of water. Symptoms usually start above 4. IgM is the largest antibody, so Waldenström disease is the most frequent cause. In myeloma, IgA and IgG can do it at high levels.
+L The treatment is urgent plasmapheresis. It removes the protein within hours. Give fluids and start treatment against the clone. Do not transfuse red cells before plasmapheresis if it can wait, because this makes the blood thicker.
+D A It would be the next test if he had only an M protein and no diagnosis yet.
+D B It would be useful for diagnosis, for following light-chain myeloma, or when the kidney fails.
+D C It would be useful after chemotherapy, with high potassium and phosphate, in tumor lysis syndrome, or with acute kidney injury.
+N Do not wait for the viscosity result if the retina and symptoms are typical. Start plasmapheresis.
+N Hyperviscosity in leukemia (leukostasis) comes from cells, here it comes from protein.
+R lymphoma-and-oncology-01 | 9, 12, 26
+
+@lec-lymphoma-and-oncology-01-14
+C Just diagnosed | The baseline tests now decide the risk group and the plan.
+C Hb 9 g/dL (normal 13-17 in men) | Shows that the marrow is affected. It is a reason to treat, not the best guide to the future.
+C Albumin 3.1 g/dL (normal 3.5-5.0) | Interleukin-6 from the tumor area lowers albumin production. It is one part of the staging system.
+C Rib fracture | Shows bone damage. It decides pain treatment and bone protection.
+L Two patients can have the same Hb, the same M protein and the same fractures, but one relapses after 1 year and the other lives for more than 10 years. The difference is in the genes of the tumor cells. So the most accurate guide is the biology of the tumor, not the damage already done.
+L FISH (fluorescence in situ hybridization) uses colored probes that bind to chosen pieces of a chromosome. A missing or moved color shows a deletion or translocation. Myeloma cells divide slowly, so FISH finds more changes than the standard karyotype. Del(17p) removes TP53, the gene that stops damaged cells. The translocations t(4;14) and t(14;16) put growth genes beside a very active antibody gene.
+L The Revised International Staging System joins four results: beta2-microglobulin, albumin, LDH and these high-risk changes.
+D B It would be the answer if you were asked which simple blood test, together with beta2-microglobulin, gives the stage.
+D C It would be the answer if you were asked for a defining event: Hb below 10 g/dL.
+D D It would be the answer if you were asked what causes pain and disability, or why a bisphosphonate is needed.
+N High risk: del(17p), t(4;14), t(14;16), t(14;20), 1q gain or amplification. Standard risk: t(11;14) and extra copies of odd chromosomes.
+R lymphoma-and-oncology-01 | 12, 13, 27
+
+@lec-lymphoma-and-oncology-01-15
+C 71 years old with fatigue and rib pain | Think of myeloma.
+C Hb 8.8 g/dL (normal 13-17 in men) | Plasma cells fill the marrow.
+C Creatinine 2.4 mg/dL (normal 0.7-1.3) | The light chains have already damaged the tubules.
+C Dipstick negative, but 3 g protein in 24 hours (normal below 150 mg) | The two tests do not agree.
+C Marrow full of plasma cells | The source of the abnormal protein.
+L A healthy antibody has two heavy and two light chains. The myeloma clone makes too many light chains. A free light chain is small, so it passes the glomerulus easily. The tubules take back what they can, and the rest appears in the urine. This is called overflow proteinuria. The glomerulus itself can be normal.
+L The dipstick has a color dye that reacts mainly with albumin. Light chains hardly change the color. A 24-hour collection measures all proteins. Urine electrophoresis with immunofixation then names the light chain.
+L In the distal tubule light chains join with Tamm-Horsfall protein and form hard casts. This is cast nephropathy, or "myeloma kidney". Protect the kidney: give fluids, treat high calcium, avoid NSAIDs and contrast, and start treatment against the clone quickly.
+D A The dipstick would be strongly positive (3+), with edema and low serum albumin, as in diabetic kidney disease or nephrotic syndrome.
+D B He would have muscle pain after crush injury or a statin, brown urine and a very high creatine kinase.
+D D He would have dark urine after a mismatched transfusion or another cause of hemolysis in the vessels, with low haptoglobin.
+N Negative dipstick + high total urine protein = light chains.
+N If the dipstick becomes positive for albumin in myeloma, think of amyloidosis or light chain disease of the glomerulus.
+V 24-hour urine protein | 3 g | below 150 mg | High
+R lymphoma-and-oncology-01 | 5, 6, 7, 12
+
+@lec-lymphoma-and-oncology-01-16
+C 65-year-old woman with a gamma spike | Electrophoresis has found a monoclonal protein. Now the type is needed.
+C Left patient: dark band in lane G | The heavy chain is gamma, so the class is IgG.
+C Left patient: dark band in lane kappa | The light chain is kappa.
+C Both bands at about the same height | They are two parts of the same molecule, so they move the same distance.
+L The method has two steps. First, the serum is separated by electricity in six lanes. Then each lane, except SP, gets an antibody against one chain. Where the antibody meets its target, a solid complex forms and is stained.
+L Normal antibodies come from thousands of clones, so they give a pale, wide cloud. One clone gives a thin, dark line. Read the heavy-chain lanes (G, A, M) first, then the two light-chain lanes.
+L The type is useful. IgG is the most common in myeloma, about half of the cases, and IgA is second, about one fifth. A line only in a light chain lane suggests light-chain myeloma; IgD and IgE must be excluded. An IgM line suggests Waldenström disease, a lymphoma.
+D A The sharp lines would be in the G lane and the lambda lane at the same height.
+D B The sharp lines would be in the A lane and the kappa lane. IgA often lies nearer to the beta region.
+D C The sharp lines would be in the M lane and the kappa lane. Enlarged nodes, a large spleen and thick blood would fit.
+N Dark wide smears in all lanes mean polyclonal increase, as in infection, liver disease or autoimmune disease.
+N Immunofixation is more sensitive than electrophoresis, but it does not measure the amount. Follow the amount with electrophoresis.
+R lymphoma-and-oncology-01 | 2, 3, 12
+
+@lec-lymphoma-and-oncology-02-01
+C Gum bleeding and bruises for one week | Severe bleeding with a very short history.
+C Hb 8.1 g/dL (normal 13-17 in men) | Loss of blood and a marrow that makes few red cells.
+C Platelets 16,000/µL (normal 150,000-400,000) | The marrow makes few, and clotting inside the vessels uses the rest.
+C Long PT, low fibrinogen (normal about 200-400 mg/dL), very high D-dimer | Clotting factors are used up and clots are broken down. This is DIC, disseminated intravascular coagulation.
+C Marrow cells full of coarse granules | Abnormal promyelocytes, the stage after the myeloblast.
+L The retinoic acid receptor (RARA) on chromosome 17 normally helps a promyelocyte to become a neutrophil. In this leukemia a piece of chromosome 17 joins the PML gene on chromosome 15. The new protein PML-RARA holds the maturation genes closed. So promyelocytes collect in the marrow.
+L Their granules and surface carry tissue factor, which starts clotting everywhere, and annexin II, which makes plasmin and dissolves clots. Bleeding in the brain is the main cause of early death.
+L So start ATRA (all-trans retinoic acid) when you suspect the disease from the film. Do not wait for the genetic result. Give platelets, cryoprecipitate for fibrinogen, and plasma. Then confirm by FISH or PCR.
+D A The case would be an adult with ALL, or chronic myeloid leukemia with a huge spleen, high white cells and basophils.
+D B The marrow would show myeloblasts with some maturing cells and Auer rods. Bleeding would be mild and the prognosis good.
+D D The marrow would show monocytic cells with abnormal eosinophils that have large dark granules.
+N DIC + new leukemia = APL until proven otherwise. ATRA is an emergency drug.
+N Cells with bundles of Auer rods are typical of this type.
+R lymphoma-and-oncology-02 | 20, 26, 35, 39, 45, 69, 78
+
+@lec-lymphoma-and-oncology-02-02
+C Bleeding gums and DIC | Tissue factor from the promyelocytes activates clotting. The bleeding stops only when these cells mature or disappear.
+C PML-RARA fusion protein | The exact target of the drug. Without it the drug does not work.
+C Started the same day | Early death from bleeding is the main danger, so hours are important.
+L Two types of change make an acute leukemia. One lets the cell divide too much. The other stops it from growing up. ATRA attacks the second.
+L Normal amounts of retinoic acid (from vitamin A) cannot open the genes that PML-RARA holds closed. The high dose of ATRA binds the RARA part, changes the shape of the protein and leads to its breakdown. The genes open, and the promyelocyte becomes a neutrophil. The clotting problem improves within days.
+L ATRA alone gives remission, but the disease returns. So it is combined with an anthracycline, or with arsenic trioxide, which breaks down the PML part of the protein. The main harms are differentiation syndrome, headache from raised intracranial pressure, dry skin and high triglycerides. It causes birth defects, so a pregnancy test is needed.
+D A She would have lymphoblasts. These cells cannot make asparagine and die without it.
+D B She would have another AML type and receive the "7 + 3" scheme: cytarabine for 7 days and an anthracycline for 3 days.
+D D She would have AML with a FLT3 mutation, often with a very high white cell count, and would take midostaurin or gilteritinib.
+N Differentiation therapy makes cells mature. Cytotoxic therapy kills them. APL is the classic example of the first.
+N Current guidelines use ATRA + arsenic trioxide without chemotherapy as first choice in low-risk APL.
+R lymphoma-and-oncology-02 | 20, 35, 78, 79
+
+@lec-lymphoma-and-oncology-02-03
+C ATRA for 10 days | The syndrome usually appears within the first 2-3 weeks of treatment.
+C Fever and dyspnea | They look like pneumonia, and that is the trap.
+C Weight gain of 6 kg | Fluid leaves the vessels and stays in the tissues.
+C Infiltrates with pleural effusions | Maturing cells and fluid enter the lung and pleura.
+C Creatinine rising (normal 0.7-1.3 mg/dL) | Less blood reaches the kidney because fluid has left the vessels.
+C Blood cultures negative | Infection is less likely, but it is never fully excluded.
+L ATRA pushes a huge number of promyelocytes to mature at the same time. These cells get new adhesion molecules, stick to vessel walls and move into the lung and other tissues. They release cytokines, and the capillaries leak. The result is fever, fluid in the lungs, pleura and pericardium, weight gain, low blood pressure and kidney injury.
+L Dexamethasone, usually 10 mg IV twice daily, stops the cytokines and the movement of the cells. Give it at the first suspicion, because the syndrome can kill. ATRA is stopped if the case is severe and is started again when he is better.
+L Because he may be neutropenic, it is safe to give antibiotics at the same time until infection is excluded.
+D B The white cells would be above 100,000/µL with confusion or breathlessness, usually before treatment.
+D C The blood would show high uric acid, potassium and phosphate with low calcium, in the first days of treatment.
+D D He would have long neutropenia, fever despite antibiotics, and nodules with a halo on chest CT.
+N Weight chart every day in a patient on ATRA. Weight gain is an early and simple sign.
+N Arsenic trioxide can cause the same syndrome. It also prolongs the QT interval.
+R lymphoma-and-oncology-02 | 78, 79
+
+@lec-lymphoma-and-oncology-02-04
+C Painful swollen gums that partly cover the teeth | Gum hypertrophy. Monocytes naturally move into tissue, and leukemic monoblasts do the same.
+C White cells 74,000/µL (normal 4,000-11,000) | Many blasts in the blood.
+C 88% blasts with abundant cytoplasm | Far above the limit for acute leukemia.
+C No Auer rods, myeloperoxidase faintly positive | Auer rods are fused myeloid granules. Their absence and a weak stain speak against the granulocyte line.
+C Non-specific esterase stain positive (red) | This enzyme is the marker of the monocyte line.
+L Cytochemistry uses enzymes to find the family of a blast. Myeloperoxidase is in the granules of the neutrophil line. Non-specific esterase is in the monocyte line. Now combine them. Myeloperoxidase positive and esterase negative: M1, M2, M3. Both positive: M4, because it has both lines. Esterase positive with weak or negative myeloperoxidase: M5. Both negative: ALL or M7.
+L Flow cytometry confirms the line with CD14, CD64, CD11b and CD36.
+L The place of infiltration is also a clue. M5 goes to the gums, skin and central nervous system. It is linked with changes of chromosome 11q23 (KMT2A gene) and can also cause DIC. Treatment is cytarabine with an anthracycline. A very high count needs protection against leukostasis and tumor lysis.
+D A She would have heavy bleeding with a low or normal white cell count, and cells packed with granules and Auer rods.
+D B The case would be a small child with Down syndrome, or an adult with a dry tap because the marrow is fibrotic.
+D C The gums would be normal. Blasts with Auer rods and some maturing cells would be seen, often with t(8;21).
+N Gum hypertrophy also comes from drugs: phenytoin, ciclosporin and calcium channel blockers. Then the blood count is normal.
+R lymphoma-and-oncology-02 | 26, 27, 30, 34, 50, 51, 64
+
+@lec-lymphoma-and-oncology-02-05
+C 60 years old with pancytopenia | Red cells, white cells and platelets are all low. The marrow must be examined.
+C 24% myeloblasts (normal below 5%) | Between the two limits of 20% and 30%.
+C Dysplasia in all cell lines | The cells have abnormal shapes. This suggests that the leukemia developed from a myelodysplastic syndrome (MDS).
+L Blasts are the youngest cells of the marrow. In a healthy marrow they are below 5%. In MDS they can rise to 19%. From 20% the WHO system calls it acute leukemia. The older FAB system used 30% and called the group between 20% and 30% "refractory anemia with excess blasts in transformation".
+L Why was the limit lowered? Patients with 20-30% blasts had the same course and the same response to treatment as patients with more than 30%. The number was changed so that they are not treated too late.
+L The count can be made in blood (at least 200 white cells) or marrow (500 cells). One of them is enough. Some genetic changes make the diagnosis with fewer than 20% blasts: t(8;21), inv(16) and t(15;17). Genetics is stronger than the number.
+D A The blast count would be, for example, 12% with dysplasia. That is MDS with increased blasts, which can progress.
+D C No number can give this result, because every count above the FAB limit is also above the WHO limit.
+D D The blast count would be, for example, 45%, above both limits.
+N Three numbers of blasts: below 5% = normal or complete remission; 5-19% with dysplasia = MDS; 20% or more = acute leukemia (WHO).
+N Current practice uses the WHO or the similar ICC system. FAB names (M0-M7, L1-L3) describe only the appearance.
+R lymphoma-and-oncology-02 | 16, 41, 68
+
+@lec-lymphoma-and-oncology-02-06
+C 39 years old | Age below 50 years is a favorable factor in AML. Older patients have worse genetics and tolerate treatment less well.
+C Chromosome result affects survival | Genetics is the most important factor for the outcome and for the choice of transplant.
+L Learn the three good changes with their names. In t(8;21) and inv(16) the core-binding factor, a switch for normal blood formation, is damaged. These cells are very sensitive to high-dose cytarabine. In t(15;17) ATRA can be used.
+L In bad genetics the tumor has lost whole chromosomes (5 or 7) or has three or more changes. TP53 is often damaged, so the cell does not die when chemotherapy injures its DNA.
+L Now see how this guides treatment after the first remission. Good risk: cytarabine in high dose for 2-4 cycles. The risk of death from a donor transplant (about 20-30%) would be higher than the benefit. Intermediate or poor risk: a donor transplant in first remission, because relapse without it is very likely.
+L Molecular tests add information when the chromosomes look normal. An NPM1 mutation without FLT3-ITD is favorable. FLT3-ITD makes early relapse more likely.
+D A He would often have had chemotherapy or MDS before. A donor transplant would be planned early.
+D C He would need a tyrosine kinase inhibitor such as imatinib or dasatinib. In AML it is rare; think of chronic myeloid leukemia in blast crisis.
+D D The report would list three or more unrelated changes. Remission is less frequent and short.
+N Other good signs: de novo disease, white cells below 25,000/µL, Auer rods, fast response. Bad signs: age above 60, secondary leukemia, white cells above 100,000/µL.
+R lymphoma-and-oncology-02 | 35, 52, 55, 59, 76, 77
+
+@lec-lymphoma-and-oncology-02-07
+C White cells 185,000/µL, mostly blasts (normal 4,000-11,000) | Above 100,000/µL in AML there is a danger of leukostasis.
+C Confused | Small vessels of the brain are blocked by blasts.
+C Breathless at rest with diffuse infiltrates | The small vessels of the lung are blocked as well.
+C Hb 7.4 g/dL (normal 13-17 in men), not bleeding | It is low, but at this moment the low level keeps the blood thinner.
+L Myeloblasts are large, stiff and sticky. They hold on to the vessel wall and fill the capillaries. Blood stops, the tissue has no oxygen, and vessels can break. Lymphoblasts are smaller and less sticky, so ALL needs a higher number (above 200,000/µL) for the same problem.
+L The thickness of blood depends on all cells together. If you add red cells, blood becomes thicker, flow falls, and the brain receives less oxygen, not more. If transfusion cannot wait, it is given slowly, best during or after leukapheresis.
+L The correct order: IV fluids, hydroxyurea, leukapheresis if he has symptoms, prevention of tumor lysis with rasburicase or allopurinol, then induction chemotherapy as soon as possible. Only chemotherapy treats the cause. Platelets do not make the blood much thicker, so they can be given to prevent brain hemorrhage.
+D A It would be wrong to avoid it here. It is the wrong drug in ALL, where steroids and vincristine bring the count down.
+D B It would be avoided if this were promyelocytic leukemia, because it can make the bleeding worse.
+D D Fluids would be limited only if he had heart failure or anuria with pulmonary edema.
+N Pulse oximetry is the better guide. In a blood gas sample the blasts use up oxygen, and the PaO2 looks falsely low.
+R lymphoma-and-oncology-02 | 25, 69, 72, 73
+
+@lec-lymphoma-and-oncology-02-08
+C ALL with white cells 160,000/µL (normal 4,000-11,000) | A large mass of fast-growing cells that are very sensitive to drugs.
+C Started chemotherapy yesterday | Tumor lysis usually appears 12-72 hours after the start.
+C Urine output has fallen | The tubules are blocked by crystals.
+C Potassium 6.6 mmol/L (normal 3.5-5.0) | It comes from inside the dead cells. It can stop the heart, so do an ECG now.
+C High phosphate (normal 2.5-4.5 mg/dL) and uric acid (normal 3.5-7.0 mg/dL) | Both come from broken cells and their DNA.
+C Creatinine doubled | Acute kidney injury.
+L Purines from DNA are changed by the enzyme xanthine oxidase into uric acid. It does not dissolve well in acid urine and forms crystals in the tubules. Two drugs work at different points. Allopurinol blocks xanthine oxidase, so it stops new uric acid but does not remove the old. Rasburicase is a urate oxidase. It changes the uric acid that is already there into allantoin, which dissolves easily.
+L He already has high uric acid and kidney failure, so rasburicase is better. Before it, exclude G6PD deficiency, which is common in Saudi Arabia, because the drug can cause severe hemolysis and methemoglobinemia.
+L Treat the potassium at the same time: IV calcium gluconate for ECG changes, insulin with glucose, and dialysis if it does not fall.
+D A He would have fever with a very low neutrophil count some days after chemotherapy.
+D B He would be stable and ready for the next part of his leukemia treatment, or need it in the spinal fluid.
+D C He would have ATRA syndrome, a severe drug reaction, or cord compression.
+N Give allopurinol for prevention in low or medium risk. Calcium is low: treat it only if there are symptoms or ECG changes.
+R lymphoma-and-oncology-02 | 73
+
+@lec-lymphoma-and-oncology-02-09
+C Melphalan six years ago | An alkylating agent. The time of 5-7 years fits exactly.
+C Pancytopenia with dysplastic marrow for three months | A myelodysplastic phase came first. It is a step between a healthy marrow and leukemia.
+C Marrow blasts now 45% (normal below 5%) | Above 20%, so acute leukemia has developed.
+L Alkylating agents add small chemical groups to DNA and join its two strands. A stem cell that survives with damaged DNA slowly collects more changes. Whole pieces of chromosomes 5 and 7 are lost, and with them genes that protect against cancer. This takes years. First the cells look strange and die early (MDS). Then one clone stops maturing (leukemia).
+L Topoisomerase II inhibitors work in another way. They leave a break in both strands. The ends can be joined wrongly in one step, often at the KMT2A (MLL) gene on 11q23. One balanced translocation is enough, so leukemia comes early and suddenly, without MDS.
+L So the drug history gives the time, the clinical picture and the genetics. The outlook in both types is poor. A donor transplant in remission offers the best chance.
+D B She would have received etoposide or doxorubicin 1-2 years ago, and would suddenly have a high white cell count with monocytic blasts.
+D C She would be young with sudden bleeding, DIC and granular promyelocytes, and no long phase of low counts.
+D D She would have a new leukemia with abnormal eosinophils in the marrow and a good answer to cytarabine.
+N Other causes of secondary leukemia: radiation, benzene, Down syndrome, Fanconi anemia and Bloom syndrome.
+N New macrocytosis or low counts in a patient after cancer treatment: do a film and marrow, and do not only repeat the CBC.
+R lymphoma-and-oncology-02 | 15, 16, 17, 35, 59
+
+@lec-lymphoma-and-oncology-02-10
+C 4 years old | The peak age of ALL is 3-5 years. It is the most common cancer in children.
+C Bone pain and limping for three weeks | The marrow is packed with blasts, which press on the bone and lift the periosteum.
+C Pale, Hb 7.0 g/dL (normal about 11-14 at this age) | Red cell production has failed.
+C Petechiae, platelets 21,000/µL (normal 150,000-400,000) | Megakaryocytes have been replaced.
+C Enlarged nodes and spleen | Lymphoblasts settle in lymphoid organs.
+C Lucent bands near the growth plates | "Leukemic lines": bone grows badly in the area of fastest growth.
+L Use two questions for every child with low counts. First: is one cell line low or more than one? Here two are low: a marrow problem. Second: are the nodes, liver or spleen enlarged? Here yes, so the marrow is filled with abnormal cells and is not empty.
+L The white cell count can be high, normal or low. A normal count does not exclude leukemia.
+L The next steps are marrow aspirate with flow cytometry and genetics, uric acid, potassium, LDH, and a chest X-ray for a mediastinal mass. With modern treatment about 90% of children are cured.
+D A He would have the same low counts but no nodes, no large spleen and no bone pain. The marrow would be mostly fat.
+D B He would be a healthy, active child with sudden petechiae 1-3 weeks after a viral infection, and only platelets would be low.
+D C He would have morning stiffness and swollen joints for more than 6 weeks, with high or normal platelets.
+N Trap: never give steroids for "arthritis" or "ITP" in a child with an unusual picture before you exclude leukemia. They hide the diagnosis.
+N Children with ALL aged 1-9 years and a white cell count below 50,000/µL have the best outlook.
+R lymphoma-and-oncology-02 | 12, 13, 23, 27, 39, 60
+
+@lec-lymphoma-and-oncology-02-11
+C 7-year-old girl with fever, bone pain and pallor | Low neutrophils, expanded marrow and anemia. In a child this suggests ALL.
+C 80% of marrow cells look the same (blasts normally below 5%) | A clone has replaced the normal marrow.
+C Myeloperoxidase negative | The cells are not from the usual myeloid line.
+C PAS shows block-like staining | Periodic acid-Schiff colors glycogen. Large blocks are typical of B-lineage lymphoblasts.
+L First compare the two blasts under the microscope. A lymphoblast is small, with scanty cytoplasm and pale nucleoli. A myeloblast is larger, with fine chromatin, clear nucleoli, more cytoplasm and sometimes Auer rods. Because morphology can mislead, flow cytometry decides.
+L Flow cytometry sends single cells past a laser after they are marked with colored antibodies. Each marker answers a question. TdT is an enzyme that builds the genes for antibodies and T-cell receptors, so it is present only in very young lymphoid cells. It answers "how old". CD19 and CD22 mean B line. CD10 (called CALLA) means an early B cell and is common in children. CD3 and CD7 mean T line.
+L The result also has a use in treatment. CD19 is the target of blinatumomab and CAR T-cells, and CD20 of rituximab. CD10 positive disease in a child has a good prognosis.
+D A She would have swollen gums or skin nodules, and non-specific esterase would be strongly positive.
+D B Myeloperoxidase would be positive, and Auer rods might be seen.
+D D The patient would typically be a teenage boy with a large mediastinal mass and a high white cell count.
+N TdT positive = acute lymphoblastic. Mature B-cell diseases such as Burkitt or CLL are TdT negative.
+N Favorable genetics in childhood ALL: t(12;21) and high hyperdiploidy. Unfavorable: t(9;22) and hypodiploidy.
+R lymphoma-and-oncology-02 | 43, 48, 50, 51, 60, 64
+
+@lec-lymphoma-and-oncology-02-12
+C ALL in complete remission | Leukemia is no longer visible in the marrow, but hidden cells remain in the body.
+C Clear cerebrospinal fluid, no headache | There is no proven disease in the nervous system. So the treatment is prevention.
+C Only to prevent relapse in the nervous system | The drug must reach the fluid around the brain.
+L The vessels of the brain have tight walls, the blood-brain barrier. Many drugs, such as vincristine and asparaginase, cannot pass it in useful amounts. Blasts in the meninges are therefore protected. Before prophylaxis was introduced, more than half of the children with ALL relapsed there. The meninges and the testis are called sanctuary sites.
+L Intrathecal means directly into the cerebrospinal fluid by lumbar puncture. A small dose gives a high level there. Methotrexate blocks dihydrofolate reductase, so the blast cannot make DNA. The treatment starts already in induction and is repeated many times. High-dose IV methotrexate and dexamethasone also help, because they can enter the brain.
+L Radiation of the head is now avoided in most children. It can lower learning ability and growth, and it can cause second tumors.
+D A He would take it every evening for 2-3 years at home, to keep the marrow free of disease.
+D C He would receive it in induction. It removes asparagine from the blood. Watch for allergy, pancreatitis and clots.
+D D He would receive it by vein only. If it is given into the spinal fluid by mistake, it kills the patient.
+N Safety rule: vincristine is NEVER intrathecal. Prepare it in a small infusion bag, not in a syringe.
+N Signs of relapse in the nervous system: headache, vomiting, sixth or seventh nerve palsy. The test is CSF examination.
+R lymphoma-and-oncology-02 | 27, 67, 80, 81
+
+@lec-lymphoma-and-oncology-02-13
+C Induction finished four weeks ago | The right time to judge the response. The normal marrow needs about 3-4 weeks to recover.
+C Feels well and no blasts in the blood | Good signs, but blood alone is not enough. The marrow must be checked.
+C Neutrophils 2,100/µL (limit above 1,500) | Recovered.
+C Platelets 160,000/µL (limit above 100,000) | Recovered.
+C Hb 11.2 g/dL (limit above 10) | Recovered enough, although it is below the normal range for a man (13-17).
+L A healthy marrow always contains some blasts, but fewer than 5%. So 5% is the border between normal and suspicious. The cellularity must also be normal for his age. A marrow with few cells and 3% blasts may only be suppressed by the drugs, and the leukemia could return with the recovery.
+L Complete remission is not cure. At diagnosis the body holds about a trillion (10^12) leukemic cells. In remission about one thousand million (10^9) can still remain, and the microscope cannot see them. This is minimal (measurable) residual disease. Flow cytometry finds about 1 cell in 10,000, and PCR even fewer. Patients with a positive test relapse more often.
+L So consolidation always follows: high-dose cytarabine in good genetics, or a donor transplant in intermediate and poor genetics.
+D B This would be the answer for "deep molecular response", used to measure relapse risk after remission.
+D C This confuses the numbers. A marrow with 15% blasts after induction means that treatment has failed or is not complete.
+D D This suggests partial effect in a suppressed marrow. You would repeat the marrow after 1-2 weeks or give another course.
+N Refractory = never reached remission. Relapse = blasts return (5% or more in marrow, or in blood) after remission.
+V Neutrophils | 2,100 /µL | 1,500-8,000 /µL | Normal
+R lymphoma-and-oncology-02 | 67, 68, 76, 77
+
+@lec-lymphoma-and-oncology-02-14
+C Day 9 of induction | The lowest counts come at about days 7-21.
+C No fever and no bleeding, normal vital signs | She is stable, so the lowest platelet limit is used.
+C Hb 8.4 g/dL (normal 12-16 in women) | Above the target of 7-8 g/dL.
+C Platelets 17,000/µL (normal 150,000-400,000) | Low, but above the limit of 10,000/µL. Spontaneous severe bleeding is mostly seen below this level.
+L Transfuse for the situation, not to make the number normal. Each unit has risks: fever, allergy, infection, too much fluid, lung injury, and antibodies against donor platelets. When such antibodies develop, later platelet units do not work, and this is dangerous in a patient who needs them for weeks.
+L The limits rise with the risk of bleeding. Stable: 10,000. Fever: 30,000, because infection uses platelets faster and damages the vessel wall. Bleeding: 50,000. For a lumbar puncture about 40,000-50,000 is usual, and for brain surgery 100,000.
+L She needs a daily CBC, a check for petechiae and gum bleeding, temperature every few hours, no aspirin or NSAIDs, and no intramuscular injections. Blood products are leukocyte-depleted, to lower fever reactions and antibodies, and irradiated, to stop donor lymphocytes from attacking her tissues.
+D A She would have active bleeding, for example heavy nose or gut bleeding, or need an operation.
+D B She would have chest pain from coronary disease or strong symptoms of anemia. Even then the goal is usually about 8 g/dL or a little above.
+D D She would have a temperature of 38 C or more, with 17,000 being too low in that case.
+N Numbers 10 - 30 - 50 (thousand): stable - febrile - bleeding.
+N Exception: in promyelocytic leukemia with DIC, keep platelets above 30,000-50,000 from the start.
+R lymphoma-and-oncology-02 | 69
+
+@lec-lymphoma-and-oncology-02-15
+C 13-year-old boy treated for AML | The first thought for any new mass is a return of the leukemia.
+C Growing mass behind the eye pushes it forward | Proptosis. The bones of the orbit are a favorite place for this tumor in children.
+C Sheets of myeloblasts, myeloperoxidase positive | The tumor is made of leukemia cells.
+C Latest bone marrow normal | The relapse is outside the marrow only, at this time.
+L Myeloblasts normally stay in the marrow, held by adhesion molecules. Some clones lose this hold, leave the marrow and grow as a solid tumor in the orbit, bone, skin, lymph nodes or beside the spine. The old name chloroma comes from the green color, which is caused by the myeloperoxidase in the cells.
+L The tumor can appear before leukemia, together with it, or as the first sign of relapse. If it is not treated, the marrow is usually involved within months. So it counts as AML, and the treatment is systemic chemotherapy, often followed by a donor transplant. Radiation of the orbit is added when vision is in danger.
+L It is more common in children, in monocytic types and with t(8;21). Under the microscope it is easily called lymphoma, so the stain for myeloperoxidase is very important.
+D A He would be younger, usually below 5 years, with an abdominal mass, bruises around the eyes and high urine catecholamines.
+D C He would usually be an adult with a slow, painless, salmon-pink mass of the conjunctiva and B-cell markers.
+D D He would have deep neutropenia, high fever, pain, black tissue in the nose and fast loss of vision (mucormycosis).
+N Same tumor, four names: chloroma, granulocytic sarcoma, myeloid sarcoma, myeloblastoma.
+N Leukemia cutis is the same process in the skin.
+R lymphoma-and-oncology-02 | 27, 35, 51
+
+@lec-lymphoma-and-oncology-02-16
+C Rapidly growing abdominal mass in a young man | Burkitt type tumors double in 1-2 days. The abdomen is the usual place in the sporadic form.
+C Very high LDH (normal about 140-280 U/L) | Many cells grow and die at the same time.
+C Large equal blasts, deep blue cytoplasm, clear vacuoles | The blue color comes from much RNA. The vacuoles contain fat.
+C CD20 positive | A mature B-cell marker.
+C Myeloperoxidase negative | Not myeloid.
+L The FAB system sorts ALL by three features: size, equality of cells and cytoplasm. L1 cells are small and equal. L2 cells are large and different from each other. L3 cells are large and equal, with dark blue cytoplasm and vacuoles.
+L In L3 the MYC gene moves from chromosome 8 beside an antibody gene, usually on chromosome 14. There MYC is always switched on, so the cell never rests. Nearly 100% of the cells are dividing (Ki-67).
+L These cells are mature: they are TdT negative and carry immunoglobulin on the surface. So WHO now calls this Burkitt lymphoma/leukemia and not ALL. The treatment is different: short, intensive chemotherapy with rituximab and spinal fluid prophylaxis. Before the first dose, prevent tumor lysis with fluids and rasburicase.
+D A The patient would be a child with small, almost bare nuclei, and TdT and CD10 would be positive.
+D B The patient would be an adult with blasts of many sizes, folded nuclei and clear nucleoli.
+D C The patient would have a marrow that is difficult to aspirate because of fibrosis, sometimes with Down syndrome.
+N Biopsy of the same disease shows the starry-sky pattern. Marrow or fluid smears show the vacuoles.
+N L1 and L2 have little influence on treatment today. L3 must be recognized, because the treatment changes.
+R lymphoma-and-oncology-02 | 18, 36, 48, 54
+
+@lec-lymphoma-and-oncology-02-17
+C New acute promyelocytic leukemia | The type with the highest risk of fatal bleeding in the first days.
+C Sudden severe headache, vomiting, falling consciousness | Pressure inside the skull rises quickly. Sudden onset means a vessel problem.
+C Platelets 9,000/µL (normal 150,000-400,000) | Below 10,000/µL bleeding can start without injury.
+C Very low fibrinogen (normal about 200-400 mg/dL) | Without fibrinogen no stable clot can form.
+C White dense area in the cerebellum on CT without contrast | Fresh blood is white because the protein of packed red cells stops X-rays strongly.
+L Two things happen together in this leukemia. Tissue factor from the cells starts clotting, which uses platelets and factors. At the same time plasmin breaks down fibrin and fibrinogen.
+L The posterior fossa is a small, closed space. Blood in the cerebellum presses on the brainstem and blocks the fourth ventricle. Then cerebrospinal fluid collects (hydrocephalus), and breathing can stop. Other signs are ataxia, a stiff neck and inability to stand.
+L Act at the same time: protect the airway, give platelets with a target above 50,000/µL, cryoprecipitate to bring fibrinogen above about 150 mg/dL, plasma for a long PT, start or continue ATRA, and call neurosurgery. Avoid lumbar puncture.
+D B She would have headache for days or weeks and double vision, usually with ALL, and blasts in the spinal fluid.
+D C She would have sudden dizziness and ataxia, with a normal CT in the first hours and later a dark area. MRI shows it early.
+D D She would have a crescent-shaped white layer between the skull and the brain, often after a fall.
+N On CT: fresh blood white, old blood dark, infarct dark.
+N In any leukemia patient, new headache + low platelets = CT head at once.
+R lymphoma-and-oncology-02 | 25, 26, 39, 69, 78
+
+@lec-lymphoma-and-oncology-02-18
+C Acute monocytic leukemia | Monocytic cells like to leave the blood and enter tissue: skin, gums and meninges.
+C Lesions for five weeks | A slow course. Infection and Sweet's syndrome develop in hours to days.
+C Firm and painless, no fever | Solid cells without acute inflammation.
+C Do not fade when pressed | The color does not come only from widened vessels.
+C Platelets 140,000/µL (normal 150,000-400,000) | Only slightly low. Bleeding into the skin does not happen at this level.
+L Sort skin lesions in leukemia by four questions. Raised or flat? Painful or not? Fast or slow? Flat red points mean bleeding. Raised, slow, painless and without fever means tumor. Raised, fast, tender and with fever means neutrophils (Sweet) or infection.
+L In leukemia cutis, blasts pass through the vessel wall and collect in the dermis. They make papules, nodules or plaques with a red-brown or violet color. The biopsy shows a dense layer of blasts, and stains show the line: for monocytic cells CD68, lysozyme and CD33, often with weak or negative myeloperoxidase.
+L The finding shows disease outside the marrow, which is linked with a worse outlook and with disease in the nervous system. The treatment is systemic chemotherapy. Creams do not help. Skin lesions may come before the leukemia in blood.
+D A He would have high fever and very tender red plaques that came within days, and they would improve quickly with steroids.
+D B He would have flat pinpoint spots on the legs and platelets usually below 20,000/µL.
+D C He would be neutropenic and very ill, with few painful nodules that turn black in the center.
+N New skin lesion in a leukemia patient: biopsy it early, for histology and for culture. The appearance alone is not safe.
+R lymphoma-and-oncology-02 | 27, 28, 59
+
+@lec-lymphoma-and-oncology-02-19
+C AML | About one fifth of patients with Sweet's syndrome have a cancer, and AML is the most common.
+C 38.8°C for three days (normal 36.1-37.5°C) | Fever is part of the syndrome. In AML you must still look for infection first.
+C Sudden and very tender lesions | Fast, painful inflammation, not slow tumor growth.
+C Negative blood cultures, no organisms in the biopsy | Bacteria and fungi are not found.
+C Many mature neutrophils, no blasts | The key finding. The skin is full of normal-looking neutrophils and not of leukemia.
+L Sweet's syndrome is a reaction. Cytokines such as G-CSF and interleukin-1 call neutrophils from the blood into the dermis. There they release enzymes that cause swelling, pain and fever. The swelling can be so strong that the plaques look like blisters.
+L Known triggers are AML and MDS, infection of the airways or gut, inflammatory bowel disease, pregnancy, and drugs. The most important drug is G-CSF (filgrastim), which is often used in leukemia, so read the drug chart.
+L Treatment is a systemic steroid, for example prednisolone 0.5-1 mg/kg daily. Pain and fever improve in 1-2 days. This fast response supports the diagnosis. Without treatment it can last for weeks.
+D A He would have firm, painless red-brown nodules over weeks, no fever, and blasts in the biopsy.
+D C He would have a new heart murmur and positive blood cultures, with small tender nodules on the pulp of the fingers and toes.
+D D He would have one growing solid mass, for example in the orbit or bone, made of myeloperoxidase-positive blasts.
+N Before steroids in a neutropenic patient, exclude infection with biopsy culture and blood cultures.
+N A patient with Sweet's syndrome and no known disease needs a CBC and film to look for leukemia.
+R lymphoma-and-oncology-02 | 27
+
+@lec-lymphoma-and-oncology-02-20
+C Many weeks of drugs, fluids and blood products | He needs a safe, large vein every day.
+C Line leaves the skin on the chest wall | It does not come out at the neck where it enters the vein. So it runs under the skin: it is tunneled.
+C Several lumens with clamps outside | Different fluids can run at the same time, and nurses can take blood without a needle.
+L The tip lies at the junction of the superior vena cava and the right atrium. Blood flow is very fast there, so irritating drugs are diluted at once. Anthracyclines and vincristine cause deep tissue damage if they leak from a small vein.
+L The tunnel has a purpose. Skin bacteria must travel a long way to reach the vein. A small cuff on the line grows together with the tissue.
+L Fever or chills in a patient with this line, especially after flushing, means a line infection until proven otherwise. Take blood cultures from the line and from an arm vein at the same time, then give antibiotics. A swollen arm, neck or face suggests thrombosis.
+D B You would see a small dome under the scalp with a tube to the ventricle. It is used for repeated drug doses into the spinal fluid.
+D C You would only see a small round bump under the skin of the chest.
+D D You would see one thick tube between the ribs with bubbles or fluid in a bottle. The reason is pneumothorax or effusion.
+N A new line needs a chest X-ray or other imaging to check the tip and exclude pneumothorax before use.
+N Give platelets before insertion if the count is very low.
+R lymphoma-and-oncology-02 | 69, 70, 71
+
+@lec-lymphoma-and-oncology-02-21
+C 67 years old | The median age of AML is about 65 years. In this age group acute leukemia is usually myeloid.
+C Fatigue and repeated infections | Anemia and too few working neutrophils.
+C Marrow with 60% blasts (normal below 5%) | Acute leukemia by every system. Now the line is needed.
+C Dark brown-black granules with the stain | Myeloperoxidase positive.
+L Myeloperoxidase is an enzyme that makes bleach-like acid to kill bacteria. It is stored in the primary granules of neutrophils and their young forms. So a positive blast belongs to the myeloid line. By the rule, 3% or more positive blasts is enough.
+L Next, flow cytometry. CD13 and CD33 are found on myeloid cells at nearly every stage. CD117 (the KIT receptor) and CD34 show that the cell is very young. CD33 is also a drug target: gemtuzumab ozogamicin is an antibody that carries a poison into CD33-positive cells.
+L The line decides the treatment. AML in a fit patient: cytarabine for 7 days with an anthracycline for 3 days. Many patients of his age cannot tolerate this and receive azacitidine with venetoclax.
+L A negative stain does not exclude AML. The types M0 and M7 are negative, and M5 is weak. Then the surface markers decide.
+D A The blasts would be small, with PAS blocks and TdT, typically in a child.
+D B The patient would be a teenager with a mediastinal mass, and acid phosphatase would show one focal spot.
+D C The marrow would be fibrotic and hard to aspirate, and the blasts might have small buds on the surface like platelets.
+N Auer rods are fused primary granules. If you see one in a blast, the leukemia is myeloid, and no other test is needed for the line.
+R lymphoma-and-oncology-02 | 12, 50, 51, 64, 76
+
+@lec-lymphoma-and-oncology-03-01
+C Nodes for 7 months | A viral infection makes nodes large for 2-4 weeks. Months mean that a biopsy is needed.
+C Fever and weight loss of 11 kg | These are B symptoms, if the loss is more than 10% of his weight in 6 months.
+C Rubbery and painless, 3 cm | Rubbery suggests lymphoma. Hard and fixed suggests metastasis. Tender and soft suggests infection.
+C HIV and tuberculosis tests negative | Two important mimics are less likely.
+L In a normal node, B cells live in round follicles, T cells between them, and sinuses run through. Lymphoma destroys or changes this order. Many subtypes have cells that look alike, and only their arrangement shows the name: nodules in follicular lymphoma, a few giant cells in a mixed background in Hodgkin lymphoma.
+L The tissue is used for several tests: microscope, immunohistochemistry, flow cytometry and genetics. The exact subtype decides the drugs, so "lymphoma" alone is not a complete diagnosis.
+L Choose the largest or fastest-growing node that is easy to reach. Avoid small groin nodes, which are often reactive. After the result: PET-CT for stage, LDH, blood count, kidney and liver tests, hepatitis B and C, then fertility advice and treatment.
+D A He would have a suspected metastasis, for example a hard node with a throat cancer, or a cystic or thyroid lump. There single cells can be enough.
+D B He would already have a histology report that says Hodgkin lymphoma or DLBCL.
+D C He would have a life-threatening emergency such as airway obstruction, and even then tissue is taken first if at all possible.
+N Order to remember: suspect, biopsy, classify, stage, prepare, treat.
+N Core biopsy is the second choice, for example for a deep abdominal node or an unfit patient.
+R lymphoma-and-oncology-03 | 12, 20, 22, 23, 29, 31, 32, 33
+
+@lec-lymphoma-and-oncology-03-02
+C 24 years old | Hodgkin lymphoma has a peak in young adults and a second rise later in life.
+C Painless supraclavicular node and mediastinal mass | The typical places.
+C Very large cell with two nuclei and big nucleoli | The owl-eye look of the Reed-Sternberg cell.
+C Small inflammatory cells around it | The tumour cells are only about 1% of the node. The rest are normal cells that they attract.
+L A marker (CD number) is a protein on the cell. An antibody with a dye shows if it is present. For the large cell you expect: CD30 positive in nearly all cases, CD15 positive in most, PAX5 weakly positive, CD45 negative and CD20 usually negative.
+L The cell comes from a germinal-centre B cell, but it has lost most B-cell proteins, and it should have died. It survives through constant growth signals (NF-kB), in some patients caused by Epstein-Barr virus. It also carries PD-L1, a "do not attack me" signal for T cells.
+L These facts are used in treatment. Brentuximab vedotin is an antibody against CD30 that carries a poison. Nivolumab and pembrolizumab block PD-1, so T cells can attack again.
+D B The biopsy would show T cells with irregular nuclei, often with skin disease, a high eosinophil count or high calcium.
+D C The biopsy would show many crowded follicles of small cells, in an older person with painless nodes in several places. It carries t(14;18).
+D D The biopsy would show "popcorn" cells with folded nuclei in large nodules, often in a man with one node for years.
+N Classical Hodgkin: 30 + 15 = 45, but CD45 is NEGATIVE.
+N Cells like Reed-Sternberg cells can also be seen in infectious mononucleosis. The background and the markers decide.
+R lymphoma-and-oncology-03 | 17, 40, 41, 43, 46
+
+@lec-lymphoma-and-oncology-03-03
+C 31 years old, no other illness | He can tolerate full treatment, and the aim is cure.
+C Nodes in neck, axillae and groins | Groins are below the diaphragm, and neck and axillae are above. So he has at least stage III.
+C Biopsy confirms classical Hodgkin lymphoma | Tissue diagnosis is complete. Staging and treatment follow.
+L A treatment must reach every place where tumour cells may be. Radiation and surgery work only in one area. When nodes on both sides of the diaphragm are involved, there are surely cells in other places that you cannot see. Only drugs in the blood reach them all.
+L The best-known combination is ABVD: doxorubicin (Adriamycin), bleomycin, vinblastine and dacarbazine. Several drugs with different actions kill more cells and prevent resistance. Newer schemes add brentuximab vedotin or nivolumab to AVD in advanced disease. After two cycles a PET-CT shows if the disease responds, and the plan can be made lighter or stronger. More than 80% of patients are cured.
+L He will live for many years, so late harm is important. Doxorubicin can damage the heart, bleomycin the lungs, and radiation can cause breast or thyroid cancer and heart disease. Do an echocardiogram and lung function tests, and offer sperm storage before the first dose.
+D A He would have one or two neighbouring areas on one side of the diaphragm, and radiation to that area would follow a short course of chemotherapy.
+D B He would need surgery only to obtain a node for diagnosis.
+D C He would be an older person with low-burden follicular lymphoma and no symptoms.
+N Hodgkin: treat to cure in every stage. Follicular lymphoma without symptoms: watch.
+N If the disease returns: salvage chemotherapy, then autologous stem cell transplant.
+R lymphoma-and-oncology-03 | 36, 44, 45, 46
+
+@lec-lymphoma-and-oncology-03-04
+C Active nodes in left neck and mediastinum | Two node areas above the diaphragm. Alone they would be stage II.
+C Active nodes in left groin | One area below the diaphragm. This moves her to stage III.
+C Spleen, liver and marrow normal | No diffuse disease outside the nodes, so not stage IV.
+C Drenching night sweats and fever 38.6 °C (normal 36.1-37.5 °C) | Two B symptoms. One is enough for the letter B.
+L Do the staging in three steps. Step 1: draw a line at the diaphragm and put each area above or below. Step 2: look at organs such as marrow, liver, lung and bone. Diffuse disease there is stage IV, whatever the nodes show. Step 3: ask for the three B symptoms and add A or B.
+L Here: above yes, below yes, organs no, symptoms yes. The result is III and B. Left or right does not matter. Only the diaphragm does.
+L The spleen is a trap. It is lymphoid tissue, so spleen disease with nodes above the diaphragm is stage III and not IV.
+L The stage changes the treatment. Early disease (I-II) gets a short course, sometimes with radiation. Advanced disease (III-IV) gets a full course of combination chemotherapy.
+D B PET-CT would show disease only in the neck and mediastinum, with the same fever and sweats.
+D C PET-CT or biopsy would show disease in the marrow or many spots in the liver.
+D D The same scan would be found in a patient who has no fever, no drenching sweats and no large weight loss.
+N Hodgkin lymphoma spreads step by step to neighbouring nodes. Non-Hodgkin lymphoma jumps, and is often advanced at diagnosis.
+N Itching and tiredness never change A to B.
+R lymphoma-and-oncology-03 | 23, 35, 36, 37, 45
+
+@lec-lymphoma-and-oncology-03-05
+C 80 kg six months ago | You need the earlier weight and the time to judge weight loss.
+C Loss of 10 kg without dieting | 10 ÷ 80 x 100 = 12.5% in 6 months. The limit is more than 10%, which is 8 kg for him.
+L Lymphoma cells and the immune cells around them release cytokines, mainly interleukin-1, interleukin-6 and tumour necrosis factor. These raise the set point of temperature in the brain. When the set point falls at night, the body loses heat by sweating. They also reduce appetite and break down muscle and fat.
+L Each symptom has a strict definition. Fever: above 38°C with no infection. Sweats: drenching, so that he must change clothes or sheets. Weight: more than 10% in 6 months, not planned.
+L In Hodgkin lymphoma the letter B is added to the stage. It means a worse risk group and can lead to more treatment. For example, stage II with B symptoms can be treated as unfavourable disease.
+D A Fatigue is common in anaemia, depression and thyroid disease. It is recorded, but it is never part of the stage.
+D B Itching can come months before the diagnosis of Hodgkin lymphoma. Think of it in a young person with itching and no rash.
+D D Pain within minutes after alcohol is rare but typical of Hodgkin lymphoma. It gives a diagnostic hint, not a stage letter.
+N Calculate the percentage every time. A loss of 5 kg is 10% for a person of 50 kg, but only 5% for a person of 100 kg.
+N The same three symptoms occur in tuberculosis. Exclude it, especially before steroids or chemotherapy.
+R lymphoma-and-oncology-03 | 20, 23, 35, 43, 45
+
+@lec-lymphoma-and-oncology-03-06
+C Classical Hodgkin lymphoma proven by biopsy | The diagnosis is finished. Now you need the extent.
+C Done before treatment and repeated later | One method is used at both times, so the pictures can be compared.
+C Grey anatomy with a coloured layer | Two scans in one picture: CT for the place, PET for the activity.
+L The patient receives FDG, a glucose molecule with radioactive fluorine. Tumour cells use much glucose, so they take up more FDG. The cell cannot finish its breakdown, and it stays inside. The scanner detects the radiation, and the computer adds colour.
+L Size alone can be wrong in two directions. A normal-sized node can contain lymphoma, and PET finds it. After treatment a mass can remain that is only scar. On CT it looks like disease, but on PET it is cold.
+L The response is given by the Deauville score from 1 to 5. The uptake is compared with the blood in the aorta and with the liver. Scores 1-3 usually mean a complete metabolic response.
+L Bright areas are not always tumour. Brain, heart, kidneys and bladder are bright in healthy people. Infection, inflammation and brown fat can also be bright.
+D A You would see a full skeleton with dark spots. It is used for prostate or breast cancer with bone pain.
+D C You would see grey pictures with white vessels. It is chosen when PET-CT is not available, or to look at vessels.
+D D You would see detailed soft tissue in grey. It is best for the brain and spinal cord, or in pregnancy.
+N Before PET: fast for about 6 hours and check the glucose. High glucose or insulin makes the picture poor.
+N PET-CT often replaces marrow biopsy in Hodgkin lymphoma.
+R lymphoma-and-oncology-03 | 34, 43, 44, 46
+
+@lec-lymphoma-and-oncology-03-07
+C 9-year-old boy with an abdominal mass | The sporadic form of Burkitt lymphoma often starts at the end of the small bowel in children.
+C Doubled in size within a week | One of the fastest human tumours.
+C Sheets of dark medium-sized cells with pale macrophages | The dark cells are the sky, and the pale macrophages are the stars.
+L MYC is a gene that tells the cell to grow and divide. In a healthy cell it is switched on only for a short time. In Burkitt lymphoma it moves from chromosome 8 to a place beside an antibody gene, most often on chromosome 14: t(8;14). Sometimes the partner is chromosome 2 or 22. B cells always use their antibody genes, so MYC is always on.
+L Nearly every cell is dividing (Ki-67 close to 100%), and many die at the same time. Macrophages come to eat the dead cells and look pale and full. This makes the starry sky.
+L Three forms exist. The endemic form in Africa affects the jaw and is nearly always linked with EBV. The sporadic form affects the abdomen. The third form is linked with HIV. Treatment is short, very intensive chemotherapy with rituximab and spinal fluid treatment.
+D B He would be a man over 60 with many nodes, a large spleen and bowel disease. The cells would be CD5 and cyclin D1 positive.
+D C He would be an adult with very high white cells, many basophils and a huge spleen. Imatinib is the treatment.
+D D He would be an older adult with painless nodes for years, and the biopsy would show crowded follicles.
+N Four translocations: t(8;14) Burkitt, t(14;18) follicular, t(11;14) mantle, t(9;22) CML.
+N Start prevention of tumour lysis before the first dose of chemotherapy or steroid.
+R lymphoma-and-oncology-03 | 33, 54, 55, 56
+
+@lec-lymphoma-and-oncology-03-08
+C Burkitt lymphoma with a bulky mass | Many cells, very fast growth and great sensitivity to drugs: all three risk factors for tumour lysis.
+C LDH high (normal about 140-280 U/L) | Many cells are already dying.
+C Uric acid high (normal 3.5-7.0 mg/dL) | DNA breakdown has started even before treatment.
+C Creatinine still normal (0.7-1.3 mg/dL) | The kidneys work now.
+C Chemotherapy starts tomorrow | Only hours are left for prevention.
+L Chemotherapy will kill a huge number of cells within a day or two. Their potassium, phosphate and uric acid will all go to the kidneys. If the urine flow is low, uric acid and calcium phosphate form crystals in the tubules, and the kidneys stop.
+L Prevention has three parts. First, a high flow: IV fluid of about 2-3 L/m2 per day, so that the salts are diluted. Second, less uric acid: he is at high risk, so rasburicase is preferred. It destroys the uric acid that is already present. Allopurinol only stops new production. Third, monitoring: potassium, phosphate, calcium, uric acid and creatinine every 6-8 hours.
+L Test for G6PD deficiency before rasburicase, because it can cause severe haemolysis.
+D A He would have heart failure or fluid overload with lung oedema. A diuretic is used only if urine output stays low in spite of enough fluid.
+D C He would have proven low calcium with tetany or ECG changes. Potassium would be given only if it were low.
+D D He would have a cord compression or a localised mass that does not respond to drugs.
+N High risk of tumour lysis: Burkitt, lymphoblastic lymphoma, acute leukaemia with a high count, bulky DLBCL.
+N Alkalinisation of urine is no longer routine. It helps uric acid but makes calcium phosphate crystals more likely.
+R lymphoma-and-oncology-03 | 27, 38, 54, 56
+
+@lec-lymphoma-and-oncology-03-09
+C 24 hours after the first chemotherapy | The usual time is 12-72 hours after the start.
+C Bulky diffuse large B-cell lymphoma | A large mass of sensitive cells.
+C Muscle cramps | A sign of low calcium.
+C Little urine, creatinine doubled | Acute kidney injury from crystals in the tubules.
+L Ask what is inside a cell. Inside there is much potassium and phosphate, and little sodium and calcium. When the cell breaks, the first two rise in the blood: potassium (normal 3.5-5.0 mEq/L) and phosphate (normal 2.5-4.5 mg/dL). DNA becomes uric acid (normal 3.5-7.0 mg/dL).
+L Calcium (normal 8.5-10.5 mg/dL) falls for another reason. It joins with the extra phosphate and leaves the blood as calcium phosphate in the tissues and kidneys. So three values go up and one goes down.
+L The danger order is: potassium first, because it can stop the heart. Do an ECG. If there are changes, give calcium gluconate, then insulin with glucose. Increase the fluids and give rasburicase. Give calcium only for symptoms or ECG changes, because it adds more crystals. Start dialysis early if potassium or phosphate stays high or he makes no urine.
+D A High sodium would come from loss of water, for example diabetes insipidus or a patient who cannot drink.
+D B The patient would have high PTH, kidney stones and bone pain, and the change would develop over months.
+D C He would have vomiting or diuretics as the cause of low potassium, and cancer or a parathyroid adenoma as the cause of high calcium.
+N Compare: rhabdomyolysis gives the same salts, but with a very high creatine kinase and brown urine.
+N Tapping the facial nerve (Chvostek sign) and a long QT interval show low calcium.
+R lymphoma-and-oncology-03 | 27, 38
+
+@lec-lymphoma-and-oncology-03-10
+C 66 years old | Follicular lymphoma is a disease of older adults. The median age is about 65.
+C Small painless nodes that come and go | Waxing and waning. This is typical of an indolent lymphoma.
+C Low-grade, stage III | Nodes on both sides of the diaphragm. In this disease an advanced stage is usual and does not mean urgent.
+C Feels well, normal blood count, LDH and renal function | No organ is damaged, and there is no sign of fast growth.
+C No bulky node | Low tumour burden.
+L Most of these tumours carry t(14;18). It puts the BCL2 gene beside an antibody gene. BCL2 blocks cell death. So the cells do not divide quickly, but they do not die either. This explains the slow growth. It also explains why chemotherapy, which kills dividing cells, cannot remove all of them.
+L Studies compared early treatment with observation in patients without symptoms. Early treatment delayed the need for later chemotherapy, but patients did not live longer. So she can avoid the side effects for years. The median time until treatment is about 2-3 years, and some patients never need it.
+L Plan: clinical review, CBC and LDH every 3-6 months, and clear advice to return with B symptoms, fast growth or new pain.
+D A She would have stage I disease in one area. Then involved-site radiation may cure her.
+D B She would have night sweats, low blood counts, a large mass, or a node that blocks a ureter. Rituximab or obinutuzumab with chemotherapy is used.
+D D She would be younger, with a relapse soon after chemoimmunotherapy that responds again.
+N In indolent lymphoma, treat the patient and not the stage.
+N Fast growth of one node changes everything: biopsy for transformation.
+R lymphoma-and-oncology-03 | 16, 18, 36, 57, 58, 59
+
+@lec-lymphoma-and-oncology-03-11
+C Follicular lymphoma observed for 4 years | A slow disease until now. Transformation happens in about 2-3% of patients each year.
+C One node from 2 to 7 cm in 3 weeks | Indolent nodes grow over months and usually together. One fast node behaves differently.
+C New night sweats | B symptoms are less common in quiet follicular lymphoma.
+C LDH has doubled | Fast division and death of cells.
+L In one cell of the old tumour, new gene changes appear, for example in TP53 or MYC. This cell now divides quickly, and its daughters form a new, aggressive lymphoma in one place. The other nodes can still contain the old disease. So one patient can have two histologies at the same time.
+L This is why the place of the biopsy matters. If you take the easiest node, you may find only the old follicular type and miss the change. Take the fastest-growing node. A PET-CT can guide you, because the transformed area has the highest uptake.
+L The result changes the aim. Diffuse large B-cell lymphoma is treated promptly, usually with R-CHOP: rituximab, cyclophosphamide, doxorubicin, vincristine and prednisolone. Cure of the aggressive part is possible, but the old follicular disease can come back later.
+D A It would be useful to explain low blood counts, or to complete staging in selected patients.
+D C It would be useful if the first diagnosis were in doubt, for example because it was made from a needle aspirate only.
+D D It would be useful for slow progression with few symptoms, after transformation has been excluded.
+N Similar change in chronic lymphocytic leukaemia to DLBCL has its own name: Richter transformation.
+N Do not start steroids before the biopsy unless there is a life-threatening problem.
+R lymphoma-and-oncology-03 | 18, 32, 50, 53, 57, 58
+
+@lec-lymphoma-and-oncology-03-12
+C Stage IV follicular lymphoma | Disease outside the nodes, very often in the marrow. This is a common finding at diagnosis.
+C Cytopenia | Lymphoma cells take the place of blood formation in the marrow. This is a reason to start treatment.
+C Asks about the long term | She needs an honest answer that contains both facts: it returns, and life can still be long.
+L "Indolent" and "curable" are different ideas, and they often go in opposite directions. In an aggressive lymphoma nearly all cells are dividing, so chemotherapy can kill all of them. In follicular lymphoma many cells rest. They also contain much BCL2, a protein that blocks cell death. Some of them survive every course.
+L So the disease follows a pattern: remission for years, relapse, another treatment, another remission. The remissions usually become shorter. The median survival is now more than 15 years, and many older patients die of other causes.
+L First treatment is an anti-CD20 antibody (rituximab or obinutuzumab) with chemotherapy such as bendamustine. An antibody alone can continue for 2 years as maintenance. A relapse within 2 years is a warning sign and needs a new biopsy and a stronger plan. New options are lenalidomide with rituximab, bispecific antibodies and CAR T-cells.
+D A This would fit untreated Burkitt lymphoma or DLBCL, where weeks matter.
+D B This would fit classical Hodgkin lymphoma or most DLBCL, or follicular lymphoma in one area treated with radiation.
+D C This would be wrong for every indolent B-cell lymphoma. All of them can change into an aggressive type.
+N Aggressive = treat now, often cure. Indolent = treat when needed, control for years.
+N Test hepatitis B before any anti-CD20 antibody. The virus can become active again and cause liver failure.
+R lymphoma-and-oncology-03 | 18, 33, 57, 58, 59
+
+@lec-lymphoma-and-oncology-03-13
+C 8 cm mass in 4 weeks | Growth in days to weeks means an aggressive lymphoma.
+C Sheets of large B cells that replace the node | No follicles are left: the pattern is diffuse. This gives the name.
+C Staging complete and fit | Nothing should delay the treatment.
+L Read the name as a description. Diffuse: the cells fill the node without order. Large: the nucleus is bigger than that of a macrophage. B-cell: CD19, CD20 and CD79a are positive.
+L CD20 is a surface protein on B cells. Rituximab binds to it, and the immune system then destroys the cell. Stem cells and plasma cells do not carry CD20, so new B cells can grow later. When rituximab was added to CHOP (cyclophosphamide, doxorubicin, vincristine, prednisolone), survival clearly improved. About 60% of patients are cured. Polatuzumab vedotin can now replace vincristine in some patients.
+L Before the first dose: hepatitis B test, echocardiogram because of doxorubicin, uric acid and fluids against tumour lysis. The International Prognostic Index (IPI) gives one point each for age above 60, high LDH, poor performance status, stage III-IV, and more than one site outside the nodes.
+D B He would have small nodes that did not change for years, with low-grade follicular histology and no symptoms.
+D C He would have a local solid cancer, for example of the thyroid or the salivary gland, without spread.
+D D He would have a relapse that responds to salvage chemotherapy. Early relapse is now often treated with CAR T-cells.
+N Aggressive does not mean incurable. Untreated it kills in months, treated it is often cured.
+N Extra spinal fluid prophylaxis is only for selected high-risk patients, for example disease of the testis or kidney.
+R lymphoma-and-oncology-03 | 18, 38, 50, 51, 52, 53
+
+@lec-lymphoma-and-oncology-03-14
+C Epigastric pain for months | A slow disease that is easily called gastritis or ulcer.
+C Thick, ulcerated gastric area | It can look like gastric cancer. Only biopsy separates them.
+C Marginal-zone (MALT) lymphoma | MALT means mucosa-associated lymphoid tissue. It is an indolent B-cell lymphoma outside the lymph nodes.
+L A healthy stomach has almost no lymphoid tissue. Helicobacter pylori lives there for years, and the immune system answers with new lymphoid tissue in the wall. B cells divide again and again because the bacterium stimulates them through T cells. In time one clone gets an advantage and becomes a lymphoma.
+L At first this clone still needs the signal from the bacterium. If the bacterium is removed, the clone dies. So antibiotics alone bring remission in about 75% of patients with localised disease. This is one of the few cancers that can be treated with antibiotics. Repeat endoscopy with biopsies to follow it.
+L Tumours with t(11;18) no longer need the signal, and antibiotics often fail. Radiation is then used for local disease, and rituximab for advanced disease.
+D A He would have deep ulcers with owl-eye inclusions in the cells, usually after a transplant or with advanced HIV.
+D B He would have Burkitt lymphoma, Hodgkin lymphoma, lymphoma after a transplant or nasopharyngeal cancer.
+D D He would have skin lesions, high calcium and "flower cells" in the blood, and come from Japan or the Caribbean.
+N Infection and lymphoma pairs: H. pylori = gastric MALT; hepatitis C = splenic marginal zone; EBV = Burkitt; HTLV-1 = adult T-cell; HHV-8 = primary effusion lymphoma.
+N Confirm eradication with a urea breath test at least 4 weeks after antibiotics and 2 weeks without a proton pump inhibitor.
+R lymphoma-and-oncology-03 | 11, 33
+
+@lec-lymphoma-and-oncology-03-15
+C 20-year-old student | Epstein-Barr virus passes through saliva. The disease is typical at 15-25 years.
+C Fever, sore throat and fatigue for 2 weeks | The classic triad with neck nodes. The tiredness can last for weeks.
+C Nodes on both sides, tender and mobile | An active infection stretches the capsule and causes pain. Lymphoma nodes are usually painless and firm.
+C Spleen tip palpable | Lymphocytes fill the spleen, which becomes soft.
+C 15% atypical lymphocytes | More than 10% strongly suggests this disease.
+L The virus infects B cells through the receptor CD21. The body answers with many activated CD8 T cells. These are the "atypical" cells in the film: large, with much blue cytoplasm that bends around the red cells. They are healthy defenders and not cancer.
+L Blood tests answer the case quickly. The heterophile (Monospot) test is fast but can be negative in the first week. Specific antibodies are better: VCA IgM means a recent infection, and EBNA IgG means a past one. A negative result should lead to tests for CMV, HIV and toxoplasma.
+L The treatment is rest and paracetamol. He should avoid contact sport for at least 3-4 weeks, because the spleen can rupture. Steroids are only for a blocked airway or severe complications.
+D A He would have low blood counts or blasts in the film, for example gum bleeding with white cells of 60,000/µL.
+D B He would have one firm painless node for more than 4-6 weeks, with weight loss and no sore throat.
+D C He would already have a tissue diagnosis of lymphoma.
+N Ampicillin or amoxicillin in this disease often causes a widespread rash. It is usually not a true penicillin allergy.
+N Splenic rupture: sudden left upper abdominal pain, left shoulder pain and shock.
+R lymphoma-and-oncology-03 | 20, 22, 25, 31
+
+@lec-lymphoma-and-oncology-03-16
+C 26 years old | The first age peak of Hodgkin lymphoma.
+C Dry cough for three months | The mass presses on the airways from outside.
+C Severe itching | Common in Hodgkin lymphoma. It is not a B symptom, but it is a useful clue.
+C Night sweats | A B symptom, if they are drenching.
+C Painless rubbery node above the left clavicle | An easy place for the biopsy.
+C Wide upper mediastinum, anterior mass on CT | The disease has started in the nodes or thymus area in front of the great vessels.
+L Use the place in the mediastinum to make a list. Anterior: the "4 Ts": thymoma, teratoma and other germ cell tumours, thyroid (retrosternal goitre), and "terrible" lymphoma. Middle: enlarged nodes and cysts. Posterior: nerve tumours. Then use age and symptoms. A young adult with itching, sweats and a neck node fits lymphoma.
+L The mass can press on the superior vena cava. Look for swelling of the face and arms and wide neck veins. It can also press on the trachea. Ask if she is breathless when she lies flat. Such a patient can lose the airway under general anaesthesia, so the node is taken under local anaesthesia if possible.
+L After the biopsy: PET-CT, ESR, pregnancy test and fertility advice, then combination chemotherapy.
+D A She would be older, with a long-standing neck swelling that moves on swallowing, and a trachea pushed to one side.
+D C She would be an older smoker with blood in the sputum, and a lung mass with irregular borders.
+D D She would have red painful nodules on the shins (erythema nodosum), sore eyes, and high ACE or calcium.
+N In a young man with an anterior mass, also measure AFP and beta-hCG for a germ cell tumour.
+R lymphoma-and-oncology-03 | 22, 24, 27, 40, 43, 44
+
+@lec-lymphoma-and-oncology-03-17
+C 30-year-old woman | This subtype is typical of young adults and is as common in women as in men.
+C Mediastinal mass and cervical nodes | The usual pattern of this subtype.
+C CD30 positive Reed-Sternberg cells | This proves classical Hodgkin lymphoma. Now look at the background for the subtype.
+C Pink bands around dark nodules at low power | Collagen (sclerosis) divides the node into islands (nodules).
+L The name describes the picture: "nodular" for the islands and "sclerosis" for the scar tissue. The tumour cells and the cells around them release factors such as TGF-beta. These make fibroblasts produce collagen. The large cells often lie in an empty space, because their cytoplasm shrinks during fixation. They are called lacunar cells.
+L To name a subtype, ask two questions. Are there broad collagen bands? If yes, it is nodular sclerosis. If no, which cells fill the background? Mixed cells with eosinophils and plasma cells: mixed cellularity. Mostly small lymphocytes: lymphocyte-rich. Few lymphocytes and many tumour cells: lymphocyte-depleted.
+L This subtype makes up about 60-70% of cases in Western countries. The collagen also explains why a mass can remain on CT after a successful treatment. PET-CT shows if it is only scar.
+D A The patient would more often be a man, older or from a developing country or with HIV, and EBV would often be present in the cells.
+D B The patient would be older with early-stage neck nodes. The outlook is very good.
+D D The patient would be older or have HIV, with advanced disease, fever and marrow involvement. The outlook is the worst.
+N Nodular lymphocyte-predominant Hodgkin lymphoma is a different disease: CD20 positive, CD30 and CD15 negative. Do not confuse it with nodular sclerosis.
+R lymphoma-and-oncology-03 | 34, 40, 41, 42, 43
