@@ -38,20 +38,20 @@
   },
   {
    "n": 2,
-   "stem": "A 66-year-old woman has palpitations and an irregularly irregular pulse of 110/min. You examine her neck veins with her lying at 45°. Which jugular venous pulse finding do you expect?",
-   "correct": "Loss of the a wave",
+   "stem": "A 66-year-old woman has palpitations and an irregularly irregular pulse of 110/min. You examine her neck veins with her lying at 45°. The normal jugular venous waveform is shown. Which labelled part is missing in this patient?",
+   "correct": "The a wave",
    "wrong": [
     {
-     "t": "Giant cannon a waves",
-     "why": "These need an atrium that contracts strongly against a closed tricuspid valve, as in complete heart block."
+     "t": "The c wave",
+     "why": "It comes from closure of the tricuspid valve, which still closes with every ventricular beat."
     },
     {
-     "t": "Dominant a waves",
-     "why": "These reflect forceful atrial contraction in tricuspid stenosis, pulmonary stenosis or pulmonary hypertension."
+     "t": "The v wave",
+     "why": "It comes from filling of the atrium, which continues; it becomes dominant in tricuspid regurgitation."
     },
     {
-     "t": "Slow y descent",
-     "why": "This is seen when right atrial emptying is obstructed, as in tricuspid stenosis or right atrial myxoma."
+     "t": "The y descent",
+     "why": "It comes from rapid ventricular filling, which still happens; it is slow in tricuspid stenosis."
     }
    ],
    "why": "An irregularly irregular pulse means atrial fibrillation. The a wave is made by atrial contraction, so it is lost when the atria only fibrillate. The x descent is also absent, because there is no atrial relaxation.",
@@ -64,7 +64,19 @@
     "b12-p267a",
     "b12-p276d-24"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Normal jugular venous waveform with the heart sounds"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s057b",
+     "cap": "What produces each part of the waveform"
+    }
+   ]
   },
   {
    "n": 3,
@@ -458,23 +470,23 @@
   },
   {
    "n": 16,
-   "stem": "A 48-year-old woman with a prosthetic mitral valve has had fever and sweats for 3 weeks. The tip of her spleen is palpable. There are two small, raised, red and tender swellings on the pulps of her fingers. What are these finger lesions?",
-   "correct": "Osler's nodes",
+   "stem": "A 48-year-old woman with a prosthetic mitral valve has had fever and sweats for 3 weeks. The tip of her spleen is palpable. A raised lesion on one finger is very painful when touched. The finger is shown. What is this lesion?",
+   "correct": "Osler's node",
    "wrong": [
     {
-     "t": "Janeway's lesions",
-     "why": "These also occur in infective endocarditis, but they are flat, painless spots on the palms and soles."
+     "t": "Tendon xanthoma",
+     "why": "This is a firm, painless lipid deposit over a tendon in a patient with high cholesterol."
     },
     {
-     "t": "Tendon xanthomata",
-     "why": "These are firm, painless lipid deposits over tendons in patients with high cholesterol."
+     "t": "Splinter haemorrhage",
+     "why": "This is a thin dark line under the nail, not a swelling on the finger pulp."
     },
     {
-     "t": "Splinter haemorrhages",
-     "why": "These are thin dark lines under the nails, not swellings on the finger pulps."
+     "t": "Janeway's lesion",
+     "why": "This also occurs in infective endocarditis, but it is a flat, painless spot on the palm or sole."
     }
    ],
-   "why": "Long fever, a prosthetic valve and a palpable spleen suggest infective endocarditis. Tender raised nodules on the finger pulps are Osler's nodes. The hands should be checked for all three signs: Osler's nodes, Janeway's lesions and splinter haemorrhages.",
+   "why": "Long fever, a prosthetic valve and a palpable spleen suggest infective endocarditis. The picture shows a dusky red swelling on the pulp of the finger, and it is tender: an Osler's node. The hands should also be checked for Janeway's lesions and splinter haemorrhages.",
    "key": "Osler = painful nodes on finger pulps. Janeway = painless spots on palms and soles.",
    "slides": [
     47,
@@ -486,7 +498,13 @@
    "past": [
     "b12-p275a-2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Finger, close-up"
+    }
+   ]
   },
   {
    "n": 17,
@@ -544,7 +562,259 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 69-year-old man is brought in confused and cannot give a history. No records are available. On examination you see the chest and the leg shown. Which past operation do these two findings suggest together?",
+   "correct": "Coronary artery bypass grafting",
+   "wrong": [
+    {
+     "t": "Mitral valve replacement surgery",
+     "why": "It can leave the same chest scar, but no vein is needed, so the leg would not be scarred."
+    },
+    {
+     "t": "Implantation of a pacemaker",
+     "why": "It leaves a short scar below the clavicle, not a long midline chest scar."
+    },
+    {
+     "t": "Femoropopliteal bypass surgery",
+     "why": "It can leave a long leg scar, but the chest is not opened."
+    }
+   ],
+   "why": "The chest picture shows a midline sternotomy wound. The leg picture shows a long scar along the course of the saphenous vein. A sternotomy with a vein harvest scar points to previous bypass grafting, so he has coronary artery disease.",
+   "key": "Sternotomy scar + long leg scar (saphenous vein harvest) = previous CABG.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p008b-85"
+   ],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Front of the chest"
+    },
+    {
+     "f": "s034b",
+     "cap": "Leg"
+    }
+   ]
+  },
+  {
+   "stem": "A 38-year-old man who injects drugs has fever and a new heart murmur. The spots marked by the arrows are flat and do not hurt when you press them. What is the name of these lesions?",
+   "correct": "Janeway's lesions",
+   "wrong": [
+    {
+     "t": "Osler's nodes",
+     "why": "They occur in the same disease but are raised and painful, usually on the pulps of fingers and toes."
+    },
+    {
+     "t": "Palmar xanthomata",
+     "why": "These are yellow lipid deposits in the skin creases of the palms, linked to high lipids, not to fever."
+    },
+    {
+     "t": "Splinter haemorrhages",
+     "why": "These are thin dark lines under the nails, not spots on the palm and sole."
+    }
+   ],
+   "why": "The pictures show flat red spots on the palm and on the sole. Being painless, they are Janeway's lesions. With fever, a new murmur and injected drugs, they support infective endocarditis.",
+   "key": "Janeway = flat and painless on palms and soles. Osler = painful nodes on the pulps.",
+   "slides": [
+    48,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Palm and sole"
+    }
+   ]
+  },
+  {
+   "stem": "A 23-year-old man with heart disease puts the nails of his two index fingers together during the examination, as shown. Which heart condition is a well-known cause of this sign?",
+   "correct": "Cyanotic congenital heart disease",
+   "wrong": [
+    {
+     "t": "Chronic stable angina pectoris",
+     "why": "Coronary artery disease does not change the shape of the nails."
+    },
+    {
+     "t": "Rheumatic mitral valve stenosis",
+     "why": "It can cause a malar flush and atrial fibrillation, but it is not a cause of this nail change."
+    },
+    {
+     "t": "Long-standing arterial hypertension",
+     "why": "It affects the vessels, the left ventricle and the retina, not the nail bed angle."
+    }
+   ],
+   "why": "Normally a small diamond-shaped window is seen between the two nail beds. In the picture the window is lost (Schamroth's sign), which means finger clubbing. The cardiac causes are cyanotic congenital heart disease and infective endocarditis.",
+   "key": "Cardiac causes of clubbing: cyanotic congenital heart disease and infective endocarditis.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s044b",
+     "cap": "Both index fingers held nail to nail"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s044a",
+     "cap": "Another hand with the same sign, seen from the side"
+    }
+   ]
+  },
+  {
+   "stem": "A 51-year-old man comes for a check-up before a job abroad. He feels well. His father had a heart attack at the age of 46. The skin around his eye is shown. Which blood test should this finding make you request?",
+   "correct": "Serum lipid profile",
+   "wrong": [
+    {
+     "t": "Serum bilirubin level",
+     "why": "It is needed when the sclera is yellow, but here the sclera is white."
+    },
+    {
+     "t": "Thyroid function tests",
+     "why": "They are useful for eyelid swelling or lid retraction, not for yellow plaques."
+    },
+    {
+     "t": "Serum uric acid level",
+     "why": "Raised uric acid gives gouty tophi, usually on the ear and joints, not on the eyelids."
+    }
+   ],
+   "why": "The picture shows raised yellow plaques in the skin below the eye: xanthelasmata. They are lipid deposits and may be a sign of high cholesterol, which is a major risk factor for coronary disease. The early heart attack of the father makes this more important.",
+   "key": "Yellow plaques on the eyelids = xanthelasmata: check the lipids.",
+   "slides": [
+    52,
+    37,
+    32
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Skin around one eye"
+    }
+   ]
+  },
+  {
+   "stem": "During a cardiac examination the patient lies at 45°. The examiner places the hand as shown and presses gently. What is the examiner feeling for?",
+   "correct": "A parasternal impulse",
+   "wrong": [
+    {
+     "t": "The apex beat",
+     "why": "It is felt with the fingertips further out, near the fifth left space in the midclavicular line."
+    },
+    {
+     "t": "An expansile aorta",
+     "why": "The abdominal aorta is felt in the abdomen, a little to the left of the midline."
+    },
+    {
+     "t": "The carotid pulse",
+     "why": "It is felt with the fingers in the neck, beside the larynx."
+    }
+   ],
+   "why": "The picture shows the heel of the hand resting beside the left edge of the sternum. This is how the parasternal impulse is felt. A sustained lift here (left parasternal heave) suggests enlargement of the right ventricle.",
+   "key": "Heel of the hand at the left sternal edge = parasternal impulse; a heave means a large right ventricle.",
+   "slides": [
+    60
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p266d"
+   ],
+   "note": "",
+   "n": 23,
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "Position of the examiner's hand"
+    }
+   ]
+  },
+  {
+   "stem": "A 77-year-old woman with dementia is seen in clinic before a cataract operation. She cannot tell you about her past treatment. You notice the healing wound shown. Which procedure most likely left it?",
+   "correct": "Pacemaker implantation",
+   "wrong": [
+    {
+     "t": "Aortic valve replacement",
+     "why": "The usual approach leaves a long scar down the middle of the sternum."
+    },
+    {
+     "t": "Carotid endarterectomy",
+     "why": "It leaves a scar along the side of the neck, not on the chest."
+    },
+    {
+     "t": "Coronary bypass grafting",
+     "why": "It leaves a midline sternal scar and often a vein harvest scar on the leg."
+    }
+   ],
+   "why": "The picture shows a short horizontal wound below the left clavicle. This is the usual place for the box of a pacemaker or a cardioverter-defibrillator. The device can often be felt under the skin.",
+   "key": "Short scar below the clavicle: look for a pacemaker or defibrillator box.",
+   "slides": [
+    59
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 24,
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Upper chest and base of the neck"
+    }
+   ]
+  },
+  {
+   "stem": "A 45-year-old man has had swelling of both legs for one month. You press the shin with your fingers for several seconds and then lift them. The result is shown. Which of these causes fits this finding best?",
+   "correct": "Nephrotic syndrome",
+   "wrong": [
+    {
+     "t": "Myxoedema",
+     "why": "Severe hypothyroidism causes leg swelling that does not pit on pressure."
+    },
+    {
+     "t": "Chronic lymphoedema",
+     "why": "Long-standing lymphoedema does not pit on pressure."
+    },
+    {
+     "t": "Lipoedema",
+     "why": "This is a swelling of fat, usually in obese women; it does not pit and it spares the feet."
+    }
+   ],
+   "why": "After pressure, dents remain in the skin: this is pitting oedema. Nephrotic syndrome causes pitting leg oedema because the low albumin lowers the oncotic pressure. Heart failure and cirrhosis are other common causes.",
+   "key": "Pitting: heart, liver, kidney, drugs. Non-pitting: myxoedema, chronic lymphoedema, lipoedema.",
+   "slides": [
+    20,
+    21,
+    72
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 25,
+   "pics": [
+    {
+     "f": "s072a",
+     "cap": "Shin after pressure with the fingers"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 25
 }

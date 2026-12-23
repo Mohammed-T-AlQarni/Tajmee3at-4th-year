@@ -5,23 +5,23 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 67-year-old woman has had blood pressure around 160/95 mmHg for 15 years, with only mild morning headaches. Fundi and creatinine are almost normal. What is the expected change in her renal arterioles?",
-   "correct": "Hyaline thickening of the wall",
+   "stem": "A 67-year-old woman has mild morning headaches. Fundi and creatinine are almost normal. A renal arteriole is shown (arrow). Which history best fits this change in the vessel wall?",
+   "correct": "BP 160/95 mmHg for the last 15 years",
    "wrong": [
     {
-     "t": "Fibrinoid necrosis of the media",
-     "why": "This is a lesion of malignant hypertension, with very high pressure over weeks to months."
+     "t": "BP 280/180 mmHg for the last 4 weeks",
+     "why": "This is malignant hypertension; it gives onion-skin layers and fibrinoid necrosis."
     },
     {
-     "t": "Onion-skin intimal hyperplasia",
-     "why": "This concentric layering is the other lesion of malignant hypertension."
-    },
-    {
-     "t": "Calcification of the media only",
+     "t": "Normal BP with calcified leg arteries",
      "why": "This is Monckeberg sclerosis, which affects medium-sized limb arteries, not arterioles."
+    },
+    {
+     "t": "Fever with a new diastolic murmur",
+     "why": "This suggests endocarditis, which can cause a mycotic aneurysm, not a glassy arteriole."
     }
    ],
-   "why": "A slow course of many years in a patient over 50 is benign hypertension. Its arterioles show hyalinosis under the intima plus elastosis, which is reduplication of the internal elastic lamina. The wall becomes thick and the lumen narrow.",
+   "why": "The arteriole has a thick, pink, glassy wall and a narrow, pushed-aside lumen: hyaline arteriolosclerosis. This belongs to benign hypertension, a slow course of many years in a patient over 50. The hyaline lies under the intima, and elastosis (reduplication of the internal elastic lamina) goes with it.",
    "key": "Benign hypertension = hyalinosis + elastosis. Malignant = onion skin + fibrinoid necrosis.",
    "slides": [
     41,
@@ -35,11 +35,17 @@
     "pr-path1-p013-q37",
     "pr-path1-p037-q21"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Kidney biopsy, high power"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 34-year-old man has severe headache and blurred vision for 3 weeks. BP is 270/170 mmHg, both optic discs are swollen and creatinine is 5.1 mg/dL (normal 0.7-1.3). Renal biopsy shows arterioles with bright pink, smudged, dead walls. What is this arteriolar lesion?",
+   "stem": "A 34-year-old man has severe headache and blurred vision for 3 weeks. BP is 270/170 mmHg, both optic discs are swollen and creatinine is 5.1 mg/dL (normal 0.7-1.3). His renal biopsy is shown. What is the lesion marked by the arrow?",
    "correct": "Fibrinoid necrosis",
    "wrong": [
     {
@@ -55,7 +61,7 @@
      "why": "Atheroma affects large and medium arteries, not arterioles, and contains lipid."
     }
    ],
-   "why": "Very high pressure in a young adult with papilledema and renal failure is malignant hypertension. The sudden rise in pressure kills the media, which looks bright pink and smudgy: fibrinoid necrosis. These vessels can rupture and bleed. The second lesion is onion-skin intimal hyperplasia.",
+   "why": "The wall of the arteriole is dead: bright deep pink and smudged, with its structure lost. This is fibrinoid necrosis of the media. Very high pressure in a young adult with papilledema and renal failure is malignant hypertension, and these vessels can rupture and bleed. The second lesion is onion-skin intimal hyperplasia.",
    "key": "Young + BP about 280/180 + papilledema + renal failure = malignant hypertension with fibrinoid necrosis.",
    "slides": [
     41,
@@ -67,11 +73,17 @@
     "pr-path1-p013-q40",
     "pr-path1-p037-q24"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Kidney biopsy, high power"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 62-year-old man dies in a road accident. Autopsy shows a thick left ventricle of a heavy heart. Both kidneys are small, with a finely granular surface, an adherent capsule and a thin cortex. No other disease is found. Which condition best explains these findings?",
+   "stem": "A 62-year-old man dies in a road accident. His heart is heavy, and both kidneys are small with an adherent capsule. The heart and one kidney are shown. Which condition best explains both findings?",
    "correct": "Benign essential hypertension",
    "wrong": [
     {
@@ -87,7 +99,7 @@
      "why": "This is a focal stenosis, mostly in young women, and it spares the kidney on a normal artery side."
     }
    ],
-   "why": "Years of raised pressure make the left ventricle hypertrophy and slowly starve the kidney. Many tiny scars give small contracted kidneys with a leathery granular surface, called benign nephrosclerosis. In malignant hypertension there is no time for hypertrophy.",
+   "why": "The heart shows a very thick left ventricular wall (red arrow) with a small cavity. The kidney has a finely granular, leathery surface from many tiny scars, called benign nephrosclerosis. Both need years of raised pressure. In malignant hypertension there is no time for hypertrophy.",
    "key": "LVH + small granular kidneys = benign hypertension. Normal-size organs with hemorrhage = malignant.",
    "slides": [
     46,
@@ -100,7 +112,17 @@
     "pr-path1-p013-q41",
     "pr-path1-p037-q25"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Heart, cross-section of the ventricles"
+    },
+    {
+     "f": "s049a",
+     "cap": "Kidney, outer surface"
+    }
+   ]
   },
   {
    "n": 4,
@@ -164,7 +186,7 @@
   },
   {
    "n": 6,
-   "stem": "A 42-year-old woman suddenly gets the worst headache of her life while resting and then collapses. CT of the head shows blood in the basal cisterns. Angiography shows a small sac at a branch point of the circle of Willis. What is the basic defect in the vessel wall?",
+   "stem": "A 42-year-old woman suddenly gets the worst headache of her life and dies. An artery from the base of her brain is shown. What is the basic defect that led to the lesion marked by the arrow?",
    "correct": "Congenitally thin media",
    "wrong": [
     {
@@ -180,7 +202,7 @@
      "why": "Atherosclerosis weakens the abdominal aorta and gives a fusiform aneurysm."
     }
    ],
-   "why": "The sac is a berry aneurysm. It forms at branch points around the circle of Willis where the arterial media is thin from birth. It may rupture without warning, and several aneurysms are often present.",
+   "why": "The arrow marks a small, thin-walled sac at a branch point: a berry aneurysm. It forms around the circle of Willis where the arterial media is thin from birth. It may rupture without warning, and several aneurysms are often present.",
    "key": "Sudden worst headache + blood in basal cisterns = ruptured berry aneurysm at the circle of Willis.",
    "slides": [
     9,
@@ -192,11 +214,17 @@
     "pr-path1-p015-q49",
     "pr-path1-p062-q74"
    ],
-   "note": "The slide says rupture causes intracerebral hemorrhage. Standard textbooks (Robbins) and the past exam question describe subarachnoid hemorrhage as the typical result."
+   "note": "The slide says rupture causes intracerebral hemorrhage. Standard textbooks (Robbins) and the past exam question describe subarachnoid hemorrhage as the typical result.",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Artery at the base of the brain, gross specimen"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 64-year-old smoker has a painless pulsating mass above the umbilicus. CT shows that the aorta below the renal arteries is widened evenly around its whole circumference, like a spindle, to 7 cm over a length of 9 cm. How is this aneurysm classified by shape?",
+   "stem": "A 64-year-old smoker has a painless pulsating mass above the umbilicus. CT shows that the aorta below the renal arteries is 7 cm wide. Its shape is like the drawing. How is this aneurysm classified by shape?",
    "correct": "Fusiform",
    "wrong": [
     {
@@ -212,7 +240,7 @@
      "why": "A cirsoid aneurysm is a mass of small communicating vessels."
     }
    ],
-   "why": "Even widening of the whole circumference, tapering at both ends, is the spindle or fusiform shape. This is typical of the atherosclerotic aneurysm of the abdominal aorta below the renal arteries. At more than 6 cm, rupture with fatal bleeding is common.",
+   "why": "The drawing shows widening of the whole circumference that tapers at both ends: the spindle or fusiform shape. This is typical of the atherosclerotic aneurysm of the abdominal aorta below the renal arteries. At more than 6 cm, rupture with fatal bleeding is common.",
    "key": "Fusiform = spindle, whole circumference. Saccular = pouch on one side.",
    "slides": [
     55,
@@ -224,7 +252,13 @@
     "pr-path1-p015-q47",
     "pr-path1-p062-q72"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Drawing of the artery"
+    }
+   ]
   },
   {
    "n": 8,
@@ -259,7 +293,13 @@
     "pr-path1-p014-q43",
     "pr-path1-p057-q51"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s058a",
+     "cap": "Abdominal aortic aneurysm pressing on and eroding the vertebral bodies"
+    }
+   ]
   },
   {
    "n": 9,
@@ -356,7 +396,13 @@
     "pr-path1-p009-q25",
     "pr-path1-p027-q90"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s056a",
+     "cap": "Drawing: blood enters through an intimal tear and splits the aortic wall"
+    }
+   ]
   },
   {
    "n": 12,
@@ -519,7 +565,7 @@
   },
   {
    "n": 17,
-   "stem": "Autopsy of an 18-year-old killed in a car crash shows several flat yellow lines on the inner surface of the aorta. The surface over them is smooth and there is no narrowing. What do these lines represent?",
+   "stem": "An 18-year-old man is killed in a car crash. The inner surface of his aorta is shown. It is smooth to touch and there is no narrowing. What do the yellow areas represent?",
    "correct": "Earliest stage of atherosclerosis",
    "wrong": [
     {
@@ -535,7 +581,7 @@
      "why": "This lies in the media of limb arteries in the elderly, not on the aortic inner surface."
     }
    ],
-   "why": "Flat yellow lines in the intima are fatty streaks, the early lesion of atherosclerosis. With more lipid they become raised atheromatous plaques, and these may later ulcerate and thrombose.",
+   "why": "The intima shows flat yellow streaks without ulcers or raised plaques. These are fatty streaks, the early lesion of atherosclerosis. With more lipid they become raised atheromatous plaques, and these may later ulcerate and thrombose.",
    "key": "Fatty streak -> raised atheromatous plaque -> ulceration and thrombosis.",
    "slides": [
     20,
@@ -544,7 +590,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Aorta, opened, inner surface"
+    }
+   ]
   },
   {
    "n": 18,
@@ -603,11 +655,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "The slide applies this rule to every left varicocele. In practice most left varicoceles in young men are idiopathic; cancer is suspected when it is new in an older man, does not empty on lying down, or is right-sided."
+   "note": "The slide applies this rule to every left varicocele. In practice most left varicoceles in young men are idiopathic; cancer is suspected when it is new in an older man, does not empty on lying down, or is right-sided.",
+   "pics_after": [
+    {
+     "f": "s067a",
+     "cap": "The left testicular vein drains into the left renal vein"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 38-year-old woman has new bulging, twisted veins in both legs, with aching at the end of the day. She has a pelvic mass, and ultrasound shows a large uterine fibroid. How did the fibroid cause the varicose veins?",
+   "stem": "A 38-year-old woman has aching legs at the end of the day. One leg is shown. She also has a pelvic mass, and ultrasound shows a large uterine fibroid. How did the fibroid cause the leg lesion?",
    "correct": "By raising pressure inside the leg veins",
    "wrong": [
     {
@@ -623,7 +681,7 @@
      "why": "This is how cancers, mainly of the pancreas, cause migratory thrombophlebitis."
     }
    ],
-   "why": "Varicose veins form when the wall loses support or when the pressure inside rises. A fibroid, ovarian tumor or pregnant uterus presses on pelvic veins and raises the pressure below. Complications include thrombosis, pigmentation, edema and varicose ulcers.",
+   "why": "The leg shows bulging, elongated, twisted superficial veins: varicose veins. They form when the wall loses support or when the pressure inside rises. A fibroid, ovarian tumor or pregnant uterus presses on pelvic veins and raises the pressure below. Complications include thrombosis, pigmentation, edema and varicose ulcers.",
    "key": "Varicose veins: weak wall support, or raised intraluminal pressure (pregnancy, standing, pelvic mass).",
    "slides": [
     62,
@@ -632,8 +690,230 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Back of the leg"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "The kidney of a patient with hypertension is examined after death. One of the small arteries is shown. Which clinical course fits this vessel best?",
+   "correct": "BP 280/175 with papilledema for 2 months",
+   "wrong": [
+    {
+     "t": "BP 155/95 with few symptoms for 20 years",
+     "why": "Benign hypertension gives a glassy hyaline wall, not layers of cells."
+    },
+    {
+     "t": "BP 170/100 from a beaded renal artery",
+     "why": "Fibromuscular dysplasia affects the large renal artery itself, in focal segments."
+    },
+    {
+     "t": "BP 130/75 with rigid pipe-stem leg arteries",
+     "why": "This is medial calcific sclerosis; it does not cause this small-vessel change."
+    }
+   ],
+   "why": "The wall is thickened by concentric layers of cells around a very narrow lumen, like the skin of an onion. This intimal hyperplasia (hyperplastic arteriolosclerosis) is one of the two lesions of malignant hypertension. The other is fibrinoid necrosis.",
+   "key": "Onion-skin arteriole = hyperplastic arteriolosclerosis = malignant hypertension.",
+   "slides": [
+    41,
+    42,
+    44
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p307b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Kidney, high power"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s044b",
+     "cap": "Onion-skin thickening with a narrow lumen"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 54-year-old smoker has crushing chest pain and dies 3 hours later. A cross-section of his left coronary artery is shown. What finally closed the lumen?",
+   "correct": "Thrombus on top of a plaque",
+   "wrong": [
+    {
+     "t": "Calcium inside an old plaque",
+     "why": "Calcium stains dark blue-purple and lies within the plaque; it hardens the wall slowly."
+    },
+    {
+     "t": "Blood splitting the media",
+     "why": "This is dissection, a disease of the aorta; here the material fills the lumen."
+    },
+    {
+     "t": "Onion-skin intimal layers",
+     "why": "This narrows small renal arterioles in malignant hypertension, not a coronary artery."
+    }
+   ],
+   "why": "A thick pale plaque narrows the artery, and a round red mass fills the space that was left. This is a thrombosed atheromatous plaque. In medium arteries, atheroma causes narrowing with ischemia, and thrombosis on the plaque causes infarction.",
+   "key": "Coronary atheroma: slow narrowing = ischemia; thrombosis on the plaque = infarction.",
+   "slides": [
+    20,
+    29,
+    31
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Coronary artery, cross-section, low power"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 66-year-old man with diabetes dies of a stroke. A section of his aorta is shown, with the lumen on the left. What occupied the empty clefts in the zone of the middle arrow?",
+   "correct": "Cholesterol crystals",
+   "wrong": [
+    {
+     "t": "Calcium deposits",
+     "why": "Calcium stays in the section and stains dark blue-purple."
+    },
+    {
+     "t": "Fibrin strands",
+     "why": "Fibrin stays in the section and stains bright pink."
+    },
+    {
+     "t": "Gas bubbles",
+     "why": "These give round spaces inside vessels, not needle-shaped clefts in the wall."
+    }
+   ],
+   "why": "The middle zone is full of needle-shaped empty clefts. They are left by cholesterol crystals, which dissolve when the tissue is processed. This is the central lipid zone of an atheromatous plaque, which also holds foam cells and necrotic debris. The fibrous cap lies on the lumen side, and the media lies on the right.",
+   "key": "Needle-shaped clefts in the intima = cholesterol crystals in the lipid zone of an atheroma.",
+   "slides": [
+    24,
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Aorta, H&E stain"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 72-year-old man has sudden pain and blue discoloration of three toes, but his ankle pulses are normal. He dies later of pneumonia. The inner surface of his aorta is shown. What most likely caused the toe lesions?",
+   "correct": "Emboli from ulcerated plaques",
+   "wrong": [
+    {
+     "t": "Rupture of a berry aneurysm",
+     "why": "Berry aneurysms lie in the cerebral arteries and cause intracranial bleeding."
+    },
+    {
+     "t": "Calcified media of leg arteries",
+     "why": "Monckeberg sclerosis leaves the lumen open and does not cause sudden ischemia."
+    },
+    {
+     "t": "Clots from varicose leg veins",
+     "why": "A venous clot travels to the lungs, not to the arteries of the toes."
+    }
+   ],
+   "why": "The aorta shows large, dark, broken lesions: complicated plaques with ulceration and thrombosis. In the aorta, mural thrombus on a plaque sends atheromatous emboli into smaller arteries, such as those of the toes. Weakness of the media below the plaque can also lead to an aneurysm.",
+   "key": "Complicated aortic plaque: ulceration + mural thrombosis, then atheromatous emboli or an aneurysm.",
+   "slides": [
+    20,
+    22,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022c",
+     "cap": "Aorta, opened, inner surface"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 30-year-old woman has a soft, blue-red skin swelling that has not changed for years. It is removed, and a section is shown. What is the diagnosis?",
+   "correct": "Cavernous hemangioma",
+   "wrong": [
+    {
+     "t": "Capillary hemangioma",
+     "why": "This is made of many small, closely packed capillaries, not large blood-filled spaces."
+    },
+    {
+     "t": "Kaposi sarcoma",
+     "why": "This malignant tumor has spindle cells and gives several hemorrhagic nodules."
+    },
+    {
+     "t": "Angiosarcoma",
+     "why": "This malignant tumor grows fast and has atypical endothelial cells."
+    }
+   ],
+   "why": "Under the epidermis there are large, dilated, thin-walled spaces filled with red cells. No atypical cells are seen. This is a cavernous hemangioma, one of the benign tumors of blood vessels, along with capillary hemangioma, glomus tumor and hemangiopericytoma.",
+   "key": "Large blood-filled spaces in the dermis = cavernous hemangioma (benign).",
+   "slides": [
+    71,
+    72,
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s072a",
+     "cap": "Skin lesion, H&E stain, low power"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 45-year-old man has several dark red nodules on the skin of both legs and enlarged groin lymph nodes. A biopsy of one nodule is shown. What is the most likely diagnosis?",
+   "correct": "Kaposi sarcoma",
+   "wrong": [
+    {
+     "t": "Glomus tumor",
+     "why": "This benign tumor is usually single and does not spread to lymph nodes."
+    },
+    {
+     "t": "Hemangioma",
+     "why": "This benign lesion shows blood-filled vessels lined by flat normal cells."
+    },
+    {
+     "t": "Varicose ulcer",
+     "why": "This is a skin defect near the ankle with dilated veins, not several nodules."
+    }
+   ],
+   "why": "Under the epidermis there is a cellular tumor of crowded spindle cells with red cells between them; the inset shows them at high power. Several hemorrhagic skin nodules with spread to lymph nodes make Kaposi sarcoma, a malignant tumor of blood vessels.",
+   "key": "Multiple hemorrhagic skin nodules + spindle cells + lymph node spread = Kaposi sarcoma.",
+   "slides": [
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Skin nodule, H&E stain, with a high-power inset"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

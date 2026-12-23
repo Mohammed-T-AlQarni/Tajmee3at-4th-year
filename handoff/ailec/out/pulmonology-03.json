@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 33-year-old man suddenly has a shaking chill, then high fever, right-sided chest pain on breathing and rusty sputum. Chest X-ray shows a uniform opacity filling the right upper lobe with air bronchograms. Which organism is most likely?",
+   "stem": "A 33-year-old man suddenly has a shaking chill, then high fever, right-sided chest pain on breathing and rusty sputum. His chest X-ray is shown. Which organism is most likely?",
    "correct": "Streptococcus pneumoniae",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "It is seen more in chronic lung disease and does not give this classic sudden picture."
     }
    ],
-   "why": "Sudden rigor, pleuritic pain and rusty sputum are the classic history of pneumococcal pneumonia. A lobar opacity with air bronchograms also favours it. It is the most common bacterial cause of community-acquired pneumonia.",
+   "why": "The X-ray shows a uniform white opacity filling the right upper lobe down to the fissure; the arrows mark air bronchograms. This is lobar consolidation. With sudden rigor, pleuritic pain and rusty sputum it is the classic picture of pneumococcal pneumonia, the most common bacterial cause of community-acquired pneumonia.",
    "key": "Sudden rigor + pleuritic pain + rusty sputum + lobar consolidation = Streptococcus pneumoniae.",
    "slides": [
     26,
@@ -38,11 +38,17 @@
     "b3-p107b-44",
     "pr-rad1-p009-q27"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 21-year-old student in a dormitory has had fever, sore throat and dry cough for 12 days. He now has target-shaped skin lesions and pallor. Hemoglobin is 9 g/dL with a raised reticulocyte count and bilirubin. Which test is preferred to confirm the infection?",
+   "stem": "A 21-year-old student in a dormitory has had fever, sore throat and dry cough for 12 days. He is now pale and has a new rash, shown here on his arm. Hemoglobin is 9 g/dL with a raised reticulocyte count and bilirubin. Which test is preferred to confirm the infection?",
    "correct": "PCR of a respiratory sample",
    "wrong": [
     {
@@ -58,19 +64,26 @@
      "why": "Culture is not useful for identifying this organism."
     }
    ],
-   "why": "A slow illness with dry cough in a closed community, with erythema multiforme and autoimmune hemolytic anemia, suggests Mycoplasma pneumoniae. Nucleic acid testing by PCR is the preferred test.",
+   "why": "The picture shows round red lesions with a darker or blistered centre, as in erythema multiforme and Stevens-Johnson syndrome. A slow illness with dry cough in a closed community, this rash and hemolytic anemia suggest Mycoplasma pneumoniae. Nucleic acid testing by PCR is the preferred test.",
    "key": "Mycoplasma: young, dry cough, rash, hemolysis. Confirm with PCR, not cold agglutinins or Gram stain.",
    "slides": [
     85,
     86,
     88,
+    89,
     92
    ],
    "tag": "similar",
    "past": [
     "b12-p117f"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s089a",
+     "cap": "Skin of the arm"
+    }
+   ]
   },
   {
    "n": 3,
@@ -232,7 +245,7 @@
   },
   {
    "n": 8,
-   "stem": "A 40-year-old man vomits during a prolonged seizure. Chest X-ray on arrival is clear. Three hours later he is hypoxic with widespread new opacities in both lungs. He has no fever, and he had no cough before today. What is the most likely diagnosis?",
+   "stem": "A 40-year-old man vomits during a prolonged seizure. X-ray A was taken on arrival. X-ray B was taken three hours later, when he became hypoxic. He has no fever, and he had no cough before today. What is the most likely diagnosis?",
    "correct": "Aspiration pneumonitis",
    "wrong": [
     {
@@ -248,7 +261,7 @@
      "why": "This gives rigor, fever and one dense lobe, not both lungs within hours."
     }
    ],
-   "why": "Reduced consciousness with vomiting lets gastric contents reach the lungs. Extensive opacities within hours are typical of chemical injury, called aspiration pneumonitis. Bacterial infection may follow later.",
+   "why": "X-ray A shows clear lungs. X-ray B shows new widespread opacities in the middle and lower parts of both lungs only hours later. Reduced consciousness with vomiting lets gastric contents reach the lungs, and this speed is typical of chemical injury, called aspiration pneumonitis. Bacterial infection may follow later.",
    "key": "Vomiting + low consciousness + bilateral opacities within HOURS = aspiration pneumonitis (chemical).",
    "slides": [
     15,
@@ -258,7 +271,52 @@
    "past": [
     "b12-p144a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "X-ray A, on arrival"
+    },
+    {
+     "f": "s017b",
+     "cap": "X-ray B, three hours later"
+    }
+   ]
+  },
+  {
+   "stem": "A 64-year-old man with severe community-acquired pneumonia is on ceftriaxone and azithromycin. Last month he was in hospital and received intravenous antibiotics. A Gram stain of his sputum is shown. Which drug should be added now?",
+   "correct": "Vancomycin",
+   "wrong": [
+    {
+     "t": "Cefepime",
+     "why": "This is added for Pseudomonas, which appears as slender pink rods."
+    },
+    {
+     "t": "Metronidazole",
+     "why": "This covers anaerobes, which are not suggested by this stain."
+    },
+    {
+     "t": "Gentamicin",
+     "why": "This acts against gram-negative bacilli and enters lung tissue poorly."
+    }
+   ],
+   "why": "The stain shows many round purple cocci, single and in clusters, among pus cells: this is Staphylococcus aureus. In severe pneumonia, a recent hospital stay with intravenous antibiotics is a risk factor for MRSA. Vancomycin or linezolid is added, and it is stopped if the MRSA nasal swab is negative.",
+   "key": "Gram-positive cocci in clusters + recent hospital stay with IV antibiotics: cover MRSA with vancomycin or linezolid.",
+   "slides": [
+    67,
+    68,
+    137
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Gram stain of sputum"
+    }
+   ]
   },
   {
    "n": 9,
@@ -290,8 +348,116 @@
    "note": ""
   },
   {
+   "stem": "A 53-year-old man with alcohol dependence and poor teeth has had fever, weight loss and foul-smelling sputum for 3 weeks. His chest X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Lung abscess",
+   "wrong": [
+    {
+     "t": "Pleural empyema",
+     "why": "Pus in the pleural space lies against the chest wall or base and gives an effusion, not a round cavity inside the lung."
+    },
+    {
+     "t": "Lobar pneumonia",
+     "why": "This gives a solid opacity with air bronchograms, without a cavity or fluid level."
+    },
+    {
+     "t": "Miliary tuberculosis",
+     "why": "This gives many tiny nodules in both lungs, not one large cavity."
+    }
+   ],
+   "why": "The X-ray shows a thick-walled cavity with an air-fluid level in the left upper zone. Alcohol use, poor teeth and foul sputum suggest aspiration of mouth anaerobes, which cause necrosis and then an abscess.",
+   "key": "Thick-walled cavity + air-fluid level + foul sputum = lung abscess (aspiration, anaerobes).",
+   "slides": [
+    15,
+    39,
+    41,
+    42
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p015-q45",
+    "pr-rad4-p044-q58"
+   ],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "stem": "A 58-year-old man with alcohol dependence has high fever, chest pain and thick red sputum. His chest X-ray is shown; the arrows mark the lower edge of the opacity. Which organism is traditionally linked with this sign?",
+   "correct": "Klebsiella pneumoniae",
+   "wrong": [
+    {
+     "t": "Mycoplasma pneumoniae",
+     "why": "This gives patchy shadows in a young patient with dry cough, not a dense swollen lobe."
+    },
+    {
+     "t": "Pneumocystis jirovecii",
+     "why": "This gives fine shadows in both lungs in a person with weak immunity."
+    },
+    {
+     "t": "Legionella pneumophila",
+     "why": "This often affects several lobes, with diarrhea, confusion and low sodium."
+    }
+   ],
+   "why": "The X-ray shows a dense right upper lobe opacity that pushes the minor fissure downwards. This is the bulging fissure sign, caused by a swollen, heavy lobe. It is traditionally linked with Klebsiella pneumoniae, but other infections can also cause it.",
+   "key": "Lobar pneumonia with a bulging fissure: think Klebsiella pneumoniae (a clue, not proof).",
+   "slides": [
+    73
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
+   "stem": "A 77-year-old man was found unconscious after a seizure and was intubated. Pneumonia of the right lung keeps getting worse in spite of suitable antibiotics. Today's chest X-ray is shown. What is the best next step?",
+   "correct": "Bronchoscopy to remove the object",
+   "wrong": [
+    {
+     "t": "Wider antibiotic cover for MRSA",
+     "why": "Antibiotics cannot clear an infection behind a blocked bronchus."
+    },
+    {
+     "t": "Ultrasound-guided pleural tap",
+     "why": "This is for an effusion; the problem here lies inside the airway."
+    },
+    {
+     "t": "CT pulmonary angiography today",
+     "why": "This looks for embolism, which does not explain a dense object in the bronchus."
+    }
+   ],
+   "why": "The circle marks a dense tooth-shaped object in the right main bronchus. A tooth can be aspirated when a patient is unconscious or during intubation. It blocks the bronchus, so the pneumonia behind it will not clear until it is removed by rigid bronchoscopy.",
+   "key": "Pneumonia that does not clear in an unresponsive patient: look for an aspirated foreign body, and remove it by bronchoscopy.",
+   "slides": [
+    21,
+    143
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path1-p052-q24"
+   ],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
+  },
+  {
    "n": 10,
-   "stem": "A 35-year-old woman was recovering from influenza when she became much worse, with high fever, hemoptysis and hypotension. White cells are 2,100/µL. CT shows opacities in several lobes with cavities. Which organism best explains this picture?",
+   "stem": "A 35-year-old woman was recovering from influenza when she became much worse, with high fever, hemoptysis and hypotension. White cells are 2,100/µL. Her chest CT is shown. Which organism best explains this picture?",
    "correct": "Staphylococcus aureus",
    "wrong": [
     {
@@ -307,7 +473,7 @@
      "why": "It follows exposure to contaminated water, with gut and brain symptoms."
     }
    ],
-   "why": "Bacterial pneumonia after influenza is mainly due to pneumococcus and then S. aureus. Multilobar cavities and a low white cell count point to a necrotising, toxin-producing S. aureus.",
+   "why": "The CT shows consolidation of the left lower lobe with dark holes inside it (arrows), which means necrosis and cavitation. Bacterial pneumonia after influenza is mainly due to pneumococcus and then S. aureus. Cavities with a low white cell count point to a necrotising, toxin-producing S. aureus.",
    "key": "Post-influenza pneumonia with cavities and leukopenia = S. aureus (CA-MRSA).",
    "slides": [
     39,
@@ -315,15 +481,22 @@
     61,
     68,
     69,
+    70,
     97
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s070a",
+     "cap": "CT of the chest, lung window"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 55-year-old man with pneumonia still has fever of 39°C after 4 days of ceftriaxone and azithromycin. The right base is now stony dull. Ultrasound shows a moderate effusion with septations. What is the most appropriate next step?",
+   "stem": "A 55-year-old man with pneumonia still has fever of 39°C after 4 days of ceftriaxone and azithromycin. The right base is now stony dull. An ultrasound of the right chest is shown, with a star on the abnormal area. What is the most appropriate next step?",
    "correct": "Pleural fluid sampling",
    "wrong": [
     {
@@ -339,7 +512,7 @@
      "why": "New antibiotics will not cure undrained pus."
     }
    ],
-   "why": "No improvement after 72 hours of proper antibiotics is non-responding pneumonia. Empyema is one of the most common causes, and septations suggest it. Fluid must be sampled for pH, LDH, protein, Gram stain and culture.",
+   "why": "The ultrasound shows a pleural effusion that is not clear black: it contains echoes (star) and a septation (arrow). This suggests empyema, one of the most common causes of pneumonia that does not improve after 72 hours. Fluid must be sampled for pH, LDH, protein, Gram stain and culture.",
    "key": "Pneumonia not better after 72 hours + effusion: do thoracentesis to look for empyema.",
    "slides": [
     53,
@@ -353,7 +526,13 @@
     "b12-p040a-43",
     "b12-p026a-19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Ultrasound of the right lower chest"
+    }
+   ]
   },
   {
    "n": 12,
@@ -388,31 +567,38 @@
   },
   {
    "n": 13,
-   "stem": "A 50-year-old man has been ventilated in the ICU for 6 days after head injury. He develops fever, purulent secretions and a new infiltrate. Before results come back, which organism should the first antibiotics cover?",
+   "stem": "A 50-year-old man has been ventilated in the ICU for 6 days after head injury. He develops fever, purulent secretions and a new infiltrate. A Gram stain of his tracheal aspirate is shown. Which organism is most likely?",
    "correct": "Pseudomonas aeruginosa",
    "wrong": [
     {
      "t": "Streptococcus pneumoniae",
-     "why": "This is the main cause of community-acquired pneumonia, not of infection after days in the ICU."
+     "why": "This is gram-positive, with purple lancet-shaped pairs, and is the main cause of community-acquired pneumonia."
     },
     {
-     "t": "Haemophilus influenzae",
-     "why": "This is mostly a community organism in people with chronic lung disease."
+     "t": "Staphylococcus aureus",
+     "why": "This also causes pneumonia in ventilated patients, but it appears as purple cocci in clusters."
     },
     {
      "t": "Mycoplasma pneumoniae",
-     "why": "This spreads by droplets in the community and affects young outpatients."
+     "why": "This has no cell wall and is not seen on Gram stain; it affects young outpatients."
     }
    ],
-   "why": "Pneumonia that starts more than 48 hours after intubation is ventilator-associated pneumonia. The main organisms are P. aeruginosa, S. aureus and Enterobacteriaceae. Take bronchial aspirates and blood cultures first, then start antibiotics without delay.",
+   "why": "The arrows mark slender pink rods among the pus cells: gram-negative bacilli. Pneumonia that starts more than 48 hours after intubation is ventilator-associated pneumonia. Its main organisms are P. aeruginosa, S. aureus and Enterobacteriaceae, and P. aeruginosa is the one that fits this stain.",
    "key": "VAP = more than 48 h after intubation. Think P. aeruginosa, S. aureus, Enterobacteriaceae.",
    "slides": [
     7,
-    8
+    8,
+    40
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Gram stain of airway secretions"
+    }
+   ]
   },
   {
    "n": 14,
@@ -443,8 +629,43 @@
    "note": "Newer US advice (ACIP, October 2024) starts routine pneumococcal vaccination at age 50 and also accepts PCV21 alone. The answer here does not change."
   },
   {
+   "stem": "A 36-year-old man has had dry cough, low-grade fever and worsening breathlessness on exertion for 4 weeks. HIV was diagnosed last year, but he took no treatment. CD4 count is 60 cells/µL. His chest CT is shown. What is the most likely diagnosis?",
+   "correct": "Pneumocystis pneumonia",
+   "wrong": [
+    {
+     "t": "Pneumococcal pneumonia",
+     "why": "This starts suddenly with rigor and rusty sputum and fills one lobe."
+    },
+    {
+     "t": "Staphylococcal pneumonia",
+     "why": "This gives dense opacities with cavities and a severe rapid illness."
+    },
+    {
+     "t": "Aspiration pneumonia",
+     "why": "This follows vomiting or poor swallowing and affects the lower, posterior parts of the lungs."
+    }
+   ],
+   "why": "The CT shows diffuse ground-glass shadowing in both lungs with thickened septa, called the crazy paving pattern, and the outer edge is relatively spared. In a patient with a very low CD4 count and a slow illness this points to Pneumocystis jirovecii.",
+   "key": "Low CD4 + slow dry cough and breathlessness + diffuse ground-glass opacities = Pneumocystis pneumonia.",
+   "slides": [
+    94
+   ],
+   "tag": "similar",
+   "past": [
+    "b3-p103a"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s094a",
+     "cap": "CT of the chest, lung window"
+    }
+   ]
+  },
+  {
    "n": 15,
-   "stem": "During a winter outbreak, a 60-year-old man has 6 days of fever, dry cough and worsening dyspnea. SpO2 is 88%. CT shows ground-glass opacities in the outer parts of both lower lobes. Which test will confirm the cause?",
+   "stem": "During a winter outbreak, a 60-year-old man has 6 days of fever, dry cough and worsening dyspnea. SpO2 is 88%. Slices from his chest CT are shown. Which test will confirm the cause?",
    "correct": "SARS-CoV-2 RT-PCR on a swab",
    "wrong": [
     {
@@ -460,7 +681,7 @@
      "why": "This is used in severe CAP; pneumococcus gives lobar consolidation."
     }
    ],
-   "why": "Bilateral peripheral ground-glass opacities in an outbreak suggest COVID pneumonia. Imaging supports the diagnosis, but it is confirmed by finding the virus. Test for SARS-CoV-2 and influenza when these viruses are common in the community.",
+   "why": "The CT shows hazy ground-glass patches in the outer, posterior parts of both lower lobes. In an outbreak this pattern suggests COVID pneumonia. Imaging supports the diagnosis, but it is confirmed by finding the virus. Test for SARS-CoV-2 and influenza when these viruses are common in the community.",
    "key": "Bilateral peripheral ground-glass opacities in an outbreak: confirm COVID with RT-PCR.",
    "slides": [
     47,
@@ -471,7 +692,13 @@
    "past": [
     "b12-p110a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s102a",
+     "cap": "CT of the chest, four slices, lung window"
+    }
+   ]
   },
   {
    "n": 16,
@@ -504,5 +731,5 @@
    "note": ""
   }
  ],
- "max_n": 16
+ "max_n": 21
 }

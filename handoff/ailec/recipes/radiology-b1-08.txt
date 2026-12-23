@@ -1,0 +1,51 @@
+slide radiology-b1-08 8 radiology-b1-08 s008a crop=0.366,0.232,0.99,0.965
+use radiology-b1-08 s020-1 radiology-b1-08 s020a
+slide radiology-b1-08 20 radiology-b1-08 s020b crop=0.0,0.08,0.475,0.95
+slide radiology-b1-08 11 radiology-b1-08 s011a crop=0.59,0.215,1,0.99
+use radiology-b1-08 s011-2 radiology-b1-08 s011b
+use radiology-b1-08 s014-1 radiology-b1-08 s014a
+slide radiology-b1-08 14 radiology-b1-08 s014b crop=0.53,0.2,0.995,0.88
+use radiology-b1-08 s035-1 radiology-b1-08 s035a
+use radiology-b1-08 s037-1 radiology-b1-08 s037a
+slide radiology-b1-08 39 radiology-b1-08 s039a crop=0.035,0.39,0.915,0.97
+use radiology-b1-08 s050-1 radiology-b1-08 s050a
+use radiology-b1-08 s050-2 radiology-b1-08 s050b
+use radiology-b1-08 s045-1 radiology-b1-08 s045a
+use radiology-b1-08 s051-1 radiology-b1-08 s051a
+use radiology-b1-08 s057-1 radiology-b1-08 s057a
+use radiology-b1-08 s056-1 radiology-b1-08 s056a
+use radiology-b1-08 s063-1 radiology-b1-08 s063a
+slide radiology-b1-08 65 radiology-b1-08 s065a crop=0.15,0.19,0.78,0.92
+use radiology-b1-08 s074-1 radiology-b1-08 s074a
+use radiology-b1-08 s075-1 radiology-b1-08 s075a
+use radiology-b1-08 s077-1 radiology-b1-08 s077a
+use radiology-b1-08 s079-1 radiology-b1-08 s079a
+use radiology-b1-08 s081-1 radiology-b1-08 s081a
+slide radiology-b1-08 87 radiology-b1-08 s087a crop=0,0.475,0.47,0.985
+slide radiology-b1-08 87 radiology-b1-08 s087b crop=0.5,0.475,1,0.985
+use radiology-b1-08 s088-1 radiology-b1-08 s088a
+use radiology-b1-08 s028-1 radiology-b1-08 s028a
+use radiology-b1-08 s044-1 radiology-b1-08 s044a
+use radiology-b1-08 s073-1 radiology-b1-08 s073a
+use radiology-b1-08 s080-1 radiology-b1-08 s080a
+use radiology-b1-08 s082-1 radiology-b1-08 s082a
+use radiology-b1-08 s076-1 radiology-b1-08 s076a
+use radiology-b1-08 s031-1 radiology-b1-08 s031a
+use radiology-b1-08 s032-1 radiology-b1-08 s032a
+slide radiology-b1-08 20 radiology-b1-08 s020b crop=0.525,0.08,1,0.955
+use radiology-b1-08 s020-1 radiology-b1-08 s020a
+slide radiology-b1-08 57 radiology-b1-08 s057a crop=0.005,0.205,1,0.92
+use radiology-b1-08 s056-1 radiology-b1-08 s056a mask=0,0,0.29,0.14
+use radiology-b1-08 s081-1 radiology-b1-08 s081a mask=0.9,0,1,0.05 crop=0,0,1,0.985
+use radiology-b1-08 s082-1 radiology-b1-08 s082a crop=0,0,1,0.88
+use radiology-b1-08 s080-1 radiology-b1-08 s080a mask=0,0,0.1,0.25 mask=0.33,0.88,0.62,1
+use radiology-b1-08 s037-1 radiology-b1-08 s037a mask=0.78,0,1,0.06 mask=0,0.93,1,1 mask=0.8,0.9,1,1
+use radiology-b1-08 s044-1 radiology-b1-08 s044a mask=0,0,0.12,0.04
+slide radiology-b1-08 65 radiology-b1-08 s065a crop=0.155,0.195,0.775,0.92 mask=0.15,0.19,0.17,0.34 mask=0.15,0.75,0.19,0.9 mask=0.48,0.86,0.6,0.91
+slide radiology-b1-08 87 radiology-b1-08 s087a crop=0,0.475,0.47,0.985 mask=0,0.475,0.055,0.71 mask=0,0.9,0.035,0.985 mask=0.455,0.55,0.47,0.58 mask=0.2,0.475,0.28,0.5
+slide radiology-b1-08 87 radiology-b1-08 s087b crop=0.5,0.475,1,0.985 mask=0.5,0.475,0.565,0.625 mask=0.92,0.475,1,0.505 mask=0.5,0.91,0.59,0.985
+use radiology-b1-08 s079-2 radiology-b1-08 s079b
+slide radiology-b1-08 50 radiology-b1-08 s050c crop=0,0.115,0.57,0.86 mask=0,0.16,0.1,0.21
+use radiology-b1-08 s050-2 radiology-b1-08 s050b mask=0,0.07,0.16,0.14
+slide radiology-b1-08 20 radiology-b1-08 s020b crop=0.552,0.08,1,0.955
+use radiology-b1-08 s035-1 radiology-b1-08 s035a crop=0,0,1,0.95 mask=0,0.03,0.018,0.25

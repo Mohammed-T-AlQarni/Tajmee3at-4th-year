@@ -297,7 +297,7 @@
   },
   {
    "n": 11,
-   "stem": "A 69-year-old woman has severe dyspnoea and pink frothy sputum. Chest X-ray shows an enlarged heart, prominent upper-zone vessels, bilateral hazy shadowing around the hila and in the lower zones, and a line of fluid in the horizontal fissure. What is the most likely cause of this picture?",
+   "stem": "A 69-year-old woman is brought to the emergency department with severe dyspnoea that began at night. She coughs up pink frothy sputum and has no fever. Her chest X-ray is shown. What is the most likely cause of this picture?",
    "correct": "Congestive heart failure",
    "wrong": [
     {
@@ -313,7 +313,7 @@
      "why": "It gives dark, over-inflated lungs with a narrow heart shadow."
     }
    ],
-   "why": "Cardiomegaly with vascular redistribution, perihilar haze and fissural fluid shows pulmonary oedema. With dyspnoea and frothy sputum the cause is left ventricular failure.",
+   "why": "The X-ray shows an enlarged heart, prominent upper-zone vessels, hazy shadowing around the hila and in the lower zones, and fluid in the horizontal fissure. This is pulmonary oedema. With frothy sputum and no fever the cause is left ventricular failure.",
    "key": "Big heart + hazy hila + fluid in the fissures = pulmonary oedema from heart failure.",
    "slides": [
     12,
@@ -323,7 +323,13 @@
    "past": [
     "pr-rad1-p032-q20"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 12,
@@ -385,23 +391,23 @@
   },
   {
    "n": 14,
-   "stem": "A 54-year-old man in cardiogenic shock has an intra-aortic balloon pump inserted while he waits for surgery. Where does the balloon lie, and when is it inflated?",
-   "correct": "Descending aorta, inflated in diastole",
+   "stem": "A 54-year-old man in cardiogenic shock is waiting for surgery. The device shown is inserted through his femoral artery. The left drawing shows it expanded and the right one shows it collapsed. When should it expand?",
+   "correct": "At the onset of diastole",
    "wrong": [
     {
-     "t": "Descending aorta, inflated in systole",
-     "why": "The place is right, but inflation in systole would block ejection from the left ventricle."
+     "t": "At the onset of systole",
+     "why": "This is when it must collapse; an expanded balloon would block ejection from the left ventricle."
     },
     {
-     "t": "Ascending aorta, inflated in diastole",
-     "why": "The timing is right, but the balloon lies in the descending aorta."
+     "t": "At the peak of ejection",
+     "why": "The balloon must be collapsed during the whole ejection phase, so that the afterload is low."
     },
     {
-     "t": "Left ventricle, inflated in systole",
-     "why": "The balloon is not in the heart; an LVAD is the device connected to the left ventricle."
+     "t": "During atrial contraction",
+     "why": "Atrial contraction comes at the end of diastole, too late to help coronary filling."
     }
    ],
-   "why": "The balloon is in the descending aorta. It inflates at the start of diastole, when the coronary arteries fill, and deflates at the start of systole, which makes ejection easier.",
+   "why": "The picture shows a long balloon in the descending aorta: an intra-aortic balloon pump. It inflates at the onset of diastole, when the coronary arteries fill, and deflates at the onset of systole, which makes ejection easier.",
    "key": "IABP: descending aorta, inflates in diastole, deflates in systole.",
    "slides": [
     21,
@@ -409,11 +415,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "The device in the two phases of its cycle"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s021b",
+     "cap": "The same drawing with its labels"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 45-year-old man with end-stage dilated cardiomyopathy is waiting for a heart transplant. A mechanical pump is implanted that takes blood from the apex of the left ventricle and returns it to the ascending aorta. Which device has he received?",
+   "stem": "A 45-year-old man with end-stage dilated cardiomyopathy is waiting for a heart transplant. Medical treatment no longer helps him. The device shown is implanted. What is it?",
    "correct": "Left ventricular assist device",
    "wrong": [
     {
@@ -429,7 +447,7 @@
      "why": "It is a pacemaker with several leads and does not pump blood."
     }
    ],
-   "why": "An LVAD connects the left ventricular apex to the aorta and pumps blood for the failing ventricle. It is an advanced measure for end-stage heart failure, often used as a bridge to transplantation.",
+   "why": "The drawing shows a pump that takes blood from the apex of the left ventricle and returns it to the ascending aorta. This is an LVAD. It is an advanced measure for end-stage heart failure, often used as a bridge to transplantation.",
    "key": "LVAD: from LV apex to aorta. ECMO adds oxygen. CRT only paces.",
    "slides": [
     22,
@@ -437,8 +455,118 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Drawing of the implanted device"
+    }
+   ]
+  },
+  {
+   "stem": "A 58-year-old man with dilated cardiomyopathy and an ejection fraction of 22% remains breathless despite full medical treatment. His QRS is very wide. A device was implanted last week and his chest X-rays are shown. Which device is it?",
+   "correct": "Resynchronisation pacemaker with ICD",
+   "wrong": [
+    {
+     "t": "Single-chamber ventricular pacemaker",
+     "why": "It has only one lead, in the right ventricle; here there are several leads."
+    },
+    {
+     "t": "Intra-aortic balloon pump with catheter",
+     "why": "It lies in the descending aorta and has no generator box under the skin."
+    },
+    {
+     "t": "Left ventricular assist pump with cannulas",
+     "why": "It is a metal pump at the apex of the heart with a cannula to the aorta, not thin leads."
+    }
+   ],
+   "why": "The X-rays show a generator box in the left upper chest with thin leads to the right atrium, the right ventricle and the outer wall of the left ventricle. The thick bright parts of the lead are shock coils. This is cardiac resynchronisation therapy with a defibrillator. It makes both ventricles contract together and treats dangerous arrhythmias.",
+   "key": "CRT = leads to both ventricles; thick bright coils on the lead = defibrillator (ICD).",
+   "slides": [
+    19,
+    20
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Chest X-rays, PA and lateral views"
+    }
+   ]
+  },
+  {
+   "stem": "A 40-year-old woman with fulminant myocarditis has cardiogenic shock and severe hypoxaemia in spite of inotropes and ventilation. She is connected to the machine shown, which stands beside her bed. Which support is she receiving?",
+   "correct": "Extracorporeal membrane oxygenation",
+   "wrong": [
+    {
+     "t": "Intra-aortic balloon counterpulsation",
+     "why": "It uses a balloon in the aorta filled with helium; the blood does not leave the body."
+    },
+    {
+     "t": "Left ventricular assist device support",
+     "why": "It pumps blood from the left ventricle to the aorta and does not add oxygen."
+    },
+    {
+     "t": "Cardiac resynchronisation therapy",
+     "why": "It is a pacemaker with leads to both ventricles and has no blood tubing."
+    }
+   ],
+   "why": "The picture shows wide tubes full of blood, a pump head and a square membrane oxygenator. Blood is taken out of the body, gets oxygen and is pumped back. ECMO supports both the heart and the lungs, so it fits shock with severe hypoxaemia.",
+   "key": "ECMO = pump + membrane oxygenator outside the body: supports heart and lungs.",
+   "slides": [
+    19,
+    24
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Bedside machine"
+    }
+   ]
+  },
+  {
+   "stem": "A 66-year-old man with severe heart failure has cold hands, a BP of 85/55 mmHg and congested lungs. The graph shows the curves of a normal and a failing heart. Which intravenous drug would move him in the direction of the arrow?",
+   "correct": "Dobutamine",
+   "wrong": [
+    {
+     "t": "Furosemide",
+     "why": "It lowers the preload, so he moves to the left on the same low curve, without a rise in stroke volume."
+    },
+    {
+     "t": "Metoprolol",
+     "why": "It reduces contractility, so the curve becomes even lower; it is not given in this acute state."
+    },
+    {
+     "t": "Normal saline",
+     "why": "It raises the preload, so he moves to the right and becomes more congested."
+    }
+   ],
+   "why": "The arrow goes up and to the left: more stroke volume with less preload. This happens when contractility improves. Inotropes such as dobutamine and dopamine do this, and he needs one because he has low output with a low blood pressure.",
+   "key": "Diuretic: left on the same curve. Inotrope: up to a better curve. Fluids: right, more congestion.",
+   "slides": [
+    8,
+    9,
+    15,
+    16
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Stroke volume plotted against preload"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

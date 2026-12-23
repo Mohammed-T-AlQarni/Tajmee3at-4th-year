@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 59-year-old man with long-standing hypertension has a PA chest X-ray. The first bump on the left side of the mediastinum measures 43 mm from the edge of the tracheal air column (normal <35 mm). The lungs are clear. Which structure is enlarged?",
+   "stem": "A 59-year-old man with long-standing hypertension has a PA chest X-ray, shown here. The red arrow runs from the edge of the tracheal air column to the edge of the first bump on the left (normal <35 mm). Which structure is enlarged?",
    "correct": "Aortic arch",
    "wrong": [
     {
@@ -21,10 +21,9 @@
      "why": "The superior vena cava lies on the right border of the mediastinum."
     }
    ],
-   "why": "The first bump on the left is the aortic knob, which is the end of the arch seen from the front. It should measure less than 35 mm. It becomes larger with raised pressure (as in this patient), raised flow or disease of the aortic wall.",
+   "why": "The first bump on the left is the aortic knob, which is the end of the arch seen from the front. The X-ray shows a distance of 42 mm, and it should be less than 35 mm. The knob becomes larger with raised pressure (as in this patient), raised flow or disease of the aortic wall.",
    "key": "Left border from top: aortic knob, main pulmonary artery, left atrial appendage, left ventricle.",
    "slides": [
-    13,
     36,
     37
    ],
@@ -33,7 +32,13 @@
     "pr-rad1-p005-q10",
     "pr-rad1-p009-q24"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 2,
@@ -65,38 +70,98 @@
     "pr-rad1-p005-q10",
     "pr-rad1-p009-q24"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s011a",
+     "cap": "The heart chambers and vessels drawn on a normal PA chest X-ray"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 30-year-old woman has a normal PA chest X-ray before surgery. A student marks one part of the left heart border with a green line, as shown. Which structure forms this part of the border?",
+   "correct": "Left atrium (its appendage)",
+   "wrong": [
+    {
+     "t": "Main pulmonary artery",
+     "why": "It lies higher, just below the aortic knob."
+    },
+    {
+     "t": "Left ventricle (its wall)",
+     "why": "It forms the lower part of the left border, down to the apex."
+    },
+    {
+     "t": "Right ventricle (its wall)",
+     "why": "It lies in front, behind the sternum, and forms no border on the PA view."
+    }
+   ],
+   "why": "The green line lies below the pulmonary artery and above the left ventricle. This short segment is the left atrium (its appendage). It is normally flat or slightly hollow, and it bulges when the left atrium enlarges.",
+   "key": "Left border from top: aortic knob, main pulmonary artery, left atrial appendage, left ventricle.",
+   "slides": [
+    11,
+    17,
+    18
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s011a",
+     "cap": "The heart chambers and vessels drawn on a normal PA chest X-ray"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 64-year-old woman has swollen legs. On her erect PA chest X-ray, taken in full inspiration, the widest part of the heart measures 17 cm and the widest inner part of the chest measures 29 cm. What does this measurement show?",
-   "correct": "The heart is enlarged",
+   "stem": "A 64-year-old woman has swollen legs and gets tired easily. Her PA chest X-ray, taken in full inspiration, is shown. What is the main abnormal finding?",
+   "correct": "Increased cardiothoracic ratio",
    "wrong": [
     {
-     "t": "The heart size is normal",
-     "why": "A normal ratio on a PA film is below 50%; here it is about 59%."
+     "t": "Widened upper mediastinum",
+     "why": "The upper mediastinum is narrow here; only the heart shadow is wide."
     },
     {
-     "t": "The heart is unusually small",
-     "why": "A small heart gives a low ratio, as in severe emphysema."
+     "t": "Collapse of the left lower lobe",
+     "why": "Collapse pulls the heart and the diaphragm to one side; here the heart itself is large."
     },
     {
-     "t": "The view does not allow a measure",
-     "why": "An erect PA film in full inspiration is the correct view for this ratio."
+     "t": "Large left pleural effusion",
+     "why": "Fluid would hide the costophrenic angle and make a curved upper edge; this edge is the heart border."
     }
    ],
-   "why": "The cardiothoracic ratio is the heart width divided by the chest width: 17/29 is about 0.59. In an adult it should be less than 50% on a PA film. It is the first thing to check when you read a chest X-ray for heart disease.",
+   "why": "The X-ray shows a heart that is wider than half of the chest. The cardiothoracic ratio is the heart width divided by the widest inner chest width, and it should be less than 50% in an adult on a PA film. It is the first thing to check when you read a chest X-ray for heart disease. This patient has dilated cardiomyopathy: a big heart that keeps its normal shape.",
    "key": "Cardiothoracic ratio on PA film: normal <50%.",
    "slides": [
     3,
     30,
-    35
+    35,
+    45
    ],
    "tag": "asked",
    "past": [
     "pr-rad1-p019-q58"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045c",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030a",
+     "cap": "How to measure: heart width divided by the widest inner chest width (below 50% on a PA film)"
+    }
+   ]
   },
   {
    "n": 4,
@@ -127,23 +192,23 @@
   },
   {
    "n": 5,
-   "stem": "Four patients have chronic valve disease of similar severity, and their heart muscle has not failed yet. Which patient is expected to have the largest heart on a PA chest X-ray?",
-   "correct": "A man with aortic regurgitation",
+   "stem": "Two patients have chronic disease of the aortic valve, and their heart muscle has not failed yet. Film A is from a patient with aortic stenosis. Film B is from the second patient. The arrows show the heart width. Which lesion does the second patient most likely have?",
+   "correct": "Aortic regurgitation",
    "wrong": [
     {
-     "t": "A man with aortic valve stenosis",
-     "why": "The ventricle thickens first, so the heart is usually normal in size until it fails."
+     "t": "Aortic stenosis",
+     "why": "It makes the wall thick first, so the heart stays normal in size until it fails, as in film A."
     },
     {
-     "t": "A woman with pulmonic stenosis",
-     "why": "This is also a pressure overload, which causes hypertrophy before dilatation."
+     "t": "Coarctation of the aorta",
+     "why": "This is also a pressure overload; the heart may not look enlarged at first."
     },
     {
-     "t": "A woman with mitral stenosis",
-     "why": "The left atrium enlarges, but the ventricles and the ratio usually stay normal."
+     "t": "Subaortic stenosis",
+     "why": "This is another obstruction to outflow, which causes hypertrophy before dilatation."
     }
    ],
-   "why": "Volume overload makes chambers much larger than pressure overload. A leaking valve sends blood back, so the left ventricle dilates. Stenotic valves make the ventricle thick, and the heart looks enlarged only when it decompensates.",
+   "why": "Film B shows a very wide heart with a large left ventricle. Volume overload makes chambers much larger than pressure overload. A leaking valve sends blood back, so the left ventricle dilates. Stenotic valves make the ventricle thick, and the heart looks enlarged only when it decompensates.",
    "key": "Regurgitation (volume) = big heart. Stenosis (pressure) = thick wall, normal size at first.",
    "slides": [
     31,
@@ -152,11 +217,56 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Two PA chest X-rays, A and B"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 40-year-old man has a chest CT with contrast after an abnormal X-ray. An axial slice at the level of the main bronchi is shown. Which vessel does the arrow mark?",
+   "correct": "Main pulmonary artery",
+   "wrong": [
+    {
+     "t": "Ascending aorta",
+     "why": "It is the round vessel just beside it, on the patient's right side."
+    },
+    {
+     "t": "Superior vena cava",
+     "why": "It is the smaller vessel on the right of the ascending aorta."
+    },
+    {
+     "t": "Descending aorta",
+     "why": "It is the round vessel at the back, beside the spine."
+    }
+   ],
+   "why": "The arrow marks the vessel in front, on the patient's left, which continues into the left pulmonary artery in the same slice. The ascending aorta is the round vessel beside it.",
+   "key": "At the level of the main bronchi: SVC, ascending aorta, main pulmonary artery from right to left.",
+   "slides": [
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s027b",
+     "cap": "CT chest with contrast, axial"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s027a",
+     "cap": "The same slice with all the names"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 29-year-old woman has breathlessness on effort. On her PA chest X-ray a line is drawn from the apex of the left ventricle to the aortic knob. The bump just below the knob bulges beyond this line. The central vessels are large and the outer lung vessels are thin. What is the most likely cause?",
+   "stem": "A 29-year-old woman has breathlessness on effort. Part of her PA chest X-ray is shown. The red line joins the aortic knob to the apex of the left ventricle. What is the most likely cause of the change marked by the yellow arrow?",
    "correct": "Raised pulmonary artery pressure",
    "wrong": [
     {
@@ -172,12 +282,47 @@
      "why": "A large knob also pushes the line away; it does not make the second bump bulge."
     }
    ],
-   "why": "The second bump is the main pulmonary artery. Normally it touches the tangent line or lies up to 15 mm inside it. It projects beyond the line when pressure or flow is raised. Thin outer vessels show that pressure is the cause, as in pulmonary arterial hypertension.",
+   "why": "The X-ray shows the main pulmonary artery bulging beyond the red line. Normally it touches the line or lies up to 15 mm inside it. It projects beyond the line when pressure or flow in the pulmonary artery is raised.",
    "key": "Main pulmonary artery beyond the tangent = raised pressure or flow.",
    "slides": [
     38,
     39,
     40,
+    41
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p004-q5"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Left heart border, PA chest X-ray"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 38-year-old woman has breathlessness on effort and a loud second heart sound. The right half of her chest X-ray is shown. What does the pattern of the lung vessels suggest?",
+   "correct": "Pulmonary arterial hypertension",
+   "wrong": [
+    {
+     "t": "Increased blood flow to the lungs",
+     "why": "Here all the vessels would be large, also in the outer lung."
+    },
+    {
+     "t": "Pulmonary venous congestion",
+     "why": "It gives large upper-lobe veins and Kerley lines, not huge central arteries with thin branches."
+    },
+    {
+     "t": "Normal pulmonary vascularity",
+     "why": "Normal central vessels are much smaller and become thin gradually."
+    }
+   ],
+   "why": "The X-ray shows very large central pulmonary arteries, while the vessels in the outer lung are thin. This sudden change is called pruning. It means that the pressure is high, not only the flow.",
+   "key": "Big central arteries + thin outer vessels (pruning) = pulmonary arterial hypertension.",
+   "slides": [
     41,
     44
    ],
@@ -186,11 +331,58 @@
     "pr-rad1-p003-q2",
     "pr-rad1-p004-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044p",
+     "cap": "Right lung, PA chest X-ray"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s044f",
+     "cap": "For comparison, increased flow: the vessels are large out to the edge of the lung"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 35-year-old woman has a chest X-ray for a chronic cough. Part of it is shown. After the aortic knob, the next segment of the left border is marked by the red arrows. Which structure is it?",
+   "correct": "Main pulmonary artery",
+   "wrong": [
+    {
+     "t": "Descending aorta",
+     "why": "It runs behind the heart along the spine, not on this part of the heart border."
+    },
+    {
+     "t": "Left atrial appendage",
+     "why": "It is the next short segment, below the marked one."
+    },
+    {
+     "t": "Superior vena cava",
+     "why": "It lies on the right border of the mediastinum."
+    }
+   ],
+   "why": "From the top, the first bump on the left is the aortic knob and the next one down is the main pulmonary artery. It is the key structure of this border: check if it bulges beyond, or lies far inside, the line from the knob to the apex.",
+   "key": "Second bump on the left = main pulmonary artery (0-15 mm inside the tangent line is normal).",
+   "slides": [
+    11,
+    38,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Left heart border, PA chest X-ray"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 3-year-old boy becomes blue when he cries and then squats. On his chest X-ray the left heart border is hollow just below the aortic knob. The main pulmonary artery lies 26 mm inside the line from the knob to the apex (normal 0-15 mm). Which diagnosis fits best?",
+   "stem": "A 3-year-old boy becomes blue when he cries, and then he squats. An X-ray from a patient with the same disease is shown. The red line joins the aortic knob to the apex, and the number is the distance in mm to the main pulmonary artery (normal 0-15). Which diagnosis fits best?",
    "correct": "Tetralogy of Fallot",
    "wrong": [
     {
@@ -206,26 +398,66 @@
      "why": "Raised pressure makes the main pulmonary artery project beyond the line."
     }
    ],
-   "why": "A distance of more than 15 mm means that the pulmonary artery is small, or that a big ventricle or aortic knob pushes the line away. In a cyanotic child the artery itself is small. Tetralogy of Fallot and truncus arteriosus are the two examples in the slides.",
+   "why": "The X-ray shows a hollow left border: the main pulmonary artery lies 27 mm inside the line. More than 15 mm means that the artery is small, or that a big ventricle or aortic knob pushes the line away. In a cyanotic child the artery itself is small. Tetralogy of Fallot and truncus arteriosus are the two examples in the slides.",
    "key": "Hollow pulmonary artery segment + cyanosis = tetralogy of Fallot (or truncus).",
    "slides": [
     39,
     40,
-    42,
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Left heart border, PA chest X-ray"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 61-year-old man with long-standing hypertension has no cyanosis. Part of his PA chest X-ray is shown. The main pulmonary artery lies 29 mm inside the red line from the aortic knob to the apex (normal 0-15 mm). What is the most likely reason?",
+   "correct": "The left ventricle and knob push the line out",
+   "wrong": [
+    {
+     "t": "The main pulmonary artery is missing or small",
+     "why": "This is seen in tetralogy of Fallot or truncus, usually in a cyanotic child."
+    },
+    {
+     "t": "The pulmonary artery pressure is very high",
+     "why": "Then the artery projects beyond the line."
+    },
+    {
+     "t": "The flow through the lungs is much increased",
+     "why": "Then the artery projects beyond the line."
+    }
+   ],
+   "why": "The X-ray shows a prominent aortic knob and a large left ventricle. They move the line away from a normal pulmonary artery. This is the common cause of a distance of more than 15 mm in adults.",
+   "key": "Pulmonary artery >15 mm from the tangent: small artery, or (common) big LV or aortic knob.",
+   "slides": [
+    39,
+    40,
     43
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Left heart border, PA chest X-ray"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 47-year-old woman with kidney failure has increasing breathlessness and faint heart sounds. Her PA chest X-ray shows a very wide heart with smooth, sagging sides and a narrow top. The lung vessels look normal. What is the most likely diagnosis?",
+   "stem": "A 47-year-old woman with kidney failure has increasing breathlessness and faint heart sounds. Her PA chest X-ray is shown. What is the most likely diagnosis?",
    "correct": "Pericardial effusion",
    "wrong": [
     {
      "t": "Dilated cardiomyopathy",
-     "why": "It also gives a large heart, but the normal heart shape is kept."
+     "why": "It also gives a large heart with normal vessels, but the normal heart shape is kept."
     },
     {
      "t": "Aortic valve stenosis",
@@ -236,7 +468,7 @@
      "why": "It gives large central pulmonary arteries and thin outer vessels."
     }
    ],
-   "why": "A flask-shaped heart with normal lung vessels suggests fluid around the heart. The main differentials for a large heart with normal vascularity are effusion, cardiomyopathy and volume overload. Shape is the clue: flask in effusion, normal shape in cardiomyopathy.",
+   "why": "The X-ray shows a very wide heart with smooth, sagging sides and a narrow top: a flask shape. The lung vessels are normal. This suggests fluid around the heart. Shape is the clue: flask in effusion, normal shape in cardiomyopathy. Echocardiography is the next test to confirm it.",
    "key": "Flask (water-bottle) heart + normal lung vessels = pericardial effusion.",
    "slides": [
     45
@@ -246,27 +478,33 @@
     "pr-rad1-p022-q67",
     "pr-rad1-p033-q21"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045b",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 70-year-old man has breathlessness and a loud systolic murmur. The doctor wants to see the valve, measure the contractility of the ventricle and estimate the cardiac output, without any radiation. Which test should be requested?",
+   "stem": "A 70-year-old man has breathlessness and a loud systolic murmur. The doctor wants to see the valve and measure the contractility of the ventricle. An image from the test is shown. Which test is it?",
    "correct": "Echocardiography",
    "wrong": [
     {
      "t": "Coronary CT angiography",
-     "why": "It shows the coronary arteries well but uses radiation and contrast."
-    },
-    {
-     "t": "Cardiac catheterization",
-     "why": "It is invasive and uses radiation and contrast; it is mainly for coronary disease."
+     "why": "It gives a square slice with white bone and white contrast, and it uses radiation."
     },
     {
      "t": "Myocardial SPECT scan",
-     "why": "It shows perfusion and viability, uses a radioactive tracer and does not show the valves."
+     "why": "It gives coloured rings of tracer uptake in the heart muscle and does not show the valves."
+    },
+    {
+     "t": "Cardiac catheterization",
+     "why": "It gives an X-ray picture with contrast in the vessels, and it is invasive."
     }
    ],
-   "why": "Echocardiography is ultrasound of the heart. It shows the valves and the structures inside the heart and gives function, such as contractility and cardiac output. Its weak points are the time and the experience that it needs.",
+   "why": "The image is a fan-shaped (sector) grey picture with the ECG line at the bottom: ultrasound of the heart. It shows the valves and the structures inside the heart and gives function, such as contractility and cardiac output, without radiation. Its weak points are the time and the experience that it needs.",
    "key": "Valves and ventricular function without radiation = echocardiography.",
    "slides": [
     2,
@@ -277,27 +515,33 @@
     "pr-rad1-p007-q18",
     "pr-rad1-p008-q23"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Image from a heart test"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 62-year-old man had an infarct last year and now has chest pain on effort. Before planning a bypass, the team wants to know if the weak area of muscle is still viable and if the ischemia is reversible. Which test answers this question best?",
-   "correct": "Rest and stress SPECT",
+   "stem": "A 62-year-old man had an infarct last year and now has chest pain on effort. A test with an injected tracer is done at rest and after stress, as shown. Which question does this test answer best?",
+   "correct": "Is the ischemic muscle still viable?",
    "wrong": [
     {
-     "t": "Coronary calcium CT",
-     "why": "It measures calcified plaque in the arteries, not the state of the muscle."
+     "t": "How much calcium is in the arteries?",
+     "why": "This is answered by a coronary calcium CT."
     },
     {
-     "t": "PA and lateral X-ray",
-     "why": "It shows heart size and lung changes only."
+     "t": "Where is the coronary lumen narrow?",
+     "why": "This is anatomy; catheter angiography or cardiac CT shows it."
     },
     {
-     "t": "Catheter angiography",
-     "why": "It shows the coronary lumen but not if the muscle is alive."
+     "t": "Is the pericardium thick or calcified?",
+     "why": "Nuclear images do not show it; CT or MRI does."
     }
    ],
-   "why": "Nuclear perfusion scans use a tracer that gives gamma rays. A defect that appears on stress and fills in at rest is reversible ischemia; a fixed defect suggests scar. Nuclear tests show mostly function, while CT and angiography show mostly anatomy.",
+   "why": "The images show the heart muscle as coloured rings and horseshoes: this is a SPECT perfusion scan. The tracer gives gamma rays, which a gamma camera detects. A defect that appears on stress and fills in at rest is reversible ischemia; a fixed defect suggests scar. Nuclear tests show mostly function.",
    "key": "Viability and reversible ischemia = rest and stress nuclear perfusion (SPECT).",
    "slides": [
     2,
@@ -306,34 +550,46 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Heart images in three planes"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 49-year-old man has atypical chest pain and a low to moderate risk of coronary disease. The doctor wants to exclude coronary narrowing without an arterial puncture and also see plaques in the vessel wall. Which test is most suitable?",
+   "stem": "A 49-year-old man has atypical chest pain and a low to moderate risk of coronary disease. He has a non-invasive test to screen the coronary lumen and wall. One image is shown. Which test is it?",
    "correct": "ECG-gated cardiac CT",
    "wrong": [
     {
-     "t": "Cardiac catheterization",
-     "why": "It is invasive; it is preferred when an intervention such as stenting is expected."
+     "t": "Gated cardiac MRI",
+     "why": "On MRI the ribs and vertebrae are not bright white; it also takes much longer."
     },
     {
      "t": "Resting echocardiogram",
-     "why": "It shows wall motion and valves but not the coronary lumen or wall."
+     "why": "It gives a fan-shaped ultrasound picture and does not show the bones."
     },
     {
-     "t": "Plain chest radiograph",
-     "why": "It can show heart size, but it does not show the coronary arteries."
+     "t": "Cardiac catheterization",
+     "why": "It is invasive and gives a projection picture, not a thin slice through the heart."
     }
    ],
-   "why": "Cardiac CT is non-invasive and good for screening coronary disease. It shows both the lumen and lesions of the wall. The scan is timed with the ECG to avoid blur from heart movement. Its price is radiation and iodinated contrast.",
+   "why": "The image is a thin slice with bright white bone and bright contrast inside the heart chambers: this is CT. Cardiac CT is non-invasive and good for screening coronary disease. It shows both the lumen and lesions of the wall. The scan is timed with the ECG. Its price is radiation and iodinated contrast.",
    "key": "Non-invasive look at coronary lumen and wall = ECG-gated cardiac CT.",
    "slides": [
     6
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Image from a heart test"
+    }
+   ]
   },
   {
    "n": 12,
@@ -364,37 +620,44 @@
   },
   {
    "n": 13,
-   "stem": "A 68-year-old man had weakness of the right hand for 20 minutes yesterday. A bruit is heard on the left side of the neck. Which imaging test should be used first to estimate the degree of narrowing of the neck artery?",
-   "correct": "Colour Doppler ultrasound",
+   "stem": "A 68-year-old man had weakness of the right hand for 20 minutes yesterday. A bruit is heard on the left side of the neck. The first imaging test of his neck artery is shown. What does this test measure that CT angiography cannot?",
+   "correct": "Speed of the blood flow",
    "wrong": [
     {
-     "t": "Catheter angiography",
-     "why": "It is invasive and is kept for unclear cases or for treatment."
+     "t": "Site of the narrowing",
+     "why": "CT angiography also shows the site very well."
     },
     {
-     "t": "Contrast-enhanced MRA",
-     "why": "It is non-invasive but slower, more expensive and sensitive to movement."
+     "t": "Plaque in the vessel wall",
+     "why": "CT angiography also shows the wall and the tissue outside the lumen."
     },
     {
-     "t": "CT angiography",
-     "why": "It gives a good roadmap but needs contrast and radiation; it often comes after ultrasound."
+     "t": "Course of the whole artery",
+     "why": "This is the roadmap, which is a strong point of CT angiography; ultrasound gives no roadmap."
     }
    ],
-   "why": "Doppler ultrasound is non-invasive, real time and can be done at the bedside. It shows the wall and lumen and also measures flow speed, which gives the degree of carotid stenosis. Its weak points are that it depends on the operator and gives no full roadmap.",
-   "key": "Carotid stenosis: first test is Doppler ultrasound.",
+   "why": "The image is a colour Doppler ultrasound with a spectral wave below it, which gives the flow speed in cm/s. The speed rises at a narrow point, so it is used to grade carotid stenosis. The test is non-invasive, real time and done at the bedside, but it depends on the operator. CT angiography gives no hemodynamic data.",
+   "key": "Carotid stenosis: first test is Doppler ultrasound; it adds flow speed (hemodynamics).",
    "slides": [
     51,
-    52
+    52,
+    55
    ],
-   "tag": "asked",
+   "tag": "similar",
    "past": [
     "pr-rad3-p003-q3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052c",
+     "cap": "First imaging test of the neck artery"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 44-year-old woman has a painful swollen left calf and thigh 5 days after hip surgery. During the ultrasound, the common femoral artery and vein are seen side by side. When the probe is pressed down, the vein keeps its round shape. What does this finding mean?",
+   "stem": "A 44-year-old woman has a painful swollen thigh 5 days after hip surgery. The ultrasound shows the femoral artery (FA) and the common femoral vein (CFV), on the left before and on the right during pressure with the probe. What do the images mean?",
    "correct": "The vein is filled with thrombus",
    "wrong": [
     {
@@ -410,42 +673,61 @@
      "why": "The artery lies beside the vein; it does not hold the vein open."
     }
    ],
-   "why": "Ultrasound with colour Doppler is the modality of choice for deep vein thrombosis. A healthy vein has low pressure and collapses under the probe. A vein that does not collapse contains a clot.",
+   "why": "The images show that the vein keeps its round shape under pressure (dashed arrows). A healthy vein has low pressure and flattens. A vein that does not collapse contains a clot. Ultrasound with colour Doppler is the modality of choice for deep vein thrombosis.",
    "key": "DVT on ultrasound = a vein that cannot be compressed.",
    "slides": [
     52
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052b",
+     "cap": "Ultrasound of the groin, without and with compression"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s052a",
+     "cap": "Normal for comparison: the vein flattens when the probe is pressed (arrows)"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 71-year-old man with diabetes and long-term dialysis has a cold foot and rest pain. A plain X-ray shows the leg arteries as dense white tubes. The team is thinking about CT angiography. Why may CT angiography be difficult to read in this patient?",
-   "correct": "Wall calcium hides the vessel lumen",
+   "stem": "A 71-year-old man with diabetes and long-term dialysis has a cold foot. The team wants the study shown here, a 3D scan of the leg arteries after a large injection of contrast into an arm vein. Which finding in the patient would make it hard to read?",
+   "correct": "Heavy calcium in the walls",
    "wrong": [
     {
-     "t": "Slow blood flow gives no signal at all",
-     "why": "Loss of signal from slow flow is a problem of some MRA methods, not of CTA."
+     "t": "A long narrowed segment",
+     "why": "The study covers long segments, from the aorta to the feet."
     },
     {
-     "t": "The scan covers a short segment only",
-     "why": "Multislice CTA can cover long arterial segments, from aorta to feet."
+     "t": "Many small collaterals",
+     "why": "It gives an excellent roadmap; small collaterals are a weak point of ultrasound."
     },
     {
-     "t": "The images cannot show the outer wall",
-     "why": "CTA does show structures outside the lumen; this is one of its advantages."
+     "t": "A mass outside the artery",
+     "why": "It shows tissue outside the lumen well; this is one of its advantages."
     }
    ],
-   "why": "CT angiography is non-invasive, gives an excellent roadmap and shows tissue outside the lumen. It is poor when calcification is extensive because calcium is as bright as contrast. It also needs a large volume of contrast and gives no flow data.",
+   "why": "The picture shows a 3D CT angiogram from the aorta to the feet. It is non-invasive, gives an excellent roadmap and shows tissue outside the lumen. It is poor when calcification is extensive because calcium is as bright as contrast. Diabetes and dialysis often cause this. It also gives no flow data.",
    "key": "CTA weak points: heavy calcification, large contrast volume, no hemodynamics.",
    "slides": [
     53,
+    54,
     55
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "3D study of the leg arteries"
+    }
+   ]
   },
   {
    "n": 16,
@@ -476,8 +758,43 @@
    "note": ""
   },
   {
+   "n": 23,
+   "stem": "A 45-year-old woman has severe hypertension. Her aorta and renal arteries are studied after an injection of gadolinium, without ionizing radiation. The image is shown. What is a known weak point of this test?",
+   "correct": "Long scan, blurred by movement",
+   "wrong": [
+    {
+     "t": "Puncture of the femoral artery",
+     "why": "This belongs to catheter angiography."
+    },
+    {
+     "t": "No roadmap of the vessels",
+     "why": "This belongs to ultrasound; this test gives an excellent roadmap."
+    },
+    {
+     "t": "Result depends on operator",
+     "why": "This belongs to ultrasound."
+    }
+   ],
+   "why": "The image shows a bright aorta, renal arteries and kidneys on a dark background, with no bones: contrast-enhanced MR angiography. It is non-invasive and gives an excellent roadmap. It is slow, sensitive to movement and limited by metal stents.",
+   "key": "MRA weak points: motion, long scan time, metal stents.",
+   "slides": [
+    56,
+    57,
+    58
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Study of the abdominal aorta and renal arteries"
+    }
+   ]
+  },
+  {
    "n": 17,
-   "stem": "A 66-year-old man has a pulsating abdominal mass. He has a fast helical scan of the abdomen after a large volume of contrast is injected into an arm vein. The computer builds 3D pictures of the aorta and iliac arteries. What is this study called?",
+   "stem": "A 66-year-old man has a pulsating abdominal mass. Contrast is injected into an arm vein, and the study shown here is done. The yellow arrows mark the lesion. What is the name of this study?",
    "correct": "CT angiography",
    "wrong": [
     {
@@ -493,7 +810,7 @@
      "why": "A catheter is placed in the artery under fluoroscopy, and contrast is injected directly."
     }
    ],
-   "why": "CTA uses helical, multislice CT with a fast injection of contrast into a vein, timed for the arteries. It covers long segments such as the aorta to the feet, and the data are reconstructed in 3D. It shows the size and shape of an abdominal aortic aneurysm.",
+   "why": "The images are thin CT slices with bright bone and a bright aorta, taken in the arterial phase after contrast into a vein. CTA uses helical, multislice CT, covers long segments and can be reconstructed in any plane. The arrows mark an abdominal aortic aneurysm.",
    "key": "Helical CT + IV contrast timed to the arteries + 3D reconstruction = CTA.",
    "slides": [
     50,
@@ -504,8 +821,49 @@
    "past": [
     "pr-rad1-p018-q55"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054b",
+     "cap": "Study of the abdomen, coronal and axial images"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 63-year-old smoker has pain in the calf when he walks. A catheter is placed through the femoral artery under fluoroscopy, and contrast is injected. The image is shown. What is an advantage of this study over Doppler ultrasound?",
+   "correct": "It gives an excellent roadmap",
+   "wrong": [
+    {
+     "t": "It gives more flow data",
+     "why": "Catheter angiography gives no hemodynamic data; Doppler does."
+    },
+    {
+     "t": "It can be done at bedside",
+     "why": "It needs a special theatre; ultrasound can be done at the bedside."
+    },
+    {
+     "t": "It does not enter the body",
+     "why": "It is invasive; ultrasound is not."
+    }
+   ],
+   "why": "The image is a catheter angiogram: the arteries around the knee are white with contrast. On the left picture the artery is blocked and small collaterals are filled; on the right picture it is open. It gives an excellent roadmap, is reproducible and does not depend on the operator. It is invasive, needs a special theatre and gives no hemodynamics.",
+   "key": "Catheter angiography: best roadmap, but invasive and no hemodynamics.",
+   "slides": [
+    49,
+    50,
+    51
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Study of the leg arteries"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 24
 }

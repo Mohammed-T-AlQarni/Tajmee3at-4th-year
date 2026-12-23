@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 39-year-old man has a painless testicular mass. The cut surface is uniform, creamy and gray-white. Microscopy shows nests of large round cells with clear cytoplasm and distinct borders, divided by thin fibrous bands full of lymphocytes. Which feature is typical of this tumor?",
+   "stem": "A 39-year-old man has a painless testicular mass. The cut specimen and a section are shown. Which feature is typical of this tumor?",
    "correct": "High sensitivity to radiation",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "AFP must be normal in the pure form; a high AFP means a yolk sac or other component."
     }
    ],
-   "why": "Clear \"fried egg\" cells, fibrous septa and lymphocytes are the picture of classical seminoma, the most common testicular germ cell tumor. It is the most radiosensitive testicular tumor and tends to stay localized longer than the others.",
+   "why": "The testis is replaced by a uniform, creamy gray-white mass. The section shows large round cells with clear cytoplasm (\"fried egg\" cells) and thin fibrous septa with lymphocytes: classical seminoma, the most common testicular germ cell tumor. It is the most radiosensitive testicular tumor and tends to stay localized longer than the others.",
    "key": "Seminoma: age 35-45, clear cells + septa + lymphocytes, PLAP and OCT3/4 positive, very radiosensitive.",
    "slides": [
     11,
@@ -35,11 +35,21 @@
     "pr-path2-p076-q64",
     "pr-path2-p079-q72"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Testis, cut surface"
+    },
+    {
+     "f": "s016a",
+     "cap": "Section of the mass, H&E"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 36-year-old man has an orchiectomy. The first sections show only classical seminoma. His serum AFP before surgery was 520 ng/mL (normal below 10) and the liver is normal. How should his tumor be managed?",
+   "stem": "A 36-year-old man has an orchiectomy. All the first sections look like the field shown. His serum AFP before surgery was 520 ng/mL (normal below 10) and the liver is normal. How should his tumor be managed?",
    "correct": "As a non-seminomatous tumor",
    "wrong": [
     {
@@ -55,18 +65,24 @@
      "why": "Lymphoma affects older men, is LCA positive and does not raise AFP."
     }
    ],
-   "why": "Pure seminoma does not make AFP. When AFP is high, another germ cell component is present even if the sections missed it, so the patient is treated as having a non-seminomatous tumor.",
+   "why": "The field shows the clear round cells, thin septa and lymphocytes of seminoma, but pure seminoma does not make AFP. When AFP is high, another germ cell component is present even if the sections missed it, so the patient is treated as having a non-seminomatous tumor.",
    "key": "Seminoma on the slide + high AFP = treat as non-seminoma.",
    "slides": [
     14
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016b",
+     "cap": "Section of the mass, H&E, high power"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 28-year-old man has a poorly circumscribed testicular mass with hemorrhage and necrosis. Microscopy shows large, very pleomorphic cells with unclear borders in solid, papillary and gland-like patterns. Serum AFP and hCG are normal. Which positive stain best separates this tumor from seminoma?",
+   "stem": "A 28-year-old man has a testicular mass. The cut specimen and a section are shown. Serum AFP and hCG are normal. Which positive stain best separates this tumor from seminoma?",
    "correct": "CD30",
    "wrong": [
     {
@@ -82,7 +98,7 @@
      "why": "LCA (CD45) marks lymphoma and is negative in both tumors."
     }
    ],
-   "why": "Anaplastic cells in solid, papillary and glandular patterns are embryonal carcinoma, and markers are normal when it is pure. It shares PLAP and OCT3/4 with seminoma but is also positive for CD30 and cytokeratin.",
+   "why": "The cut surface is variegated with hemorrhage, and the section shows crowded, very pleomorphic cells with unclear borders and no clear cytoplasm: embryonal carcinoma. Markers are normal when it is pure. It shares PLAP and OCT3/4 with seminoma but is also positive for CD30 and cytokeratin.",
    "key": "Embryonal carcinoma = CD30 + cytokeratin positive; seminoma = both negative.",
    "slides": [
     16,
@@ -96,27 +112,43 @@
     "pr-path2-p077-q65",
     "pr-path2-p078-q70"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Testis, cut surface"
+    },
+    {
+     "f": "s020a",
+     "cap": "Section of the mass, H&E"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s021a",
+     "cap": "CD30 immunostain: strong brown staining of the tumor cell membranes"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 2-year-old boy has a painless swelling of the left testis. Serum AFP is 3,400 ng/mL. The tumor has a gelatinous cut surface and a lace-like, microcystic pattern on microscopy. Which other microscopic structure is most likely to be found?",
-   "correct": "Schiller-Duval bodies",
+   "stem": "A 2-year-old boy has a painless swelling of the left testis, and his serum AFP is 3,400 ng/mL. The tumor is removed. What is the structure in the center of the picture called?",
+   "correct": "Schiller-Duval body",
    "wrong": [
     {
-     "t": "Michaelis-Gutmann bodies",
-     "why": "These are laminated bodies in the macrophages of malakoplakia."
+     "t": "Michaelis-Gutmann body",
+     "why": "This is a laminated round body inside the macrophages of malakoplakia."
     },
     {
-     "t": "Syncytiotrophoblast cells",
-     "why": "These are found in choriocarcinoma, which raises hCG."
+     "t": "Syncytiotrophoblast cell",
+     "why": "This is one giant cell with many nuclei, found in choriocarcinoma, which raises hCG."
     },
     {
-     "t": "Keratin pearl formation",
-     "why": "This is a sign of squamous cell carcinoma."
+     "t": "Keratin pearl",
+     "why": "This is a whorl of pink keratin in squamous cell carcinoma."
     }
    ],
-   "why": "Yolk sac tumor is the most common testicular germ cell tumor of infants and young children, and AFP is usually high. A reticular pattern with bodies that look like primitive glomeruli confirms it.",
+   "why": "The picture shows a small blood vessel surrounded by tumor cells, lying in a space lined by more tumor cells, like a primitive glomerulus: a Schiller-Duval body. It confirms yolk sac tumor, the most common testicular germ cell tumor of infants and young children, in which AFP is usually high.",
    "key": "Small child + testicular mass + high AFP = yolk sac tumor; look for Schiller-Duval bodies.",
    "slides": [
     22,
@@ -129,11 +161,17 @@
     "pr-path2-p052-q15",
     "pr-path2-p078-q69"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Section of the testicular tumor, H&E, high power"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 27-year-old man coughs up blood and has a severe headache. Imaging shows several lung nodules and a brain lesion. A small, soft, very hemorrhagic tumor is found in the right testis. Which serum marker is expected to be very high?",
+   "stem": "A 27-year-old man coughs up blood and has a severe headache. Imaging shows several lung nodules and a brain lesion. A mass is found in the right testis; the specimen and a section are shown. Which serum marker is expected to be very high?",
    "correct": "hCG",
    "wrong": [
     {
@@ -149,7 +187,7 @@
      "why": "It is a prostate marker, for a disease of older men."
     }
    ],
-   "why": "A small hemorrhagic testicular tumor with early spread by blood to the lungs and brain is choriocarcinoma. It contains cytotrophoblasts and syncytiotrophoblasts, and the syncytiotrophoblasts produce hCG.",
+   "why": "The mass is dark, soft and full of blood, and the section shows a giant cell with many nuclei (syncytiotrophoblast): choriocarcinoma. It spreads early by blood to the lungs, liver and brain, and the syncytiotrophoblasts produce hCG.",
    "key": "Choriocarcinoma = hemorrhagic, early blood spread, very high hCG.",
    "slides": [
     13,
@@ -161,11 +199,21 @@
    "past": [
     "pr-path2-p077-q67"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "Testis, cut surface"
+    },
+    {
+     "f": "s028a",
+     "cap": "Section of the mass, H&E"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 6-year-old boy has a firm, well-circumscribed testicular mass with solid and cystic areas. Microscopy shows only mature cartilage, respiratory-type epithelium and nerve tissue. What pattern of serum tumor markers is expected before surgery?",
+   "stem": "A 6-year-old boy has a firm testicular mass. The cut specimen and a section are shown, and only mature tissues are found. What pattern of serum tumor markers is expected before surgery?",
    "correct": "AFP normal, hCG normal",
    "wrong": [
     {
@@ -181,7 +229,7 @@
      "why": "This suggests a mixed germ cell tumor with several components."
     }
    ],
-   "why": "Mature tissues from different germ layers make a mature teratoma, the second most common testicular tumor in children. In its pure form LDH, AFP and hCG are not raised.",
+   "why": "The mass has solid areas and several cysts, and the section shows mature cartilage on the left and mature squamous epithelium with keratin on the right. Mature tissues from different germ layers make a mature teratoma, the second most common testicular tumor in children. In its pure form LDH, AFP and hCG are not raised.",
    "key": "Teratoma: pure in children with normal markers; in adults usually mixed, often with embryonal carcinoma.",
    "slides": [
     29,
@@ -192,11 +240,21 @@
    "past": [
     "pr-path2-p078-q68"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Testicular mass, cut surface"
+    },
+    {
+     "f": "s031a",
+     "cap": "Section of the mass, H&E"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 54-year-old man has a slowly growing, soft testicular mass. Microscopy shows sheets of three cell types: small lymphocyte-like cells, intermediate cells and giant cells, without lymphocytes in the stroma. PLAP and OCT3/4 are negative. What is expected of this tumor?",
+   "stem": "A 54-year-old man has a slowly growing, soft testicular mass. The specimen and a section are shown. PLAP and OCT3/4 are negative. What is expected of this tumor?",
    "correct": "A good prognosis without metastasis",
    "wrong": [
     {
@@ -212,7 +270,7 @@
      "why": "This tumor is not mixed with other germ cell tumors."
     }
    ],
-   "why": "Three cell sizes in a man of about 50 with negative germ cell markers is spermatocytic tumor. It has no lymphocytic infiltrate, no in situ neoplasia, no PLAP and practically no metastases.",
+   "why": "The section shows sheets of cells of three sizes: small lymphocyte-like, intermediate and a few giant cells, with hardly any stroma. In a man of about 50 with negative germ cell markers this is spermatocytic tumor. It has no in situ neoplasia, no PLAP and practically no metastases.",
    "key": "Spermatocytic tumor = older man, 3 cell types, markers negative, excellent outlook.",
    "slides": [
     32,
@@ -222,7 +280,17 @@
    "past": [
     "pr-path2-p079-q71"
    ],
-   "note": "Slide 10 lists spermatocytic tumor with the non-seminomatous tumors that can be mixed. In the WHO classification it is separate from the tumors that arise from germ cell neoplasia in situ, as slide 34 describes."
+   "note": "Slide 10 lists spermatocytic tumor with the non-seminomatous tumors that can be mixed. In the WHO classification it is separate from the tumors that arise from germ cell neoplasia in situ, as slide 34 describes.",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Testis, cut surface"
+    },
+    {
+     "f": "s034a",
+     "cap": "Section of the mass, H&E"
+    }
+   ]
   },
   {
    "n": 8,
@@ -347,7 +415,7 @@
   },
   {
    "n": 12,
-   "stem": "A 71-year-old man has a weak stream, hesitancy and nocturia. The prostate is smoothly enlarged and PSA is 5.6 ng/mL. Biopsy shows nodules of large glands with a double cell layer and bland stroma. In which part of the prostate does this condition mainly develop?",
+   "stem": "A 71-year-old man has a weak stream, hesitancy and nocturia. The prostate is smoothly enlarged and PSA is 5.6 ng/mL. The biopsy is shown. In which part of the prostate does this condition mainly develop?",
    "correct": "Transition zone",
    "wrong": [
     {
@@ -363,7 +431,7 @@
      "why": "This fibromuscular part contains no glands."
     }
    ],
-   "why": "Nodular hyperplasia of glands and stroma forms around the proximal urethra in the transition zone, so urinary obstruction comes early. It is the most common non-cancer cause of a raised PSA and is not a risk factor for cancer.",
+   "why": "The biopsy shows large, branching glands lined by a regular double cell layer, with bland stroma between them: nodular hyperplasia. It forms around the proximal urethra in the transition zone, so urinary obstruction comes early. It is the most common non-cancer cause of a raised PSA and is not a risk factor for cancer.",
    "key": "Hyperplasia = transition zone, obstruction early. Carcinoma = usually peripheral zone, silent early.",
    "slides": [
     35,
@@ -377,27 +445,70 @@
     "pr-path2-p074-q58",
     "pr-path2-p075-q59"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "Prostate biopsy, H&E"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 70-year-old man has his prostate removed by open surgery. The cut surface of the specimen is shown. PSA was only slightly raised and no malignant glands are found. Which symptom most likely brought him to the doctor?",
+   "correct": "Hesitancy",
+   "wrong": [
+    {
+     "t": "Bone pain",
+     "why": "This suggests vertebral metastases of prostatic carcinoma."
+    },
+    {
+     "t": "Leg weakness",
+     "why": "This suggests spinal cord compression by metastatic carcinoma."
+    },
+    {
+     "t": "Scrotal mass",
+     "why": "This suggests a testicular tumor, hydrocele or hernia."
+    }
+   ],
+   "why": "The gland is large, and many rounded nodules bulge on both sides of a narrow, slit-like urethra: nodular prostatic hyperplasia. The nodules press on the proximal urethra, so patients have lower urinary tract symptoms such as hesitancy, weak stream and residual urine.",
+   "key": "Nodules around a slit-like urethra = nodular hyperplasia = obstructive urinary symptoms.",
+   "slides": [
+    36,
+    38,
+    40
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path2-p074-q58"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "Prostate, cut surface"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 67-year-old man has a hard nodule on rectal examination and a PSA of 13 ng/mL. Needle biopsy shows crowded small glands lined by a single cell layer with prominent nucleoli. Which immunostaining result supports carcinoma?",
-   "correct": "p63 negative around the glands",
+   "stem": "A 67-year-old man has a hard nodule on rectal examination and a PSA of 13 ng/mL. His biopsy is stained with a basal cell marker (brown) and AMACR (red), as shown. What do the small red glands in the center represent?",
+   "correct": "Carcinoma, because the basal layer is lost",
    "wrong": [
     {
-     "t": "p63 positive around the glands",
-     "why": "A p63-positive basal layer means the glands are benign."
+     "t": "Hyperplasia, because the basal layer is intact",
+     "why": "The large benign glands at the top have a brown basal layer; the small red glands do not."
     },
     {
-     "t": "AMACR negative in the glands",
-     "why": "AMACR (racemase) is typically positive in malignant acini."
+     "t": "Carcinoma, because the basal layer is thicker",
+     "why": "Basal cells are lost in carcinoma, not increased."
     },
     {
-     "t": "PSA negative in the glands",
-     "why": "PSA is made by both benign and malignant prostate glands."
+     "t": "Hyperplasia, because racemase is negative",
+     "why": "Red means that AMACR (racemase) is positive, which supports malignant acini."
     }
    ],
-   "why": "Benign prostate glands have two layers; malignant acini lose the basal layer. The basal marker p63 is therefore absent, while AMACR and PSA are positive.",
+   "why": "Benign prostate glands have two layers, like the big glands at the top with a brown basal rim. The small irregular red glands have no brown rim, so they have lost the basal layer, and they are positive for AMACR. This is prostatic adenocarcinoma.",
    "key": "Prostate cancer = no basal cells: p63 negative, AMACR positive.",
    "slides": [
     44,
@@ -408,11 +519,17 @@
     "pr-path2-p025-q83",
     "pr-path2-p075-q61"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Prostate biopsy, double immunostain"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A prostate biopsy from a 69-year-old man shows adenocarcinoma. About 80% of the tumor is made of small, separate, well-formed infiltrating glands. The remaining 20% shows fused and cribriform glands. What is the Gleason score?",
+   "stem": "A prostate biopsy from a 69-year-old man shows adenocarcinoma. About 80% of the tumor looks like the first picture, and the other 20% looks like the second picture. What is the Gleason score?",
    "correct": "3 + 4 = 7",
    "wrong": [
     {
@@ -428,7 +545,7 @@
      "why": "This would need fused, cribriform or poorly formed glands throughout."
     }
    ],
-   "why": "Separate small acini are pattern 3, the most common pattern. Fused, cribriform or poorly formed glands are pattern 4. The score adds the most common pattern to the second one, in that order. A lower score has a better prognosis.",
+   "why": "The first field has small, separate, well-formed glands: pattern 3, the most common pattern. The second field has fused, sieve-like (cribriform) glands: pattern 4. The score adds the most common pattern to the second one, in that order. A lower score has a better prognosis.",
    "key": "Gleason score = most common pattern + second pattern; separate glands 3, fused or cribriform 4.",
    "slides": [
     44,
@@ -438,11 +555,57 @@
    "past": [
     "pr-path2-p019-q62"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "First field (80% of the tumor), H&E"
+    },
+    {
+     "f": "s044b",
+     "cap": "Second field (20% of the tumor), H&E"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 74-year-old man has a hard, fixed prostate and a PSA of 96 ng/mL. All biopsy cores look like the field shown. Which Gleason score and prognosis fit best?",
+   "correct": "5 + 5 = 10, poor prognosis",
+   "wrong": [
+    {
+     "t": "3 + 3 = 6, good prognosis",
+     "why": "This needs small, separate, well-formed glands in the whole tumor."
+    },
+    {
+     "t": "3 + 4 = 7, fair prognosis",
+     "why": "This needs separate glands in most of the tumor and fused glands in the rest."
+    },
+    {
+     "t": "4 + 4 = 8, poor prognosis",
+     "why": "This needs fused, cribriform or poorly formed glands; here there are no glands at all."
+    }
+   ],
+   "why": "The field shows a solid sheet of tumor cells with big nucleoli and no gland formation. Solid growth is the least differentiated picture, Gleason pattern 5. With the same pattern everywhere the score is 5 + 5 = 10, grade group 5. The higher the score, the worse the prognosis.",
+   "key": "Separate glands = 3; fused or cribriform = 4; solid sheets or single cells without glands = 5.",
+   "slides": [
+    44,
+    45
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p019-q62"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044c",
+     "cap": "Prostate biopsy, H&E, high power"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 76-year-old man has back pain. X-ray shows dense sclerotic areas in several vertebrae, and serum alkaline phosphatase is high. Bone biopsy shows metastatic adenocarcinoma. Which positive immunostain would best show that the tumor comes from the prostate?",
+   "stem": "A 76-year-old man had back pain and a high serum alkaline phosphatase before he died. Part of his spine from the postmortem examination is shown. The deposits are metastatic adenocarcinoma. Which positive immunostain would best show where the tumor came from?",
    "correct": "PSA",
    "wrong": [
     {
@@ -458,7 +621,7 @@
      "why": "It marks embryonal carcinoma of the testis."
     }
    ],
-   "why": "Prostate cancer spreads to the spine, ribs and pelvis and makes osteoblastic (sclerotic) deposits, so alkaline phosphatase rises. PSA staining is useful to prove the origin of a metastasis.",
+   "why": "The vertebral bodies contain many dense, pale nodules: osteoblastic (sclerotic) metastases, which raise alkaline phosphatase. In an old man they come from the prostate, which spreads to the spine, ribs and pelvis. PSA staining proves the origin of a metastasis.",
    "key": "Old man + sclerotic bone lesions + high alkaline phosphatase = prostate; confirm with PSA stain.",
    "slides": [
     42,
@@ -468,7 +631,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Vertebral column, cut surface"
+    }
+   ]
   },
   {
    "n": 16,
@@ -501,7 +670,7 @@
   },
   {
    "n": 17,
-   "stem": "A 55-year-old woman with repeated E. coli urinary infections has soft yellow plaques on the bladder mucosa. Biopsy shows sheets of large macrophages containing round, laminated basophilic bodies. Which defect explains these bodies?",
+   "stem": "A 55-year-old woman with repeated E. coli urinary infections has soft yellow plaques on the bladder mucosa. The biopsy is shown. Which defect explains the bodies marked by the arrows?",
    "correct": "Poor digestion of bacteria by phagocytes",
    "wrong": [
     {
@@ -517,7 +686,7 @@
      "why": "This is cystitis glandularis, a metaplasia of the lining."
     }
    ],
-   "why": "Yellow plaques and macrophages with Michaelis-Gutmann bodies are malakoplakia. The phagocytes work poorly, so bacterial fragments stay inside lysosomes and form the laminated bodies.",
+   "why": "The arrows mark round, laminated bodies like targets inside macrophages: Michaelis-Gutmann bodies. With yellow plaques this is malakoplakia. The phagocytes work poorly, so bacterial fragments stay inside lysosomes and form the laminated bodies.",
    "key": "Malakoplakia = E. coli + yellow plaques + Michaelis-Gutmann bodies = defective phagocytosis.",
    "slides": [
     54
@@ -526,11 +695,52 @@
    "past": [
     "pr-path2-p076-q62"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Bladder biopsy, H&E, high power"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 47-year-old woman has a small raised area in the bladder found by chance at cystoscopy. The biopsy is shown; the cells have small regular nuclei and no mitoses. What are the round groups of cells below the surface?",
+   "correct": "Von Brunn nests",
+   "wrong": [
+    {
+     "t": "Cystitis cystica",
+     "why": "The nests would have fluid-filled spaces in the center; these are solid."
+    },
+    {
+     "t": "Invasive carcinoma",
+     "why": "Invading cells would be atypical and form irregular groups with mitoses."
+    },
+    {
+     "t": "Squamous metaplasia",
+     "why": "This changes the surface lining into squamous epithelium, sometimes with keratin."
+    }
+   ],
+   "why": "The surface urothelium is normal, and below it there are solid, smooth, round nests of the same bland cells inside the lamina propria. These are Brunn nests: urothelial buds that have separated from the surface. They are reactive or a normal variant, not cancer.",
+   "key": "Bland solid nests in the lamina propria = Brunn nests; with a fluid space = cystitis cystica; with mucous cells = cystitis glandularis.",
+   "slides": [
+    55,
+    56,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Bladder biopsy, H&E"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 64-year-old man has sudden painless hematuria. Transurethral resection of a bladder tumor shows high-grade urothelial carcinoma growing between the bundles of the detrusor muscle. There are no distant metastases. What is the most appropriate treatment?",
+   "stem": "A 64-year-old man has sudden painless hematuria. A bladder tumor is resected through the urethra, and the deep part is shown; the arrowhead marks the detrusor muscle and the arrow marks tumor cells. There are no distant metastases. What is the most appropriate treatment?",
    "correct": "Radical cystectomy",
    "wrong": [
     {
@@ -546,7 +756,7 @@
      "why": "It treats the surface only and does not reach muscle."
     }
    ],
-   "why": "Treatment depends on stage. Invasion of the muscularis propria (T2 or more) sharply lowers survival and needs radical cystectomy, with or without chemotherapy. Superficial tumors are resected and given BCG or intravesical drugs.",
+   "why": "The picture shows atypical urothelial cells growing between the pink bundles of the detrusor muscle. Invasion of the muscularis propria (T2 or more) sharply lowers survival and needs radical cystectomy, with or without chemotherapy. Superficial tumors are resected and given BCG or intravesical drugs.",
    "key": "Bladder cancer in detrusor muscle, or refractory to conservative therapy = radical cystectomy.",
    "slides": [
     64,
@@ -557,11 +767,17 @@
     "pr-path2-p010-q24",
     "pr-path2-p067-q38"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s069a",
+     "cap": "Deep part of the bladder tumor, H&E"
+    }
+   ]
   },
   {
    "n": 19,
-   "stem": "A 48-year-old farmer from a rural area of the Nile valley has blood in the urine. Cystoscopy shows a large ulcerated bladder mass. Biopsy shows nests of cells with keratin pearls, next to squamous metaplasia. Which exposure most likely led to this tumor?",
+   "stem": "A 48-year-old farmer from a rural area of the Nile valley has blood in the urine. Cystoscopy shows a large ulcerated bladder mass. The biopsy is shown. Which exposure most likely led to this tumor?",
    "correct": "Schistosoma haematobium infection",
    "wrong": [
     {
@@ -577,7 +793,7 @@
      "why": "It causes hemorrhagic cystitis and later urothelial carcinoma."
     }
    ],
-   "why": "Keratin pearls mean pure squamous cell carcinoma, not the usual urothelial type. It grows in squamous metaplasia, usually caused by chronic schistosomiasis, and most cases have a poor prognosis.",
+   "why": "The biopsy shows nests of squamous cells with a whorl of pink keratin (keratin pearl): pure squamous cell carcinoma, not the usual urothelial type. It grows in squamous metaplasia, usually caused by chronic schistosomiasis, and most cases have a poor prognosis.",
    "key": "Bladder: smoking = urothelial carcinoma; schistosomiasis = squamous cell carcinoma as well as urothelial.",
    "slides": [
     58,
@@ -590,11 +806,51 @@
     "pr-path2-p068-q41",
     "pr-path2-p069-q44"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s070a",
+     "cap": "Biopsy of the bladder mass, H&E"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 3-year-old boy has blood in the urine and difficulty passing urine. Cystoscopy shows a mass filling the bladder neck. The removed tissue is shown. Which tumor is most likely?",
+   "correct": "Embryonal rhabdomyosarcoma",
+   "wrong": [
+    {
+     "t": "Leiomyosarcoma of the bladder",
+     "why": "It is the most common bladder sarcoma in adults, not in small children."
+    },
+    {
+     "t": "Papillary urothelial carcinoma",
+     "why": "It occurs mostly between 50 and 80 years of age."
+    },
+    {
+     "t": "Squamous cell carcinoma",
+     "why": "It affects adults with long-standing schistosomiasis or metaplasia."
+    }
+   ],
+   "why": "The specimen is a soft, glistening mass of rounded polyps, like a bunch of grapes: sarcoma botryoides. In a small child this is rhabdomyosarcoma, typically of the embryonal type.",
+   "key": "Bladder sarcoma: child + grape-like mass = embryonal rhabdomyosarcoma; adult = leiomyosarcoma.",
+   "slides": [
+    70,
+    71
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s070b",
+     "cap": "Tissue removed from the bladder, gross"
+    }
+   ]
   },
   {
    "n": 20,
-   "stem": "A 66-year-old man has a frond-like tumor on the lateral wall of the bladder. Biopsy shows coarse, often fused papillae lined by cells with marked pleomorphism, very dark nuclei and many mitoses. The basement membrane is intact. What is the diagnosis?",
+   "stem": "A 66-year-old man has a frond-like tumor on the lateral wall of the bladder. The biopsy is shown. No invasion of the lamina propria is found. What is the diagnosis?",
    "correct": "High-grade papillary urothelial carcinoma",
    "wrong": [
     {
@@ -610,7 +866,7 @@
      "why": "Its papillae are lined by normal-looking urothelium, typically in young men."
     }
    ],
-   "why": "Papillae exclude flat carcinoma in situ, and the intact basement membrane means non-invasive. Coarse fused papillae with marked atypia and frequent mitoses make it high grade.",
+   "why": "The picture shows a thick papilla with a central vessel, covered by crowded cells with very dark, bizarre nuclei of different sizes. Papillae exclude flat carcinoma in situ, no invasion means non-invasive, and the marked atypia makes it high grade.",
    "key": "Grade papillary tumors by papillae and nuclei: delicate + mild = low grade; fused + marked = high grade.",
    "slides": [
     59,
@@ -623,8 +879,55 @@
    "past": [
     "pr-path2-p020-q66"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Bladder tumor biopsy, H&E"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 63-year-old smoker has one episode of painless hematuria. Cystoscopy shows a single papillary tumor on the posterior wall. The biopsy is shown at low and high power. There is no invasion and mitoses are very few. What is the diagnosis?",
+   "correct": "Low-grade papillary urothelial carcinoma",
+   "wrong": [
+    {
+     "t": "High-grade papillary urothelial carcinoma",
+     "why": "Its papillae are coarse and often fused, with marked atypia and many mitoses."
+    },
+    {
+     "t": "Flat urothelial carcinoma in situ",
+     "why": "It has full-thickness malignant change in a flat lining, without papillae."
+    },
+    {
+     "t": "Inverted papilloma of the urothelium",
+     "why": "It grows down as cords covered by normal urothelium, and is benign."
+    }
+   ],
+   "why": "The low-power view shows long, slender papillae with little fusion. At high power the cells are orderly, and the nuclei are only slightly larger and darker than normal. Mild atypia with few mitoses in a papillary tumor means low grade.",
+   "key": "Low grade: long, delicate papillae + mild atypia. High grade: coarse, fused papillae + marked atypia.",
+   "slides": [
+    59,
+    66,
+    67
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-path2-p020-q66"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s066a",
+     "cap": "Bladder tumor, H&E, low power"
+    },
+    {
+     "f": "s066b",
+     "cap": "Bladder tumor, H&E, high power"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 25
 }

@@ -1,0 +1,14 @@
+use cardiology-03 s012-1 cardiology-03 s012a
+use cardiology-03 s016-1 cardiology-03 s016a
+use cardiology-03 s020-1 cardiology-03 s020a crop=0,0,0.52,1
+use cardiology-03 s020-1 cardiology-03 s020b crop=0.5,0,1,1
+use cardiology-03 s021-1 cardiology-03 s021a
+use cardiology-03 s022-1 cardiology-03 s022a
+use cardiology-03 s024-1 cardiology-03 s024a crop=0,0.22,0.86,1
+slide cardiology-03 12 cardiology-03 s012a crop=0.11700,0.09500,0.88300,0.90400
+slide cardiology-03 16 cardiology-03 s016a crop=0.09300,0.07100,0.89000,0.94600
+slide cardiology-03 20 cardiology-03 s020a crop=0.01000,0.15769,0.99000,0.85900
+slide cardiology-03 21 cardiology-03 s021a mask=0.39275,0.22982,0.63693,0.67999 mask=0.25382,0.75629,0.36749,0.82496 mask=0.62430,0.75629,0.72534,0.82496 crop=0.07700,0.12300,0.91900,0.88600
+slide cardiology-03 21 cardiology-03 s021b crop=0.07700,0.12300,0.91900,0.88600
+slide cardiology-03 22 cardiology-03 s022a mask=0.70291,0.58760,0.81667,0.66168 crop=0.12700,0.03200,0.83800,0.95800
+slide cardiology-03 24 cardiology-03 s024a crop=0.06700,0.30948,0.79360,0.93300

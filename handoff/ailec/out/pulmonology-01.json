@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 63-year-old man with 40 pack-years has 2 years of progressive dyspnoea and morning cough. Chest X-ray shows flat diaphragms. Before any inhaler, his FEV1/FVC is 0.62. What is the next step to confirm COPD?",
+   "stem": "A 63-year-old man with 40 pack-years has 2 years of progressive dyspnoea and morning cough. He has never used an inhaler. His first spirometry is shown. What is the next step to confirm COPD?",
    "correct": "Repeat spirometry after a bronchodilator",
    "wrong": [
     {
@@ -21,11 +21,12 @@
      "why": "This looks for a genetic cause and is done once in every COPD patient, but it does not make the diagnosis."
     }
    ],
-   "why": "A smoker with slow, persistent dyspnoea probably has COPD, but his low ratio was measured before treatment. COPD needs a ratio that stays below 0.70 after a bronchodilator. If it rises to 0.70 or more, he needs follow-up and a repeat test instead.",
+   "why": "The curve rises slowly and FEV1/FVC is 0.56, which is airflow obstruction. This was measured before treatment, and COPD needs a ratio that stays below 0.70 after a bronchodilator. If it rises to 0.70 or more, he needs follow-up and a repeat test instead.",
    "key": "COPD = symptoms + post-bronchodilator FEV1/FVC below 0.70. Only spirometry confirms it.",
    "slides": [
     16,
     18,
+    19,
     20
    ],
    "tag": "asked",
@@ -33,7 +34,13 @@
     "b12-p112e",
     "b12-p124a-16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Volume-time spirometry before any inhaler"
+    }
+   ]
   },
   {
    "n": 2,
@@ -312,7 +319,7 @@
   },
   {
    "n": 11,
-   "stem": "A thin 71-year-old man with 55 pack-years breathes through pursed lips. He has a barrel chest, hyperresonance, loss of liver dullness and very quiet breath sounds. Total lung capacity is raised. Which structural change best explains his disease?",
+   "stem": "A thin 71-year-old man with 55 pack-years has slowly worsening breathlessness and very little sputum. Breath sounds are quiet on both sides. His chest X-rays are shown. Which structural change best explains his disease?",
    "correct": "Airspace enlargement with alveolar wall destruction",
    "wrong": [
     {
@@ -328,11 +335,13 @@
      "why": "This is asthma, with variable symptoms and usually marked reversibility."
     }
    ],
-   "why": "Pursed lips, weight loss, barrel chest and hyperresonance point to emphysema with hyperinflation. Emphysema is a pathological term: permanent enlargement of airspaces beyond the terminal bronchioles, with wall destruction and no obvious fibrosis.",
+   "why": "The X-rays show hyperinflation: long dark lungs, low flat diaphragms, a narrow heart and a wide air space behind the sternum. In a thin heavy smoker with quiet breath sounds this points to emphysema. Emphysema is a pathological term: permanent enlargement of airspaces beyond the terminal bronchioles, with wall destruction and no obvious fibrosis.",
    "key": "Emphysema = alveoli destroyed (pathological term). Chronic bronchitis = productive cough 3 months in each of 2 years (clinical term).",
    "slides": [
     11,
-    13
+    13,
+    16,
+    17
    ],
    "tag": "asked",
    "past": [
@@ -340,7 +349,13 @@
     "b12-p109a-2",
     "sh-pulmonology-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Chest X-rays, lateral and frontal views"
+    }
+   ]
   },
   {
    "n": 12,
@@ -496,13 +511,51 @@
    "note": ""
   },
   {
+   "stem": "A 52-year-old woman has had a daily productive cough and repeated chest infections for 6 years. She has never smoked. A high-resolution CT of the chest is shown. What is the most likely diagnosis?",
+   "correct": "Bronchiectasis",
+   "wrong": [
+    {
+     "t": "Emphysema",
+     "why": "This gives dark areas without walls where lung tissue is lost, usually in a smoker, not thick-walled airways."
+    },
+    {
+     "t": "Pulmonary fibrosis",
+     "why": "This gives a reticular pattern and honeycombing under the pleura at the bases, with a dry cough."
+    },
+    {
+     "t": "Miliary tuberculosis",
+     "why": "This gives countless tiny nodules spread evenly in both lungs, not wide branching airways."
+    }
+   ],
+   "why": "The CT shows wide, thick-walled bronchi that run towards the pleura without getting narrower. Parallel walls give the tram-track sign, and round ones beside a smaller artery give the signet ring sign. Some are filled with mucus.",
+   "key": "HRCT in bronchiectasis: no tapering, tram-track sign, signet ring sign, bronchi seen close to the pleura.",
+   "slides": [
+    93,
+    96,
+    98
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p113b",
+    "b12-p123a-1"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s098a",
+     "cap": "CT of the chest, lung window"
+    }
+   ]
+  },
+  {
    "n": 17,
-   "stem": "A 41-year-old non-smoker has coughed up a cupful of foul green sputum every morning for 5 years, with several chest infections a year and occasional haemoptysis. He has clubbing and coarse basal crackles that shift with coughing. Which test confirms the diagnosis?",
+   "stem": "A 41-year-old non-smoker has coughed up a cupful of foul green sputum every morning for 5 years, with occasional haemoptysis. He has coarse crackles at the left base. His chest X-ray is shown. Which test confirms the diagnosis?",
    "correct": "High-resolution CT of the chest",
    "wrong": [
     {
-     "t": "Plain chest X-ray, two views",
-     "why": "It is often abnormal, with tram lines, but it cannot confirm or exclude the disease."
+     "t": "Bronchoscopy with lavage",
+     "why": "This looks for a blocking lesion or takes samples; it does not measure bronchial width."
     },
     {
      "t": "Sputum culture and sensitivity",
@@ -513,13 +566,14 @@
      "why": "It usually shows obstruction and helps to assess severity, but it is not specific."
     }
    ],
-   "why": "Daily large-volume purulent sputum, clubbing and coarse crackles suggest bronchiectasis, a permanent dilatation of medium-sized bronchi. HRCT is the gold standard. It shows a bronchus wider than the artery beside it (signet ring) and loss of tapering.",
+   "why": "The X-ray shows ring shadows and thick-walled cystic spaces at the left base. With daily foul sputum this suggests bronchiectasis, a permanent dilatation of medium-sized bronchi. The X-ray is not enough to confirm it. HRCT is the gold standard: a bronchus wider than the artery beside it (signet ring) and loss of tapering.",
    "key": "Bronchiectasis: copious foul sputum + clubbing + coarse crackles. Confirm with HRCT: signet ring, no tapering.",
    "slides": [
     85,
     92,
     93,
-    96
+    96,
+    97
    ],
    "tag": "asked",
    "past": [
@@ -528,7 +582,13 @@
     "b12-p127a-43",
     "sh-pulmonology-03"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s097a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 18,
@@ -620,5 +680,5 @@
    "note": ""
   }
  ],
- "max_n": 20
+ "max_n": 21
 }

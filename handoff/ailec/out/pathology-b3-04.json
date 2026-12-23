@@ -65,7 +65,7 @@
   },
   {
    "n": 3,
-   "stem": "A 44-year-old man dies two days after the onset of fever, photophobia and a stiff neck. At autopsy the meningeal vessels are engorged and a creamy exudate follows them over the brain surface. The cortex below shows areas of haemorrhagic infarction. What caused these infarcts?",
+   "stem": "A 44-year-old man dies two days after the onset of fever, photophobia and a stiff neck. The surface of his brain is shown. The cortex below this layer has areas of haemorrhagic infarction. What caused these infarcts?",
    "correct": "Phlebitis with venous occlusion",
    "wrong": [
     {
@@ -81,16 +81,30 @@
      "why": "This gives grey-tan white matter plaques and not cortical infarcts."
     }
    ],
-   "why": "Engorged vessels with tracts of pus are the gross picture of acute pyogenic meningitis. When the leptomeningeal veins are badly involved (phlebitis), they can occlude. This causes haemorrhagic infarction of the brain below. Other complications are cerebritis, abscess and ventriculitis.",
+   "why": "The meningeal vessels are engorged, and yellow-green pus follows them over the brain surface. This is acute pyogenic meningitis. When the leptomeningeal veins are badly involved (phlebitis), they can occlude, and the brain below develops haemorrhagic infarction. Other complications are cerebritis, abscess and ventriculitis.",
    "key": "Pyogenic meningitis can cause phlebitis, venous occlusion and haemorrhagic infarction.",
    "slides": [
-    21
+    20,
+    21,
+    22
    ],
    "tag": "similar",
    "past": [
     "pr-path3-p122-qimg2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Brain with the dura removed"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s022b",
+     "cap": "Microscopy: neutrophils fill the subarachnoid space"
+    }
+   ]
   },
   {
    "n": 4,
@@ -123,7 +137,7 @@
   },
   {
    "n": 5,
-   "stem": "A 39-year-old man has five weeks of headache, night sweats and confusion. A meningeal biopsy shows granulomas with caseous necrosis. Which CSF result would you expect?",
+   "stem": "A 39-year-old man has five weeks of headache, night sweats and confusion. A meningeal biopsy is shown. The arrows mark the key cells. Which CSF result would you expect?",
    "correct": "High protein, mononuclear cells, low glucose",
    "wrong": [
     {
@@ -139,7 +153,7 @@
      "why": "This is normal CSF, which does not fit active granulomatous meningitis."
     }
    ],
-   "why": "Caseating granulomas with a long course mean tuberculous meningitis. The CSF has a moderate rise in cells, either mononuclear or mixed, with raised protein. Glucose is typically moderately reduced or normal.",
+   "why": "The arrows mark large Langhans giant cells with many nuclei, among epithelioid cells and lymphocytes. This granulomatous inflammation with a long course fits tuberculous meningitis. The CSF has a moderate rise in cells, either mononuclear or mixed, with raised protein. Glucose is typically moderately reduced or normal.",
    "key": "TB meningitis CSF: mononuclear or mixed cells, high protein, glucose moderately low or normal.",
    "slides": [
     26,
@@ -150,27 +164,39 @@
     "pr-path3-p007-q6",
     "pr-path3-p122-qimg3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "H&E stain of the meninges"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s026c",
+     "cap": "Labelled: caseous necrosis, epithelioid granuloma, lymphocytes and Langhans giant cells"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 34-year-old woman from a crowded shelter has headache and fever for two months. MRI shows a single well-circumscribed ring-enhancing mass inside the brain. Biopsy shows epithelioid granulomas, giant cells and central caseous necrosis. What is this mass?",
-   "correct": "Tuberculoma",
+   "stem": "A 34-year-old woman from a crowded shelter has headache and fever for two months. Her MRI after contrast is shown. Biopsy of one lesion shows epithelioid cells, giant cells and central caseous necrosis. What are these lesions?",
+   "correct": "Tuberculomas",
    "wrong": [
     {
-     "t": "Pyogenic abscess",
-     "why": "This also has a ring on MRI, but the centre is pus with neutrophils and there are no granulomas."
-    },
-    {
-     "t": "Glioblastoma",
-     "why": "This can also show a ring, but biopsy would show malignant glial cells."
-    },
-    {
-     "t": "Tumefactive plaque",
+     "t": "Tumefactive plaques",
      "why": "This is demyelination that forms a mass, usually with an incomplete ring and no caseous necrosis."
+    },
+    {
+     "t": "Metastatic deposits",
+     "why": "They also form several rings on MRI, but the biopsy would show malignant cells."
+    },
+    {
+     "t": "Pyogenic abscesses",
+     "why": "They also have a ring on MRI, but the centre is pus with neutrophils and there are no granulomas."
     }
    ],
-   "why": "Many lesions enhance as a ring, so the biopsy decides. Epithelioid granulomas with caseous necrosis mean Mycobacterium tuberculosis. A well-circumscribed mass inside the brain due to this infection is called a tuberculoma.",
+   "why": "The MRI shows small round lesions inside the brain, each with a bright ring after contrast. Many diseases enhance as a ring, so the biopsy decides. Epithelioid granulomas with caseous necrosis mean Mycobacterium tuberculosis. A well-circumscribed mass inside the brain due to this infection is a tuberculoma.",
    "key": "Ring-enhancing mass + caseating granuloma = tuberculoma.",
    "slides": [
     26,
@@ -180,11 +206,17 @@
    "past": [
     "pr-path3-p014-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026b",
+     "cap": "Two axial MRI slices of the head after contrast"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 41-year-old man with untreated HIV has three weeks of headache and confusion. MRI shows many small cystic spaces in the basal ganglia that look like soap bubbles. Which finding would confirm the most likely cause?",
+   "stem": "A 41-year-old man with untreated HIV has three weeks of headache and confusion. His MRI is shown. The arrows mark the abnormal area. Which finding would confirm the most likely cause?",
    "correct": "Capsulated yeasts on India ink",
    "wrong": [
     {
@@ -200,7 +232,7 @@
      "why": "These are seen in neurosyphilis, which is also more common with HIV but has no soap-bubble lesions."
     }
    ],
-   "why": "HIV with subacute meningoencephalitis and soap-bubble lesions is typical of Cryptococcus neoformans. The bubbles are dilated Virchow-Robin spaces filled with the organism. Diagnosis is by CSF antigen or India ink, which shows encapsulated budding yeasts.",
+   "why": "The MRI shows many small bright cystic spaces in the basal ganglia, like soap bubbles. In HIV with subacute meningoencephalitis this is typical of Cryptococcus neoformans. The bubbles are dilated Virchow-Robin spaces. Diagnosis is by CSF antigen or India ink, which shows encapsulated budding yeasts.",
    "key": "HIV + soap-bubble lesions = Cryptococcus; confirm with CSF antigen or India ink.",
    "slides": [
     31,
@@ -210,11 +242,23 @@
    "past": [
     "pr-path3-p122-qimg10"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Axial T2 MRI of the head"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033b",
+     "cap": "Whole brain section of the same disease: clusters of small clear spaces in the basal ganglia"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 9-year-old boy dies of encephalitis six weeks after a stray dog bit his leg. Purkinje cells of the cerebellum contain round pink cytoplasmic inclusions. By which route did the organism reach the brain?",
+   "stem": "A 9-year-old boy dies of encephalitis. Six weeks earlier an animal had injured his leg. Large neurons from his cerebellum are shown, and the arrows mark an abnormal finding. By which route did the organism reach the brain?",
    "correct": "Along peripheral nerves",
    "wrong": [
     {
@@ -230,7 +274,7 @@
      "why": "This follows open or penetrating head trauma, and the bite here was on the leg."
     }
    ],
-   "why": "The inclusions are Negri bodies, so this is rabies. The virus first multiplies in muscle near the bite. It then moves up the peripheral nerves and spinal cord to the brain. Herpes zoster is the other virus listed for this route.",
+   "why": "The arrows mark round pink inclusions in the cytoplasm of Purkinje cells. These are Negri bodies, so this is rabies from an animal bite. The virus first multiplies in muscle near the bite. It then moves up the peripheral nerves and spinal cord to the brain. Herpes zoster is the other virus listed for this route.",
    "key": "Rabies travels up peripheral nerves; Negri bodies in Purkinje cells.",
    "slides": [
     9,
@@ -240,11 +284,17 @@
    "past": [
     "pr-path3-p015-q7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "H&E stain of the cerebellum"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 16-year-old boy with untreated frontal sinusitis develops fever, headache, neck stiffness and weakness of the left arm. MRI shows a collection of pus between the skull and the dura. Which management gives the best chance of full recovery?",
+   "stem": "A 16-year-old boy with untreated frontal sinusitis develops fever, headache, neck stiffness and weakness of the left arm. MRI shows a collection between the skull and the dura. Tissue from the collection is shown. Which management gives the best chance of full recovery?",
    "correct": "Prompt surgical drainage",
    "wrong": [
     {
@@ -260,19 +310,26 @@
      "why": "The infection from the sinus is bacterial or fungal, not viral."
     }
    ],
-   "why": "This is an epidural abscess that spread from the sinus. Epidural abscess and subdural empyema share the same sources: ear or sinus infection, local trauma or surgery. Treatment is surgical drainage, and with prompt treatment complete recovery is usual.",
+   "why": "The tissue is full of neutrophils, so the collection is pus. This is an epidural abscess that spread from the sinus. Epidural abscess and subdural empyema share the same sources: ear or sinus infection, local trauma or surgery. Treatment is surgical drainage, and with prompt treatment complete recovery is usual.",
    "key": "Epidural abscess or subdural empyema: from ear or sinus infection; treat with surgical drainage.",
    "slides": [
     11,
+    12,
     13
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 29-year-old woman had blurred vision two years ago that got better. She now has leg weakness and urinary incontinence. MRI shows several white matter lesions beside the ventricles. Which process starts this disease?",
+   "stem": "A 36-year-old woman had blurred vision, and two years later leg weakness and urinary incontinence. She improved after each episode. She then dies in an accident. A slice of her brain is shown, with the abnormal area outlined. Which process starts this disease?",
    "correct": "TH1 and TH17 cells attack myelin antigens",
    "wrong": [
     {
@@ -288,38 +345,46 @@
      "why": "This is the hereditary group of myelin diseases, not this acquired one."
     }
    ],
-   "why": "Attacks separated in time with lesions separated in space, in a young woman, mean multiple sclerosis. It is started by TH1 and TH17 T cells that react to myelin antigens and secrete cytokines. The HLA-DRB1*1501 allele raises the risk.",
+   "why": "The outlined area is a large, sharply defined grey-tan lesion in the white matter around the lateral ventricle. This is a plaque of multiple sclerosis. The attacks separated in time also fit. The disease is started by TH1 and TH17 T cells that react to myelin antigens and secrete cytokines. The HLA-DRB1*1501 allele raises the risk.",
    "key": "MS: autoimmune, TH1 and TH17 cells against myelin, linked to HLA-DRB1*1501.",
    "slides": [
     40,
-    41
+    41,
+    43,
+    44
    ],
    "tag": "asked",
    "past": [
     "pr-path3-p015-q8",
     "pr-path3-p122-qimg6"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Cut surface of one half of the brain"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "Two grey-tan, slightly depressed plaques are sampled at autopsy from the periventricular white matter of a woman with multiple sclerosis. The pathologist reports one as active and the other as inactive. Which finding marks the active plaque?",
-   "correct": "Many CD68-positive cells filled with myelin debris",
+   "stem": "A plaque is sampled at autopsy from the periventricular white matter of a woman with multiple sclerosis. One field is shown. What does this field tell the pathologist about the plaque?",
+   "correct": "Active, with many macrophages clearing myelin debris",
    "wrong": [
     {
-     "t": "Dense astrocytic proliferation with marked gliosis",
-     "why": "This is the picture of an inactive plaque after the inflammation has gone."
+     "t": "Inactive, with dense gliosis and no inflammation left",
+     "why": "In an inactive plaque the inflammation has mostly gone and astrocytes with gliosis remain, but this field is full of foamy cells."
     },
     {
-     "t": "Many neutrophils with central liquefied necrosis",
-     "why": "This is an abscess, not a demyelinating plaque."
+     "t": "Infected, with sheets of neutrophils and dead tissue",
+     "why": "Neutrophils have small segmented nuclei. These cells have round nuclei and foamy cytoplasm."
     },
     {
-     "t": "Complete absence of axons with no inflammation",
-     "why": "Axons are relatively preserved in active plaques, and inflammation is present."
+     "t": "Malignant, with crowded atypical glial tumor cells",
+     "why": "A large single plaque can look like a glioma on MRI, but these cells have small regular nuclei and are not atypical."
     }
    ],
-   "why": "Active plaques contain many macrophages full of myelin debris, which are positive for CD68. This shows that myelin is still being broken down. CD3-positive lymphocytes also form cuffs around vessels. Inactive plaques show little myelin, astrocytic proliferation and gliosis.",
+   "why": "The field shows many cells with small round nuclei and pale, foamy cytoplasm. These are macrophages stuffed with myelin debris, which are positive for CD68. They prove that myelin is still being broken down, so the plaque is active. Inactive plaques show little myelin, astrocytic proliferation and gliosis.",
    "key": "Active MS plaque = macrophages (CD68) with myelin debris; inactive plaque = gliosis.",
    "slides": [
     45,
@@ -331,7 +396,13 @@
     "pr-path3-p027-q8",
     "pr-path3-p107-q169"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "H&E stain"
+    }
+   ]
   },
   {
    "n": 12,
@@ -367,12 +438,12 @@
   },
   {
    "n": 13,
-   "stem": "The hippocampus of an 85-year-old man with dementia shows basophilic, flame-like bundles of paired helical filaments inside neurons. They push aside or encircle the nucleus. Which protein forms these structures?",
+   "stem": "An 85-year-old man had dementia for six years. A section of his cerebral cortex is shown. Which protein forms the thin dark structure at the upper right arrow?",
    "correct": "Tau",
    "wrong": [
     {
      "t": "A-beta",
-     "why": "This forms the core of the neuritic plaque, which is outside the neuron."
+     "why": "This forms the core of the neuritic plaque, the large round lesion at the lower arrow."
     },
     {
      "t": "TDP-43",
@@ -383,7 +454,7 @@
      "why": "This aggregates in Huntington disease, mainly in the striatum."
     }
    ],
-   "why": "Bundles of paired helical filaments within the neuron are neurofibrillary tangles, and they are made of tau. The other lesion of Alzheimer disease is the neuritic plaque, which lies in the neuropil and has an Abeta amyloid core.",
+   "why": "The upper arrow marks a dark flame-shaped structure inside a neuron. This is a neurofibrillary tangle, a bundle of paired helical filaments made of tau. The lower arrow marks the other lesion of Alzheimer disease, the neuritic plaque, which lies outside the neurons and has an Abeta amyloid core.",
    "key": "Tangles = tau, inside the neuron. Plaques = Abeta, outside the neuron.",
    "slides": [
     54,
@@ -395,11 +466,23 @@
     "pr-path3-p122-qimg1",
     "pr-path3-p122-qimg7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055c",
+     "cap": "Special stain of the cerebral cortex"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s055b",
+     "cap": "Labelled: a neurofibrillary tangle (NFT) and an amyloid plaque"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "An 81-year-old man with long-standing Alzheimer disease has a brain MRI. The cerebral sulci are wide and the lateral ventricles are large, but there are no signs of raised intracranial pressure. What explains the large ventricles?",
+   "stem": "An 81-year-old man has had slowly worsening memory for eight years. His MRI is shown. He has no headache, no vomiting and no papilloedema. What explains the size of his ventricles?",
    "correct": "Compensation for loss of cortical tissue",
    "wrong": [
     {
@@ -415,7 +498,7 @@
      "why": "This is rare and raises the pressure."
     }
    ],
-   "why": "Alzheimer disease causes diffuse cortical atrophy with wide sulci. The ventricles enlarge to fill the lost space. This is called hydrocephalus ex vacuo, and it does not come from a problem with CSF flow.",
+   "why": "The MRI shows very large lateral ventricles together with wide sulci and thin gyri. Alzheimer disease causes diffuse cortical atrophy, and the ventricles enlarge to fill the lost space. This is called hydrocephalus ex vacuo, and it does not come from a problem with CSF flow.",
    "key": "Hydrocephalus ex vacuo = large ventricles because of brain atrophy, without raised pressure.",
    "slides": [
     55
@@ -424,27 +507,33 @@
    "past": [
     "pr-path3-p101-q150"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "Axial MRI of the head"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 68-year-old man has a resting tremor of one hand, a mask-like face and a shuffling gait with small steps. He dies of pneumonia years later. Which gross finding is expected at autopsy?",
-   "correct": "Pale substantia nigra",
+   "stem": "Two midbrain slices are shown. The left one is from a healthy person, and the arrow marks a normal structure. The right one is from a 74-year-old man who died of pneumonia. Which problem did he most likely have for years?",
+   "correct": "Resting tremor with a shuffling gait",
    "wrong": [
     {
-     "t": "Shrunken caudate nucleus",
-     "why": "This is the gross finding of Huntington disease, a hyperkinetic disorder."
+     "t": "Jerky and writhing limb movements",
+     "why": "This is Huntington disease, where the caudate nucleus shrinks and not this structure."
     },
     {
-     "t": "Small hippocampus",
-     "why": "This goes with Alzheimer disease, where memory loss is the main problem."
+     "t": "Slow loss of memory and language",
+     "why": "This is Alzheimer disease, with atrophy of the cortex and hippocampus."
     },
     {
-     "t": "Grey periventricular plaques",
-     "why": "These are the lesions of multiple sclerosis."
+     "t": "Wasted hands with fasciculations",
+     "why": "This is amyotrophic lateral sclerosis, with loss of motor neurons in the cord and cortex."
     }
    ],
-   "why": "Tremor, mask-like face and short steps are the hypokinetic picture of Parkinson disease. It is caused by loss of pigmented dopaminergic neurons in the substantia nigra of the midbrain. The substantia nigra and locus coeruleus therefore look pale.",
+   "why": "The arrow marks the substantia nigra, which is normally dark. In the right slice this dark band is almost gone. Loss of pigmented dopaminergic neurons here causes Parkinson disease, with tremor, rigidity, slow movement and a shuffling gait. The locus coeruleus is also pale.",
    "key": "Parkinson disease: loss of pigmented dopaminergic neurons, pale substantia nigra.",
    "slides": [
     57,
@@ -455,11 +544,23 @@
    "past": [
     "pr-path3-p007-q7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s058a",
+     "cap": "Two slices at the same level: left, healthy person; right, the patient"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s058b",
+     "cap": "The arrow marks the normal dark substantia nigra"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A midbrain section from a 72-year-old man with slow movements and rigidity shows few pigmented neurons. One remaining neuron contains a round eosinophilic body in its cytoplasm. A mutation in the gene of which protein can cause a familial form of this disease?",
+   "stem": "A 72-year-old man had slow movements and rigidity. A neuron from his midbrain is shown, and the arrowhead marks an inclusion. A mutation in the gene of which protein can cause a familial form of this disease?",
    "correct": "Alpha-synuclein",
    "wrong": [
     {
@@ -475,7 +576,7 @@
      "why": "This collects outside the neurons in Alzheimer disease."
     }
    ],
-   "why": "The inclusion is a Lewy body, the diagnostic feature of Parkinson disease. It contains alpha-synuclein, a protein of synaptic transmission. Most cases are sporadic, but mutations and duplications of its gene cause autosomal dominant disease.",
+   "why": "The arrowhead marks a round pink body with a pale halo inside a neuron that contains brown pigment. This is a Lewy body, the diagnostic feature of Parkinson disease. It contains alpha-synuclein, a protein of synaptic transmission. Most cases are sporadic, but mutations and duplications of its gene cause autosomal dominant disease.",
    "key": "Lewy body = alpha-synuclein = Parkinson disease.",
    "slides": [
     60,
@@ -488,7 +589,13 @@
     "pr-path3-p111-q184",
     "pr-path3-p108-q170"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s062a",
+     "cap": "H&E stain of the midbrain"
+    }
+   ]
   },
   {
    "n": 17,
@@ -610,7 +717,221 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 7-year-old child with fever, headache and neck stiffness dies suddenly of viral myocarditis. A section of the brain surface is shown. Which CSF result fits this type of meningitis?",
+   "correct": "Lymphocytes, normal glucose level",
+   "wrong": [
+    {
+     "t": "Neutrophils, very low glucose",
+     "why": "This is acute pyogenic meningitis, where neutrophils fill the subarachnoid space."
+    },
+    {
+     "t": "Mixed cells, reduced glucose",
+     "why": "This fits tuberculous meningitis, which shows granulomas."
+    },
+    {
+     "t": "Budding yeasts, low glucose",
+     "why": "This fits fungal meningitis, mainly in patients with low immunity."
+    }
+   ],
+   "why": "The section shows a thin layer of small dark lymphocytes in the meninges and a few around a vessel, with normal brain beside them. This is aseptic (viral) meningitis. The CSF shows lymphocytosis, a moderate protein rise and a normal glucose.",
+   "key": "Viral meningitis: mild lymphocytic infiltrate in the leptomeninges; CSF lymphocytes with normal glucose.",
+   "slides": [
+    23,
+    24
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg8"
+   ],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "A 53-year-old woman takes strong immunosuppressive drugs after a kidney transplant. She has two weeks of headache and confusion. Brain tissue is shown. Which organism is the cause?",
+   "correct": "Cryptococcus neoformans",
+   "wrong": [
+    {
+     "t": "Histoplasma capsulatum",
+     "why": "It shows small yeasts inside macrophages, without a thick clear capsule."
+    },
+    {
+     "t": "Coccidioides immitis",
+     "why": "It shows large spherules filled with endospores."
+    },
+    {
+     "t": "Mycobacterium tuberculosis",
+     "why": "It is a thin rod that causes caseating granulomas and is not seen as round bodies."
+    }
+   ],
+   "why": "The tissue shows round purple yeasts, each inside a clear space made by its thick capsule. These are the encapsulated yeasts of Cryptococcus neoformans. It causes meningoencephalitis in immunosuppressed patients, above all in HIV.",
+   "key": "Round yeast with a thick clear capsule + low immunity = Cryptococcus neoformans.",
+   "slides": [
+    30,
+    31,
+    32
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg10"
+   ],
+   "note": "",
+   "n": 22,
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Brain tissue, high power"
+    }
+   ]
+  },
+  {
+   "stem": "A 45-year-old man lived for years in the desert of the southwestern USA. He has chronic headache, and MRI shows thickened meninges at the base of the brain. A biopsy is shown. Which organism is the cause?",
+   "correct": "Coccidioides immitis",
+   "wrong": [
+    {
+     "t": "Cryptococcus neoformans",
+     "why": "It shows single budding yeasts with a thick clear capsule."
+    },
+    {
+     "t": "Histoplasma capsulatum",
+     "why": "It shows small yeasts inside macrophages."
+    },
+    {
+     "t": "Treponema pallidum",
+     "why": "It is a thin spiral bacterium that causes neurosyphilis."
+    }
+   ],
+   "why": "The biopsy shows one large, thick-walled sphere packed with many small round endospores. This spherule is typical of Coccidioides immitis. It is endemic in the southwestern USA and causes chronic basilar meningitis, which is usually fatal without treatment.",
+   "key": "Large spherule with endospores + southwestern USA = Coccidioides immitis.",
+   "slides": [
+    31,
+    32
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 23,
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Special stain, high power"
+    }
+   ]
+  },
+  {
+   "stem": "A 32-year-old woman with episodes of visual loss, difficulty swallowing and urinary incontinence has several plaques in the white matter. One plaque is biopsied and shown. Which feature of an active plaque is seen here?",
+   "correct": "Perivascular lymphocytic cuffing",
+   "wrong": [
+    {
+     "t": "Astrocytic scar with gliosis",
+     "why": "This is the picture of an inactive plaque, after the inflammation has gone."
+    },
+    {
+     "t": "Neutrophilic abscess formation",
+     "why": "The cells here are small and round with no lobes, so they are not neutrophils."
+    },
+    {
+     "t": "Neuritic plaque with amyloid",
+     "why": "This belongs to Alzheimer disease and lies in the grey matter, not around a vessel."
+    }
+   ],
+   "why": "The picture shows a small vessel surrounded by many layers of small dark round cells. This is a perivascular cuff of lymphocytes, positive for CD3. Together with macrophages full of myelin debris, it marks an active plaque of multiple sclerosis.",
+   "key": "Active MS plaque: perivascular lymphocytes (CD3) + macrophages with myelin debris (CD68).",
+   "slides": [
+    45,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p027-q7"
+   ],
+   "note": "",
+   "n": 24,
+   "pics": [
+    {
+     "f": "s046b",
+     "cap": "H&E stain"
+    }
+   ]
+  },
+  {
+   "stem": "Periventricular white matter from a 38-year-old woman with relapsing attacks of weakness is stained with Luxol fast blue-PAS. The section is shown. Which cells normally make the material that is missing in the pale area?",
+   "correct": "Oligodendrocytes",
+   "wrong": [
+    {
+     "t": "Schwann cells",
+     "why": "They make myelin too, but only in the peripheral nervous system."
+    },
+    {
+     "t": "Fibrous astrocytes",
+     "why": "They proliferate and form the scar in an old plaque but do not make myelin."
+    },
+    {
+     "t": "Microglial cells",
+     "why": "They act as macrophages of the brain and clear myelin debris."
+    }
+   ],
+   "why": "Luxol fast blue stains myelin blue. The sharply defined pale area has lost its myelin, so it is a plaque of multiple sclerosis. In the CNS, myelin is assembled by oligodendrocytes.",
+   "key": "Luxol fast blue = myelin; pale area = demyelinated plaque; CNS myelin is made by oligodendrocytes.",
+   "slides": [
+    35,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 25,
+   "pics": [
+    {
+     "f": "s046c",
+     "cap": "Luxol fast blue-PAS stain"
+    }
+   ]
+  },
+  {
+   "stem": "An 84-year-old woman has had progressive memory loss for five years. A section of her cerebral cortex is shown. The core of the round red lesion in the centre is made mainly of which protein?",
+   "correct": "Beta-amyloid",
+   "wrong": [
+    {
+     "t": "Alpha-synuclein",
+     "why": "This is the protein of Lewy bodies, which lie inside neurons in Parkinson disease."
+    },
+    {
+     "t": "Huntingtin",
+     "why": "This aggregates in Huntington disease, mainly in the striatum."
+    },
+    {
+     "t": "Tau protein",
+     "why": "This forms the tangles inside the neurons, not the extracellular lesion."
+    }
+   ],
+   "why": "The Congo red stain shows a round red deposit that lies between the neurons. This is a neuritic plaque of Alzheimer disease. It has a central core of Abeta amyloid, surrounded by swollen nerve processes.",
+   "key": "Neuritic plaque = extracellular, Abeta core, Congo red positive.",
+   "slides": [
+    54,
+    55,
+    56
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-path3-p122-qimg7"
+   ],
+   "note": "",
+   "n": 26,
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Cerebral cortex, Congo red stain"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 26
 }

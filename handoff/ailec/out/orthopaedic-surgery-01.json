@@ -67,7 +67,7 @@
   },
   {
    "n": 3,
-   "stem": "A 20-month-old boy fed only breast milk without supplements has bowed legs, thick wrists and a flattened skull. A wrist X-ray shows wide growth plates with cupping of the metaphysis. Which diagnosis best explains these findings?",
+   "stem": "A 20-month-old boy fed only breast milk without supplements is slow to walk and has bowed legs. He has no fever and no fractures. X-rays of the wrist and the leg are shown. What is the diagnosis?",
    "correct": "Nutritional rickets",
    "wrong": [
     {
@@ -83,7 +83,7 @@
      "why": "This gives fever and one painful area, not symmetrical changes at the growth plates."
     }
    ],
-   "why": "Thick wrists, craniotabes (flat, soft skull) and bowing are the clinical signs of rickets. The X-ray signs are widening of the physis with cupping of the metaphysis. Rickets happens only before the growth plates close.",
+   "why": "The X-rays show a wide growth plate, a wide and cupped metaphysis at the wrist, and bowing of the tibia and fibula. Milk without vitamin D supplements is the cause. Rickets happens only before the growth plates close.",
    "key": "Wide physis + cupped metaphysis + bowed legs in a child = rickets.",
    "slides": [
     35,
@@ -94,11 +94,21 @@
    "past": [
     "pr-rad2-p027-q12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "X-ray of the wrist"
+    },
+    {
+     "f": "s039b",
+     "cap": "X-ray of the leg"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 47-year-old woman with coeliac disease has diffuse bone pain and a waddling gait. X-ray shows a Looser zone on the medial side of the femoral neck. Which set of blood results is most expected?",
+   "stem": "A 47-year-old woman with coeliac disease has months of diffuse bone pain and a waddling gait. An X-ray of her hip is shown. Which set of blood results is most expected?",
    "correct": "Low calcium, low phosphate, high ALP",
    "wrong": [
     {
@@ -114,7 +124,7 @@
      "why": "Low calcium with high phosphate suggests hypoparathyroidism, not vitamin D lack."
     }
    ],
-   "why": "Coeliac disease reduces vitamin D absorption, and a Looser zone is the typical X-ray sign of osteomalacia. Blood tests show reduced calcium and phosphate with raised alkaline phosphatase. Urinary calcium is also low.",
+   "why": "The X-ray shows a short dark line in the medial (compression) side of the upper femur. This is a Looser zone, an incomplete stress fracture of osteomalacia. Coeliac disease reduces vitamin D absorption, so calcium and phosphate are low and alkaline phosphatase is high.",
    "key": "Osteomalacia: calcium down, phosphate down, ALP up, plus Looser zones.",
    "slides": [
     36,
@@ -125,7 +135,13 @@
    "past": [
     "b4-p003b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "X-ray of the hip and upper femur"
+    }
+   ]
   },
   {
    "n": 5,
@@ -342,7 +358,7 @@
   },
   {
    "n": 12,
-   "stem": "A 10-year-old boy has untreated osteomyelitis of the femur for two weeks. X-ray shows a layer of new bone, formed under the lifted periosteum, that surrounds a dead piece of cortex. What is this new bone called?",
+   "stem": "A 10-year-old boy has untreated osteomyelitis of the femur for two weeks. The drawing shows the bone at this stage. What is the dotted layer on both sides of the metaphysis, under the lifted periosteum?",
    "correct": "Involucrum",
    "wrong": [
     {
@@ -358,7 +374,7 @@
      "why": "This is an incomplete stress fracture seen in osteomalacia."
     }
    ],
-   "why": "Pus lifts the periosteum, and its deep surface makes new bone at 10-14 days. This covering shell is the involucrum. The dead fragment that it surrounds is the sequestrum.",
+   "why": "Pus lifts the periosteum, and its deep surface makes new bone at 10-14 days. In the drawing this covering shell is the dotted layer: the involucrum. The small black-edged piece in the centre is the dead fragment, the sequestrum.",
    "key": "Sequestrum = dead bone inside; involucrum = new bone around it.",
    "slides": [
     61,
@@ -368,7 +384,13 @@
    "past": [
     "pr-path2-p007-q16"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s061a",
+     "cap": "Drawing of the end of a long bone"
+    }
+   ]
   },
   {
    "n": 13,
@@ -518,7 +540,151 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 18,
+   "stem": "A 24-year-old woman has a short leg and a stiff hip. In the first months of life she had high fever and cried when that hip was moved, but she was never treated. Her pelvic X-ray is shown. What does it show in the hip on the left side of the picture?",
+   "correct": "Destroyed femoral head and joint",
+   "wrong": [
+    {
+     "t": "Displaced femoral neck fracture",
+     "why": "A fracture would show a femoral head in the socket and a broken neck; here the head is missing."
+    },
+    {
+     "t": "Slipped upper femoral epiphysis",
+     "why": "This happens in adolescents without infection, and the head stays in the socket."
+    },
+    {
+     "t": "Osteoarthritis with osteophytes",
+     "why": "This gives a narrow joint with new bone at the edges, but the femoral head is still there."
+    }
+   ],
+   "why": "The other hip has a round femoral head and neck, but on the left of the picture the head and the joint space are gone and the femur has moved up. Fever with a painful hip in infancy was septic arthritis. The hip is the joint most often affected in infants, and pus destroys it when it is not drained.",
+   "key": "Untreated septic hip in infancy destroys the femoral head: drain it surgically at once.",
+   "slides": [
+    74,
+    75,
+    77,
+    78
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p067c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s075a",
+     "cap": "X-ray of the pelvis, AP view"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 60-year-old woman has a bone density scan. The graph shows the normal curves by age, and the two dots mark her density. The arrows show the distance to the average at age 20 and at her own age. What are her scores?",
+   "correct": "T-score -2.5 and Z-score -1.0",
+   "wrong": [
+    {
+     "t": "T-score -1.0 and Z-score -2.5",
+     "why": "The two are exchanged: the T-score is the comparison with young adults, not with her own age."
+    },
+    {
+     "t": "T-score -2.5 and Z-score -2.5",
+     "why": "The arrow at her own age is much shorter than the one at age 20, so the scores differ."
+    },
+    {
+     "t": "T-score -1.0 and Z-score -1.0",
+     "why": "The arrow at age 20 runs from 0 to about -2.5, so the T-score is lower than this."
+    }
+   ],
+   "why": "The T-score compares her with the young adult average: the arrow at age 20 goes from 0 to -2.5. The Z-score compares her with women of her own age: the arrow at 60 reaches only the -1 SD line. A T-score of -2.5 means osteoporosis even when the Z-score looks mild.",
+   "key": "T = compared with the young (diagnosis); Z = compared with the same age.",
+   "slides": [
+    54
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p064b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Bone mineral density by age"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 71-year-old woman breaks her wrist after a fall from standing height. Calcium, phosphate and alkaline phosphatase are normal. Electron microscopy of trabecular bone is shown: first from a healthy person, then from a patient with her disease. What is the disease?",
+   "correct": "Osteoporosis",
+   "wrong": [
+    {
+     "t": "Osteomalacia",
+     "why": "Here the trabeculae lack mineral, and calcium and phosphate would be low with a high ALP."
+    },
+    {
+     "t": "Osteopetrosis",
+     "why": "Here the bone is thick and dense because osteoclasts fail; the picture shows the opposite."
+    },
+    {
+     "t": "Osteomyelitis",
+     "why": "This is an infection with pus and dead bone, and it gives fever and local pain."
+    }
+   ],
+   "why": "In the second picture the trabeculae are thin, with wide empty spaces and lost connections. Bone mass is low and the microarchitecture is damaged, but the bone that remains is mineralized normally, so blood tests are normal. This makes the bone break after low trauma.",
+   "key": "Osteoporosis = low bone mass + damaged microarchitecture = low-trauma fractures.",
+   "slides": [
+    46,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Healthy bone, electron microscopy"
+    },
+    {
+     "f": "s047b",
+     "cap": "Patient, electron microscopy"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "During inspection of the lower limbs, a student compares the alignment of the thighs and legs of a standing patient. The drawing shows what the student sees. Which term describes this alignment?",
+   "correct": "Genu valgum",
+   "wrong": [
+    {
+     "t": "Genu varum",
+     "why": "In this deformity the knees are far apart and the legs bow outwards."
+    },
+    {
+     "t": "Genu recurvatum",
+     "why": "This is knee hyperextension, which is seen from the side."
+    },
+    {
+     "t": "Hallux valgus",
+     "why": "This is a deformity of the big toe, not of the knee."
+    }
+   ],
+   "why": "The knees touch while the ankles stay apart, so the leg below the knee points away from the midline. This is valgus alignment (knock knees). In varus the legs bow outwards and the knees are apart.",
+   "key": "Valgus = distal part away from the midline (knock knees); varus = towards the midline (bow legs).",
+   "slides": [
+    10
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Drawing of the lower limbs, front view"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 21
 }

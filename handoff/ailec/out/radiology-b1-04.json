@@ -36,11 +36,55 @@
     "pr-rad4-p044-q57",
     "b12-p259a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s006a",
+     "cap": "Echocardiogram of a pericardial effusion: the arrows mark the black fluid around the heart"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 50-year-old woman with breast cancer has breathlessness and a fast pulse. CT of the chest is shown. What is the main finding?",
+   "correct": "Fluid around the heart",
+   "wrong": [
+    {
+     "t": "Fluid in the pleural spaces",
+     "why": "It would lie at the back of the chest, outside the lungs; both spaces are free here."
+    },
+    {
+     "t": "Thick left ventricular wall",
+     "why": "The grey band lies outside the heart muscle, all around both ventricles."
+    },
+    {
+     "t": "Clot in the pulmonary artery",
+     "why": "This slice is at the level of the ventricles, below the pulmonary arteries."
+    }
+   ],
+   "why": "The CT shows a wide grey band around the whole heart: a large pericardial effusion. Metastatic cancer, especially of the lung and breast, is one of the causes. Echocardiography is the study of first choice, but CT can show even small effusions.",
+   "key": "Grey band around the heart on CT = pericardial effusion.",
+   "slides": [
+    4,
+    5,
+    7,
+    8
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p022-q67"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "CT chest with contrast, axial"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 41-year-old woman with old rheumatic fever has palpitations. Her PA chest X-ray shows a second curved line inside the right heart border, a carinal angle of 95 degrees and a raised left main bronchus. Which chamber is enlarged?",
+   "stem": "A 41-year-old woman with old rheumatic fever has palpitations. Her PA chest X-ray is shown. The white arrows mark the abnormal part. Which chamber is enlarged?",
    "correct": "Left atrium",
    "wrong": [
     {
@@ -56,7 +100,7 @@
      "why": "It lifts the apex up and fills the space behind the sternum on the lateral view."
     }
    ],
-   "why": "The left atrium lies at the back, just under the carina. When it grows, it pushes the bronchi apart (angle >70 degrees), lifts the left main bronchus and adds a double contour on the right. A third bump on the left side comes from its appendage.",
+   "why": "The X-ray shows two curved lines at the right heart border: the double contour sign. The inner line is the edge of a big left atrium. The left atrium lies at the back, just under the carina, so it can also push the bronchi apart (angle >70 degrees) and lift the left main bronchus. A third bump on the left side comes from its appendage.",
    "key": "Double right border + splayed carina = left atrial enlargement.",
    "slides": [
     32,
@@ -71,11 +115,27 @@
     "pr-rad1-p028-q10",
     "pr-rad1-p032-q19"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s034b",
+     "cap": "Same X-ray: the outer line is the right atrium, the inner line is the left atrium"
+    },
+    {
+     "f": "s033a",
+     "cap": "Another sign: the carinal angle is wide (102 degrees, normal below 70)"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 63-year-old man has chronic aortic regurgitation. His PA chest X-ray shows a cardiothoracic ratio of 62%. The apex is rounded and points downwards, close to the left diaphragm. On the lateral view the lower back part of the heart bulges. Which chamber is enlarged?",
+   "stem": "A 63-year-old man has chronic aortic regurgitation. His PA chest X-ray is shown. Look at the shape and the position of the apex. Which chamber is enlarged?",
    "correct": "Left ventricle",
    "wrong": [
     {
@@ -91,7 +151,7 @@
      "why": "It makes the right border more convex and fills the upper front part on the lateral view."
     }
    ],
-   "why": "A prominent, rounded and inferiorly displaced apex is the sign of left ventricular enlargement on the PA view. On the lateral view the posteroinferior part is prominent. A leaking aortic valve gives volume overload, which makes the ventricle large.",
+   "why": "The X-ray shows a wide heart with a prominent, rounded apex that is pushed down to the left diaphragm. This is the sign of left ventricular enlargement on the PA view. On the lateral view the posteroinferior part is prominent. A leaking aortic valve gives volume overload, which makes the ventricle large.",
    "key": "Apex down = left ventricle. Apex up = right ventricle.",
    "slides": [
     26,
@@ -102,11 +162,17 @@
    "past": [
     "pr-rad1-p026-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 4-year-old boy with blue lips has a chest X-ray. The heart apex is rounded and lifted up above the left diaphragm, so the heart looks like a wooden shoe. Which chamber enlargement gives this heart shape?",
+   "stem": "A patient has had blue lips since childhood and never had an operation. The PA chest X-ray is shown. Look at the shape and the position of the apex. Which chamber enlargement gives this heart shape?",
    "correct": "Right ventricle",
    "wrong": [
     {
@@ -122,7 +188,7 @@
      "why": "It gives a double right border and a wide carinal angle."
     }
    ],
-   "why": "A prominent, rounded and superiorly displaced apex is the boot-shaped heart of right ventricular enlargement. In a cyanotic child the usual cause is tetralogy of Fallot.",
+   "why": "The X-ray shows a prominent, rounded apex that is lifted up above the diaphragm: the boot-shaped heart of right ventricular enlargement. With cyanosis since childhood the usual cause is tetralogy of Fallot.",
    "key": "Boot-shaped heart = right ventricular enlargement (apex up).",
    "slides": [
     28
@@ -131,11 +197,17 @@
    "past": [
     "pr-rad1-p030-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 55-year-old man with severe chronic lung disease has ankle swelling. On his lateral chest X-ray the clear space behind the sternum is lost, because the front lower part of the heart touches the sternum over a long distance. Which change explains this?",
+   "stem": "A 55-year-old man with severe chronic lung disease has ankle swelling. His lateral chest X-ray is shown, with the front of the chest on the left side of the picture. Which change does it show?",
    "correct": "Right ventricular enlargement",
    "wrong": [
     {
@@ -151,7 +223,7 @@
      "why": "It fills the upper front part of the heart shadow, not the lower part."
     }
    ],
-   "why": "The right ventricle lies just behind the sternum. When it enlarges, it fills the retrosternal clear space from below. Chronic lung disease raises the pressure in the pulmonary arteries, so the right ventricle has to work harder.",
+   "why": "The X-ray shows that the clear space behind the sternum is filled in its lower part, because the heart touches the sternum over a long distance. The right ventricle lies just behind the sternum and fills this space when it enlarges. Chronic lung disease raises the pressure in the pulmonary arteries, so the right ventricle has to work harder.",
    "key": "Lateral view: lost retrosternal space = right ventricle; posterosuperior bulge = left atrium.",
    "slides": [
     20,
@@ -164,27 +236,39 @@
    "past": [
     "pr-rad1-p030-q15"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Chest X-ray, lateral view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020a",
+     "cap": "Normal lateral view: the right ventricle (RV) lies in front, the left atrium (LA) at the back"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 39-year-old woman has breathlessness and an accentuated second heart sound. Her chest X-ray shows large vessels at both hila. The vessels become thin very quickly towards the outer lungs, which look dark. What is the most likely diagnosis?",
+   "stem": "A 39-year-old woman has breathlessness on effort for one year and a loud second heart sound. She has no fever and no leg swelling. Her chest X-ray is shown. What is the most likely diagnosis?",
    "correct": "Pulmonary arterial hypertension",
    "wrong": [
     {
      "t": "Pulmonary interstitial edema",
-     "why": "It gives septal lines at the bases, cuffing of bronchi and fluid in the fissures."
+     "why": "It gives septal lines at the bases, cuffing of bronchi and fluid in the fissures; these lungs are dark."
     },
     {
      "t": "Chronic pulmonary venous congestion",
-     "why": "It makes the upper lobe vessels larger, not the outer vessels thinner."
+     "why": "It makes the upper lobe vessels larger; here the outer vessels are thin everywhere."
     },
     {
      "t": "Bilateral hilar lymph nodes",
-     "why": "Nodes give lumpy hila, and the outer vessels stay normal."
+     "why": "Nodes give lumpy hila on both sides, and the outer vessels stay normal."
     }
    ],
-   "why": "Large hilar vessels with a rapid decrease in the outer vessels is called pruning. The outer lungs are dark because of oligemia. High pressure dilates the central arteries, while the small arteries become narrow.",
+   "why": "The X-ray shows a large main pulmonary artery on the left border, and the outer lungs are dark with very few vessels. The rapid decrease of the vessels is called pruning, and the dark lungs are called oligemia. High pressure dilates the central arteries, while the small arteries become narrow.",
    "key": "Big hila + pruned outer vessels = pulmonary arterial hypertension.",
    "slides": [
     53
@@ -194,11 +278,17 @@
     "pr-rad1-p003-q2",
     "pr-rad1-p004-q5"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 67-year-old man with heart failure has worse breathlessness. His chest X-ray shows thin horizontal lines, 1-2 cm long, at the lung bases near the costophrenic angles. They touch the pleura. What do these lines represent?",
+   "stem": "A 67-year-old man with heart failure has worse breathlessness. A close view of his right costophrenic angle is shown. What do the thin lines inside the red circle represent?",
    "correct": "Fluid in the interlobular septa",
    "wrong": [
     {
@@ -214,7 +304,7 @@
      "why": "Vessels branch and become very thin before they reach the pleura."
     }
    ],
-   "why": "These are Kerley B lines: thickened interlobular septa. They are short, about 1 mm thin and at right angles to the pleura. They are a sign of interstitial pulmonary edema, together with peribronchial cuffing, fluid in the fissures and pleural effusion.",
+   "why": "The X-ray shows Kerley B lines: thickened interlobular septa. They are short (1-2 cm), about 1 mm thin, horizontal and touch the pleura. They are a sign of interstitial pulmonary edema, together with peribronchial cuffing, fluid in the fissures and pleural effusion.",
    "key": "Kerley B lines = interstitial edema.",
    "slides": [
     42,
@@ -225,11 +315,17 @@
     "pr-rad1-p009-q26",
     "pr-rad1-p029-q14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Chest X-ray, close view of the right lung base"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 58-year-old hypertensive man suddenly cannot breathe. He has no fever, and the white cell count is normal. The chest X-ray shows a large heart and fluffy white areas around both hila. The outer third of both lungs is clear. What is the diagnosis?",
+   "stem": "A 58-year-old hypertensive man suddenly cannot breathe. He has no fever, and the white cell count is normal. His chest X-ray is shown. What is the diagnosis?",
    "correct": "Alveolar pulmonary edema",
    "wrong": [
     {
@@ -245,7 +341,7 @@
      "why": "It shows large hilar vessels with dark outer lungs, not fluffy shadows."
     }
    ],
-   "why": "Fluffy, indistinct perihilar shadows that spare the outer third of the lungs form the bat-wing or butterfly pattern of alveolar edema. The large heart, hypertension and absence of fever point to a cardiac cause. Pleural effusions are often present too.",
+   "why": "The X-ray shows fluffy, indistinct shadows around both hila, while the outer part of the lungs is mostly clear: the bat-wing or butterfly pattern of alveolar edema. Hypertension and the absence of fever point to a cardiac cause. Pleural effusions are often present too.",
    "key": "Bat-wing shadows + big heart + no fever = alveolar (cardiogenic) edema.",
    "slides": [
     47,
@@ -256,27 +352,33 @@
     "pr-rad1-p032-q20",
     "pr-rad1-p011-q30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Chest X-ray, frontal view"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 60-year-old woman has mild left heart failure. Her pulmonary capillary wedge pressure is 15 mmHg (normal 6-12). There is no fluid in the lung tissue yet. What is the earliest change expected on her erect chest X-ray?",
-   "correct": "Wide upper lobe vessels",
+   "stem": "A 60-year-old woman has mild left heart failure. Her erect chest X-ray is shown. The thin arrows mark wide vessels in the upper lobes, and the thick arrows mark thin vessels in the lower lobes. Which pulmonary capillary wedge pressure fits this stage?",
+   "correct": "13-18 mmHg",
    "wrong": [
     {
-     "t": "Septal lines at the bases",
-     "why": "Kerley B lines belong to stage 2, when the pressure is 18-25 mmHg."
+     "t": "6-12 mmHg",
+     "why": "This is normal; the lower lobe vessels should then be wider than the upper ones."
     },
     {
-     "t": "Bat-wing perihilar shadows",
-     "why": "These belong to stage 3, when the pressure is above 25 mmHg."
+     "t": "18-25 mmHg",
+     "why": "This is stage 2, interstitial edema, with Kerley B lines."
     },
     {
-     "t": "Narrow vessels at the hila",
-     "why": "The hilar vessels do not become narrow in venous congestion."
+     "t": "Above 25 mmHg",
+     "why": "This is stage 3, alveolar edema, with bat-wing shadows."
     }
    ],
-   "why": "Stage 1 of cardiac congestion is redistribution, also called cephalization: the blood moves to the vessels of the lung apices. It appears at a wedge pressure of 13-18 mmHg. Interstitial edema follows at 18-25 mmHg and alveolar edema above 25 mmHg.",
+   "why": "The X-ray shows redistribution of blood to the lung apices, also called cephalization. This is stage 1 of cardiac congestion and appears at a wedge pressure of 13-18 mmHg. Interstitial edema follows at 18-25 mmHg and alveolar edema above 25 mmHg.",
    "key": "Wedge 13-18 cephalization, 18-25 Kerley B, >25 bat-wing.",
    "slides": [
     40,
@@ -286,27 +388,33 @@
    "past": [
     "pr-rad1-p004-q4"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 34-year-old man with severe sepsis has rapidly falling oxygen levels. The chest X-ray shows patchy white areas in both lungs. Which additional finding supports a noncardiogenic cause of the edema?",
-   "correct": "Normal heart size, no effusions",
+   "stem": "A 34-year-old man with severe sepsis has rapidly falling oxygen levels. He has no heart disease. His chest X-ray is shown. Which other finding do you expect in this type of lung disease?",
+   "correct": "Normal pulmonary wedge pressure",
    "wrong": [
     {
-     "t": "Kerley B lines with a large heart",
-     "why": "Both are common in the cardiogenic type."
-    },
-    {
-     "t": "High pulmonary wedge pressure",
-     "why": "Raised wedge pressure is the mark of cardiogenic edema."
+     "t": "Raised pulmonary wedge pressure",
+     "why": "This is the mark of cardiogenic edema."
     },
     {
      "t": "Large bilateral pleural effusions",
-     "why": "Effusions are common in cardiogenic edema and infrequent in the other type."
+     "why": "Effusions are common in cardiogenic edema and infrequent in this type."
+    },
+    {
+     "t": "Many Kerley B lines at the bases",
+     "why": "They are common in cardiogenic edema and infrequent in this type."
     }
    ],
-   "why": "In noncardiogenic edema the capillaries leak, but the left heart works normally. So the heart may be normal in size, the wedge pressure is normal, and effusions and Kerley B lines are infrequent. In cardiogenic edema all four findings are the opposite.",
+   "why": "The X-ray shows patchy white areas in both lungs without pleural effusion. With sepsis and no heart disease this is noncardiogenic pulmonary edema: the capillaries leak, but the left heart works normally. So the wedge pressure is normal, the heart may be normal in size, and effusions and Kerley B lines are infrequent.",
    "key": "Noncardiogenic edema: normal heart, normal wedge, few effusions, few Kerley B lines.",
    "slides": [
     49,
@@ -316,58 +424,142 @@
    "past": [
     "pr-rad1-p032-q20"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Portable chest X-ray"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 57-year-old man with high blood pressure has sudden tearing pain between the shoulder blades. His chest X-ray shows a wide mediastinum. He is stable, and contrast CT of the chest is done. Which CT finding confirms the most likely diagnosis?",
-   "correct": "A thin flap inside the aortic lumen",
+   "stem": "A 57-year-old man with high blood pressure has sudden severe chest pain that spreads to the back. He is stable. CT of the chest with contrast is shown. What is the diagnosis?",
+   "correct": "Aortic dissection",
    "wrong": [
     {
-     "t": "A filling defect in the pulmonary artery",
-     "why": "This is a pulmonary embolus, which causes breathlessness and pleuritic pain."
+     "t": "Aortic aneurysm",
+     "why": "This is a wide aorta with one lumen; here a line divides the lumen."
     },
     {
-     "t": "A smooth dilatation of the whole aorta",
-     "why": "This shows an aneurysm; without a flap it is not a dissection."
+     "t": "Pulmonary embolism",
+     "why": "It shows a dark filling defect in the pulmonary artery, which is evenly bright here."
     },
     {
-     "t": "A ring of calcium in the aortic wall",
-     "why": "This is common atherosclerosis and does not explain the pain."
+     "t": "Pericardial effusion",
+     "why": "It shows fluid around the heart, not a line inside the aorta."
     }
    ],
-   "why": "Tearing back pain, hypertension and a wide mediastinum suggest aortic dissection. On both CT and MRI the diagnosis rests on the intimal flap, which separates the true lumen from the false lumen.",
+   "why": "The CT shows a thin dark line, the intimal flap, inside both the ascending and the descending aorta. It separates the true lumen from the false lumen. On both CT and MRI the diagnosis rests on this flap. When both parts of the aorta are involved, it is DeBakey type I (Stanford A).",
    "key": "Aortic dissection on CT or MRI = intimal flap between true and false lumen.",
    "slides": [
     55
    ],
    "tag": "asked",
    "past": [
-    "pr-rad1-p012-q34",
     "pr-rad1-p034-q24",
+    "pr-rad1-p012-q34",
     "pr-rad1-p018-q56"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "CT chest with contrast, axial"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 68-year-old man with hypertension and a long history of smoking has mild chest discomfort. His chest X-ray is shown. What is the most likely diagnosis?",
+   "correct": "Thoracic aortic aneurysm",
+   "wrong": [
+    {
+     "t": "Pericardial effusion",
+     "why": "It widens the lower heart shadow on both sides; here the change starts at the aortic arch."
+    },
+    {
+     "t": "Left ventricular enlargement",
+     "why": "It pushes the apex down and to the left; it does not widen the upper mediastinum."
+    },
+    {
+     "t": "Pulmonary arterial hypertension",
+     "why": "The main pulmonary artery bulges below the aortic knob, and the outer vessels are thin."
+    }
+   ],
+   "why": "The X-ray shows a very large, smooth, curved shadow that starts at the aortic knob and runs down on the left side: the arch and the descending aorta are dilated. The normal descending aorta runs parallel to the spine and is hardly seen on the frontal film. CT with contrast shows the size and looks for a flap.",
+   "key": "Wide smooth shadow continuous with the aortic knob = aortic aneurysm; confirm with CT.",
+   "slides": [
+    22,
+    24,
+    54
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p012-q34"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 60-year-old man has had poorly controlled high blood pressure for 20 years. A four-chamber MRI view of his heart is shown. What change does it show?",
+   "correct": "Thick left ventricular wall",
+   "wrong": [
+    {
+     "t": "Fluid in the pericardium",
+     "why": "It would be a band outside the heart muscle, all around the heart."
+    },
+    {
+     "t": "Thin, wide left ventricle",
+     "why": "This is volume overload or a failing heart; here the wall is thick and the cavity is narrow."
+    },
+    {
+     "t": "Thick right ventricular wall",
+     "why": "The thick muscle is around the left ventricle; the right ventricle has a thin wall."
+    }
+   ],
+   "why": "The MRI shows very thick muscle around a narrow left ventricular cavity. Hypertension is a pressure overload, so the ventricle becomes thick first (hypertrophy) and dilates only when it begins to fail. This is why the chest X-ray can look normal for years.",
+   "key": "Pressure overload (hypertension, aortic stenosis) = thick wall first, large heart later.",
+   "slides": [
+    39,
+    51,
+    52
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Cardiac MRI, four-chamber view"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 52-year-old man without symptoms has a strong family history of early heart attacks. He has a fast CT of the heart without any injection, and the result is given as a number. What does this number measure?",
-   "correct": "Calcified plaque in the coronaries",
+   "stem": "A 52-year-old man without symptoms has a strong family history of early heart attacks. He has a fast CT of the heart without contrast, as shown. What does the arrow mark?",
+   "correct": "Calcified coronary plaque",
    "wrong": [
     {
-     "t": "Degree of reversible muscle ischemia",
-     "why": "Ischemia is assessed with stress perfusion tests, such as nuclear studies."
+     "t": "Contrast in a coronary",
+     "why": "No contrast was given; the blood in the aorta and the heart is grey."
     },
     {
-     "t": "Soft plaque in the coronaries",
-     "why": "Soft plaque has no calcium, so this scan cannot measure it."
+     "t": "Soft plaque in a coronary",
+     "why": "Soft plaque has no calcium, so it is not white and this scan cannot measure it."
     },
     {
-     "t": "Ejection fraction of the heart",
-     "why": "This is measured with echo, MRI or gated nuclear studies."
+     "t": "Metal stent in a coronary",
+     "why": "He has no symptoms and no history of a stent; the broken white spots follow the artery wall."
     }
    ],
-   "why": "This is the coronary calcium score. Calcium is bright on CT, so no contrast is needed. The score shows how much calcified plaque there is and reflects the total load of atherosclerosis, not the blood flow to the muscle.",
+   "why": "The CT shows bright white spots along a coronary artery. Calcium is bright on CT, so no contrast is needed. The calcium score measures how much calcified plaque there is. It reflects the total load of atherosclerosis, not the blood flow to the muscle.",
    "key": "Calcium score = calcified coronary plaque, CT without contrast.",
    "slides": [
     56,
@@ -377,7 +569,13 @@
    "past": [
     "pr-rad1-p004-q7"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "CT of the heart without contrast, axial"
+    }
+   ]
   },
   {
    "n": 13,
@@ -414,6 +612,43 @@
    "note": ""
   },
   {
+   "n": 19,
+   "stem": "A 72-year-old man had heart surgery some years ago. Today he has a portable AP chest X-ray in bed, as shown. The yellow line shows the heart width. How should the heart size be reported?",
+   "correct": "Enlarged; it touches the chest wall",
+   "wrong": [
+    {
+     "t": "Normal; the AP view always magnifies",
+     "why": "The AP view magnifies a little, but it does not bring the border to the chest wall."
+    },
+    {
+     "t": "Unknown; portable films cannot show size",
+     "why": "Heart size can be estimated on a portable film with the chest wall rule."
+    },
+    {
+     "t": "Borderline; it is most likely normal",
+     "why": "This is for a heart just above 50% with a gap to the chest wall."
+    }
+   ],
+   "why": "The X-ray shows a left heart border that reaches the left lateral chest wall. On an AP film this means that the heart is truly enlarged. If it is very close to the wall, it is probably enlarged. If it is only borderline, it is probably normal.",
+   "key": "AP film: left border touching the lateral chest wall = enlarged heart.",
+   "slides": [
+    11,
+    12,
+    13
+   ],
+   "tag": "similar",
+   "past": [
+    "pr-rad1-p022-q66"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Chest X-ray, AP view"
+    }
+   ]
+  },
+  {
    "n": 14,
    "stem": "A 69-year-old man with heart failure has a chest X-ray, and the cardiothoracic ratio is 44%. Echocardiography, however, shows an enlarged left ventricle. Which other condition can make a large heart look normal on the film?",
    "correct": "Severe emphysema",
@@ -445,23 +680,23 @@
   },
   {
    "n": 15,
-   "stem": "A 30-year-old man who injects drugs has a damaged tricuspid valve with severe regurgitation. The left border and the apex of his heart are normal on the PA chest X-ray. Which other finding is expected on this film?",
-   "correct": "A more convex right heart border",
+   "stem": "A 30-year-old man who injects drugs has a damaged tricuspid valve with severe regurgitation. His PA chest X-ray is shown. The right heart border is abnormal. Which chamber causes this change?",
+   "correct": "Right atrium",
    "wrong": [
     {
-     "t": "A carinal angle above 70 degrees",
-     "why": "This is a sign of left atrial enlargement."
+     "t": "Left atrium",
+     "why": "It gives a second line inside the right border and a wide carinal angle."
     },
     {
-     "t": "A third bump on the left border",
-     "why": "This is the left atrial appendage, seen in left atrial enlargement."
+     "t": "Left ventricle",
+     "why": "It forms the left border and pushes the apex down."
     },
     {
-     "t": "A double line at the right border",
-     "why": "The second line is the edge of a large left atrium behind the right atrium."
+     "t": "Right ventricle",
+     "why": "It lies in front and forms no border on the PA view; it lifts the apex up."
     }
    ],
-   "why": "Tricuspid regurgitation sends blood back into the right atrium, which dilates. On the PA view this makes the right heart border more prominent and convex. On the lateral view the anterosuperior part of the heart is prominent.",
+   "why": "The X-ray shows a prominent right heart border that is much more convex than normal. The right atrium forms this border. Tricuspid regurgitation sends blood back into the right atrium, which dilates. On the lateral view the anterosuperior part of the heart is prominent.",
    "key": "Prominent convex right border = right atrial enlargement.",
    "slides": [
     30,
@@ -469,11 +704,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s019a",
+     "cap": "Normal PA view: the right atrium (RA) forms the right heart border"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 48-year-old woman with mitral stenosis has trouble swallowing solid food. A lateral film taken during a barium swallow shows the middle part of the oesophagus pushed backwards by a smooth curve. Which structure is pressing on it?",
+   "stem": "A 48-year-old woman has trouble swallowing solid food and breathlessness on effort. A lateral film taken during a barium swallow is shown. Which structure is pressing on the oesophagus?",
    "correct": "Left atrium",
    "wrong": [
     {
@@ -489,7 +736,7 @@
      "why": "It is lower; it makes the posteroinferior part of the heart prominent."
     }
    ],
-   "why": "The left atrium is the most posterior chamber and lies directly in front of the oesophagus. In mitral stenosis it enlarges and displaces the barium-filled oesophagus backwards. On the lateral film the posterosuperior part of the heart is prominent.",
+   "why": "The film shows the barium-filled oesophagus pushed backwards in a long smooth curve. The left atrium is the most posterior chamber and lies directly in front of the oesophagus. It enlarges in mitral stenosis. On the lateral film the posterosuperior part of the heart is prominent.",
    "key": "Oesophagus pushed back on lateral barium film = large left atrium.",
    "slides": [
     20,
@@ -499,7 +746,47 @@
    "past": [
     "pr-rad1-p024-q2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Lateral film during a barium swallow"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 24-year-old woman has a chest X-ray before a new job. She has no symptoms. The L marker is on her left side. The film is shown. What is the finding?",
+   "correct": "Dextrocardia",
+   "wrong": [
+    {
+     "t": "Right atrial enlargement",
+     "why": "The right border would be more convex, but the apex would still point to the left."
+    },
+    {
+     "t": "Right-sided aortic arch",
+     "why": "Here the aorta passes on the right of the trachea, but the apex points to the left."
+    },
+    {
+     "t": "Collapse of the right lung",
+     "why": "Collapse pulls the heart to the right but also makes that lung small and white."
+    }
+   ],
+   "why": "The X-ray shows the heart apex pointing to the patient's right side, and both lungs are clear and equal. Always check the side marker first, because a film that is hung the wrong way looks the same.",
+   "key": "Apex on the right with a correct side marker = dextrocardia.",
+   "slides": [
+    24,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   },
   {
    "n": 17,
@@ -528,7 +815,44 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 20,
+   "stem": "A 70-year-old woman with congestive heart failure has increasing breathlessness for one week. She has no fever. Her chest X-ray is shown. Which complication does it show?",
+   "correct": "Bilateral pleural effusion",
+   "wrong": [
+    {
+     "t": "Alveolar pulmonary edema",
+     "why": "It gives fluffy shadows around the hila; here the lungs are clear above the bases."
+    },
+    {
+     "t": "Large pericardial effusion",
+     "why": "It makes the heart wide like a flask and does not hide the costophrenic angles."
+    },
+    {
+     "t": "Collapse of both lower lobes",
+     "why": "Collapse pulls the hila and the diaphragm; it does not make a curved upper edge on both sides."
+    }
+   ],
+   "why": "The X-ray shows that both costophrenic angles are blunt, with a curved upper edge of the white area on each side. This is pleural fluid. In congestive heart failure the effusion is usually on both sides; when it is on one side only, it is usually the right.",
+   "key": "Blunt costophrenic angles = pleural effusion; in heart failure usually on both sides.",
+   "slides": [
+    42,
+    46
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad1-p015-q43",
+    "pr-rad1-p024-q1"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Chest X-ray, PA view"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 23
 }

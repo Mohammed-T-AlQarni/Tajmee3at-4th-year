@@ -1,0 +1,25 @@
+use dermatology-01 s010-1 dermatology-01 s010a mask=.05,.05,.215,.98
+use dermatology-01 s012-1 dermatology-01 s012a mask=0.154,0.099,0.362,0.192 mask=0.535,0.129,0.808,0.222 mask=0.173,0.362,0.370,0.449 mask=0.523,0.491,0.719,0.575 mask=0.203,0.593,0.469,0.680
+use dermatology-01 s018-1 dermatology-01 s018a mask=0.054,0.262,0.263,0.322 mask=0.051,0.515,0.262,0.632 mask=0.055,0.755,0.270,0.875
+use dermatology-01 s034-1 dermatology-01 s034a crop=.125,.03,.98,.94
+use dermatology-01 s042-1 dermatology-01 s042a crop=0,0,.35,1
+use dermatology-01 s043-1 dermatology-01 s043a crop=.5,0,1,1
+use dermatology-01 s043-1 dermatology-01 s043b crop=0,0,.48,1
+use dermatology-01 s044-1 dermatology-01 s044a crop=.02,.02,.72,.98
+use dermatology-01 s045-1 dermatology-01 s045a mask=0,0,.45,.17 mask=.5,.78,.85,.9
+use dermatology-01 s046-1 dermatology-01 s046a
+use dermatology-01 s047-1 dermatology-01 s047a crop=0,.17,.53,.86
+use dermatology-01 s047-1 dermatology-01 s047b crop=.56,.01,.995,.99
+use dermatology-01 s048-1 dermatology-01 s048a crop=.02,.03,.63,.98
+use dermatology-01 s049-1 dermatology-01 s049a crop=.05,0,.51,.6
+use dermatology-01 s049-1 dermatology-01 s049b crop=.46,.38,1,1
+use dermatology-01 s010-1 dermatology-01 s010a mask=.05,.05,.245,.98
+use dermatology-01 s034-1 dermatology-01 s034a crop=.165,.03,.98,1
+use dermatology-01 s044-1 dermatology-01 s044a crop=.02,.02,.65,.98
+use dermatology-01 s045-1 dermatology-01 s045a mask=0,0,.47,.2 mask=.49,.75,.85,.9
+use dermatology-01 s049-1 dermatology-01 s049b crop=.56,.38,1,1
+use dermatology-01 s018-1 dermatology-01 s018b
+use dermatology-01 s012-1 dermatology-01 s012b
+slide dermatology-01 13 dermatology-01 s013b crop=0,0,1,1
+use dermatology-01 s034-1 dermatology-01 s034a mask=.0,.05,.158,.93
+slide dermatology-01 13 dermatology-01 s013b crop=.625,.27,.98,.92

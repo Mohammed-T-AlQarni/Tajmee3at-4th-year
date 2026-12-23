@@ -1,0 +1,7 @@
+use pulmonology-02 s016-1 pulmonology-02 s016a crop=0,.505,.66,1 mask=.145,.573,.246,.612 mask=.327,.57,.41,.612 mask=.585,.6,.69,.64
+use pulmonology-02 s019-1 pulmonology-02 s019a
+slide pulmonology-02 29 pulmonology-02 s029a crop=.32,.075,.60,.30
+slide pulmonology-02 4 pulmonology-02 s004a crop=.575,.41,.865,.585
+slide pulmonology-02 13 pulmonology-02 s013a crop=.10,.19,.45,.52
+use pulmonology-02 s016-1 pulmonology-02 s016a crop=0,.505,.58,1 mask=.145,.573,.246,.612 mask=.327,.57,.41,.612
+slide pulmonology-02 4 pulmonology-02 s004a crop=.583,.405,.86,.57 mask=.57,.40,.645,.434 mask=.675,.418,.741,.446 mask=.745,.395,.795,.426

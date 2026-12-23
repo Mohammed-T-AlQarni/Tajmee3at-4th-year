@@ -1,0 +1,28 @@
+use ophthalmology-01 s011-1 ophthalmology-01 s011a
+use ophthalmology-01 s015-1 ophthalmology-01 s015a
+use ophthalmology-01 s006-1 ophthalmology-01 s006a crop=0.4,0.2,1,0.62
+use ophthalmology-01 s032-2 ophthalmology-01 s032a crop=0.21,0,0.84,1
+use ophthalmology-01 s040-4 ophthalmology-01 s040a crop=0,0,1,0.86 mask=0,0.78,0.45,1
+use ophthalmology-01 s036-1 ophthalmology-01 s036a
+use ophthalmology-01 s037-1 ophthalmology-01 s037a crop=0,0,0.497,0.93
+use ophthalmology-01 s027-1 ophthalmology-01 s027a
+use ophthalmology-01 s025-1 ophthalmology-01 s025a crop=0.04,0.03,0.96,0.85
+use ophthalmology-01 s041-1 ophthalmology-01 s041a crop=0.3,0.22,1,0.85
+use ophthalmology-01 s026-1 ophthalmology-01 s026a
+use ophthalmology-01 s042-2 ophthalmology-01 s042a
+slide ophthalmology-01 40 ophthalmology-01 s040b crop=0.1,0.54,0.88,1
+slide ophthalmology-01 40 ophthalmology-01 s040c crop=0.45,0.27,0.79,0.53
+slide ophthalmology-01 42 ophthalmology-01 s042b crop=0.7,0.04,1,0.42
+slide ophthalmology-01 13 ophthalmology-01 s013a crop=0.17,0.5,0.66,0.94
+slide ophthalmology-01 37 ophthalmology-01 s037a crop=0.118,0.328,0.502,0.745
+slide ophthalmology-01 41 ophthalmology-01 s041a crop=0.42,0.45,0.785,0.75
+slide ophthalmology-01 42 ophthalmology-01 s042b crop=0.714,0.045,1,0.413
+slide ophthalmology-01 26 ophthalmology-01 s026a crop=0.575,0.56,0.985,0.945
+slide ophthalmology-01 40 ophthalmology-01 s040b crop=0.108,0.545,0.862,0.985
+slide ophthalmology-01 40 ophthalmology-01 s040a crop=0.2,0.27,0.43,0.49 mask=0.16,0.485,0.32,0.54
+slide ophthalmology-01 32 ophthalmology-01 s032a crop=0.587,0.505,0.865,0.955
+slide ophthalmology-01 26 ophthalmology-01 s026a crop=0.575,0.56,0.985,0.938
+slide ophthalmology-01 40 ophthalmology-01 s040a crop=0.2,0.27,0.43,0.483
+slide ophthalmology-01 32 ophthalmology-01 s032a crop=0.612,0.505,0.865,0.955
+slide ophthalmology-01 40 ophthalmology-01 s040b crop=0.11,0.545,0.858,0.98
+use ophthalmology-01 s019-1 ophthalmology-01 s019a

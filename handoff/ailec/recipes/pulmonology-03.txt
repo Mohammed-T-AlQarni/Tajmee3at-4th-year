@@ -1,0 +1,20 @@
+use pulmonology-03 s037-1 pulmonology-03 s037a mask=.92,0,1,.09
+use pulmonology-03 s017-2 pulmonology-03 s017a
+use pulmonology-03 s017-1 pulmonology-03 s017b
+use pulmonology-03 s070-1 pulmonology-03 s070a crop=0,0,1,1 mask=0,.9,.08,1
+use pulmonology-03 s067-1 pulmonology-03 s067a
+slide pulmonology-03 67 pulmonology-03 s067b crop=.435,.33,.86,.80
+slide pulmonology-03 41 pulmonology-03 s041a crop=.085,.15,.50,.875
+slide pulmonology-03 73 pulmonology-03 s073a crop=.305,.03,.715,.67
+slide pulmonology-03 40 pulmonology-03 s040a crop=.004,.08,.355,.46
+slide pulmonology-03 63 pulmonology-03 s063b crop=.265,.0,.60,.40
+slide pulmonology-03 21 pulmonology-03 s021a crop=.375,.0,.82,.42
+use pulmonology-03 s089-5 pulmonology-03 s089a
+use pulmonology-03 s094-2 pulmonology-03 s094a crop=0,0,1,.775
+slide pulmonology-03 102 pulmonology-03 s102a crop=.44,.005,.70,.5
+slide pulmonology-03 67 pulmonology-03 s067a crop=.464,.33,.857,.795
+slide pulmonology-03 40 pulmonology-03 s040a crop=.004,.127,.352,.46
+slide pulmonology-03 63 pulmonology-03 s063a crop=.275,.012,.593,.395 mask=.272,.0,.355,.055
+use pulmonology-03 s089-5 pulmonology-03 s089a crop=.06,.05,.9,.86
+slide pulmonology-03 102 pulmonology-03 s102a crop=.526,.008,.757,.335
+use pulmonology-03 s070-1 pulmonology-03 s070a crop=.015,.015,.98,.985 mask=0,.88,.08,1

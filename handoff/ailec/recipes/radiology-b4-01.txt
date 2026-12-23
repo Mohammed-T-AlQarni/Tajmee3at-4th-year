@@ -1,0 +1,6 @@
+use radiology-b4-01 s076-1 radiology-b4-01 s076a crop=0.505,0.02,1,1 mask=0.5,0,0.62,0.1 mask=0.5,0.75,0.62,1 mask=0.9,0,1,0.12
+slide radiology-b4-01 44 radiology-b4-01 s044a crop=0.418,0.455,0.98,0.965
+slide radiology-b4-01 65 radiology-b4-01 s065a crop=0.06,0.258,0.436,0.74
+use radiology-b4-01 s030-1 radiology-b4-01 s030b
+use radiology-b4-01 s041-2 radiology-b4-01 s041b mask=0.75,0,1,0.3 mask=0.6,0.94,1,1
+use radiology-b4-01 s076-1 radiology-b4-01 s076a crop=0.505,0.02,1,0.74 mask=0.5,0,0.62,0.1 mask=0.9,0,1,0.12

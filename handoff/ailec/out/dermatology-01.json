@@ -5,23 +5,23 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 38-year-old woman has a deep skin biopsy. The pathologist describes the largest part of the dermis, just above the fat, made of dense irregular connective tissue with thick type I collagen bundles and elastic fibres. Which layer gives the skin its tensile strength in this way?",
+   "stem": "A 38-year-old woman has a skin biopsy, shown with H&E stain. Arrows and black boxes mark three layers from the surface downwards. The layer at the lowest box gives the skin most of its tensile strength and elasticity. What is this layer called?",
    "correct": "Reticular dermis",
    "wrong": [
     {
      "t": "Papillary dermis",
-     "why": "It is the superficial part, with thin loose connective tissue, thin collagen fibres and many capillaries."
+     "why": "It is the layer at the middle box, just under the epidermis, with thin loose connective tissue and many capillaries."
     },
     {
      "t": "Stratum spinosum",
-     "why": "It is an epidermal layer of keratinocytes joined by desmosomes and has no collagen bundles."
+     "why": "It is inside the epidermis (top box) and is made of keratinocytes joined by desmosomes, not collagen."
     },
     {
      "t": "Subcutaneous tissue",
-     "why": "It lies below the dermis and is made of fat lobules that cushion and insulate."
+     "why": "It lies below the dermis, is made of fat lobules and is not reached in this picture."
     }
    ],
-   "why": "The clues are the deep position next to the fat and the thick type I collagen bundles. The reticular dermis is the largest part of the dermis. Collagen resists tension and elastic fibres give recoil, so this layer gives strength and elasticity.",
+   "why": "The lowest box lies below the superficial dermis, in pink tissue with thick coarse collagen bundles. This is the reticular dermis, the largest part of the dermis. Its type I collagen resists tension and its elastic fibres give recoil.",
    "key": "Reticular dermis = deep, thick type I collagen: strength and elasticity.",
    "slides": [
     20,
@@ -34,16 +34,28 @@
     "f3-p034d",
     "sh-dermatology-05"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Skin biopsy, H&E"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s018b",
+     "cap": "The same section with the layers named"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 76-year-old man has tense itchy blisters on the trunk and thighs. Immunofluorescence shows autoantibodies against the junctions that fix basal keratinocytes to the basement membrane. At which level does his skin split?",
+   "stem": "A 76-year-old man has tense itchy blisters on the trunk and thighs. His autoantibodies attack the structure in the lowest square of this diagram of keratinocyte junctions. At which level does his skin split?",
    "correct": "Subepidermal, below the basal layer",
    "wrong": [
     {
      "t": "Intraepidermal, in the spinous layer",
-     "why": "This is the level in pemphigus vulgaris, where antibodies attack desmosomes between keratinocytes."
+     "why": "This is the level in pemphigus vulgaris, where antibodies attack the desmosomes (orange) between keratinocytes."
     },
     {
      "t": "Subcorneal, in the granular layer",
@@ -54,7 +66,7 @@
      "why": "The hemidesmosomes sit at the dermoepidermal junction, not inside the papillary dermis."
     }
    ],
-   "why": "An elderly patient with tense blisters suggests bullous pemphigoid. The junctions under attack are hemidesmosomes, which hold the basal cells on the basement membrane. When they fail, the whole epidermis lifts and the blister is subepidermal.",
+   "why": "The lowest square is on a hemidesmosome, which holds the basal cell on the basement membrane. When antibodies destroy it, the whole epidermis lifts and the blister is subepidermal. An elderly patient with tense itchy blisters fits bullous pemphigoid.",
    "key": "Hemidesmosome antibodies = subepidermal blister = bullous pemphigoid.",
    "slides": [
     12
@@ -63,7 +75,19 @@
    "past": [
     "sh-dermatology-11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Diagram of the junctions of basal keratinocytes"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s012b",
+     "cap": "The same diagram with the junctions named"
+    }
+   ]
   },
   {
    "n": 3,
@@ -125,7 +149,7 @@
   },
   {
    "n": 5,
-   "stem": "A 30-year-old man has well-demarcated pink plaques with thick silvery scale on his back. Which change in the epidermis best explains the scaling?",
+   "stem": "A 66-year-old man has had this itchy rash on his back for years. Which change in the epidermis best explains the white material on the surface of the lesions?",
    "correct": "Accelerated epidermal turnover time",
    "wrong": [
     {
@@ -141,7 +165,7 @@
      "why": "Psoriasis shows the opposite: basal cells divide faster and reach the surface sooner."
     }
    ],
-   "why": "Pink plaques with silvery scale are typical of psoriasis. Normal epidermal turnover takes several weeks. In psoriasis it is markedly faster, so keratinocytes build up on the surface as scale.",
+   "why": "The picture shows well-demarcated pink plaques covered with thick silvery-white scale, typical of psoriasis. Normal epidermal turnover takes several weeks. In psoriasis it is markedly faster, so keratinocytes build up on the surface as scale.",
    "key": "Psoriasis: epidermal turnover is markedly accelerated, so scale forms.",
    "slides": [
     16,
@@ -152,7 +176,13 @@
     "b12-p235a-3",
     "sh-dermatology-17"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Clinical photograph of the back"
+    }
+   ]
   },
   {
    "n": 6,
@@ -246,12 +276,12 @@
   },
   {
    "n": 9,
-   "stem": "A 70-year-old woman has several raised, circumscribed lesions on the forearm. Each is about 3 cm wide and filled with clear fluid. Which primary lesion is this?",
+   "stem": "A 70-year-old woman has these fluid-filled lesions on a swollen limb. The lesion in the large circle is about 3 cm wide. Which primary lesion is in the large circle?",
    "correct": "Bulla",
    "wrong": [
     {
      "t": "Vesicle",
-     "why": "It is also filled with fluid but measures less than 1 cm."
+     "why": "This is the lesion in the small circle: also filled with fluid but less than 1 cm."
     },
     {
      "t": "Pustule",
@@ -262,7 +292,7 @@
      "why": "It is larger than 1 cm but it is a solid palpable lesion in the dermis or subcutis."
     }
    ],
-   "why": "The lesion is raised, holds clear fluid and is larger than 1 cm. This is a bulla. Size is the only difference from a vesicle.",
+   "why": "The large circle holds a raised lesion filled with clear yellow fluid and wider than 1 cm. This is a bulla. The small circle marks a vesicle, which differs only by size.",
    "key": "Clear fluid: <1 cm vesicle, >1 cm bulla.",
    "slides": [
     38,
@@ -272,7 +302,13 @@
    "past": [
     "sh-dermatology-11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Clinical photograph of the skin"
+    }
+   ]
   },
   {
    "n": 10,
@@ -304,7 +340,7 @@
   },
   {
    "n": 11,
-   "stem": "A 45-year-old man has a painful leg lesion for two months. There is full-thickness loss of the epidermis that extends into the dermis. He asks if it will leave a mark. Which lesion does he have, and how does it usually heal?",
+   "stem": "A 45-year-old man has had this painful leg lesion for two months. On examination its floor is in the dermis. Which lesion does he have, and how does it usually heal?",
    "correct": "Ulcer that heals with a scar",
    "wrong": [
     {
@@ -320,7 +356,7 @@
      "why": "The name is right, but loss into the dermis usually leaves a scar."
     }
    ],
-   "why": "Depth decides the term. Loss of the full epidermis, with or without dermis, is an ulcer, and it usually heals with a scar. An erosion is a superficial moist lesion with partial epidermal loss.",
+   "why": "The picture shows a deep, red, punched-out defect with a raised dark border. Loss of the full epidermis, with or without dermis, is an ulcer, and it usually heals with a scar. An erosion is superficial, with only partial epidermal loss.",
    "key": "Erosion = partial epidermal loss. Ulcer = full-thickness loss and usually scars.",
    "slides": [
     40,
@@ -328,11 +364,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047b",
+     "cap": "Clinical photograph of the lower leg"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 29-year-old woman gets an itchy rash where a new nickel watch touches her wrist. The allergen first meets an antigen-presenting cell that lives mainly in the stratum spinosum. Which cell is this?",
+   "stem": "A 29-year-old woman gets an itchy rash where a new nickel watch touches her wrist. The allergen is first picked up and presented by the blue-green cell in this diagram of the epidermis. Which cell is this?",
    "correct": "Langerhans cell",
    "wrong": [
     {
@@ -341,14 +383,14 @@
     },
     {
      "t": "Melanocyte cell",
-     "why": "It makes melanin in the basal layer and gives it to keratinocytes."
+     "why": "It is the orange cell in the basal layer, which makes melanin and gives it to keratinocytes."
     },
     {
      "t": "Mast cell",
      "why": "It lies in the papillary dermis and drives immediate-type reactions such as urticaria."
     }
    ],
-   "why": "The question describes the epidermal immune cell. Langerhans cells sit mainly in the stratum spinosum, pick up antigen and present it. This is their role in immune surveillance of the skin.",
+   "why": "The blue-green cell has long branches and sits among the keratinocytes of the stratum spinosum. This is a Langerhans cell. It picks up antigen and presents it, as part of immune surveillance of the skin.",
    "key": "Langerhans = antigen presenting, spinosum. Merkel = touch, basale.",
    "slides": [
     9,
@@ -356,7 +398,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Diagram of the layers of the epidermis"
+    }
+   ]
   },
   {
    "n": 13,
@@ -392,23 +440,23 @@
   },
   {
    "n": 14,
-   "stem": "A 15-year-old boy complains of a new unpleasant body odour from his armpits, worse after sport. Bacteria are feeding on the fat and protein in a skin secretion. Which structure produces it?",
-   "correct": "Apocrine glands",
+   "stem": "A 15-year-old boy has a new unpleasant body odour from his armpits, worse after sport. It comes from bacteria that feed on the secretion of the coiled gland on the right side of this diagram. Which gland is this?",
+   "correct": "Apocrine gland",
    "wrong": [
     {
-     "t": "Eccrine glands",
-     "why": "They are the most abundant sweat glands and are found all over the body, not mainly in folds."
+     "t": "Sebaceous gland",
+     "why": "It lies beside the hair shaft as a pouch, not a coil, and its sebum lubricates the skin and hair."
     },
     {
-     "t": "Sebaceous glands",
-     "why": "They also become active at puberty, but sebum lubricates and has antimicrobial properties."
+     "t": "Meibomian gland",
+     "why": "This is an oil gland of the eyelid and is not found in the armpit."
     },
     {
-     "t": "Hair bulbs",
-     "why": "They are the site of hair cell division and do not secrete."
+     "t": "Eccrine gland",
+     "why": "It is the smaller coil on the left, whose duct opens through a pore on the skin surface. It is found all over the body."
     }
    ],
-   "why": "The site is the axilla, and the secretion is rich in fat and protein. Apocrine glands are concentrated in the axillae and groin. Bacteria break down their secretion and cause the smell.",
+   "why": "The gland on the right is large, and its duct opens into the hair follicle, not directly on the skin surface. This is an apocrine gland, found mainly in the axillae and groin. Its secretion is rich in fat and protein, and bacteria break it down and cause the smell.",
    "key": "Apocrine = axilla and groin, odour. Eccrine = everywhere, most abundant.",
    "slides": [
     33,
@@ -416,7 +464,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Diagram of the skin and its appendages"
+    }
+   ]
   },
   {
    "n": 15,
@@ -443,8 +497,184 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "The layers of thick skin, with the stratum lucidum below the stratum corneum"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 19-year-old man has noticed this small lesion on his back for two days. It is 4 mm wide. Which primary skin lesion is this?",
+   "correct": "Pustule",
+   "wrong": [
+    {
+     "t": "Papule",
+     "why": "It is also raised and smaller than 1 cm, but it is solid and has no pus."
+    },
+    {
+     "t": "Vesicle",
+     "why": "It is a small raised lesion too, but its fluid is clear, serous or haemorrhagic."
+    },
+    {
+     "t": "Nodule",
+     "why": "It is a larger solid lesion, usually over 1 cm, in the dermis or subcutis."
+    }
+   ],
+   "why": "The picture shows a small raised lesion with a yellow-white centre of pus and a red rim. A lesion that holds purulent fluid from its onset and is usually less than 1 cm is a pustule. It can be infectious or sterile.",
+   "key": "Pus = pustule. Clear fluid <1 cm = vesicle. Solid <1 cm = papule.",
+   "slides": [
+    38,
+    43
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "Clinical photograph of the skin"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 22-year-old man has had this tender lesion on his cheek for two weeks. It is 2 cm wide, and on palpation it is firm, solid and deep. Which primary skin lesion is this?",
+   "correct": "Nodule",
+   "wrong": [
+    {
+     "t": "Papule",
+     "why": "It is solid and raised too, but it is smaller than 1 cm."
+    },
+    {
+     "t": "Plaque",
+     "why": "It is wider than 1 cm, but it is a flat-topped elevation, not a deep rounded lump."
+    },
+    {
+     "t": "Bulla",
+     "why": "It is larger than 1 cm, but it is filled with clear fluid and is not solid."
+    }
+   ],
+   "why": "The picture shows a rounded, red, dome-shaped lump that rises from deep in the skin. A palpable solid lesion, usually more than 1 cm, that involves the dermis or subcutis is a nodule. Its largest part may lie under the surface.",
+   "key": "Nodule = solid, deep, usually >1 cm. Papule = solid, <1 cm.",
+   "slides": [
+    37,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Clinical photograph of the cheek"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 54-year-old woman with very dry skin feels sharp pain in her heel with each step. The heel is shown. Which secondary skin lesion explains the pain?",
+   "correct": "Fissure",
+   "wrong": [
+    {
+     "t": "Excoriation",
+     "why": "It is an injury from scratching, seen as linear or punctate marks where the patient can reach and scratch."
+    },
+    {
+     "t": "Erosion",
+     "why": "It is a superficial, moist area with partial loss of the epidermis, not a dry linear split."
+    },
+    {
+     "t": "Atrophy",
+     "why": "It is thinning of the skin, which looks wrinkled and shiny. Here the skin is thick."
+    }
+   ],
+   "why": "The picture shows dry, scaly heel skin with thin linear splits. A linear cleft in the skin is a fissure, and it is often painful. It results from marked drying, thickening and loss of elasticity of the skin.",
+   "key": "Fissure = painful linear cleft in dry, thick skin.",
+   "slides": [
+    40,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "Clinical photograph of the heel"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 40-year-old woman has flaccid blisters that break easily. The moist areas left on her trunk are shown. A biopsy shows that only the upper part of the epidermis is missing. Which secondary lesion is this?",
+   "correct": "Erosion",
+   "wrong": [
+    {
+     "t": "Ulcer",
+     "why": "The full thickness of the epidermis must be lost, sometimes with dermis, and it usually leaves a scar."
+    },
+    {
+     "t": "Fissure",
+     "why": "It is a linear cleft in dry thick skin, not a round moist area."
+    },
+    {
+     "t": "Crust",
+     "why": "It is dried serum, blood or pus on the surface. It can cover such an area later."
+    }
+   ],
+   "why": "The picture shows several red, moist, shallow areas where blister roofs were lost. Partial loss of the epidermis is an erosion. This is common after flaccid blisters, as in the pemphigus group.",
+   "key": "Partial epidermal loss = erosion. Full-thickness loss = ulcer.",
+   "slides": [
+    40,
+    47
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "Clinical photograph of the trunk"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 28-year-old man fell from his bicycle some days ago. His skin is now as shown. What is the dark material on the surface of the skin?",
+   "correct": "Dried blood",
+   "wrong": [
+    {
+     "t": "Melanin",
+     "why": "It gives a flat brown colour inside the epidermis, not a rough material on top of it."
+    },
+    {
+     "t": "Dead tissue",
+     "why": "Ischaemic tissue (infarct) can be black, but it follows blocked vessels and not a simple graze."
+    },
+    {
+     "t": "Keratin",
+     "why": "Build-up of the stratum corneum is scale, which is white or silvery and flaky."
+    }
+   ],
+   "why": "The picture shows dark red-brown, rough, stuck-on spots over a graze. This is a haemorrhagic crust. A crust is dried serum, blood or pus on the surface of the skin.",
+   "key": "Crust = dried serum, blood or pus. Scale = build-up of stratum corneum.",
+   "slides": [
+    39,
+    49
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s049b",
+     "cap": "Clinical photograph of the skin"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

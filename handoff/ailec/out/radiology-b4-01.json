@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 58-year-old woman has a hard lump in the left breast. The mammogram shows a high-density irregular mass with fine lines radiating from its edge, distortion of the tissue around it and thickening of the skin over it. No biopsy has been done. Which BI-RADS category fits best?",
+   "stem": "A 58-year-old woman has a hard lump in the left breast. No biopsy has been done. Her mammogram is shown. Which BI-RADS category fits best?",
    "correct": "BI-RADS 5",
    "wrong": [
     {
@@ -21,8 +21,8 @@
      "why": "This needs cancer already proven by histology, and no biopsy has been done yet."
     }
    ],
-   "why": "Lines radiating from the edge mean a spiculated margin. With high density, distortion and skin thickening, the chance of carcinoma is at least 95%. That is category 5, and the next step is histological confirmation.",
-   "key": "Spiculated mass + distortion + skin thickening = BI-RADS 5 (95% or more), then biopsy.",
+   "why": "The mammogram shows a white, high-density mass with fine lines radiating from its edge: a spiculated margin that pulls on the tissue around it. This look has at least a 95% chance of carcinoma. That is category 5, and the next step is histological confirmation.",
+   "key": "Spiculated mass, often with distortion or skin thickening = BI-RADS 5 (95% or more), then biopsy.",
    "slides": [
     35,
     37,
@@ -35,11 +35,17 @@
     "pr-rad4-p019-q16",
     "pr-rad4-p032-q30"
    ],
-   "note": "The slide table calls category 5 'probably malignant'. The ACR BI-RADS atlas wording is 'highly suggestive of malignancy'; the 95% figure is the same."
+   "note": "The slide table calls category 5 'probably malignant'. The ACR BI-RADS atlas wording is 'highly suggestive of malignancy'; the 95% figure is the same.",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "Mammogram, close-up"
+    }
+   ]
   },
   {
    "n": 2,
-   "stem": "A 35-year-old woman has a mobile lump in the left breast for 2 months. Mammogram shows a high-density round mass with some microlobulations. Ultrasound shows a slightly irregular hypoechoic solid mass, taller than wide, with a partly indistinct margin. The report says BI-RADS 4A. What is the best next step?",
+   "stem": "A 35-year-old woman has had a mobile lump in the left breast for 2 months. One mammogram view and the ultrasound of the lump are shown. The report gives BI-RADS 4A. What is the best next step?",
    "correct": "Core needle biopsy of the mass",
    "wrong": [
     {
@@ -55,7 +61,7 @@
      "why": "MRI cannot replace histology and would only delay the diagnosis here."
     }
    ],
-   "why": "Category 4A means low suspicion, but the mass is not clearly benign. It is solid, not parallel to the skin and not fully circumscribed. The differential includes atypical fibroadenoma and phyllodes tumor, so a 14G core needle biopsy is done.",
+   "why": "The mammogram shows a dense round mass. The ultrasound shows a solid hypoechoic mass that is not parallel to the skin, with a partly unclear margin. Category 4A means low suspicion, but not clearly benign. It may be an atypical fibroadenoma or a phyllodes tumor, so a 14G core needle biopsy is done.",
    "key": "BI-RADS 4 (even 4A) and 5 = histological confirmation, not follow-up.",
    "slides": [
     47,
@@ -66,11 +72,21 @@
     "pr-rad4-p036-q43",
     "pr-rad4-p032-q31"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "Mammogram, CC view"
+    },
+    {
+     "f": "s050b",
+     "cap": "Ultrasound of the lump"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 25-year-old woman has a painless mobile breast lump. Ultrasound shows an oval, well-circumscribed, homogeneous hypoechoic solid mass lying parallel to the skin. The radiologist reads it as probably benign, BI-RADS 3. What should be recommended?",
+   "stem": "A 25-year-old woman has a painless mobile breast lump. The ultrasound is shown, and faint echoes are seen inside the lesion. No other lesion is found. What should be recommended?",
    "correct": "Follow-up imaging in 6 months",
    "wrong": [
     {
@@ -86,7 +102,7 @@
      "why": "More imaging is for category 0, when the assessment is incomplete."
     }
    ],
-   "why": "A smooth oval solid mass in a young woman is typical of a fibroadenoma. Category 3 means probably benign, with only about a 2% chance of carcinoma. A short-term check at 6 months shows that it is stable.",
+   "why": "The ultrasound shows an oval, well-circumscribed, hypoechoic solid mass lying parallel to the skin. In a young woman this is typical of a fibroadenoma, BI-RADS 3: probably benign, with only about a 2% chance of carcinoma. A short-term check at 6 months shows that it is stable.",
    "key": "BI-RADS 3 = probably benign (about 2%) = short-term follow-up in 6 months.",
    "slides": [
     47,
@@ -98,7 +114,13 @@
     "pr-rad4-p040-q48",
     "pr-rad4-p040-q49"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s065a",
+     "cap": "Ultrasound of the lump"
+    }
+   ]
   },
   {
    "n": 4,
@@ -132,7 +154,7 @@
   },
   {
    "n": 5,
-   "stem": "A 50-year-old woman had a core biopsy of a right breast mass. It shows invasive ductal carcinoma. Before chemotherapy starts, she has a new mammogram that shows the same 3 cm spiculated mass. Which BI-RADS category should this report use?",
+   "stem": "A 50-year-old woman had a core biopsy of a right breast mass, which showed invasive ductal carcinoma. The MRI shown was done afterwards, before chemotherapy starts. Which BI-RADS category should this report use?",
    "correct": "BI-RADS 6",
    "wrong": [
     {
@@ -148,20 +170,27 @@
      "why": "This is for an incomplete assessment that needs more imaging or old films."
     }
    ],
-   "why": "The clue is that carcinoma is already proven by histology. Category 6 is used for imaging done after a positive biopsy and before treatment is finished. The patient goes on to oncology management.",
+   "why": "The MRI shows a bright spiculated mass in the right breast, which would look like category 5 by itself. But carcinoma is already proven by histology. Category 6 is used for imaging done after a positive biopsy and before treatment is finished. The patient goes on to oncology management.",
    "key": "BI-RADS 5 looks like cancer; BI-RADS 6 is cancer proven by biopsy.",
    "slides": [
-    47
+    47,
+    76
    ],
    "tag": "asked",
    "past": [
     "pr-rad4-p036-q40"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s076a",
+     "cap": "Breast MRI, axial, after contrast"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 39-year-old woman has a painful, mobile lump in the right breast. Ultrasound shows a 3 cm oval lesion with a thin smooth wall, no internal echoes, an orientation parallel to the skin and a bright band behind it. What are the diagnosis and BI-RADS category?",
+   "stem": "A 39-year-old woman has a painful, mobile lump in the right breast. The ultrasound of the lump is shown. What are the diagnosis and the BI-RADS category?",
    "correct": "Simple cyst, BI-RADS 2",
    "wrong": [
     {
@@ -177,7 +206,7 @@
      "why": "The lesion has no internal echoes and has posterior enhancement, so it is fluid, not solid."
     }
    ],
-   "why": "No internal echoes means anechoic, so the lesion is filled with fluid. Sound passes easily through fluid, which gives the bright band behind it (posterior enhancement). An oval, circumscribed, anechoic lesion is a simple cyst, which is benign.",
+   "why": "The ultrasound shows an oval, circumscribed lesion with no internal echoes (anechoic), parallel to the skin. The band behind it is bright because sound passes easily through fluid (posterior enhancement). This is a simple cyst, which is benign.",
    "key": "Anechoic + circumscribed + posterior enhancement = simple cyst = BI-RADS 2.",
    "slides": [
     49,
@@ -192,11 +221,17 @@
     "pr-rad4-p039-q47",
     "pr-rad4-p028-q22"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s049a",
+     "cap": "Ultrasound of the lump"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 63-year-old woman has a screening mammogram. It shows a 1.5 cm oval circumscribed mass filled with large, dense, popcorn-like calcifications. The rest of both breasts is normal, and she feels well. What is the best plan?",
+   "stem": "A 63-year-old woman feels well and has a screening mammogram. Two views of the same breast are shown. The other breast is normal. What is the best plan?",
    "correct": "Continue routine yearly mammograms",
    "wrong": [
     {
@@ -212,7 +247,7 @@
      "why": "MRI adds nothing when the mammogram already shows a typically benign pattern."
     }
    ],
-   "why": "Large coarse calcifications (macrocalcifications) are most likely benign, and the popcorn type is on the typically benign list. The finding is BI-RADS 2, which needs no action beyond normal screening.",
+   "why": "The mammogram shows one large, dense, coarse calcified lump: a popcorn-like calcification. Large coarse calcifications (macrocalcifications) are most likely benign, and the popcorn type is on the typically benign list. The finding is BI-RADS 2, which needs no action beyond normal screening.",
    "key": "Popcorn calcification = typically benign = BI-RADS 2 = routine screening.",
    "slides": [
     39,
@@ -224,27 +259,37 @@
     "pr-rad4-p036-q42",
     "pr-rad4-p015-q2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "Mammogram, CC view"
+    },
+    {
+     "f": "s040b",
+     "cap": "Mammogram, MLO view"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "Four women have calcifications on their screening mammograms, and none of them has a mass. Which description is the most worrying for malignancy and should lead to a biopsy?",
-   "correct": "Tiny, hazy, amorphous grains in a cluster",
+   "stem": "A 55-year-old woman has a screening mammogram. She feels no lump. A magnified part of the image is shown. What do these calcifications look like, and what should be done?",
+   "correct": "Fine microcalcifications; do a biopsy",
    "wrong": [
     {
-     "t": "Long parallel tracks along a blood vessel",
-     "why": "Tram-track lines are vascular calcification, which is typically benign."
+     "t": "Popcorn calcifications; keep screening",
+     "why": "Popcorn calcification is one large, coarse lump. Here there are many tiny grains in groups."
     },
     {
-     "t": "Thin smooth rim around an oily lesion",
-     "why": "Rim (eggshell) calcification is typical of benign change such as fat necrosis."
+     "t": "Vascular calcifications; keep screening",
+     "why": "Vascular calcification makes long parallel tracks along a vessel, not groups of tiny grains."
     },
     {
-     "t": "Large rods pointing towards the nipple",
-     "why": "Large rod-like calcification lies in benign dilated ducts (plasma cell mastitis)."
+     "t": "Rim calcifications; repeat in 6 months",
+     "why": "Rim (eggshell) calcification is a thin smooth ring. It is typically benign and needs no 6-month check."
     }
    ],
-   "why": "Microcalcifications are suspicious, while large coarse ones are most likely benign. The suspicious forms are amorphous, coarse heterogeneous and fine pleomorphic (4B) and fine linear or fine linear branching (4C). Vascular, rim and large rod-like forms are typically benign.",
+   "why": "The picture shows groups of tiny bright grains of different shapes. Small calcifications like these are suspicious, while large coarse ones are most likely benign. The suspicious forms are amorphous, coarse heterogeneous and fine pleomorphic (4B) and fine linear or fine linear branching (4C). They are category 4, so tissue is needed.",
    "key": "Suspicious: amorphous, coarse heterogeneous, fine pleomorphic (4B); fine linear branching is the worst (4C).",
    "slides": [
     39,
@@ -256,31 +301,38 @@
     "pr-rad4-p015-q2",
     "pr-rad4-p018-q13"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "Mammogram, magnified"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A healthy 44-year-old woman comes for her first screening mammogram. She has no symptoms and no family history. Which images of each breast should be taken?",
-   "correct": "Craniocaudal and mediolateral oblique views",
+   "stem": "A healthy 44-year-old woman comes for her first screening mammogram. The first view of both breasts is shown. Which other view of each breast completes the standard screening study?",
+   "correct": "Mediolateral oblique view",
    "wrong": [
     {
-     "t": "Craniocaudal and true lateral views",
-     "why": "The true lateral is an additional view used to solve a problem, not a standard screening view."
+     "t": "Craniocaudal view",
+     "why": "This is the view already shown: the breast from above, without the long band of muscle."
     },
     {
-     "t": "Mediolateral oblique and axillary views",
-     "why": "The axillary view is additional. The craniocaudal view is missing here."
+     "t": "True lateral view",
+     "why": "This is an additional view used to solve a problem, not a standard screening view."
     },
     {
-     "t": "Spot compression and magnification views",
-     "why": "These are supplementary views added in a diagnostic mammogram."
+     "t": "Spot compression view",
+     "why": "This is a supplementary view added in a diagnostic mammogram."
     }
    ],
-   "why": "She has no symptoms, so this is screening. Screening uses the two standard views, CC and MLO. A diagnostic study starts with the same two views and adds spot compression or magnification views when needed.",
+   "why": "The picture shows the craniocaudal (CC) view: both breasts are seen from above, and no long band of pectoral muscle is visible. Screening uses two standard views, CC and MLO, so the mediolateral oblique is missing. A diagnostic study adds spot compression or magnification views when needed.",
    "key": "Screening = CC + MLO. Diagnostic = CC + MLO + extra views.",
    "slides": [
     7,
     22,
+    24,
     25
    ],
    "tag": "asked",
@@ -289,11 +341,17 @@
     "pr-rad4-p010-q19",
     "pr-rad4-p024-q11"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Mammogram, right and left breast"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "On one mammographic projection, a bright triangular band of muscle runs down from the upper corner of the image, and small lymph nodes are seen near it. Which part of the breast is best shown on this projection?",
+   "stem": "One projection from a normal screening mammogram is shown. Which part of the breast is seen better on this projection than on the other standard view?",
    "correct": "The axillary tail",
    "wrong": [
     {
@@ -309,12 +367,12 @@
      "why": "The inner half of the breast is best checked on the craniocaudal view."
     }
    ],
-   "why": "A long band of pectoral muscle with axillary nodes identifies the mediolateral oblique (MLO) view. It follows the breast tissue up into the axilla, so it shows the tail of Spence best. The CC view is the one for the medial breast.",
+   "why": "A long white band of pectoral muscle runs down from the upper corner on each side. This identifies the mediolateral oblique (MLO) view. It follows the breast tissue up into the axilla, so it shows the tail of Spence best. The CC view is the one for the medial breast.",
    "key": "MLO = pectoral muscle + axillary tail (tail of Spence). CC = medial breast.",
    "slides": [
     3,
+    22,
     23,
-    24,
     27
    ],
    "tag": "asked",
@@ -323,11 +381,17 @@
     "pr-rad4-p010-q20",
     "pr-rad4-p037-q41"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Mammogram, right and left breast"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 43-year-old woman has a mammogram. Both breasts look almost completely white, and the report estimates that 85% of the breast is glandular tissue. No mass is seen. Which ACR density category is this?",
+   "stem": "A 43-year-old woman without symptoms has a mammogram. One breast is shown. The report says that there is very little fat between the glandular tissue, and no mass is seen. Which ACR density category is this?",
    "correct": "Category D",
    "wrong": [
     {
@@ -343,7 +407,7 @@
      "why": "This is a heterogeneously dense breast, 50-75%."
     }
    ],
-   "why": "More than 75% glandular tissue is extremely dense, category D. This matters because a white tumor is hard to see in white tissue, so sensitivity falls. Women with dense breasts also have a higher risk of breast cancer.",
+   "why": "Almost the whole breast is white, so more than 75% of it is glandular tissue. This is extremely dense, category D. A white tumor is hard to see in white tissue, so sensitivity falls. Women with dense breasts also have a higher risk of breast cancer.",
    "key": "ACR density: A under 25%, B 25-50%, C 50-75%, D over 75%.",
    "slides": [
     13,
@@ -355,38 +419,54 @@
     "pr-rad4-p016-q6",
     "pr-rad4-p018-q12"
    ],
-   "note": "These percentages are used in the slides and past questions. The ACR BI-RADS 5th edition (2013) removed them and defines A-D by description: almost entirely fatty, scattered fibroglandular, heterogeneously dense and extremely dense. The letters stay the same."
+   "note": "These percentages are used in the slides and past questions. The ACR BI-RADS 5th edition (2013) removed them and defines A-D by description: almost entirely fatty, scattered fibroglandular, heterogeneously dense and extremely dense. The letters stay the same.",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Mammogram, MLO view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s030b",
+     "cap": "The four ACR density categories, A to D from left to right"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 57-year-old woman started hormone replacement therapy 3 years ago. Her mammogram before treatment showed 30% glandular tissue in both breasts. Today it shows 65%, with no mass or calcification. How has her ACR density category changed?",
-   "correct": "From B to C",
+   "stem": "A 57-year-old woman has two mammograms of the same breast, taken 3 years apart. The first is on the left and the new one is on the right. No mass is found. What best explains the change?",
+   "correct": "Hormone replacement therapy",
    "wrong": [
     {
-     "t": "From A to B",
-     "why": "Category A is under 25%, so 30% was already B."
+     "t": "Atrophy after the menopause",
+     "why": "After menopause the glandular tissue shrinks, so the breast becomes darker, not whiter."
     },
     {
-     "t": "From A to C",
-     "why": "The new category is right, but the first mammogram was not A (under 25%)."
+     "t": "Fatty replacement with age",
+     "why": "Fat is dark on a mammogram. Aging makes the breast less dense."
     },
     {
-     "t": "From B to D",
-     "why": "Category D needs more than 75% glandular tissue."
+     "t": "Involution after lactation",
+     "why": "After lactation fatty tissue replaces glandular tissue, so density falls."
     }
    ],
-   "why": "30% lies in the B range (25-50%) and 65% lies in the C range (50-75%). After menopause glandular tissue normally shrinks and fat replaces it. Hormone replacement does the opposite and makes the breast denser.",
+   "why": "The second mammogram is much whiter: the glandular tissue has increased. In a 57-year-old the normal change is the opposite, because fat replaces glandular tissue after menopause. Hormone replacement stimulates the gland and raises the ACR density, for example from B (25-50%) to C (50-75%).",
    "key": "HRT raises breast density; age, menopause and the end of lactation lower it.",
    "slides": [
     29,
     31,
     32
    ],
-   "tag": "asked",
-   "past": [
-    "pr-rad4-p023-q8"
-   ],
-   "note": ""
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Mammograms of the same breast: first study (left), 3 years later (right)"
+    }
+   ]
   },
   {
    "n": 13,
@@ -489,7 +569,7 @@
   },
   {
    "n": 16,
-   "stem": "A 60-year-old woman has a diagnostic mammogram. It shows a 1.8 cm spiculated mass with microcalcifications in the right breast. Which imaging study should come next?",
+   "stem": "A 60-year-old woman has a diagnostic mammogram because of a new breast lump. The area of the lump is shown. Which imaging study should come next?",
    "correct": "Ultrasound of the breast and axilla",
    "wrong": [
     {
@@ -505,42 +585,49 @@
      "why": "This is listed as a future technique, not as a routine next step."
     }
    ],
-   "why": "Ultrasound is used to look further at a mammographic finding. It shows the solid mass, checks the axillary nodes and is the best modality to guide the biopsy that this lesion needs.",
+   "why": "The mammogram shows a dense mass with lines radiating from it (a spiculated mass), which is very suspicious. Ultrasound is used to look further at a mammographic finding. It shows the solid mass, checks the axillary nodes and is the best modality to guide the biopsy that this lesion needs.",
    "key": "Suspicious mammogram: targeted ultrasound next, which also guides the biopsy and checks the axilla.",
    "slides": [
+    37,
     62,
     64,
-    81,
     88
    ],
    "tag": "asked",
    "past": [
     "pr-rad4-p045-q67"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Diagnostic mammogram, close-up"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 36-year-old woman has no breast symptoms. Her sister carries a BRCA1 mutation, and a risk model gives her a 28% lifetime risk of breast cancer. She has no contraindication to any test. Which yearly screening is recommended?",
-   "correct": "Mammogram and breast MRI",
+   "stem": "In selected women the examination shown is done every year together with a mammogram. Which of these women, all without symptoms, should have it?",
+   "correct": "Age 36, sister with a BRCA1 mutation",
    "wrong": [
     {
-     "t": "Mammogram and ultrasound",
-     "why": "Ultrasound is added for intermediate risk with dense breasts, or when MRI cannot be done."
+     "t": "Age 45, dense breasts, 8% lifetime risk",
+     "why": "Her risk is low (0-11%). Dense breasts alone are not on the list for yearly MRI."
     },
     {
-     "t": "Mammogram without other tests",
-     "why": "This is enough only for low risk (0-11%)."
+     "t": "Age 52, breast cyst treated last year",
+     "why": "A past benign lesion does not make a woman high risk."
     },
     {
-     "t": "Breast MRI without mammogram",
-     "why": "MRI is given together with mammography, not instead of it."
+     "t": "Age 40, average risk, first screening",
+     "why": "A mammogram alone is enough for a woman at average risk."
     }
    ],
-   "why": "A lifetime risk of 20% or more is high risk. A first-degree relative with a BRCA mutation also qualifies. These women have yearly MRI together with mammography, and ultrasound is the backup when MRI is not possible.",
+   "why": "The picture is a contrast-enhanced breast MRI: both breasts hang down and the vessels are bright. Yearly MRI with mammography is for high-risk women: a BRCA mutation, a first-degree relative with a BRCA mutation, a lifetime risk above 20%, or chest irradiation between ages 10 and 30.",
    "key": "Lifetime risk over 20%, BRCA, BRCA first-degree relative or chest radiation at age 10-30: yearly MRI + mammogram.",
    "slides": [
     75,
+    76,
     87
    ],
    "tag": "asked",
@@ -550,7 +637,13 @@
     "pr-rad4-p016-q4",
     "pr-rad4-p018-q11"
    ],
-   "note": "In the past papers the correct option was written as 'Mammography, ultrasound, MRI'. Choose the option that contains both mammography and MRI."
+   "note": "In the past papers the correct option was written as 'Mammography, ultrasound, MRI'. Choose the option that contains both mammography and MRI.",
+   "pics": [
+    {
+     "f": "s076b",
+     "cap": "Breast imaging after intravenous contrast"
+    }
+   ]
   },
   {
    "n": 18,
@@ -643,7 +736,7 @@
   },
   {
    "n": 21,
-   "stem": "A 48-year-old woman with silicone breast implants notices that her left breast has changed shape. MRI shows many thin, dark, curved lines floating inside the bright silicone of the left implant. What is the most likely diagnosis?",
+   "stem": "A 48-year-old woman with silicone breast implants notices that her left breast has changed shape. She has no fever. Her MRI is shown. What is the most likely diagnosis?",
    "correct": "Rupture of the implant",
    "wrong": [
     {
@@ -659,7 +752,7 @@
      "why": "A seroma is fluid outside the implant. Here the silicone itself contains the lines."
     }
    ],
-   "why": "The floating curved lines are the collapsed implant shell lying in the silicone, called the linguine sign. MRI is the examination of choice when rupture of a silicone implant is suspected.",
+   "why": "The MRI shows many thin, dark, curved lines floating inside the bright silicone. They are the collapsed implant shell, called the linguine sign. MRI is the examination of choice when rupture of a silicone implant is suspected.",
    "key": "Silicone implant rupture: MRI is the best test, and the linguine sign is the finding.",
    "slides": [
     71,
@@ -667,35 +760,199 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Breast MRI, axial"
+    }
+   ]
   },
   {
-   "n": 22,
-   "stem": "A 52-year-old woman has a screening mammogram. The MLO views show fine white specks in both axillary skin folds. She has no symptoms, and the breasts themselves are normal. The technologist remembers a step missed before the study. What most likely caused the specks?",
-   "correct": "Deodorant on the skin",
+   "n": 23,
+   "stem": "A 61-year-old woman has a hard, fixed lump in the right breast. The ultrasound of the lump is shown. She has had no biopsy. What is the BI-RADS category?",
+   "correct": "BI-RADS 5",
    "wrong": [
     {
-     "t": "Clothing over the breast",
-     "why": "Cloth also makes an artifact, but not fine specks like calcium in both armpits."
+     "t": "BI-RADS 2",
+     "why": "A cyst is also black, but it is oval and smooth with a bright band behind it. This lesion is irregular and has a dark shadow."
     },
     {
-     "t": "Poor breast compression",
-     "why": "Weak compression causes blur and overlap, not white specks."
+     "t": "BI-RADS 3",
+     "why": "This is for an oval, smooth solid mass that lies parallel to the skin, such as a fibroadenoma."
     },
     {
-     "t": "Missing identity markers",
-     "why": "ID markers name the side and view. Leaving them out does not create specks."
+     "t": "BI-RADS 6",
+     "why": "This is used only after a biopsy has proven cancer."
     }
    ],
-   "why": "Deodorant and powder contain particles that look like calcifications on the image. They must be removed from the axilla and breast before the study. If this is missed, the skin is cleaned and the view is repeated.",
-   "key": "Remove deodorant and powder before a mammogram: they mimic calcifications.",
+   "why": "The ultrasound shows a very dark, irregular mass with jagged edges. It is taller than wide and makes a shadow behind it. These are the classic signs of a malignant solid mass, so the category is 5 and histology is needed.",
+   "key": "Ultrasound: irregular, jagged, taller than wide, dark shadow behind = BI-RADS 5.",
    "slides": [
-    20
+    47,
+    67
+   ],
+   "tag": "asked",
+   "past": [
+    "pr-rad4-p003-q2"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s067b",
+     "cap": "Ultrasound of the lump"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 72-year-old woman with long-standing diabetes and hypertension has a screening mammogram. There is no mass. A magnified part of the image is shown. Which type of calcification is this?",
+   "correct": "Vascular calcification, benign",
+   "wrong": [
+    {
+     "t": "Fine linear branching, suspicious",
+     "why": "These are very thin, broken lines inside a duct. The lines here are wide tubes with two parallel walls."
+    },
+    {
+     "t": "Popcorn calcification, benign",
+     "why": "This is one coarse, rounded lump inside an old fibroadenoma."
+    },
+    {
+     "t": "Rim calcification, benign",
+     "why": "This is a thin smooth ring around a round lesion, for example fat necrosis."
+    }
+   ],
+   "why": "The picture shows long curved tubes with calcified walls that branch like vessels. Two parallel lines like a tram track mean calcium in the wall of an artery. Vascular calcification is typically benign, so no biopsy is needed.",
+   "key": "Tram-track lines along a vessel = vascular calcification = typically benign.",
+   "slides": [
+    39,
+    41
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "On slide 41 the two headings are swapped: the picture under 'ductal' shows vascular calcification, and the picture under 'vascular' shows the ductal type.",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Mammogram, magnified"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s041b",
+     "cap": "Vascular calcification in a whole breast"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "A 62-year-old man has a small tender swelling behind the right nipple for 3 months. The skin is normal and no lymph nodes are felt. His mammogram is shown. What is the most likely diagnosis?",
+   "correct": "Gynecomastia",
+   "wrong": [
+    {
+     "t": "Male breast cancer",
+     "why": "It is very rare. It gives a hard mass, often with skin involvement, usually at 60 or older. This density is soft and fan-shaped behind the nipple."
+    },
+    {
+     "t": "Fibroadenoma",
+     "why": "It is a smooth oval mass that grows from lobules in young women. This density has no round border."
+    },
+    {
+     "t": "Simple breast cyst",
+     "why": "It is a smooth oval mass with a clear border on both views, which is not seen here."
+    }
+   ],
+   "why": "The two views show a small fan-shaped density right behind the nipple in a fatty male breast. There is no separate mass, spiculation or skin thickening. This is gynecomastia, a benign enlargement caused by excess estrogen effect: puberty, old age, cirrhosis, testicular tumors or some drugs.",
+   "key": "Fan-shaped density behind a man's nipple = gynecomastia: think of age, cirrhosis, testicular tumor, drugs.",
+   "slides": [
+    78,
+    79,
+    80
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s079a",
+     "cap": "Right mammogram, CC view"
+    },
+    {
+     "f": "s079b",
+     "cap": "Right mammogram, MLO view"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "A 46-year-old woman with dense breasts had a doubtful area on her standard mammogram. The study shown was then done, without any injection. What is the main advantage of this technique?",
+   "correct": "It removes the overlap of breast tissue",
+   "wrong": [
+    {
+     "t": "It shows the blood supply of a tumor",
+     "why": "This is the principle of contrast-enhanced mammography, which needs iodinated contrast."
+    },
+    {
+     "t": "It images the breast without radiation",
+     "why": "This is true for ultrasound and MRI. This technique still uses X-rays."
+    },
+    {
+     "t": "It shows if silicone implants are torn",
+     "why": "MRI is the examination of choice for implant rupture."
+    }
+   ],
+   "why": "The picture shows one breast as a series of numbered thin slices. This is digital breast tomosynthesis (3D mammography): the tube moves in an arc and the images are rebuilt slice by slice. Tissue above and below no longer hides a lesion, so hidden cancers can be found.",
+   "key": "Tomosynthesis = 3D mammography in slices = no overlap, helpful in dense breasts.",
+   "slides": [
+    56,
+    57,
+    58,
+    59
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Breast study, selected images"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "A 66-year-old woman has breathlessness and swollen ankles. Both breasts feel heavy, but no lump is found. Her mammogram is shown. Which finding is present in both breasts?",
+   "correct": "Skin thickening",
+   "wrong": [
+    {
+     "t": "Nipple retraction",
+     "why": "The nipple would be pulled inwards. Here the main change is the wide band around the breast."
+    },
+    {
+     "t": "Popcorn calcification",
+     "why": "This would be a large, coarse, very white lump. None is seen."
+    },
+    {
+     "t": "Spiculated mass",
+     "why": "This would be a dense mass with radiating lines. No mass is seen on either side."
+    }
+   ],
+   "why": "A wide white band follows the edge of both breasts: the skin is much thicker than the normal 2 mm. The lines inside the breast are coarse too (trabecular thickening). When both breasts are affected in a patient with fluid overload, heart failure is a likely cause. Other causes are radiation, mastitis, inflammatory cancer and lymphoma.",
+   "key": "Skin thickening is over 2 mm: heart failure, radiation, mastitis, inflammatory cancer, lymphoma.",
+   "slides": [
+    43,
+    44
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s044a",
+     "cap": "Mammogram, CC view, both breasts"
+    }
+   ]
   }
  ],
- "max_n": 22
+ "max_n": 27
 }

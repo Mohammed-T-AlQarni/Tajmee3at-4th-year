@@ -97,7 +97,7 @@
   },
   {
    "n": 4,
-   "stem": "A 9-year-old boy with fever and a new murmur has a rash on his trunk and upper arms. There are pink rings with clear centres that are not itchy or painful. They blanch on pressure and change from hour to hour. What is this rash?",
+   "stem": "A 9-year-old boy has fever, pain in several joints and a new murmur after a sore throat. The rash on his back is shown. It is not itchy or painful, blanches on pressure and changes from hour to hour. What is this rash?",
    "correct": "Erythema marginatum",
    "wrong": [
     {
@@ -113,7 +113,7 @@
      "why": "This expanding ring follows a tick bite in Lyme disease and is usually a single lesion."
     }
    ],
-   "why": "In erythema marginatum the margin advances while the centre clears. It affects the trunk and proximal limbs, and it is non-pruritic, painless and evanescent. It is a major Jones criterion associated with carditis.",
+   "why": "The picture shows pink rings with clear centres on the trunk. In erythema marginatum the margin advances while the centre clears. It is non-pruritic, painless and evanescent, and it is a major Jones criterion associated with carditis.",
    "key": "Evanescent, non-itchy rings on the trunk = erythema marginatum, a major criterion.",
    "slides": [
     10
@@ -122,7 +122,13 @@
    "past": [
     "pr-path1-p010-q27"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Skin of the back"
+    }
+   ]
   },
   {
    "n": 5,
@@ -417,7 +423,76 @@
     "b12-p012a"
    ],
    "note": ""
+  },
+  {
+   "stem": "A 12-year-old girl has had fever of 38.5 °C and swollen knees and ankles for 5 days. Her ASO titre is raised. Lead II of her ECG is shown, with one interval marked in blue. How does this finding count in the revised Jones criteria?",
+   "correct": "As one minor criterion",
+   "wrong": [
+    {
+     "t": "As one major criterion",
+     "why": "Clinical or echocardiographic carditis is a major criterion, but this ECG change alone is only minor."
+    },
+    {
+     "t": "As proof of strep infection",
+     "why": "This proof comes from the ASO titre, a throat culture, a rapid antigen test or recent scarlet fever."
+    },
+    {
+     "t": "It is not in the criteria",
+     "why": "Heart rate and T wave changes are not in the criteria, but this interval is."
+    }
+   ],
+   "why": "The marked interval is the PR interval. It is about 9 small squares (0.36 s) and is the same before each QRS: first-degree AV block. A prolonged PR interval is a minor criterion, like fever, arthralgia and raised ESR or CRP.",
+   "key": "Prolonged PR = minor Jones criterion, together with fever, arthralgia, raised ESR and CRP.",
+   "slides": [
+    5,
+    11,
+    12,
+    16
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 15,
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "ECG, lead II"
+    }
+   ]
+  },
+  {
+   "stem": "A 20-year-old man has had fever and pain moving from joint to joint since a sore throat 3 weeks ago. His elbow is shown. The lumps are new, firm and painless, and the skin moves freely over them. Which problem is usually present together with this sign?",
+   "correct": "Carditis",
+   "wrong": [
+    {
+     "t": "Glomerulonephritis",
+     "why": "It is a separate complication of streptococcal infection and is not linked to these nodules."
+    },
+    {
+     "t": "Joint deformity",
+     "why": "Rheumatic arthritis heals completely; lumps with deformed joints would suggest rheumatoid arthritis."
+    },
+    {
+     "t": "Pneumonia",
+     "why": "It can occur in rheumatic fever, but it is not the usual companion of this sign."
+    }
+   ],
+   "why": "The picture shows small nodules over the bony point of the elbow. In a patient with migratory arthritis after a sore throat these are the subcutaneous nodules of rheumatic fever, a rare major criterion. They are usually associated with carditis, so the heart must be examined and an echocardiogram done.",
+   "key": "Painless subcutaneous nodules over bony points = major criterion; look for carditis.",
+   "slides": [
+    9
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s009a",
+     "cap": "Elbow"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 16
 }
