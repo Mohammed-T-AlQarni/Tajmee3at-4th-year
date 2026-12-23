@@ -575,7 +575,7 @@ L A ball cannot bend. In the spleen, red cells must pass very narrow slits. Sphe
 D A Lack of alpha globin gives alpha thalassemia: small, pale cells with target cells, and hemoglobin H in the severe form.
 D B Lack of beta globin gives beta thalassemia: small, pale cells, target cells and high HbA2 or HbF.
 D C Poor heme or porphyrin production gives sideroblastic anemia: small, pale cells and ring sideroblasts in the marrow.
-N Do a direct Coombs test: negative here, positive in autoimmune hemolysis. The EMA binding test is the preferred confirmation; the osmotic fragility test is the classic one.
+N Do a direct Coombs test: negative here, positive in autoimmune hemolysis. The EMA binding test (a dye that sticks to band 3, read by flow cytometry) is the preferred confirmation; the osmotic fragility test is the classic one.
 N Danger: parvovirus B19 can stop red cell production. Give folate; remove the spleen in severe disease, after vaccines.
 
 @pr-path4-p063-q17
@@ -598,4 +598,410 @@ D B Postmenopausal obesity is a real risk factor, because fat makes estrogen. Ob
 D C Ovarian cancer in the family is a real warning sign. BRCA1 and BRCA2 mutations cause both cancers.
 N Trap: in an EXCEPT list, check the direction. Late menarche protects; late menopause harms.
 N Other risk factors: earlier chest radiation, alcohol, dense breasts, combined hormone therapy, and atypical hyperplasia.
+
+@pr-path4-p036-q123
+C African-American man | G6PD deficiency is common in this group. The gene is on the X chromosome, so men are affected more.
+C Dark reddish-brown urine | Hemoglobin from broken red cells passes into the urine. The cells break inside the vessels.
+C Healthy until now, normal examination | The disease is silent between attacks. There is no large spleen, so chronic hemolysis is unlikely.
+C Heinz bodies | Lumps of damaged hemoglobin, seen only with a special (supravital) stain.
+C Bite cells | A piece is missing from the red cell edge, because a splenic macrophage removed the lump.
+L G6PD (glucose-6-phosphate dehydrogenase) makes NADPH. NADPH keeps glutathione active, and glutathione protects hemoglobin from oxygen radicals. The red cell has no other source of NADPH. When an oxidant drug or an infection comes, hemoglobin is damaged, forms Heinz bodies, and the cell breaks.
+L In the African type the enzyme works at first but is lost as the cell gets older. So only old cells break, and the attack stops by itself.
+D B Hereditary spherocytosis gives round cells without a pale center, a large spleen, gallstones and usually a family history. It has no Heinz bodies.
+D C Paroxysmal nocturnal hemoglobinuria also gives dark urine, but with low blood counts and clots in unusual veins. Flow cytometry shows loss of CD55 and CD59.
+D D Sickle cell trait has normal hemoglobin and a normal smear. It can cause blood in the urine, but from kidney damage, with whole red cells.
+N Ask about new drugs: primaquine, dapsone, sulfonamides, nitrofurantoin; also fava beans and infection.
+N Trap: the enzyme test can be normal during the attack, because the old cells are gone. Repeat it after about 3 months.
+
+@pr-path4-p015-q51
+C Elderly patient with diabetes | At this age, type 2 is by far the most common type.
+L In type 2 diabetes the tissues do not answer well to insulin. The beta cell works harder and releases more insulin. In the same granules it stores a second hormone, amylin (islet amyloid polypeptide). More insulin therefore means more amylin. Outside the cell, amylin folds into stiff fibers: amyloid. It collects between the islet cells and the capillaries.
+L Amyloid is linked to slow loss of beta cells. This helps to explain why many patients need more drugs, and later insulin, as the years pass.
+L Under the microscope it is pink material without structure. Congo red stains it, with apple-green color in polarized light. A small amount may also be seen in old people without diabetes, so it supports the diagnosis but does not prove it.
+D B More and larger islets are found in the newborn of a diabetic mother. High maternal glucose crosses the placenta, and the baby's islets grow. The danger after birth is low blood sugar.
+D C Lymphocytes in the islets (insulitis) mean autoimmune type 1 diabetes. Expect a child or young, thin patient with ketones and positive GAD antibodies.
+N Pair them: type 1 = lymphocytes; type 2 = amyloid; baby of a diabetic mother = big islets.
+N Diabetes in an old person with new weight loss: think of pancreatic cancer.
+
+@pr-path4-p028-q95
+C Obese, 40 years old | Fat tissue makes the body resistant to insulin. This is the usual background of type 2 diabetes.
+C Polyuria and polydipsia | Glucose above about 180 mg/dL passes into the urine and pulls water with it. The patient loses water and drinks more.
+C Polyphagia | Cells cannot use glucose well, so the patient feels hungry.
+L Link the type of diabetes to the islet. In type 2, beta cells are present and work too hard for years. They release insulin together with amylin. The extra amylin changes into amyloid, which appears as pink material in the islet.
+L In type 1, the immune system kills the beta cells. Early, you see lymphocytes. Later, the islets are small and few, and the remaining beta cells have few granules because insulin is almost gone.
+L So ask first: is the problem resistance or destruction? Resistance gives amyloid. Destruction gives lymphocytes and cell loss.
+D B Lymphocytes in the islet belong to type 1 diabetes. The patient would be young and thin, with a short history, ketones and positive antibodies.
+D C A clear fall in islet number and size is typical of type 1. In type 2 the loss is only moderate and comes late.
+D D Loss of granules means that the stored insulin is empty. It is described mainly in type 1, where few beta cells do all the work.
+N First treatment: weight loss, exercise and metformin. With heart disease, kidney disease or obesity, add an SGLT2 inhibitor or a GLP-1 agonist.
+
+@pr-path4-p073-q47
+L In type 1 diabetes the immune system no longer accepts the beta cell as "self". The risk comes from genes, mainly HLA-DR3 and HLA-DR4, plus an unknown trigger. T cells do the killing. B cells make antibodies against beta-cell proteins: GAD65, insulin, IA-2 and the zinc transporter ZnT8.
+L The antibodies appear months or years before the symptoms. So the disease has stages: first antibodies with normal glucose, then antibodies with abnormal glucose, then clear diabetes. Symptoms begin when most beta cells are lost. This is why the start looks sudden, although the attack was long.
+L In practice the antibodies help when the type is not clear, for example in a thin adult. C-peptide helps too. It is released together with insulin, so a low value means that the beta cells are dying.
+D B Type 2 diabetes comes from insulin resistance and tired beta cells. Expect obesity, slow onset, no antibodies and normal or high C-peptide at first.
+D C MODY is a fault in one gene of the beta cell. Expect a young, thin patient, diabetes in several generations, and negative antibodies.
+D D Gestational diabetes comes from placental hormones that block insulin action. It is found at 24-28 weeks and usually ends after birth.
+N Exam trap: the antibodies are markers; the T cells do most of the damage.
+N An adult with slow diabetes and positive GAD65 has latent autoimmune diabetes of adults (LADA). Insulin will be needed earlier.
+
+@pr-path4-p044-q8
+L Microcalcifications are very small calcium grains, often less than 0.5 mm. In high-grade ductal carcinoma in situ, cells in the center of the duct die because they are far from blood vessels. Calcium then collects in the dead material. The calcium takes the shape of the duct: thin lines and branches.
+L A mammogram is a low-energy X-ray with very fine detail. Calcium stops X-rays, so even tiny grains appear white. This allows cancer to be found before a lump can be felt, and it is the reason for screening programs.
+L Look at shape and place. Large, round or "popcorn" calcium is benign (old fibroadenoma). Fine, irregular, branching grains in a line or a cluster are suspicious.
+D F Ultrasound is good for lumps and for separating fluid from solid tissue. Small calcium grains disappear in normal tissue echoes. It is the first test in a young woman with a lump.
+D D MRI is very sensitive for invasive cancer, but it cannot show calcium. Use it in BRCA carriers, or to measure the extent of disease.
+D C Core needle biopsy gives the tissue diagnosis. It is the next step after calcifications are found, not the way to find them.
+D B CT gives more radiation and less fine detail. It is used to look for metastases in the chest and abdomen.
+N Next step for suspicious grains: stereotactic (X-ray guided) core biopsy, then X-ray of the sample to prove that it contains the calcium.
+
+@pr-path4-p044-q9
+L Ultrasound sends sound waves and records the echoes. Clear fluid has nothing that reflects sound, so a cyst is completely black. The sound passes through easily, so the tissue behind the cyst looks brighter. The wall is thin and smooth. Solid tissue reflects sound, so a solid mass is gray inside.
+L Then judge the solid mass. A benign one is oval, smooth and wider than it is tall. A malignant one has an irregular border, may be taller than wide, and leaves a dark shadow behind it.
+L Young breasts are dense. On a mammogram, dense tissue and a mass are both white, so the mass can hide. This is a second reason to start with ultrasound in women under about 30.
+D G A mammogram shows only a round shadow. A cyst and a solid mass can look the same. It is best for microcalcifications and for screening.
+D E Fine needle aspiration can empty a cyst, so it can also prove fluid. But it uses a needle. Use it for a painful cyst or when the image is unclear.
+D D MRI can separate fluid from solid tissue but is slow and expensive. It is used for high-risk screening and implants.
+D C Core needle biopsy is for a mass already shown to be solid or suspicious. It gives histology.
+N Simple cyst: no treatment unless painful. Solid part or thick wall inside a cyst: core biopsy. Bloody cyst fluid: send for cytology.
+
+@pr-path4-p044-q10
+L Before breast surgery the team needs four answers. Is it cancer? Is it invasive or in situ? What type and grade is it? Which receptors does it have (ER, PR, HER2)? Only a piece of tissue with its structure can answer all four.
+L A core needle removes thin cylinders of tissue under local anesthesia. The pathologist sees the ducts, the basement membrane and the stroma together, so invasion can be recognized. The same tissue is used for receptor stains.
+L The answers change the plan. An invasive cancer needs a check of the lymph nodes. A HER2-positive or triple-negative tumor often receives drugs before surgery. In a benign lesion, surgery may be avoided.
+D E Fine needle aspiration gives only loose cells. It cannot prove invasion and is less reliable for receptors. It is useful for cysts and for suspicious armpit nodes.
+D G A mammogram finds a suspicious area and shows its size. It gives suspicion, not a diagnosis. It is the best choice for screening and microcalcifications.
+D F Ultrasound tells solid from cystic and guides the needle. It cannot name the tumor type.
+D A Biomarkers choose the treatment after cancer is proved. They are measured on the biopsy tissue, so they come later.
+N Triple assessment = examination + imaging + core biopsy. All three must agree. If they do not, repeat the biopsy or remove the lesion.
+N Do imaging before the biopsy, because bleeding can change the picture.
+
+@pr-path4-p030-q103
+C Ratio HER2/CEP17 1.8 | CEP17 marks the center of chromosome 17. A ratio of 2.0 or more is positive; 1.8 is below this limit.
+C Average HER2 copy number 7 per cell | A normal cell has 2 copies. Under the 2013 rule, 6.0 or more is positive by itself.
+L ISH (in situ hybridization) counts gene copies with colored probes. The dual probe counts HER2 and the center of chromosome 17. The ratio asks whether the gene is increased more than its chromosome.
+L Calculate: ratio = HER2 copies / CEP17 copies, so CEP17 = 7 / 1.8 = about 3.9. The cell has extra CEP17 signals too, and this pulls the ratio down. If you look only at the ratio, you miss a tumor with many HER2 copies.
+L So use two questions under the 2013 criteria. Is the ratio 2.0 or more? If yes, positive. If no, is the copy number 6.0 or more? If yes, still positive. Here the second answer is yes.
+D A Negative needs a ratio below 2.0 and fewer than 4.0 copies per cell, for example ratio 1.2 with 2.5 copies.
+D C Equivocal in 2013 meant a ratio below 2.0 with 4.0 to less than 6.0 copies, for example ratio 1.5 with 5 copies.
+D D A repeat is for a technical failure, such as poor signals or failed controls, or when the result does not fit the histology. These counts are clear.
+N Today (2018 rules, kept in 2023) this pattern is read together with immunohistochemistry, and "equivocal" ISH no longer exists.
+N Why it matters: HER2-positive tumors are treated with trastuzumab. Check heart function with echocardiography first.
+
+@pr-path4-p041-q3
+L Follow a B cell through its life. It is born in the marrow (precursor cell, TdT positive). It goes to the lymph node as a naive cell (pre-germinal center). After it meets an antigen, it enters the germinal center, divides very fast and changes its antibody genes. Then it leaves as a memory cell or plasma cell (post-germinal center). A lymphoma keeps the look of the stage where it stopped.
+L In the germinal center, enzymes cut the antibody genes on purpose. A mistake can join MYC from chromosome 8 to the antibody gene on chromosome 14. MYC then pushes division without a stop. So Burkitt cells keep the germinal center markers CD10 and BCL6.
+L The speed explains the picture. Many cells die, and pale macrophages eat them. These are the "stars" in a dark sky of tumor cells.
+D A Precursor neoplasms are lymphoblastic leukemia or lymphoma. The cells are TdT positive. Burkitt cells are mature and TdT negative.
+D B Pre-germinal center neoplasms are represented by mantle cell lymphoma, with CD5, cyclin D1 and t(11;14).
+D D Post-germinal center neoplasms include marginal zone lymphoma and plasma cell myeloma. Look for monoclonal protein and bone lesions in myeloma.
+N Three forms: endemic (African child, jaw, EBV), sporadic (abdomen, ileocecal area) and HIV-related.
+N Before chemotherapy, prevent tumor lysis: fluids and rasburicase or allopurinol. Watch potassium, phosphate, uric acid and calcium.
+
+@pr-path4-p083-q77
+L CD30 is a receptor of the TNF (tumor necrosis factor) family on activated lymphocytes. The Reed-Sternberg cell shows it on its surface and in the Golgi area in practically every case. This is why pathologists use it as the first stain when they suspect classical Hodgkin lymphoma.
+L The Reed-Sternberg cell is a B cell that has lost its B-cell program. Its antibody genes do not work, and a normal B cell in this state would die. It survives because NF-kB is always active, often with help from EBV (Epstein-Barr virus). So most normal B-cell markers are weak or absent.
+L Be exact with the word "always". CD15 is present in about 75-85% of cases, so it is helpful but can be missing.
+D A CD20 is absent, or weak in a minority of cases. Strong CD20 in all large cells suggests the nodular lymphocyte-predominant type or a large B-cell lymphoma.
+D B BCL6 is a germinal center marker that is usually negative here. It is typical of follicular, Burkitt and nodular lymphocyte-predominant lymphoma.
+D C CD10 is also a germinal center marker and is negative here. It would suggest follicular or Burkitt lymphoma, or lymphoblastic leukemia.
+N CD30 is not specific. Anaplastic large cell lymphoma is also CD30 positive, but it is a T-cell tumor and often ALK positive.
+N PAX5 is weakly positive and proves the B-cell origin. Brentuximab vedotin is a drug joined to an anti-CD30 antibody.
+
+@pr-path4-p084-q79
+L Before a cell divides, it must pass a control point between G1 and S phase. The protein RB is the closed gate. Cyclin D1 joins with CDK4 and CDK6, and together they add phosphate to RB. The gate opens, and the cell copies its DNA.
+L Normal B cells do not use cyclin D1. In mantle cell lymphoma, t(11;14) puts its gene (CCND1, chromosome 11) beside the active antibody gene (IGH, chromosome 14). The gate stays open, and the cells divide without permission.
+L The clinical picture: a man over 60, large nodes, large spleen, and often disease in the gut, with many small polyps. The cells are CD5 positive, like chronic lymphocytic leukemia, so cyclin D1 is the test that separates them.
+D B Follicular lymphoma has t(14;18). BCL2 blocks cell death. The cells are CD10 positive and form follicles.
+D C Burkitt lymphoma has a MYC translocation, usually t(8;14). Expect very fast growth, starry sky and Ki-67 near 100%.
+D D Marginal zone lymphoma grows after long inflammation: stomach with H. pylori, thyroid with Hashimoto disease. It is negative for CD5, CD10 and cyclin D1.
+N CD5 positive small B cells: cyclin D1 positive and CD23 negative = mantle; cyclin D1 negative and CD23 positive = chronic lymphocytic leukemia.
+N SOX11 helps in the rare cyclin D1-negative case. BTK inhibitors are used for treatment.
+
+@pr-path4-p067-q30
+L A granuloma is a group of activated macrophages. The body builds it around something it cannot remove quickly. In de Quervain thyroiditis this material is colloid. A viral illness damages the follicles, the colloid leaks out, and macrophages join into giant cells to eat it. No caseous necrosis is present, so this is not tuberculosis.
+L The same event explains all clinical signs. Swelling stretches the capsule, so the gland hurts, and the pain may go to the jaw or ear. Stored hormone leaks, so the patient is hyperthyroid for a few weeks. When the stores are empty, a hypothyroid phase may follow. The follicles then repair, and most patients become normal.
+D A Hurthle cells are follicular cells with pink granular cytoplasm. They belong to Hashimoto thyroiditis, together with lymphocytes and germinal centers.
+D B Painless, even enlargement would fit Hashimoto thyroiditis or a simple goiter. De Quervain disease is painful, and one side may be affected first.
+D D Extensive fibrosis would fit Riedel thyroiditis: a stone-hard gland fixed to the neck, linked to IgG4 disease.
+N Laboratory pattern: high ESR, low TSH, high T4 and low iodine uptake. The low uptake separates it from Graves disease.
+N It is usually a clinical diagnosis; no biopsy is needed. Treat pain with an NSAID, then a steroid if needed.
+
+@pr-path4-p074-q51
+L The words describe size and depth. Petechiae: 1-2 mm points. Purpura: a little larger, from about 3 mm. Ecchymosis: a larger flat bruise, more than about 1 cm. Hematoma: a collection of blood that fills a space in the tissue, so it can be felt as a lump.
+L The type of bleeding also tells you which part of hemostasis fails. Platelets close small holes in the skin and mucosa within seconds. If they fail, you see petechiae, nosebleeds and gum bleeding at once. Clotting factors make strong fibrin for larger vessels in muscles and joints. If they fail, the first platelet plug forms but then breaks. So bleeding is deep and may start hours after the injury.
+D B Purpura is bleeding into the skin, seen as purple spots. Think of low platelets, or vasculitis if the spots can be felt.
+D C Ecchymosis is a flat bruise under the skin. It is wider than a petechia but does not form a deep mass. It is common after injury and in old people.
+D D Petechiae are pinpoint spots in skin or mucosa. They mean low or weak platelets and never describe muscle bleeding.
+N A deep hematoma in a boy: check PTT, then factors VIII and IX. Do not give intramuscular injections or aspirin.
+N Danger: a hematoma inside a closed muscle space can press on vessels and nerves (compartment syndrome).
+
+@pr-path4-p077-q59
+L Primary hemostasis has three steps, and each step has its own molecule. Adhesion: platelet GpIb binds von Willebrand factor on the damaged wall. Activation: platelets release ADP and thromboxane A2. Aggregation: GpIIb/IIIa binds fibrinogen, and fibrinogen joins one platelet to the next like a bridge.
+L Without GpIIb/IIIa, platelets touch the wall and become active, but they cannot hold each other. No firm plug is made. The skin and mucosa suffer most, because small vessels there depend on this plug. So nose, gums and uterus all bleed. This inherited disease is Glanzmann thrombasthenia. It is autosomal recessive and is more common where cousins marry.
+D A Menorrhagia is correct but is not the only sign. The uterus lining loses its plug each month, so girls may bleed heavily from the first period.
+D B Epistaxis is correct but not alone. Nose vessels are thin and close to the surface, so they show platelet problems early.
+D C Gingival bleeding is correct but not alone. Tooth brushing makes small wounds that need platelets.
+N Compare: no GpIIb/IIIa = Glanzmann, normal count, ristocetin test normal. No GpIb = Bernard-Soulier, large platelets, low count, ristocetin test abnormal.
+N Drugs copy this disease: abciximab, eptifibatide and tirofiban block GpIIb/IIIa to prevent coronary clots. PT and PTT stay normal.
+
+@pr-path4-p068-q32
+L Amyloid is a protein that has folded into stiff sheets and collects outside cells. In the thyroid, the protein is calcitonin. Only C cells make calcitonin, and medullary carcinoma is the C-cell cancer. So one stain links the tumor to its cell of origin.
+L The other three thyroid cancers come from follicular cells. These cells make thyroglobulin, not calcitonin. This gives you two blood markers for follow-up: calcitonin (and CEA, carcinoembryonic antigen) for medullary carcinoma; thyroglobulin for papillary and follicular carcinoma after the thyroid is removed.
+L It also guides treatment. Cells that do not take up iodine, such as C cells, cannot be treated with radioiodine.
+D B Follicular cancer makes small follicles and breaks through its capsule or into vessels. It goes by blood to lung and bone.
+D C Papillary cancer shows clear grooved nuclei and psammoma bodies. These bodies are calcium, not amyloid. It goes to neck lymph nodes.
+D D Anaplastic cancer shows very abnormal giant and spindle cells with necrosis. It is a fast, hard neck mass in an old patient, with very poor survival.
+N Do not mix the two deposits: psammoma = calcium = papillary; amyloid = calcitonin = medullary.
+N Medullary cancer: test RET, and test metanephrines and calcium for MEN2 (multiple endocrine neoplasia type 2) before surgery.
+
+@pr-path4-p073-q48
+L Name each islet tumor by its hormone, then ask what the hormone does to glucose. Insulin lowers glucose. Glucagon raises it: it tells the liver to break glycogen and to build new glucose from amino acids. So too much glucagon gives diabetes.
+L The other signs come from the same action. Amino acids are used up, so the patient loses weight and muscle. Low amino acids (and zinc) damage the skin and give a red, blistering rash that moves, called necrolytic migratory erythema. It often starts in the groin and around the mouth. Clots in the leg veins are also common.
+L The diabetes is mild and rarely causes ketoacidosis, because insulin is still present.
+D A Insulinoma does the opposite: low glucose when fasting, with confusion or sweating, better after glucose. Insulin and C-peptide are high.
+D B Jejunal ulcer is not a tumor. It is a complication of too much acid and suggests gastrinoma.
+D C Gastrinoma raises stomach acid. Expect many ulcers and diarrhea, with normal glucose.
+N Four Ds of glucagonoma: Diabetes, Dermatitis, Deep vein thrombosis, Depression.
+N Somatostatinoma also gives diabetes, but with gallstones and fatty stool. Test for glucagonoma: plasma glucagon, then CT. Treat with surgery; octreotide helps the rash.
+
+@pr-path4-p005-q8
+C Drug-induced | An outside oxidant stress started the hemolysis. Between attacks the patient is usually well.
+C Bite cells | Splenic macrophages removed a lump of damaged hemoglobin and took a piece of the red cell with it.
+L Sort all hemolytic anemias by the place of the fault. Membrane: hereditary spherocytosis. Enzyme: G6PD or pyruvate kinase deficiency. Hemoglobin: sickle cell disease and thalassemia. Outside the cell: antibodies, mechanical damage, infection.
+L G6PD starts the pathway that makes NADPH in the red cell. NADPH keeps glutathione ready to remove oxygen radicals. With little G6PD, a drug such as primaquine or dapsone damages hemoglobin. It falls out as Heinz bodies, which stick to the membrane. Some cells break in the vessels (dark urine), and others are bitten in the spleen (jaundice).
+L Symptoms usually start 1-3 days after the drug.
+D A A membrane defect is present from birth and does not need a drug. Expect spherocytes, a large spleen, family history, and a positive osmotic fragility or EMA (dye binding) test.
+N Pyruvate kinase deficiency is also an enzyme defect, but the hemolysis is chronic, without Heinz bodies.
+N Check G6PD before giving primaquine, dapsone or rasburicase. Treatment: stop the drug, give fluids, and transfuse if the anemia is severe.
+
+@pr-path4-p060-q9
+L The margin is the outer edge of the removed tissue. The laboratory paints it with ink. If tumor cells touch the ink, some cancer probably remains in the breast. To check it, the surgeon must remove the whole lesion with normal tissue around it. A core needle takes only thin cylinders from the middle, so it has no true margin.
+L Then why not excise first in every patient? A core biopsy needs only local anesthesia, leaves almost no scar and gives the diagnosis before surgery. The surgeon can then plan one correct operation. So core biopsy is the first test, and excision is mainly treatment.
+L For invasive cancer after breast-conserving surgery, "no ink on tumor" is enough. For ductal carcinoma in situ alone, the goal is 2 mm.
+D A Core biopsy can already show invasion, because it includes the stroma around the duct. This would be the reason to prefer core biopsy to fine needle aspiration.
+D C Receptors can already be tested on a core biopsy. This is needed when drugs are given before surgery.
+D D Architecture is already seen in a core biopsy. It is missing only in fine needle aspiration, which gives loose cells.
+N Three levels: needle aspiration = cells; core = cells + architecture + invasion + receptors; excision = all of these + margins + full size.
+N Excision after a core biopsy is also used for atypical hyperplasia, because cancer may lie beside it.
+
+@pr-path4-p076-q56
+C Extravascular | The blood has left the vessel, so pressing with a finger does not make the spot pale.
+C Flat, about 1 mm | A pinpoint bleed from a single capillary.
+L Capillary walls open a little every day, mainly in the legs, where pressure is highest. Platelets close these holes at once. If platelets are few or weak, tiny points of blood appear. So petechiae start on the lower legs, and in the mouth.
+L Use the glass test. Press a clear glass on the skin. A rash from wide vessels becomes pale, because the blood moves away. Petechiae stay red, because the blood is already in the tissue.
+L Spontaneous petechiae usually mean a platelet count well below normal (150-400 x10^9/L), often under 20-30 x10^9/L.
+D B Ecchymoses are bruises larger than about 1 cm. They change color from purple to green to yellow as hemoglobin is broken down.
+D C A hematoma is a pool of blood in deeper tissue that forms a lump. Think of injury or lack of a clotting factor.
+D D Purpura are spots a little larger than petechiae, from about 3 mm. If they can be felt, think of vasculitis of small vessels.
+N Size ladder: petechiae < purpura < ecchymosis. Hematoma is about volume, not width.
+N Fever + petechiae that do not blanch = possible meningococcal disease. Give ceftriaxone at once; do not wait for tests.
+
+@pr-path4-p075-q53
+L Think of repairing a hole in a wall. First, the vessel becomes narrow for a short time, so less blood escapes. Second, platelets fill the hole: they adhere, become active and join together. This is primary hemostasis, and the plug is weak. Third, the coagulation factors make thrombin, and thrombin changes soluble fibrinogen into fibrin threads. Factor XIII ties the threads together. This is secondary hemostasis, and the plug becomes strong.
+L The two stages help each other. Active platelets offer a phospholipid surface where clotting factors work, and thrombin activates more platelets.
+L The same order is useful for diagnosis. A primary defect gives petechiae and mucosal bleeding with a low count or poor platelet function. A secondary defect gives deep bleeding with long PT or PTT.
+D A Vasoconstriction is only a fast reflex, helped by endothelin. It lasts a short time and makes no fibrin. It is the correct answer for the very first response.
+D B Primary hemostasis makes the platelet plug. Its tools are von Willebrand factor, GpIb and GpIIb/IIIa. Fibrinogen joins the platelets here, but it is not yet fibrin.
+D D A correct stage is listed, so "none" is wrong. Fibrin formation is the main result of secondary hemostasis.
+N Drugs follow the stages: aspirin and clopidogrel act on primary hemostasis; heparin, warfarin and the direct oral anticoagulants act on secondary hemostasis.
+
+@pr-path4-p060-q7
+L "Fibrocystic change" is a wide name. The cancer risk depends on what the epithelium does, so sort every lesion into three groups.
+L Group 1, no proliferation: cysts, apocrine change, fibrosis. Risk is about normal. Group 2, proliferation without atypia: usual hyperplasia, sclerosing adenosis, radial scar, papilloma. Risk is about 1.5-2 times normal. Group 3, proliferation with atypia: atypical ductal or lobular hyperplasia. Risk is about 4-5 times normal.
+L Atypia means that the cells already look partly like carcinoma in situ, but the area is too small or incomplete. They have some of the gene changes of cancer. The risk is for both breasts, so it is a sign of a sensitive breast, not only a local problem. About 30% of these women have cancer after 25 years.
+D A Sclerosing adenosis and radial scar are in group 2. They can look like cancer on a mammogram, but the real risk rises only a little. Here atypia would have to be present too.
+D C A complex cyst is a finding on ultrasound, not a tissue diagnosis. It needs a biopsy. The risk would be high only if that biopsy showed atypia or cancer.
+D D Apocrine metaplasia in a simple cyst is in group 1 and harmless, even when it is extensive. Age 50 adds some risk, but much less than atypia.
+N Rule: look for the word "atypical". It is stronger than age, size or a frightening name.
+N After atypical ductal hyperplasia on core biopsy: excise the area, follow yearly, and discuss tamoxifen or a similar drug.
+
+@pr-path4-p027-q91
+C Peripheral blood picture | In iron deficiency look for small cells, a wide pale center and thin pencil-shaped cells.
+L Learn to read a red cell in three steps. Size: compare it with the nucleus of a small lymphocyte; a normal red cell is about the same size. Color: the pale center should be about one third of the cell. Shape: look for special forms.
+L In iron deficiency there is little hemoglobin in each cell. The young cell divides one more time while it waits for enough hemoglobin, so it becomes small. Little hemoglobin also makes the pale center wide. New cells are smaller than old ones, so sizes are mixed: the RDW (red cell distribution width) is high.
+L This high RDW helps to separate it from thalassemia trait, where all cells are small in a similar way and RDW is often normal.
+D A Hereditary spherocytosis shows small, dark, round cells with no pale center. This is the opposite of a wide pale center.
+D B Hereditary elliptocytosis shows many oval cells, usually more than 25%, of even shape and good color. Pencil cells of iron deficiency are fewer, thin and pale.
+D D Sideroblastic anemia often shows two groups of cells, small pale and normal ones, sometimes with iron dots (Pappenheimer bodies). Serum iron and ferritin are high.
+N Best single test: ferritin. Low ferritin proves iron deficiency, but inflammation can make it look normal.
+N Always search for the cause: heavy periods in young women, bowel cancer in men and older women.
+
+@pr-path4-p068-q33
+L Learn the four growth words. Hyperplasia: more cells, because a signal asks for them. Metaplasia: one mature cell type changes to another. Dysplasia: disordered cells, a step before cancer. Neoplasia: a clone that grows without a signal.
+L Apply this to goiter. The thyroid needs iodine to make hormone. With little iodine, T4 falls. The pituitary releases more TSH, and TSH tells follicular cells to grow and multiply. The gland becomes bigger and catches more iodine, so the hormone level can return to normal. The growth has a cause and a purpose, so it is hyperplasia. At the start it can go back when iodine is given.
+L After many years some areas grow more than others, bleed and scar. The gland then becomes nodular and does not shrink well.
+D A Dysplasia means abnormal cell order and nuclei, seen in cervix or bronchus before cancer. The follicular cells in goiter look normal.
+D C Metaplasia would show another cell type. In the thyroid an example is Hurthle cell change in Hashimoto thyroiditis.
+D D Neoplasia would be one clone in one capsule, for example a follicular adenoma. It grows without the need for TSH.
+N Other causes of this TSH effect: foods such as cassava and cabbage in large amounts, lithium, and inherited enzyme defects (Pendred syndrome).
+N Goiter tells the size, not the function. Most patients are euthyroid, so always check TSH.
+
+@pr-path4-p012-q37
+L The normal stomach has no lymphoid tissue. When H. pylori lives there for years, the immune system builds some: MALT (mucosa-associated lymphoid tissue). T cells that recognize H. pylori help B cells to divide. After many divisions one B-cell clone gets an advantage and becomes a lymphoma of the marginal zone.
+L At first this clone still needs the help of the T cells, and the T cells need the bacteria. This is a rare example of a cancer that can disappear with antibiotics. About 60-80% of early gastric cases go into remission after eradication. If the cells gain t(11;18), they grow without help, and antibiotics usually fail.
+L Under the microscope, small B cells enter and destroy the glands. This is called a lymphoepithelial lesion.
+D B Mantle cell lymphoma is caused by t(11;14) with cyclin D1. It can form many polyps in the bowel, but bacteria do not cause it.
+D C Burkitt lymphoma is linked to EBV (Epstein-Barr virus), malaria in Africa, and HIV. It carries a MYC translocation and grows very fast.
+N First treatment of early gastric MALT lymphoma with H. pylori: eradication, then a breath or stool test and repeat endoscopy. Use radiotherapy if it remains.
+N H. pylori is linked to two stomach cancers: MALT lymphoma and adenocarcinoma. It also causes peptic ulcer, mainly in the duodenum.
+
+@pr-path4-p070-q39
+L Learn thyroid cancers by their road of spread. Papillary carcinoma grows into the small lymph vessels inside the thyroid. This explains two findings: tumor in several places of the gland, and enlarged neck nodes, sometimes before the thyroid lump is noticed.
+L Follicular carcinoma behaves in the opposite way. It breaks into veins, passes the neck nodes and arrives in lung and bone. A patient may first come with a broken bone.
+L A surprising fact: in a young patient, neck nodes with papillary carcinoma change survival very little. Age has more effect. Patients under 55 with this cancer have an excellent outcome, and more than 95% are alive after 10 years.
+D A Follicular cancer typically spreads by blood to lung and bone. It is recognized by capsular and vascular invasion.
+D B Medullary cancer spreads by both roads: to neck nodes early, and by blood to liver, lung and bone. Look for amyloid and high calcitonin.
+D C Anaplastic cancer goes everywhere very fast. It invades the trachea and has often reached the lungs at diagnosis. Look for an old patient with a hard mass that grows in weeks.
+N Rule: carcinomas usually prefer lymph, sarcomas prefer blood. Follicular thyroid carcinoma is a famous exception; others are renal cell, hepatocellular and choriocarcinoma.
+N Rare does not mean never. When papillary cancer spreads by blood, the lung is the usual place, and radioiodine can treat it.
+
+@pr-path4-p086-q87
+C HbA 4% | Normal adult HbA is about 95-98%. HbA needs beta chains, so almost no beta chains are made.
+C HbF 90% | Normal adult HbF is below about 1-2%. HbF uses gamma chains, so it replaces the missing HbA.
+C HbA2 6% | Normal is about 1.5-3.5%. HbA2 uses delta chains and also does not need beta.
+C Microcytic hypochromic RBCs | Each cell has little hemoglobin, so it is small and pale.
+L Learn the pairs. HbA = 2 alpha + 2 beta. HbA2 = 2 alpha + 2 delta. HbF = 2 alpha + 2 gamma. Now ask which chain is missing. HbA is nearly absent, but HbA2 and HbF are made well. So alpha is present and beta is missing.
+L The main harm comes from the alpha chains that have no partner. They stick together and kill the young red cells inside the marrow. The marrow grows to compensate and changes the skull and face. Symptoms start at about 6 months, when HbF normally falls and HbA should take over.
+D B Alpha thalassemia lowers all three hemoglobins together, because all need alpha. Electrophoresis is often normal in mild forms; HbH appears in severe forms.
+D C Sickle cell anemia shows mainly HbS. The cells are sickle-shaped and usually normal in size.
+D D Iron deficiency also gives small pale cells, but HbF is not high, and HbA2 is normal or low.
+N Minor form: HbA2 above 3.5% with HbA still above 90%.
+N Treatment: regular transfusion, iron chelation, and stem cell transplant for cure.
+V HbA | 4% | about 95-98% | Low
+
+@pr-path4-p022-q75
+L The factor VIII gene lies on the long arm of the X chromosome. "Recessive" means that one normal copy is enough. A man has only one X. If this gene is faulty, he has no spare copy, so he is ill. A woman usually has a second, normal X, so she is a carrier.
+L Read a family tree with three signs. Mostly males are ill. The disease never goes from father to son, because the father gives his son the Y. It can jump a generation: ill grandfather, healthy carrier daughter, ill grandson.
+L Severity follows the factor level. Below 1% is severe, with bleeding into joints without injury. 1-5% is moderate. Above 5% up to about 40% is mild, and the patient may bleed only after surgery.
+D B X-linked dominant would make women ill with one faulty X. All daughters of an ill father would be ill, and none of his sons. Example: X-linked hypophosphatemic rickets.
+D C Autosomal dominant shows disease in every generation, in both sexes, and from father to son. Example: von Willebrand disease type 1.
+D D Autosomal recessive affects brothers and sisters equally, often when parents are cousins. Examples: factor VII deficiency and hemophilia C (factor XI).
+N Laboratory: long PTT, normal PT, normal platelets; then measure factor VIII.
+N A family history may be absent, because about one third of cases are new mutations. Treat with factor VIII; desmopressin helps mild cases.
+
+@pr-path4-p058-q3
+C Indurated breast lesion | A hard area. It can feel like cancer, so a biopsy was needed.
+C Dilated ducts | The large ducts under the nipple are wide and full of old secretion.
+C Fibrous tissue with lymphocytes, plasma cells and histiocytes | Long inflammation around the ducts. Plasma cells are the special clue.
+L With age, the wall of the large ducts becomes weak and wide. Secretion stays inside and becomes thick. When it leaks through the wall, the tissue reacts to the fat as to a foreign material. Macrophages eat it, plasma cells arrive, and later scar tissue forms.
+L This process explains all signs. Secretion gives thick green, brown or white discharge, often from several ducts. Inflammation gives a tender mass near the areola. Scar tissue pulls the nipple in. The last sign imitates cancer, but no malignant cells are present.
+D A Fibrocystic disease begins in the lobules, not in the large ducts. Expect cysts, apocrine change and fibrosis, with lumpy painful breasts before periods.
+D B Paget disease shows large pale malignant cells inside the nipple skin. The patient has a red, scaly, itching nipple.
+D C Comedocarcinoma is high-grade carcinoma in situ. The ducts are filled with malignant cells and dead material in the center, often with calcium.
+N Mammary duct ectasia is benign and does not raise cancer risk. After cancer is excluded, no treatment is needed for most patients.
+N Trap: periductal mastitis with abscess and fistula is mainly a disease of young smokers.
+
+@pr-path4-p073-q46
+L In type 2 diabetes a little insulin is left. It is enough to stop fat breakdown, so ketones are few. It is not enough to control glucose. Then infection comes. Cortisol, adrenaline and glucagon rise, the liver makes more glucose, and insulin works even less.
+L Glucose passes into the urine and pulls water with it. An old or ill patient does not drink enough. Over days to weeks the blood becomes very concentrated, and brain cells lose water. So the patient is confused or drowsy.
+L Calculate the effective osmolality: 2 x sodium + glucose/18. Example: sodium 145 and glucose 900 mg/dL gives 290 + 50 = 340 mOsm/kg (normal about 275-295). Above 320 supports the diagnosis.
+D B A fatty meal does not raise stress hormones enough to cause this. It can start biliary pain, or pancreatitis in a person with very high triglycerides.
+D C Alcohol without food gives alcoholic ketoacidosis: vomiting, ketones, acidosis, and normal or low glucose.
+D D Starvation lowers glucose and raises ketones a little. It is the opposite of this state.
+N Other triggers: missed drugs, stroke, heart attack, steroids and thiazide diuretics. Always look for the infection: chest, urine, skin, feet.
+N Treatment order: IV fluid first, check potassium, then insulin at a low rate. Give clot prevention. Mortality is higher than in diabetic ketoacidosis.
+
+@pr-path4-p074-q49
+L Read the name of the disease as a chain: gastrinoma, high gastrin, more parietal cells, high acid, ulcers and diarrhea. Any statement on this chain is true. A statement outside the chain is the exception. Insulin has no place in it.
+L In a healthy person, acid stops the G cells: when the stomach pH is low, gastrin falls. In this disease gastrin stays high although acid is high. The combination "high gastrin + high acid" is therefore the key. If gastrin is high because acid is low, the cause is different: atrophic gastritis or a PPI (proton pump inhibitor).
+L Suspect it when ulcers are many, lie beyond the first part of the duodenum, return after treatment, or come with diarrhea, or when H. pylori and NSAIDs are absent.
+D A HCl hypersecretion is true. Gastrin stimulates parietal cells directly and also through histamine from ECL (enterochromaffin-like) cells.
+D B Gastrin hypersecretion is true. It is the first event, made by a tumor in the duodenum or pancreas.
+D D Peptic ulcer is true. Acid is more than the mucosa can resist, and even the jejunum can ulcerate.
+N Insulin excess is insulinoma. Its Whipple triad: symptoms of low glucose, measured low glucose, relief after glucose.
+N About one quarter of gastrinomas belong to MEN1 (multiple endocrine neoplasia type 1): parathyroid, pancreas, pituitary. Measure calcium in every patient.
+
+@pr-path4-p009-q25
+L A microscope section must be about 4-5 micrometers thin. Soft wet tissue cannot be cut so thin, so it must be filled with hard wax. The problem is that tissue contains water, and water does not mix with wax. The steps solve this problem one by one.
+L Step 1, fixation: formalin stops decay and joins the proteins together. Step 2, dehydration: alcohol of rising strength (for example 70%, 95%, 100%) takes the water out. Step 3, clearing: xylene takes the alcohol out. Xylene mixes with both alcohol and wax, so it is the bridge. Step 4, infiltration and embedding: melted paraffin takes the place of xylene and then becomes hard. After this come cutting and staining.
+L The name "clearing" is easy to remember: the tissue looks clear, almost transparent, in xylene.
+D A Fixation uses formalin and comes first. It keeps the tissue as it was in life. No solvent is exchanged here.
+D B Dehydration is where alcohol replaces water. It is the step just before, so it is the common mistake.
+D D Embedding is where paraffin replaces xylene and forms the block. It is the step just after.
+N Chain of exchange: water, alcohol, xylene, wax.
+N For staining, the order is reversed: xylene removes wax, alcohol removes xylene, then water. A frozen section skips all these steps and gives an answer during surgery in about 20 minutes.
+
+@pr-path4-p057-q34
+C Large multilobulated (popcorn) cells | The nucleus is folded into many lobes with small nucleoli. It looks like popped corn.
+C CD45 and EMA | CD45 is the general white cell marker. EMA (epithelial membrane antigen) is often positive in this type and usually not in the classical type.
+C CD20, CD79a, BCL6 | A complete B-cell and germinal center pattern.
+L There are five types of Hodgkin lymphoma in the older classification: one nodular lymphocyte-predominant and four classical types. The four classical types all have the same tumor cell, CD30 positive and usually CD15 positive, with B-cell markers mostly lost. They differ only in the background.
+L So the markers answer the first step (classical or not), and the background answers the second step (which classical type). Here the B-cell markers are strong, so the first step already gives the diagnosis. The popcorn cell lives in large nodules of small B cells and is surrounded by a ring of T cells.
+D B Nodular sclerosis has lacunar cells and wide collagen bands. The typical patient is a young woman with a mediastinal mass.
+D C Mixed cellularity has many classic Reed-Sternberg cells with eosinophils, plasma cells and macrophages. It is often EBV positive and linked to HIV.
+D D Lymphocyte-depleted type has many tumor cells and few lymphocytes. It is rare, affects older or HIV-positive patients and has the worst outcome.
+N Some new classifications call this disease "nodular lymphocyte predominant B-cell lymphoma", because it behaves like one.
+N Early disease in one area is often treated with radiotherapy alone.
+
+@pr-path4-p065-q23
+L Metaplasia means that one cell type changes into another. In this rare breast cancer, gland cells change into squamous cells, spindle cells, cartilage or bone. A pathologist may first think of a sarcoma. Keratin stains show that the cells are still epithelial.
+L "Triple negative" means no estrogen receptor (ER), no progesterone receptor (PR) and no HER2 excess. These three are also the main treatment targets. So hormone tablets and trastuzumab do not help, and chemotherapy, often with immunotherapy, is the main drug treatment. In the metaplastic type even chemotherapy works poorly.
+L The tumor behaves partly like a sarcoma. It is often large at diagnosis, but fewer lymph nodes are involved than the size suggests. It goes by blood, often to the lungs.
+D A High lymph node spread is wrong, because this tumor goes less often to nodes. Many nodes would fit invasive micropapillary carcinoma, which is famous for lymph vessel invasion.
+D B Better response to chemotherapy is wrong. A good response is more typical of the usual high-grade triple-negative or HER2-positive ductal cancer.
+D C Better prognosis is wrong. Good prognosis belongs to tubular, mucinous and pure cribriform carcinoma, which are usually ER positive.
+N Offer BRCA testing to patients with triple-negative cancer.
+N Exceptions exist: low-grade adenosquamous carcinoma is a metaplastic type with a good outcome.
+
+@pr-path4-p010-q28
+L When a cell copies DNA, it makes small mistakes. Mismatch repair proteins (MLH1, MSH2, MSH6, PMS2) correct them. Microsatellites are short repeats, such as CACACA, where mistakes are very common. If repair fails, the length of these repeats changes from cell to cell. This is microsatellite instability (MSI-high).
+L Many mutations make many strange proteins. T cells see these as foreign and enter the tumor. The tumor protects itself with PD-L1, which presses the "stop" button PD-1 on the T cell. A PD-1 inhibitor (pembrolizumab, nivolumab) covers this button, and the T cells attack again. So more mutations often mean a better response.
+L The main harm follows from the same mechanism: free T cells can attack normal organs. Watch for colitis, pneumonitis, hepatitis and thyroid disease.
+D A Methotrexate blocks dihydrofolate reductase and so stops DNA production in fast-dividing cells. MSI does not predict its effect. It would be right for choriocarcinoma, leukemia or rheumatoid arthritis.
+N MSI-high tumors: colon (often right side), endometrium, stomach. Test with immunostains for the four proteins, or by PCR.
+N Lost MLH1 may be sporadic (methylation, BRAF mutation) or Lynch syndrome. Loss of MSH2 strongly suggests Lynch syndrome.
+
+@pr-path4-p078-q63
+L In DIC (disseminated intravascular coagulation), thrombin is made everywhere in the small vessels. Thrombin does two things: it changes fibrinogen to fibrin, and it activates platelets. Both are caught in thousands of small clots. The marrow cannot replace platelets so quickly, so the count falls.
+L Look at the trend, not only at one number. A count that falls from 350 to 160 x10^9/L in one day is still inside the normal range (150-400), but it is a warning in a patient with sepsis.
+L The full pattern shows what is used and what is made. Used: platelets, fibrinogen and factors, so PT and PTT become long. Made: D-dimer, because plasmin cuts the fibrin. A normal D-dimer makes acute DIC very unlikely.
+D A A high count is a reaction to inflammation, iron deficiency or a marrow disease. It can hide early use of platelets, but it is not the usual finding.
+D C A normal count can occur in slow, chronic DIC, for example with cancer, because the marrow has time to replace platelets. It is not the usual pattern.
+D D Hemoglobin does not rise. It falls because of bleeding and because fibrin threads cut the red cells. A rise would suggest dehydration.
+N Fibrinogen rises in infection, so a "normal" value in sepsis may already mean loss.
+N Treat the cause. Give platelets and plasma mainly for bleeding.
+
+@pr-path4-p069-q36
+L Each time thyroid hormone is a little low, TSH rises and the follicular cells multiply. When the need is less, the cells rest, become flat, and colloid fills the follicles (involution). This cycle repeats for years. Not all cells answer in the same way: some groups grow faster and form nodules. Vessels around them are stretched and bleed, and scars and calcium follow.
+L So the first driver is TSH stimulation, even if the TSH in the blood is normal when you measure it. A slightly larger gland has already corrected the hormone level.
+L Later, some nodules get mutations in the TSH receptor and work without TSH. Now the patient can become hyperthyroid, and TSH falls. This is toxic multinodular goiter.
+D A Iodine deficiency is the most important cause in the world, so "no role" is wrong. Without iodine, hormone falls and TSH rises.
+D B Involution is only one phase of the cycle. Alone it makes the gland quiet, not larger. A diffuse colloid goiter shows this phase.
+D C Hormone excess is not always present. Most patients are euthyroid. "Always" would not fit even toxic goiter, which develops only in a minority.
+N Exam habit: words such as "always" and "no role" are usually wrong.
+N Work-up: TSH first, then ultrasound. Do fine needle aspiration for a suspicious or dominant cold nodule. Iodine contrast can start hyperthyroidism in these patients.
+
+@pr-path4-p041-q1
+L The name "intrinsic" means that everything needed is already inside the blood. In the test tube, a negatively charged surface (silica or kaolin) starts factor XII. XII activates XI, XI activates IX, and IX with its helper VIII activates X. Then the common part follows: X, V, prothrombin, fibrinogen. The normal time is about 25-35 seconds.
+L In the body, clotting begins with tissue factor and factor VII. The intrinsic factors make the signal stronger. This explains a strange fact: a lack of factor XII gives a very long PTT but no bleeding. A lack of VIII or IX gives serious bleeding.
+L Use the PTT for hemophilia A and B, for unfractionated heparin, and as a clue to lupus anticoagulant. The last one gives a long PTT but causes clots, not bleeding.
+D B The extrinsic pathway is tissue factor with factor VII. It is measured by PT, also written as INR for patients on warfarin.
+D C The common pathway is part of both PT and PTT, so neither test is special for it. Suspect it when both are long.
+D D Primary hemostasis is the work of platelets and von Willebrand factor. Check the platelet count and platelet function.
+N Memory aid: PTT = "Play Table Tennis" inside, so intrinsic. PT = "Play Tennis" outside, so extrinsic.
+N In von Willebrand disease PTT may be a little long, because this factor protects factor VIII.
+K PTT also covers the common pathway; the intended key (intrinsic) is standard.
+
+@pr-path4-p069-q34
+L Hashimoto thyroiditis is one process with several pictures. T cells attack the follicles, and B cells build germinal centers inside the gland. The follicles become small. The follicular cells that remain are under stress and fill with mitochondria. They become large, pink and granular: Hurthle cells. This change of one mature cell type into another is metaplasia. It is not cancer.
+L Learn the four kinds of thyroiditis by one word each. Hashimoto: lymphocytes. De Quervain: granuloma. Riedel: fibrosis. Acute bacterial: neutrophils and pus.
+L Then use pain as a second filter. De Quervain and bacterial disease hurt. Hashimoto and Riedel do not.
+D A Painful enlargement points to de Quervain thyroiditis after a viral illness, or to a bacterial infection with high fever and red skin.
+D C A granulomatous reaction with giant cells around colloid is de Quervain thyroiditis. The patient recovers in weeks to months.
+D D Extensive fibrosis that enters the neck muscles is Riedel thyroiditis. The gland is hard like stone and may press on the trachea. In Hashimoto disease fibrosis stays inside the capsule.
+N Typical patient: woman of 45-65 years with a firm, painless goiter, high TSH and anti-TPO antibodies.
+N Risk to remember: thyroid B-cell lymphoma. Hashimoto disease is also linked to other autoimmune diseases, such as type 1 diabetes.
+
+@pr-path4-p004-q4
+C Prolonged PT (normal about 11-13.5 s) | The fault is in factor VII or in the common pathway.
+C Normal PTT (normal about 25-35 s) | The common pathway works, because PTT also needs it. Only factor VII remains.
+C Corrected by a mixing study | Normal plasma brought the missing factor. So this is a lack, not an inhibitor.
+L A mixing study puts equal parts of patient plasma and normal plasma together. Think of a patient with 0% of a factor. Normal plasma has 100%, so the mixture has 50%. About 30-40% is enough for a normal clotting time, so the test becomes normal.
+L If the patient has an antibody against the factor (an inhibitor), it also blocks the factor in the normal plasma. The time stays long.
+L So the laboratory gives two answers. The pair PT and PTT tells where the fault is. The mixing study tells what kind it is: missing or blocked.
+D A Factor VIII is in the intrinsic pathway. PTT would be long and PT normal, as in hemophilia A.
+D B Factor II is in the common pathway, so both PT and PTT would be long. Thrombin time would be normal.
+N Common reasons for low factor VII: early warfarin, early vitamin K deficiency, early liver disease. Inherited lack is rare and autosomal recessive.
+N Warfarin blocks vitamin K factors II, VII, IX and X, and also proteins C and S. Factor VII falls first, but full protection needs about 5 days.
 
