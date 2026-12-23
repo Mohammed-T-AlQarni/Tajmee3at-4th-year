@@ -70,7 +70,7 @@
   },
   {
    "n": 3,
-   "stem": "A 4-week-old boy with bilateral hydronephrosis has been stabilised, and his urine culture is clean. Micturating cystourethrogram shows an irregular bladder, a raised bladder neck, and a dilated proximal urethra that ends suddenly at a thin membrane. What is the definitive treatment?",
+   "stem": "A 4-week-old boy with bilateral hydronephrosis has been stabilised with a catheter, and his urine culture is clean. His micturating cystourethrogram, taken while he passes urine, is shown (side view). What is the definitive treatment?",
    "correct": "Cystoscopic ablation of the obstruction",
    "wrong": [
     {
@@ -86,7 +86,7 @@
      "why": "Meatotomy treats meatal stenosis, usually in a circumcised boy."
     }
    ],
-   "why": "A dilated proximal (posterior) urethra above a membrane is the MCUG picture of posterior urethral valves. Reflux is also seen in at least half of the patients. The valves are cut through a cystoscope so that they lie flat against the urethral wall during voiding.",
+   "why": "The picture shows a wide, balloon-like proximal (posterior) urethra (long arrow) below the bladder. It ends suddenly, and the urethra beyond is thin (short arrow). This is the picture of posterior urethral valves; reflux is also seen in at least half of the patients. The valves are cut through a cystoscope so that they lie flat against the urethral wall during voiding.",
    "key": "PUV on MCUG: dilated posterior urethra ± VUR; treatment = cystoscopic valve ablation.",
    "slides": [
     71,
@@ -98,7 +98,19 @@
     "b12-p168c",
     "b12-p168a-3"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s071a",
+     "cap": "Micturating cystourethrogram, side view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s066a",
+     "cap": "Drawing: the valves lie below the verumontanum"
+    }
+   ]
   },
   {
    "n": 4,
@@ -273,7 +285,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s031a",
+     "cap": "Pelviureteric junction obstruction: wide pelvis, normal ureter"
+    }
+   ]
   },
   {
    "n": 10,
@@ -337,7 +355,7 @@
   },
   {
    "n": 12,
-   "stem": "A 3-year-old girl has had two febrile urinary infections. Voiding cystourethrogram shows contrast passing up the left ureter to the renal pelvis, without dilatation. Her kidneys are normal on ultrasound, and there is no bladder outlet obstruction. What is the most appropriate initial management?",
+   "stem": "A 3-year-old girl has had two febrile urinary infections. Ultrasound of her kidneys is normal, and there is no bladder outlet obstruction. Her voiding cystourethrogram is shown (contrast is black). What is the most appropriate initial management?",
    "correct": "Prophylactic antibiotics and follow-up",
    "wrong": [
     {
@@ -353,7 +371,7 @@
      "why": "Untreated reflux with infection can lead to pyelonephritis, renal damage and hypertension."
     }
    ],
-   "why": "Contrast rising from the bladder to the kidney is vesicoureteral reflux, and without dilatation it is low grade. The aim is to protect the kidneys by keeping the urine sterile with prophylactic antibiotics. Many children outgrow it; the others need endoscopic injection or re-implantation.",
+   "why": "The picture shows contrast in the bladder and also in one ureter up to the renal pelvis and calyces, without dilatation. This is vesicoureteral reflux grade II, a low grade. The aim is to protect the kidneys by keeping the urine sterile with prophylactic antibiotics. Many children outgrow it; the others need endoscopic injection or re-implantation.",
    "key": "VUR: diagnose by VCUG, keep the urine sterile, wait for resolution, operate if it persists or complicates.",
    "slides": [
     55,
@@ -363,11 +381,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "Newer guidelines are more selective: in low-grade reflux, prophylaxis may be left out in some children. After febrile infections, prophylaxis with follow-up remains accepted."
+   "note": "Newer guidelines are more selective: in low-grade reflux, prophylaxis may be left out in some children. After febrile infections, prophylaxis with follow-up remains accepted.",
+   "pics": [
+    {
+     "f": "s056a",
+     "cap": "Voiding cystourethrogram"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 30-year-old man has a CT after a minor accident. It shows both kidneys lower than normal and joined at their lower poles by an isthmus in front of the aorta. He has no symptoms. Which structure usually stops the ascent of this type of kidney?",
+   "stem": "A 30-year-old man has a CT after a minor accident. He has no symptoms. The coronal CT with contrast is shown. Which structure usually stops the ascent of this type of kidney?",
    "correct": "Inferior mesenteric artery",
    "wrong": [
     {
@@ -383,7 +407,7 @@
      "why": "This is the remnant of the urachus and is not related to renal ascent."
     }
    ],
-   "why": "Kidneys fused at the lower poles form a horseshoe kidney, the most common renal fusion defect (about 1 in 500). During ascent the isthmus is held by the root of the inferior mesenteric artery. Most patients have no symptoms, but UTI, stones, PUJ obstruction and reflux are more common.",
+   "why": "The CT shows both kidneys lower than normal and joined at their lower poles by an isthmus in front of the great vessels: a horseshoe kidney. It is the most common renal fusion defect (about 1 in 500). During ascent the isthmus is held by the root of the inferior mesenteric artery. Most patients have no symptoms, but UTI, stones, PUJ obstruction and reflux are more common.",
    "key": "Horseshoe kidney: fused lower poles, stopped by the IMA; usually silent.",
    "slides": [
     46,
@@ -393,11 +417,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "CT of the abdomen, coronal, with contrast"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 10-month-old girl has recurrent urinary infections and poor weight gain. Ultrasound shows a dilated left ureter and a thin-walled round cystic swelling inside the bladder at the left ureteric orifice. Cystogram shows a smooth filling defect at the same place. What is the most likely diagnosis?",
+   "stem": "A 10-month-old girl has recurrent urinary infections and poor weight gain. The left ureter is dilated. Ultrasound of her bladder is shown, and the arrow marks the abnormality. What is the most likely diagnosis?",
    "correct": "Ureterocele",
    "wrong": [
     {
@@ -413,7 +443,7 @@
      "why": "Valves obstruct the posterior urethra in boys and cause bilateral dilatation."
     }
    ],
-   "why": "A ureterocele is a sac-like bulge of the distal ureter into the bladder. It comes from incomplete breakdown of Chwalla's membrane. Children often present with UTI, voiding obstruction or failure to thrive. If symptomatic, it can be punctured or incised endoscopically.",
+   "why": "The ultrasound shows a round, thin-walled sac with fluid inside, which bulges into the bladder at the ureteric orifice. This is a ureterocele, a sac-like bulge of the distal ureter. It comes from incomplete breakdown of Chwalla's membrane. Children often present with UTI, voiding obstruction or failure to thrive. If symptomatic, it can be punctured or incised endoscopically.",
    "key": "Cystic swelling in the bladder at the ureteric orifice + UTI in a child = ureterocele.",
    "slides": [
     61,
@@ -423,7 +453,19 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Ultrasound of the bladder"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s064a",
+     "cap": "Endoscopic incision of a ureterocele"
+    }
+   ]
   },
   {
    "n": 15,
@@ -452,7 +494,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s077a",
+     "cap": "The four types of urachal remnant"
+    }
+   ]
   },
   {
    "n": 16,
@@ -483,7 +531,79 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 17,
+   "stem": "A pregnant woman has an ultrasound at 28 weeks. The fetus is male, and both of his kidneys are dilated. The fetal bladder and its outlet are shown (the outlet is at the upper left). What is the most likely cause of the dilated kidneys?",
+   "correct": "Posterior urethral valves",
+   "wrong": [
+    {
+     "t": "Bilateral PUJ obstruction",
+     "why": "The block is above the bladder, so the bladder and the urethra look normal."
+    },
+    {
+     "t": "Bilateral UVJ obstruction",
+     "why": "Both ureters are wide, but the bladder outlet is not dilated."
+    },
+    {
+     "t": "Bladder exstrophy complex",
+     "why": "The bladder is open on the abdominal wall, so no filled bladder is seen."
+    }
+   ],
+   "why": "The ultrasound shows a large, round bladder with a dilated posterior urethra that opens from it: the keyhole sign. The block is therefore below the bladder. In a male fetus with bilateral hydronephrosis this suggests posterior urethral valves. Low amniotic fluid would add the risk of small lungs.",
+   "key": "Male fetus + bilateral hydronephrosis + big bladder with keyhole outlet = posterior urethral valves.",
+   "slides": [
+    67,
+    70
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p168a-3",
+    "b12-p171a-30"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s067a",
+     "cap": "Antenatal ultrasound of the fetal bladder"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 2-year-old boy with repeated febrile urinary infections has a voiding cystourethrogram, which is shown (contrast is white). Which grade of vesicoureteral reflux does he have?",
+   "correct": "Grade V",
+   "wrong": [
+    {
+     "t": "Grade II",
+     "why": "Contrast reaches the pelvis and calyces, but nothing is dilated."
+    },
+    {
+     "t": "Grade III",
+     "why": "The ureter and pelvis are only mildly dilated, with slightly blunted calyces."
+    },
+    {
+     "t": "Grade I",
+     "why": "Contrast goes into the ureter only and does not reach the kidney."
+    }
+   ],
+   "why": "The picture shows a very wide, tortuous ureter and grossly dilated pelvis and calyces, and the normal shape of the calyces is lost. This is grade V, the most severe reflux. High grades are less likely to resolve and carry a higher risk of kidney damage, so surgical correction is needed more often.",
+   "key": "VUR: I ureter only, II to pelvis without dilatation, III mild, IV moderate, V gross dilatation with tortuous ureter.",
+   "slides": [
+    55,
+    56,
+    57
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s057a",
+     "cap": "Voiding cystourethrogram"
+    }
+   ]
   }
  ],
- "max_n": 16
+ "max_n": 18
 }

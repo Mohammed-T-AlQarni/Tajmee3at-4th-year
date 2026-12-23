@@ -24,8 +24,10 @@ Tajme3at is a quiz website for 4th-year medical students. It is one page plus da
 
 Steps for each lecture: write (`ailec/out/<id>.json`), blind check by a different agent (`ailec/check/<id>.json`), publish.
 
-## 2b. The current job: slide pictures in the AI questions
+## 2b. Slide pictures in the AI questions (finished for all 152 lectures)
 The owner confirmed that the doctors agreed to show pictures from their slides on the site. Pictures come from the slides ONLY, never from the web. All 152 lectures are included: Radiology and Pathology first, then every clinical lecture with useful pictures. Questions may be added, rewritten or deleted for this.
+- Stock-photo pictures (Shutterstock, Adobe Stock, Science Photo Library, Dreamstime) were left out on purpose; small credits of universities or textbooks stay.
+- The bundles are about 90 MB together: publish them to the artifact in two calls (at most 64 MB each).
 - Rules: `ailec/PICS.md` (writers) and `ailec/PICCHECK.md` (checkers). Tool: `ailec/pics.py`.
 - A finished lecture has `ailec/picdone/<id>.json`; a checked one has `ailec/piccheck/<id>.json`.
 - `status.py` prints what is left and ready prompts for this job too.

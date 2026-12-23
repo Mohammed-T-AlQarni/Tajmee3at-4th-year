@@ -132,7 +132,7 @@
   },
   {
    "n": 5,
-   "stem": "A 48-year-old man fell from a ladder. Ribs 4 to 7 on the right are each broken in two places. During inspiration, this part of the chest wall moves inwards while the rest moves outwards. What is the diagnosis?",
+   "stem": "A 48-year-old man fell from a ladder onto his right side. He breathes fast and has severe pain. Air entry is equal on both sides. The drawing shows his rib injury; the black pieces of rib are broken away from the rest at both ends. What is the diagnosis?",
    "correct": "Flail chest",
    "wrong": [
     {
@@ -148,7 +148,7 @@
      "why": "The side would be hyper-resonant and hardly moving, with a shifted trachea."
     }
    ],
-   "why": "Several neighboring ribs are each broken in two places, so a segment floats free. It moves opposite to the rest of the chest, which is called paradoxical movement.",
+   "why": "The drawing shows several neighboring ribs, each broken in two places, so a segment of the chest wall floats free. It moves opposite to the rest of the chest: inwards during inspiration and outwards during expiration. This is called paradoxical movement, and the diagnosis is flail chest.",
    "key": "Paradoxical chest wall movement = flail chest.",
    "slides": [
     41
@@ -159,7 +159,13 @@
     "b12-p014a-65",
     "sh-thoracic-surgery-05"
    ],
-   "note": "The slide defines flail chest as 3 or more consecutive ribs broken in 2 or more places. ATLS and the past exam question use 2 or more adjacent ribs."
+   "note": "The slide defines flail chest as 3 or more consecutive ribs broken in 2 or more places. ATLS and the past exam question use 2 or more adjacent ribs.",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Drawing of the rib cage"
+    }
+   ]
   },
   {
    "n": 6,
@@ -254,7 +260,7 @@
   },
   {
    "n": 9,
-   "stem": "A 34-year-old driver hits a wall at high speed. Chest X-ray shows a mediastinum 10 cm wide, loss of the aortic knob, a nasogastric tube shifted to the right and a left apical cap. Where is the aorta most often torn in this mechanism?",
+   "stem": "A 34-year-old driver hits a wall at high speed. He is pale and complains of pain between the shoulder blades. His chest X-ray is shown. Where is the main injury most often found after this mechanism?",
    "correct": "Just distal to the left subclavian",
    "wrong": [
     {
@@ -270,7 +276,7 @@
      "why": "The aorta is rarely torn here by sudden deceleration."
     }
    ],
-   "why": "The X-ray signs point to a great vessel injury. In sudden deceleration the mobile arch moves forward while the descending aorta is fixed to the spine. The wall tears at the junction, the isthmus, just beyond the left subclavian artery.",
+   "why": "The chest X-ray shows a wide mediastinum, and the normal outline of the aortic knob is lost. These signs point to a tear of the aorta. In sudden deceleration the mobile arch moves forward while the descending aorta is fixed to the spine. The wall tears at the junction, the isthmus, just beyond the left subclavian artery.",
    "key": "Deceleration + wide mediastinum = aortic tear at the isthmus, distal to the left subclavian.",
    "slides": [
     11,
@@ -284,11 +290,23 @@
     "b12-p255b",
     "pr-rad1-p037-q29"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Chest X-ray, front view"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s060a",
+     "cap": "Aortogram: the usual site is just beyond the left subclavian artery"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "After a 3-metre fall, a 41-year-old man has multiple left rib fractures. BP is 80/50 mmHg and HR 128. The left chest is dull to percussion with absent breath sounds. The neck veins are flat. What is the most likely diagnosis?",
+   "stem": "After a 3-metre fall, a 41-year-old man has multiple left rib fractures. BP is 80/50 mmHg and HR 128. The neck veins are flat. His chest X-ray, taken in the sitting position, is shown. What is the most likely diagnosis?",
    "correct": "Massive hemothorax",
    "wrong": [
     {
@@ -304,7 +322,7 @@
      "why": "This gives hypoxia with patchy opacity; it does not usually cause this level of shock with a dull side."
     }
    ],
-   "why": "Shock with a dull, silent side means that the pleural space is full of blood. Flat neck veins fit with blood loss. The first treatment is a chest tube with resuscitation, and massive bleeding needs emergency thoracotomy.",
+   "why": "The chest X-ray shows that the whole left side is white, and the left diaphragm and heart border cannot be seen. Fluid fills the pleural space. With shock and flat neck veins after trauma this is a massive hemothorax. The chest would be dull with absent breath sounds. The first treatment is a chest tube with resuscitation, and massive bleeding needs emergency thoracotomy.",
    "key": "Shock + absent breath sounds: dull = hemothorax, hyper-resonant = tension pneumothorax.",
    "slides": [
     21,
@@ -317,7 +335,19 @@
     "b12-p026a-20",
     "b12-p037c-30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "Chest X-ray, front view, sitting"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s036a",
+     "cap": "CT of a left hemothorax: blood fills the left pleural space"
+    }
+   ]
   },
   {
    "n": 11,
@@ -377,11 +407,21 @@
     "b12-p008b-83",
     "b12-p008c-58"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s073a",
+     "cap": "Thoracoabdominal incision"
+    },
+    {
+     "f": "s072a",
+     "cap": "View through it: lung above, diaphragm, spleen below"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 31-year-old man with a gunshot wound that crossed the chest has a cardiac arrest in the emergency room. The surgeon needs fast access to both pleural cavities and the heart, and cuts through both anterolateral chest walls and across the sternum. What is this incision called?",
+   "stem": "A 31-year-old man with a gunshot wound that crossed the chest has a cardiac arrest in the emergency room. The surgeon needs fast access to both pleural cavities and the heart. The dotted line in the drawing shows the cut. What is this incision called?",
    "correct": "Clamshell thoracotomy",
    "wrong": [
     {
@@ -397,7 +437,7 @@
      "why": "The cut runs along the sternum from top to bottom and not across it."
     }
    ],
-   "why": "Two anterolateral thoracotomies joined across the sternum make the clamshell, or bilateral anterolateral, incision. It opens like a shell and shows both lungs, the heart and the great vessels.",
+   "why": "The drawing shows a cut below both nipples that also crosses the sternum. Two anterolateral thoracotomies joined across the sternum make the clamshell, or bilateral anterolateral, incision. It opens like a shell and shows both lungs, the heart and the great vessels.",
    "key": "Bilateral anterolateral thoracotomy across the sternum = clamshell.",
    "slides": [
     67,
@@ -408,7 +448,13 @@
     "b12-p032a",
     "b12-p033a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "Drawing of the incision"
+    }
+   ]
   },
   {
    "n": 14,
@@ -440,7 +486,13 @@
    "past": [
     "b12-p034d"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s082a",
+     "cap": "The clamp passes over the top of the rib; the vessels and nerve lie under each rib"
+    }
+   ]
   },
   {
    "n": 15,
@@ -556,7 +608,123 @@
     "f1-p070a"
    ],
    "note": ""
+  },
+  {
+   "n": 19,
+   "stem": "A 26-year-old man is breathless after a chest injury. HR is 128 and BP 90/60 mmHg. A chest X-ray had already been taken in the ambulance bay and is shown. What does it show?",
+   "correct": "Left tension pneumothorax",
+   "wrong": [
+    {
+     "t": "Left simple pneumothorax",
+     "why": "In a simple pneumothorax the mediastinum stays central and the diaphragm keeps its normal dome."
+    },
+    {
+     "t": "Left massive hemothorax",
+     "why": "Blood makes the side white with a lost diaphragm; here the left side is black."
+    },
+    {
+     "t": "Right lung total collapse",
+     "why": "The right lung shows normal vessels; the collapsed lung is the left one, near the hilum."
+    }
+   ],
+   "why": "The left side is black with no lung markings, and the collapsed lung is seen as a small shadow at the hilum. The left diaphragm is pushed down, and the heart and trachea are shifted to the right. This is a tension pneumothorax. Treat with a needle at once and then a chest tube; never wait for an X-ray if the clinical picture is clear.",
+   "key": "X-ray: black side without markings + mediastinum pushed away + low flat diaphragm = tension pneumothorax.",
+   "slides": [
+    21,
+    22,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "f1-p072a",
+    "b12-p035b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Chest X-ray, front view"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 30-year-old man was stabbed in the right side of the chest. He is stable. A CT of the chest is shown (lung window; his right side is on the left of the picture). What will most likely be found when his right chest wall is palpated?",
+   "correct": "Crackling under the skin",
+   "wrong": [
+    {
+     "t": "Pulsating soft swelling",
+     "why": "This would be a false aneurysm of an artery; the CT shows air and no such swelling."
+    },
+    {
+     "t": "Free moving rib segment",
+     "why": "This is flail chest, with several ribs each broken in two places; no such fractures are seen."
+    },
+    {
+     "t": "Hard swelling of the bone",
+     "why": "The ribs keep a normal shape here; the change is in the soft tissue around them."
+    }
+   ],
+   "why": "The CT shows a black area without vessels in front of the right lung: a right pneumothorax. There are also black streaks between the muscles of the right chest wall. This is surgical (subcutaneous) emphysema: air has passed from the lung or the wound into the tissues. It feels like crackling (crepitus) under the fingers.",
+   "key": "Black streaks in the chest wall on X-ray or CT = surgical (subcutaneous) emphysema: crepitus on palpation.",
+   "slides": [
+    29,
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p017a"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "CT of the chest, axial, lung window"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 38-year-old man has had shortness of breath for a year. He was in a serious car collision three years ago. He has no fever or cough. His chest X-ray and a CT at the level of the heart are shown. What is the most likely diagnosis?",
+   "correct": "Old rupture of the right diaphragm",
+   "wrong": [
+    {
+     "t": "Clotted blood in the right pleura",
+     "why": "A clotted hemothorax lies along the chest wall and does not contain bowel gas."
+    },
+    {
+     "t": "Collapse of the right lower lobe",
+     "why": "Collapse pulls the heart to the same side and leaves a small shadow, not a large solid mass."
+    },
+    {
+     "t": "Infected fluid in the right pleura",
+     "why": "Empyema gives fever and shows fluid, which is darker than solid organs on CT."
+    }
+   ],
+   "why": "The X-ray shows that the right lower chest is white, with a high dome-shaped upper border. The CT, at the level of the heart, shows a large solid organ and a loop with gas and stool on the right side: the liver and the colon are in the chest. The right diaphragm was torn in the accident, and the injury stayed silent. This is the latent phase, which can last for years.",
+   "key": "Abdominal organs in the chest after old trauma = missed diaphragmatic rupture (latent phase, then obstruction).",
+   "slides": [
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Chest X-ray, front view"
+    },
+    {
+     "f": "s064a",
+     "cap": "CT at the level of the heart, axial"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 21
 }

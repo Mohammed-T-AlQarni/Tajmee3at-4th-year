@@ -62,7 +62,7 @@
   },
   {
    "n": 3,
-   "stem": "A 28-year-old man with low back pain also has pain at the back of both heels. There is swelling and tenderness exactly where the Achilles tendon joins the calcaneus. The ankle joints move freely. What is this finding called?",
+   "stem": "A 28-year-old man with low back pain also has pain when he stands on his toes. His heels are shown, and the arrow marks the place that is most tender. The ankle joints move freely. What is this finding called?",
    "correct": "Enthesitis",
    "wrong": [
     {
@@ -78,7 +78,7 @@
      "why": "This is inflammation of the joint lining, which would limit ankle movement."
     }
    ],
-   "why": "The enthesis is the place where a tendon or ligament joins the bone. Its inflammation at the heel is typical of spondyloarthritis, so entheses are part of the examination in a patient with back pain.",
+   "why": "The arrow marks swelling and redness where the Achilles tendon joins the calcaneus. The place where a tendon or ligament joins bone is the enthesis. Its inflammation at the heel is typical of spondyloarthritis, so entheses are part of the examination in a patient with back pain.",
    "key": "Enthesitis = tendon insertion; dactylitis = whole digit; bursitis = bursa.",
    "slides": [
     5,
@@ -89,11 +89,17 @@
    "past": [
     "b12-p215b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s063a",
+     "cap": "Both heels from behind"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 40-year-old man has swelling of several distal interphalangeal joints. His fingernails show many small pits and ridges. Which part of the examination is most likely to confirm the cause?",
+   "stem": "A 40-year-old man has swelling of several distal interphalangeal joints. One of his fingernails is shown, and others look the same. Which part of the examination is most likely to confirm the cause?",
    "correct": "Extensor elbows for scaly plaques",
    "wrong": [
     {
@@ -109,7 +115,7 @@
      "why": "This is the heliotrope rash of dermatomyositis, which affects muscle."
     }
    ],
-   "why": "Nail pitting with DIP arthritis suggests psoriatic arthritis. The elbows are inspected as part of the hand examination because psoriatic plaques and rheumatoid nodules are found there.",
+   "why": "The picture shows small pits in the surface of the nail. Nail pitting with DIP arthritis suggests psoriatic arthritis. The elbows are inspected as part of the hand examination because psoriatic plaques and rheumatoid nodules are found there.",
    "key": "Nail pitting + DIP arthritis: look at the elbows and scalp for psoriasis.",
    "slides": [
     32,
@@ -122,11 +128,23 @@
     "b12-p218a",
     "b12-p211a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s032a",
+     "cap": "Close-up of a fingernail"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s046b",
+     "cap": "Scaly plaques on the elbows"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 48-year-old woman finds it hard to climb stairs and to comb her hair. The hands show flat-topped, pink-purple papules directly over the PIP and MCP joints. What is the most likely diagnosis?",
+   "stem": "A 48-year-old woman finds it hard to climb stairs and to comb her hair. Her hand is shown. What is the most likely diagnosis?",
    "correct": "Dermatomyositis",
    "wrong": [
     {
@@ -142,7 +160,7 @@
      "why": "It gives scaly plaques and nail pitting, without proximal weakness."
     }
    ],
-   "why": "The papules are Gottron's papules, which lie over the PIP and MCP joints. Together with weakness of proximal muscles, they indicate dermatomyositis.",
+   "why": "The picture shows flat-topped, pink papules directly over the MCP and PIP joints: Gottron's papules. Together with weakness of proximal muscles, they indicate dermatomyositis.",
    "key": "Gottron's papules over MCP/PIP + proximal weakness = dermatomyositis.",
    "slides": [
     34,
@@ -152,11 +170,17 @@
    "past": [
     "b12-p212a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "The back of the hand"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 66-year-old woman has hard, bony swellings over the DIP and PIP joints and a square shape at the base of both thumbs. Morning stiffness lasts about 10 minutes. What is the most likely diagnosis?",
+   "stem": "A 66-year-old woman has pain in her hands at the end of the day. Morning stiffness lasts about 10 minutes, and ESR is normal. Her hands are shown. What is the most likely diagnosis?",
    "correct": "Osteoarthritis",
    "wrong": [
     {
@@ -172,7 +196,7 @@
      "why": "Tophi are irregular chalky deposits and are not lined up symmetrically over DIP and PIP joints."
     }
    ],
-   "why": "The hard swellings are Heberden's nodes at the DIP joints and Bouchard's nodes at the PIP joints. Squaring of the first carpometacarpal joint is also typical of osteoarthritis of the hand.",
+   "why": "The picture shows bony swellings at the ends of the fingers, over the DIP joints (Heberden's nodes). Nodes at the PIP joints are called Bouchard's nodes. With short stiffness and a normal ESR this is osteoarthritis. Squaring of the first carpometacarpal joint is also typical.",
    "key": "Heberden (DIP) + Bouchard (PIP) + square thumb base = osteoarthritis.",
    "slides": [
     36,
@@ -183,11 +207,23 @@
     "b12-p213d",
     "b12-p224a-45"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "The patient's hands"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s036a",
+     "cap": "Heberden's node (one arrow) and Bouchard's node (two arrows)"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 59-year-old woman with long-standing rheumatoid arthritis has a deformed ring finger. The PIP joint is fixed in flexion, and the DIP joint is hyperextended. What is this deformity called?",
+   "stem": "A 59-year-old woman with long-standing rheumatoid arthritis has a deformed finger that she cannot straighten. The hand is shown from the side. What is this deformity called?",
    "correct": "Boutonniere deformity",
    "wrong": [
     {
@@ -196,14 +232,14 @@
     },
     {
      "t": "Z-shaped deformity",
-     "why": "This affects the thumb, not the ring finger."
+     "why": "This affects the thumb, not the other fingers."
     },
     {
      "t": "Mallet finger deformity",
      "why": "Here only the DIP joint droops in flexion, usually after an injury of the extensor tendon."
     }
    ],
-   "why": "Boutonniere means that the PIP joint is flexed and pushes up like a button through a buttonhole, while the DIP joint is hyperextended. All three deformities in the lecture are typical of rheumatoid arthritis and not of osteoarthritis.",
+   "why": "The picture shows a finger with the PIP joint bent and pushed up, like a button through a buttonhole, while the DIP joint is extended. This is the boutonniere deformity. It is typical of rheumatoid arthritis and not of osteoarthritis.",
    "key": "Boutonniere = PIP flexed, DIP extended; swan neck = PIP extended, DIP flexed.",
    "slides": [
     38
@@ -213,11 +249,23 @@
     "b12-p213d",
     "b12-p219a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s038a",
+     "cap": "The hand from the side"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s038b",
+     "cap": "For comparison: swan neck deformity"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 45-year-old woman has fingers that turn white in the cold. The skin of her hands is tight and shiny, and the fingers cannot be fully straightened. There are many telangiectases and hard white deposits in the fingertips. What is the most likely diagnosis?",
+   "stem": "A 45-year-old woman has fingers that turn white in the cold. For two years she has not been able to straighten her fingers. The joints are not swollen. Her hands are shown. What is the most likely diagnosis?",
    "correct": "Systemic sclerosis",
    "wrong": [
     {
@@ -233,7 +281,7 @@
      "why": "It bends the fingers because of thick palmar fascia, without Raynaud's or telangiectases."
     }
    ],
-   "why": "Sclerodactyly, flexion contractures, telangiectases and calcinosis are the hand signs of systemic sclerosis. Raynaud's phenomenon is often the first symptom, so it is part of the rheumatology history.",
+   "why": "The picture shows tight, shiny skin with fixed bending of the fingers: sclerodactyly with flexion contractures. Telangiectases and calcinosis are other hand signs of systemic sclerosis. Raynaud's phenomenon is often the first symptom, so it is part of the rheumatology history.",
    "key": "Tight shiny fingers + Raynaud's + telangiectasia + calcinosis = systemic sclerosis.",
    "slides": [
     10,
@@ -246,7 +294,13 @@
     "b12-p222b",
     "b12-p200b-60"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "The patient's hands"
+    }
+   ]
   },
   {
    "n": 9,
@@ -277,30 +331,36 @@
   },
   {
    "n": 10,
-   "stem": "A 50-year-old woman with wrist synovitis wakes at night with numbness of the thumb, index and middle fingers. Which special test should be added to the hand examination?",
-   "correct": "Phalen's test (held flexion)",
+   "stem": "A 50-year-old woman with wrist synovitis wakes at night with numb fingers. The test shown is held for one minute and brings the numbness back. Which area should become numb if the test is positive?",
+   "correct": "Thumb, index and middle fingers",
    "wrong": [
     {
-     "t": "Patrick's (FABER) test of the hip",
-     "why": "FABER is for the hip and the sacroiliac joint."
+     "t": "Little finger and the inner palm",
+     "why": "This is the ulnar nerve area, which is compressed at the elbow or in Guyon's canal."
     },
     {
-     "t": "Modified Schober's test of the back",
-     "why": "Schober's test measures lumbar flexion in ankylosing spondylitis."
+     "t": "Back of the thumb and the wrist",
+     "why": "This is the area of the superficial radial nerve."
     },
     {
-     "t": "Bulge test for fluid in the knee",
-     "why": "This looks for a knee effusion and does not test a nerve."
+     "t": "Whole hand up to the mid forearm",
+     "why": "A glove pattern suggests polyneuropathy, not one nerve at the wrist."
     }
    ],
-   "why": "Night numbness in the median nerve area suggests carpal tunnel syndrome, which can be caused by wrist synovitis. Holding both wrists in full flexion reproduces the numbness. Tapping over the nerve at the wrist (Tinel's test) is the other special test shown.",
-   "key": "Numb thumb, index and middle finger at night: do Phalen's and Tinel's tests.",
+   "why": "The picture shows both wrists held in full flexion: Phalen's test. It presses the median nerve in the carpal tunnel, which can be narrowed by wrist synovitis. Tapping over the nerve at the wrist (Tinel's test) is the other special test.",
+   "key": "Phalen (wrist flexion) and Tinel (tapping): median nerve = thumb, index, middle finger.",
    "slides": [
     54
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s054a",
+     "cap": "Special test of the hand examination"
+    }
+   ]
   },
   {
    "n": 11,
@@ -393,7 +453,217 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 38-year-old carpet fitter has a soft, tender swelling at the tip of the elbow, shown in the picture. He can bend and straighten the elbow without pain inside the joint. What is the most likely diagnosis?",
+   "correct": "Olecranon bursitis",
+   "wrong": [
+    {
+     "t": "Rheumatoid nodule",
+     "why": "This is firm and painless and is not red. It needs years of seropositive RA."
+    },
+    {
+     "t": "Elbow synovitis",
+     "why": "This makes movement painful and gives swelling at the sides of the joint."
+    },
+    {
+     "t": "Triceps enthesitis",
+     "why": "The pain is at the tendon insertion, without a round sac of fluid."
+    }
+   ],
+   "why": "The picture shows a round, red swelling over the point of the elbow. The bursa lies between the skin and the olecranon, outside the joint, so joint movement is free. Bursitis is one of the basic terms to separate from arthritis and enthesitis.",
+   "key": "Swelling over the olecranon + free joint movement = bursitis, not arthritis.",
+   "slides": [
+    5
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 14,
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "The elbow from the side"
+    }
+   ]
+  },
+  {
+   "stem": "A 34-year-old man has joint pain, abdominal pain and a new rash on the legs. The spots can be felt, and they do not fade when pressed. The platelet count is normal. The rash is shown. What is the process behind it?",
+   "correct": "Inflammation of the small vessels",
+   "wrong": [
+    {
+     "t": "Low number of blood platelets",
+     "why": "This gives flat spots that cannot be felt, and here the count is normal."
+    },
+    {
+     "t": "Inflammation of subcutaneous fat",
+     "why": "This is erythema nodosum: large, tender, deep nodules on the shins."
+    },
+    {
+     "t": "Clotting in the large leg veins",
+     "why": "This gives a swollen, warm leg, not many small red-purple spots."
+    }
+   ],
+   "why": "The picture shows many small red-purple raised spots on the leg. Purpura that can be felt, with normal platelets, means blood leaking from inflamed small vessels in the skin. Systemic vasculitis is one of the less common causes of polyarthritis.",
+   "key": "Purpura you can feel + normal platelets = small-vessel vasculitis.",
+   "slides": [
+    13,
+    24
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 15,
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "The skin of the lower leg"
+    }
+   ]
+  },
+  {
+   "stem": "A 32-year-old woman with tiredness, joint aches and heavy periods is examined. One of her nails is shown, and all the others look the same. Which blood test is the most useful to explain this nail change?",
+   "correct": "Serum ferritin",
+   "wrong": [
+    {
+     "t": "Serum uric acid",
+     "why": "High uric acid causes gout, which does not change the shape of the nail."
+    },
+    {
+     "t": "Rheumatoid factor",
+     "why": "RA does not give this nail shape."
+    },
+    {
+     "t": "Creatine kinase",
+     "why": "This is raised in myositis, where the nail folds change and not the nail plate."
+    }
+   ],
+   "why": "The picture shows a nail that is hollow in the middle with raised edges, like a spoon: koilonychia. It is a sign of iron deficiency anemia, so ferritin is the best test. The nails are the first step of hand inspection.",
+   "key": "Spoon-shaped nail (koilonychia) = iron deficiency.",
+   "slides": [
+    30,
+    31
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p224b-60"
+   ],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Close-up of the thumbnail"
+    }
+   ]
+  },
+  {
+   "stem": "A 36-year-old woman says that her fingers change colour when she takes food from the freezer. Her hands during an attack are shown. Which connective tissue disease should be looked for first?",
+   "correct": "Systemic sclerosis",
+   "wrong": [
+    {
+     "t": "Psoriatic arthritis",
+     "why": "This affects DIP joints and nails and is not linked to colour change in the cold."
+    },
+    {
+     "t": "Ankylosing spondylitis",
+     "why": "This affects the spine and sacroiliac joints, not the finger arteries."
+    },
+    {
+     "t": "Reactive arthritis",
+     "why": "This follows a gut or urogenital infection and affects large leg joints."
+    }
+   ],
+   "why": "The picture shows sharply limited white fingers while the rest of the hand is pink: Raynaud's phenomenon. The small arteries close in the cold. It is often the first sign of systemic sclerosis, so ask about tight skin, swallowing and breathlessness.",
+   "key": "White fingers in the cold = Raynaud's: look for systemic sclerosis.",
+   "slides": [
+    10,
+    40,
+    41,
+    43
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p200b-60"
+   ],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "The patient's hands during an attack"
+    }
+   ]
+  },
+  {
+   "stem": "A 52-year-old woman has had tight skin of the fingers and Raynaud's phenomenon for 10 years. A hard white spot appeared at a fingertip, shown in the picture. What is it made of?",
+   "correct": "Calcium salts",
+   "wrong": [
+    {
+     "t": "Urate crystals",
+     "why": "Tophi look similar, but they come with gout and high uric acid, not with tight skin."
+    },
+    {
+     "t": "Cholesterol",
+     "why": "Xanthomas are yellow and lie over tendons or on the eyelids."
+    },
+    {
+     "t": "Dry pus",
+     "why": "An infected finger is red, hot and very painful."
+    }
+   ],
+   "why": "The picture shows a hard white-yellow deposit at the fingertip. In a patient with systemic sclerosis this is calcinosis: calcium salts in the skin. Sclerodactyly, telangiectases and flexion contractures are the other hand signs.",
+   "key": "Tight skin + white fingertip deposit = calcinosis of systemic sclerosis.",
+   "slides": [
+    40,
+    41
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s040b",
+     "cap": "Close-up of the fingers"
+    }
+   ]
+  },
+  {
+   "stem": "During a hand examination you ask a 61-year-old woman with deformed MCP joints to show her elbows. The left elbow is shown. The lump is firm and does not hurt. What does this finding tell you about her arthritis?",
+   "correct": "It is seropositive rheumatoid arthritis",
+   "wrong": [
+    {
+     "t": "It is long-standing nodal osteoarthritis",
+     "why": "The nodes of osteoarthritis are bony and lie at the DIP and PIP joints."
+    },
+    {
+     "t": "It is psoriatic arthritis with skin plaques",
+     "why": "A plaque is a flat, red, scaly area on the surface, not a lump under the skin."
+    },
+    {
+     "t": "It is gout with high serum urate",
+     "why": "Tophi can be at the elbow, but they are chalky and gout does not deform the MCPs in this way."
+    }
+   ],
+   "why": "The picture shows a lump under normal skin over the back of the elbow. A firm painless nodule at a pressure point, together with MCP deformity, is a rheumatoid nodule. It is found in patients with positive rheumatoid factor. This is why the elbows are part of the hand examination.",
+   "key": "Hand examination includes the elbows: nodules (RA) and plaques (psoriasis).",
+   "slides": [
+    39,
+    45,
+    46
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "The elbow and forearm"
+    }
+   ]
   }
  ],
- "max_n": 13
+ "max_n": 19
 }

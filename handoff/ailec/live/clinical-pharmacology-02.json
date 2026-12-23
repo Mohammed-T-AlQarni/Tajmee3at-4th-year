@@ -547,7 +547,49 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "past": [
+    "sh-clinical-pharmacology-12"
+   ],
+   "note": "",
+   "stem": "A 59-year-old man with resistant hypertension is given an extra diuretic. The drawing shows the nephron, and the numbers mark where four groups of diuretics act. His new drug acts at number 4. Which drug is it?",
+   "correct": "Spironolactone",
+   "wrong": [
+    {
+     "t": "Chlorthalidone",
+     "why": "This thiazide-type drug acts at number 3, on sodium and chloride in the distal convoluted tubule."
+    },
+    {
+     "t": "Acetazolamide",
+     "why": "This drug acts at number 1, on bicarbonate in the proximal tubule."
+    },
+    {
+     "t": "Furosemide",
+     "why": "This loop diuretic acts at number 2, in the ascending limb of the loop of Henle."
+    }
+   ],
+   "why": "Number 4 is in the collecting duct, where sodium is taken up and potassium and hydrogen are secreted. Potassium-sparing drugs act here, and spironolactone does so by blocking aldosterone. It is a common add-on in resistant hypertension, and potassium must be checked.",
+   "key": "Proximal = acetazolamide, loop = furosemide, distal = thiazide, collecting duct = K-sparing.",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Drawing of the nephron, drug names covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "The same drawing with the drug groups"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

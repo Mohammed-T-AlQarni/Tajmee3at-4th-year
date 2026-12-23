@@ -425,7 +425,41 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 15,
+   "past": [],
+   "note": "",
+   "stem": "A 46-year-old man is ventilated in intensive care. Part of his arterial blood gas printout is shown. You calculate the anion gap yourself with the formula that uses sodium but not potassium. What is his anion gap?",
+   "correct": "11 mmol/L",
+   "wrong": [
+    {
+     "t": "15 mmol/L",
+     "why": "This is the value on the printout; the machine also added potassium: 140 + 3.8 - (102 + 27)."
+    },
+    {
+     "t": "7 mmol/L",
+     "why": "This subtracts potassium as well, but it is not part of the formula."
+    },
+    {
+     "t": "38 mmol/L",
+     "why": "This is only sodium minus chloride; bicarbonate was forgotten."
+    }
+   ],
+   "why": "Read sodium 140, chloride 102 and bicarbonate 27 from the printout. The gap is 140 - (102 + 27) = 11 mmol/L, which is inside the usual 8-12 without potassium. The machine prints 15 because its formula includes potassium, so its reference range is also different (8-16).",
+   "key": "AG = Na - (Cl + HCO3), normal 8-12; check if the machine includes potassium.",
+   "slides": [
+    5,
+    16
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "f1s005a",
+     "cap": "Arterial blood gas printout"
+    }
+   ]
   }
  ],
- "max_n": 14
+ "max_n": 15
 }

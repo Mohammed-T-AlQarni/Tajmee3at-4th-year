@@ -617,7 +617,7 @@
    ]
   },
   {
-   "stem": "A 37-year-old worker hits his hand with a hammer. The X-ray of two fingers is shown. Which pattern does the fracture of the upper proximal phalanx have?",
+   "stem": "A 37-year-old worker hits his hand with a hammer. The X-ray of two fingers is shown. Look at the main fracture line of the upper proximal phalanx. Which pattern is it?",
    "correct": "Transverse",
    "wrong": [
     {
@@ -629,8 +629,8 @@
      "why": "The line would wind around the bone after a twisting injury."
     },
     {
-     "t": "Comminuted",
-     "why": "There would be more than two fragments."
+     "t": "Oblique",
+     "why": "The line would cross the shaft at a slope, not straight across."
     }
    ],
    "why": "The X-ray shows a line that crosses the shaft straight from one side to the other, with a shift of the fragments. This is a displaced transverse fracture, typical of a direct blow or bending force. In the lecture it is fixed with K-wires.",

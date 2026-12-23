@@ -34,7 +34,7 @@
   },
   {
    "n": 2,
-   "stem": "A 42-year-old teacher had a deep vein thrombosis of the left leg 3 years ago. He now has an open, shallow ulcer above the medial malleolus with brown skin around it. Duplex shows damaged valves in the femoral and popliteal veins. How are the clinical class and etiology described in CEAP?",
+   "stem": "A 42-year-old teacher had a deep vein thrombosis of the left leg 3 years ago. The skin above his medial malleolus is shown. Duplex shows damaged valves in the femoral and popliteal veins. How are the clinical class and etiology described in CEAP?",
    "correct": "C6, Es",
    "wrong": [
     {
@@ -50,10 +50,11 @@
      "why": "Both parts are wrong: the ulcer is active and the cause is post-thrombotic."
     }
    ],
-   "why": "An open (active) venous ulcer is C6, while a healed one is C5. Valve damage after deep vein thrombosis is a secondary cause, written Es. The old thrombosis in the history is the clue to the etiology.",
+   "why": "The picture shows an open ulcer with a crusted, necrotic floor and red-brown skin around it. An open (active) venous ulcer is C6, while a healed one is C5. Valve damage after deep vein thrombosis is a secondary cause, written Es. The old thrombosis in the history is the clue to the etiology.",
    "key": "C5 healed ulcer, C6 active ulcer. Es = after DVT, Ep = primary valve failure.",
    "slides": [
     13,
+    14,
     15
    ],
    "tag": "asked",
@@ -62,7 +63,13 @@
     "b4-p088b-4",
     "b4-p087b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Skin above the medial malleolus"
+    }
+   ]
   },
   {
    "n": 3,
@@ -154,7 +161,7 @@
   },
   {
    "n": 6,
-   "stem": "A 45-year-old barber has twisted, dilated veins on both legs with aching that is worse in the evening. She has never had a venous thrombosis and is not overweight. Her mother had no varicose veins. Which factor in her daily life is most likely to have contributed?",
+   "stem": "A 45-year-old barber has aching in both legs that is worse in the evening. The right leg is shown. The patient has never had a venous thrombosis, is not overweight, and has no family history of this problem. Which factor in daily life is most likely to have contributed?",
    "correct": "Long hours of standing",
    "wrong": [
     {
@@ -170,18 +177,25 @@
      "why": "Smoking is the main modifiable risk factor for arterial disease."
     }
    ],
-   "why": "Standing for long periods keeps a high column of pressure in the leg veins, and the calf pump is not working. This stretches the vein wall and makes the valves fail. Pain that is worse after standing and better with elevation fits venous disease.",
+   "why": "The picture shows dilated, twisted veins under the skin of the thigh and calf: varicose veins. Standing for long periods keeps a high column of pressure in the leg veins, and the calf pump is not working. This stretches the vein wall and makes the valves fail. Pain that is worse after standing and better with elevation fits venous disease.",
    "key": "Prolonged standing = varicose veins. Prolonged recumbency = DVT.",
    "slides": [
     22,
-    23
+    23,
+    25
    ],
    "tag": "asked",
    "past": [
     "b4-p086b-26",
     "b4-p086b-25"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s025a",
+     "cap": "Leg, standing"
+    }
+   ]
   },
   {
    "n": 7,
@@ -360,7 +374,7 @@
   },
   {
    "n": 13,
-   "stem": "A 35-year-old woman has swelling of the entire left leg. During duplex ultrasound of the left common femoral vein, the flow is flat and continuous and does not change with breathing. The vein itself is open and compressible, and the right side shows normal changes with breathing. What does this finding suggest?",
+   "stem": "A 35-year-old woman has swelling of the entire left leg. Duplex ultrasound of the common femoral veins is done during quiet breathing: A is the right side and B is the left side. The left femoral vein is open and compressible. What does the left tracing suggest?",
    "correct": "Obstruction of the iliac vein above",
    "wrong": [
     {
@@ -376,7 +390,7 @@
      "why": "The arterial supply does not decide the breathing pattern of venous flow."
     }
    ],
-   "why": "Normal flow in the femoral vein rises and falls with breathing, which shows that the veins above are open. When this variation is lost, the proximal veins are blocked. With an open femoral vein, the problem is in the iliac vein or higher.",
+   "why": "In A the flow rises and falls with breathing, which shows that the veins above are open. In B the flow is flat and continuous: the variation with breathing is lost, so the proximal veins are blocked. With an open femoral vein, the problem is in the iliac vein or higher.",
    "key": "Loss of respiratory variation in the femoral vein = proximal (iliac) obstruction.",
    "slides": [
     28,
@@ -384,7 +398,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "Duplex ultrasound of the common femoral veins: A right, B left"
+    }
+   ]
   },
   {
    "n": 14,
@@ -444,8 +464,120 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s037a",
+     "cap": "Endovenous ablation: the catheter goes up inside the vein and closes it while it is pulled back"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 63-year-old man with long-standing leg swelling shows the inner side of his ankle and foot, as in the picture. The skin has never been broken there. Which clinical class of the CEAP system does this sign represent?",
+   "correct": "C4c",
+   "wrong": [
+    {
+     "t": "C5",
+     "why": "C5 is a healed venous ulcer, which leaves a scar; his skin has never been broken."
+    },
+    {
+     "t": "C2",
+     "why": "C2 is varicose veins: bulging veins of 3 mm or more, not fine veins in a fan shape."
+    },
+    {
+     "t": "C3",
+     "why": "C3 is edema; swelling alone does not give this pattern of small veins."
+    }
+   ],
+   "why": "The picture shows many fine blue-red veins in a fan shape around the ankle and the edge of the foot. This is corona phlebectatica, or ankle flare. In CEAP it is class C4c, a sign of advanced venous disease that can come before an ulcer.",
+   "key": "Fan of fine veins around the ankle = corona phlebectatica = C4c.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013a",
+     "cap": "Ankle and foot, inner side"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 70-year-old woman has had varicose veins for 25 years. The skin around her ankle is shown. It is painful at times, but there is no open wound. What is the name of the white area?",
+   "correct": "Atrophie blanche",
+   "wrong": [
+    {
+     "t": "Corona phlebectatica",
+     "why": "This is a fan of fine blue-red veins around the ankle (C4c), not a white area."
+    },
+    {
+     "t": "Hyperpigmentation",
+     "why": "This is brown skin from hemosiderin (C4a), so it is darker than normal and not white."
+    },
+    {
+     "t": "Venous eczema",
+     "why": "This is red, itchy, scaly skin (C4a) and does not leave smooth white scars."
+    }
+   ],
+   "why": "The picture shows smooth, white, star-shaped scars with small red dots and red-brown skin around them. This is atrophie blanche, caused by loss of small skin vessels in long-standing venous hypertension. Together with lipodermatosclerosis it is CEAP class C4b, and the skin can easily ulcerate.",
+   "key": "White scar-like skin near the ankle in venous disease = atrophie blanche = C4b.",
+   "slides": [
+    13
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s013b",
+     "cap": "Skin around the ankle"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "The drawing shows a section through the calf of a 50-year-old woman with leg heaviness and swelling. The skin is on the left, muscle is red, veins are blue, and the arrows show the directions in which blood can flow. Which problem does the drawing show?",
+   "correct": "Valve failure in a perforating vein",
+   "wrong": [
+    {
+     "t": "Thrombosis inside the deep vein",
+     "why": "The deep vein on the right is open, with arrows of flow in it and no clot."
+    },
+    {
+     "t": "Pressure on the vein from outside",
+     "why": "No vein is pressed or narrowed; the superficial vein is wider than normal."
+    },
+    {
+     "t": "Abnormal shunt from a calf artery",
+     "why": "No artery is joined to the veins in this drawing."
+    }
+   ],
+   "why": "The short vein that crosses the muscle is a perforating vein. Its valve is damaged and stays open, so blood can pass back from the deep vein to the superficial vein. The superficial vein then becomes wide and its valves are forced apart. This is venous reflux, the usual cause of varicose veins and high venous pressure.",
+   "key": "Normal flow is superficial to deep; damaged perforator valves let blood flow back out = reflux.",
+   "slides": [
+    7,
+    8
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Section through the calf"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s008b",
+     "cap": "The same drawing with labels"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

@@ -101,7 +101,7 @@
   },
   {
    "n": 4,
-   "stem": "A 55-year-old man with alcohol dependence is admitted with a serum sodium of 106 mEq/L that had developed over weeks. After 24 hours of treatment it is 127 mEq/L. Four days later he cannot swallow or speak clearly, and all his limbs are weak. What has most likely happened?",
+   "stem": "A 55-year-old man with alcohol dependence is admitted with a serum sodium of 106 mEq/L that had developed over weeks. After 24 hours of treatment it is 127 mEq/L. Four days later he cannot swallow or speak clearly, and all his limbs are weak. The brain MRI is shown. What has most likely happened?",
    "correct": "Osmotic demyelination",
    "wrong": [
     {
@@ -117,7 +117,7 @@
      "why": "It causes ascending weakness after an infection and has no link with the rise in sodium."
     }
    ],
-   "why": "In chronic hyponatraemia the brain cells have adapted. His sodium rose by 21 mEq/L in one day, which pulled water out of the brain cells and damaged the myelin, mainly in the pons. The limit is 8-10 mmol/L per day and below 18 in 48 hours.",
+   "why": "The MRI shows a bright area in the middle of the pons: osmotic demyelination. In chronic hyponatraemia the brain cells have adapted. His sodium rose by 21 mEq/L in one day, which pulled water out of the brain cells and damaged the myelin. The limit is 8-10 mmol/L per day and below 18 in 48 hours.",
    "key": "Correct chronic hyponatraemia by no more than 8-10 mmol/L per day; too fast = osmotic demyelination.",
    "slides": [
     37,
@@ -125,16 +125,22 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s037b",
+     "cap": "Brain MRI, T2-weighted, axial"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 24-year-old woman has had food poisoning with diarrhoea and vomiting for 2 days and has been drinking plain water. BP is 88/56 mmHg, pulse is 118/min and her skin turgor is poor. Serum sodium is 126 mEq/L and urine sodium is 7 mEq/L. She is alert. What is the best treatment?",
+   "stem": "A 24-year-old woman has had food poisoning with diarrhoea and vomiting for 2 days and has been drinking plain water. Pulse is 118/min. The skin on the back of her hand is pulled up and released, as shown (left, then right). Serum sodium is 126 mEq/L and urine sodium is 7 mEq/L. She is alert. What is the best treatment?",
    "correct": "Isotonic 0.9% saline",
    "wrong": [
     {
      "t": "Oral fluid restriction",
-     "why": "It is for SIADH and hypervolaemic states. It would worsen her shock."
+     "why": "It is for SIADH and hypervolaemic states. It would make her volume loss worse."
     },
     {
      "t": "Intravenous furosemide",
@@ -145,7 +151,7 @@
      "why": "It is for seizures, coma or other severe symptoms. She is alert."
     }
    ],
-   "why": "Low blood pressure, fast pulse and poor turgor show hypovolaemia. A urine sodium below 10 shows that the loss is outside the kidney. Isotonic fluid restores volume, which switches off ADH and lets the kidney excrete the extra water.",
+   "why": "In the right picture the skin stays up as a fold after it is released: decreased skin turgor, a sign of hypovolaemia. A urine sodium below 10 shows that the loss is outside the kidney. Isotonic fluid restores volume, which switches off ADH and lets the kidney excrete the extra water.",
    "key": "Hypovolaemic hyponatraemia: gut loss has urine Na <10; treat with isotonic saline.",
    "slides": [
     29,
@@ -157,7 +163,13 @@
    "past": [
     "b12-p051b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s029a",
+     "cap": "Bedside skin test: during (left) and after (right)"
+    }
+   ]
   },
   {
    "n": 6,
@@ -463,7 +475,41 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "past": [],
+   "note": "",
+   "stem": "A 28-year-old woman ran a marathon and drank large amounts of water. She is confused, vomits and then has a seizure. Serum sodium is 116 mEq/L. The brain CT is shown. Which change in the brain explains her symptoms?",
+   "correct": "Swelling of the cells by entry of water",
+   "wrong": [
+    {
+     "t": "Shrinking of the cells by loss of water",
+     "why": "This happens in hypernatraemia, when plasma osmolality is high."
+    },
+    {
+     "t": "Loss of the myelin sheaths in the pons",
+     "why": "This is osmotic demyelination, days after a sodium that was corrected too fast."
+    },
+    {
+     "t": "Bleeding between the brain and the skull",
+     "why": "Fresh blood would be a white collection at the edge of the brain."
+    }
+   ],
+   "why": "The CT shows a swollen brain: the grooves (sulci) and the ventricles have almost disappeared. When sodium falls fast, plasma osmolality is low and water enters the brain cells. This cerebral edema is the danger of acute hyponatraemia and needs a 3% saline bolus.",
+   "key": "Acute hyponatraemia = cerebral edema; too fast correction of chronic = osmotic demyelination.",
+   "slides": [
+    36,
+    37
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s037a",
+     "cap": "Brain CT without contrast, axial"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 16
 }

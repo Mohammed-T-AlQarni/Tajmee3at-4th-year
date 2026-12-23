@@ -2,5 +2,16 @@
  "checked": 6,
  "blind_correct": 6,
  "changed": [],
- "open": []
+ "open": [],
+ "strict_blind": {
+  "checked": 6,
+  "correct": 6,
+  "changed": [
+   {
+    "q": 10,
+    "problem": "cut-off line of another label at the top could be taken for the 'upper arrow'",
+    "fix": "s021a.jpg cropped so that only two arrows remain"
+   }
+  ]
+ }
 }

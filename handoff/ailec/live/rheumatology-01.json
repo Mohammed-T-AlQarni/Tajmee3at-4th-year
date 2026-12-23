@@ -69,7 +69,7 @@
   },
   {
    "n": 3,
-   "stem": "A 73-year-old woman has 3 weeks of new right-sided headache and pain in the jaw when chewing. This morning she suddenly lost part of the vision in her right eye. The right temporal artery is tender with a weak pulse, and ESR is 92 mm/h. What should be done first?",
+   "stem": "A 73-year-old woman has 3 weeks of new right-sided headache and pain in the jaw when chewing. This morning she suddenly lost part of the vision in her right eye. ESR is 92 mm/h. The side of her head looks like the drawing. What should be done first?",
    "correct": "Start high-dose corticosteroids",
    "wrong": [
     {
@@ -85,7 +85,7 @@
      "why": "Eye review is useful, but waiting for it leaves the arteritis untreated."
     }
    ],
-   "why": "New headache after 50, jaw claudication, sudden visual loss and high ESR point to giant cell arteritis. Corticosteroids are the initial treatment, and visual loss makes them urgent. The biopsy can be done after treatment has started.",
+   "why": "The drawing shows a swollen, winding temporal artery under the skin. With new headache after 50, jaw claudication, visual loss and high ESR this is giant cell arteritis. Corticosteroids are the initial treatment, and visual loss makes them urgent. The biopsy can be done after treatment has started.",
    "key": "Suspected GCA with visual symptoms: steroids first, biopsy after.",
    "slides": [
     11,
@@ -97,7 +97,13 @@
     "b12-p203b",
     "b12-p197a-123"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Drawing of the side of the head"
+    }
+   ]
   },
   {
    "n": 4,
@@ -191,7 +197,7 @@
   },
   {
    "n": 7,
-   "stem": "A 48-year-old man has lost 6 kg in 2 months. He now has a right foot drop, left testicular pain, livedo reticularis and a blood pressure of 168/102 mmHg. ANCA is negative and urine has no red cell casts. Which infection is most strongly linked to this vasculitis?",
+   "stem": "A 48-year-old man has lost 6 kg in 2 months. He has a right foot drop, abdominal pain after meals and a blood pressure of 168/102 mmHg. ANCA is negative. His mesenteric angiogram is shown. Which infection is most strongly linked to this disease?",
    "correct": "Hepatitis B virus",
    "wrong": [
     {
@@ -207,8 +213,8 @@
      "why": "CMV is not a classic cause of this medium-vessel vasculitis."
     }
    ],
-   "why": "Weight loss, mononeuritis, livedo, hypertension and testicular pain with negative ANCA fit polyarteritis nodosa. Before the 1990s hepatitis B was its main cause, and orchitis is more common in HBV-related disease.",
-   "key": "PAN: think hepatitis B, especially with testicular pain.",
+   "why": "The angiogram shows aneurysms (black arrow) and segments of narrowing in the medium-sized arteries. With weight loss, neuropathy, hypertension and negative ANCA this is polyarteritis nodosa. Before the 1990s hepatitis B was its main cause.",
+   "key": "PAN: aneurysms on the mesenteric angiogram, ANCA negative, think of hepatitis B.",
    "slides": [
     14,
     15,
@@ -220,7 +226,13 @@
     "b12-p202c",
     "b12-p197a-124"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Mesenteric angiogram"
+    }
+   ]
   },
   {
    "n": 8,
@@ -502,27 +514,27 @@
   },
   {
    "n": 17,
-   "stem": "A 62-year-old man has 3 weeks of breathlessness, hemoptysis and palpable purpura. He has no sinus disease and no asthma. Creatinine is 270 µmol/L (normal 60-110) and urine has red cell casts. Kidney biopsy shows necrotizing glomerulonephritis with few immune deposits and no granulomas. Which antibody is most likely?",
-   "correct": "MPO-ANCA (perinuclear pattern)",
+   "stem": "A 62-year-old man has 3 weeks of breathlessness, hemoptysis and purpura. Creatinine is 270 µmol/L (normal 60-110), and urine has red cell casts. Indirect immunofluorescence of his serum on neutrophils is shown. Which antigen is the most likely target of his antibody?",
+   "correct": "Myeloperoxidase (MPO)",
    "wrong": [
     {
-     "t": "PR3-ANCA (cytoplasmic pattern)",
-     "why": "PR3-ANCA goes mainly with GPA, where sinus disease and granulomas are expected."
+     "t": "Proteinase 3 (PR3)",
+     "why": "This gives the cytoplasmic pattern: granular stain over the whole cell, typical of GPA."
     },
     {
-     "t": "Anti-GBM (linear deposit pattern)",
-     "why": "Anti-GBM disease also bleeds into the lung, but the biopsy shows linear antibody deposits and purpura is not expected."
+     "t": "Double-stranded DNA",
+     "why": "This is the target in lupus. It is tested on other cells and gives a stain of the whole nucleus."
     },
     {
-     "t": "Anti-dsDNA (homogeneous pattern)",
-     "why": "Anti-dsDNA suggests lupus nephritis, which has many immune deposits in the kidney."
+     "t": "Basement membrane",
+     "why": "Anti-GBM antibody is seen as a line on the kidney biopsy, not on neutrophils."
     }
    ],
-   "why": "Lung hemorrhage, purpura and pauci-immune glomerulonephritis without granulomas, sinus disease or asthma fit microscopic polyangiitis. ANCA is positive in 60-80% of these patients, and it is mainly MPO-ANCA with a perinuclear pattern.",
-   "key": "MPA and EGPA = MPO/p-ANCA; GPA = PR3/c-ANCA. MPA has no granulomas.",
+   "why": "The picture shows a stain gathered around the lobes of the nucleus, with little stain in the rest of the cell: the perinuclear pattern (p-ANCA). Its main target is myeloperoxidase. Lung bleeding, purpura and glomerulonephritis with MPO-ANCA fit microscopic polyangiitis.",
+   "key": "p-ANCA (perinuclear) = MPO: MPA and EGPA. c-ANCA (cytoplasmic) = PR3: GPA.",
    "slides": [
     19,
-    21,
+    20,
     22
    ],
    "tag": "similar",
@@ -530,8 +542,169 @@
     "b12-p200b-57",
     "b12-p199a-129"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Indirect immunofluorescence on neutrophils"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020b",
+     "cap": "For comparison: the other pattern, cytoplasmic (c-ANCA)"
+    }
+   ]
+  },
+  {
+   "stem": "A 41-year-old man has hemoptysis, hematuria and a rising creatinine. Indirect immunofluorescence of his serum on neutrophils is shown. Which other finding is most likely in the disease linked to this pattern?",
+   "correct": "Destructive sinus disease",
+   "wrong": [
+    {
+     "t": "Asthma since adult age",
+     "why": "This suggests EGPA, which is mainly MPO-ANCA with the perinuclear pattern."
+    },
+    {
+     "t": "Weak pulse in one arm",
+     "why": "This is Takayasu arteritis, a large-vessel disease without ANCA."
+    },
+    {
+     "t": "Pain in the jaw on eating",
+     "why": "This is giant cell arteritis, a large-vessel disease without ANCA."
+    }
+   ],
+   "why": "The picture shows a granular stain spread through the cytoplasm of the neutrophils: the cytoplasmic pattern (c-ANCA), mainly directed at PR3. This goes with granulomatosis with polyangiitis, where crusting rhinitis, destructive sinusitis and saddle nose are common.",
+   "key": "c-ANCA / PR3 = GPA: nose and sinuses + lung + kidney.",
+   "slides": [
+    20,
+    21,
+    22
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p200b-58",
+    "b12-p199a-129"
+   ],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "Indirect immunofluorescence on neutrophils"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s020a",
+     "cap": "For comparison: the other pattern, perinuclear (p-ANCA)"
+    }
+   ]
+  },
+  {
+   "stem": "A 29-year-old woman has had fever, fatigue and weight loss for months. The drawing shows the disease of her aortic arch and its branches. Which finding is most likely on examination?",
+   "correct": "Unequal blood pressure in the arms",
+   "wrong": [
+    {
+     "t": "Palpable purpura on both legs",
+     "why": "This is a sign of small-vessel vasculitis."
+    },
+    {
+     "t": "Net-like purple rash on the legs",
+     "why": "Livedo reticularis suggests a medium-vessel disease such as PAN."
+    },
+    {
+     "t": "Collapse of the bridge of the nose",
+     "why": "Saddle nose is a sign of GPA, a small-vessel vasculitis."
+    }
+   ],
+   "why": "The drawing shows thick, narrowed walls of the large branches of the aortic arch in a young woman: Takayasu arteritis. The narrow subclavian artery gives a weak pulse, arm claudication and a pressure difference of more than 20 mmHg between the arms.",
+   "key": "Large-vessel vasculitis = claudication, weak pulse, bruit, unequal arm pressures.",
+   "slides": [
+    5,
+    8,
+    9
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p201d"
+   ],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Drawing of the heart and aortic arch"
+    }
+   ]
+  },
+  {
+   "stem": "A 33-year-old man with Behçet's disease develops tender lesions on both shins, as shown in the drawing. They feel firm and deep under the skin. Which process causes these lesions?",
+   "correct": "Inflammation of the subcutaneous fat",
+   "wrong": [
+    {
+     "t": "Bleeding from inflamed small vessels",
+     "why": "This gives palpable purpura, which is flatter, smaller and does not turn pale."
+    },
+    {
+     "t": "Infection of the hair follicles",
+     "why": "Folliculitis gives small pustules around hairs. It also occurs in Behçet's disease."
+    },
+    {
+     "t": "Clots in the deep veins of the leg",
+     "why": "Thrombosis occurs in Behçet's, but it gives a swollen leg, not separate nodules."
+    }
+   ],
+   "why": "The drawing shows red nodules on the front of both legs: erythema nodosum. It is an inflammation of the fat under the skin. In Behçet's disease it comes together with oral and genital ulcers, folliculitis, uveitis and thrombosis.",
+   "key": "Tender red nodules on the shins = erythema nodosum = inflamed subcutaneous fat.",
+   "slides": [
+    26
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p205b"
+   ],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Drawing of both lower legs"
+    }
+   ]
+  },
+  {
+   "stem": "A 30-year-old man with recurrent mouth and genital ulcers now has a painful red eye and blurred vision. His eye looks like the drawing. What is the pale layer at the bottom of the iris?",
+   "correct": "Sterile pus in the anterior chamber",
+   "wrong": [
+    {
+     "t": "Blood in the anterior chamber",
+     "why": "This is a hyphema. It forms a red layer, usually after trauma."
+    },
+    {
+     "t": "Fat deposits in the cornea edge",
+     "why": "Arcus is a pale ring around the cornea and is painless."
+    },
+    {
+     "t": "Opacity in the lens of the eye",
+     "why": "A cataract is seen inside the pupil and does not make a layer below."
+    }
+   ],
+   "why": "The drawing shows a red eye with a pale fluid level in front of the lower iris: a hypopyon. It is made of sterile pus and is a sign of anterior uveitis. With recurrent oral and genital ulcers it points to Behçet's disease, and untreated inflammation can cause loss of vision.",
+   "key": "Red painful eye + white fluid level = hypopyon of anterior uveitis; think of Behçet's.",
+   "slides": [
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s026b",
+     "cap": "Drawing of the eye"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 21
 }

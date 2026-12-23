@@ -530,7 +530,48 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 68-year-old man with atrial fibrillation starts one of the direct oral anticoagulants. His doctor shows him the drawing. The name of his drug is under the lower covered box, and the red line shows where it acts. Which drug is he taking?",
+   "correct": "Dabigatran",
+   "wrong": [
+    {
+     "t": "Rivaroxaban",
+     "why": "It blocks factor Xa, so its name belongs in the upper covered box."
+    },
+    {
+     "t": "Edoxaban",
+     "why": "It blocks factor Xa, so its name belongs in the upper covered box."
+    },
+    {
+     "t": "Apixaban",
+     "why": "It blocks factor Xa, so its name belongs in the upper covered box."
+    }
+   ],
+   "why": "The red line from the lower box ends at thrombin (factor IIa). Dabigatran is the only direct oral anticoagulant that blocks thrombin. The three drugs with \"xa\" in the name (rivaroxaban, apixaban, edoxaban) block factor Xa, higher in the cascade.",
+   "key": "Dabigatran = IIa (thrombin); drugs with Xa in the name = factor Xa.",
+   "slides": [
+    7,
+    8,
+    10
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Drawing of the coagulation cascade, drug names covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s008b",
+     "cap": "The same drawing with the drug names"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

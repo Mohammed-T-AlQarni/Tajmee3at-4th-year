@@ -31,7 +31,13 @@
    "past": [
     "b4-p110a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s013a",
+     "cap": "Rule of nines in adults"
+    }
+   ]
   },
   {
    "n": 2,
@@ -60,7 +66,13 @@
    "past": [
     "b4-p110a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s013b",
+     "cap": "Rule of nines in children under 10 years"
+    }
+   ]
   },
   {
    "n": 3,
@@ -202,7 +214,13 @@
    "past": [
     "b4-p110c"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s017a",
+     "cap": "Steps for a possible inhalation injury"
+    }
+   ]
   },
   {
    "n": 8,
@@ -265,7 +283,7 @@
   },
   {
    "n": 10,
-   "stem": "A 24-year-old woman spills hot tea on her upper chest. There is a 3% TBSA area that is red, moist and very painful, with blisters. It blanches on pressure. Her airway is clear and she is stable. What is the most appropriate treatment?",
+   "stem": "A 24-year-old man spills hot tea on his neck and upper chest. The burn covers 3% TBSA. It is wet and very painful, and the red skin blanches on pressure. His airway is clear and he is stable. The upper arrow in the picture marks the burn. What is the most appropriate treatment?",
    "correct": "Topical antimicrobial and dressing",
    "wrong": [
     {
@@ -278,10 +296,10 @@
     },
     {
      "t": "Early excision and skin graft",
-     "why": "This is for deep burns; hers should heal by itself without a scar."
+     "why": "This is for deep burns; this one should heal by itself without a scar."
     }
    ],
-   "why": "Blisters, a wet surface, blanching and strong pain mean a superficial partial-thickness (second-degree) burn. It heals in less than 3 weeks, usually without scarring. A small burn in a stable patient needs wound care with a topical agent and a dressing, and pain relief.",
+   "why": "The upper arrow marks thin-walled blisters filled with fluid. Blisters, a wet surface, blanching and strong pain mean a superficial partial-thickness (second-degree) burn. It heals in less than 3 weeks, usually without scarring. A small burn in a stable patient needs a topical agent, a dressing and pain relief.",
    "key": "Wet + blisters + painful + blanches = superficial partial thickness: topical agent and dressing.",
    "slides": [
     20,
@@ -294,7 +312,13 @@
     "g2-p037a-40",
     "sh-plastic-surgery-01"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Close-up of the burned skin"
+    }
+   ]
   },
   {
    "n": 11,
@@ -355,24 +379,30 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s019a",
+     "cap": "Depth of a burn in relation to the skin layers"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 50-year-old woman with a large burn receives good fluid resuscitation from the first hour. The doctor explains that this can save one part of the burn that has poor blood flow but is still alive. Which part is this?",
-   "correct": "Zone of stasis",
+   "stem": "A 50-year-old woman with a large burn receives good fluid resuscitation from the first hour. The drawing shows a cut through the burn. The doctor points to the paler ring between the dark center and the outer red ring. Which part is this, and can it be saved?",
+   "correct": "Zone of stasis, it can be saved",
    "wrong": [
     {
-     "t": "Zone of coagulation",
-     "why": "This is the center, where the tissue is already dead."
+     "t": "Zone of coagulation, it is dead",
+     "why": "This is the dark center, where the tissue is already destroyed."
     },
     {
-     "t": "Zone of hyperemia",
-     "why": "This is the outer part with increased flow; it usually recovers."
+     "t": "Zone of hyperemia, it recovers",
+     "why": "This is the outer red ring, which recovers by itself."
     },
     {
-     "t": "Zone of necrosis",
-     "why": "This is the dead center (zone of coagulation) and cannot be saved."
+     "t": "Zone of stasis, it always dies",
+     "why": "It dies only when resuscitation is not adequate."
     }
    ],
    "why": "Jackson described three zones. The center (coagulation) is dead and the outer zone (hyperemia) recovers. The middle zone of stasis can go either way: good resuscitation preserves it, while poor resuscitation turns it into dead tissue and makes the burn deeper.",
@@ -382,34 +412,54 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Drawing of a burn wound in the skin"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s005b",
+     "cap": "The three zones, with adequate and inadequate resuscitation"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "Four adults come to a small hospital with burns. All are healthy and stable. Which one should be referred to a burn center?",
-   "correct": "2% second-degree burn over the palm and fingers",
+   "stem": "A 29-year-old woman burns her hand with hot steam. The hand is shown. The burn covers about 1% TBSA, and she is healthy and stable. After cooling and pain relief, what is the best plan?",
+   "correct": "Refer her to a burn center",
    "wrong": [
     {
-     "t": "5% second-degree burn over the middle of the back",
-     "why": "A second-degree burn needs referral when it is above 10% TBSA."
+     "t": "Send her home without follow-up",
+     "why": "The size is small, but the site is important for function."
     },
     {
-     "t": "8% first-degree burn over the front of the chest",
-     "why": "First-degree burns heal by themselves in 5-10 days."
+     "t": "Give Ringer lactate by formula",
+     "why": "Formula fluids are for large burns, not for a burn of 1%."
     },
     {
-     "t": "3% second-degree burn over the front of the thigh",
-     "why": "It is small and does not involve a special area or a major joint."
+     "t": "Start prophylactic antibiotics",
+     "why": "These are not indicated in the early period after a burn."
     }
    ],
-   "why": "The site matters as well as the size. Burns of the face, hands, feet, genitalia, perineum or major joints need referral, even when small. Others are second-degree over 10%, any third-degree, chemical, electrical and inhalation injury.",
+   "why": "The picture shows a very large blister across the palm: a second-degree burn of the hand. The site matters as well as the size. Burns of the face, hands, feet, genitalia, perineum or major joints need referral, even when small. Others are second-degree over 10%, any third-degree, chemical, electrical and inhalation injury.",
    "key": "Refer: face, hands, feet, genitalia, perineum, joints; 2nd degree over 10%; any 3rd degree; chemical, electrical, inhalation.",
    "slides": [
-    25
+    25,
+    29,
+    30
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "The burned hand"
+    }
+   ]
   },
   {
    "n": 15,
@@ -437,7 +487,110 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 2-year-old child has burns of irregular shape on the head and both legs. The doctor uses the chart shown and not the simple rule of nines. What is the main advantage of this chart?",
+   "correct": "It changes with the age of the patient",
+   "wrong": [
+    {
+     "t": "It also shows the need for a skin graft",
+     "why": "The need for a graft depends on burn depth and healing, not on the chart."
+    },
+    {
+     "t": "It includes areas with simple redness",
+     "why": "Erythema must not be counted in any of the methods."
+    },
+    {
+     "t": "It gives the volume of fluid directly",
+     "why": "The area must still be put into a formula such as Parkland."
+    }
+   ],
+   "why": "The picture shows the Lund and Browder chart. The table at the bottom gives different values for the head, thigh and lower leg at age 0, 1, 5, 10 and 15 years and in adults. A small child has a large head and short legs, so this chart is more exact.",
+   "key": "TBSA: palm = 1%, rule of nines = fast, Lund and Browder = adjusted for age.",
+   "slides": [
+    12,
+    13,
+    14
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Chart used in burn assessment"
+    }
+   ]
+  },
+  {
+   "stem": "A 40-year-old man with a deep burn of the arm is in the operating room. The step shown is done on his thigh. What is the surgeon taking?",
+   "correct": "Split-thickness skin graft",
+   "wrong": [
+    {
+     "t": "Full-thickness skin graft",
+     "why": "This is cut out with a scalpel as an ellipse, and the donor site is closed with sutures."
+    },
+    {
+     "t": "Biopsy of the burn wound",
+     "why": "A biopsy is a small piece from the wound, not a wide sheet from normal skin."
+    },
+    {
+     "t": "Eschar for tangential excision",
+     "why": "Dead tissue is cut from the burned arm; here the thigh skin is healthy."
+    }
+   ],
+   "why": "The picture shows a powered dermatome moved over healthy, prepared skin. It cuts a thin, even sheet: a split-thickness skin graft. After early excision of a deep burn, the graft covers the wound. It can be used as a sheet or meshed.",
+   "key": "Dermatome on healthy skin = split-thickness graft; ellipse with a scalpel = full-thickness graft.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "A step in the operating room"
+    }
+   ]
+  },
+  {
+   "stem": "A 35-year-old woman with a 40% TBSA full-thickness burn has excision and grafting. There is little healthy skin left to take. The covered wound is shown in the drawing. Which type of cover was used?",
+   "correct": "Meshed split-thickness graft",
+   "wrong": [
+    {
+     "t": "Sheet split-thickness graft",
+     "why": "A sheet graft is smooth, without holes, and needs more donor skin."
+    },
+    {
+     "t": "Full-thickness skin graft",
+     "why": "This is a small, thick, smooth piece used for small areas such as the face."
+    },
+    {
+     "t": "Biological dressing with foam",
+     "why": "This is a temporary cover and is not fixed as a net of skin."
+    }
+   ],
+   "why": "The drawing shows a graft with regular small holes, fixed at the edges of the wound: a meshed split-thickness graft. The holes let the graft stretch over a larger area and let fluid drain. A sheet graft looks better, so it is preferred on the face and hands.",
+   "key": "Large burn, little donor skin = meshed graft; face and hands = sheet graft.",
+   "slides": [
+    33,
+    34
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "Drawing of the covered wound"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

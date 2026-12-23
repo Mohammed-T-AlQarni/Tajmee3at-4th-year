@@ -1,0 +1,12 @@
+{
+ "checked": 6,
+ "blind_correct": 6,
+ "changed": [
+  {
+   "q": 4,
+   "problem": "Side view X-ray was turned 90 degrees; stem said right foot but the front view looks like a left foot",
+   "fix": "s035b.jpg rotated so the sole is down (after pics.py; repeat rotate 90 clockwise if the file is ever made again from the recipe); \"right\" removed"
+  }
+ ],
+ "open": []
+}

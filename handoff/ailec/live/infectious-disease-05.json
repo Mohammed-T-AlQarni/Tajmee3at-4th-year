@@ -41,7 +41,7 @@
   },
   {
    "n": 2,
-   "stem": "A 35-year-old veterinarian works only on a cattle farm. He helped remove several aborted calves without gloves. Four weeks later he has fever, sweating, headache and muscle pain. Blood culture grows a Brucella species. Which species is expected?",
+   "stem": "A 35-year-old veterinarian works only on a farm with the animals shown. He helped remove several aborted fetuses without gloves. Four weeks later he has fever, sweating, headache and muscle pain. Blood culture grows a Brucella species. Which species is expected?",
    "correct": "Brucella abortus",
    "wrong": [
     {
@@ -57,7 +57,7 @@
      "why": "It comes from pigs, with exposure in slaughterhouses or during pig farming."
     }
    ],
-   "why": "Each Brucella species has its preferred animal host, and cattle carry B. abortus. The bacteria entered through skin or mucous membranes during contact with infected tissue. The incubation period of 5 days to 3 months also fits.",
+   "why": "The picture shows cattle, and cattle carry B. abortus. Each Brucella species has its preferred animal host. The bacteria entered through skin or mucous membranes during contact with infected tissue. The incubation period of 5 days to 3 months also fits.",
    "key": "Cattle = B. abortus; goats, sheep, camels = B. melitensis; pigs = B. suis; dogs = B. canis.",
    "slides": [
     5,
@@ -70,7 +70,19 @@
    "past": [
     "b3-p099c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Animals on the farm"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s019a",
+     "cap": "Animal hosts of the Brucella species"
+    }
+   ]
   },
   {
    "n": 3,
@@ -253,11 +265,17 @@
    "past": [
     "b3-p100a"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s006a",
+     "cap": "Electron microscopy: Brucella are very short rods (coccobacilli)"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "A 32-year-old man returned from India 12 days ago. He has 9 days of rising fever, headache, abdominal pain and mild cough. There are a few faint salmon-coloured spots on his chest and abdomen, and his spleen is palpable. What is the most likely diagnosis?",
+   "stem": "A 32-year-old man returned from India 12 days ago. He has 9 days of rising fever, headache, abdominal pain and mild cough. His spleen is palpable. The skin of his trunk is shown. What is the most likely diagnosis?",
    "correct": "Typhoid fever",
    "wrong": [
     {
@@ -273,7 +291,7 @@
      "why": "It gives severe muscle pain, a diffuse rash and low platelets, usually for about a week."
     }
    ],
-   "why": "Travel to an endemic area, rising fever, abdominal pain and rose spots are the classic picture of typhoid. Rose spots are faint macules on the trunk that appear in the second week.",
+   "why": "The picture shows a few small, faint, salmon-coloured macules on the trunk: these are rose spots, which appear in the second week. With travel to an endemic area, rising fever and abdominal pain this is the classic picture of typhoid.",
    "key": "Traveller from India + stepwise fever + abdominal pain + rose spots = typhoid.",
    "slides": [
     38,
@@ -288,7 +306,13 @@
     "sh-infectious-disease-05",
     "sh-infectious-disease-07"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s053a",
+     "cap": "Skin of the trunk"
+    }
+   ]
   },
   {
    "n": 10,
@@ -563,7 +587,40 @@
     "b3-p045c-38"
    ],
    "note": ""
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 23-year-old man came back from Pakistan and became ill. His temperature was recorded every day, and antibiotics were started at the highest point of the curve. The chart is shown. What is the name of the fever pattern before treatment?",
+   "correct": "Stepwise (step-ladder) fever",
+   "wrong": [
+    {
+     "t": "Undulant (wave-like) fever",
+     "why": "This is the pattern of brucellosis: fever that comes and goes for weeks."
+    },
+    {
+     "t": "Tertian (every second day) fever",
+     "why": "This is a malaria pattern with a normal temperature between the attacks."
+    },
+    {
+     "t": "Biphasic (saddle-back) fever",
+     "why": "This pattern has two peaks with a normal period between them, as in dengue."
+    }
+   ],
+   "why": "The curve climbs a little higher each day, like the steps of a ladder, until about 41 C. This stepwise rise is typical of the first week of typhoid fever. After treatment the temperature comes down slowly over days.",
+   "key": "Typhoid week 1 = step-ladder fever, relative bradycardia, constipation.",
+   "slides": [
+    52
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s052a",
+     "cap": "Temperature chart (labels covered)"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 19
 }

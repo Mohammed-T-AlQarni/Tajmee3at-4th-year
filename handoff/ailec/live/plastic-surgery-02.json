@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "Three days after a thorn injury, a 29-year-old gardener has a painful index finger. It is swollen along its whole length like a sausage, he holds it slightly bent, and the palmar side is tender along the tendon sheath. Which further finding best supports flexor tenosynovitis?",
+   "stem": "Three days after a thorn injury, a 49-year-old gardener has a very painful index finger. It is tender along the tendon sheath, and he keeps it still. His hand is shown. Which further finding best supports the most likely diagnosis?",
    "correct": "Pain when the finger is passively extended",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "Pus at the nail fold is a paronychia."
     }
    ],
-   "why": "Infection of the flexor tendon sheath gives the four Kanavel signs. He has three: fusiform swelling, flexed posture and tenderness along the sheath. The fourth is pain on passive extension, because it stretches the infected sheath.",
+   "why": "The picture shows an index finger that is red and swollen along its whole length, with a small wound. This is flexor tenosynovitis. The four Kanavel signs are fusiform swelling, flexed posture, tenderness along the sheath and pain on passive extension, because extension stretches the infected sheath.",
    "key": "Kanavel signs: flexed finger, fusiform swelling, sheath tenderness, pain on passive extension.",
    "slides": [
     43,
@@ -34,7 +34,13 @@
     "b4-p108c-32",
     "sh-plastic-surgery-09"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s043a",
+     "cap": "The palm and fingers"
+    }
+   ]
   },
   {
    "n": 2,
@@ -65,7 +71,13 @@
     "b4-p104b",
     "sh-plastic-surgery-08"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s038a",
+     "cap": "Flexor tendon zones: I to V, and T I to T III for the thumb"
+    }
+   ]
   },
   {
    "n": 3,
@@ -126,7 +138,13 @@
    "past": [
     "sh-plastic-surgery-06"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s039a",
+     "cap": "Extensor tendon zones: I to VIII"
+    }
+   ]
   },
   {
    "n": 5,
@@ -253,7 +271,7 @@
   },
   {
    "n": 9,
-   "stem": "A 33-year-old man wore a very tight watch strap for a week. He has tingling and reduced sensation over the back of the first web space, between the thumb and index finger. Hand strength and palmar sensation are normal. Which nerve is compressed?",
+   "stem": "A 33-year-old man wore a very tight watch strap for a week. He has tingling and reduced sensation in part of the area that is shaded in the drawing. Hand strength is normal. Which nerve is compressed?",
    "correct": "Superficial radial nerve",
    "wrong": [
     {
@@ -269,7 +287,7 @@
      "why": "This is a motor branch to the thenar muscles, with no skin area."
     }
    ],
-   "why": "The back of the first web space is the typical skin area of the radial nerve. At the wrist its superficial branch lies just under the skin, so a tight strap can compress it. It is only sensory there, so strength is normal.",
+   "why": "The drawing shades the back of the hand on the thumb side, up to the middle of the fingers. This is the skin area of the radial nerve. At the wrist its superficial branch lies just under the skin, so a tight strap can compress it. It is only sensory there, so strength is normal.",
    "key": "Dorsal first web space = superficial branch of the radial nerve.",
    "slides": [
     4
@@ -279,7 +297,13 @@
     "b4-p105f",
     "b4-p108c-30"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s004a",
+     "cap": "Drawing of the back of the hand"
+    }
+   ]
   },
   {
    "n": 10,
@@ -316,7 +340,7 @@
   },
   {
    "n": 11,
-   "stem": "Before a radial artery line is placed, a doctor compresses both wrist arteries while the patient opens and closes the fist. The ulnar artery alone is released. The palm is still pale after 15 seconds (normal under 5 seconds). What does this mean?",
+   "stem": "Before a line is placed in the radial artery, the test shown in the drawing is done. When only the ulnar artery is released, the palm is still pale after 15 seconds (normal under 5 seconds). What does this mean?",
    "correct": "Poor blood flow from the ulnar artery",
    "wrong": [
     {
@@ -332,21 +356,27 @@
      "why": "Allen test examines arteries; venous blockage causes swelling and a blue hand."
     }
    ],
-   "why": "This is the Allen test, which checks the radial and ulnar arteries and the palmar arches between them. After release of the ulnar artery, the hand should fill in under 5 seconds. It stays pale, so the ulnar supply is not enough and the radial artery should not be used.",
+   "why": "The drawing shows the Allen test: both wrist arteries are pressed while the patient makes a fist, and then one is released. It checks the radial and ulnar arteries and the palmar arches between them. The hand stays pale after release of the ulnar artery, so the ulnar supply is not enough and the radial artery should not be used.",
    "key": "Allen test: release one artery; the hand must turn pink in under 5 seconds.",
    "slides": [
     6,
     8
    ],
-   "tag": "similar",
+   "tag": "asked",
    "past": [
     "b4-p105b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Drawing of a bedside test"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 58-year-old man with diabetes pricked his thumb while testing his blood sugar. Four days later the pulp of the fingertip is tense, red and hot, with throbbing pain. The nail fold is normal, and he moves the thumb without much pain. What is the diagnosis?",
+   "stem": "A 58-year-old man with diabetes pricked his finger while testing his blood sugar. Four days later he has throbbing pain in the tense tip of the finger, but he can bend and straighten the finger without much pain. The finger is shown. What is the diagnosis?",
    "correct": "Felon",
    "wrong": [
     {
@@ -362,7 +392,7 @@
      "why": "The whole finger would be swollen and passive extension very painful."
     }
    ],
-   "why": "A felon is an abscess of the fingertip pulp. Fibrous septa divide the pulp into small closed spaces, so pressure rises quickly and the pain throbs. It needs drainage, and delay can lead to osteomyelitis of the distal phalanx.",
+   "why": "The picture shows a red, tense, swollen fingertip with pus under the skin, while the rest of the finger is less swollen. A felon is an abscess of the fingertip pulp. Fibrous septa divide the pulp into small closed spaces, so pressure rises quickly and the pain throbs. It needs drainage, and delay can lead to osteomyelitis of the distal phalanx.",
    "key": "Pus in the pulp = felon; pus at the nail fold = paronychia.",
    "slides": [
     40,
@@ -372,11 +402,17 @@
    "past": [
     "b4-p108c-27"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "The affected finger beside a normal one"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 25-year-old dental nurse has a burning, painful index finger for 3 days. There are several small grouped blisters with clear fluid on a red base near the fingertip. The pulp is soft. She had a similar episode last year. What is the most likely diagnosis?",
+   "stem": "A 25-year-old dental nurse has had a burning, painful finger for 3 days. The pulp is soft. She had a similar episode last year. The finger is shown. What is the most likely diagnosis?",
    "correct": "Herpetic whitlow",
    "wrong": [
     {
@@ -392,7 +428,7 @@
      "why": "This is a bacterial skin infection with fragile blisters and yellow crusts."
     }
    ],
-   "why": "Grouped clear vesicles on a red painful base are typical of herpes simplex infection of the finger. Contact with saliva (dental staff, children) and recurrence support it. It must not be incised, because this can spread the virus; treatment is supportive with an antiviral if needed.",
+   "why": "The picture shows grouped small blisters on a red base. This is typical of herpes simplex infection of the finger. Contact with saliva (dental staff, children) and recurrence support it. It must not be incised, because this can spread the virus; treatment is supportive with an antiviral if needed.",
    "key": "Grouped vesicles on a finger = herpetic whitlow: do NOT incise.",
    "slides": [
     42
@@ -401,11 +437,17 @@
    "past": [
     "b4-p108b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "The affected finger"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 23-year-old man punched another man in the mouth 2 days ago. He has a 5 mm wound over the third MCP joint. The joint is now swollen, red and very painful with any movement, and cloudy fluid leaks from the wound. What is the most important diagnosis to consider?",
+   "stem": "A 23-year-old man hurt his hand in a fight 2 days ago. The place marked by the arrow is now swollen and very painful with any movement of the finger, and cloudy fluid leaks from it. What is the most important diagnosis to consider?",
    "correct": "Septic arthritis of the MCP joint",
    "wrong": [
     {
@@ -421,14 +463,20 @@
      "why": "A wound from a tooth with leaking cloudy fluid points to infection."
     }
    ],
-   "why": "A small wound over the knuckle after a punch is a human bite (fight bite). The tooth can enter the MCP joint and carry mouth bacteria inside. Pain with any joint movement and cloudy fluid mean septic arthritis.",
+   "why": "The arrow marks a small wound over the third knuckle. After a punch this is a human bite (fight bite) until proven otherwise. The tooth can enter the MCP joint and carry mouth bacteria inside. Pain with any joint movement and cloudy fluid mean septic arthritis.",
    "key": "Wound over the MCP joint after a punch = human bite; think of septic arthritis.",
    "slides": [
     47
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "The closed fist"
+    }
+   ]
   },
   {
    "n": 15,
@@ -455,8 +503,195 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s027a",
+     "cap": "The Salter-Harris types"
+    }
+   ]
+  },
+  {
+   "stem": "A 31-year-old woman who bites her nails has had a painful thumb for 4 days. The pulp is soft, and she can move the joint freely. The thumb is shown. What is the diagnosis?",
+   "correct": "Acute paronychia",
+   "wrong": [
+    {
+     "t": "Pulp abscess (felon)",
+     "why": "This makes the pulp tense and hard; here the pus is beside the nail."
+    },
+    {
+     "t": "Herpetic whitlow",
+     "why": "This gives grouped small blisters with clear fluid on a red base."
+    },
+    {
+     "t": "Flexor tenosynovitis",
+     "why": "The whole finger would be swollen, bent and painful on passive extension."
+    }
+   ],
+   "why": "The picture shows a collection of yellow pus at the side of the nail, in the nail fold. This is an acute paronychia. Nail biting and small injuries open the fold to bacteria. When pus is present it must be drained.",
+   "key": "Pus beside the nail = paronychia; pus in the pulp = felon.",
+   "slides": [
+    40,
+    41,
+    42
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 16,
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "The affected thumb"
+    }
+   ]
+  },
+  {
+   "stem": "A 24-year-old man punched a wall. The little finger side of his hand is swollen, and one knuckle looks flat. The X-ray is shown. What is broken in the marked area?",
+   "correct": "Neck of the fifth metacarpal",
+   "wrong": [
+    {
+     "t": "Base of the fifth metacarpal",
+     "why": "The base is next to the wrist bones, below the marked area."
+    },
+    {
+     "t": "Neck of the fourth metacarpal",
+     "why": "The fourth metacarpal belongs to the ring finger; the box is on the last ray."
+    },
+    {
+     "t": "Base of the proximal phalanx",
+     "why": "The phalanx begins beyond the MCP joint, and the box is on the near side of it."
+    }
+   ],
+   "why": "The marked area shows a break just below the head of the fifth metacarpal, with the head bent toward the palm. This is the typical fracture after a punch, often called a boxer's fracture. Check for a bite wound and for rotation of the finger.",
+   "key": "Punch + flat little finger knuckle = fracture of the fifth metacarpal neck.",
+   "slides": [
+    24,
+    25,
+    30
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 17,
+   "pics": [
+    {
+     "f": "s030a",
+     "cap": "X-ray of the hand"
+    }
+   ]
+  },
+  {
+   "stem": "A 20-year-old basketball player is hit on the fingertip by the ball. The finger is deformed and cannot bend. The lateral X-ray is shown, with the fingertip on the left. What does it show?",
+   "correct": "Dislocation of the PIP joint",
+   "wrong": [
+    {
+     "t": "Dislocation of the DIP joint",
+     "why": "The last joint near the fingertip is in normal line."
+    },
+    {
+     "t": "Dislocation of the MCP joint",
+     "why": "This joint lies nearer to the hand, at the knuckle, and is not the displaced one."
+    },
+    {
+     "t": "Fracture of the middle phalanx",
+     "why": "The middle phalanx is in one piece; its base has lost contact with the joint."
+    }
+   ],
+   "why": "The X-ray shows the base of the middle phalanx lying above the head of the proximal phalanx, without contact between the joint surfaces. This is a dislocation. In a subluxation part of the contact would remain.",
+   "key": "No contact between joint surfaces = dislocation; partial contact = subluxation.",
+   "slides": [
+    24,
+    36,
+    37
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Lateral X-ray of a finger"
+    }
+   ]
+  },
+  {
+   "stem": "A 37-year-old worker hits his hand with a hammer. The X-ray of two fingers is shown. Look at the main fracture line of the upper proximal phalanx. Which pattern is it?",
+   "correct": "Transverse",
+   "wrong": [
+    {
+     "t": "Greenstick",
+     "why": "This is an incomplete break of one cortex in a child."
+    },
+    {
+     "t": "Spiral",
+     "why": "The line would wind around the bone after a twisting injury."
+    },
+    {
+     "t": "Oblique",
+     "why": "The line would cross the shaft at a slope, not straight across."
+    }
+   ],
+   "why": "The X-ray shows a line that crosses the shaft straight from one side to the other, with a shift of the fragments. This is a displaced transverse fracture, typical of a direct blow or bending force. In the lecture it is fixed with K-wires.",
+   "key": "Straight across = transverse; twisting = spiral; more than two pieces = comminuted.",
+   "slides": [
+    25,
+    33
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "X-ray of two fingers"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033b",
+     "cap": "The same fracture fixed with K-wires"
+    }
+   ]
+  },
+  {
+   "stem": "After a deep cut of the ulnar nerve at the wrist, a 26-year-old man has lost the function of the muscles colored red in the drawing of the back of the hand. Which movement does he lose?",
+   "correct": "Spreading the fingers apart",
+   "wrong": [
+    {
+     "t": "Bringing the fingers together",
+     "why": "This is the work of the palmar interossei, which lie on the palmar side."
+    },
+    {
+     "t": "Bending the tips of the fingers",
+     "why": "This is the work of the flexor digitorum profundus."
+    },
+    {
+     "t": "Lifting the wrist and knuckles",
+     "why": "This is the work of the long extensors, supplied by the radial nerve."
+    }
+   ],
+   "why": "The drawing shows four muscles between the metacarpals, seen from the back: the dorsal interossei. They abduct the fingers, away from the middle finger. All interossei are supplied by the ulnar nerve.",
+   "key": "DAB = Dorsal ABduct; PAD = Palmar ADduct; both ulnar nerve.",
+   "slides": [
+    21,
+    23
+   ],
+   "tag": "asked",
+   "past": [
+    "b4-p106e"
+   ],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s021a",
+     "cap": "Drawing of the back of the hand"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

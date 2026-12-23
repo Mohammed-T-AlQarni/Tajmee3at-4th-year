@@ -187,7 +187,7 @@
   },
   {
    "n": 7,
-   "stem": "A 48-year-old woman is examined before cholecystectomy. Sitting upright with her mouth wide open and tongue out, only the soft palate and the base of the uvula can be seen. The tonsillar pillars are hidden. Which Mallampati class and expected difficulty fit this view?",
+   "stem": "A 48-year-old woman is examined before cholecystectomy. She sits upright with her mouth wide open and her tongue out. The view is shown. Which Mallampati class and expected difficulty fit this view?",
    "correct": "Class III, moderate difficulty",
    "wrong": [
     {
@@ -203,7 +203,7 @@
      "why": "In class IV only the hard palate is seen; here the soft palate is visible."
     }
    ],
-   "why": "As the class rises, structures disappear from the bottom up: first the pillars, then the uvula, then the soft palate. Seeing the soft palate but only the base of the uvula is class III. It predicts moderate difficulty at laryngoscopy.",
+   "why": "The drawing shows the soft palate and only the base of the uvula; the tongue hides the rest. This is class III and it predicts moderate difficulty at laryngoscopy. As the class rises, structures disappear from the bottom up: first the pillars, then the uvula, then the soft palate.",
    "key": "Mallampati: I pillars, II uvula, III soft palate only, IV hard palate only.",
    "slides": [
     16,
@@ -214,11 +214,23 @@
     "b12-p092a",
     "b12-p092b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s016a",
+     "cap": "Drawing of the open mouth, tongue out"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017a",
+     "cap": "A photograph of the same class in a patient"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "During airway assessment using the 3-3-2 rule, a 40-year-old man opens his mouth normally by three finger breadths. His neck moves freely. However, his chin is small and the thyromental distance is only 4 cm. What does this abnormal measurement tell you?",
+   "stem": "During airway assessment with the 3-3-2 rule, a 40-year-old man's mouth opening and neck movement are normal. The distance measured with three fingers in the drawing is only 4 cm in him. What does this abnormal distance tell you?",
    "correct": "Little mandibular space for the tongue",
    "wrong": [
     {
@@ -234,7 +246,7 @@
      "why": "Extension is tested separately as N, neck mobility, and his neck moves freely."
     }
    ],
-   "why": "The second 3 in the 3-3-2 rule is the thyromental distance and it should be more than 6 cm. It shows how much room the mandibular space has to take the tongue during laryngoscopy. With 4 cm, the tongue blocks the view and laryngoscopy is likely to be difficult.",
+   "why": "The drawing shows three fingers between the chin and the neck: this is the thyromental distance, the second 3 of the rule. It should be more than 6 cm. It shows how much room the mandibular space has for the tongue, so with 4 cm the tongue blocks the view.",
    "key": "3-3-2: mouth opening, thyromental distance (>6 cm), hyoid to thyroid notch.",
    "slides": [
     13,
@@ -243,7 +255,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Drawing: three fingers used as a measure"
+    }
+   ]
   },
   {
    "n": 9,
@@ -450,7 +468,186 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 16,
+   "past": [
+    "b12-p092b"
+   ],
+   "note": "",
+   "stem": "A 44-year-old woman with a BMI of 41 kg/m2 opens her mouth fully and puts out her tongue before surgery. The view is shown. Which structure is the only one still visible above the tongue?",
+   "correct": "Hard palate",
+   "wrong": [
+    {
+     "t": "Soft palate",
+     "why": "The soft palate is still seen in class III; here the tongue covers it."
+    },
+    {
+     "t": "Tonsillar pillars",
+     "why": "The pillars are seen only in class I and are the first structures to disappear."
+    },
+    {
+     "t": "Base of the uvula",
+     "why": "The base of the uvula is seen in class III, together with the soft palate."
+    }
+   ],
+   "why": "The picture shows the tongue against the roof of the mouth, with no uvula, pillars or soft palate in view. When only the hard palate is seen, the patient is Mallampati class IV. Severe difficulty is expected, so a plan for a difficult airway is needed.",
+   "key": "Only the hard palate visible = Mallampati IV = severe difficulty.",
+   "slides": [
+    16,
+    17
+   ],
+   "tag": "asked",
+   "pics": [
+    {
+     "f": "s016b",
+     "cap": "Drawing of the open mouth, tongue out"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s017b",
+     "cap": "A photograph of the same class in a patient"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "past": [],
+   "note": "",
+   "stem": "A 50-year-old man is assessed before surgery. The examiner places two fingers on the neck as shown in the drawing. What does this part of the 3-3-2 rule tell the examiner?",
+   "correct": "Position of the larynx below the tongue base",
+   "wrong": [
+    {
+     "t": "Space under the mandible for the tongue",
+     "why": "This is the thyromental distance, measured with three fingers under the chin."
+    },
+    {
+     "t": "Room in the mouth for the laryngoscope",
+     "why": "This is the mouth opening, measured with three fingers between the teeth."
+    },
+    {
+     "t": "Range of extension at the upper cervical spine",
+     "why": "This is the N of LEMON, neck mobility, and it is not measured with fingers on the neck."
+    }
+   ],
+   "why": "The drawing shows two fingers in the upper neck, between the hyoid bone and the thyroid notch. This is the 2 of the 3-3-2 rule. A short distance means a high larynx close to the base of the tongue, which makes laryngoscopy harder.",
+   "key": "3-3-2: the 2 = hyoid to thyroid notch = where the larynx lies.",
+   "slides": [
+    15
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Drawing: two fingers used as a measure"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "past": [],
+   "note": "",
+   "stem": "A 37-year-old man is prepared for laryngoscopy before elective surgery. His neck is normal. The anesthesiologist places his head as shown. What is this position called?",
+   "correct": "Sniffing position",
+   "wrong": [
+    {
+     "t": "Trendelenburg position",
+     "why": "In this position the whole table is tilted head down; it is not a position of the head and neck."
+    },
+    {
+     "t": "Neutral in-line position",
+     "why": "This keeps the head and neck straight and is used when a cervical spine injury is suspected."
+    },
+    {
+     "t": "Left lateral position",
+     "why": "The patient would lie on the side; here he lies on his back with the head raised."
+    }
+   ],
+   "why": "The picture shows the head raised on folded towels and extended at the upper neck. This is the sniffing, or Magill, position. It brings the oral, pharyngeal and tracheal axes close to one line and gives the best view of the larynx.",
+   "key": "Sniffing position = head raised + head extended = three axes nearly in line.",
+   "slides": [
+    19,
+    20,
+    21
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s020b",
+     "cap": "Head position on the operating table, with the airway axes drawn"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "past": [],
+   "note": "",
+   "stem": "A 52-year-old woman is booked for elective surgery on the neck swelling shown. She is euthyroid, does not smoke and has no lung or bleeding disease. Which investigation is requested because of this swelling?",
+   "correct": "Thoracic inlet X-ray",
+   "wrong": [
+    {
+     "t": "Pulmonary function tests",
+     "why": "These are for patients with COPD or asthma and before elective thoracotomy."
+    },
+    {
+     "t": "Coagulation profile",
+     "why": "This is for liver disease, anticoagulant therapy or a history of a coagulation disorder."
+    },
+    {
+     "t": "Fasting blood sugar",
+     "why": "This is for patients with diabetes or on steroid therapy."
+    }
+   ],
+   "why": "The photograph shows a very large thyroid enlargement in the front of the neck. It can compress or shift the trachea and extend behind the sternum. A thoracic inlet X-ray shows the airway at this level before anesthesia.",
+   "key": "Large goiter before surgery: thoracic inlet X-ray to look at the trachea.",
+   "slides": [
+    12,
+    28
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Front of the neck"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "past": [],
+   "note": "",
+   "stem": "During airway assessment, the examiner puts one finger under the chin and one finger on the occiput, as shown, and asks the patient to move the head. Which movement is being tested?",
+   "correct": "Extension at the atlanto-occipital joint",
+   "wrong": [
+    {
+     "t": "Forward glide at the temporomandibular joint",
+     "why": "This is tested by moving the lower teeth in front of the upper teeth and by mouth opening."
+    },
+    {
+     "t": "Rotation between the atlas and the axis",
+     "why": "Rotation turns the chin to the side; here the two fingers compare the level of chin and occiput."
+    },
+    {
+     "t": "Flexion of the lower cervical spine",
+     "why": "Flexion brings the chin down to the chest; the drawing shows the chin moving up."
+    }
+   ],
+   "why": "The drawing shows the head tilted back with the chin finger higher than the occiput finger. This tests extension of the head on the neck, normally about 35 degrees. If the chin finger stays level with or below the occiput finger, extension is reduced and laryngoscopy may be difficult.",
+   "key": "Atlanto-occipital extension: normal 35 degrees; less than one third of normal = difficult laryngoscopy.",
+   "slides": [
+    21,
+    22,
+    23
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s023a",
+     "cap": "Drawing of a bedside airway test"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 20
 }

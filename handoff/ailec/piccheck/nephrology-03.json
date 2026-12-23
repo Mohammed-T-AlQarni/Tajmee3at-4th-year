@@ -1,0 +1,12 @@
+{
+ "checked": 1,
+ "blind_correct": 1,
+ "changed": [
+  {
+   "q": 1,
+   "problem": "table after answering uses mg/mmol, the question uses mg/g",
+   "fix": "conversion added to the caption"
+  }
+ ],
+ "open": []
+}

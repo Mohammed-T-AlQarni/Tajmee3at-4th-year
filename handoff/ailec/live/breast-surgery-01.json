@@ -37,7 +37,7 @@
   },
   {
    "n": 2,
-   "stem": "A 50-year-old woman has a hard 2 cm breast mass. Mammogram and ultrasound are suspicious. She paid for a breast MRI, and the report says the mass is typical of cancer. She asks to start treatment today. What does she need first?",
+   "stem": "A 50-year-old woman has a hard 2 cm breast mass. Mammogram and ultrasound are reported as suspicious. She paid for the breast scan shown, and she asks to start treatment today. What does she need first?",
    "correct": "Core needle biopsy",
    "wrong": [
     {
@@ -53,7 +53,7 @@
      "why": "A repeat scan loses time and still gives no tissue diagnosis."
     }
    ],
-   "why": "The pathological part of the triple assessment is missing. MRI does not remove the need for a biopsy, even when it looks typical. Core biopsy gives the diagnosis and the ER, PR and HER2 results that guide treatment.",
+   "why": "The MRI shows an irregular, bright, spiculated mass in one breast, typical of cancer. However, MRI does not remove the need for a biopsy, even when it looks typical. The pathological part of the triple assessment is missing. Core biopsy gives the diagnosis and the ER, PR and HER2 results that guide treatment.",
    "key": "No breast cancer treatment without tissue: core biopsy is the definitive part of triple assessment.",
    "slides": [
     7,
@@ -66,27 +66,33 @@
     "sh-breast-surgery-01",
     "sh-breast-surgery-02"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s012a",
+     "cap": "Breast MRI with contrast, two axial images"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 57-year-old woman has a diagnostic mammogram for a hard breast lump. The radiologist is asked which finding would be the most specific sign of an invasive cancer. Which one is it?",
+   "stem": "A 57-year-old woman has a hard breast lump. Her mammogram is shown, with both breasts side by side. Which finding is seen?",
    "correct": "Spiculated, high-density mass",
    "wrong": [
     {
-     "t": "Grouped microcalcifications",
-     "why": "These are suspicious and typical of DCIS, but are less specific for invasive cancer."
-    },
-    {
      "t": "Round, fat-containing mass",
-     "why": "A well-defined mass with fat is a benign pattern."
+     "why": "This is a well-defined benign pattern with dark fat inside; the mass here is white with spikes."
     },
     {
      "t": "Coarse \"popcorn\" calcification",
-     "why": "Large coarse calcification is typical of an old fibroadenoma."
+     "why": "This is a cluster of very bright, chunky calcium in an old fibroadenoma, without spikes."
+    },
+    {
+     "t": "Fine grouped microcalcifications",
+     "why": "These are many tiny white dots, typical of DCIS; here there is a solid mass."
     }
    ],
-   "why": "Dense masses and grouped microcalcifications are both suspicious on mammogram. The most specific sign is a spiculated, high-density mass: nearly 90% of these are invasive cancer.",
+   "why": "The mammogram shows a dense white mass with fine lines spreading from its edge in one breast; the other breast is normal. A spiculated, high-density mass is the most specific mammogram sign: nearly 90% of these are invasive cancer. Grouped microcalcifications are also suspicious.",
    "key": "Spiculated high-density mass = most specific mammogram sign, about 90% invasive cancer.",
    "slides": [
     10
@@ -97,27 +103,33 @@
     "b4-p096a",
     "b4-p097b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Mammogram of both breasts, two views"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 36-year-old woman has a 1.5 cm breast lump. Targeted ultrasound is done before deciding on biopsy. Which finding would make cancer most likely?",
+   "stem": "A 36-year-old woman has a 1.5 cm breast lump. Her targeted ultrasound is shown. Which feature seen here makes cancer most likely?",
    "correct": "A mass that is taller than wide",
    "wrong": [
     {
+     "t": "A thin and smooth outer capsule",
+     "why": "A smooth regular outline is benign. This mass has angular, irregular margins."
+    },
+    {
      "t": "A mass that is wider than tall",
-     "why": "This parallel shape is a benign feature, as in a fibroadenoma."
+     "why": "This parallel shape is a benign feature, as in a fibroadenoma. This mass is taller than wide."
     },
     {
      "t": "Posterior acoustic enhancement",
-     "why": "This is seen behind fluid, as in a simple cyst. Cancer gives acoustic shadowing."
-    },
-    {
-     "t": "A thin and smooth outer capsule",
-     "why": "A smooth regular outline is benign. Cancer has spiculated or angular margins."
+     "why": "This is a bright band behind fluid, as in a simple cyst. Here there is a dark shadow."
     }
    ],
-   "why": "Suspicious ultrasound features are a taller-than-wide shape, spiculated, microlobulated or angular margins, duct extension, a dark (hypoechoic) mass, calcification and acoustic shadowing. A cancer grows across tissue planes, so it becomes tall.",
+   "why": "The ultrasound shows a very dark mass with angular margins, taller than it is wide, with a dark shadow behind it. Suspicious features are a taller-than-wide shape, spiculated, microlobulated or angular margins, duct extension, hypoechogenicity, calcification and shadowing. A cancer grows across tissue planes, so it becomes tall.",
    "key": "Ultrasound: taller than wide + shadowing = malignant; wider than tall = benign.",
    "slides": [
     11
@@ -126,7 +138,13 @@
    "past": [
     "b4-p097a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Breast ultrasound"
+    }
+   ]
   },
   {
    "n": 5,
@@ -185,7 +203,13 @@
    "past": [
     "sh-breast-surgery-13"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s014a",
+     "cap": "Normal duct, ductal carcinoma in situ and invasive cancer compared"
+    }
+   ]
   },
   {
    "n": 7,
@@ -481,7 +505,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s036b",
+     "cap": "The intercostobrachial nerve (red) supplies the skin of the medial arm"
+    }
+   ]
   },
   {
    "n": 17,
@@ -596,7 +626,114 @@
     "b4-p093d"
    ],
    "note": ""
+  },
+  {
+   "n": 21,
+   "past": [],
+   "note": "",
+   "stem": "During axillary dissection in a 55-year-old woman, the nerve with the covered label in the drawing is cut by mistake. What will be found after the operation?",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Drawing of the axilla, one label covered"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s036c",
+     "cap": "The long thoracic nerve lies on serratus anterior"
+    }
+   ],
+   "correct": "Winging of the scapula",
+   "wrong": [
+    {
+     "t": "Numbness of the medial arm",
+     "why": "This follows injury to the intercostobrachial nerve, a sensory nerve not shown here."
+    },
+    {
+     "t": "Weak latissimus dorsi muscle",
+     "why": "This follows injury to the thoracodorsal nerve, which has its own label in the drawing."
+    },
+    {
+     "t": "Loss of pectoral muscle bulk",
+     "why": "This follows injury to the medial and lateral pectoral nerves, higher in the axilla."
+    }
+   ],
+   "why": "The covered label belongs to the nerve that runs down on the serratus anterior. This is the long thoracic nerve. When it is cut, serratus anterior cannot hold the scapula against the chest wall, so the scapula wings when she pushes on a wall.",
+   "key": "Long thoracic nerve = serratus anterior = winged scapula.",
+   "slides": [
+    36
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 22,
+   "past": [],
+   "note": "",
+   "stem": "A 52-year-old woman with a 1.5 cm breast cancer has no palpable axillary nodes. After an injection around the nipple, the surgeon removes only the two pieces of tissue shown from her axilla. What is this procedure?",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Tissue removed from the axilla"
+    }
+   ],
+   "correct": "Sentinel lymph node biopsy",
+   "wrong": [
+    {
+     "t": "Axillary lymph node dissection",
+     "why": "This removes all the fat and nodes of levels 1 and 2, usually ten nodes or more."
+    },
+    {
+     "t": "Ultrasound-guided core biopsy",
+     "why": "This gives thin cores of tissue through a needle, not whole nodes."
+    },
+    {
+     "t": "Excision of accessory breast",
+     "why": "Accessory breast in the axilla is fatty glandular tissue and does not take up the dye."
+    }
+   ],
+   "why": "The picture shows two lymph nodes stained blue. Patent blue dye, a radioisotope or both are injected in the subdermal plexus around the nipple, and the first node that drains the tumor takes them up. This is done when the axilla is clinically negative.",
+   "key": "Blue or radioactive first node in a clinically negative axilla = sentinel lymph node biopsy.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "high-yield"
+  },
+  {
+   "n": 23,
+   "past": [],
+   "note": "",
+   "stem": "A 49-year-old woman will have a modified radical mastectomy. In the drawing the axillary lymph node levels are marked I, II and III. Which nodes are removed with the breast in this operation?",
+   "pics": [
+    {
+     "f": "s031a",
+     "cap": "Drawing of the axilla"
+    }
+   ],
+   "correct": "Levels I and II only",
+   "wrong": [
+    {
+     "t": "Level I only",
+     "why": "Level II, behind pectoralis minor, is also cleared in this operation."
+    },
+    {
+     "t": "Levels II and III only",
+     "why": "Level I, lateral to pectoralis minor, is the first to receive lymph and is always included."
+    },
+    {
+     "t": "Levels I, II and III",
+     "why": "Level III, medial to pectoralis minor, is not part of the standard operation."
+    }
+   ],
+   "why": "A modified radical mastectomy removes the entire breast with the skin, the nipple-areola complex and axillary levels 1 and 2, and spares the pectoral muscles. In the drawing the levels are defined by the pectoralis minor: I is lateral to it, II behind it and III medial to it.",
+   "key": "Pectoralis minor divides the axilla: I lateral, II behind, III medial; MRM clears I and II.",
+   "slides": [
+    29,
+    31
+   ],
+   "tag": "high-yield"
   }
  ],
- "max_n": 20
+ "max_n": 23
 }

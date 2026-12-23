@@ -64,7 +64,7 @@
   },
   {
    "n": 3,
-   "stem": "Before labour analgesia, the anesthesiologist opens a kit. It contains a wide needle with centimetre marks on the shaft, plastic wings at the hub and a slightly curved blunt tip. A soft catheter can be passed through it. What is this needle used for?",
+   "stem": "A 27-year-old woman in labour asks for pain relief. The anesthesiologist opens a sterile kit and takes out the needle shown. What is this needle used for?",
    "correct": "Epidural block",
    "wrong": [
     {
@@ -80,7 +80,7 @@
      "why": "This is a peripheral nerve block and needs a nerve stimulator or ultrasound needle."
     }
    ],
-   "why": "This describes the Tuohy needle from the epidural set. The marks show the depth, the wings help control, and the blunt curved tip guides the catheter into the epidural space. A catheter allows repeated doses during labour and after surgery.",
+   "why": "The picture shows a Tuohy needle: a wide shaft with centimetre marks, plastic wings at the hub and a slightly curved blunt tip. The marks show the depth and the curved tip guides a soft catheter into the epidural space. The catheter allows repeated doses during labour and after surgery.",
    "key": "Tuohy needle: marked shaft, wings, curved tip, passes a catheter = epidural.",
    "slides": [
     10,
@@ -91,11 +91,17 @@
    "past": [
     "b12-p094d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s011a",
+     "cap": "Needle from a sterile kit"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A resident prepares a block for a 40-year-old woman having foot surgery. The needle has an insulated shaft, a side tube for injection and an electric wire that connects to a small current generator. For which procedure is this needle designed?",
+   "stem": "A 40-year-old woman is having foot surgery under regional anesthesia. The resident prepares the needle shown. For which procedure is this needle designed?",
    "correct": "Peripheral nerve block",
    "wrong": [
     {
@@ -111,7 +117,7 @@
      "why": "A caudal block uses a short simple needle through the sacral hiatus, without a stimulator."
     }
    ],
-   "why": "Peripheral nerve block needles (Stimuplex or Echoplex type) are connected to a nerve stimulator or are easily seen on ultrasound. This helps to place local anesthetic near a named nerve or plexus. The need for special instruments is one of the disadvantages of these blocks.",
+   "why": "The picture shows a thin insulated needle with two lines: a side tube for the injection and an electric wire for a nerve stimulator. This is a peripheral nerve block needle (Stimuplex type). The stimulator helps to place the drug near a named nerve or plexus.",
    "key": "Needle with electric wire and injection tube = peripheral nerve block needle.",
    "slides": [
     17,
@@ -121,7 +127,13 @@
    "past": [
     "b12-p094c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Needle prepared for the procedure"
+    }
+   ]
   },
   {
    "n": 5,
@@ -262,7 +274,7 @@
   },
   {
    "n": 10,
-   "stem": "A thin 28-year-old man has a supraclavicular brachial plexus block for hand surgery. Thirty minutes later he has sharp chest pain and dyspnea. Breath sounds are reduced on the side of the block, and SpO2 is 90% on room air. What is the most likely complication?",
+   "stem": "A thin 28-year-old man has the block shown before hand surgery. Thirty minutes later he has sharp chest pain and dyspnea. Breath sounds are reduced on the side of the block, and SpO2 is 90% on room air. What is the most likely complication?",
    "correct": "Pneumothorax",
    "wrong": [
     {
@@ -278,7 +290,7 @@
      "why": "Embolism can give dyspnea, but reduced breath sounds after this block point to the pleura."
     }
    ],
-   "why": "The supraclavicular approach passes close to the top of the pleura. Dyspnea, chest pain and reduced breath sounds on the same side suggest that the needle entered the pleural space. Pneumothorax is a listed complication of regional blocks.",
+   "why": "The picture shows a brachial plexus block with the needle just above the clavicle, close to the top of the pleura. Dyspnea, chest pain and reduced breath sounds on the same side suggest that the needle entered the pleural space. Pneumothorax is a listed complication of regional blocks.",
    "key": "Dyspnea after a supraclavicular block = pneumothorax until excluded.",
    "slides": [
     9,
@@ -286,34 +298,46 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "The block being performed with an ultrasound probe"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A healthy 2-year-old boy is having hypospadias repair under general anesthesia. The anesthesiologist wants one regional injection that gives good pain relief during and after the operation. Which block is the most suitable?",
-   "correct": "Caudal epidural block",
+   "stem": "A healthy 2-year-old boy is asleep under light general anesthesia. He is then given the regional block shown in the drawing. For which operation is this block most suitable?",
+   "correct": "Hypospadias repair",
    "wrong": [
     {
-     "t": "Femoral nerve block",
-     "why": "This block covers the front of the thigh and knee, not the penis."
+     "t": "Cleft palate repair",
+     "why": "The palate is supplied by cranial nerves; a block at the end of the spine cannot reach it."
     },
     {
-     "t": "Lumbar plexus block",
-     "why": "This deep block is used for hip and leg surgery, not for genital surgery."
+     "t": "Tonsil removal",
+     "why": "The throat is supplied by cranial nerves, far above the level of this block."
     },
     {
-     "t": "Interscalene plexus block",
-     "why": "This is a brachial plexus block for the shoulder and upper arm."
+     "t": "Elbow fracture fixation",
+     "why": "The arm needs a brachial plexus block, not a block at the sacrum."
     }
    ],
-   "why": "Caudal epidural is the common regional technique in small children for surgery below the umbilicus. Its indications include hernia repair, orchiopexy, circumcision, hypospadias repair and lower limb surgery. It is usually added to light general anesthesia.",
+   "why": "The drawing shows an injection at the lower end of the sacrum: a caudal epidural block. It is the common regional technique in small children for surgery below the umbilicus, such as hernia repair, circumcision, hypospadias repair and lower limb surgery.",
    "key": "Child + inguinal, genital or perineal surgery = caudal epidural.",
    "slides": [
     16
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Drawing: the injection in a small child"
+    }
+   ]
   },
   {
    "n": 12,
@@ -371,7 +395,76 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 14,
+   "past": [],
+   "note": "",
+   "stem": "A 63-year-old man will have a transurethral resection of the prostate. The anesthesiologist chooses the needle shown for a single injection of bupivacaine. Where is the drug injected with this needle?",
+   "correct": "Into the cerebrospinal fluid",
+   "wrong": [
+    {
+     "t": "Into the epidural space",
+     "why": "This needs the wide Tuohy needle with marks and wings, which can pass a catheter."
+    },
+    {
+     "t": "Around the femoral nerve",
+     "why": "This needs a nerve block needle with an electric wire or a tip that is seen on ultrasound."
+    },
+    {
+     "t": "Into the sacral hiatus",
+     "why": "This is the caudal route, used mostly in small children."
+    }
+   ],
+   "why": "The picture shows a spinal needle: thin and plain, with no centimetre marks and no wings, and with a stylet inside. It is passed through the dura until CSF drips from the hub. One dose of local anesthetic then gives a rapid and dense block.",
+   "key": "Thin plain needle with stylet = spinal needle = one dose into the CSF.",
+   "slides": [
+    11,
+    12
+   ],
+   "tag": "similar",
+   "pics": [
+    {
+     "f": "s011b",
+     "cap": "Needle chosen for the injection"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "past": [],
+   "note": "",
+   "stem": "A 29-year-old woman receives pain relief during labour. The drawing shows the final position of the needle tip before the drug is given. Which space is the tip in?",
+   "correct": "Epidural space",
+   "wrong": [
+    {
+     "t": "Subarachnoid space",
+     "why": "The tip would have to pass through the dura and reach the CSF; here the dura is intact."
+    },
+    {
+     "t": "Subdural space",
+     "why": "This is a thin space on the inner side of the dura; the tip has not crossed the dura."
+    },
+    {
+     "t": "Intervertebral disc space",
+     "why": "The discs lie in front of the spinal cord, between the vertebral bodies."
+    }
+   ],
+   "why": "The drawing shows the tip just outside the dura, and the injected drug pushes the dura forward. This is the epidural space. In spinal anesthesia the needle goes further, through the dura, into the CSF.",
+   "key": "Tip outside the dura = epidural; through the dura into CSF = spinal.",
+   "slides": [
+    10,
+    12,
+    13
+   ],
+   "tag": "high-yield",
+   "pics": [
+    {
+     "f": "s010a",
+     "cap": "Drawing: side view of the lumbar spine with the needle"
+    }
+   ]
   }
  ],
- "max_n": 13
+ "max_n": 15
 }

@@ -128,23 +128,23 @@
   },
   {
    "n": 5,
-   "stem": "A 46-year-old woman has colicky abdominal pain, vomiting and obstipation. Supine and erect abdominal X-rays are taken. Which finding best supports small bowel obstruction?",
-   "correct": "Small bowel loops over 3 cm with air-fluid levels",
+   "stem": "A 46-year-old woman has one day of colicky abdominal pain, repeated vomiting and no flatus. Her erect abdominal X-ray is shown. What does the X-ray show?",
+   "correct": "Small bowel obstruction",
    "wrong": [
     {
-     "t": "Small bowel loops over 1 cm with gas in rectum",
-     "why": "Loops of 1 cm are normal in width; the limit for dilated small bowel is 3 cm."
+     "t": "Sigmoid volvulus",
+     "why": "This gives one very large inverted U-shaped loop rising from the pelvis (coffee-bean sign), not many short loops."
     },
     {
-     "t": "Colon dilated to the rectum without any cut-off",
-     "why": "This suggests colonic pseudo-obstruction, a functional problem of the large bowel."
+     "t": "Pneumoperitoneum",
+     "why": "Free gas lies under the diaphragm on an erect film; here the gas is inside bowel loops."
     },
     {
-     "t": "Single large inverted U-shaped loop from the pelvis",
-     "why": "This is the coffee-bean picture of a sigmoid volvulus, a large bowel obstruction."
+     "t": "Normal bowel gas pattern",
+     "why": "Normal small bowel holds little gas and does not show many wide loops with fluid levels."
     }
    ],
-   "why": "The erect film shows air-fluid levels, often in a step-ladder pattern, and the supine film shows loops wider than 3 cm. The lecture names these as the most specific X-ray findings of small bowel obstruction.",
+   "why": "The X-ray shows several gas-filled loops with many horizontal air-fluid levels at different heights. Dilated small bowel loops (over 3 cm) with air-fluid levels on the upright film are the most specific X-ray findings of small bowel obstruction. The colicky pain, vomiting and absent flatus fit.",
    "key": "Small bowel obstruction on X-ray: loops >3 cm + air-fluid levels on the erect film.",
    "slides": [
     16,
@@ -156,27 +156,33 @@
     "pr-rad3-p013-q8",
     "b3-p083a"
    ],
-   "note": "The slide says 'triad' but lists only two findings; the third in surgical textbooks is little gas in the colon."
+   "note": "The slide says 'triad' but lists only two findings; the third in surgical textbooks is little gas in the colon.",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "Abdominal X-ray, erect"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 57-year-old man has vomiting, distension and colicky pain ten days after an open colectomy. CT shows fluid-filled proximal ileum 4.5 cm wide which narrows suddenly at one point, with collapsed ileum beyond it. What does this CT appearance indicate?",
-   "correct": "Mechanical small bowel obstruction",
+   "stem": "A 57-year-old man has vomiting, distension and colicky pain ten days after an open colectomy. His abdominal CT is shown in axial and coronal views. What do the arrows mark?",
+   "correct": "Transition point of a mechanical obstruction",
    "wrong": [
     {
-     "t": "Postoperative paralytic ileus",
-     "why": "In ileus the whole bowel is dilated, without one point where the calibre changes."
+     "t": "Free gas from a leaking bowel anastomosis",
+     "why": "Free gas is black and lies outside the bowel; the arrows point to a narrowed piece of bowel."
     },
     {
-     "t": "Colonic pseudo-obstruction",
-     "why": "This dilates the large bowel without a mechanical block; here the ileum is affected."
+     "t": "Clot in the superior mesenteric artery trunk",
+     "why": "A clot is a filling defect inside a contrast-filled artery; the arrows are on bowel, not on a vessel."
     },
     {
-     "t": "Acute mesenteric ischaemia alone",
-     "why": "Ischaemia may follow obstruction, but a sudden change in calibre shows a physical block."
+     "t": "Uniform bowel dilatation of paralytic ileus",
+     "why": "In ileus the whole bowel is dilated and there is no single point where the calibre changes."
     }
    ],
-   "why": "The place where dilated bowel suddenly becomes collapsed bowel is the transition point. It proves a mechanical block and shows the site. Separating mechanical obstruction from ileus is the first goal of the diagnostic work-up.",
+   "why": "The CT shows wide, fluid-filled small bowel loops that narrow suddenly between the arrows. The place where dilated bowel becomes collapsed bowel is the transition point. It proves a mechanical block and shows the site. Separating mechanical obstruction from ileus is the first goal of the diagnostic work-up.",
    "key": "CT transition point (dilated then collapsed bowel) = mechanical obstruction, not ileus.",
    "slides": [
     15,
@@ -188,7 +194,13 @@
     "b12-p044a",
     "b3-p033d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "Contrast CT of the abdomen, axial and coronal"
+    }
+   ]
   },
   {
    "n": 7,
@@ -394,7 +406,7 @@
   },
   {
    "n": 14,
-   "stem": "An 18-month-old boy has attacks of screaming with his legs drawn up, vomiting and distension. At operation, one segment of ileum is found to have telescoped into the next segment of bowel, pulling its mesentery with it. What is the diagnosis?",
+   "stem": "An 18-month-old boy has attacks of screaming with his legs drawn up, vomiting and distension. The drawing shows what the surgeon found in his ileum. What is the diagnosis?",
    "correct": "Intussusception",
    "wrong": [
     {
@@ -410,7 +422,7 @@
      "why": "This is an outpouching of the ileum; it can be a lead point but is not the telescoping itself."
     }
    ],
-   "why": "Invagination of one bowel segment into the next, together with its mesentery, is intussusception. It blocks the lumen and can cut off the blood supply. It is the letter I in the mnemonic GIVES BAD CRAMPS.",
+   "why": "The drawing shows one bowel segment sliding inside the next one and pulling its mesentery with it. This telescoping is intussusception. It blocks the lumen and can cut off the blood supply. It is the letter I in the mnemonic GIVES BAD CRAMPS.",
    "key": "Bowel telescoping into the next segment = intussusception.",
    "slides": [
     8,
@@ -420,8 +432,84 @@
    "past": [
     "b3-p073a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Drawing of a segment of small intestine"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "past": [],
+   "note": "",
+   "stem": "A 45-year-old man has complete small bowel obstruction that does not settle with a nasogastric tube and IV fluids. The view at laparoscopy is shown. What is the cause of his obstruction?",
+   "pics": [
+    {
+     "f": "s005a",
+     "cap": "Laparoscopic view of the small bowel"
+    }
+   ],
+   "correct": "Extrinsic compression by an adhesion band",
+   "wrong": [
+    {
+     "t": "Extrinsic compression by a groin hernia",
+     "why": "A hernia would show bowel entering a defect in the abdominal wall, not a band across a loop."
+    },
+    {
+     "t": "Intramural narrowing by Crohn's disease",
+     "why": "Crohn's disease gives a thick wall with fat wrapping; here the bowel wall itself looks smooth."
+    },
+    {
+     "t": "Intraluminal blockage by a large gallstone",
+     "why": "A gallstone lies inside the lumen and bulges the wall; it does not form a band outside the bowel."
+    }
+   ],
+   "why": "The picture shows a pink fibrous band stretched across a loop of small bowel, with the loop caught above it. Adhesions press on the bowel from outside, so they are an extrinsic cause. They come first in the ABC of intestinal obstruction: Adhesions, Bulge, Cancer.",
+   "key": "Adhesion band = extrinsic cause; most common cause of small bowel obstruction.",
+   "slides": [
+    4,
+    5,
+    11
+   ],
+   "tag": "similar"
+  },
+  {
+   "n": 16,
+   "past": [],
+   "note": "",
+   "stem": "A 63-year-old man has colicky pain, vomiting and distension for one day. At laparoscopy the surgeon looks at the inner surface of the lower abdominal wall, as shown. Which cause of bowel obstruction is seen?",
+   "pics": [
+    {
+     "f": "s006a",
+     "cap": "Laparoscopic view of the lower abdominal wall"
+    }
+   ],
+   "correct": "Hernia through the abdominal wall",
+   "wrong": [
+    {
+     "t": "Adhesion band across the bowel",
+     "why": "An adhesion is a fibrous strand between loops or to the wall; here there is a round hole in the wall."
+    },
+    {
+     "t": "Carcinoma of the sigmoid colon",
+     "why": "A cancer is a mass in the wall of the colon; no colonic mass is seen in this view."
+    },
+    {
+     "t": "Peritoneal carcinomatosis",
+     "why": "This gives many small white nodules on the peritoneum; here the peritoneum is smooth around one defect."
+    }
+   ],
+   "why": "The picture shows a large round defect in the abdominal wall and a smaller one beside it. A hernia is the B for Bulge in the ABC of intestinal obstruction. Bowel that enters the defect is blocked from outside, so a hernia is an extrinsic cause.",
+   "key": "Hernia = a defect in the abdominal wall = extrinsic obstruction (ABC: Adhesions, Bulge, Cancer).",
+   "slides": [
+    4,
+    6,
+    11
+   ],
+   "tag": "similar"
   }
  ],
- "max_n": 14
+ "max_n": 16
 }

@@ -99,12 +99,12 @@
   },
   {
    "n": 4,
-   "stem": "A 47-year-old man has had stiffness and weakness of both legs that has slowly become worse over 4 years. He has never had a sudden attack or a period of improvement. MRI shows periventricular and spinal cord plaques, and CSF shows oligoclonal bands. Which type of MS does he have?",
+   "stem": "A 47-year-old man has stiffness and weakness of both legs. MRI shows periventricular and spinal cord plaques, and CSF shows oligoclonal bands. The graph shows his disability since the first symptom 4 years ago. Which type of MS does he have?",
    "correct": "Primary progressive MS",
    "wrong": [
     {
      "t": "Relapsing-remitting MS",
-     "why": "This is the most common type at onset (85%), with attacks followed by recovery."
+     "why": "The graph would show steps or peaks (attacks) with recovery between them; this is the most common type at onset (85%)."
     },
     {
      "t": "Secondary progressive MS",
@@ -115,7 +115,7 @@
      "why": "This is a single first attack, such as one episode of optic neuritis."
     }
    ],
-   "why": "His disability has increased slowly from the beginning, with no relapses or remissions. This is primary progressive MS, which is about 10% of cases.",
+   "why": "The graph is a steady upward line from the first symptom, with no attacks and no recovery. This is primary progressive MS, which is about 10% of cases.",
    "key": "Worsening from day one with no relapses or remissions = primary progressive MS (10%).",
    "slides": [
     28,
@@ -127,11 +127,23 @@
     "b3-p015b-2",
     "b3-p015d-67"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "Graph of disability over time"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033c",
+     "cap": "Course of disability in the types of MS"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 44-year-old woman was diagnosed with MS at the age of 27. For 12 years she had attacks of numbness or visual loss with good recovery. For the last 5 years she has had no clear attacks, but her walking has become steadily worse and she now uses a stick. How is her present disease classified?",
+   "stem": "A 44-year-old woman was diagnosed with MS at the age of 27 and now walks with a stick. The graph shows her disability from the diagnosis until today. How is her present disease classified?",
    "correct": "Secondary progressive MS",
    "wrong": [
     {
@@ -147,7 +159,7 @@
      "why": "This is a rare fulminant form that progresses over weeks to months."
     }
    ],
-   "why": "She began with relapses and recovery, and then the disease became steadily progressive. This is secondary progressive MS. At this stage there is less inflammation and more axonal loss.",
+   "why": "The first part of the graph shows peaks, which are relapses with recovery. The last part is a steady rise without attacks. This is secondary progressive MS. At this stage there is less inflammation and more axonal loss.",
    "key": "Relapses first, then steady decline = secondary progressive MS.",
    "slides": [
     28,
@@ -159,7 +171,19 @@
    "past": [
     "b3-p015b-2"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s033b",
+     "cap": "Graph of disability over time"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s033c",
+     "cap": "Course of disability in the types of MS"
+    }
+   ]
   },
   {
    "n": 6,
@@ -368,23 +392,23 @@
   },
   {
    "n": 13,
-   "stem": "A 33-year-old woman has had one episode of incomplete transverse myelitis. She reports no visual symptoms, and visual acuity and fundoscopy are normal. The doctor wants to find out if there is a silent lesion of the optic nerve. Which test is designed for this?",
-   "correct": "Visual evoked potentials",
+   "stem": "A 33-year-old woman had one episode of incomplete transverse myelitis. She has no visual complaints, and visual acuity and fundoscopy are normal. She now has the test in the picture, in which she looks at the small screen while signals are recorded. What is the purpose of this test?",
+   "correct": "To find a silent optic nerve lesion",
    "wrong": [
     {
-     "t": "Electroretinography",
-     "why": "This records the function of the retina and not of the optic nerve."
+     "t": "To find a focal epileptic discharge",
+     "why": "This is the purpose of EEG; here the signal is a response to a visual stimulus."
     },
     {
-     "t": "Electroencephalography",
-     "why": "This records cortical electrical activity and is used for seizures."
+     "t": "To find early optic disc swelling",
+     "why": "This is seen by fundoscopy, which is already normal."
     },
     {
-     "t": "Formal nerve conduction",
-     "why": "This tests peripheral nerves; the optic nerve is part of the CNS."
+     "t": "To find a visual field defect",
+     "why": "This is tested by perimetry; here nerve conduction is measured and not the field."
     }
    ],
-   "why": "Evoked potentials measure how fast signals travel through a CNS pathway. A delayed visual response shows old demyelination of the optic nerve even if the patient noticed nothing. The test finds subclinical lesions but is not specific for MS.",
+   "why": "The picture shows a moving checkerboard and response waves on the monitor: visual evoked potentials. They measure how fast the signal travels from the eye to the cortex. A delay shows old demyelination of the optic nerve even if she noticed nothing. The test finds subclinical lesions but is not specific for MS.",
    "key": "Evoked potentials (VEP, BAEP, SSEP) find SILENT lesions; useful but not specific for MS.",
    "slides": [
     36,
@@ -393,7 +417,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "Recording equipment used for the test"
+    }
+   ]
   },
   {
    "n": 14,
@@ -451,7 +481,109 @@
     "g1-p111a"
    ],
    "note": ""
+  },
+  {
+   "n": 16,
+   "stem": "A 28-year-old woman has tingling in both hands for two weeks. Last year she had double vision that recovered in a month. Her MRI of the cervical cord (A) and brain (B) is shown, with arrows on the lesions. What is the most likely diagnosis?",
+   "correct": "Multiple sclerosis",
+   "wrong": [
+    {
+     "t": "Neuromyelitis optica",
+     "why": "It gives long cord lesions and optic chiasm changes, usually with a normal brain MRI."
+    },
+    {
+     "t": "Acute encephalomyelitis",
+     "why": "ADEM is one single attack, often in a child after an infection, with large symmetric lesions."
+    },
+    {
+     "t": "Subacute cord degeneration",
+     "why": "B12 deficiency affects a long part of the posterior columns and does not give two separate attacks."
+    }
+   ],
+   "why": "The MRI shows a short lesion in the cervical cord and several small bright lesions in the white matter near the ventricles. There are lesions in different places, and she had two attacks at different times. This is dissemination in space and time, which defines multiple sclerosis.",
+   "key": "Small white matter plaques in brain AND cord + two attacks = MS (dissemination in space and time).",
+   "slides": [
+    8,
+    21,
+    39
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "MRI: A, cervical spine; B, brain (axial FLAIR)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 32-year-old man has had two attacks of neurological symptoms with recovery. The sagittal MRI of his brain is shown, and the arrows mark several lesions. Which site, typical of his disease, do these lesions occupy?",
+   "correct": "White matter around the corpus callosum",
+   "wrong": [
+    {
+     "t": "Grey matter of the deep basal ganglia",
+     "why": "These nuclei lie deeper, beside the ventricles; lesions here suggest small vessel disease."
+    },
+    {
+     "t": "Subarachnoid space over the convexity",
+     "why": "This space is outside the brain; bright signal here suggests blood or meningitis."
+    },
+    {
+     "t": "White matter of the pons and medulla",
+     "why": "MS can affect the brainstem, but the arrows are above the ventricles in the hemisphere."
+    }
+   ],
+   "why": "The arrows point to bright lesions just above the lateral ventricle and the corpus callosum. Pericallosal and periventricular white matter are classic sites of MS plaques. Other typical sites are the optic nerve, brainstem, cerebellum and spinal cord.",
+   "key": "Classic MS plaques: periventricular/pericallosal, optic nerve, brainstem, cerebellum, cord.",
+   "slides": [
+    21,
+    39
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s039a",
+     "cap": "MRI brain, sagittal FLAIR"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A 35-year-old woman develops weakness of the left arm and leg over ten days. Biopsy of the brain lesion shows demyelination and no tumour cells. Her axial MRI is shown. Which variant of multiple sclerosis is this?",
+   "correct": "Balo concentric form",
+   "wrong": [
+    {
+     "t": "Marburg variant",
+     "why": "This is a fulminant form with large, spreading lesions and a rapid decline, without rings."
+    },
+    {
+     "t": "Schilder disease",
+     "why": "This gives very large, often symmetric areas of demyelination, mostly in children."
+    },
+    {
+     "t": "Progressive form of MS",
+     "why": "This is a clinical course with slow worsening over years, not one large lesion."
+    }
+   ],
+   "why": "The MRI shows one large round lesion made of rings, one inside the other, like an onion. These concentric rings are bands of demyelination between bands of preserved myelin. This is the picture of Balo concentric sclerosis, a rare variant of MS.",
+   "key": "Onion-like concentric rings on MRI = Balo concentric sclerosis.",
+   "slides": [
+    42
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "MRI brain, axial FLAIR"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 18
 }

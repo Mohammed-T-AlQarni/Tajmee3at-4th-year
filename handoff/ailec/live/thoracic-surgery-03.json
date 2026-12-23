@@ -67,7 +67,7 @@
   },
   {
    "n": 3,
-   "stem": "A 60-year-old smoker has two months of cough and fatigue. Chest X-ray shows a 4 cm opacity in the right upper zone. He is stable. Which imaging test should be done next?",
+   "stem": "A 60-year-old smoker has two months of cough and fatigue. He is stable. His chest X-ray is shown, and the arrow marks the abnormality. Which imaging test should be done next?",
    "correct": "Contrast CT of the chest",
    "wrong": [
     {
@@ -83,7 +83,7 @@
      "why": "This delays the diagnosis in a smoker with a suspicious opacity."
     }
    ],
-   "why": "The chest X-ray is the first test and it has found an opacity. CT now shows the exact site, size, invasion and lymph nodes. It also helps to choose the way to take a biopsy.",
+   "why": "The chest X-ray shows a round, irregular mass in the left mid zone. The chest X-ray is the first test, and it has found a lesion. CT now shows the exact site, size, invasion and lymph nodes. It also helps to choose the way to take a biopsy.",
    "key": "Order of imaging: chest X-ray, then CT chest, then PET-CT for staging.",
    "slides": [
     2,
@@ -95,7 +95,13 @@
     "b12-p030c-43",
     "b12-p029a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Chest X-ray, front view"
+    }
+   ]
   },
   {
    "n": 4,
@@ -161,11 +167,17 @@
    "past": [
     "b12-p030a-28"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s023a",
+     "cap": "Bronchoscopy: a bleeding tumor inside a large airway"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 59-year-old man has a 3 cm mass in the outer part of the left upper lobe near the chest wall. The bronchi are normal on CT, and bronchoscopy with washings gave no diagnosis. How should tissue be obtained now?",
+   "stem": "A 59-year-old man has weight loss and left-sided chest pain. His chest CT is shown. The large bronchi are normal, and bronchoscopy with washings gave no diagnosis. How should tissue be obtained now?",
    "correct": "CT-guided needle biopsy",
    "wrong": [
     {
@@ -181,9 +193,10 @@
      "why": "It has a low yield in peripheral tumors."
     }
    ],
-   "why": "The mass is peripheral and not connected to a bronchus. A needle guided by CT passes through the chest wall directly into it. The main risk is pneumothorax.",
+   "why": "The CT shows a large mass in the outer part of the left lung that touches the chest wall. The mass is peripheral and not connected to a large bronchus. A needle guided by CT passes through the chest wall directly into it. The main risk is pneumothorax.",
    "key": "Peripheral or apical mass, or negative bronchoscopy = CT-guided biopsy.",
    "slides": [
+    18,
     25,
     26
    ],
@@ -192,11 +205,23 @@
     "f1-p034a",
     "sh-thoracic-surgery-09"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s018a",
+     "cap": "CT of the chest, axial, with contrast (left side)"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s026a",
+     "cap": "CT-guided needle biopsy of a peripheral mass in another patient"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 63-year-old man has squamous cell carcinoma of the right upper lobe. PET-CT shows active right paratracheal lymph nodes. The surgeon will take samples through a small incision above the sternal notch, with a scope passed along the trachea. What is this procedure?",
+   "stem": "A 63-year-old man has squamous cell carcinoma of the right upper lobe. His CT (a) and PET-CT (b) at the level of the trachea are shown. The surgeon wants tissue from the structure at the arrow, through a small cut above the sternal notch. What is this procedure?",
    "correct": "Mediastinoscopy",
    "wrong": [
     {
@@ -212,9 +237,10 @@
      "why": "The scope passes through the mouth inside the airway, without a neck incision."
     }
    ],
-   "why": "Active nodes on PET must be proven by tissue because they change the stage and the treatment. Mediastinoscopy goes through the neck and reaches the paratracheal and subcarinal nodes.",
+   "why": "The pictures show an enlarged lymph node on the right side of the trachea that is very active on PET. Active nodes must be proven by tissue because they change the stage and the treatment. Mediastinoscopy goes through the neck and reaches the paratracheal and subcarinal nodes.",
    "key": "Mediastinal lymph node biopsy = mediastinoscopy (paratracheal, subcarinal).",
    "slides": [
+    19,
     27,
     28,
     29
@@ -225,7 +251,19 @@
     "b12-p038a-1",
     "sh-thoracic-surgery-10"
    ],
-   "note": "Current guidelines (e.g. ACCP) prefer EBUS needle sampling as the first test for these nodes, with mediastinoscopy if it is negative or not available."
+   "note": "Current guidelines (e.g. ACCP) prefer EBUS needle sampling as the first test for these nodes, with mediastinoscopy if it is negative or not available.",
+   "pics": [
+    {
+     "f": "s019a",
+     "cap": "CT (a) and PET-CT (b) at the level of the trachea"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s028a",
+     "cap": "Mediastinoscopy: the scope passes along the trachea to the nodes"
+    }
+   ]
   },
   {
    "n": 8,
@@ -409,11 +447,17 @@
     "b12-p026b",
     "b12-p027b"
    ],
-   "note": ""
+   "note": "",
+   "pics_after": [
+    {
+     "f": "s057a",
+     "cap": "Wedge resection with a stapler"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 54-year-old fit man has a large squamous cell carcinoma at the left hilum. It involves the left main bronchus and both left lobes. There are no involved mediastinal nodes or metastases, and lung function is good. Which operation removes the tumor completely?",
+   "stem": "A 54-year-old fit man has squamous cell carcinoma. His chest X-ray and CT are shown. Bronchoscopy shows that the tumor involves the main bronchus and the openings of both lobes on that side. There are no involved mediastinal nodes or metastases, and lung function is good. Which operation removes the tumor completely?",
    "correct": "Left pneumonectomy",
    "wrong": [
     {
@@ -429,7 +473,7 @@
      "why": "It is for small peripheral tumors inside one segment."
     }
    ],
-   "why": "A central tumor that involves the hilum and both lobes cannot be cleared by removing one lobe. Pneumonectomy is kept for such extensive tumors, and the patient needs good lung reserve.",
+   "why": "The X-ray and CT show a mass in the left lung that reaches the left hilum. It involves the main bronchus and both lobes, so it cannot be cleared by removing one lobe. Pneumonectomy is kept for such extensive tumors, and the patient needs good lung reserve.",
    "key": "Hilar tumor involving both lobes = pneumonectomy (extensive tumors only).",
    "slides": [
     21,
@@ -440,7 +484,17 @@
     "b12-p027c",
     "b12-p008c-62"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Chest X-ray, front view"
+    },
+    {
+     "f": "s059b",
+     "cap": "CT of the chest, axial, with contrast"
+    }
+   ]
   },
   {
    "n": 15,
@@ -617,7 +671,155 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "n": 21,
+   "stem": "A 58-year-old smoker has had pain in the right shoulder and the inner side of the right arm for three months. His chest X-ray is shown, and the arrow marks the lesion. Which eye finding on the same side is most likely?",
+   "correct": "Drooping lid with a small pupil",
+   "wrong": [
+    {
+     "t": "Drooping lid with a large pupil",
+     "why": "This is a third cranial nerve palsy, for example from an aneurysm, with an eye turned out."
+    },
+    {
+     "t": "Wide lid opening with staring",
+     "why": "This is seen in Graves disease and not in an apical lung tumor."
+    },
+    {
+     "t": "Loss of closure of the eyelid",
+     "why": "This is a facial nerve palsy, which is not caused by a tumor at the lung apex."
+    }
+   ],
+   "why": "The X-ray shows a white area at the top of the right lung: an apical (Pancoast) tumor. It can invade the brachial plexus, which causes shoulder and arm pain. It can also invade the cervical sympathetic chain, which causes Horner syndrome: ptosis, a small pupil and no sweating on that side.",
+   "key": "Apical mass + shoulder/arm pain = Pancoast tumor: look for Horner syndrome (ptosis, miosis, anhidrosis).",
+   "slides": [
+    13,
+    14
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p025a-9"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s014a",
+     "cap": "Chest X-ray, front view"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 65-year-old man has a tumor in the right lower lobe. During surgery, samples are taken from several lymph node stations. Only the nodes marked 7 in the drawing contain cancer. What is his N category?",
+   "correct": "N2",
+   "wrong": [
+    {
+     "t": "N1",
+     "why": "N1 is hilar and intrapulmonary nodes on the same side (stations 10 to 14)."
+    },
+    {
+     "t": "N3",
+     "why": "N3 is nodes of the opposite side or supraclavicular nodes."
+    },
+    {
+     "t": "N0",
+     "why": "N0 means no node contains cancer; here station 7 is positive."
+    }
+   ],
+   "why": "In the drawing, number 7 lies just below the division of the trachea: the subcarinal nodes. Subcarinal and same-side mediastinal nodes are N2. N2 disease makes the cancer at least stage III, and an unexpected N2 result after surgery is a reason for adjuvant treatment.",
+   "key": "Station 7 (subcarinal) = N2, for a tumor on either side.",
+   "slides": [
+    24,
+    29,
+    38,
+    64
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s024a",
+     "cap": "Drawing of the lymph node stations"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 61-year-old woman has a biopsy-proven 3 cm adenocarcinoma of the right upper lobe. CT of the chest shows no enlarged nodes. Her CT (a), PET (b) and PET-CT (c) of the upper abdomen are shown. What is the overall stage?",
+   "correct": "Stage IV",
+   "wrong": [
+    {
+     "t": "Stage I",
+     "why": "This would need a small tumor without any spread, but the PET is abnormal."
+    },
+    {
+     "t": "Stage II",
+     "why": "This is a larger tumor or disease in hilar nodes only, without distant spread."
+    },
+    {
+     "t": "Stage III",
+     "why": "This is spread to mediastinal nodes or local invasion, not spread below the diaphragm."
+    }
+   ],
+   "why": "The PET and the PET-CT show very active spots in the upper abdomen, one of them clearly inside the right side of the liver. The plain CT hardly shows them. A distant metastasis makes the cancer stage IV whatever the size of the tumor, so resection is not planned and treatment is systemic. This is why PET-CT is done before surgery.",
+   "key": "PET-CT finds metastases that CT misses; any distant metastasis = stage IV.",
+   "slides": [
+    12,
+    15,
+    19,
+    35,
+    38
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p028a",
+    "b12-p028d"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s019b",
+     "cap": "Upper abdomen: CT (a), PET (b), PET-CT (c)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 68-year-old man with a cancer in the right lung becomes breathless over two weeks. His chest X-ray is shown. A needle is put into the abnormal area at the right base, and the sample contains cancer cells. PET-CT shows no disease outside the chest. What is the M category?",
+   "correct": "M1a",
+   "wrong": [
+    {
+     "t": "M0",
+     "why": "M0 means no metastasis; cancer cells in this area already count as metastasis."
+    },
+    {
+     "t": "M1b",
+     "why": "M1b is one single metastasis outside the thorax."
+    },
+    {
+     "t": "M1c",
+     "why": "M1c is several metastases outside the thorax."
+    }
+   ],
+   "why": "The X-ray shows a white right base with a curved upper border that rises to the side: a pleural effusion. Cancer cells in the fluid make it a malignant effusion, which is M1a, spread inside the chest. This is stage IV, so the tumor is not resected. The aim is relief: drainage and, if it returns, pleurodesis.",
+   "key": "Malignant pleural effusion = M1a = stage IV: drain and pleurodesis, no resection.",
+   "slides": [
+    17,
+    35,
+    38,
+    66
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s017b",
+     "cap": "Chest X-ray, front view"
+    }
+   ]
   }
  ],
- "max_n": 20
+ "max_n": 24
 }

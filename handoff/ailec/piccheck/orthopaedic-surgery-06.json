@@ -2,5 +2,16 @@
  "checked": 25,
  "blind_correct": 25,
  "changed": [],
- "open": []
+ "open": [],
+ "strict_blind": {
+  "checked": 22,
+  "correct": 22,
+  "changed": [
+   {
+    "q": 13,
+    "problem": "distal fragment also has slight posterior-apex tilt, so 'Posterior angulation' was defensible (confidence 66)",
+    "fix": "option changed to 'Anterior angulation'"
+   }
+  ]
+ }
 }

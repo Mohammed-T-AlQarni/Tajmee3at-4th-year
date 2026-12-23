@@ -1,0 +1,17 @@
+{
+ "checked": 3,
+ "blind_correct": 3,
+ "changed": [
+  {
+   "q": 14,
+   "problem": "uncovered body of a patient at the edge of the ECMO photograph; picture slide not listed",
+   "fix": "cropped to the machine; slide 60 added"
+  },
+  {
+   "q": 12,
+   "problem": "cut-off letter at the top edge",
+   "fix": "cropped again"
+  }
+ ],
+ "open": []
+}

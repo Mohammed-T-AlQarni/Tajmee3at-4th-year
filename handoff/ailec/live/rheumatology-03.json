@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 24-year-old woman has a facial rash after sun exposure, painless mouth ulcers and swollen wrists. ANA and anti-dsDNA are positive. Blood count, creatinine and urinalysis are normal. Besides sun protection, which drug should be started?",
+   "stem": "A 24-year-old woman has swollen wrists and the rash shown, which appeared after a day at the beach. ANA and anti-dsDNA are positive. Blood count, creatinine and urinalysis are normal. Besides sun protection, which drug should be started?",
    "correct": "Hydroxychloroquine",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "It can be added if arthritis persists, but it is not the first drug."
     }
    ],
-   "why": "She has SLE limited to skin and joints, with no major organ involvement. The antimalarial hydroxychloroquine is the base treatment, and patients stay on it for life unless it is contraindicated.",
+   "why": "The picture shows a red, raised rash over both cheeks and the nose: the malar (butterfly) rash. She has SLE limited to skin and joints, with no major organ involvement. The antimalarial hydroxychloroquine is the base treatment and is continued for life unless it is contraindicated.",
    "key": "SLE without major organ disease = hydroxychloroquine + sun protection.",
    "slides": [
     63,
@@ -34,7 +34,13 @@
     "b12-p201a",
     "b12-p211c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "The rash on the face"
+    }
+   ]
   },
   {
    "n": 2,
@@ -436,7 +442,7 @@
   },
   {
    "n": 15,
-   "stem": "A 36-year-old woman with SLE has a sudden stroke. She lost a normal fetus at 18 weeks two years ago. She has a net-like purple rash on the thighs and platelets of 88 ×10⁹/L (normal 150-400). Which test is most likely to explain the whole picture?",
+   "stem": "A 36-year-old woman with SLE has a sudden stroke. She lost a normal fetus at 18 weeks two years ago. Platelets are 88 ×10⁹/L (normal 150-400). The skin of her thigh is shown. Which test is most likely to explain the whole picture?",
    "correct": "Lupus anticoagulant",
    "wrong": [
     {
@@ -452,7 +458,7 @@
      "why": "It is linked to fetal heart block, not to clotting or livedo."
     }
    ],
-   "why": "Arterial thrombosis, fetal death after 10 weeks, livedo reticularis and low platelets are all features of antiphospholipid syndrome. The antibodies are lupus anticoagulant, anticardiolipin and anti-beta2-glycoprotein I. About 30-40% of women with SLE have them.",
+   "why": "The picture shows a net-like red-purple pattern on the leg: livedo reticularis. With arterial thrombosis, fetal death after 10 weeks and low platelets, it points to antiphospholipid syndrome. The antibodies are lupus anticoagulant, anticardiolipin and anti-beta2-glycoprotein I. About 30-40% of women with SLE have them.",
    "key": "Clots + pregnancy loss + livedo + low platelets = antiphospholipid syndrome.",
    "slides": [
     75,
@@ -463,16 +469,22 @@
    "past": [
     "sh-rheumatology-04"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s073a",
+     "cap": "Skin of the leg"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 40-year-old woman has well-defined red plaques on the scalp and ears for 2 years. The scale is thick and extends into dilated hair follicles. Hair is permanently lost where old lesions have scarred. What is the most likely diagnosis?",
+   "stem": "A 40-year-old man has had the skin lesions shown for 2 years. They do not itch much, and older lesions have left scars. ANA is negative. What is the most likely diagnosis?",
    "correct": "Discoid lupus erythematosus",
    "wrong": [
     {
      "t": "Subacute cutaneous lupus",
-     "why": "It affects the shoulders, neck and upper trunk, usually spares the face and does not scar."
+     "why": "It can affect the neck and upper trunk, but its scale is thin and it does not scar."
     },
     {
      "t": "Acute cutaneous lupus rash",
@@ -480,11 +492,11 @@
     },
     {
      "t": "Chronic plaque psoriasis",
-     "why": "It has silvery scale, but no follicular plugging and no scarring hair loss."
+     "why": "It has silvery scale on elbows and knees, without follicular plugging or scars."
     }
    ],
-   "why": "Adherent scale with follicular plugging, scarring and permanent hair loss is typical of discoid lupus. Most patients keep skin disease only, and 5-10% develop SLE.",
-   "key": "Follicular plugging + scarring alopecia = discoid lupus.",
+   "why": "The picture shows sharply limited plaques with thick, adherent scale. The two dark points look like biopsy sites. Adherent scale with follicular plugging and scarring is typical of discoid lupus. Most patients keep skin disease only, and 5-10% develop SLE.",
+   "key": "Thick adherent scale + follicular plugging + scarring = discoid lupus.",
    "slides": [
     24,
     25,
@@ -492,7 +504,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Skin of the lower neck and upper chest"
+    }
+   ]
   },
   {
    "n": 17,
@@ -520,7 +538,143 @@
    "tag": "high-yield",
    "past": [],
    "note": ""
+  },
+  {
+   "stem": "A 35-year-old man with chronic cutaneous lupus asks about the hair loss shown in the picture. What should he be told about the hair in these areas?",
+   "correct": "It will not grow back in these areas",
+   "wrong": [
+    {
+     "t": "It will grow back when the lupus is quiet",
+     "why": "This is true for the diffuse, non-scarring hair loss of active SLE."
+    },
+    {
+     "t": "It will grow back after antifungal tablets",
+     "why": "Fungal infection gives scaly patches with broken hairs, not smooth pale scars."
+    },
+    {
+     "t": "It will not fall if he avoids shampoos",
+     "why": "Shampoo is not the cause; the inflammation has destroyed the follicles."
+    }
+   ],
+   "why": "The picture shows pale scarred patches without hair follicles, with a darker, inflamed edge. This is scarring alopecia from discoid lupus. The common lupus hair loss does not scar, and that hair grows back normally.",
+   "key": "Lupus hair loss regrows; discoid lupus scars, and the loss is permanent.",
+   "slides": [
+    25,
+    27
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 18,
+   "pics": [
+    {
+     "f": "s027a",
+     "cap": "The scalp from behind"
+    }
+   ]
+  },
+  {
+   "stem": "A 33-year-old woman has a rash on her shoulders and upper back that gets worse in the sun. Her face is clear. The rash is shown. Which antibody is most strongly linked to this type of rash?",
+   "correct": "Anti-Ro (SSA)",
+   "wrong": [
+    {
+     "t": "Anti-histone",
+     "why": "This is typical of drug-induced lupus, which rarely affects the skin."
+    },
+    {
+     "t": "Anti-Smith",
+     "why": "This is the most specific antibody for SLE, but it is not the marker of this rash."
+    },
+    {
+     "t": "Anti-centromere",
+     "why": "This belongs to limited systemic sclerosis."
+    }
+   ],
+   "why": "The picture shows ring-shaped red lesions with a slightly scaly edge and a clear centre. This is the annular form of subacute cutaneous lupus. It affects the shoulders, neck and upper trunk, spares the face, and is strongly associated with anti-Ro and anti-La.",
+   "key": "Annular or psoriasis-like rash on sun-exposed trunk, face spared = SCLE, anti-Ro/La.",
+   "slides": [
+    21,
+    22,
+    23
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 19,
+   "pics": [
+    {
+     "f": "s023b",
+     "cap": "Skin of the upper back"
+    }
+   ]
+  },
+  {
+   "stem": "A 27-year-old woman with joint pain and hair loss is examined. The doctor finds the lesion marked by the arrow. Which feature is typical of this lesion in SLE?",
+   "correct": "It usually causes no pain",
+   "wrong": [
+    {
+     "t": "It is usually very painful",
+     "why": "Strong pain suggests an aphthous ulcer, herpes or Behçet's disease."
+    },
+    {
+     "t": "It occurs only with nephritis",
+     "why": "Mucosal lesions are common in SLE and do not depend on kidney disease."
+    },
+    {
+     "t": "It is limited to the lips",
+     "why": "The arrow is on the palate; lupus lesions affect the palate or buccal mucosa."
+    }
+   ],
+   "why": "The arrow marks an ulcer with surrounding redness on the hard palate. Mucosal lesions occur in 25-45% of patients with SLE, on the palate or buccal mucosa. They are typically painless, so the doctor must look for them.",
+   "key": "Painless palate ulcer = think SLE: look, because the patient will not tell you.",
+   "slides": [
+    28
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "n": 20,
+   "pics": [
+    {
+     "f": "s028a",
+     "cap": "The open mouth"
+    }
+   ]
+  },
+  {
+   "stem": "A 42-year-old woman cannot climb stairs or comb her hair. She was told that she may have lupus because of the rash shown. Creatine kinase is 10 times normal. Which diagnosis fits the rash best?",
+   "correct": "Dermatomyositis",
+   "wrong": [
+    {
+     "t": "Discoid lupus",
+     "why": "This gives scaly, scarring plaques on the face, scalp and ears, without muscle disease."
+    },
+    {
+     "t": "Plaque psoriasis",
+     "why": "This gives thick silver scale on elbows and knees, and creatine kinase is normal."
+    },
+    {
+     "t": "Systemic sclerosis",
+     "why": "This gives tight, thick skin on the fingers with Raynaud's phenomenon."
+    }
+   ],
+   "why": "The picture shows red, slightly raised patches exactly over the knuckles and finger joints: Gottron's sign and papules. With proximal muscle weakness and high creatine kinase this is dermatomyositis. SLE can also cause myopathy with similar skin lesions, so the two can be confused.",
+   "key": "Red papules over the knuckles + proximal weakness = dermatomyositis.",
+   "slides": [
+    32,
+    33
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "n": 21,
+   "pics": [
+    {
+     "f": "s033a",
+     "cap": "The back of the hand"
+    }
+   ]
   }
  ],
- "max_n": 17
+ "max_n": 21
 }
