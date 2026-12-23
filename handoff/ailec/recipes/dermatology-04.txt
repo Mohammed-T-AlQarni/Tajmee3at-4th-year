@@ -4,31 +4,14 @@ use dermatology-04 s017-1 dermatology-04 s017a crop=0,.2,1,1
 use dermatology-04 s022-1 dermatology-04 s022a crop=0,0,1,.92
 use dermatology-04 s019-1 dermatology-04 s019c crop=0,.52,.475,.94
 use dermatology-04 s020-1 dermatology-04 s020a crop=.1,.1,.68,.98
-use dermatology-04 s026-1 dermatology-04 s026a
+slide dermatology-04 26 dermatology-04 s026a crop=.405,.13,.655,.62
 use dermatology-04 s027-1 dermatology-04 s027a crop=.05,0,.97,.85
-use dermatology-04 s032-2 dermatology-04 s032b
-use dermatology-04 s037-4 dermatology-04 s037d
 use dermatology-04 s046-1 dermatology-04 s046a
 use dermatology-04 s048-1 dermatology-04 s048a crop=.05,0,1,.93
-use dermatology-04 s045-1 dermatology-04 s045a crop=.0,.45,.75,1
-use dermatology-04 s047-2 dermatology-04 s047b crop=.02,.03,.93,.97
-use dermatology-04 s052-2 dermatology-04 s052b
-use dermatology-04 s054-2 dermatology-04 s054b crop=0,.05,.9,.85
-use dermatology-04 s055-2 dermatology-04 s055b mask=0,.38,1,.49
-use dermatology-04 s055-3 dermatology-04 s055c
-use dermatology-04 s059-1 dermatology-04 s059a
-use dermatology-04 s036-1 dermatology-04 s036a crop=.12,.1,.62,.52
-use dermatology-04 s043-2 dermatology-04 s043b crop=.3,0,1,1
-use dermatology-04 s013-2 dermatology-04 s013b
-use dermatology-04 s042-2 dermatology-04 s042b
-use dermatology-04 s021-3 dermatology-04 s021c crop=0,.1,1,.62
-slide dermatology-04 26 dermatology-04 s026a crop=0,0,1,1
-slide dermatology-04 55 dermatology-04 s055b crop=0,0,1,1
-slide dermatology-04 47 dermatology-04 s047x crop=0,0,1,1
 use dermatology-04 s045-1 dermatology-04 s045a crop=.12,.62,.72,1
-use dermatology-04 s047-2 dermatology-04 s047b crop=.02,.052,.93,.97
+use dermatology-04 s047-2 dermatology-04 s047b crop=.02,.07,.93,.97
+use dermatology-04 s052-2 dermatology-04 s052b
+slide dermatology-04 55 dermatology-04 s055b mask=.5,.485,1,.55 crop=.555,.25,.925,.845
 use dermatology-04 s059-1 dermatology-04 s059a crop=.2,0,1,.85
 use dermatology-04 s036-1 dermatology-04 s036a crop=.12,.16,.45,.44
-slide dermatology-04 26 dermatology-04 s026a crop=.405,.13,.655,.62
-slide dermatology-04 55 dermatology-04 s055b mask=.5,.485,1,.55 crop=.555,.25,.925,.845
-use dermatology-04 s047-2 dermatology-04 s047b crop=.02,.07,.93,.97
+use dermatology-04 s021-3 dermatology-04 s021c crop=0,.1,1,.62

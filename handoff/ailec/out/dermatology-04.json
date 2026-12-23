@@ -5,7 +5,7 @@
  "questions": [
   {
    "n": 1,
-   "stem": "A 23-year-old man has slowly spreading, chalk-white, well-circumscribed patches around the mouth and on both hands. They do not itch or scale. A biopsy from a white patch is examined. Which epidermal finding is expected?",
+   "stem": "A 33-year-old man has slowly spreading skin lesions on the neck, around the mouth and on both hands. They do not itch or scale. The back of his neck is shown. A biopsy from a lesion is examined. Which epidermal finding is expected?",
    "correct": "Complete absence of melanocytes",
    "wrong": [
     {
@@ -21,7 +21,7 @@
      "why": "This follows inflammation and gives dark marks, not white patches."
     }
    ],
-   "why": "Acquired symmetrical chalk-white patches around orifices and on the hands are vitiligo. The colour is lost completely because the melanocytes themselves are gone. Biopsy is only needed sometimes, in early disease.",
+   "why": "The photograph shows a well-circumscribed chalk-white patch. Acquired white patches around orifices and on the hands are vitiligo. The colour is lost completely because the melanocytes themselves are gone. Biopsy is only needed sometimes, in early disease.",
    "key": "Vitiligo = acquired, chalk white, melanocytes ABSENT.",
    "slides": [
     12,
@@ -34,7 +34,19 @@
     "b12-p237a-1",
     "sh-dermatology-12"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s015a",
+     "cap": "Clinical photograph, back of the neck"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s027a",
+     "cap": "Biopsy of such a lesion (H&E): the basal layer has no melanocytes and no brown pigment"
+    }
+   ]
   },
   {
    "n": 2,
@@ -70,7 +82,7 @@
   },
   {
    "n": 3,
-   "stem": "A 19-year-old woman with vitiligo had an appendectomy six months ago. New white patches have now appeared exactly along the surgical scar. What is this called?",
+   "stem": "A 19-year-old woman with long-standing facial vitiligo cut the skin of her leg on a wire fence six months ago. The lesions shown have since appeared exactly where the skin was injured. What is this called?",
    "correct": "Koebner sign",
    "wrong": [
     {
@@ -86,7 +98,7 @@
      "why": "This is skin that peels with light pressure, as in pemphigus."
     }
    ],
-   "why": "New lesions on previously normal skin after trauma are the Koebner phenomenon. Vitiligo prefers areas of friction and injury for this reason. Patients should avoid skin injury and wear loose clothing.",
+   "why": "The photograph shows white patches in straight lines, which follow the injury. New lesions on previously normal skin after trauma are the Koebner phenomenon. Vitiligo prefers areas of friction and injury for this reason. Patients should avoid skin injury and wear loose clothing.",
    "key": "Trauma then new lesions = Koebner phenomenon (vitiligo, psoriasis).",
    "slides": [
     17,
@@ -94,11 +106,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s017a",
+     "cap": "Clinical photograph, lower limb"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 34-year-old woman with generalized vitiligo feels well. You plan blood tests for associated autoimmune disease. Which test has the highest yield, because it looks for the strongest association?",
+   "stem": "A 34-year-old woman has had the lesions shown on her knees, elbows and hands for two years. She feels well. You plan blood tests for associated autoimmune disease. Which test has the highest yield, because it looks for the strongest association?",
    "correct": "Thyroid function tests",
    "wrong": [
     {
@@ -114,7 +132,7 @@
      "why": "It screens for Addison disease, which is a rarer association."
     }
    ],
-   "why": "Vitiligo is linked to several autoimmune diseases. Autoimmune thyroid disease, especially Hashimoto thyroiditis, is the strongest association. Thyroid function is therefore checked, and ANA and B12 can also be done.",
+   "why": "The photograph shows symmetrical, well-defined, completely white patches over the knees: vitiligo. It is linked to several autoimmune diseases, and autoimmune thyroid disease, especially Hashimoto thyroiditis, is the strongest association. Thyroid function is therefore checked, and ANA and B12 can also be done.",
    "key": "Vitiligo: check the thyroid first.",
    "slides": [
     24,
@@ -122,11 +140,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "Clinical photograph, both knees"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 28-year-old man has vitiligo limited to two small patches on the cheek for four months. He asks for treatment to bring the colour back. Which is an appropriate first-line treatment?",
+   "stem": "A 28-year-old man has had the lesion shown for four months. It does not itch or scale, and he has no other lesions. He asks for treatment to bring the colour back. Which is an appropriate first-line treatment?",
    "correct": "Topical tacrolimus ointment",
    "wrong": [
     {
@@ -142,7 +166,7 @@
      "why": "It treats tinea versicolor, where the pale macules have fine scale."
     }
    ],
-   "why": "First-line options for limited vitiligo are topical corticosteroids, calcineurin inhibitors (tacrolimus, pimecrolimus) and topical ruxolitinib. Calcineurin inhibitors can be combined with phototherapy.",
+   "why": "The photograph shows one sharply bordered white patch at the eyebrow: focal vitiligo. First-line options for limited vitiligo are topical corticosteroids, calcineurin inhibitors (tacrolimus, pimecrolimus) and topical ruxolitinib. Calcineurin inhibitors can be combined with phototherapy.",
    "key": "Vitiligo first line: topical steroid, tacrolimus or ruxolitinib, with or without UVB.",
    "slides": [
     30,
@@ -151,11 +175,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s020a",
+     "cap": "Clinical photograph, eyebrow region"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 55-year-old dark-skinned woman has vitiligo over almost her whole body, with only a few brown areas left on her face. Topical treatment and two years of phototherapy have failed. She wants an even colour. What is the best option?",
+   "stem": "A 55-year-old dark-skinned man has had a slowly progressive skin disease for 25 years. His back is shown, and the rest of his body looks the same. Topical treatment and two years of phototherapy have failed. He wants an even colour. What is the best option?",
    "correct": "Depigmentation with 20% MBEH",
    "wrong": [
     {
@@ -171,7 +201,7 @@
      "why": "It aims at repigmentation of small areas, and phototherapy has already failed."
     }
    ],
-   "why": "Almost all pigment is lost and repigmentation has failed. The option is to remove the remaining colour with 20% monobenzyl ether of hydroquinone (MBEH). It is considered in severely affected dark-skinned people.",
+   "why": "The photograph shows skin that is almost completely white, with only a few brown areas left on the shoulders and arms. This is vitiligo universalis. Repigmentation has failed, so the option is to remove the remaining colour with 20% monobenzyl ether of hydroquinone (MBEH). It is considered in severely affected dark-skinned people.",
    "key": "Very extensive vitiligo that failed repigmentation = MBEH depigmentation.",
    "slides": [
     34,
@@ -179,11 +209,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s021c",
+     "cap": "Clinical photograph, back"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 10-year-old boy has a chalk-white band on the right side of the chin and neck, which stops at the midline. It appeared within a few months and has been stable since. Which type of vitiligo is this?",
+   "stem": "A 22-year-old man has the lesion shown on one side of his abdomen. It appeared within a few months and has been stable for two years. The rest of his skin is normal. Which type of vitiligo is this?",
    "correct": "Segmental vitiligo",
    "wrong": [
     {
@@ -199,7 +235,7 @@
      "why": "This is a generalized type, with scattered patches on both sides."
     }
    ],
-   "why": "A one-sided band that respects the midline is segmental vitiligo, a localized type. Acrofacial, vulgaris and universalis are generalized. When it is stable, segmental disease can be treated surgically.",
+   "why": "The photograph shows a white band on one side of the abdomen that does not cross the midline. This is segmental vitiligo, a localized type. Acrofacial, vulgaris and universalis are generalized. When it is stable, segmental disease can be treated surgically.",
    "key": "One side, stops at the midline = segmental vitiligo.",
    "slides": [
     18,
@@ -208,11 +244,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s019c",
+     "cap": "Clinical photograph, abdomen"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 40-year-old farmer with oculocutaneous albinism comes for follow-up. He asks what is the most important long-term measure to protect his health. What should you advise?",
+   "stem": "A 30-year-old woman has had the appearance shown since birth. Her skin is milky white, and bright light hurts her eyes. Her parents are cousins with normal colouring. What is the most important long-term measure to protect her health?",
    "correct": "Lifelong strict sun protection",
    "wrong": [
     {
@@ -228,7 +270,7 @@
      "why": "It is used in vitiligo and cannot correct an inherited enzyme defect."
     }
    ],
-   "why": "Without melanin the skin has no natural UV protection. These patients get squamous cell carcinoma, basal cell carcinoma and melanoma. There is no cure, so care depends on clothing, sunscreen of at least SPF 30 and UV sunglasses.",
+   "why": "The photograph shows white hair and a very pale iris. With milky skin and photophobia since birth this is oculocutaneous albinism. Without melanin the skin has no natural UV protection, so these patients get squamous cell carcinoma, basal cell carcinoma and melanoma. There is no cure; care depends on clothing, sunscreen of at least SPF 30 and UV sunglasses.",
    "key": "Albinism: no cure; sun protection for life because of skin cancer risk.",
    "slides": [
     39,
@@ -240,7 +282,13 @@
     "b12-p237a-2",
     "sh-dermatology-14"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s036a",
+     "cap": "Clinical photograph, hair and eye region"
+    }
+   ]
   },
   {
    "n": 9,
@@ -274,7 +322,7 @@
   },
   {
    "n": 10,
-   "stem": "A 14-year-old fair-skinned girl has many light brown macules, 1-3 mm wide, on the nose, cheeks and shoulders. They become darker every summer and fade in winter. What explains these lesions?",
+   "stem": "A 24-year-old fair-skinned woman has had the lesions shown on her nose, cheeks and shoulders since childhood. They become darker every summer and fade in winter. What explains these lesions?",
    "correct": "More melanin transferred to keratinocytes",
    "wrong": [
     {
@@ -290,7 +338,7 @@
      "why": "This is vitiligo, where the lesions are white and not brown."
     }
    ],
-   "why": "Small light brown macules that change with the season are freckles (ephelides). The number of melanocytes is not increased. There are more melanized melanosomes, and more of them pass to the keratinocytes.",
+   "why": "The photograph shows many small light brown macules. Lesions like these that change with the season are freckles (ephelides). The number of melanocytes is not increased. There are more melanized melanosomes, and more of them pass to the keratinocytes.",
    "key": "Freckle = more melanin, darkens with sun. Lentigo = more melanocytes, no change with sun.",
    "slides": [
     45,
@@ -298,11 +346,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "Clinical photograph, close-up of the cheek"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s046a",
+     "cap": "Microscopy: arrow 1 marks brown melanin in the basal cells"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 7-year-old boy has a single brown macule, 3 mm wide, on the buttock since early childhood. Its colour does not change with the seasons. Biopsy shows a mild increase in normal melanocytes. What is the diagnosis?",
+   "stem": "A 19-year-old man has had the two dark lesions shown on his covered skin since early childhood. Each is about 4 mm wide and flat. Their colour does not change with the seasons. What is the diagnosis?",
    "correct": "Lentigo simplex",
    "wrong": [
     {
@@ -318,7 +378,7 @@
      "why": "It gives darker facial patches with pigment in the dermis."
     }
    ],
-   "why": "A brown macule on covered skin that began early in life and does not depend on sun is lentigo simplex. Its mechanism is a mild increase in the number of normal melanocytes.",
+   "why": "The photograph shows two small, evenly dark brown macules. Brown macules on covered skin that began early in life and do not depend on sun are lentigo simplex. The mechanism is a mild increase in the number of normal melanocytes.",
    "key": "Lentigo simplex: any site, not sun related, increased number of melanocytes.",
    "slides": [
     47,
@@ -326,11 +386,23 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047b",
+     "cap": "Clinical photograph, close-up of the skin"
+    }
+   ],
+   "pics_after": [
+    {
+     "f": "s048a",
+     "cap": "Microscopy of lentigo simplex: more pigment cells along the basal layer"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 31-year-old woman has symmetrical tan patches with irregular borders on the cheeks, forehead and upper lip for eight months. She uses several medicines. Which one most likely contributed to this?",
+   "stem": "A 31-year-old woman has had the skin change shown on both cheeks, the forehead and the upper lip for eight months. She uses several medicines. Which one most likely contributed to this?",
    "correct": "Combined oral contraceptive",
    "wrong": [
     {
@@ -346,7 +418,7 @@
      "why": "This is not one of the known contributing factors."
     }
    ],
-   "why": "Symmetrical tan facial patches in a young woman are melasma. High oestrogen from pregnancy or contraceptive pills is a main contributing factor. Others are UV light, genetics, thyroid autoimmunity and anti-epileptic drugs.",
+   "why": "The photograph shows an irregularly bordered, evenly tan patch on the cheek. Symmetrical patches like this in a young woman are melasma. High oestrogen from pregnancy or contraceptive pills is a main contributing factor. Others are UV light, genetics, thyroid autoimmunity and anti-epileptic drugs.",
    "key": "Melasma triggers: sun, pregnancy, contraceptive pill, genes.",
    "slides": [
     50,
@@ -356,11 +428,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s052b",
+     "cap": "Clinical photograph, cheek"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 36-year-old woman has brown patches on both cheeks. Under Wood lamp these areas look much darker and clearer than in room light. What does this finding tell you about her melasma?",
+   "stem": "A 36-year-old woman has brown patches on her forehead. The picture shows them in room light (top) and under Wood lamp (bottom). What does this examination tell you about her melasma?",
    "correct": "The pigment is mainly epidermal",
    "wrong": [
     {
@@ -376,7 +454,7 @@
      "why": "This gives coral-red fluorescence in erythrasma."
     }
    ],
-   "why": "Wood lamp shows the depth of pigment. In most melasma the pigment is in the epidermis, so the lamp accentuates it. Dermal melasma is darker to the eye and does not change under the lamp.",
+   "why": "The picture shows that the patches look much darker and clearer under Wood lamp than in room light. The lamp accentuates pigment in the epidermis, which is the usual type of melasma. Dermal melasma is darker to the eye and does not change under the lamp.",
    "key": "Wood lamp: epidermal melasma is accentuated, dermal melasma is not.",
    "slides": [
     53,
@@ -384,7 +462,13 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055b",
+     "cap": "Forehead in room light (top) and under Wood lamp (bottom)"
+    }
+   ]
   },
   {
    "n": 14,
@@ -417,7 +501,7 @@
   },
   {
    "n": 15,
-   "stem": "A 20-year-old dark-skinned man has flat brown marks on both cheeks, exactly where his acne spots healed two months ago. He has no active pustules. What is the mechanism of these marks?",
+   "stem": "A 20-year-old man had acne on both cheeks. All pustules healed two months ago, and the marks shown have stayed in the same places. They are flat and do not itch. What is the mechanism of these marks?",
    "correct": "Melanocyte overactivity after inflammation",
    "wrong": [
     {
@@ -433,7 +517,7 @@
      "why": "This contributes to melasma, mostly in women, as larger patches."
     }
    ],
-   "why": "Brown marks at sites of healed acne are postinflammatory hyperpigmentation. Inflammatory mediators make melanocytes larger and more active, so more melanin is made. The treatment is the same as for melasma.",
+   "why": "The photograph shows small flat brown marks on the cheek. Marks at sites of healed acne are postinflammatory hyperpigmentation. Inflammatory mediators make melanocytes larger and more active, so more melanin is made. The treatment is the same as for melasma.",
    "key": "Dark marks after acne = postinflammatory hyperpigmentation, treated like melasma.",
    "slides": [
     59,
@@ -443,8 +527,84 @@
    "past": [
     "sh-dermatology-20"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s059a",
+     "cap": "Clinical photograph, cheek"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "A 40-year-old man has the skin lesion shown on his neck. It is completely flat and smooth when you touch it. Which term describes this primary lesion best?",
+   "correct": "Patch",
+   "wrong": [
+    {
+     "t": "Macule",
+     "why": "It is also flat, but it is less than 10 mm wide."
+    },
+    {
+     "t": "Plaque",
+     "why": "It is wide too, but it is raised and can be felt."
+    },
+    {
+     "t": "Papule",
+     "why": "It is a small raised lesion that can be felt."
+    }
+   ],
+   "why": "The photograph shows a pale area several centimetres wide on the neck. A circumscribed flat colour change larger than 10 mm is a patch. The same change below 10 mm is a macule.",
+   "key": "Flat colour change: under 10 mm = macule, over 10 mm = patch.",
+   "slides": [
+    4,
+    8
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p228b"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s008a",
+     "cap": "Clinical photograph, neck"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "A 30-year-old man has a pale area around one eye that is hard to see in daylight. It has no scale and no itch. The area is examined with a special lamp in a dark room, and the result is shown. What is the most likely diagnosis?",
+   "correct": "Vitiligo",
+   "wrong": [
+    {
+     "t": "Erythrasma",
+     "why": "It gives coral-red fluorescence, mostly in the armpits and groin."
+    },
+    {
+     "t": "Pityriasis alba",
+     "why": "It is only partly pale, with ill-defined edges and fine scale, so it does not become bright white."
+    },
+    {
+     "t": "Melasma",
+     "why": "It is a brown patch; under the lamp it looks darker, not brighter."
+    }
+   ],
+   "why": "The picture shows that the area becomes bright blue-white with very sharp borders under the Wood lamp. This means that the pigment is completely lost, as in vitiligo. The diagnosis is clinical, but the lamp makes white patches easier to see in fair skin.",
+   "key": "Wood lamp makes vitiligo patches bright white and sharp.",
+   "slides": [
+    25,
+    26
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "Eye region under Wood lamp"
+    }
+   ]
   }
  ],
- "max_n": 15
+ "max_n": 17
 }

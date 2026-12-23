@@ -33,7 +33,7 @@
   },
   {
    "n": 2,
-   "stem": "A 30-year-old man has sudden palpitations but is stable. His ECG shows narrow QRS complexes with equal R-R intervals of one and a half large squares. No P waves can be seen, and the baseline between the complexes is flat. What is the rhythm?",
+   "stem": "A 30-year-old man has sudden palpitations for one hour. He is alert and his blood pressure is normal. His ECG strip is shown. What is the rhythm?",
    "correct": "Supraventricular tachycardia",
    "wrong": [
     {
@@ -49,7 +49,7 @@
      "why": "A normal P wave would be seen before each QRS complex."
     }
    ],
-   "why": "The rate is 300 / 1.5 = 200/min. When P waves are absent, look at the rhythm next: irregular means atrial fibrillation. If it is regular, look at the rate: a tachycardia is SVT, 60-100/min is accelerated junctional rhythm, and a slow rate is junctional escape rhythm.",
+   "why": "The strip shows narrow QRS complexes with equal R-R intervals of about 1.6 large squares, so the rate is about 180/min. No P waves can be seen. When P waves are absent, irregular means atrial fibrillation. If the rhythm is regular, look at the rate: a tachycardia is SVT, 60-100/min is accelerated junctional rhythm, and a slow rate is junctional escape rhythm.",
    "key": "No P waves: irregular = AF; regular and fast = SVT; regular and slow = junctional escape.",
    "slides": [
     40,
@@ -60,11 +60,17 @@
    "past": [
     "b12-p264d"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s040a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
   },
   {
    "n": 3,
-   "stem": "A 58-year-old man with long-standing lung disease has an ECG. The QRS complex is mainly negative in lead I and mainly positive in lead aVF. How do you describe his cardiac axis?",
+   "stem": "A 58-year-old man with long-standing lung disease has an ECG. The limb leads are shown. How do you describe his cardiac axis?",
    "correct": "Right axis deviation",
    "wrong": [
     {
@@ -80,7 +86,7 @@
      "why": "Here the QRS is negative in both lead I and aVF."
     }
    ],
-   "why": "The quadrant approach uses leads I and aVF. Negative in I means the vector points away from the left arm. Positive in aVF means it points down. Together this is right axis deviation.",
+   "why": "The QRS is mainly negative in lead I and positive in aVF. Negative in I means the vector points away from the left arm. Positive in aVF means it points down. Together this is right axis deviation (quadrant approach).",
    "key": "I negative + aVF positive = right axis. I positive + aVF negative = left axis.",
    "slides": [
     34,
@@ -89,11 +95,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s034a",
+     "cap": "ECG, limb leads"
+    }
+   ]
   },
   {
    "n": 4,
-   "stem": "A 72-year-old woman has palpitations and dyspnoea. Her ECG shows narrow QRS complexes at about 130/min with changing R-R intervals. There are no P waves, only a fine wavy baseline. What is the rhythm?",
+   "stem": "A 72-year-old woman has palpitations and tiredness for two weeks. Her 12-lead ECG is shown. What is the rhythm?",
    "correct": "Atrial fibrillation",
    "wrong": [
     {
@@ -109,7 +121,7 @@
      "why": "P waves are present, and the PR interval gets longer until one beat is dropped."
     }
    ],
-   "why": "Absent P waves with irregularly irregular QRS complexes mean atrial fibrillation. The atria do not contract in an organised way. The AV node conducts the impulses at random.",
+   "why": "The ECG shows no P waves, and the R-R intervals change without any pattern. Absent P waves with irregularly irregular QRS complexes mean atrial fibrillation. The atria do not contract in an organised way, and the AV node conducts the impulses at random.",
    "key": "No P waves + irregularly irregular QRS = atrial fibrillation.",
    "slides": [
     40
@@ -120,11 +132,17 @@
     "b12-p264d",
     "b12-p280a-49"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s026a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 5,
-   "stem": "A 65-year-old man has a regular pulse of 150/min. In leads II, III and aVF the P waves are replaced by regular saw-tooth waves at about 300/min, and every second wave is followed by a narrow QRS. What is the diagnosis?",
+   "stem": "A 65-year-old man has mild palpitations. His pulse is regular at about 75/min. His ECG strip is shown. What is the diagnosis?",
    "correct": "Atrial flutter",
    "wrong": [
     {
@@ -140,8 +158,8 @@
      "why": "It is a wide-QRS tachycardia, but here the QRS is narrow."
     }
    ],
-   "why": "Saw-tooth waves that replace the P waves are flutter waves. The atrial rate is about 300/min, and 2:1 conduction gives a regular ventricular rate of about 150/min.",
-   "key": "Saw-tooth baseline = atrial flutter; think of it when the rate is a regular 150.",
+   "why": "The strip shows saw-tooth waves between narrow, regular QRS complexes. These flutter waves replace the P waves. The AV node lets through only some of them, so the ventricular rate can be normal, or about 150/min when every second wave is conducted.",
+   "key": "Saw-tooth baseline = atrial flutter; also think of it when the rate is a regular 150.",
    "slides": [
     41
    ],
@@ -151,11 +169,17 @@
     "b12-p306b",
     "b12-p280a-51"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s041a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
   },
   {
    "n": 6,
-   "stem": "A 38-year-old woman has a loud first heart sound and a mid-diastolic rumble at the apex. In lead II of her ECG, the P waves are wide (0.14 s) and have two peaks like the letter M. What do these P waves indicate?",
+   "stem": "A 38-year-old woman has a loud first heart sound and a mid-diastolic rumble at the apex. Lead II of her ECG is shown, and the arrows mark the P waves. What do these P waves indicate?",
    "correct": "Left atrial enlargement",
    "wrong": [
     {
@@ -171,7 +195,7 @@
      "why": "This is seen as tall R waves in V1 and V2, not in the P wave."
     }
    ],
-   "why": "A wide, notched P wave in lead II is P mitrale. It shows left atrial enlargement, here because of mitral stenosis. A tall, peaked P wave is P pulmonale and shows right atrial enlargement.",
+   "why": "The arrows mark wide P waves with two peaks like the letter M (P mitrale). They show left atrial enlargement, here because of mitral stenosis. A tall, peaked P wave is P pulmonale and shows right atrial enlargement.",
    "key": "P mitrale: wide and notched = left atrium. P pulmonale: tall and peaked = right atrium.",
    "slides": [
     42,
@@ -181,11 +205,17 @@
    "past": [
     "b12-p262c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s042a",
+     "cap": "ECG, lead II"
+    }
+   ]
   },
   {
    "n": 7,
-   "stem": "A 22-year-old athlete has a routine ECG. The PR interval becomes longer with each beat: 0.18, 0.24 and 0.30 s. The next P wave is not followed by a QRS, and then the cycle starts again. What is this conduction disorder?",
+   "stem": "A 22-year-old athlete has a routine ECG before a competition. He has no symptoms. His rhythm strip is shown. What is this conduction disorder?",
    "correct": "Mobitz type I block",
    "wrong": [
     {
@@ -201,7 +231,7 @@
      "why": "There is no relation at all between P waves and QRS complexes."
     }
    ],
-   "why": "Progressive lengthening of the PR interval followed by a non-conducted P wave is the Wenckebach phenomenon. This is second-degree AV block, Mobitz type I.",
+   "why": "In the strip the PR interval gets longer with each beat, and then a P wave is not followed by a QRS. After the pause the cycle starts again. This is the Wenckebach phenomenon: second-degree AV block, Mobitz type I.",
    "key": "PR longer, longer, longer, then a dropped beat = Wenckebach (Mobitz I).",
    "slides": [
     46
@@ -210,11 +240,17 @@
    "past": [
     "b12-p280a-52"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s046a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
   },
   {
    "n": 8,
-   "stem": "A 76-year-old man has had two near-faints. His ECG shows a constant PR interval of 0.18 s. Every third P wave is suddenly not followed by a QRS complex. What is the most accurate diagnosis?",
+   "stem": "A 76-year-old man has had two near-faints. A rhythm strip with the measured PR intervals is shown. What is the most accurate diagnosis?",
    "correct": "Mobitz type II block",
    "wrong": [
     {
@@ -230,7 +266,7 @@
      "why": "The PR interval would vary at random, because P and QRS are not related."
     }
    ],
-   "why": "Dropped beats mean second-degree AV block. The PR interval of the conducted beats is fixed, so this is Mobitz type II. In Mobitz type I the PR interval lengthens first.",
+   "why": "Every third P wave is not followed by a QRS, and the PR interval of the conducted beats is always the same (0.24 s). Dropped beats with a fixed PR interval mean second-degree AV block, Mobitz type II. In Mobitz type I the PR interval lengthens first.",
    "key": "Dropped QRS with a fixed PR = Mobitz II. Dropped QRS after a lengthening PR = Mobitz I.",
    "slides": [
     47
@@ -240,11 +276,17 @@
     "b12-p280a-52",
     "b12-p280a-50"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s047a",
+     "cap": "ECG rhythm strip (drawing)"
+    }
+   ]
   },
   {
    "n": 9,
-   "stem": "An 80-year-old woman is found on the floor after a blackout. Her ECG shows P waves at a regular 90/min and QRS complexes at a regular 34/min. The PR interval changes from beat to beat without any pattern. What is the diagnosis?",
+   "stem": "An 80-year-old woman is found on the floor after a blackout. Her pulse is slow. Her rhythm strip is shown. What is the diagnosis?",
    "correct": "Complete heart block",
    "wrong": [
     {
@@ -260,7 +302,7 @@
      "why": "Each QRS would follow a P wave with a constant PR interval."
     }
    ],
-   "why": "The atria and the ventricles each have their own regular rhythm, and there are more P waves than QRS complexes. There is no relation between them. This is third-degree (complete) AV block.",
+   "why": "The strip shows slow, wide, regular QRS complexes and more P waves than QRS complexes. The P waves have no fixed relation to the QRS: the PR interval changes without a pattern. This is third-degree (complete) AV block.",
    "key": "P and QRS both regular but unrelated, with more P than QRS = complete heart block.",
    "slides": [
     48
@@ -270,11 +312,17 @@
     "b12-p255d",
     "b12-p276d-23"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s048a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
   },
   {
    "n": 10,
-   "stem": "A 21-year-old man has had several attacks of rapid palpitations. Between attacks the ECG shows a PR interval of 0.09 s. The first part of the QRS rises slowly, and the QRS lasts 0.13 s. What is the most likely diagnosis?",
+   "stem": "A 21-year-old man has had several attacks of rapid palpitations. He is well now. The ECG recorded between attacks is shown. What is the most likely diagnosis?",
    "correct": "Wolff-Parkinson-White pattern",
    "wrong": [
     {
@@ -290,7 +338,7 @@
      "why": "It is recognised by pathological Q waves or loss of R waves, not by a short PR."
     }
    ],
-   "why": "A short PR interval with a slurred QRS upstroke (delta wave) and a wide QRS is the WPW pattern. An accessory pathway bypasses the AV node and excites part of the ventricle early.",
+   "why": "The PR interval is very short and the QRS starts with a slow, slurred rise (delta wave), seen well in V4 to V6. The QRS is wide. This is the WPW pattern. An accessory pathway bypasses the AV node and excites part of the ventricle early.",
    "key": "Short PR + delta wave + wide QRS = WPW.",
    "slides": [
     49,
@@ -300,11 +348,17 @@
    "past": [
     "b12-p263a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s050a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 11,
-   "stem": "A 70-year-old diabetic man has an ECG before cataract surgery. He has no symptoms. There are Q waves deeper than 2 mm in leads II, III and aVF, with an isoelectric ST segment. What do these Q waves most likely mean?",
+   "stem": "A 70-year-old diabetic man has an ECG before cataract surgery. He has no symptoms and has never had chest pain. The ECG is shown. What do the abnormal findings in leads II, III and aVF most likely mean?",
    "correct": "An old full-thickness infarct",
    "wrong": [
     {
@@ -320,7 +374,7 @@
      "why": "Normal septal Q waves are smaller than 2 mm and usually seen in the lateral leads."
     }
    ],
-   "why": "Q waves of more than 2 mm show full-thickness damage of the myocardium. They are a late sign of infarction. A normal ST segment means the infarct is not recent. Silent infarction is common in diabetics.",
+   "why": "Leads II, III and aVF show pathological Q waves with inverted T waves, and the ST segment is not raised. Q waves of more than 2 mm show full-thickness damage of the myocardium and are a late sign of infarction. Silent infarction is common in diabetics.",
    "key": "Q wave <2 mm can be normal; >2 mm = full-thickness infarct, a late sign.",
    "slides": [
     51
@@ -329,11 +383,17 @@
    "past": [
     "b12-p263c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s055a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 12,
-   "stem": "A 55-year-old smoker has had crushing chest pain, sweating and nausea for one hour. His ECG shows ST elevation of 3 mm in leads II, III and aVF, with ST depression in leads I and aVL. Which part of the heart is affected?",
+   "stem": "A 55-year-old smoker has had crushing chest pain, sweating and nausea for one hour. His ECG is shown. Which part of the heart is affected?",
    "correct": "Inferior wall",
    "wrong": [
     {
@@ -349,7 +409,7 @@
      "why": "It typically shows ST depression and tall R waves in V1-V3."
     }
    ],
-   "why": "Leads II, III and aVF look at the inferior surface of the heart. ST elevation there with chest pain is an acute inferior STEMI. The depression in I and aVL is a reciprocal change.",
+   "why": "The ECG shows ST elevation in leads II, III and aVF (circled). These leads look at the inferior surface of the heart, so this is an acute inferior STEMI. The ST depression in I and aVL is a reciprocal change.",
    "key": "II, III, aVF = inferior. I, aVL, V5-V6 = lateral. V1-V4 = anteroseptal.",
    "slides": [
     74,
@@ -360,11 +420,17 @@
     "b12-p263c",
     "b12-p261b"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s074a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 13,
-   "stem": "A 27-year-old man has sharp chest pain that eases when he leans forward. His ECG shows concave ST elevation in nearly all leads, without reciprocal ST depression in the limb leads I and aVL. Which cause of ST elevation is most likely?",
+   "stem": "A 27-year-old man has had sharp chest pain for one day after a cold. It eases when he leans forward. His ECG is shown. What is the most likely diagnosis?",
    "correct": "Acute pericarditis",
    "wrong": [
     {
@@ -380,7 +446,7 @@
      "why": "ST elevation persists for a long time after an infarction, with Q waves in the same leads."
     }
    ],
-   "why": "ST elevation is not always infarction. Diffuse elevation that does not follow one coronary territory, with positional pain, suggests acute pericarditis. Other causes are Prinzmetal's angina, early repolarisation and ventricular aneurysm.",
+   "why": "The ECG shows ST elevation in nearly all leads (I, II, III, aVF and V2 to V6), without ST depression in the opposite limb leads. Diffuse elevation that does not follow one coronary territory, with positional pain, suggests acute pericarditis. Other causes of ST elevation are infarction, Prinzmetal's angina, early repolarisation and ventricular aneurysm.",
    "key": "ST elevation in one territory = STEMI; ST elevation in almost all leads = pericarditis.",
    "slides": [
     73,
@@ -390,11 +456,17 @@
    "past": [
     "b12-p261a"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s080a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 14,
-   "stem": "A 63-year-old man with cardiomyopathy has a routine ECG in sinus rhythm. The PR interval is 0.17 s and the QRS lasts 0.16 s. There is a wide notched R wave in V5, V6 and lead I, and a deep wide S wave in V1. What is the abnormality?",
+   "stem": "A 63-year-old man with cardiomyopathy has a routine ECG in sinus rhythm. The chest leads are shown, and the arrow in V1 marks the width of the QRS. What is the abnormality?",
    "correct": "Left bundle branch block",
    "wrong": [
     {
@@ -410,7 +482,7 @@
      "why": "It has a short PR interval and a slurred start of the QRS."
     }
    ],
-   "why": "A normal QRS lasts less than 0.12 s (3 small squares). A wide QRS in sinus rhythm with a normal PR suggests bundle branch block. The broad notched R in the left-sided leads and the deep S in V1 show left bundle branch block.",
+   "why": "The QRS is wider than 0.12 s (3 small squares), which suggests bundle branch block. There is a deep wide S wave in V1 to V3 and a broad, notched R wave in V5 and V6. This is left bundle branch block.",
    "key": "Wide QRS: rSR' in V1 = RBBB; broad notched R in V6 with deep S in V1 = LBBB.",
    "slides": [
     63,
@@ -419,27 +491,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s064a",
+     "cap": "ECG, chest leads V1 to V6"
+    }
+   ]
   },
   {
    "n": 15,
-   "stem": "A 66-year-old man with severe aortic stenosis has an ECG. The QRS lasts 0.09 s. You suspect hypertrophy of the chamber that pumps against the narrow valve. In which leads do you look for tall R waves to confirm it?",
-   "correct": "V5 and V6",
+   "stem": "A 66-year-old man has breathlessness on effort and an ejection systolic murmur that is heard in the neck. The chest leads of his ECG are shown. The arrows mark the diagnostic waves in V1 and V5. What do they show?",
+   "correct": "Left ventricular hypertrophy",
    "wrong": [
     {
-     "t": "V1 and V2",
-     "why": "Tall R waves here suggest right ventricular hypertrophy."
+     "t": "Right ventricular hypertrophy",
+     "why": "This gives a tall R wave in V1 and V2, but here V1 has a deep S wave."
     },
     {
-     "t": "II and aVF",
-     "why": "These are inferior leads, used for inferior infarction and for the axis."
+     "t": "Left bundle branch block",
+     "why": "This also gives a deep S in V1, but the QRS is wide and notched; here it is narrow."
     },
     {
-     "t": "V3 and V4",
-     "why": "These lie over the transition zone and are not the main leads for hypertrophy."
+     "t": "Anterior wall infarction",
+     "why": "This gives ST elevation or Q waves in V1-V4, not very tall R waves in V5."
     }
    ],
-   "why": "Aortic stenosis puts a pressure load on the left ventricle and is a listed cause of left ventricular hypertrophy. It is looked for in the left chest leads, V5 and V6. For right ventricular hypertrophy you look at V1 and V2.",
+   "why": "The S wave in V1 is deep and the R waves in V5 and V6 are very tall. S in V1 plus R in V5 or V6 of 35 mm or more means left ventricular hypertrophy. The inverted T waves show strain. Aortic stenosis puts a pressure load on the left ventricle and is a listed cause.",
    "key": "LVH: tall R in V5-V6 (S in V1 + R in V5 or V6 of 35 mm or more). RVH: tall R in V1-V2.",
    "slides": [
     69
@@ -448,11 +526,17 @@
    "past": [
     "b12-p256c"
    ],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s069a",
+     "cap": "ECG, chest leads V1 to V6"
+    }
+   ]
   },
   {
    "n": 16,
-   "stem": "A 65-year-old man on dialysis for end-stage kidney disease is brought in with acute confusion after he missed two sessions. He has no chest pain. His ECG shows tall, narrow, pointed T waves in V2 to V5 and no ST elevation. What explains these T waves best?",
+   "stem": "A 65-year-old man on dialysis for end-stage kidney disease is brought in with acute confusion after he missed two sessions. He has no chest pain. His ECG is shown. Which abnormality explains the T waves in the chest leads?",
    "correct": "Hyperkalaemia",
    "wrong": [
     {
@@ -468,7 +552,7 @@
      "why": "Dialysis patients can have it, but it gives small T waves and low-voltage QRS complexes."
     }
    ],
-   "why": "Kidney failure with missed dialysis lets potassium build up. Hyperkalaemia is the first cause to think of when T waves are tall and pointed. The other causes of tall T waves are acute MI and true posterior MI (in V1 and V2).",
+   "why": "The ECG shows tall, narrow, pointed T waves in V2 to V5 without ST elevation. Kidney failure with missed dialysis lets potassium build up, so hyperkalaemia is the first cause to think of. The other causes of tall T waves are acute MI and true posterior MI (in V1 and V2).",
    "key": "Kidney failure + tall pointed T waves = hyperkalaemia until proved otherwise.",
    "slides": [
     87,
@@ -476,27 +560,33 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s087a",
+     "cap": "12-lead ECG"
+    }
+   ]
   },
   {
    "n": 17,
-   "stem": "A 59-year-old woman takes a high dose of furosemide for heart failure. She now has muscle weakness and cramps. Her ECG shows small T waves, and each one is followed by an extra small upright wave before the next P wave. Which abnormality is most likely?",
+   "stem": "A 59-year-old woman takes a high dose of furosemide for heart failure. She now has muscle weakness and cramps. Part of her ECG is shown, and the red arrow marks an extra wave. Which abnormality is most likely?",
    "correct": "Hypokalaemia",
    "wrong": [
     {
      "t": "Hyperkalaemia",
-     "why": "This gives tall, pointed T waves, not small T waves with an extra wave."
+     "why": "This gives tall, pointed, narrow T waves and no extra wave after them."
     },
     {
      "t": "Hypercalcaemia",
-     "why": "It is also a cause of prominent U waves, but a loop diuretic lowers calcium and does not cause small T waves this way."
+     "why": "It is also a cause of prominent U waves, but a loop diuretic lowers calcium."
     },
     {
      "t": "Hypothyroidism",
      "why": "It can give small T waves, but it does not explain the extra wave or the link with the diuretic."
     }
    ],
-   "why": "The extra wave after the T wave is a U wave, which is normally not seen. Small T waves together with prominent U waves point to low potassium. Furosemide causes potassium loss in the urine, and weakness and cramps fit.",
+   "why": "The arrow marks a small upright wave after the T wave: a U wave, which is normally not seen. Prominent U waves point to low potassium, and the T waves often become small as well. Furosemide causes potassium loss in the urine, and weakness and cramps fit.",
    "key": "Small T + prominent U wave = hypokalaemia. Tall pointed T = hyperkalaemia.",
    "slides": [
     90,
@@ -504,11 +594,17 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": ""
+   "note": "",
+   "pics": [
+    {
+     "f": "s090a",
+     "cap": "ECG, one lead enlarged"
+    }
+   ]
   },
   {
    "n": 18,
-   "stem": "A 78-year-old woman with permanent atrial fibrillation has a check-up. She takes one drug to slow her heart rate. The ECG shows ST depression with a smooth, scooped shape, like a tick mark in reverse, in V4 to V6. Which drug causes this pattern?",
+   "stem": "A 78-year-old woman with permanent atrial fibrillation has a check-up. She takes one drug to slow her heart rate. Lead V4 of her ECG is shown. Which drug causes this pattern?",
    "correct": "Digoxin",
    "wrong": [
     {
@@ -524,7 +620,7 @@
      "why": "It can cause bradycardia and a long QT interval, not the reverse tick pattern."
     }
    ],
-   "why": "ST depression that is scooped like a ladle or a reversed tick is the typical pattern with digoxin. Other causes of ST depression are angina, acute MI, hypertrophy with strain and true posterior MI in V1 and V2.",
+   "why": "After each QRS the ST segment is depressed and sags like a ladle or a reversed tick. This is the typical pattern with digoxin. Other causes of ST depression are angina, acute MI, hypertrophy with strain and true posterior MI in V1 and V2.",
    "key": "Scooped, reverse-tick ST depression = digoxin.",
    "slides": [
     83,
@@ -532,8 +628,219 @@
    ],
    "tag": "high-yield",
    "past": [],
-   "note": "The slide title calls this digoxin toxicity, but the reverse-tick ST change is the digoxin effect. It can be seen at normal drug levels and does not prove toxicity."
+   "note": "The slide title calls this digoxin toxicity, but the reverse-tick ST change is the digoxin effect. It can be seen at normal drug levels and does not prove toxicity.",
+   "pics": [
+    {
+     "f": "s083a",
+     "cap": "ECG, lead V4"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A 24-year-old marathon runner has a routine ECG. He has no symptoms. His rhythm strip is shown at the standard paper speed. What is his heart rate?",
+   "correct": "50 beats/min",
+   "wrong": [
+    {
+     "t": "75 beats/min",
+     "why": "This needs 4 large squares between two R waves."
+    },
+    {
+     "t": "60 beats/min",
+     "why": "This needs 5 large squares between two R waves."
+    },
+    {
+     "t": "100 beats/min",
+     "why": "This needs 3 large squares between two R waves."
+    }
+   ],
+   "why": "The rhythm is regular, so the rule of 300 can be used. There are 6 large squares between two R waves, and 300 / 6 = 50/min. This is sinus bradycardia, because each QRS follows a normal P wave. It is common in trained athletes.",
+   "key": "Regular rhythm: 300 / number of large squares between two R waves.",
+   "slides": [
+    22,
+    25
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s022a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "A 34-year-old woman has a routine ECG before surgery. She has no symptoms. The ECG is shown. Look at the shape and width of the QRS in V1 and V2. What is the diagnosis?",
+   "correct": "Right bundle branch block",
+   "wrong": [
+    {
+     "t": "Left bundle branch block",
+     "why": "This is also wide, but V1 shows a deep S wave and V6 a broad notched R wave."
+    },
+    {
+     "t": "Right ventricular hypertrophy",
+     "why": "This gives a tall R wave in V1, but the QRS is narrow and not notched."
+    },
+    {
+     "t": "Wolff-Parkinson-White pattern",
+     "why": "This gives a short PR interval and a slurred start of the QRS."
+    }
+   ],
+   "why": "In V1 to V3 the QRS is wide and mainly positive, with two peaks like rabbit ears, and the T wave is inverted. The rSR' or M shape in V1 or V2 is typical of right bundle branch block. In the complete form the QRS lasts more than 0.12 s.",
+   "key": "Wide QRS with an M shape (rSR') in V1 = RBBB.",
+   "slides": [
+    60
+   ],
+   "tag": "high-yield",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s060a",
+     "cap": "ECG, limb and chest leads"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "A 60-year-old man with diabetes and hypertension has had severe retrosternal chest pain for 90 minutes. His ECG is shown. What is the diagnosis?",
+   "correct": "Anterior STEMI",
+   "wrong": [
+    {
+     "t": "Inferior STEMI",
+     "why": "This gives ST elevation in II, III and aVF; here these leads show ST depression."
+    },
+    {
+     "t": "Acute pericarditis",
+     "why": "ST elevation would be present in nearly all leads, without reciprocal ST depression."
+    },
+    {
+     "t": "Posterior MI",
+     "why": "This gives ST depression and tall R waves in V1-V3, the opposite of this ECG."
+    }
+   ],
+   "why": "The ECG shows marked ST elevation in V1 to V4, highest in V2 and V3, and ST depression in the inferior leads as a reciprocal change. V1 to V4 look at the septum and the anterior wall. With this pain it is an acute anterior (anteroseptal) STEMI and needs urgent reperfusion.",
+   "key": "ST elevation in V1-V4 = anterior wall; II, III, aVF = inferior wall.",
+   "slides": [
+    75,
+    73
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s075a",
+     "cap": "12-lead ECG"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A 68-year-old man takes bisoprolol for hypertension. He has no symptoms. His rhythm strip is shown. Which conduction disorder is present?",
+   "correct": "First-degree AV block",
+   "wrong": [
+    {
+     "t": "Mobitz type I block",
+     "why": "The PR interval would get longer from beat to beat until one QRS is dropped."
+    },
+    {
+     "t": "Mobitz type II block",
+     "why": "The PR interval would be constant, but some P waves would have no QRS."
+    },
+    {
+     "t": "Third-degree AV block",
+     "why": "P waves and QRS complexes would have no relation to each other."
+    }
+   ],
+   "why": "In the strip each P wave is followed by a QRS, and the PR interval is constant but longer than 0.20 s (5 small squares). This is first-degree AV block. Drugs that slow the AV node, such as beta-blockers, are a common cause.",
+   "key": "Long but fixed PR, every P conducted = first-degree AV block.",
+   "slides": [
+    45
+   ],
+   "tag": "asked",
+   "past": [
+    "b12-p280a-50"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s045a",
+     "cap": "ECG rhythm strip"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "A 64-year-old man with severe COPD has ankle swelling and a raised JVP. Lead II of his ECG is shown, and the arrows mark the P waves. Which chamber is enlarged?",
+   "correct": "Right atrium",
+   "wrong": [
+    {
+     "t": "Left atrium",
+     "why": "This gives wide P waves with two peaks (P mitrale), as in mitral stenosis."
+    },
+    {
+     "t": "Left ventricle",
+     "why": "This is seen as tall R waves in V5 and V6, not in the P wave."
+    },
+    {
+     "t": "Right ventricle",
+     "why": "It may be enlarged too, but this is seen as tall R waves in V1 and V2, not in the P wave."
+    }
+   ],
+   "why": "The arrows mark tall, pointed P waves in lead II. This is P pulmonale and shows right atrial enlargement. It fits lung disease with raised pressure in the right side of the heart.",
+   "key": "Tall, peaked P in lead II = P pulmonale = right atrium.",
+   "slides": [
+    42
+   ],
+   "tag": "similar",
+   "past": [
+    "b12-p262c"
+   ],
+   "note": "",
+   "pics": [
+    {
+     "f": "s042b",
+     "cap": "ECG, lead II"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "A 71-year-old woman with long-standing hypertension has an ECG. The limb leads are shown. Use leads I and aVF to find the axis. Which description is correct?",
+   "correct": "Left axis deviation",
+   "wrong": [
+    {
+     "t": "Right axis deviation",
+     "why": "The QRS would be negative in lead I and positive in aVF."
+    },
+    {
+     "t": "Normal cardiac axis",
+     "why": "The QRS would be positive in both lead I and aVF."
+    },
+    {
+     "t": "Extreme axis deviation",
+     "why": "The QRS would be negative in both lead I and aVF."
+    }
+   ],
+   "why": "The QRS is positive in lead I and negative in aVF, so the vector points up and to the left. This is left axis deviation.",
+   "key": "I positive + aVF negative = left axis deviation.",
+   "slides": [
+    35,
+    33
+   ],
+   "tag": "similar",
+   "past": [],
+   "note": "",
+   "pics": [
+    {
+     "f": "s035a",
+     "cap": "ECG, limb leads"
+    }
+   ]
   }
  ],
- "max_n": 18
+ "max_n": 24
 }

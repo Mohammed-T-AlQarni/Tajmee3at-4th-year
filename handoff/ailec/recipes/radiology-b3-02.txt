@@ -18,3 +18,6 @@ slide radiology-b3-02 35 radiology-b3-02 s035b crop=.48,.13,.9,.57
 slide radiology-b3-02 37 radiology-b3-02 s037a crop=.605,.245,.875,.9 mask=.61,.83,.7,.875
 use radiology-b3-02 s041-2 radiology-b3-02 s041b crop=0,.03,1,1 mask=0,0,.16,.03
 slide radiology-b3-02 41 radiology-b3-02 s041a crop=.54,.245,.94,.775
+slide radiology-b3-02 30 radiology-b3-02 s030a crop=.525,.29,.913,.71
+use radiology-b3-02 s028-2 radiology-b3-02 s028a mask=.42,.06,.6,.13
+slide radiology-b3-02 14 radiology-b3-02 s014c crop=.765,.5,.888,.82

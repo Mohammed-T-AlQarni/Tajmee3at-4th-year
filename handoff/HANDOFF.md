@@ -47,7 +47,7 @@ If there is no tool for agents, do the prompts yourself, one by one.
 1. `cd /home/claude/work/tools && ./pub_checked.sh` builds `data/lecture_questions.js` from checked lectures only. The others show "Coming soon".
 2. `python3 test_site.py` must end with all tests passed (needs Playwright and Chrome).
 3. `./deploy.sh "message"` pushes the site and this handoff folder to GitHub. In a new chat, change the Claude-Session line in it first.
-4. Update the artifact: `get_artifact` for the live version, then `publish_files` with that base_version, shared_live "public", artifact_title "Tajme3at", files `index.html`, `data/lecture_questions.js` and every new or changed picture in `assets/lec/` from `/home/claude/work/out/site/` (at most 256 files in one call).
+4. Update the artifact: `get_artifact` for the live version, then `publish_files` with that base_version, shared_live "public", artifact_title "Tajme3at", files `index.html`, `data/lecture_questions.js` from `/home/claude/work/out/site/`, and the picture bundles: run `python3 tools/build_packs.py`, then add the files it lists in `out/packs_changed.json` (the artifact uses bundles `data/pics-<rotation>.js`, GitHub uses single pictures).
 5. Open the live site to confirm, then report in a few simple lines.
 
 To save progress without publishing questions, run `./save_progress.sh "message"`.
