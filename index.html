@@ -78,6 +78,14 @@ body.ai.deep #sub,body.ai.deep #aitag{display:none}body.ai.deep .hd{padding:14px
 .lec .nm{flex:1}.lec .nm b{display:block;font-size:17px;line-height:1.3}.lec .nm small{color:var(--mut);font-size:13px}.lec .prog{height:5px;margin:8px 0 0}
 .lec .st{flex:none;color:#d3ab6c;font-weight:700;font-size:15px}
 a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(--ok)}
+.more{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;margin:14px 0 4px;padding:10px 18px;border-radius:14px;border:1px solid #7fa9e6;background:linear-gradient(120deg,#34649f,#1b3158);color:#eaf2ff;font:inherit;font-weight:700;font-size:17px;cursor:pointer;box-shadow:0 0 0 3px rgba(94,140,214,.16)}
+.more:hover{filter:brightness(1.12)}.more:focus-visible{outline:2px solid #a9c8f5;outline-offset:2px}.more svg{transition:transform .18s}.more[aria-expanded=true] svg{transform:rotate(180deg)}
+.morebox{border:1px solid #3d5c8c;border-radius:14px;background:linear-gradient(160deg,#1c2536,#191c27);padding:4px 16px 14px;margin-top:8px;font-size:16px;line-height:1.6}
+.morebox h4{font-size:15px;color:#a9c8f5;margin:14px 0 6px}.morebox p{margin:0 0 9px}.morebox ul{margin:0;padding-left:20px}.morebox li{margin:6px 0}.morebox .keyp p{margin:4px 0}
+.morebox .clue{list-style:none;padding:0}.morebox .clue li{display:grid;grid-template-columns:minmax(110px,30%) 1fr;gap:4px 14px;padding:7px 0;border-top:1px solid #2d3a54;margin:0}.morebox .clue li:first-child{border-top:0}
+.nv{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--card2);padding:10px 12px;font-size:15px;overflow-x:auto}.nv table{width:100%;border-collapse:collapse;margin-top:4px}.nv th{text-align:left;font-weight:500;color:var(--mut);font-size:13px;padding:3px 10px 3px 0}.nv td{padding:5px 10px 5px 0;border-top:1px solid var(--line);vertical-align:top}
+.nvs{white-space:nowrap;font-weight:600}.nvs.hi{color:#e6a08c}.nvs.lo{color:#93bdf0}.nvs.ok{color:#8fc7aa}
+@media(max-width:520px){.morebox .clue li{grid-template-columns:1fr}.nv{font-size:14px}.nv td,.nv th{padding-right:7px}}
 .keyp{font-size:15px;border-left:3px solid #a88a50;background:var(--card2);border-radius:10px;padding:8px 12px;margin-top:10px}
 .whyn{margin-top:12px;font-size:15px}.whyn li{margin:4px 0;color:#cfd6dc}.whyn li b{color:var(--ink);font-weight:600}
 @media(max-width:480px){.lec{flex-wrap:wrap}.lec .nm{flex:1 1 200px}.lec .st{margin-left:48px}}
@@ -226,6 +234,7 @@ body.sh{--act:linear-gradient(120deg,#433b60,#282537);--actb:var(--vio);--actt:#
 <script src="data/health_questions.js"></script>
 <script src="data/pathrad_questions.js"></script>
 <script src="data/shaikah_questions.js"></script>
+<script src="data/normals.js"></script>
 <script>
 {
 const KEY='clinical-rotations-block-1-2-v1';
@@ -482,6 +491,7 @@ function primeCurrent(){
 function cur(){return BY[V.list[V.idx]];}
 function renderQuiz(focusCard){
   const title=V.mode==='review'?'Review mistakes':V.rot, back=V.lec?'#ai-r-'+slug(V.lr):HOME();
+  if(V.list.length)needMore(cur());
   let html=`<div class="qtop"><a class="btn" href="${back}">← ${V.lec?'Lectures':AI()?'Blocks':'Rotations'}</a><h2>${esc(title)}</h2></div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
@@ -504,7 +514,7 @@ function renderQuiz(focusCard){
    <span class="grow" style="text-align:center;color:var(--mut)">Question ${V.idx+1} of ${V.list.length}</span>
    <button class="btn" id="next" ${V.idx>=V.list.length-1?'disabled':''}>Next →</button></div>
    <div class="acts"><label class="jump" for="jmp">Go to <input id="jmp" type="number" inputmode="numeric" min="1" max="${V.list.length}" value="${V.idx+1}"></label><button class="btn" id="go">Go</button></div>
-   <p class="kbd">${freshMode()?'After answering: 1 or N = Not yet · 2 or U = Understood · Enter = Understood if correct, Not yet if wrong. ':''}Keys: Q moves to the next option (A, B, C…) · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ← → move between questions.</p>`;
+   <p class="kbd">${freshMode()?'After answering: 1 or N = Not yet · 2 or U = Understood · Enter = Understood if correct, Not yet if wrong. ':''}Keys: Q or the key beside Enter moves to the next option · 1-9 or A-J choose an option · Enter checks, Enter again goes to the next question · ↓ opens More explanation · ← → move between questions.</p>`;
   app.innerHTML=html;wireFilters();wireQuiz();
   if(focusCard)centerQ();
 }
@@ -566,13 +576,49 @@ function questionHTML(q){
   else{h+=feedbackHTML(q);}
   return h;
 }
+/* ---------- normal values and thorough explanations ---------- */
+const MF={};                                  // explanation file of each rotation: loaded once, when first needed
+const moreKey=q=>(q.lc?'ai-':'')+slug(q.pr||q.r);
+const moreOf=q=>(window.RQC_X||{})[q.i];
+function needMore(q){
+  if(!q)return;const k=moreKey(q);if(MF[k]||(window.RQC_MF||[]).indexOf(k)<0)return;MF[k]=1;
+  const s=document.createElement('script');s.src='data/more-'+k+'.js';
+  s.onload=()=>{MF[k]=2;const c=V&&V.list&&V.list.length&&cur();if(c&&V.checked&&moreKey(c)===k&&moreOf(c)&&!document.getElementById('more'))renderQuiz();};
+  s.onerror=()=>{s.remove();};document.head.appendChild(s);
+}
+function nvHTML(q){
+  const n=(window.RQC_NV||{})[q.i];if(!n)return '';
+  const st=s=>{const l=s.toLowerCase(),up=/high/.test(l)||/prediab/.test(l),dn=/low/.test(l);return `<span class="nvs ${up?'hi':dn?'lo':'ok'}">${up?'↑ ':dn?'↓ ':''}${esc(s||'by age')}</span>`;};
+  return `<div class="nv"><b>Normal values</b><table><thead><tr><th>Test</th><th>In this case</th><th>Normal (adult)</th><th></th></tr></thead><tbody>${n.map(x=>`<tr><td>${esc(x[0])}</td><td><b>${esc(x[1])}</b></td><td>${esc(x[2])}</td><td>${st(x[3])}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function moreHTML(q){
+  const x=moreOf(q);if(!x)return '';
+  const T=id=>(window.RQC_LT||{})[id]||id;
+  return `<button type="button" class="more" id="more" aria-expanded="false" aria-controls="morebox"><span>More explanation</span><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="morebox" id="morebox" hidden>
+   ${x.c?`<h4>What each clue means</h4><ul class="clue">${x.c.map(c=>`<li><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join('')}</ul>`:''}
+   <h4>${x.c?'How to think about it':'Learn the idea'}</h4>${x.l.map(p=>`<p>${esc(p)}</p>`).join('')}
+   ${x.d?`<h4>${q.lc?'How the others would look':'The other options'}</h4><ul class="oth">${x.d.map((d,i)=>d?`<li><b>${esc(q.o[i])}:</b> ${esc(d)}</li>`:'').join('')}</ul>`:''}
+   ${x.n?`<div class="keyp"><b>Keep in mind</b>${x.n.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`:''}
+   ${!q.lc&&q.v&&q.v.length?`<h4>If the case changes</h4><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul>`:''}
+   ${x.r&&!q.lc?`<p class="based">From your slides: ${x.r.map(r=>`${esc(T(r[0]))}, slide${/,/.test(r[1])?'s':''} ${esc(r[1])}`).join('; ')}</p>`:''}
+   ${!q.lc&&q.f&&q.f.length?`<p class="based">References: ${q.f.map(esc).join(' · ')}</p>`:''}
+  </div>`;
+}
+function toggleMore(open){
+  const b=document.getElementById('more'),x=document.getElementById('morebox');if(!b)return false;
+  const o=open==null?b.getAttribute('aria-expanded')!=='true':open;b.setAttribute('aria-expanded',String(o));x.hidden=!o;b.firstElementChild.textContent=o?'Hide explanation':'More explanation';
+  if(o){const bar=document.getElementById('modebar').getBoundingClientRect().bottom,t=b.getBoundingClientRect().top;if(t>window.innerHeight*.55)window.scrollBy({top:t-bar-14,behavior:'smooth'});}
+  return true;
+}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#more')){toggleMore();document.getElementById('more').blur();}});
 const TAGS={asked:'Asked in past years',similar:'Similar to past years','high-yield':'High yield'};
 function lecFeedback(q,ok,L){
   const last=V.mode==='rot'&&V.idx===V.list.length-1;
   const pq=(q.pa||[]).map(id=>BYP[id]).filter(x=>x&&!x.sh)[0];
   return `<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
    (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+
-   `<p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>${figs(q.fa)}
+   `<p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>${figs(q.fa)}${nvHTML(q)}${moreHTML(q)}
     <div class="keyp"><b>Remember:</b> ${esc(q.k)}</div>
     <div class="whyn"><b>Why the others are wrong</b><ul>${q.o.map((o,i)=>i===q.a?'':`<li><b>${LET[i]}. ${esc(o)}:</b> ${esc(q.wo[i])}</li>`).join('')}</ul></div>
     ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
@@ -586,13 +632,13 @@ function feedbackHTML(q){
   if(q.lc)return lecFeedback(q,ok,L);
   let h=`<div class="fb ${ok?'':'no'}" role="status"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>`+
     (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
-    <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>
+    <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>${nvHTML(q)}${moreHTML(q)}
     ${q.pt?`<div class="point"><b>From Shaikah's file:</b> ${esc(q.pt)}</div>`:''}
     ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
-    ${q.m?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
-    ${q.v&&q.v.length?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
+    ${q.m&&!moreOf(q)?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
+    ${q.v&&q.v.length&&!moreOf(q)?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
-    ${q.f&&q.f.length?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
+    ${q.f&&q.f.length&&!moreOf(q)?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
     ${q.hl?`<p class="based">Health past question: the answer is the one given in the past-paper file. It has not been reviewed and has no explanation.</p>`:''}`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
@@ -673,6 +719,7 @@ document.addEventListener('keydown',e=>{
   else if(/^[a-jA-J]$/.test(k)&&!V.checked){choose(LET.indexOf(k.toUpperCase()));e.preventDefault();}
   else if(k==='Enter'&&!V.checked&&V.sel!=null&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){check();e.preventDefault();}
   else if(k==='Enter'&&V.checked&&V.list.length&&!(t&&(t.tagName==='A'||(t.tagName==='BUTTON'&&!t.classList.contains('opt'))))){move(V.idx+1);e.preventDefault();}
+  else if((k==='ArrowDown'||k==='e'||k==='E')&&V.checked&&document.getElementById('more')&&(k!=='ArrowDown'||document.getElementById('more').getAttribute('aria-expanded')!=='true')){toggleMore();e.preventDefault();}
   else if(k==='ArrowRight'&&V.list.length){move(V.idx+1);e.preventDefault();}
   else if(k==='ArrowLeft'&&V.list.length){move(V.idx-1);e.preventDefault();}
 });

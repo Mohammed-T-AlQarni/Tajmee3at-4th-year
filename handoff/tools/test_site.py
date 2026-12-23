@@ -354,6 +354,17 @@ try:
             except Exception: good = False
             ok('bundled picture shows: ' + r_, good)
         c4.close()
+        # normal values and "More explanation"
+        import re as _re
+        c5 = br.new_context(viewport={'width': 834, 'height': 1100}); p5 = c5.new_page(); e5 = []; p5.on('pageerror', lambda e: e5.append(str(e)))
+        for h_ in ('#ai-l-colorectal-and-hepatobiliary-surgery-01', '#r-nephrology', '#r-shaikah-mcqs-nephrology'):
+            p5.goto(BASE + h_); p5.wait_for_selector('.opt'); p5.wait_for_timeout(500); p5.fill('#jmp', '1'); p5.press('#jmp', 'Enter'); p5.wait_for_timeout(150)
+            ok('no explanation before answering ' + h_, p5.locator('#more').count() == 0 and p5.locator('.nv').count() == 0)
+            p5.keyboard.press('1'); p5.keyboard.press('Enter'); p5.wait_for_timeout(300)
+            if p5.locator('#more').count():
+                ok('closed at first ' + h_, not p5.locator('#morebox').is_visible()); p5.locator('#more').click()
+                ok('arrow opens it ' + h_, p5.locator('#morebox').is_visible() and len(p5.inner_text('#morebox')) > 300); p5.locator('#more').click(); ok('arrow closes it ' + h_, not p5.locator('#morebox').is_visible())
+        ok('no script errors with explanations', not e5, e5[:2]); c5.close()
         ctx.close(); br.close()
 finally:
     srv.terminate()

@@ -8,6 +8,8 @@ cp $W/ailec/{SPEC,CHECK,PICS,PICCHECK}.md $W/ailec/*.py $W/ailec/{versions,stems
 # pictures: checked ones are in the site (assets/lec); unchecked ones never go to the public repo, only their recipes
 [ -d $W/ailec/recipes ] && cp -r $W/ailec/recipes $H/ailec/
 [ -f $W/ailec/overrides.json ] && cp $W/ailec/overrides.json $H/ailec/
+mkdir -p $H/explain; cp $W/explain/SPEC.md $W/explain/*.py $W/explain/batches.json $W/explain/same.json $H/explain/; cp -r $W/explain/out $H/explain/   # not explain/in: it holds slide text
+python3 $W/explain/check.py | grep written > $H/explain/STATUS.txt || true
 cp -r $W/sheikha/items $W/sheikha/shaikah.json $H/sheikha/
 python3 -I -c "
 import json;L=json.load(open('$W/ailec/lectures.json'))

@@ -38,6 +38,13 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2d. The current job: thorough explanations ("More explanation" arrow)
+Every question gets a thorough explanation that opens with a blue arrow button after answering, and a table with the normal values of its lab numbers.
+- Rules: `explain/SPEC.md`. Input `explain/in/<batch>.txt` (made by `explain/prep.py`; it needs the slide texts and is not in this public repo), output `explain/out/<batch>.txt`. Batches: `ai..` AI questions, `sh..` Shaikah, `pa..` past years, `pr..` Pathology and Radiology.
+- What is left: `python3 explain/check.py` (or `explain/STATUS.txt`). One agent per batch, prompt: "Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: <batch>." Unfinished files are continued, not restarted.
+- Normal values come from `explain/nv.py`. Build with `python3 tools/build_explain.py` (makes `data/normals.js` and `data/more-*.js`), test, deploy, and publish those files to the artifact.
+- `explain/doubts.json` lists questions where a writer doubts the answer: decide on them before the end.
+
 ## 3. How to continue
 1. Run `status.py` (see above).
 2. Start one agent for each printed WRITER prompt. Each lecture is saved when finished, so a stop loses little.
