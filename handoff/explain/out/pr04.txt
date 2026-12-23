@@ -546,7 +546,7 @@ C SQSTM1 mutation | It is found in many familial cases. It makes osteoclasts too
 L The gene tells you the answer. The mutation acts on the osteoclast, the cell that eats bone. So the first event must be bone loss. Osteoblasts only answer later, because removed bone always calls for new bone.
 L Three phases follow in order. Lytic: huge osteoclasts with up to 100 nuclei make deep holes. Mixed: osteoclasts and many osteoblasts work together, and bone is made and removed quickly. Sclerotic: cells become quiet, and heavy, disordered bone with a mosaic pattern remains.
 L X-ray follows the same order: first a dark, V-shaped front in a long bone or a round dark area in the skull, later thick white bone.
-D B Osteoblasts work strongly only after bone has been removed. It would be right for a question on who builds the thick, disordered bone.
+D B Osteoblasts work strongly only after bone has been removed. It would be right for the cell activity behind the thick, disordered bone of later stages.
 D C In this stage both cells are active and bone density starts to rise. It is the second phase, not the first.
 D D This is the last, burnt-out stage. Few cells and dense mosaic bone in an old lesion would fit.
 N Alkaline phosphatase shows osteoblast activity and is highest in active disease; use it to follow treatment. Bisphosphonates stop the osteoclast, so they hit the first step.
@@ -607,7 +607,7 @@ L Gefitinib sits in the place of ATP and stops the kinase. The cell loses its ma
 L Main harms: acne-like rash, diarrhea, dry skin and, rarely, interstitial lung disease. New breathlessness means stop the drug and do a CT scan.
 D E It is a kinase inside the cell, lower in the same chain. Vemurafenib or dabrafenib would fit.
 D F Its mutation is common in smokers and lies after EGFR. So blocking EGFR does not help. Sotorasib for KRAS G12C would fit.
-D G It joins ABL in chronic myeloid leukemia. Imatinib would fit.
+D G It joins ABL in chronic myeloid leukemia, a blood cancer. Treatment with imatinib would fit.
 D C It is a lost tumor suppressor in colon cancer, and no drug can block what is absent.
 N Current practice: osimertinib is preferred first for EGFR-mutated advanced disease, because it also works against T790M and in the brain. Know the pairs: ALK - alectinib, HER2 - trastuzumab, BRAF - vemurafenib.
 
@@ -714,3 +714,188 @@ D F Lace-like pattern and Schiller-Duval bodies with high AFP would fit, mostly 
 D G It has three cell sizes and no lymphocytes. A slow-growing tumor in a man over 60 would fit.
 D H Its cytoplasm is pink and granular, not clear, sometimes with Reinke crystals. Gynecomastia would fit.
 N Other "fried egg" cells in pathology: oligodendroglioma in the brain and hairy cell leukemia in bone marrow. Seminoma markers: OCT3/4, KIT (CD117) and PLAP. The biggest risk factor is an undescended testis.
+
+@pr-path2-p079-q71
+C Small lymphocyte-like cells | They look like lymphocytes but are tumor cells.
+C Intermediate cells | The most common of the three, with round nuclei and pink cytoplasm.
+C Giant cells | Very large cells with one or more nuclei. Three sizes together make the diagnosis.
+L This tumor starts from a more mature germ cell, close to the spermatogonium or spermatocyte. Such cells are only in an adult testis that makes sperm. So the tumor is found only in the testis, never in the ovary or the chest, and mostly in men over 50-60 years.
+L Classical seminoma starts from an early germ cell that stayed in the testis since fetal life. It first forms germ cell neoplasia in situ (GCNIS). So the two tumors have similar old names but are different diseases.
+L A useful comparison: seminoma has one cell type, clear glycogen, lymphocytes and positive OCT3/4. Spermatocytic tumor has three cell types, no glycogen, no lymphocytes and negative OCT3/4. The new name avoids the word seminoma, so patients are not overtreated.
+D E It has one type of large clear cell with lymphocytes in fibrous bands. A man of 35 with an undescended testis in the past would fit.
+D C Cells are all large, primitive and ugly, with necrosis and glands. A man of 25 with a painful hemorrhagic mass would fit.
+D A Its large cells are placenta-like syncytiotrophoblasts beside clear cytotrophoblasts, with much blood. Very high hCG would fit.
+D H Its cells are even, pink and granular, sometimes with crystals. Breast growth in a man would fit.
+N Removal of the testis is usually enough, because metastasis is very rare. In an old man, always exclude lymphoma, which has only one cell type and is positive for CD45.
+
+@pr-path2-p077-q66
+C Generally behaves in a benign manner | In an adult testis this points away from germ cell tumors. Almost all of them are malignant.
+L Testicular tumors have two families. Germ cell tumors make about 95%. They come from cells that later make sperm, they are common in young men, and in adults they must be treated as cancer. Sex cord-stromal tumors come from the supporting cells: Leydig cells and Sertoli cells. Most of them are benign.
+L So the first step is to put each name into its family. In the list, only the Leydig cell tumor belongs to the stromal family.
+L The tumor is small, golden brown and well limited. Cells are even, with pink cytoplasm. About 10% are malignant in adults; in boys they are practically always benign. The proof of malignancy is metastasis, because the cells can look mild. Malignant ones respond badly to chemotherapy and radiation.
+D B It grows slowly and rarely spreads, so it is the closest trap. But it is still a germ cell tumor with a small malignant risk, especially with sarcoma.
+D G Only the type before puberty is benign. After puberty even mature tissue can metastasize, so the general statement is not true.
+D A It has an excellent cure rate, but it is malignant and spreads to para-aortic nodes. Good prognosis is not the same as benign.
+D D It is the most aggressive one, with early blood spread to lung and brain. Very high hCG would fit.
+N Hormone signs: boys have early puberty, men have gynecomastia. Inhibin stain is positive in stromal tumors. "Excellent prognosis" can mean curable cancer; "benign" means no metastasis.
+
+@pr-path2-p076-q63
+C Radiosensitive | Radiation kills this tumor at low doses.
+C Stays localized for a long time | Most patients come when the tumor is still only in the testis (stage I).
+L Seminoma cells keep features of normal germ cells. Germ cells die easily when their DNA is damaged; this protects the next generation from mutations. The tumor cells still have working p53, so radiation or cisplatin starts cell death quickly. This is why even metastatic disease is often cured.
+L The spread is slow and orderly. Lymph from the testis follows the testicular vessels up to the para-aortic nodes near the kidneys, not to the inguinal nodes. The inguinal nodes are reached only if the scrotum is invaded or was cut.
+L Nonseminomatous tumors differ in both points: they spread earlier, also by blood, and need chemotherapy and surgery, not radiation.
+D C It is aggressive and invades early, often through the tunica. Radiation has little effect; cisplatin-based chemotherapy would fit.
+D D It enters blood vessels first, so the lungs can be full of tumor when the testis is still small. Very high hCG would fit.
+D B It is slow and local too, but it is rare, found in older men, and treated by surgery alone; radiation is not its known feature.
+D G It is resistant to radiation and chemotherapy, because its tissue is mature. A solid-cystic mass with cartilage would fit.
+N Treatment steps: remove the testis through the groin, do a CT and measure markers. In stage I, active surveillance is now often preferred; one dose of carboplatin or radiation are alternatives. Offer sperm storage first.
+
+@pr-path2-p013-q33
+C Acute diffuse proliferative | "Diffuse" = most glomeruli are affected. "Proliferative" = too many cells inside them. The usual cause is a streptococcal infection.
+L Deposits can sit in three places. Subepithelial: outside the basement membrane, under the podocyte. Subendothelial: inside, near the blood. Mesangial: between the capillaries. The place helps to explain the disease.
+L In this disease, streptococcal proteins such as SpeB are small and positively charged. They pass through the basement membrane, stay under the podocyte, and antibodies join them there. Large lumps form: the "humps" seen by electron microscope. Some complexes also stay on the inner side early, and these call neutrophils. So the glomerulus is full of cells and blood flow falls.
+L Immunofluorescence shows IgG and C3 in small grains, called "starry sky" or "lumpy-bumpy". C3 is used up, so the blood level is low.
+D B Large deposits on the blood side make thick "wire loops". Lupus nephritis class III-IV or membranoproliferative disease would fit.
+D C This is not the pattern after streptococcal infection. Mesangial deposits with IgG and IgM would fit mild lupus or a nonspecific change.
+D D The place is right, but IgA is not the main antibody. IgA dominance in the mesangium with hematuria 1-2 days after a sore throat would fit.
+N Linear IgG = anti-GBM (Goodpasture) disease; granular = immune complexes. Treatment is supportive: salt restriction, diuretics and blood pressure control. Over 95% of children recover; C3 returns to normal within 6-8 weeks.
+
+@pr-path2-p067-q38
+C Bladder biopsy, high grade | The cells are aggressive, but grade alone does not choose the operation.
+C Invasion of the detrusor (muscularis propria) | This is at least stage T2, called muscle-invasive disease.
+L One line divides bladder cancer into two treatment worlds: the detrusor muscle. Above the line, the aim is to keep the bladder. Below the line, the aim is to save the life, because about half of the patients already have hidden small metastases.
+L Radical cystectomy removes the bladder, the pelvic lymph nodes and nearby organs (prostate and seminal vesicles in men; often uterus and part of the vagina in women). Urine then needs a new way: commonly the ureters are joined to a piece of ileum that opens on the skin (ileal conduit).
+L Hidden metastases need treatment too. So cisplatin-based chemotherapy is given before the operation, if the kidneys and general health allow it. A CT of chest, abdomen and pelvis comes first, to exclude visible spread.
+D B Alone it controls the tumor less well. It would fit together with chemotherapy in selected patients who refuse or cannot have surgery.
+D C It supports the operation but does not replace it. As the main treatment it fits metastatic disease.
+D D It takes out only the inner part of the wall. It is needed for diagnosis and is enough for Ta or, with BCG, T1 tumors.
+N Diagnosis first: transurethral resection that includes muscle. Then stage, then chemotherapy, then cystectomy. BCG has no role once the detrusor is invaded.
+
+@pr-path2-p021-q70
+C Well-circumscribed renal tumor | It pushes and does not infiltrate much. It fits a less aggressive tumor.
+C Cells of variable size | Large pale cells lie beside smaller pink cells, mostly along vessels.
+C Cytoplasmic microvesicles | Many tiny bubbles fill the cytoplasm. They are the electron microscope mark of chromophobe carcinoma.
+L The bubbles explain the picture. They push the other organelles to the edge of the cell. So the cell border looks thick, as in a plant, and the zone near the nucleus looks empty (halo). They contain acid sugar material that turns blue with Hale colloidal iron.
+L Oncocytoma is full of mitochondria instead. Mitochondria are pink and granular, so its cells are strongly pink. In clear cell carcinoma, fat and glycogen are lost during preparation, so the cell is truly empty.
+L So ask: what is inside the cell? Vesicles, mitochondria, or fat and glycogen.
+D B Cells have the same size and are full of mitochondria. Round nuclei, no halos and a central scar would fit.
+D C The cytoplasm is empty, and thin vessels form a net like chicken wire. A yellow tumor with hemorrhage and VHL loss would fit.
+D D Finger-like papillae are needed, with foamy macrophages in their cores. Several tumors, or a patient on long dialysis, would fit.
+N Frequency of kidney carcinoma: clear cell about 70-80%, papillary 10-15%, chromophobe about 5%. Treatment is surgery, and small tumors allow partial nephrectomy.
+
+@pr-path2-p068-q39
+C Well-circumscribed, no capsule | It grows slowly and pushes the kidney tissue aside.
+C Mahogany-brown color | The color comes from cytochromes in many mitochondria.
+C Central scar | The center has little blood supply in a slow, large tumor and becomes fibrous. It is seen in about one third of cases.
+C Nests of cells with abundant eosinophilic cytoplasm | Cells full of mitochondria take up the pink dye: oncocytes.
+L The word "onco" here means swollen, not cancer. An oncocyte is a cell stuffed with mitochondria, probably because the mitochondria do not work well and the cell makes more of them. It can appear in the kidney, thyroid and salivary gland.
+L In the kidney the tumor comes from intercalated cells of the collecting duct and is benign. Nuclei are small, round and even, mitoses are absent or very rare, and there is no real necrosis.
+L The difficulty is before surgery. CT cannot safely separate it from carcinoma, because carcinoma can also have a scar. So it is often removed, and the pathologist gives the answer.
+D B It is yellow with fat and has thick vessels and smooth muscle. Tuberous sclerosis or bleeding in the flank would fit.
+D C It is a malignant tumor of skeletal muscle in children. Cells with cross-striations, positive for desmin and myogenin, would fit.
+D D It is made of long spindle cells with cigar-shaped nuclei and mitoses. A large mass from the renal vein or capsule would fit.
+N Color key: golden yellow = clear cell carcinoma, mahogany brown = oncocytoma, tan-brown = chromophobe carcinoma. The main microscopic mimic is chromophobe carcinoma.
+
+@pr-path2-p032-q102
+C Mass in one ovary | Mucinous tumors are usually on one side. Serous tumors are more often on both sides.
+C Multicystic | Many rooms separated by walls. Mucinous tumors can become the largest ovarian tumors.
+C Thick mucus | The lining cells make mucin, like cells of the stomach or gut.
+L Match each epithelial ovarian tumor with its cell and its gene. Mucinous: gut-like cells, KRAS. Endometrioid and clear cell: arise from endometriosis, PTEN and ARID1A. High-grade serous: from the end of the fallopian tube, TP53. Low-grade serous: BRAF or KRAS.
+L KRAS is a switch below growth receptors. The normal switch turns off after a short time. A point mutation in codon 12 keeps it on. The benign cystadenoma can already have it. More mutations then lead step by step to a borderline tumor and to carcinoma. This is similar to the adenoma-carcinoma steps in the colon.
+L So a single mass may contain benign, borderline and malignant areas. The pathologist takes many samples.
+D B It is lost in endometrioid tumors. Glands like endometrium, with endometriosis nearby, would fit.
+D C It belongs to high-grade serous carcinoma. Both ovaries with solid masses, ascites, papillae and psammoma bodies would fit.
+D D It belongs to serous borderline and low-grade serous tumors. Watery fluid and small papillae on the wall would fit.
+N Mucinous tumors in both ovaries, or on the surface and small, suggest metastasis from the gut or appendix. Metastasis with signet-ring cells is called Krukenberg tumor, often from the stomach.
+
+@pr-path2-p016-q54
+C Abrupt acute flank pain | A sudden block of the ureter. The ureter contracts against the stone, and the pain comes in waves.
+C Gross hematuria | The stone scratches the urothelium. Red urine with pain suggests a stone; red urine without pain suggests a tumor.
+C Gross specimen | Look at the center of the kidney: is the space wide, or is there a mass or many round cysts?
+L Urine is made all the time. If it cannot leave, pressure rises behind the block. The pelvis and calyces become wide, the papillae become flat, and small vessels in the medulla are pressed. Tubules die, and the cortex becomes a thin shell. The filter still works for a while, so the bag becomes larger.
+L Time matters. After a short block the kidney recovers fully. After about 3 weeks of complete block, much of the damage is permanent. If only one kidney is blocked, the other one hides the problem, and creatinine can be normal.
+D A It would be a solid yellow mass with blood and necrosis at one pole. Painless hematuria in an older smoker would fit.
+D C The kidney has normal size, with tiny cysts only in the tips of the papillae. Repeated small stones with normal function would fit.
+D D Both kidneys would be huge, with hundreds of separate round cysts that do not join the pelvis. Hypertension and family history would fit.
+N First test in suspected stone: CT without contrast; ultrasound in pregnancy and children. Fever plus a blocked kidney is an emergency: drain first with a stent or nephrostomy.
+
+@pr-path2-p026-q85
+C Ovarian mass | It can be a tumor that makes hormones.
+C Endometrial proliferation | The endometrium is answering to estrogen without enough progesterone.
+L In a normal follicle, theca cells make androgens, and granulosa cells change them to estrogen with aromatase. A tumor of granulosa cells keeps this work and does it all the time. The endometrium receives a constant order to grow: first proliferation, then hyperplasia, sometimes carcinoma.
+L The sign depends on age. A small girl has early breast development and bleeding. A woman of reproductive age has heavy or irregular periods. After menopause, bleeding comes back.
+L Think of the hormone made by each tumor. Granulosa and thecoma: estrogen. Leydig or Sertoli-Leydig: androgens. Choriocarcinoma: hCG. Struma ovarii, a special teratoma: thyroid hormone. The endometrium will react only to the first group.
+D B It is a cyst with old brown blood from endometriosis. Painful periods and infertility would fit; it makes no important hormone.
+D C It is a thin-walled cyst with watery fluid and a simple lining. An incidental, silent cyst would fit.
+D D It holds hair, fat and teeth. A young woman with sudden pain from torsion, and calcification on X-ray, would fit.
+N Microscope: coffee-bean nuclei with a groove, and Call-Exner bodies (small rosettes with pink center). Inhibin is the marker for follow-up. It can return after 10-20 years. Always take an endometrial biopsy too.
+
+@pr-path2-p065-q30
+C Young adult | IgA nephropathy is most common in the second and third decades.
+C Hematuria after a respiratory infection | A mucosal infection wakes the IgA system. The time gap is the key: 1-2 days, not weeks.
+C Raised serum IgA (normal about 70-400 mg/dL) | Found in about half of the patients. It supports the diagnosis but does not prove it.
+C Mesangial proliferation | The cells between the capillaries react to deposits.
+L Build the answer in three steps. Step one: hematuria from the glomerulus means a nephritic type of disease. This removes minimal change disease and most focal sclerosis. Step two: which antibody? IgA is high. Step three: where is the damage? In the mesangium, not on the capillary wall.
+L Mesangial cells answer to IgA complexes by dividing and making matrix and cytokines. The cytokines also hurt podocytes, so some protein appears. After many years, scars develop. About 20-40% of patients reach kidney failure within about 20 years, so it is not a harmless disease.
+D D It comes 1-3 weeks after a sore throat, with low C3 and subepithelial humps. A child with cola urine and swelling would fit.
+D G Besides the mesangium, the capillary wall is thick with a double line. Low complement and hepatitis C would fit.
+D E Creatinine rises over days to weeks, and crescents fill Bowman space. IgA disease can rarely turn into this.
+D F Light microscopy is normal, and there is no blood in urine. Sudden severe edema in a small child would fit.
+N Proof: biopsy with immunofluorescence. Serum C3 is normal. Same deposits plus purpura, joint and abdominal pain = IgA vasculitis.
+
+@pr-path2-p065-q31
+C Nephrotic and nephritic together | The filter loses protein and is also inflamed. Few diseases do both.
+C Enlarged, pale kidneys | Edema and inflammation, not old scars. This excludes chronic glomerulonephritis.
+C Thick, changed basement membrane | The capillary wall itself is damaged.
+L Read the long name in parts. "Membrano" = the capillary wall is thick, so protein is lost. "Proliferative" = the mesangial cells multiply, so there is blood, high pressure and less filtration. The name already describes the mixed picture.
+L Deposits sit on the inner side of the wall, near the blood. Mesangial cells grow into this space and push the endothelium away. A second basement membrane is made. With a silver stain you see two lines: the tram-track. The glomerulus looks divided into lobules.
+L Two causes must be separated by immunofluorescence. Immunoglobulin with C3 means immune complexes: hepatitis B or C, lupus, monoclonal protein. C3 alone means a defect in complement control.
+D B It scars parts of some glomeruli and gives mainly nephrotic syndrome. Obesity, HIV or heroin use would fit.
+D D It is acute, mainly nephritic, and heals in weeks. A child after pharyngitis with large humps outside the membrane would fit.
+D F The basement membrane is normal, and only the podocyte feet are flat. A child with pure nephrotic syndrome who responds to steroids would fit.
+D A The kidneys would be small and scarred, not large. Years of proteinuria and high creatinine would fit.
+N Serum C3 is often low. Diseases with low C3: post-streptococcal, membranoproliferative and lupus nephritis. Treat the cause first, for example antiviral drugs for hepatitis C.
+
+@pr-path2-p078-q69
+C Young child | Before 3 years, yolk sac tumor is the leading malignant testicular tumor.
+C High AFP (adult normal below about 10 ng/mL) | Alpha-fetoprotein is made by fetal liver and yolk sac. Healthy newborns have high values that fall in the first months, so use age tables.
+C Schiller-Duval bodies | A small vessel covered by tumor cells inside a space, like a small glomerulus.
+L The tumor copies the yolk sac, a structure of the early embryo that feeds it and makes AFP. So it makes the same protein. Pink droplets inside and between the cells contain AFP and alpha-1 antitrypsin.
+L In a child the tumor is usually pure, found early, and the outcome is very good. In an adult, a pure form is rare; it is mostly one part of a mixed germ cell tumor, and there it has a worse meaning.
+L AFP is useful three times: for diagnosis, for judging if surgery removed everything (it halves in about 5-7 days), and for finding a relapse.
+D C It can look similar, but it belongs to men of 20-30 years. CD30 positive, crowded primitive cells would fit.
+D A It makes hCG, not AFP. A young man with blood, two trophoblast cell types and lung metastases would fit.
+D D It is benign in a child and has adult tissues such as cartilage. AFP is normal, and there are no glomerulus-like bodies.
+D H It gives early puberty in a boy through androgens. Even pink cells would fit, with normal AFP.
+N High AFP excludes pure seminoma. Marker rule: AFP = yolk sac, hCG = trophoblast. Treatment: removal of the testis through the groin; then watch the AFP.
+
+@pr-path2-p069-q43
+C Young woman | Angiomyolipoma is more common in women; many tumors have hormone receptors.
+C Tuberous sclerosis | A gene defect in TSC1 or TSC2. It makes benign growths in many organs.
+C Bilateral renal masses | Lesions on both sides suggest an inherited cause.
+L TSC1 (hamartin) and TSC2 (tuberin) work as a pair. They hold back mTOR, the protein that tells cells to grow. Without the pair, mTOR is always active, and cells become large and numerous in the brain, skin, heart, lung and kidney.
+L The name of the tumor gives its three parts: angio = vessels, myo = smooth muscle, lipo = fat. The fat is dark on CT, and this makes the diagnosis without biopsy. The vessels are thick but weak, because elastic tissue is missing. They can form small aneurysms and break.
+L Know the full syndrome: seizures, learning problems, white skin spots, red facial papules (angiofibromas), heart rhabdomyoma in babies and cystic lung disease in women.
+D B It has no fat and is brown with a central scar. Skin fibrofolliculomas and lung cysts (Birt-Hogg-Dube syndrome) would fit.
+D C It has papillae and foam cells. A MET gene mutation with many tumors on both sides, or long dialysis, would fit.
+D D It is a tumor of children of 2-5 years with three tissue parts. Missing iris (aniridia) would fit.
+N Risk of bleeding rises above 4 cm. Treatment: mTOR inhibitor (everolimus) or embolization. Acute bleeding with shock: resuscitate and embolize.
+
+@pr-path2-p082-q83
+L Keratinocytes are born in the basal layer. They move up through the spinous and granular layers and become dead, flat keratin only at the top. If one cell makes keratin too early, while still deep, it becomes a round, bright pink cell with a small dark nucleus. This is dyskeratosis: "dys" means wrong, and "keratosis" means keratin production.
+L Learn the skin words by asking two things. Which layer? What is wrong? Horny layer too thick: hyperkeratosis. Horny layer with nuclei: parakeratosis. Spinous layer too thick: acanthosis. Granular layer too thick: hypergranulosis. Fluid between the cells: spongiosis. Cells lose contact: acantholysis. Single cells keratinize too early: dyskeratosis.
+L These words are the alphabet of skin pathology. Psoriasis has parakeratosis and acanthosis. Eczema has spongiosis. Pemphigus has acantholysis. Lichen planus has hypergranulosis.
+D A This is a thick spinous layer because of more cells. The long ridges of psoriasis or the thick skin of chronic scratching would fit.
+D C This is too much keratin on the surface, not in single deep cells. A corn or callus on the foot would fit.
+D D This is edema between keratinocytes, which pulls them apart. The wet blisters of acute eczema would fit.
+N Do not mix acanthosis (thick) with acantholysis (loose cells). Dyskeratosis can be benign (Darier disease) or a sign of premalignant change (Bowen disease, actinic keratosis).
+
+@pr-path2-p081-q80
+L Actinic means "caused by sun rays". Ultraviolet light damages the DNA of basal keratinocytes, and TP53 is often mutated. These cells grow in disorder, but only in the lower part of the epidermis. The basement membrane is intact, so the cells cannot spread. This is why it is a precancer and not a cancer.
+L The surface feels like sandpaper, because the abnormal cells make thick keratin with nuclei. It is often easier to feel than to see. Look at the face, ears, bald scalp, forearms and back of the hands in fair people who work outdoors. The dermis below shows gray-blue damaged elastic fibers (solar elastosis).
+L One lesion has a small risk per year, under 1%. But patients often have many lesions, so the total risk matters. Some lesions also disappear when sun exposure stops.
+D B The cells here are keratinocytes, not melanocytes. A small, even brown mole would fit a benign melanocytic lesion.
+D C In invasive cancer the cells have crossed into the dermis. A thick, tender, growing or ulcerated lesion with keratin pearls would fit.
+D D This would show blisters and antibodies. Flaccid blisters (pemphigus) or tense ones (pemphigoid) would fit, not a dry rough patch.
+N Treatment: freezing with liquid nitrogen for single lesions; 5-fluorouracil or imiquimod cream for many. Advise sun protection. Biopsy if it becomes thick, painful or bleeds.
