@@ -27,7 +27,7 @@ import json
 for x in json.load(open('$W/ailec/lectures.json')):
   for f in x['files']:
     if f.get('id'): print(f['id'])")
-if grep -rqF -e "$ids" $H; then echo "STOP: a Drive id is in the handoff"; grep -rlF -e "$ids" $H; rm -rf $H; exit 1; fi
+if [ -n "$ids" ] && grep -rqF -e "$ids" $H; then echo "STOP: a Drive id is in the handoff"; grep -rlF -e "$ids" $H | head -5; rm -rf $H; exit 1; fi
 cat > /home/claude/tajmee3at-4th-year/CLAUDE.md <<'M'
 # Tajme3at
 To continue the work on this site, read `handoff/HANDOFF.md` and `handoff/STATUS.txt` first.
