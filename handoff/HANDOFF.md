@@ -11,7 +11,7 @@ The owner wants you to continue alone, publish by yourself, and stop when the us
 5. Update the claude.ai copy with the file list that publish.sh prints (section 4).
 6. Go back to step 1 until next.py says "All written". Order: AI, Shaikah, Pathology/Radiology, other past years, Health.
 7. At the end: check a sample and decide the doubts (section 3), then tell the owner in a few simple lines.
-Between publishes run `tools/save_progress.sh "Progress"` often: it saves even half-finished groups to GitHub.
+In the background keep `tools/autosave.sh` running: it saves every 5 minutes without using any Claude usage. Between publishes you can also run `tools/save_progress.sh "Progress"` often: it saves even half-finished groups to GitHub.
 
 ## 0. Set up (only in a new chat)
 1. Get this repository with push access (`add_repo`, access `push`) and clone it to `/home/claude/tajmee3at-4th-year`.
