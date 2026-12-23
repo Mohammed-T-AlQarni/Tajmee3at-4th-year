@@ -83,7 +83,7 @@ If AI lecture questions or pictures changed (not needed for the current job): fi
 - When the usage limit is reached, save, stop and wait. Never continue on paid extra usage.
 - Never publish unchecked answers. Keep the slide's or exam's answer as the key and add a "Current guidelines" note when practice differs.
 - Wrong options must be believable and all options the same length, so the right answer does not stand out. Explain from the lecture, with slide numbers.
-- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = dark gold, Review mistakes = dark red. Answer choices: fading pink in past years and Shaikah, fading gold in AI. The "More explanation" button is fading violet everywhere. A chosen option has ONE outline, in the colour of its choices.
+- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = dark gold, Review mistakes = dark red. Answer choices keep the normal dark card colour (the owner refused coloured choices); only their OUTLINE when hovered or chosen is soft pink in past years and Shaikah, soft gold in AI. The "More explanation" button is fading violet everywhere. A chosen option has ONE outline, in the colour of its choices.
 - "NEW" labels go on cards only, never inside questions.
 - Write in short, simple English.
 
