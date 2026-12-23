@@ -1,15 +1,13 @@
-EXPLANATIONS: 3851 of 7618 different questions written; groups finished 40 of 84
+EXPLANATIONS: 4017 of 7618 different questions written; groups finished 42 of 84
 Order: ai = AI lectures, sh = Shaikah, pr = Pathology and Radiology past years, pa = other past years, he = Health
-Not finished: pr03(79/93) pr04(76/92) pr05(0/92) pr06(0/92) pr07(0/92) pr08(0/92) pr09(0/93) pr10(0/92) pr11(0/92) pr12(0/92) pr13(0/92) pr14(0/92) pr15(0/93) pr16(0/92) pr17(0/92) pa01(0/89) pa02(0/88) pa03(0/89) pa04(0/88) pa05(0/89) pa06(0/88) pa07(0/89) pa08(0/88) pa09(0/89) pa10(0/88) pa11(0/89) pa12(0/88) pa13(0/89) pa14(0/89) pa15(0/88) pa16(0/89) pa17(0/88) pa18(0/89) pa19(0/88) pa20(0/89) pa21(0/88) pa22(0/89) pa23(0/88) pa24(0/89) he01(0/83) he02(0/83) he03(0/82) he04(0/83) he05(0/83)
+Not finished: pr05(45/92) pr06(15/92) pr07(45/92) pr08(15/92) pr09(16/93) pr10(0/92) pr11(0/92) pr12(0/92) pr13(0/92) pr14(0/92) pr15(0/93) pr16(0/92) pr17(0/92) pa01(0/89) pa02(0/88) pa03(0/89) pa04(0/88) pa05(0/89) pa06(0/88) pa07(0/89) pa08(0/88) pa09(0/89) pa10(0/88) pa11(0/89) pa12(0/88) pa13(0/89) pa14(0/89) pa15(0/88) pa16(0/89) pa17(0/88) pa18(0/89) pa19(0/88) pa20(0/89) pa21(0/88) pa22(0/89) pa23(0/88) pa24(0/89) he01(0/83) he02(0/83) he03(0/82) he04(0/83) he05(0/83)
 
-Ready prompts for the next 44 groups, one agent each (or do them yourself, one by one):
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr03 (input /home/claude/work/explain/in/pr03.txt, output /home/claude/work/explain/out/pr03.txt). 79 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr04 (input /home/claude/work/explain/in/pr04.txt, output /home/claude/work/explain/out/pr04.txt). 76 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr05 (input /home/claude/work/explain/in/pr05.txt, output /home/claude/work/explain/out/pr05.txt).
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr06 (input /home/claude/work/explain/in/pr06.txt, output /home/claude/work/explain/out/pr06.txt).
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr07 (input /home/claude/work/explain/in/pr07.txt, output /home/claude/work/explain/out/pr07.txt).
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr08 (input /home/claude/work/explain/in/pr08.txt, output /home/claude/work/explain/out/pr08.txt).
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr09 (input /home/claude/work/explain/in/pr09.txt, output /home/claude/work/explain/out/pr09.txt).
+Ready prompts for the next 42 groups, one agent each (or do them yourself, one by one):
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr05 (input /home/claude/work/explain/in/pr05.txt, output /home/claude/work/explain/out/pr05.txt). 45 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr06 (input /home/claude/work/explain/in/pr06.txt, output /home/claude/work/explain/out/pr06.txt). 15 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr07 (input /home/claude/work/explain/in/pr07.txt, output /home/claude/work/explain/out/pr07.txt). 45 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr08 (input /home/claude/work/explain/in/pr08.txt, output /home/claude/work/explain/out/pr08.txt). 15 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr09 (input /home/claude/work/explain/in/pr09.txt, output /home/claude/work/explain/out/pr09.txt). 16 questions are already in the output file: continue after them.
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr10 (input /home/claude/work/explain/in/pr10.txt, output /home/claude/work/explain/out/pr10.txt).
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr11 (input /home/claude/work/explain/in/pr11.txt, output /home/claude/work/explain/out/pr11.txt).
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pr12 (input /home/claude/work/explain/in/pr12.txt, output /home/claude/work/explain/out/pr12.txt).
