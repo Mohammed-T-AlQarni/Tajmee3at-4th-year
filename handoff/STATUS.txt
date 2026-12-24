@@ -1,14 +1,11 @@
-EXPLANATIONS: 6990 of 7618 different questions written; groups finished 74 of 84
+EXPLANATIONS: 7162 of 7618 different questions written; groups finished 77 of 84
 Order: ai = AI lectures, sh = Shaikah, pr = Pathology and Radiology past years, pa = other past years, he = Health
-Not finished: pa20(71/89) pa21(67/88) pa22(77/89) pa23(0/88) pa24(14/89) he01(0/83) he02(0/83) he03(0/82) he04(0/83) he05(0/83)
+Not finished: pa23(52/88) pa24(41/89) he01(42/83) he02(0/83) he03(0/82) he04(0/83) he05(0/83)
 
-Ready prompts for the next 10 groups, one agent each (or do them yourself, one by one):
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa20 (input /home/claude/work/explain/in/pa20.txt, output /home/claude/work/explain/out/pa20.txt). 71 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa21 (input /home/claude/work/explain/in/pa21.txt, output /home/claude/work/explain/out/pa21.txt). 67 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa22 (input /home/claude/work/explain/in/pa22.txt, output /home/claude/work/explain/out/pa22.txt). 77 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa23 (input /home/claude/work/explain/in/pa23.txt, output /home/claude/work/explain/out/pa23.txt).
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa24 (input /home/claude/work/explain/in/pa24.txt, output /home/claude/work/explain/out/pa24.txt). 14 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he01 (input /home/claude/work/explain/in/he01.txt, output /home/claude/work/explain/out/he01.txt).
+Ready prompts for the next 7 groups, one agent each (or do them yourself, one by one):
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa23 (input /home/claude/work/explain/in/pa23.txt, output /home/claude/work/explain/out/pa23.txt). 52 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: pa24 (input /home/claude/work/explain/in/pa24.txt, output /home/claude/work/explain/out/pa24.txt). 41 questions are already in the output file: continue after them.
+- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he01 (input /home/claude/work/explain/in/he01.txt, output /home/claude/work/explain/out/he01.txt). 42 questions are already in the output file: continue after them.
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he02 (input /home/claude/work/explain/in/he02.txt, output /home/claude/work/explain/out/he02.txt).
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he03 (input /home/claude/work/explain/in/he03.txt, output /home/claude/work/explain/out/he03.txt).
 - Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he04 (input /home/claude/work/explain/in/he04.txt, output /home/claude/work/explain/out/he04.txt).

@@ -1,6 +1,6 @@
 @b12-p118b
 C Productive yellow sputum | Pus from inflamed airways and alveoli: a bacterial lower respiratory infection.
-C Pleuritic pain | The inflammation has reached the pleura, so breathing in hurts.
+C Pleuritic pain | The inflammation has reached the pleura.
 C Dullness with crackles in the right lower zone | The alveoli contain fluid instead of air. Crackles mean the airways are still open.
 C Opacity in the same zone on X-ray | Confirms that the disease is in the lung at the place of the signs.
 L Vocal resonance is the patient's voice heard through the stethoscope ("say ninety-nine"). Normal lung is full of air, and air filters the voice, so you hear a soft, unclear sound.
@@ -95,7 +95,7 @@ C Symptoms 2 days per week | This is the upper limit of the intermittent group. 
 C Reliever used infrequently | Low use of a SABA (short-acting beta-2 agonist) confirms that the asthma is mild.
 L Severity before treatment has one key border: intermittent or persistent. It matters because persistent asthma has ongoing airway inflammation and needs a daily controller, usually a low-dose inhaled corticosteroid.
 L Check each feature. In children of 5 years or more, intermittent means: symptoms on 2 days a week or less, night waking 2 times a month or less, reliever on 2 days a week or less, no limit to activity, and normal FEV1 between attacks.
-L Then choose the worst feature. A child with symptoms once a week but night waking every week is not intermittent, because the night symptom moves him up. Here every given feature stays in the lowest group.
+L Then choose the worst feature. A child with symptoms once a week but night waking every week is not intermittent, because the night symptom raises the class. Here every given feature stays in the lowest group.
 D B Mild persistent starts when symptoms come on more than 2 days a week, but not every day. For example, 4 days a week.
 D C Moderate persistent means daily symptoms, daily reliever use, or night waking more than once a week, with some limit to activity.
 D D Severe persistent means symptoms through the whole day, reliever several times a day, frequent night waking and very limited activity.
@@ -358,7 +358,7 @@ L A clot forms in a leg or pelvic vein, travels through the right heart and stop
 L With a high suspicion, start low molecular weight heparin before imaging, unless bleeding risk is high. CT pulmonary angiography confirms the clot. A ventilation-perfusion scan is the alternative with a normal chest X-ray.
 D A Pneumothorax is also sudden and painful. Look for a hyper-resonant side with absent breath sounds, often in a tall young man.
 D B Peripartum cardiomyopathy causes heart failure after birth, but dyspnoea grows over days, with orthopnoea, crackles and oedema.
-D C Asthma would show wheeze and earlier attacks.
+D C Asthma would show wheeze and earlier attacks with triggers. Sudden pleuritic pain after birth is not its pattern.
 D H Pneumonia needs fever, sputum and focal crackles, and it develops over days.
 N D-dimer is raised in normal pregnancy and after birth, so a high value does not help. Heparin and warfarin are both safe in breastfeeding.
 
@@ -571,7 +571,7 @@ D A Asthma lowers the ratio during symptoms, and a bronchodilator corrects it.
 D B COPD has a ratio below 0.70 even after a bronchodilator, with a normal or high total lung capacity.
 D C Pulmonary haemorrhage is recognised by a raised DLCO. Spirometry alone does not suggest it.
 D E Pulmonary hypertension has nearly normal volumes. The isolated low DLCO and echo findings lead to it.
-N Lying down makes it worse? A fall of FVC by more than about 25% from sitting to lying suggests weakness of the diaphragm.
+N If breathlessness is worse when lying down, compare FVC sitting and lying: a fall of more than about 25% suggests a weak diaphragm.
 
 @b12-p124b-22
 C Finger clubbing | A chronic process. In the lung, think of fibrosis, cancer, bronchiectasis, abscess or empyema.
@@ -702,10 +702,10 @@ L The lung has two blood supplies: the pulmonary arteries and the small bronchia
 L This explains a surprising fact. A large central clot gives collapse and severe dyspnoea, often with little pain. A small peripheral clot gives pain and haemoptysis, while the patient may look stable. But a small clot can be a warning of a bigger one, so treat it.
 L The X-ray may show a wedge-shaped shadow at the pleura (Hampton hump) or a small effusion. Many X-rays are normal.
 D C Myocardial infarction gives pressing central pain that does not change with breathing. After birth, coronary dissection is a rare cause; ECG and troponin help.
-D E Consolidation would come with fever, sputum and bronchial breathing.
+D E Consolidation would come with fever, purulent sputum and bronchial breathing, and it develops over days.
 D F Pneumothorax is also sudden and pleuritic, but one side is hyper-resonant with absent breath sounds.
 D H An effusion gives stony dullness. A small one may accompany the infarction, but it does not explain the sudden start.
-N Treat for at least 3 months in total, and until at least 6 weeks after birth. In a future pregnancy, give preventive heparin.
+N Treat with an anticoagulant for at least 3 months. In a future pregnancy, give preventive heparin.
 
 @b12-p127c-54
 C Type I (IgE-mediated) | The fast allergy type: IgE on mast cells meets the allergen, and symptoms start in minutes.
@@ -775,8 +775,8 @@ C 55 years old | Inside the screening age of 50-80 years.
 C 25 pack-years | Above the limit of 20. Example: one pack a day for 25 years, or half a pack for 50 years.
 C Asks for screening | He has no symptoms. Screening is only for healthy-feeling people; symptoms need diagnostic tests.
 L Lung cancer gives symptoms late, and then cure is rare. Screening wants to find a small nodule in a person who feels well, when surgery can still cure. A good test must see small nodules, be safe enough to repeat every year, and reduce deaths in trials.
-L Low-dose CT meets these points. It uses about one fifth of the radiation of a normal CT and needs no contrast. Air is black and a nodule is white, so little radiation is enough to see it. Trials showed about 20% fewer lung cancer deaths compared with chest X-ray.
-L The cost is false alarms: most nodules are benign. So the result is reported in Lung-RADS categories, and most small nodules only need another scan. Offer it also to former smokers who stopped within the last 15 years.
+L Low-dose CT meets these points. It uses much less radiation than a normal CT and needs no contrast. Trials showed about 20% fewer lung cancer deaths compared with chest X-ray.
+L The cost is false alarms: most nodules are benign and only need another scan. Offer it also to former smokers who stopped within the last 15 years.
 D A Sputum cytology finds only some central tumours. Trials did not show fewer deaths, so it is not used for screening.
 D B A chest X-ray misses small nodules and those behind the heart or ribs. It is the first test for a patient with symptoms.
 D C A standard CT gives more radiation, often with contrast. It is right when an X-ray shows a mass or the patient has haemoptysis.
@@ -890,3 +890,206 @@ D A Air is black on X-ray. You would see a pleural line with no lung markings ou
 D C Collapse is also white, but the lung is smaller and pulls the trachea toward it. A blocked bronchus is the usual cause.
 D D In a ruptured diaphragm, the stomach or bowel with gas, or the tip of a gastric tube, is seen in the left chest, more often after blunt trauma.
 N In a lying patient, blood spreads behind the lung and gives only a light grey haze, so it is easy to miss. Bedside ultrasound (eFAST) finds it faster.
+
+@b12-p109a-3
+C BMI 37 (normal 18.5-24.9) | Obese. Fat around the throat makes the airway narrow. It also raises the suspicion of hypoventilation.
+C Nocturnal choking | She wakes with the feeling of no air, at the end of an obstructive apnoea.
+C Normal daytime PaCO2 (35-45 mmHg) | Awake breathing is sufficient. This excludes hypoventilation syndrome.
+V BMI | 37 kg/m² | 18.5-24.9 kg/m² | High
+L Carbon dioxide leaves the body by ventilation. During each apnoea, CO2 rises for some seconds. After the patient wakes, a few deep breaths blow the extra CO2 off. If the brain and the chest work well, the daytime value returns to normal. So a normal PaCO2 means the problem is only the throat, and only during sleep.
+L Women often describe tiredness, poor sleep, morning headache or low mood instead of loud snoring, so the disease is missed more often. The risk rises after menopause.
+L Screen with a questionnaire such as STOP-BANG, then confirm with a sleep study. The treatment is CPAP during every sleep, with weight loss. A dental device that moves the lower jaw forward can help in mild disease.
+D B Obesity hypoventilation needs PaCO2 above 45 mmHg while awake. Low daytime oxygen and high bicarbonate would support it.
+D C Central apnoea has pauses without breathing effort, in heart failure, stroke or opioid use. Choking and snoring are not typical.
+D H Asthma can wake her at night, but with cough and wheeze, and a reliever helps.
+D E COPD needs smoking and fixed obstruction. It does not cause choking episodes in sleep.
+N Tell the anaesthetist before any operation: sedatives and opioids relax the throat and can stop breathing after surgery.
+
+@b12-p104c
+C Daytime sleepiness, naps and loud snoring | High suspicion of obstructive sleep apnoea (OSA).
+C BMI 40 (normal 18.5-24.9) | A strong risk factor, but it does not show where the fat is.
+L OSA is a problem of one small place: the pharynx. It has no bone or cartilage to hold it open, only muscle. Fat beside and under it presses on it from outside, and in sleep the muscles relax. So the best body measure is the one closest to the pharynx: the neck.
+L BMI counts total weight. A person can have most fat on the hips and a normal throat, and a muscular person can have a high BMI. Two patients with BMI 40 can therefore have a very different risk.
+L Measure at the level of the cricothyroid membrane, with the head straight. Then collect the other STOP-BANG points: Snoring, Tired, Observed apnoea, high blood Pressure, BMI above 35, Age above 50, Neck, male Gender. A score of 3 or more needs further testing, and 5-8 means high risk.
+D A Body mass index is the most used number and obesity is the main risk factor, but it predicts less well than local neck fat.
+D B Waist size shows abdominal fat. It is best for the risk of diabetes and heart disease (metabolic syndrome).
+D D High blood pressure is mostly a result of OSA. It supports the suspicion, especially when three drugs do not control it, but it is less specific.
+N Risk factor and predictor are different: obesity is the commonest risk factor, neck size is the best single measurement. Neither replaces the sleep study.
+
+@b12-p105c
+C Young patient with chest pain and dyspnoea | Typical for a spontaneous pneumothorax.
+C Hyper-resonant hemithorax | Free air under the chest wall on that side.
+C Trachea deviated to the right | The mediastinum is pushed. The air must be on the left, under high pressure.
+L Find the diseased side first: it is the side with the abnormal percussion note. Then ask where the trachea goes. Away from it means something pushes: air under pressure or a large amount of fluid. Toward it means something pulls: a collapsed or removed lung.
+L Combine this with the note. Push + hyper-resonant = tension pneumothorax. Push + dull = large effusion or haemothorax. Pull + dull = collapse. No movement + dull = consolidation. This small table answers most chest examination cases.
+L In tension, the hole works like a one-way valve. Air enters in inspiration and cannot leave. The pressure bends the large veins, and less blood returns to the heart. Blood pressure falls, the pulse is fast, and the neck veins may be full.
+D B Pneumonia is dull with bronchial breathing and crackles, and the trachea stays in the middle.
+D C Haemothorax also pushes the trachea away, but it is dull. Look for trauma and signs of blood loss.
+D D Atelectasis is dull and pulls the trachea to its own side, because the lung has lost volume.
+N With shock, do not wait for the X-ray. Decompress at once with a needle (4th-5th intercostal space in front of the mid-axillary line, or 2nd space in the mid-clavicular line), then insert a chest tube.
+
+@b12-p108a-3
+C CT shows a mass | The place is known. The type is not. Treatment cannot start without tissue.
+C Left main bronchus | A central, large airway. A flexible camera reaches it directly.
+L The shortest safe way to the tumour decides the method. Central tumour inside a bronchus: bronchoscopy. Tumour at the edge of the lung: needle through the chest wall with CT guidance. Enlarged mediastinal nodes: needle from inside the airway with ultrasound (EBUS). Fluid in the pleura: cytology of the fluid. A metastasis in the liver or a neck node: biopsy there, because it proves the stage too.
+L With the bronchoscope, the doctor sees the tumour, takes several forceps samples, and adds brushings and washings. The view also shows how close the tumour is to the carina, and this helps the surgeon.
+L Tissue gives three answers: small cell or non-small cell, the subtype, and the molecular markers (EGFR, ALK, PD-L1) that guide modern drugs.
+D A Sputum cytology is easy, but gives only loose cells and is often negative. It is used only when a patient cannot have a biopsy.
+D J Mediastinoscopy takes lymph nodes beside the trachea through a small cut in the neck. It is for staging, not for a tumour in the bronchus.
+D E PET-CT shows activity and spread, but it gives no tissue.
+D I Removing the lung is a treatment. It needs a proven diagnosis, staging and good lung function first.
+N Risks are bleeding and hypoxia, so check platelets, clotting and anticoagulants before the biopsy. Centrally located types are mostly squamous and small cell carcinoma.
+
+@b12-p110a
+C COVID-19 outbreak | High chance of this infection before any test.
+C Fever and progressive dyspnoea | The lungs are involved. In COVID-19 breathing often gets worse about one week after the first symptom.
+C Bilateral peripheral ground-glass infiltrates | Hazy shadows near the pleura on both sides: typical for viral pneumonia, but not proof.
+L "Most diagnostic" means the test that names the cause. SARS-CoV-2 is an RNA virus. RT-PCR first changes the viral RNA to DNA (reverse transcription) and then copies it millions of times. So even a few viruses give a positive result, and the test is very specific.
+L A negative result is less certain. The swab may be taken badly, too early, or late when the virus has moved to the lungs. If the suspicion stays high, keep the isolation and repeat the test, or use a sample from the lower airways.
+L After diagnosis, the oxygen level guides the treatment. Dexamethasone lowers mortality in patients who need oxygen, but it does not help those who do not. Add preventive heparin, because clots are common.
+D A CRP (C-reactive protein) rises in every inflammation. It helps to follow severity, but it cannot name a virus.
+D B A chest X-ray shows the extent of the pneumonia. Influenza and other viruses look the same, and early X-rays can be normal.
+D D ESR (erythrocyte sedimentation rate) is slow and non-specific. It is more useful in giant cell arteritis or in follow-up of chronic inflammation.
+N Rapid antigen tests are quick but miss more cases. A positive one with typical symptoms is enough; a negative one needs PCR.
+
+@b12-p108b-5
+C Tension pneumothorax | Air enters the pleural space with each breath and cannot leave, so the pressure rises.
+C Mediastinum | The heart, great vessels, trachea and oesophagus. It is soft and movable, so pressure can move it.
+L The mediastinum stays in the middle because the pressure on both sides is equal. Change one side and it moves. More pressure or volume on the left pushes it to the right. Less volume on the left pulls it to the left.
+L In tension pneumothorax, a small flap of tissue works as a valve. The pressure becomes higher than in the atmosphere. First the lung collapses, then the mediastinum moves, then the healthy lung is compressed too. The thin-walled large veins are pressed, less blood returns to the heart, and cardiac output falls. This is obstructive shock.
+L So the movement is not only an X-ray sign. It tells you that the heart is in danger. Signs are low blood pressure, fast pulse, distended neck veins and severe hypoxia.
+D G A pull to the same side happens when volume is lost: lobar collapse, old fibrosis of one lung, or after removal of a lung.
+D E The visceral pleural line is how you see a simple pneumothorax on X-ray. It shows air, but says nothing about pressure.
+D B Pneumothorax is the name of the disease itself. Here the asked item is its effect on the mediastinum.
+N Tracheal deviation is a late sign and may be absent. Shock with one silent, hyper-resonant side is enough: decompress immediately, X-ray afterwards. Positive-pressure ventilation can change a small pneumothorax into tension.
+
+@b12-p110c
+C Previous radiograph | It showed a right-sided massive pleural effusion: complete white side with the mediastinum pushed away.
+C Best investigation | The X-ray proves fluid, but not its cause. The answer is in the fluid.
+L Many diseases give the same white X-ray: cancer, TB, infection, heart failure, blood. One needle gives the cause, and removing fluid helps the breathing at once. So the test is also a treatment.
+L Plan the samples before you start. Biochemistry: protein, LDH, glucose. Blood gas syringe: pH. Microbiology: Gram stain, culture and TB tests. Cytology: a larger volume, at least 25-50 mL. Send serum protein and LDH on the same day, because Light's criteria compare fluid with blood.
+L How to read it: low glucose (below 60 mg/dL) and pH below 7.20 with pneumonia mean that a drain is needed. Many lymphocytes suggest TB or cancer. High amylase suggests pancreatitis or oesophageal rupture. Triglycerides above 110 mg/dL mean chyle.
+D B Sputum culture looks for bacteria in the airways. It is useful in pneumonia with sputum, but says little about pleural fluid.
+D C Sputum smear for acid-fast bacilli is right for suspected lung TB with cough and cavities. In pleural TB it is often negative.
+D D Antibiotic sensitivity comes after a germ has grown from the fluid. It is a later part of the analysis, useful in empyema.
+N If the fluid is an exudate and cytology is negative, do a contrast CT and then a pleural biopsy (thoracoscopy). Use ultrasound guidance for the needle, because it lowers the risk of pneumothorax.
+
+@b12-p108b-1
+C Increased fremitus | Voice vibration passes better than normal: the lung is solid and touches the chest wall.
+C Dullness on percussion | Air has been replaced.
+C Bronchial breath sounds | Sound of the large airways reaches the surface through solid lung.
+C Inspiratory crackles | Fluid in the alveoli and small airways, which open on breathing in.
+L Four signs, one cause: pus in the alveoli with open bronchi. Do not learn them as a list. Ask what solid lung does. It carries vibration well (fremitus up). It does not ring (dull). It does not filter sound (bronchial breathing). Its small airways are sticky (crackles).
+L Fremitus is the turning point. Dullness gives you two main diseases, pneumonia and effusion. Your hand separates them in seconds: ask the patient to say "ninety-nine" and compare both sides at the same level.
+L The signs follow the course of the disease. Early, there may be only a few crackles. At the peak, you find bronchial breathing. In recovery, coarse crackles return, while the breathing becomes vesicular again.
+D A Effusion is dull too, but fremitus and breath sounds are reduced, because fluid separates the lung from the wall.
+D B Pneumothorax gives a hyper-resonant note, reduced fremitus and absent breath sounds.
+D D Fibrosis gives fine crackles at both bases, with normal fremitus and a resonant note.
+N Many patients with proven pneumonia do not have all four signs, and old people may show only confusion or fast breathing. A normal examination does not exclude it, so do an X-ray when you suspect it.
+
+@b12-p108b-2
+C Normal fremitus and resonant percussion | The alveoli still contain air. There is no pus, no fluid layer and no free air.
+C Bronchovesicular breath sounds | A mixture of both types. The thick lung tissue carries the sound of larger airways slightly better.
+C Bilateral fine late-inspiratory crackles | Stiff small airways open late. On both sides, this means a diffuse disease.
+L In fibrosis, the disease is in the walls between the alveoli. The walls are thick and stiff, but the spaces still hold air. That is why percussion and fremitus are almost normal, while the crackles are very clear. This contrast is the key.
+L Why late? A stiff airway closed at the end of expiration needs a strong pull to open. This pull is reached only near the end of inspiration, when the lung is nearly full. In bronchitis, larger airways with mucus open early, so the crackles are early and coarse.
+L Stiff lungs take small, fast breaths, because deep breaths cost too much work. The oxygen may be normal at rest and fall on walking, so do a six-minute walk test with a saturation monitor.
+D C Pneumonia is dull, with increased fremitus and bronchial breathing in one area, plus fever.
+D A Effusion gives stony dullness with reduced fremitus and absent breath sounds, usually without crackles.
+D B Pneumothorax gives a hyper-resonant note and absent breath sounds on one side.
+N Heart failure can sound the same. Look for raised neck veins, a third heart sound and oedema; its crackles improve after diuretics, and fibrotic crackles do not.
+
+@b12-p108b-6
+C Simple pneumothorax | Air in the pleural space without high pressure: the mediastinum stays in the middle.
+C Radiographic sign | Something you see on the film, not a finding of examination.
+L The lung is covered by a very thin layer, the visceral pleura. Normally it touches the chest wall, and you cannot see it. When air comes between them, the layer has air on both sides: air in the lung inside and free air outside. Now it appears as a fine white line, parallel to the chest wall.
+L Check two things. First, the area outside the line has no vessels (no lung markings). Second, the line is a real thin line and not the edge of a skin fold, which is a broad shadow with markings continuing beyond it.
+L Look at the top of the chest first, because air rises in an erect patient. Then measure the distance between the line and the chest wall at the level of the hilum. In British guidance, 2 cm or more was the traditional limit for a large pneumothorax.
+D F Pushing the mediastinum away means high pressure (tension). It is an emergency that you should recognise before the film.
+D G Pulling toward the lesion is the sign of volume loss, as in lobar collapse.
+D A An effusion shows a white base with a curved upper border, and no air.
+D B This is the name of the disease, while the asked item is its sign on the film.
+N In doubt, or in a lying trauma patient, use ultrasound (no lung sliding) or CT, which is the most sensitive test.
+
+@b12-p108b-4
+C Reduced fremitus | Vibration is lost at the border between lung and fluid.
+C Stony dull percussion | A thick layer of fluid cannot vibrate.
+C Absent breath sounds | The lung at the base is compressed and far from the stethoscope.
+C Bronchial breathing above the fluid level | The lung just above is pressed together. It acts like solid lung and conducts the bronchial sound.
+L Examine an effusion from below upward and you pass three zones. At the bottom is fluid: stony dull and silent. Just above the level is compressed lung: a narrow band of bronchial breathing, and sometimes a nasal voice like a goat (aegophony). Above that is normal lung: resonant and vesicular.
+L So bronchial breathing does not always mean pneumonia. Look at the zone below it. In pneumonia, the dull area itself has bronchial breathing and increased fremitus. In effusion, the dull area is silent and the bronchial sound is only at its upper edge.
+L Next, look for the cause at the bedside: swollen legs and raised neck veins (heart failure), jaundice and ascites (cirrhosis), clubbing or a hard lymph node (cancer), painful joints (rheumatoid arthritis).
+D B Pneumothorax also has reduced fremitus and absent sounds, but the note is hyper-resonant.
+D C Pneumonia has increased fremitus and bronchial breathing over the whole dull area.
+D D Fibrosis has a nearly normal note and fine crackles on both sides.
+N Pneumonia and effusion can be present together. If fever continues in a treated pneumonia and the base becomes stony dull, use ultrasound and tap the fluid to exclude empyema.
+
+@b12-p107a
+L The pharynx is a soft tube. Two forces act on it: muscles pull it open, and tissue pressure and the suction of breathing pull it closed. Obesity adds fat in the tongue, the side walls and the neck, so the tube is smaller. Abdominal fat also lowers the lung volume when the patient lies down, and this reduces the downward pull that keeps the throat stretched open.
+L In sleep the muscles relax. In a wide throat nothing happens. In a narrow throat it closes, oxygen falls, and the patient wakes for a moment.
+L About 10% weight gain raises the risk several times, and losing weight reduces the number of apnoeas. So weight is both the commonest risk factor and one that can be changed. Ask about other factors too: male sex, menopause, family history, a small lower jaw and a blocked nose.
+D B Smoking irritates and swells the upper airway and may add some risk. It is the main cause of COPD and lung cancer instead.
+D C Hypothyroidism enlarges the tongue and weakens muscles, so it can cause sleep apnoea, but it is rare. Suspect it with cold intolerance, dry skin and a slow pulse.
+D D Alcohol relaxes the throat muscles and makes an existing apnoea worse that night. It would explain snoring that appears only after drinking.
+N In children the rule changes: large tonsils and adenoids are the commonest cause, and surgery is the first treatment. In thin adults, look at the jaw and the tonsils.
+
+@b12-p110b
+C Complete white right hemithorax | No air is visible on the right. Fluid, collapse or a removed lung can do this.
+C Mediastinum shifted to the left | Something on the right pushes. This needs extra volume, so it is fluid.
+L A white side of the chest is read by one question: where is the trachea? Away from the white side means a massive effusion. Toward the white side means collapse, or an earlier removal of the lung. In the middle means consolidation, or an effusion together with collapse.
+L The last case is important. If a large effusion does not push the mediastinum, a tumour may block the main bronchus at the same time, or the mediastinum is fixed by tumour.
+L At this size, cancer is the commonest cause, followed by TB, empyema and liver disease (hepatic hydrothorax). The patient is breathless because the lung is compressed and the diaphragm is pushed down. Drain slowly, not more than about 1-1.5 litres at a time, and send the fluid for analysis.
+D A Bronchogenic carcinoma shows a mass, often with an irregular edge, or lobar collapse. It may be the reason for the fluid, but the film shows the effusion.
+D C Consolidation keeps the normal volume and shows black air bronchograms. The mediastinum does not move.
+D D A lung abscess is a round cavity with a thick wall and an air-fluid level, with fever and foul sputum.
+N Order of X-ray signs as fluid increases: blunt angle, curved upper border, hidden diaphragm, white side with shift. Ultrasound confirms fluid before the needle.
+K The image is not available here; the explanation relies on the short text (complete opacification with contralateral shift).
+
+@b12-p107d
+L To call a finding "diagnostic", it must be present in the disease and hardly ever in others. A dark area on the film is not enough. The film can be dark on one side because the patient was turned, after removal of a breast, or because of a large bulla. The line proves that the lung edge has moved away from the wall.
+L Read the film in this order. Look for a thin white line at the apex and along the side wall. Follow the vessels: they branch out to the line and stop there. Then check the trachea and the diaphragm for signs of tension.
+L A bulla is an important imitator. Its wall is curved inward, like the edge of a balloon, while the pleural line runs parallel to the chest wall. A chest tube in a bulla would injure the lung, so do a CT when you are not sure.
+D A Increased darkness is only a hint. Emphysema, a bulla, rotation or a mastectomy can also cause it.
+D B Decreased lucency means a whiter side. Think of fluid, consolidation or collapse, the opposite of free air.
+D D Blunting of the angle means a small effusion. Together with a pleural line and a straight horizontal level, it means air plus fluid (hydropneumothorax).
+N Best first film: erect, in inspiration. In a lying patient, air collects in front and at the base: a deep, dark costophrenic angle (deep sulcus sign). Tension is a clinical diagnosis; treat it before any film.
+
+@b12-p105a
+L Breath sounds are made by turbulent air in the large airways. In the alveoli, air moves so slowly that it makes almost no sound. What you hear over the chest is therefore large-airway sound that has passed through air-filled lung.
+L The lung works as a filter: it takes away the high, harsh tones and leaves a soft rustle. In expiration, the air moves away from the chest wall and the sound is weaker, so you hear only its first part. That is why inspiration seems longer, about 3 to 1, although real expiration lasts longer. This is vesicular breathing.
+L Over the trachea there is no filter. The sound is loud and hollow, expiration is heard completely, and there is a short silence between the phases. Hearing this pattern over the lower chest means the filter is gone: the lung there is solid.
+D A Inspiration equal to expiration describes bronchovesicular breathing. It is normal near the upper sternum and between the shoulder blades. Tracheal expiration is as long or longer, with a gap.
+D B A longer inspiration is the vesicular pattern. Over the trachea, expiration is not the shorter phase.
+D C Equal phases are not vesicular. If expiration becomes long over the lung fields, think of asthma or COPD.
+N When you describe a chest, name three things: type of breathing (vesicular or bronchial), intensity (normal, reduced, absent) and added sounds (wheeze, crackles, rub).
+K Some teaching says tracheal/bronchial breathing has inspiration equal to expiration, so the first statement could be defended; the marked answer is the clearest.
+
+@b12-p118e
+C Cement-industry worker | Years of dust exposure, possibly with silica or asbestos. The job is the main clue.
+C Years of dry cough | No sputum: the problem is in the lung tissue, not in mucus-producing airways.
+C Basal crackles | Stiff small airways open late in inspiration.
+C Clubbing | A long-standing lung disease. Simple bronchitis does not cause it.
+L Pneumoconiosis means lung disease from inhaled mineral dust. Particles of about 1-5 micrometres pass the nose and bronchi and stay in the alveoli. Macrophages eat them but cannot digest them. The macrophages die, release their signals, attract new cells, and fibroblasts make collagen. This circle continues even after the exposure stops.
+L The place of the scars tells you the dust. Silica and coal: upper zones, with nodules. Asbestos: lower zones, with pleural plaques. So basal signs in this worker should lead you to ask about asbestos cement.
+L The diagnosis has three parts: enough exposure, enough time (usually more than 10 years), and a fitting CT without another cause.
+D A Cyanotic heart disease gives clubbing from childhood, with blue lips and a murmur. The lungs are clear.
+D B Bronchitis gives productive cough and wheeze. It does not cause clubbing.
+D C Bronchiectasis also gives clubbing and basal crackles, but they are coarse, and there is much purulent sputum every day.
+N Remove the worker from the dust and report the disease as occupational. There is no cure, so prevention with masks and ventilation is best. Silicosis raises the risk of TB, and asbestos raises the risk of lung cancer and mesothelioma.
+
+@b12-p119a
+L Restriction means the lungs cannot fill completely: total lung capacity is below normal. Filling needs three healthy parts. The lung must be soft, the chest wall must move, and the muscles must pull. A problem in any part gives restriction.
+L In kyphoscoliosis, the spine is bent and turned. The ribs are too close on one side and too far apart on the other, so they move badly. The muscles work at a bad angle. FEV1 and FVC fall together, and the ratio stays normal or high. The lung tissue itself is healthy.
+L The patient takes small, fast breaths. Much of each breath only fills the airways (dead space), so CO2 rises, first during sleep. With a severe curve (about 100 degrees or more), respiratory failure and cor pulmonale (right heart failure from lung disease) may follow.
+D A Asthma narrows the bronchi. The ratio FEV1/FVC is low and improves after a bronchodilator: an obstructive pattern.
+D B Emphysema destroys elastic tissue, so air is trapped. The total lung capacity is high, the opposite of restriction.
+D D Chronic bronchitis makes the bronchi narrow with mucus and thick walls. When it affects spirometry, the ratio is low.
+N Morning headache and poor sleep in a patient with scoliosis suggest hypoventilation at night. Check a blood gas; non-invasive ventilation at night improves symptoms and survival.
+
+@b12-p119b
+L The immune system often stops the disease by itself. More than half of patients recover within about 2-3 years. Steroids reduce granulomas and symptoms, but they do not clearly change the long-term course, and they cause diabetes, weight gain and osteoporosis. So treat only when the benefit is larger than the harm.
+L Ask two questions: does the disease threaten an organ, or does it disturb daily life? Treat for falling lung function, heart block or arrhythmia, nerve disease, uveitis that does not respond to eye drops, high calcium, or disfiguring skin lesions. The usual start is prednisolone 20-40 mg daily, reduced slowly over months. Methotrexate is the common second choice.
+L If none is present, only follow the patient: symptoms, spirometry with DLCO (gas transfer), chest X-ray, calcium, kidney function, ECG and eyes.
+D A Most patients respond well to corticosteroids, and many need no drugs. A poor outlook is limited to advanced fibrosis, pulmonary hypertension, or heart and nerve involvement.
+D C Lofgren syndrome is erythema nodosum, large hilar nodes on both sides and ankle arthritis. Uveitis with parotid swelling, fever and facial palsy is Heerfordt syndrome.
+N Lofgren syndrome usually settles without steroids; rest and an NSAID are enough. Chest X-ray stages: 1 nodes only, 2 nodes and lung, 3 lung only, 4 fibrosis. The stage describes the picture and not the severity.
