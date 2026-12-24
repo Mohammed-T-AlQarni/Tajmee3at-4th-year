@@ -82,6 +82,7 @@ D A Spasm of vessels can occur after a shock and may worsen poor blood flow, but
 D B A ripple effect is not a known way for direct current to damage tissue. Shock waves of this kind fit a blast injury.
 D D Eddy currents are made by a changing magnetic field, for example around alternating current. Steady direct current does not produce them.
 N Small wound, large hidden injury: treat an electrical burn like a crush injury and give enough fluid.
+N Nerve tissue really has low resistance and conducts current well. The rule of high resistance and heat fits bone, skin and fat.
 K Nervous tissue really has low resistance and conducts current well; the high-resistance rule fits bone, skin and fat. The key is still the best choice.
 
 @h-occ-p16-6
@@ -103,6 +104,7 @@ D A Arterial gas embolism comes from lung over-expansion when a diver holds the 
 D C Bone necrosis is the late damage from many exposures to pressure. It would be the best choice when the wording stresses years of work and joint destruction.
 D D Raynaud's disease comes from cold or hand-held vibration. White fingers in a worker with a drill would fit.
 N The bends is an acute event after decompression. The late, chronic result of the same bubbles is necrosis of the bone heads.
+N The word "chronic" in the stem makes necrosis of the bone heads a defensible answer too. A similar past question marks it as the right one.
 K Doubtful key. The stem says "chronic working"; the chronic disease is dysbaric osteonecrosis (C), and the near-identical h-occ-p44-57 marks aseptic necrosis as right and the bends as wrong.
 
 @h-occ-p42-51
@@ -131,17 +133,19 @@ D A A temporary threshold shift after one loud day recovers in hours to days. Th
 D C He or his family notices trouble with speech in noise. A completely silent loss fits only the first small notch, which is found by a screening audiogram.
 D D Low frequencies are lost first in Ménière disease, not in noise damage. Noise begins at the high frequencies.
 N Noise notch at 4000 Hz, better at 8000 Hz. Ageing (presbycusis) keeps falling at 8000 Hz.
+N "Not noticed" is also defensible for the earliest stage: the first notch at 4000 Hz gives no complaint, and only screening finds it.
 K C is also defensible: early noise loss (4 kHz notch) is typically unnoticed until speech frequencies are affected, which is the reason for screening audiometry.
 
 @h-occ-p30-15
-L The marked answer is low voltage with low current. The part that matters for safety is the low current. Current that passes through the heart is what kills, and it can start ventricular fibrillation.
-L The Taser sends very short pulses, many per second. They excite the motor nerves, so the muscles contract again and again and the person falls. The pulses also excite pain nerves. Each pulse is too short to excite heart muscle easily, and the average current is only a few milliamperes.
-L Injuries come mostly from the fall, such as head injury and fractures, or from the darts, such as an eye wound. Examine the person fully. Look also for drug intoxication and severe agitation, because these explain many deaths in police custody.
-D A Here the current is also low. Technical descriptions of the device do give a high voltage at the darts, because a spark must cross clothes. The key names the voltage as low.
+L A Taser gives high voltage with low current. The high voltage is needed to push the charge through clothes and a small air gap. The device can reach about 50,000 volts before contact, and the voltage on the body is much lower. The average current is only a few milliamperes.
+L The pulses are very short and come many times per second. They excite the motor nerves, so the muscles contract again and again and the person falls. They also excite pain nerves. Each pulse is too short to excite heart muscle easily.
+L Current through the heart is what kills, because it can start ventricular fibrillation. This is why the low current makes the weapon usually non-lethal. Injuries come mostly from the fall, such as head injury and fractures, or from the darts, such as an eye wound. Examine the whole person, and look for drug intoxication and severe agitation.
 D B High voltage with high current burns deeply and stops the heart. This fits contact with a power line.
-D D Low voltage with high current is not used on people. It fits a car battery or a welding machine.
-N Volts push, amperes kill. In physics texts, the Taser is described as high voltage with low current.
-K Likely wrong key. Tasers are high voltage (about 50,000 V open circuit, roughly 1,000 V or more on the body) with a very low average current, so A is right.
+D C Low voltage could not cross clothes and dry skin, so the pulses would not reach the nerves. The low current in this choice is correct. It would fit a small battery.
+D D Low voltage with high current fits a car battery or a welding machine, not a weapon that must work through clothes.
+N Volts push, amperes kill.
+N The past paper printed low voltage as the answer. Technical descriptions of the device give high voltage and low current.
+K Key corrected from C to A on 24 Dec 2026: high-voltage, low-current pulses (NIJ, J Forensic Sci 2012).
 
 @h-occ-p55-21
 C Pre-employment and screening tests such as audiometry | Routine tests done by a trained staff member who works inside the company.
@@ -234,6 +238,7 @@ D A Irritant dermatitis is direct damage from water and shampoo, without immune 
 D C This is not a real diagnosis; the words of the choice were lost. Chronic hand eczema would mean thick, cracked skin for months.
 D D Atopic dermatitis begins in childhood, in the elbow and knee folds, with asthma or hay fever in the person or family.
 N Itch and spread beyond the contact area suggest allergy. Burning and exact borders suggest irritation. Only a patch test decides.
+N Irritant dermatitis is also defensible: it is very common in hairdressers because of wet work, and it can itch too.
 K Irritant contact dermatitis is also very common in hairdressers (wet work), so A is defensible with so few details. The key rests on itching alone.
 
 @h-occ-p63-45
@@ -322,7 +327,7 @@ L The link decides who pays. If the injury is accepted, the occupational hazards
 D A An injury outside work, with no task for the employer, is an ordinary injury. Playing football on a free day would be an example.
 D C The wording is confused: "away from" the way between home and work. An accident on the normal road from home to work and back is covered by the Saudi law.
 D D A cause that has no relation to work is the opposite of the definition. Such an illness goes to ordinary health insurance.
-N The road to work and back is also covered by GOSI. Read the exact words of such choices carefully.
+N The road to work and back is also covered by GOSI. If the unclear choice means "on the way between home and work", it is correct too.
 K C is defensible: the Social Insurance Law (Article 27) includes accidents on the way from home to work and back. If C was meant as "on his way from dwelling to workplace", two choices are correct. Suggest rewording C.
 
 @h-occ-p47-64
@@ -452,14 +457,15 @@ D D Checking machines is preventive maintenance. It is a separate item in a surv
 N Good signs in a survey: clear exits, labelled containers, dry floors, waste bins with lids, tools in their place.
 
 @h-occ-p68-60
-L The marked answer is section 8. Check it with care, because the international safety data sheet with 16 sections (the GHS format) places first aid in section 4. In that format, section 8 is about exposure limits and personal protection.
-L The sheet follows the course of an accident. Sections 1-3: what is it, what danger, what does it contain. Section 4: first aid. Section 5: fire. Section 6: spill. Section 7: safe handling and storage. Section 8: exposure limits, ventilation, gloves and masks. Later sections: physical data, stability, toxicology and transport.
-L For a doctor the sheet is very helpful. When a worker arrives after a chemical splash, ask the company for it at once. Look for the first aid part, the ingredients and the toxicology part (section 11).
-D A Section 2 gives the hazards: pictograms, signal word and danger statements. It would be right for "How dangerous is it?"
-D B Section 4 is the first aid part of the present 16-section format. This number is the one to use in a real workplace.
+L A safety data sheet (SDS, the new name of the MSDS) has 16 sections, always in the same order. Section 4 is first aid. It tells you what to do after breathing the chemical in, after skin or eye contact, and after swallowing it. It also lists the main symptoms, early and late.
+L The order follows an accident, so it is easy to remember. Sections 1-3: what is it, what danger, what does it contain. Section 4: first aid. Section 5: fire. Section 6: spill. Section 7: safe handling and storage. Section 8: exposure limits, ventilation, gloves and masks. Later sections give physical data, stability, toxicology and transport.
+L For a doctor the sheet is very helpful. When a worker arrives after a chemical splash, ask the company for it at once. Look at the first aid part, the ingredients (section 3) and the toxicology part (section 11).
+D A Section 2 gives the hazards: pictograms, signal word and danger statements. It would be right if you wanted to know how dangerous the chemical is.
 D C Section 5 is for fire: which extinguisher is suitable and which gases form in the heat.
-N Real sheets today: 4 first aid, 5 fire, 6 spill, 8 protection. The old name MSDS is now SDS.
-K Wrong key. In the GHS/OSHA 16-section safety data sheet first aid is Section 4 (B); Section 8 is exposure controls/personal protection. Suggest changing the key to B.
+D D Section 8 is about prevention: exposure limits, ventilation, gloves and masks. It would be right if you wanted to know how to protect the worker before contact.
+N Remember: 4 first aid, 5 fire, 6 spill, 8 protection.
+N The past paper printed section 8 as the answer. In the standard 16-section sheet that is protection, not first aid.
+K Key corrected from D (8) to B (4) on 24 Dec 2026: OSHA/GHS 16-section format.
 
 @h-occ-p64-47
 L The two examinations look at different time periods. Fitness for work asks about now and the near future: can this person do this job safely today? Superannuation is a pension and insurance fund. It asks about the far future: what is the chance of illness, disability or death before the age of retirement?
@@ -498,6 +504,7 @@ D A Heart disease can also increase after job loss, through stress, smoking and 
 D C Occupational asthma needs contact with a sensitiser at work, such as flour or isocyanates. Losing the job ends the exposure.
 D D Hearing loss comes from noise at work or age. Without the noisy job the damage stops getting worse.
 N Unemployment is itself a health risk: screen for depression and suicide risk.
+N Heart disease is also a defensible answer: studies found more heart attacks and strokes after job loss.
 K Cardiovascular disease (A) is also supported by studies of job loss (more myocardial infarction and stroke), so A is defensible. Suggest replacing A with a clearly unrelated condition.
 
 @h-occ-p17-9
@@ -541,6 +548,7 @@ D A Small size is the reason for the large surface and for deep entry. But the r
 D B Low solubility keeps particles in the lung for a long time. It explains persistence, and it is also true for larger mineral dusts.
 D C Antigenicity means causing an immune response. It would fit flour, animal protein or mould spores.
 N Control nanoparticles with closed systems, exhaust hoods with HEPA filters and well-fitting respirators.
+N Small size is partly right too, because it is the cause of the large surface. Surface area is the more direct explanation.
 K Small size (A) is the underlying cause of the larger surface area and could be argued. The key is the better answer.
 
 @h-occ-p77-86
@@ -573,6 +581,7 @@ D C Leukemia is linked with benzene and ionising radiation. It is also a blood d
 D D Hypersensitivity pneumonitis comes from organic dust, such as mouldy hay or bird protein, and not from mineral fibres.
 N Harmless pleural plaques are the most frequent sign of past asbestos exposure on a chest image.
 N Asbestos with smoking multiplies the risk of lung cancer. Smoking does not raise the risk of mesothelioma.
+N Asbestosis is also defensible. Which disease is more common depends on the country and on how heavy the past exposure was.
 K Epidemiologically, pleural plaques are the commonest result (not offered), and asbestosis or lung cancer may outnumber mesothelioma depending on country. The key is acceptable only for current low-dose exposure.
 
 @h-occ-p27-6
@@ -632,6 +641,7 @@ D B Infra-red passes through the cornea and warms the lens. After many years it 
 D C A laser in the visible range is focused on the retina and burns it. The patient has a blind spot in the vision, usually without pain.
 D D A foreign body scratches one eye at one point. The start is sudden, often during grinding, and you can see the piece.
 N Both eyes, pain at night after welding: UV. One eye, sudden pain during grinding: foreign body.
+N A foreign body and infection can also inflame the cornea and conjunctiva. UV is the best answer for the classic work-related disease.
 K Infection and a foreign body can also inflame the eye surface, so the stem should say "keratoconjunctivitis in welders" (as in h-occ-p31-17).
 
 @h-occ-p39-42
@@ -642,6 +652,7 @@ D A Erythema is redness of the skin, like sunburn. It shows a high dose to the s
 D B Ulceration means deeper death of skin after a very high local dose, for example after holding a radioactive source.
 D D Hair falls out because hair roots in the skin are damaged, usually 2-3 weeks after a dose of about 3 Gy or more to that area.
 N The lymphocyte count in the first 48 hours is a quick guide to the whole-body dose: the faster the fall, the higher the dose.
+N Redness and hair loss can also follow penetrating radiation. The marked answer is best because it shows damage to a deep organ.
 K Weakly worded. Erythema and hair loss also occur after penetrating radiation; the item works only if it means "effect on deep organs".
 
 @h-occ-p56-24
@@ -710,6 +721,7 @@ D A Lung cancer is treated by its type and stage with surgery, radiotherapy or d
 D B Pleural plaques are harmless thick areas after asbestos exposure. They give no fluid and need no treatment, only explanation.
 D D Angiosarcoma is a tumour of blood vessels. In occupational medicine it means liver cancer after vinyl chloride, so the pleura is not involved.
 N Repeated pneumothorax is another common reason for pleurodesis.
+N Lung cancer with a malignant effusion that returns is also treated in this way, so it is partly right. Mesothelioma is the classic answer.
 K Bronchogenic carcinoma with recurrent malignant effusion is also a standard indication, so A is partly defensible. The key is best because effusion is a main feature of mesothelioma.
 
 @h-occ-p54-18
@@ -720,6 +732,7 @@ D A Bronchogenic cancer starts in the airways. Its usual signs are cough, blood 
 D C Plaques are a sign of past asbestos contact, not a cancer. The person has no symptoms, so there is nothing to relieve.
 D D Melanoma is a skin cancer. Its treatment is wide excision, and immunotherapy when it has spread.
 N Talc is the usual agent. Good lung expansion on X-ray is the condition for success.
+N Lung cancer or melanoma that has spread to the pleura can also need pleurodesis. Mesothelioma is the best answer, not the only possible one.
 K Same point as h-occ-p32-19: lung cancer (and metastatic melanoma) with recurrent malignant effusion can also be treated by pleurodesis. Mesothelioma is the best choice, not the only possible one.
 
 @h-occ-p77-84
@@ -817,6 +830,7 @@ D A A normal audiogram stays above about 20-25 dB at all frequencies. The line i
 D B Noise alone shows a clear notch at 3000-6000 Hz and better hearing at 8000 Hz, typically in a younger worker.
 D C Age alone gives a smooth slope down to 8000 Hz without a notch, in a person with no noisy job.
 N Always compare 4000 Hz with 8000 Hz. Better at 8000 Hz means noise; worse at 8000 Hz means age.
+N This curve falls steadily to about 90 dB at 8000 Hz, without a clear notch. So presbycusis alone is also defensible when age and noise history are not given.
 K I did not open the picture. Its caption only says "thresholds falling steeply at the high frequencies", which could also fit presbycusis alone. Please check that a notch near 4 kHz is visible; no age is given in the stem.
 
 @h-occ-p31-16
