@@ -2,6 +2,9 @@
 
 For the next Claude: read this file, then `STATUS.txt` beside it. Together they say what is finished, what is left, and give ready prompts.
 
+## STATE ON 24 DEC 2026: the explanation job is finished
+All 7618 explanations are written and on the website, and the 15% check (section 3) is done. Left: (a) the claude.ai copy, only from the owner's own Claude account: section 4, one step; (b) answer keys that the owner must decide: `explain/doubts.json`, the most doubtful are in section 8. The steps below are kept for a future job of the same kind.
+
 ## START HERE: the whole job in 7 steps
 The owner wants you to continue alone, publish by yourself, and stop when the usage limit is reached. Do not ask him to explain the project again.
 1. Set up (section 0), then run `python3 /home/claude/work/explain/next.py`. It prints what is left and a ready prompt for each group.
@@ -50,7 +53,7 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
-## 2d. THE CURRENT JOB: thorough explanations ("More explanation" arrow)
+## 2d. Thorough explanations ("More explanation" arrow): FINISHED on 24 Dec 2026
 The owner's words: the AI questions are for learning, so he needs better, thorough explanations, with the normal value beside each lab number, and an obvious arrow button that opens them. He wants this for ALL questions: past years, Shaikah, AI, Health. Slides are the main reference.
 - **On the site already:** the table "Normal values" (all questions with lab numbers) and the violet "More explanation" button. The button appears only when a question has an explanation, so publishing half-finished work is safe.
 - **Writing rules and file format:** `explain/SPEC.md`. Input `explain/in/<group>.txt`, output `explain/out/<group>.txt`. A group is about 90 questions and costs about 230,000 tokens.
@@ -62,7 +65,7 @@ The owner's words: the AI questions are for learning, so he needs better, thorou
 
 ## 3. Check before the end
 1. Start one new agent for about 15% of the explanations of each kind (random). It looks for medical errors, wrong normal ranges, a contradiction with the marked answer, and unclear English, and fixes the blocks in `explain/out/`.
-   Ready: run `python3 explain/sample.py` (makes `explain/sample/s1..s5.txt`, 15% of every group), then one agent per file with the prompt "Read /home/claude/work/explain/REVIEW.md in full and follow it exactly. Your sample file: /home/claude/work/explain/sample/s1.txt". s1 and s2 were started on 24 Dec 2026 but stopped by the usage limit with no fixes made: start them again.
+   Done on 24 Dec 2026 for all groups (1138 questions, `explain/sample.py` and `explain/REVIEW.md`). To check more, change the seed in sample.py.
    Old short texts that were wrong are corrected by `tools/patch_texts.py` (add new ones there; run it again after any rebuild of the question data).
 2. Read `explain/doubts.json` (made by the build): questions where a writer doubts the marked answer. Keep the slide's or exam's answer as the key. If it is really wrong or outdated, add a short "current guidelines" line in N. Change a key only when it is clearly wrong, and tell the owner which ones.
 3. Section 6 lists the older tools for the lecture questions and pictures (`ailec/status.py`); that job is finished.
@@ -99,3 +102,10 @@ If AI lecture questions or pictures changed (not needed for the current job): fi
 ## 7. Ideas not started
 - More or harder questions for any lecture.
 - Cataract radiation dose: Radiology B4 past questions use 0.5 Gy (ICRP), B2 and B3 use 5 Gy. Change if the lecture says otherwise.
+
+## 8. Answer keys for the owner to decide (nothing changed yet)
+Changed already, shown on the site as "Answer key revised": h-occ-p68-60 (first aid = section 4), h-occ-p30-15 (Taser = high voltage, low current). The word EXCEPT was added to h-eth-p30-1, p30-3, p30-4. All in `tools/patch_texts.py`.
+- Opposite answers for the same case: h-eth-p06-13 / p22-64 (HIV and the husband), h-eth-p18-50 / p38-16 / p45-5 (who consents), h-eth-p50a-10 / p41b-30, h-occ-p35-29 / p44-57 (divers), b4-p011d / g3-p065a (potassium in DKA).
+- Another answer fits better: h-eth-p26-77, p28-1, p14-39, p17-49, p43b-11.
+- Outdated: h-occ-p63-44 (maternity leave is 12 weeks since February 2025), pr-rad2-p007-q15 (cataract threshold 0.5 Gy), g4-p073a and b12-p252d-40 (apixaban approved for children in 2025).
+- Stem problem: g3-p030a (TSH should be low), h-eth-p44-3 (age 17 or 19), h-eth-p28-2, h-occ-p18-12 (70 days, not 90).

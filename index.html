@@ -457,7 +457,7 @@ function renderHome(){
       <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} past years →</a>
       <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>${shBox(r)}</div>`;
   }).join('')+`</div>`:'').join(''):`<div class="empty">No questions in this block.</div>`)+
-  ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files; they have not been reviewed and have no explanations. These questions also appear under All blocks.</div>`:'')+
+  ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files, except where a note says that the key was revised; they have not been reviewed by a doctor. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
    ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
 }
@@ -640,7 +640,7 @@ function feedbackHTML(q){
     ${q.v&&q.v.length&&!moreOf(q)?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
     ${q.f&&q.f.length&&!moreOf(q)?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
-    ${q.hl?`<p class="based">Health past question: the answer is the one given in the past-paper file. It has not been reviewed and has no explanation.</p>`:''}`;
+    ${q.hl?`<p class="based">Health past question: ${(q.au||{}).kc?'the printed answer was corrected.':'the answer is the one given in the past-paper file. It has not been reviewed by a doctor.'}</p>`:''}`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
