@@ -717,7 +717,7 @@ C Present for 2 months | It has not gone away with a cycle, so it is a real mass
 C No axillary nodes | Good, but small deposits in a node cannot be felt. Ultrasound of the armpit is still needed.
 L Each test has its own job. The mammogram looks at the whole breast and the other side, and shows calcifications and spiky masses. Ultrasound looks at one place, tells solid from fluid, and guides the needle. So over 40 they are used together, with the mammogram first.
 L If the result is BI-RADS 4 or 5 (breast imaging score for suspicious lesions), a core needle biopsy follows. It gives the type, the grade, and the ER, PR and HER2 status.
-L If this were cancer of 2-3 cm without nodes, it would be T2 N0, stage II. Surgery with sentinel node biopsy, or drugs first, would then be discussed.
+L If this were cancer of 2-3 cm without nodes, it would be T2 N0, stage II.
 D A A chest X-ray does not show breast lesions. It may be used to look for lung disease in a known cancer.
 D C Ultrasound alone can miss calcifications. It is enough as the first test in a woman under 30.
 D D MRI is an extra test. It helps with lobular cancer, very dense breasts or a hidden primary.
@@ -803,3 +803,174 @@ D D Invasive ductal carcinoma is hard, irregular and fixed. Skin pulled inwards 
 D F Ultrasound is the correct next test, but it is not a diagnosis. It fits if the request is the best investigation.
 N In a list that mixes diseases and tests, first decide what is asked: "what is it?" or "what do you do?"
 K The stem gives no clear instruction (diagnosis or next step), so "Breast ultrasound" is also defensible. "Mild erythema" does not fit a fibroadenoma; consider removing it or adding "Most likely diagnosis?".
+
+@b4-p099a
+C Anechoic | No echoes come back, so it is completely black. This means fluid, not cells.
+C Smooth margins | Nothing grows into the thyroid tissue.
+C Posterior acoustic enhancement | Sound passes easily through fluid, so the tissue behind the cyst looks brighter. This confirms a cyst.
+L Ultrasound risk depends on what the nodule is made of. Cancer needs cells, and cells reflect sound. A nodule that is only fluid has no solid part where a cancer could be, so the risk is almost zero.
+L The more solid and dark a nodule is, the higher the risk. The worst signs are: solid and darker than the thyroid, irregular edge, tiny calcifications, taller than wide, and growth outside the capsule.
+L The pattern and the size together decide on fine needle aspiration (FNA). In the American Thyroid Association 2015 system, high and intermediate suspicion need FNA from 1 cm, low suspicion from 1.5 cm, and very low from 2 cm. A pure cyst needs none. Drain it only if it is large or uncomfortable.
+D A Very low suspicion is for a spongiform nodule or a partly cystic nodule without suspicious signs. It still has some solid tissue.
+D B High suspicion needs a solid dark nodule with an irregular edge, tiny calcifications or a taller-than-wide shape.
+D D Intermediate suspicion is a solid, dark nodule with a smooth edge and no other bad sign.
+N Always measure TSH first in a thyroid nodule. If TSH is low, do a radionuclide scan, because a "hot" nodule is rarely cancer.
+
+@b4-p101d-36
+C Risk-reducing mastectomy because of family history | The breast was removed to prevent cancer, not because a cancer was found.
+C Epithelial hyperplasia without atypia | More cells than normal in the ducts, but the cells look normal.
+C Fibrosis | Extra scar-like tissue between the glands. Together they form fibrocystic change.
+L Every month oestrogen and progesterone make the breast lobules grow and shrink. Over the years this leaves small cysts, fibrous tissue and sometimes extra cell layers. This mix is called fibrocystic change, and it is very common between 30 and 50.
+L The pathologist asks two questions: are there too many cells, and are they abnormal? No extra cells: no added risk. Extra normal cells: risk about 1.5-2 times. Extra abnormal cells (atypical hyperplasia): risk about 4 times. When abnormal cells fill the duct but stay inside, it is carcinoma in situ.
+L In a woman with symptoms, the breast is lumpy and painful before the period, on both sides. She needs reassurance, a good bra and simple pain relief.
+D B Ductal carcinoma in situ has malignant cells that fill the duct without crossing the basement membrane. Here there is no atypia at all.
+D D Invasive ductal carcinoma shows malignant cells outside the ducts, in the stroma. The report would name the grade and the receptors.
+D H A fibroadenoma is one well-defined lump of stroma and compressed glands, felt as a smooth mobile mass.
+N The word "atypia" is the key in a breast biopsy report. Atypia found on a core biopsy usually leads to excision and closer follow-up.
+
+@b4-p099c
+L The name of a view tells the direction of the X-ray beam. Craniocaudal means from the head side to the foot side, so from above to below. Mediolateral oblique means from the inner side to the outer side, at an angle of about 45 degrees.
+L Why oblique and not straight from the side? The chest muscle and the tail of the breast run diagonally towards the armpit. If the detector is parallel to this line, more tissue can be pulled into the picture. A straight side view loses part of the upper outer area, where many cancers are.
+L The two views together give the place of a lesion. The craniocaudal picture shows inner or outer. The oblique picture shows upper or lower. Then the doctor can name the quadrant and guide the needle.
+D A The straight mediolateral view is an extra picture, used to find the exact height of a lesion or to show layered calcium in small cysts.
+D C "Caudocranial" means from below to above. It is a rare special view, for example for a lesion high in the breast.
+D D Neither of these is a routine view. Both are only used to solve a problem.
+N Extra pictures and their use: magnification for calcifications, spot compression for a doubtful shadow, and implant-displaced (Eklund) views for women with implants.
+
+@b4-p098a
+L With nipple discharge, first ask yourself: does it come from the whole body or from one place in one breast? Hormones reach both breasts and all ducts, so they give discharge on both sides from many openings. A growth sits in one duct, so only one opening on one side is wet.
+L Spontaneous means that it appears without pressing, for example as a stain on the bra. Many healthy women can press out a few drops, and this has no meaning.
+L So take the history with four words: side, duct, spontaneous, colour. Clear or bloody fluid is more worrying than green or milky fluid. Risk also rises with age above 40 and with a lump. Then examine, do ultrasound behind the areola, and add a mammogram from about 30-40 years.
+D A Discharge from both sides suggests a general cause: pregnancy, high prolactin, low thyroid function or drugs such as risperidone.
+D B Blood is a warning sign, but fluid that comes only when pressed is less significant. It would count more if it came by itself.
+D D The amount does not separate benign from malignant. A few bloody drops can be cancer, and much milk can be normal.
+N Causes of pathological discharge in order: papilloma, duct ectasia, then cancer in about 5-15%. For milky discharge, check a pregnancy test, prolactin and TSH.
+
+@b4-p098b
+L Most breast cancers grow with the help of oestrogen. Each menstrual cycle makes breast cells divide, and each division can bring a mistake in the DNA. So count the years with cycles: more years mean more risk.
+L A late first period and an early menopause give fewer cycles, so the risk is lower. An early first period (before 12) and a late menopause (after 55) give more cycles, so the risk is higher.
+L Pregnancy and breastfeeding stop the cycles for a time and make the breast cells more mature. That is why a first birth before 30 and long breastfeeding protect. After menopause, fat tissue makes oestrogen, so obesity raises the risk in that period.
+D A BRCA genes repair DNA. A fault in one of them gives a lifetime risk of about 45-70%, one of the strongest risk factors.
+D B Radiation damages DNA. The risk is highest after chest radiotherapy in the teens and twenties, as for Hodgkin lymphoma.
+D D A mother, sister or daughter with breast cancer about doubles the risk. More relatives or a young age raise it further.
+N The two strongest everyday factors are female sex and increasing age. Most patients with breast cancer have no family history.
+
+@b4-p099d
+L The breast lies on the chest wall from the 2nd to the 6th rib, between the sternum and the mid-axillary line. A part of the upper outer quadrant passes through the deep fascia into the armpit. This is the axillary tail. A lump in the armpit can therefore be breast tissue.
+L Inside there are 15-20 lobes, like slices of an orange. Each has a duct that opens at the nipple. The Cooper ligaments are fibrous bands from the skin to the deep fascia. When a cancer pulls on them, the skin shows a dimple.
+L The lymph explains the spread: about 75% goes to the axillary nodes, and most of the rest goes to the internal mammary nodes beside the sternum. The blood comes from the internal thoracic, lateral thoracic and intercostal arteries.
+D B The trapezius is on the back. The base of the breast lies on pectoralis major, serratus anterior and a small part of external oblique.
+D C One hundred is too many. There are 15-20 lobes, but each contains many small lobules that make the milk.
+D D In pregnancy the glands grow and prepare for milk. Involution, the shrinking of the glands, happens after breastfeeding ends and after menopause.
+N Nerves at risk in axillary surgery: long thoracic (winged scapula), thoracodorsal (weak latissimus dorsi) and intercostobrachial (numb inner arm).
+
+@b4-p097c
+L There are two types of breast abscess, with different patients and bacteria. The first is lactational: a breastfeeding mother, milk stasis, Staphylococcus aureus, often in the outer part of the breast. The second is periductal: a woman of about 30-40 who smokes and does not breastfeed, close to the areola.
+L Smoking damages the lining of the large ducts under the nipple. The lining changes to a type that makes keratin, and this blocks the duct. Fluid collects, the duct breaks, and mixed bacteria grow, including anaerobes.
+L Because the damaged duct stays, the infection returns. Each time, pus may find a way to the skin at the edge of the areola, and a fistula remains. So treatment has three parts: drain the pus with a needle, give an antibiotic that covers anaerobes, and help her stop smoking.
+D A The lactational abscess is a different disease. It would be right for a peripheral abscess in the first weeks of breastfeeding.
+D C A fistula between the duct and the skin is a common and typical result, mostly after repeated infection or drainage.
+D D Streptococcus is not the main cause. Expect mixed growth: anaerobes, staphylococci and enterococci.
+N After age 35-40, do a mammogram when the inflammation has settled, because a cancer can hide behind an "abscess".
+
+@b4-p095b
+L Look at calcium in three steps: size, shape and arrangement. Large and round pieces are usually benign. Tiny pieces with different shapes are suspicious. Pieces in a line or a branch are the worst, because they fill a duct like a cast.
+L The reason is the way they form. In ductal carcinoma in situ, cancer cells crowd inside the duct, and the centre dies. Calcium settles in the dead material and takes its irregular form.
+L Arrangement helps too. Calcium spread over both breasts is usually benign. A tight group, or a line that points to the nipple, follows one duct system and needs a biopsy. Extra magnification views show the shape better before the decision.
+D B Coarse "popcorn" pieces form when an old fibroadenoma loses its blood supply. They are typical after menopause and need no biopsy.
+D C Eggshell calcium is a thin ring around a cyst or an area of fat necrosis after injury or surgery. It is benign.
+D D Fat inside a smooth mass proves a benign lesion, such as a lipoma, hamartoma or oil cyst. A dense mass with a spiky edge would be suspicious.
+N Other benign types: vessel calcium in two parallel lines ("tram-track"), and milk of calcium that forms a "teacup" on the side view.
+
+@b4-p097a
+L Normal breast tissue lies in layers, parallel to the skin. A benign lump respects these layers. It grows along them, so it becomes wider than tall, like an egg lying on its side.
+L A cancer does not respect the layers. It grows through them towards the skin or the chest wall, so it can become taller than wide. "Tall" means front to back on the screen, and "wide" means parallel to the skin.
+L Do not decide with one sign only. A lesion is probably benign when all good signs are present: oval shape, smooth thin edge, parallel position, even grey inside, and no dark shadow behind. If one bad sign is present, such as an unclear edge, take a core biopsy.
+D A Spiculation means lines that go out from the mass. Cancer pulls on the tissue around it. It is one of the strongest signs of malignancy.
+D B An ill-defined edge means that you cannot see where the lesion ends, because cells grow into the tissue. A sharp smooth edge would be benign.
+D D Architectural distortion means that the normal lines are pulled to one point. It suggests cancer, unless there was surgery there before.
+N Behind the lesion: a bright area suggests fluid, as in a cyst, and a dark shadow suggests a cancer or coarse calcium. The same "taller than wide" rule is used for thyroid nodules.
+
+@g4-p007a-15
+C 25 years old | The usual age for a fibroadenoma is 15-35 years.
+C Rubbery | Firm but elastic: glands and supporting tissue, not a hard cancer and not fluid.
+C Freely mobile | It has a smooth covering and no connection to skin or muscle.
+C 2 cm | A typical size. Most stop growing at 2-3 cm.
+L Use age first, then the feeling of the lump. Under 30, think of fibroadenoma. Between 30 and 50, think of cysts and fibrocystic change. After menopause, think of cancer until proven otherwise.
+L Then the feeling: rubbery and mobile is fibroadenoma, tense and smooth is a cyst, hard and fixed is cancer, soft and lobulated is a lipoma.
+L Ultrasound confirms it. A smooth oval lesion with typical signs in a woman of 25 can be followed, often after about 6 months. A core biopsy is needed if the picture is not typical or if the lump grows. Many become smaller with time.
+D B A simple cyst can also be smooth and mobile, but it often appears suddenly, may be tender, and is common at 35-50. Ultrasound shows black fluid.
+D E A phyllodes tumour feels similar but grows fast and is often larger than 3-4 cm, in a woman of about 40-50.
+D F An intraductal papilloma usually shows itself by bloody discharge from one duct. The lesion is too small to feel.
+N A lump over 5 cm in a teenager is a giant (juvenile) fibroadenoma. It is removed, and phyllodes tumour must be excluded.
+
+@g4-p007a-14
+C 34 years old | In the usual age group for a papilloma.
+C Spontaneous and bloody, from one nipple | All three words point to a lesion inside one duct.
+C No pain, mass or skin change | No infection, no visible cancer. The cause is small and hidden.
+L Compare the possible sources of blood. A papilloma has a thin stalk with vessels, so it bleeds easily. Ductal carcinoma in situ can also bleed. An infection gives pus, and hormones give milk. So blood from one duct means papilloma first and cancer second.
+L A papilloma has two layers of cells, including normal myoepithelial cells. When the pathologist sees this second layer, the lesion is benign. A single central papilloma without atypia changes the risk only slightly. Many small ones in the outer ducts carry a higher risk.
+L A smear of the fluid is not enough, because a negative result does not exclude cancer. Take a tissue sample or remove the duct.
+D C Duct ectasia usually gives thick green or brown fluid from several ducts, in a woman near menopause who often smokes.
+D D A fibroadenoma is a smooth mobile lump. It lies outside the large ducts and does not cause discharge.
+D G Inflammatory cancer shows a red, swollen, warm breast with thick skin. Her skin is normal.
+N Paget disease is a different picture: an itchy, scaly or bleeding nipple that starts on the nipple itself. It usually has a cancer below it, so do a skin biopsy.
+
+@g4-p007a-12
+C 40 years old, no word about breastfeeding | Infection is less likely without lactation.
+C Rapidly enlarging, red and swollen | Changes over weeks. The skin lymph vessels are blocked by tumour cells.
+C No improvement after 2 weeks of antibiotics | The most important clue. A bacterial infection should be clearly better by then.
+L The redness here is not a real inflammation. Groups of cancer cells sit in the lymph vessels of the skin. Lymph cannot leave, so the skin becomes thick, warm and red, with small pits. This is why it copies an infection, but usually without fever or a high white cell count.
+L The diagnosis has three parts: fast start (less than 6 months), redness over at least one third of the breast, and a biopsy that shows invasive cancer. Order a mammogram, ultrasound, core biopsy and a skin punch biopsy, then a scan for metastases.
+L Surgery is not first, because cancer cells are in the skin and the edges would not be free. Chemotherapy comes first, then mastectomy with removal of the axillary nodes, then radiotherapy.
+D C Duct ectasia can cause pain and a lump behind the nipple, but the main sign is thick coloured discharge. It does not involve the whole breast.
+D E A phyllodes tumour also grows fast, but it is a smooth mobile lump. The skin may be stretched and shiny, not red like an infection.
+D F A papilloma causes bloody discharge from one duct, with normal skin and no fast-growing mass.
+N If a red breast does not improve with antibiotics, do not simply change the antibiotic. Take a biopsy.
+
+@g4-p008a-16
+C 40 years old | From this age, the mammogram is the first test for a breast symptom.
+C Bloody nipple discharge | A warning sign. The cause may be a papilloma or early duct cancer.
+C Breast pain | Common and usually benign. The blood is the reason for the tests.
+L The test must be able to find the disease that you fear. Here it is ductal carcinoma in situ. It often makes no lump, but it leaves tiny calcifications in the duct. A mammogram shows these best, while ultrasound often misses them.
+L Ultrasound is then added behind the areola, because it can show a small solid lesion in a wide duct and guide the biopsy. So both tests work together, but the mammogram is chosen when only one can be named at this age.
+L If both are normal and the discharge continues, MRI or ductography can find the lesion. If nothing is found, the duct can still be removed to be sure.
+D A MRI is very sensitive, but it is not the start. It fits after normal first tests, or for screening of gene carriers.
+D B Ultrasound alone would be right for a woman under 30 or a pregnant woman. At 40 it is the partner of the mammogram.
+D E A chest X-ray shows lungs and heart. It would fit cough or breathlessness in a patient with known cancer.
+N Pain alone, on both sides and before the period, usually needs no imaging. Pain in one fixed point or any bloody discharge does.
+
+@g4-p003a
+C Sister had breast cancer at 29 | A first-degree relative at a very young age. This suggests an inherited gene fault.
+C First child at 38 | Late first pregnancy raises the risk, but only a little.
+C BMI 32 (normal 18.5-24.9 kg/m2) | Obesity. It raises the risk mainly after menopause, and she is 43.
+L Compare how strong each factor is. A relative risk of 2 means twice the usual risk. Obesity after menopause and a late first birth give about 1.2-1.5. One first-degree relative gives about 2, and more if she was young at diagnosis. A BRCA fault gives 10 or more.
+L Why is a young age so important? Normal cells need many years to collect enough DNA damage. A person who is born with one faulty repair gene is already one step ahead, so the cancer comes early.
+L The next step is to draw a family tree of both sides, with breast, ovarian, pancreatic and prostate cancer. It is best to test the sister first, because she had the disease. If a fault is found, test the patient for the same one.
+D A Obesity matters most after menopause, when fat tissue is the main source of oestrogen. Before menopause the effect is small.
+D B A first birth after 30-35 raises the risk modestly. It would be the best choice if no family history were given.
+D C A late first period is protective, because there are fewer cycles. Early menarche, before 12, would be a risk factor.
+N Referral clues for BRCA testing: cancer before 50, both breasts, ovarian cancer, a male relative with breast cancer, or triple-negative disease.
+
+@g4-p006a
+C ER-negative and PR-negative | The tumour has no oestrogen or progesterone receptors, so hormone drugs have no target.
+C HER2-positive | The cell has too many HER2 growth receptors. It grows fast, but there is a drug against it.
+C Firm lump in the upper outer quadrant | A single area, so removing the lump with a margin may be possible.
+L Treatment has two parts. Local treatment controls the breast and the nodes: surgery and radiotherapy. Systemic treatment kills hidden cells in the body, and the receptors choose it. ER-positive means hormone drugs. HER2-positive means anti-HER2 drugs with chemotherapy. All three negative means chemotherapy, often with immunotherapy.
+L Trastuzumab is an antibody. It sticks to HER2, stops the growth signal and calls immune cells. The usual course is one year. It can weaken the heart, so do an echo before and about every 3 months.
+L Breast-conserving surgery plus radiotherapy gives the same survival as mastectomy in suitable patients.
+D A Mastectomy alone leaves hidden cells untreated. Mastectomy fits several tumours in different quadrants, a large tumour in a small breast, or when radiotherapy is not possible.
+D B Chemotherapy is right, but hormone drugs do not work without receptors. This pair would fit an ER-positive tumour with high risk.
+D D Hormone therapy alone fits an old or weak patient with an ER-positive tumour. Here it would have no effect.
+N Drug and harm: trastuzumab heart failure, doxorubicin heart failure, tamoxifen clots and endometrial cancer, aromatase inhibitors osteoporosis.
+
+@g4-p005a
+C 45 years old | Both mammogram and ultrasound are used at this age.
+C Palpable breast lump | Every lump needs all three parts, even if it feels benign.
+L No single test is perfect. The hand misses small lesions, the mammogram misses some cancers in dense tissue, and a needle can miss the target. When three different tests agree, the chance of a mistake is very small: below about 1% when all three are benign.
+L Why a core needle and not a fine needle? FNA (fine needle aspiration) takes loose cells. It can say "malignant", but it cannot show whether the cells have crossed the basement membrane. A core needle takes a small cylinder of tissue. It shows invasion, the grade, and the ER, PR and HER2 receptors, and these decide the treatment.
+L FNA is still useful for a cyst or for a suspicious axillary node.
+D A It leaves out the mammogram, which is needed at 45, and FNA gives less information. Ultrasound without a mammogram fits a woman under 30.
+D B This is the older version, with cells instead of tissue. It is accepted only where a core biopsy is not available.
+D C MRI is not part of the routine three. It is an extra test for gene carriers, lobular cancer or unclear results.
+N The word to remember is concordance: examination, imaging and biopsy must tell the same story. If they do not, take more tissue.

@@ -624,11 +624,11 @@ C Hemoglobin 10.6 on a routine check | Mild and without symptoms: probably prese
 C Mother and both sisters have anemia | Several relatives in two generations suggest an inherited trait.
 C Ferritin 115 (normal) | Iron stores are full, so iron deficiency is unlikely.
 L Hemoglobin is made of heme (with iron) and globin chains. Small pale red cells appear when either part is missing. Iron is fine here, so think of the globin chains: thalassemia.
-L Adult blood is mainly HbA (two alpha, two beta chains), with a little HbA2 (under 3.5%) and very little HbF. In beta-thalassemia trait fewer beta chains are made. The free alpha chains join delta chains instead, so HbA2 rises above 3.5%. Electrophoresis separates and measures these types. It also finds HbS and HbC.
+L Adult blood is mainly HbA (two alpha, two beta chains), with a little HbA2 (under 3.5%) and very little HbF. In beta-thalassemia trait fewer beta chains are made. Alpha chains join delta chains instead, so HbA2 rises above 3.5%. Electrophoresis measures these types.
 L The blood count helps too: in trait the red cells are very small but their number is normal or high. In iron deficiency the number is low.
-D A Bone marrow is for unexplained low cell lines, blasts or suspected marrow disease. Fever, bleeding or low platelets would lead to it.
+D A Bone marrow is for unexplained low cell lines, blasts or suspected marrow disease. Fever or low platelets would fit.
 D E B12 and folate are for large red cells. Poor diet, stomach surgery, alcohol or numb feet would fit.
-D H Erythropoietin is measured when kidney disease or polycythemia is suspected. High hemoglobin would be the usual reason.
+D H Erythropoietin fits suspected kidney disease or polycythemia. High hemoglobin would lead to it.
 D I The Coombs test looks for antibodies on red cells. Jaundice, high reticulocytes and spherocytes in a sudden anemia would fit.
 V Ferritin | 115 | men about 30-300 ng/mL | Normal
 N Do not give iron without proof of deficiency. If the partner also has beta trait, each child has a 25% chance of thalassemia major, so offer partner testing.
@@ -712,7 +712,7 @@ N Annual MRI also for BRCA carriers and after chest radiation between 10 and 30 
 C Family history of breast cancer | One affected first-degree relative about doubles the risk; more or younger relatives raise it further.
 C Lifetime risk of 20% | She reaches the high-risk group, so mammography needs a partner test.
 L Learn the three risk groups. Average: under 15%, mammography only. Intermediate: 15-20%, mammography, with extra tests discussed case by case, for example for dense breasts. High: 20% or more, mammography plus MRI every year.
-L Who is high risk? A calculated risk of 20% or more, a BRCA1 or BRCA2 mutation, an untested first-degree relative of a carrier, or chest radiation at a young age, for example for Hodgkin lymphoma.
+L Who is high risk? A calculated risk of 20% or more, a BRCA1 or BRCA2 mutation, being an untested mother, sister or daughter of a carrier, or chest radiation at a young age, for example for Hodgkin lymphoma.
 L Many centres alternate the two tests every six months, so a fast-growing cancer has less time to hide between screens. Ultrasound joins the plan as an additional look, or replaces MRI when a woman cannot enter the scanner or receive gadolinium.
 D A It leaves out MRI, the most sensitive test. This plan is right for a woman of 45 with no family history.
 D B The mistake here is CT. Radiation is high and breast detail is low. CT appears in cancer care only to search for spread.
@@ -788,3 +788,212 @@ D A Reassurance fits when only one distant relative had breast cancer at an old 
 D B She may have a mammogram for her age, but alone it does not answer the genetic risk. It is enough at average risk.
 D D Tamoxifen lowers estrogen-positive cancer in women with proven high risk. It can cause clots and endometrial cancer, so it is not given before assessment.
 N BRCA mutations are autosomal dominant. Always ask about the father's side of the family too.
+
+@pr-rad4-p037-q42
+C 45 years old, screening | She has no symptoms. Screening looks for silent disease, and benign findings are common.
+C One large, dense, coarse calcification | Large size (over 2-3 mm) and rough shape suggest an old benign process.
+L A fibroadenoma is a benign lump of gland and fibrous tissue that depends on estrogen. Near and after menopause estrogen falls, the lump loses its blood supply, becomes hard hyaline tissue, and collects calcium. The calcium grows into big irregular pieces, like popcorn.
+L Compare how cancer calcifies. In ductal carcinoma in situ (DCIS), cells fill a narrow duct and the centre dies. Calcium settles in this dead material, so the pieces are tiny, different from each other, and follow the duct in a line or branch.
+L So use size, shape and distribution. Big, round, smooth or popcorn: benign. Tiny, irregular, in a line or segment: suspicious.
+D B A spiculated mass is a white centre with thin lines going outward. It suggests invasive cancer and would be BI-RADS 5.
+D C Fine pleomorphic calcifications are under 0.5 mm, with many different shapes in a group. They are BI-RADS 4 and need stereotactic biopsy.
+D D In architectural distortion the normal lines are pulled to one point without a clear mass. Cancer, a surgical scar or a radial scar can cause it.
+N Popcorn calcification needs no biopsy and no extra follow-up: return to routine screening. Other benign types are vascular tram-track lines, skin calcifications with a clear centre, and large rods.
+
+@pr-rad4-p049-q81
+C Hyperparathyroidism confirmed | High calcium with a high or not suppressed PTH (parathyroid hormone) has already given the diagnosis.
+C Localize the abnormal gland | The aim is to guide the surgeon to the right place.
+L Most people have four parathyroid glands, each like a grain of rice, behind the thyroid. In about 85% of primary cases one gland has an adenoma. If the side is known, the surgeon can make a small cut and remove only this gland.
+L On ultrasound a normal gland is too small to see. An adenoma is larger, oval and darker than the thyroid, and Doppler shows an artery entering at one end. A lymph node looks different: it has a bright fatty centre where the vessels enter.
+L Ultrasound cannot see behind the sternum or the trachea. A sestamibi scan can: the tracer stays longer in the adenoma than in the thyroid.
+D A Neck CT in several phases (4D-CT) shows an adenoma that takes contrast fast and loses it fast. It is chosen when first tests fail or disagree.
+D B MRI is a second-line choice, for example in pregnancy after a negative ultrasound, or for repeat surgery.
+D D PET with choline is accurate but expensive and not everywhere available. It helps when all other tests are negative.
+N Negative imaging does not cancel surgery. Reasons to operate: symptoms, age under 50, calcium more than 1 mg/dL above normal, osteoporosis, kidney stones or eGFR (kidney filtration) under 60.
+
+@pr-rad4-p045-q66
+C 45 years old | At 40 or more, mammography leads the imaging of a focal breast symptom.
+C Focal pain | She can point to one place. This is different from general pain before the period.
+C Positive family history | Raises the chance of cancer and supports a full look at both breasts.
+L Breast pain is seldom caused by cancer, but a fixed painful point in an older woman needs an explanation. Mammography shows both breasts in full and is the best test for small calcifications. With age more gland is replaced by fat, so masses become easier to see.
+L The word diagnostic is important. In a screening mammogram four standard images are taken and read later. In a diagnostic one the radiologist knows the symptom, puts a marker on the skin, and adds magnified or compressed views, usually followed by ultrasound of the painful spot at the same visit.
+L If all is normal, the pain is usually benign: a cyst, a drug effect, or pain from the chest wall.
+D G Ultrasound first is right for a woman under 30, or in pregnancy and lactation. At 45 it is the partner test.
+D I Mammography with contrast shows areas with strong blood flow. It fits unclear findings, staging, or high-risk women who cannot have MRI.
+D F Plain head CT is the first test for stroke or head trauma. It has no role in a breast symptom.
+N Pain in one place that returns when you press a rib suggests costochondritis, not breast disease.
+
+@pr-rad4-p027-q18
+C Marker "R MLO" | R is the right breast. MLO means mediolateral oblique: the beam enters from the upper inner side and leaves at the lower outer side.
+C White triangle at the upper edge | This is the pectoralis major muscle, seen well only in the oblique view.
+L Every standard mammogram has two views of each breast. One flat image puts all tissue on top of each other, so a lesion must be located with two directions. CC (craniocaudal) is taken from above and tells inner or outer. MLO is taken from the side at an angle and tells upper or lower.
+L MLO shows the most breast tissue, including the upper outer quadrant and the tail toward the axilla. This is important, because most cancers arise in the upper outer quadrant. Axillary nodes may also be visible.
+L To name a view: read the letter for the side first, then look for the muscle triangle.
+D B Left MLO has the same muscle triangle but an L marker. When both sides are hung together, they lie back to back like a mirror.
+D C Right CC shows a half-circle breast with the nipple in the middle and little or no muscle. Its marker is R CC.
+D D Left CC is wrong for both side and view. It would show the L CC marker and separate inner from outer breast.
+N Good MLO quality: the muscle reaches the level of the nipple, and the fold under the breast is visible. A lesion seen in only one view is an asymmetry until proven a mass.
+
+@pr-rad4-p021-q2
+C Chronic kidney disease | The kidney cannot remove phosphate or make enough active vitamin D.
+C Pain in both hands | A disease of the whole skeleton, not one injury.
+C Lacy edge of the phalanx | Bone is being removed under the periosteum.
+L Follow the chain. Phosphate rises and binds calcium. Active vitamin D falls, so less calcium is absorbed. Low calcium and high phosphate tell the parathyroid glands to make more PTH (parathyroid hormone). This is secondary hyperparathyroidism. PTH takes calcium from bone through the osteoclasts.
+L Bone loss is seen first where the surface is active: the thumb side of the middle phalanges of the second and third fingers. Other places are the tips of the fingers, the outer end of the clavicle and the skull (salt-and-pepper). In the spine, dense bands at the top and bottom of the vertebrae give the rugger-jersey look.
+D A A fracture is a sharp dark line with a break or step in the cortex, usually after an injury and in one finger.
+D B A lucent lesion is one round dark area inside the bone. A brown tumour, made of osteoclasts and old blood, would look like this.
+D C Vascular calcification gives two thin parallel white lines in soft tissue. It is common in dialysis patients, but it does not make the bone edge rough.
+N Laboratory pattern: low or normal calcium, high phosphate, high PTH. Treat with low phosphate diet, phosphate binders, active vitamin D, and cinacalcet in dialysis patients.
+
+@pr-rad4-p027-q20
+C 52 years old | Cancer risk is clearly higher than in a young woman, and the breast has more fat, so mammography works well.
+C New lump for 2 months | A new lump around or after menopause is cancer until tests show otherwise.
+C Upper outer quadrant | It contains the most glandular tissue, and about half of all cancers arise here.
+C No axillary nodes felt | Good sign, but small metastases cannot be excluded by the hand.
+L Mammography answers three things: how the lump looks, whether fine calcifications spread beyond it, and whether there is anything else in either breast. Ultrasound cannot survey both breasts in the same way and misses most fine calcifications.
+L The next step is ultrasound of the lump and the axilla, then core biopsy. Staging needs size (T), nodes (N) and metastases (M). A tumour of 2-5 cm is T2.
+D A A chest X-ray shows large lung metastases or fluid. It would be used for a cough, or before anesthesia, not for the lump.
+D C Ultrasound comes first in a woman under 30 or in pregnancy. Here it is the necessary second test, not the replacement.
+D D MRI fits when the size is unclear, in invasive lobular cancer, in high-risk women, or when axillary nodes are positive but the breast looks normal.
+N A normal mammogram does not end the story of a felt lump: about 10-15% of cancers are not visible on it.
+
+@pr-rad4-p041-q51
+C 52-year-old woman | At this age the first image for a lump is mammography.
+C Lump of 2-3 cm for 2 months | Large enough to feel and new, so a full assessment is needed now.
+C No axillary involvement | Clinically node-negative, but ultrasound of the axilla is still done.
+L Age changes the test because age changes the breast. Young glandular tissue is white on a mammogram and hides a tumour. After 40, and more after menopause, fat replaces gland. Fat is dark, so a white tumour stands out.
+L "Diagnostic" means that there is a symptom. Extra views are added: spot compression spreads the tissue to show if a mass is real, and magnification shows the shape of calcifications. A screening study is only for women without a symptom.
+L What makes a mass look malignant? Irregular shape, spicules, high density, pleomorphic calcifications, pulled nipple or thick skin. What looks benign? A smooth oval mass, fat inside, or a popcorn calcification.
+D A A chest film does not show the breast lump in any useful way. It fits shortness of breath or suspected lung metastases.
+D C Ultrasound tells solid from cystic and guides biopsy, so it is added next. As the only first test it fits a 25-year-old.
+D D MRI is sensitive but not specific, so it can lead to unnecessary biopsies. It fits yearly screening of a BRCA carrier.
+N Cancer confirmed at an early stage: lumpectomy plus radiotherapy gives the same survival as mastectomy, with sentinel node biopsy if the axilla is clear.
+
+@pr-rad4-p045-q71
+C Alcohol use | The brain shrinks, falls are frequent, and clotting may be poor.
+C Fall | Even a small injury can tear stretched veins.
+C Crescent shape | Blood spreads freely under the dura along the brain surface.
+C Homogeneously bright | Acute blood, under about 3 days old.
+C Does not cross the midline | The falx, a fold of the dura, stops it.
+L Small bridging veins run from the surface of the brain through the subdural space to the venous sinuses. When the brain shrinks, these veins become long and tight, like strings. A sudden movement tears them. The blood is venous with low pressure, so symptoms can develop slowly.
+L The dura is not attached to the brain, so nothing limits the blood at the skull sutures. It moves front to back as a crescent. Old people, people on anticoagulants and shaken babies are other typical patients.
+D A Epidural blood is lens-shaped and usually stops at sutures. A young person with a temporal fracture and a lucid interval would fit.
+D C Subarachnoid blood follows the sulci and cisterns as thin white lines. A thunderclap headache from an aneurysm would fit.
+D D Intracerebral blood lies inside the brain tissue. Sudden weakness in a hypertensive patient, with a bright basal ganglia clot, would fit.
+N Surgery for an acute clot: thickness over 10 mm or midline shift over 5 mm, at any GCS (Glasgow Coma Scale). Chronic clot with symptoms: burr hole drainage. Give thiamine to an alcoholic patient.
+
+@pr-rad4-p036-q39
+C 54-year-old woman | Over 40: mammography is the first image.
+C Breast lump | A symptom, so the study is diagnostic, not screening.
+C History and examination are done | The first part of the triple assessment is finished. Imaging is the second, biopsy the third.
+L In the history ask about: duration, change with the period, nipple discharge, previous biopsies, family history, hormone use, age at first period and first child. In the examination look for a hard fixed lump, skin or nipple pulling, bloody discharge, and nodes in the axilla and above the clavicle.
+L The image comes before the needle, because a biopsy can cause bleeding that looks like a mass. Mammography gives the overview of both sides. Then ultrasound examines the lump and guides a core biopsy.
+L The three parts must agree. If the examination is worrying but the image is normal, the lump still needs tissue.
+D B Ultrasound is first when the woman is under 30, pregnant or breastfeeding. Here it follows the mammogram.
+D C MRI has many false positives. It fits a mutation carrier, a silicone implant that may be broken, or a hidden primary cancer.
+D D A plain X-ray does not show breast detail. Mammography is a special low-energy X-ray with compression, made for soft tissue.
+N Compression is uncomfortable but useful: it spreads tissue, lowers the dose and reduces movement blur.
+
+@pr-rad4-p046-q72
+C 55-year-old with alcohol use | Alcohol is the leading cause of chronic pancreatitis in adults.
+C Recurrent pain that resists drugs | Nerves are damaged and the duct pressure is high.
+C Jaundice | Scar tissue in the pancreatic head can narrow the common bile duct.
+C Calcifications and duct stones | Protein plugs in the ducts collect calcium: almost specific for this disease.
+C Atrophic acini, fibrosis, squamous metaplasia | Permanent loss of enzyme cells, with scar and a changed duct lining.
+L Repeated injury kills acinar cells, and stellate cells produce scar. Alcohol also makes the juice thick, so plugs form and block the ducts.
+L The pancreas then loses its two functions. Enzymes fall: fatty floating stools, weight loss, and low vitamins A, D, E, K. This appears after about 90% of enzyme output is lost. Later islets are lost too: diabetes, with easy hypoglycemia because glucagon is also low.
+D A Acute pancreatitis has sudden pain with lipase over three times normal. Tissue shows edema, neutrophils and fat necrosis, not scar and stones.
+D C Adenocarcinoma gives painless jaundice, weight loss and a mass that enhances poorly. Histology shows malignant glands in dense stroma.
+D D Gastrinoma makes many resistant ulcers and diarrhea through high gastrin. Histology shows uniform neuroendocrine cells.
+N Lipase can be normal in late disease. Test: low stool elastase. Treatment: stop alcohol and smoking, enzymes with meals, pain relief, duct drainage. Pancreatic cancer risk is raised.
+
+@pr-rad4-p030-q25
+C CT of the head | CT tubes turn around the patient, so the basic slices are across the body.
+C Oval skull with both hemispheres | A horizontal cut through the head.
+L Imagine the patient in the scanner. The table moves along the long axis, and the machine takes cuts like slices of bread. Each cut is axial. By rule we look at it from the feet: front at the top of the image, patient's right on our left.
+L Learn the levels from bottom to top. Lowest: posterior fossa with the fourth ventricle and cerebellum. Then the basal cisterns, which look like a star. Then the basal ganglia and the lateral ventricles. Highest: sulci near the vertex. When you know the level, you know what should be symmetrical.
+L Thin axial data can be rebuilt in other planes, which help with the skull base, the vertex and the height of a clot.
+D A A coronal image looks like a face-on cut, with the vertex at the top and the temporal lobes below. It is useful for sinuses and the pituitary.
+D C A sagittal image is a profile. You would see the corpus callosum, brainstem and cerebellum in one line.
+D D The scout looks like a plain skull X-ray with overlapping bones. The technician uses it to plan the start and end of the scan.
+N In kidney disease, plain CT is enough for a first headache scan. If iodinated contrast is really needed, check eGFR (kidney filtration) first.
+
+@pr-rad4-p005-q8
+C Known AML | Acute myeloid leukemia: blasts can leave the marrow and grow in soft tissue.
+C Progressive proptosis | Something solid pushes the eye forward, because the bony orbit can open only to the front.
+C Green mass | The enzyme myeloperoxidase (MPO) gives this colour. The old name chloroma comes from the Greek word for green.
+L MPO is typical of the myeloid line. It makes a green pigment in neutrophils, and it is why infected mucus or pus is greenish. A mass full of myeloblasts contains much MPO, so its cut surface is green and fades in air.
+L The tumour can appear before the leukemia, together with it, or as a relapse. Common sites are orbit, skin, bone, lymph nodes and gums. It is seen more often with the t(8;21) type and with monocytic types.
+L In the laboratory look for MPO, CD33, CD117 and sometimes Auer rods. The cells can be mistaken for lymphoma if MPO is not tested.
+D A Plasma cells have an eccentric nucleus and make one antibody type. An older adult with bone pain, high calcium and kidney damage fits.
+D C Fungal infection gives fever, pain, black dead tissue in the nose, and hyphae on biopsy, typically during severe neutropenia or diabetic ketoacidosis.
+D D Benign lymphoid tissue shows mixed small lymphocytes with normal follicles. It is usually a painless pink swelling in an older adult.
+N Myeloid sarcoma counts as AML even with a normal marrow. Treat with systemic AML chemotherapy; surgery alone is not enough.
+
+@pr-rad4-p004-q4
+C Fatigue and pallor | Anemia: red cells are destroyed too early.
+C Jaundice | Broken hemoglobin becomes unconjugated bilirubin.
+C Sickled cells on the smear | Hemoglobin S forms long fibres when oxygen is low, and the cell takes a sickle shape.
+L A normal red cell lives 120 days; a sickle cell lives only about 10-20 days. The marrow must work many times harder, so it grows and needs space. In long bones the marrow cavity becomes wide and the cortex thin. In the skull, the space between the two tables widens, and new bone stands up like hair. Less bone in total means osteopenia.
+L The second process is blockage of small vessels. It causes bone infarcts, avascular necrosis of the femoral head, swollen fingers in infants (dactylitis), and H-shaped vertebrae.
+L Marrow expansion is a sign of any severe chronic hemolysis, strongest in thalassemia major.
+D A Punched-out holes without a sclerotic rim suggest multiple myeloma in an older adult, or Langerhans cell histiocytosis in a child.
+D B Wide, frayed metaphyses come from poor mineralisation. A child with bowed legs and low vitamin D, or with kidney failure, fits.
+D D Polka-dot is one vertebra with hemangioma, where thick vertical trabeculae are cut across on CT. It is usually found by chance.
+N Diagnosis: hemoglobin electrophoresis (HbS). Osteomyelitis in these patients is often Salmonella. Prevention: vaccines, penicillin in early childhood, hydroxyurea.
+
+@pr-rad4-p044-q59
+C Diabetic patient | High sugar weakens neutrophils, so bacterial pneumonia is more common and more severe.
+C Ill-defined opacity | Fluid and pus fill the air spaces, and they have no sharp border. A mass is usually better defined.
+C Heart border is lost | The opacity touches the heart. Air no longer separates them.
+L You see the heart border only because dark lung lies next to the white heart. If the lung beside it is filled with pus, both have the same density and the line disappears. This is the silhouette sign, and it tells the place.
+L Learn the map. Right heart border: middle lobe. Left heart border: lingula, which is part of the left upper lobe. Diaphragm: lower lobe of that side. Aortic knob: posterior part of the left upper lobe. If the shadow lies over the heart but the border is still visible, it is behind, in the lower lobe.
+D B An abscess has a cavity with an air-fluid level. A patient with alcohol use, bad teeth and foul sputum for weeks would fit.
+D C Cancer gives a mass, often with spicules, nodes or lost volume. An older smoker with weight loss and blood in the sputum would fit.
+D E Left atrial enlargement gives a double right heart border and a raised left main bronchus, as in mitral stenosis. The lung itself is not opaque.
+N Repeat the chest film after about 6 weeks in smokers and people over 50. A shadow that does not clear can hide a cancer.
+
+@pr-rad4-p044-q58
+C Diabetic patient | Weak immune defence lets infection destroy lung tissue.
+C Opacity in the lingula | An infected area in the lower front part of the left upper lobe.
+C Air-fluid level | There is a cavity with pus at the bottom and air on top. Air entered when the cavity opened into a bronchus.
+L Bacteria, often mouth anaerobes that were aspirated, or Staphylococcus aureus and Klebsiella, kill the tissue. The dead tissue becomes liquid. When a bronchus opens into it, part of the pus is coughed out and air takes its place. On an erect film this gives a flat line inside a round thick wall.
+L The story is slow: fever, night sweats, weight loss and large amounts of foul sputum for weeks. Aspirated abscesses are usually in the parts that are low when lying down: the posterior upper lobe and the superior lower lobe, more often on the right.
+D C A cavity in cancer, mostly squamous cell type, has a thick wall with nodules inside. An older smoker without fever would fit.
+D D Simple pneumonia is an opacity with air bronchograms but no cavity. Fever and cough for a few days, and a lost left heart border, would fit.
+D H Chest CT is a test, not a diagnosis. It is the best next image to separate an abscess from empyema or a cavitating tumour.
+N Treatment: ampicillin-sulbactam or clindamycin for several weeks. No chest tube into an abscess as a routine; an empyema does need drainage. Exclude tuberculosis.
+
+@pr-rad4-p011-q23
+C Euthyroid | TSH is normal, so a hot nodule is unlikely and a radionuclide scan is not needed.
+C Palpable nodule | About 5% of adults have one that can be felt. Only a small part, around 5-10%, is cancer.
+C No goiter | The rest of the gland is not enlarged, so there is no question of growth into the chest.
+L Fingers can feel a lump but cannot tell if it is one of many, solid or fluid. Ultrasound can. It gives the size in three directions, the pattern, and the state of the neck nodes.
+L Then the plan follows the picture. A pure cyst or a spongy nodule: no needle. A solid dark nodule with irregular border or tiny calcium: fine needle aspiration (FNA) when it is 1 cm or more. Mild signs: a larger size limit, or repeat ultrasound.
+L The order for every nodule is: history, TSH, ultrasound, then FNA if the criteria are met.
+D B Contrast CT shows a goiter behind the sternum or invasion of the trachea. The iodine load can also disturb later thyroid scans.
+D C PET is for finding spread in selected cancers. If a nodule lights up by chance on PET, it goes back to ultrasound.
+D D Biopsy without a look can hit the wrong place or be unnecessary, for example in a cyst. It fits after a suspicious ultrasound.
+N Low TSH changes the path: radionuclide scan. Hot nodules are almost never cancer; cold nodules are cancer in a minority.
+
+@pr-rad4-p004-q6
+C Clinical acromegaly | Slow change: larger ring and shoe size, coarse face, widely spaced teeth, joint pain, carpal tunnel syndrome.
+C Growth hormone (GH) is not suppressed by glucose | Normal cells stop after a sugar load. An adenoma works alone, so the disease is confirmed.
+L The rule in hormone disease is: prove the hormone first, then look for the tumour. Small silent pituitary nodules are found in about 10% of healthy people. If you scan first, you may blame an innocent nodule.
+L Now that the test is positive, MRI with gadolinium answers the surgeon's questions. Size: under 10 mm is a microadenoma, 10 mm or more a macroadenoma. Up: does it press the optic chiasm? Sideways: does it enter the cavernous sinus with cranial nerves III, IV, V1, V2 and VI? A tumour there is hard to remove completely.
+L Order formal visual field testing if it touches the chiasm, and check the other pituitary hormones, mainly cortisol and thyroid.
+D B A radiograph of the sella shows bone only. It can look normal with a small adenoma, so it was abandoned as a first image.
+D C CT is faster but shows the gland and chiasm less clearly. A patient with an unsafe pacemaker would get it.
+D D CT-PET looks for active cancer in the body. It does not help to outline a benign pituitary tumour.
+N Cardiovascular disease is a leading cause of death. The aim of treatment is a normal IGF-1 for age.
+
+@pr-rad4-p049-q83
+C Cervical and axillary nodes | Two different node regions, so stage II or more.
+C One side of the diaphragm | Both regions are above it, so stage III does not fit.
+C No B symptoms | The letter is A.
+L The Ann Arbor system counts regions and looks at the diaphragm. I: one region. II: two or more regions on the same side. III: both sides. IV: spread to organs such as liver, marrow or lung. The spleen counts as a lymphatic site.
+L Then add the letter. B needs one of three: unexplained fever over 38 C, drenching night sweats, or loss of more than 10% of weight in 6 months. Itching and pain after alcohol are known in Hodgkin lymphoma, but they are not B symptoms.
+L Work in this order: count regions (2), check the diaphragm (same side), check symptoms (none). Result: IIA. The letter E can be added for limited spread to a neighbouring organ.
+D B IB is one region with B symptoms. A patient with only neck nodes and drenching night sweats would fit.
+D C IA is one region without B symptoms. It would be right if only the cervical nodes were enlarged.
+N PET-CT is the best staging test for Hodgkin lymphoma and most aggressive types. Diagnosis needs a whole node (excisional biopsy); fine needle cells are not enough.
