@@ -61,12 +61,12 @@ N The trap: long aPTT in the laboratory, but thrombosis in the patient.
 N Three antibodies to request: lupus anticoagulant, anticardiolipin, anti-beta2-glycoprotein I.
 
 @b4-p064b-135
-C SLE (systemic lupus erythematosus) | An autoimmune disease. The body can also make antibodies against its own red cells.
+C SLE (systemic lupus erythematosus) | An autoimmune disease; red cells can be a target too.
 C Hb 7.1 with MCV 95 | Severe anaemia with normal cell size, so not a lack of iron.
 C Raised bilirubin and LDH (bilirubin up to 1.2 mg/dL; LDH about 140-280 U/L) | Red cells are breaking. Haem becomes bilirubin and the cells release LDH.
 C Spherocytes | Round cells without a pale centre. They have lost pieces of membrane.
 C Polychromasia | Many young bluish cells (reticulocytes). The marrow is working hard.
-L In warm autoimmune haemolytic anaemia, IgG antibodies stick to red cells at body temperature. Macrophages in the spleen bite off the coated membrane. Less membrane around the same volume makes a sphere. Spheres are stiff and are trapped and destroyed in the spleen.
+L In warm autoimmune haemolytic anaemia, IgG antibodies stick to red cells at body temperature. Macrophages in the spleen bite off the coated membrane. Less membrane around the same volume makes a sphere.
 L Think in two steps. Step 1: is it haemolysis? Yes: high bilirubin, high LDH, young cells; haptoglobin would be low. Step 2: is it immune? The direct antiglobulin test (DAT, or Coombs test) shows antibody on the cells. A positive test with spherocytes proves it.
 L Prednisolone is first-line because it slows the macrophages and lowers antibody production. Rituximab is the usual next step, and splenectomy comes later.
 D C Chronic disease is common in SLE, but it does not raise bilirubin or LDH and gives no spherocytes. Reticulocytes would be low.
@@ -138,14 +138,14 @@ N In massive bleeding do not wait for the Hb. It is falsely normal at first, bec
 @b4-p064b-133
 C No symptoms, but a family history | An inherited trait that the body tolerates well.
 C Hb 11 | Only mild anaemia.
-C MCV 67 | Very small cells. The size is far too low for such a mild anaemia. This mismatch suggests thalassaemia trait.
+C MCV 67 | Very small cells. The size is far too low for such a mild anaemia.
 C Normal RDW (red cell distribution width; 11.5-14.5%) and normal ferritin | All cells are equally small and the iron stores are full, so this is not iron deficiency.
 C Normal electrophoresis | HbA2 is not raised, so beta-thalassaemia trait is unlikely.
 L Every person has four alpha-globin genes. Losing one gives a silent carrier. Losing two gives the trait: small cells and little or no anaemia. Losing three gives HbH disease, and losing four gives Hb Bart's hydrops, which is usually fatal before or soon after birth.
 L Why is electrophoresis normal? HbA, HbA2 and HbF all contain alpha chains. When alpha chains are few, all three fall together, so their percentages do not change. In beta trait only HbA falls, so HbA2 rises above 3.5%.
 L So alpha trait is diagnosed by excluding iron deficiency and beta trait. A gene test proves it. No treatment is needed.
-D A Iron deficiency also gives small cells, but ferritin would be low and RDW high. The anaemia is usually worse at this cell size.
-D C Chronic disease needs an ongoing illness such as arthritis. MCV is rarely this low, and ferritin tends to be high.
+D A Iron deficiency also gives small cells, but ferritin would be low and RDW high.
+D C Chronic disease needs an ongoing illness such as arthritis, and ferritin tends to be high.
 D F G6PD deficiency has normal cell size and causes sudden attacks of haemolysis with jaundice and dark urine.
 N Mentzer index = MCV / red cell count in millions. Below 13 suggests thalassaemia; above 13 suggests iron deficiency.
 V MCV | 67 | 80-100 fL | Low
@@ -169,3 +169,142 @@ D B Blood pressure is normal in classes I and II. In class III it falls, because
 D C Pulse pressure is normal only in class I. It becomes narrow from class II onward.
 N Memory aid with tennis scores: 15 - 30 - 40 - game, the limits of blood loss in percent.
 N Real patients do not always follow the table. Beta-blockers, a pacemaker, old age and athletic training can hide the fast pulse.
+
+@b4-p062e-75
+L The intrinsic pathway got its name because everything it needs is already inside the blood. No tissue has to be added. When blood touches a negatively charged surface, such as glass, a catheter or a dialysis membrane, factor XII changes shape and becomes active.
+L Then the factors work like falling dominoes: XII activates XI, XI activates IX, and IX together with VIII activates X. From factor X the common pathway begins, which leads to thrombin and fibrin.
+L The aPTT (activated partial thromboplastin time) copies this in the laboratory. The technician adds a surface activator such as kaolin or silica, phospholipid and calcium, and measures the seconds until a clot forms. A long aPTT therefore means a problem with XII, XI, IX, VIII or the common pathway, or an inhibitor such as heparin.
+D D The extrinsic pathway needs tissue factor, a protein from outside the blood stream. A cut vessel wall starts it, not contact with glass or plastic.
+D F Von Willebrand factor attaches platelets to exposed collagen. It would be the answer for platelet adhesion or for the carrier of factor VIII.
+D B This is what the laboratory shows when the intrinsic pathway is defective, for example in haemophilia. It is a result, not a pathway.
+N Factor XII deficiency gives a long aPTT but no bleeding. So contact activation matters in the tube and on devices, not for stopping a normal wound.
+N Memory aid: intrinsic = 12, 11, 9, 8.
+
+@b4-p062e-72
+L Disseminated intravascular coagulation (DIC) is a disease of consumption. A trigger such as sepsis, trauma, an obstetric emergency or acute promyelocytic leukaemia starts clotting everywhere. The clots use up platelets, clotting factors and fibrinogen.
+L Each test shows one part of the system. PT (prothrombin time) tests factor VII and the common pathway. The aPTT (activated partial thromboplastin time) tests XII, XI, IX, VIII and the common pathway. TT (thrombin time) tests only the last step: fibrinogen to fibrin.
+L In DIC all three become long. PT and aPTT are long because many factors are low. TT is long for two reasons: fibrinogen is low, and the fragments of broken fibrin (D-dimer and other degradation products) disturb the building of new fibrin.
+D B Only the aPTT is long when factor VIII, IX or XI is missing. This is haemophilia, a single-factor disease, so PT and TT stay normal.
+D C Only the PT is long when factor VII is low, as in early vitamin K deficiency or at the start of warfarin.
+D F Von Willebrand factor deficiency gives mucosal bleeding. PT and TT remain normal, and the aPTT is normal or slightly long.
+N A long TT means a problem with fibrinogen or the presence of heparin. It does not happen in vitamin K deficiency.
+N DIC full pattern: platelets low, PT long, aPTT long, fibrinogen low, D-dimer high, schistocytes on the film.
+
+@b4-p064a-98
+L Factor VIII does not travel alone. Its carrier is von Willebrand factor (VWF), a large sticky protein from endothelium and platelets. When the carrier is missing or badly built, two things go wrong: platelets do not attach to the wound, and factor VIII is broken down early.
+L The words "structure or concentration" describe the types. Type 1 is a partly reduced amount; it is mild and the most common. Type 2 has enough protein, but the structure is wrong, so the function is poor. Type 3 is almost total absence; it is severe and factor VIII is very low.
+L The laboratory separates them. In type 1, amount and activity fall together. In type 2, activity is much lower than the amount. In type 3 both are almost zero. Desmopressin releases stored VWF and suits type 1. It fails in type 3, because there is nothing to release; VWF-containing concentrate is needed.
+D E In haemophilia A factor VIII itself is low, while its carrier is normal. Expect a boy with joint and muscle bleeding.
+D A Haemophilia B is a lack of factor IX, which has no link with this carrier. The clinical picture is the same as haemophilia A.
+D B Low platelets are a problem of cell number. Petechiae and a low count would point to it.
+D C DIC (disseminated intravascular coagulation) is acquired consumption of many factors in a very ill patient, not a defect in one protein.
+N Most types are autosomal dominant, so men and women are both affected. Haemophilia is X-linked.
+N Desmopressin can worsen thrombocytopenia in type 2B; avoid it there.
+
+@b4-p062e-74
+L The liver makes factors II, VII, IX and X, and also proteins C and S. Vitamin K adds a chemical group (gamma-carboxylation) that lets them bind calcium and phospholipid. Without vitamin K the liver still makes them, but they do not work.
+L The old, working factors disappear at different speeds. Factor VII has the shortest half-life, about 6 hours. Factor II lives longest, about 60 hours or more. So factor VII falls first. Only the PT (prothrombin time) uses factor VII, so the PT is long while the aPTT (activated partial thromboplastin time) is still normal. Later IX, X and II fall too, and then the aPTT also becomes long. TT (thrombin time) stays normal because fibrinogen does not need vitamin K.
+L Causes: newborns without the vitamin K injection, bile duct obstruction, fat malabsorption, long antibiotics with poor eating, and warfarin.
+D A When TT is long as well, fibrinogen is low or blocked. This is the pattern of DIC (disseminated intravascular coagulation) or severe liver failure.
+D B A long aPTT alone means factor VIII, IX, XI or XII is low, as in haemophilia. Factor VII is not involved.
+D D The extrinsic pathway is the part affected here, but it is the name of a pathway. It would fit a description of tissue factor.
+N Give vitamin K and repeat the PT. If it corrects within about a day, the liver works; if not, suspect liver disease.
+N Factor V is not vitamin K-dependent. Low factor V points to liver failure, not to vitamin K deficiency.
+
+@b4-p064a-96
+L Factor IX is one step of the intrinsic pathway. Factor XIa activates it. Active IX joins factor VIII on the platelet surface, and together they activate factor X. If either partner is missing, the pair does not work. This is why haemophilia A (no VIII) and haemophilia B (no IX) look the same at the bedside.
+L Both give deep bleeding into joints and muscles, a long aPTT (activated partial thromboplastin time) and a normal PT, platelet count and thrombin time. Only the factor assay separates them. This matters, because the treatment is the exact missing factor.
+L Both genes are on the X chromosome. A carrier mother passes the gene to half of her sons, who are affected, and half of her daughters, who are carriers. An affected father gives it to all daughters (carriers) and to no son.
+D E Haemophilia A is the lack of factor VIII. It is about four to five times more common, so it is the first guess in a boy before the assay.
+D D In von Willebrand disease the platelet glue is defective. Factor VIII may fall with it, but factor IX stays normal.
+D C DIC uses up many factors and platelets together, with low fibrinogen and high D-dimer, in an acutely ill patient.
+D B Thrombocytopenia is a low platelet number. Expect petechiae and mucosal bleeding with normal PT and aPTT.
+N Another name for haemophilia B is Christmas disease.
+N Desmopressin raises factor VIII, not factor IX, so it does not help in haemophilia B.
+
+@b4-p062e-73
+L Haemophilia A is a lack of factor VIII. To predict the tests, place factor VIII on the map. The intrinsic pathway contains XII, XI, IX and VIII. The extrinsic pathway contains tissue factor and VII. Both end in the common pathway: X, V, II and fibrinogen.
+L The aPTT (activated partial thromboplastin time) runs through the intrinsic and common pathways, so it needs factor VIII and becomes long. The PT (prothrombin time) starts with factor VII and goes directly to X, so it never needs factor VIII. TT (thrombin time) looks only at fibrinogen. Both stay normal.
+L Then use the mixing test. Normal plasma corrects the aPTT, because it supplies factor VIII. If a treated patient stops responding and the aPTT no longer corrects, he has made antibodies (inhibitors) against factor VIII. The factor level shows severity: below 1% severe, 1-5% moderate, above 5% up to 40% mild.
+D A All three tests are long in DIC (disseminated intravascular coagulation), because many factors and fibrinogen are used up. The patient is acutely ill.
+D C A long PT alone means low factor VII. Think of early vitamin K deficiency or warfarin.
+D E The intrinsic pathway contains factor VIII, but the pathway itself is the answer for contact activation, not for a disease.
+D F Von Willebrand factor carries factor VIII. Its lack is a different disease, with gum and nose bleeding.
+N PT and aPTT memory aid: PT plays "outside" (extrinsic, VII). PTT plays "inside" (intrinsic, VIII, IX, XI, XII).
+N Mild haemophilia can have a normal aPTT. If the history is strong, measure the factors anyway.
+
+@b4-p062d
+C Same patient: age 70, months of rectal bleeding, small pale cells | The suspected cause of the anaemia is iron loss. The test must now prove it.
+L Iron studies look at different places. Ferritin is the store. Serum iron is what travels in the blood. Transferrin is the transport protein, measured as TIBC (total iron-binding capacity). Transferrin saturation = serum iron / TIBC x 100. Example: iron 30, TIBC 450 µg/dL. 30 / 450 x 100 = about 7%, which is low (normal 20-50%).
+L In iron deficiency the store is empty, so ferritin is low. The liver makes more transferrin to catch more iron, so TIBC rises. In chronic disease the iron is locked inside macrophages: ferritin is normal or high and TIBC is low.
+L Ferritin also rises with inflammation, infection, liver disease and cancer. So a normal ferritin in a patient with cancer does not exclude iron deficiency. Then a low saturation helps.
+D A B12 deficiency gives large cells. It would be the right test in a vegan, or in a patient with macrocytosis and numb feet.
+D B Folate deficiency also gives large cells. Choose it in poor diet, alcohol excess, pregnancy or malabsorption.
+D C Electrophoresis finds thalassaemia and sickle haemoglobin. It would fit a young patient with small cells since childhood, a family history and normal ferritin.
+N Low ferritin always means iron deficiency. A normal or high ferritin does not exclude it.
+N Proving iron deficiency is only half of the work. At 70 years, look for the bleeding source with endoscopy.
+
+@b4-p061g
+L Transfusion-related acute lung injury (TRALI) is lung oedema without heart failure. The donor's plasma contains antibodies against the patient's white cells (HLA or neutrophil antigens). The neutrophils sit in the lung vessels, become active and damage the capillary wall. Protein-rich fluid leaks into the alveoli.
+L The patient becomes breathless within 6 hours, with low oxygen, both lungs white on X-ray, often fever and low blood pressure. Stop the transfusion, give oxygen or ventilation, and inform the blood bank so that the donor is checked. Diuretics do not help, because the problem is a leak and not too much volume.
+L Plasma-rich products carry the highest risk. Women who have been pregnant may have these antibodies, so many centres use plasma from men.
+D B An ABO mismatch causes fever, loin pain, dark urine and shock within minutes. It is feared but rare, because identity checks prevent most errors.
+D C Platelets are stored at room temperature, so bacteria can grow. High fever, rigors and shock during a platelet transfusion would suggest it. Testing has made deaths uncommon.
+D D Hepatitis C is now very rare in screened blood, and it causes liver disease after years, not early death.
+N Compare: TRALI = low or normal pressure, fever, normal heart. TACO (transfusion-associated circulatory overload) = high pressure, raised neck veins, better with diuretics.
+N Older lists put TRALI first. In recent US (FDA) reports TACO is first and TRALI second.
+K Outdated as a plain fact: FDA summaries since 2017 rank TACO first (32% of deaths 2017-2021) and TRALI second (21%); AABB news 29 Sep 2023. TACO is not among the choices, so TRALI stays the best answer. Suggest adding "after TACO" to the short explanation.
+
+@b4-p064a-97
+L Fibrinogen (factor I) is the raw material of a clot. Thrombin cuts it into fibrin threads, and factor XIII ties the threads together. The liver makes it, and the normal level is about 200-400 mg/dL.
+L In disseminated intravascular coagulation (DIC), thrombin is active in the whole circulation. It turns fibrinogen into fibrin faster than the liver can replace it. At the same time plasmin dissolves the clots, which produces D-dimer. So low fibrinogen with high D-dimer means: much clotting and much clot breakdown.
+L No other disease in the list touches fibrinogen. A lack of one factor (VIII or IX) sits earlier in the chain. A lack of von Willebrand factor or of platelets affects the platelet plug. Cryoprecipitate is rich in fibrinogen, so it is used in a bleeding patient; fibrinogen concentrate is another choice.
+D E Haemophilia A lacks factor VIII. The aPTT (activated partial thromboplastin time) is long, while fibrinogen, PT and platelets are normal.
+D A Haemophilia B lacks factor IX. It has the same test pattern as haemophilia A, with normal fibrinogen.
+D D Von Willebrand disease affects platelet adhesion and factor VIII. Fibrinogen is normal and bleeding is from gums, nose or uterus.
+D B Isolated thrombocytopenia, for example immune thrombocytopenia, leaves all clotting proteins normal. The patient is well but has petechiae.
+N Other causes of low fibrinogen: severe liver failure, massive bleeding with dilution, thrombolytic drugs, and rare inherited lack.
+N Fibrinogen rises in inflammation and pregnancy. A "normal" value in sepsis can hide early DIC, so repeat the test.
+
+@b4-p062a
+L Picture the clotting system as the letter Y. One arm is the intrinsic pathway: XII, XI, IX, VIII. The other arm is the extrinsic pathway: tissue factor and VII. The arms meet at factor X. The stem of the Y is the common pathway: X with V turns prothrombin (II) into thrombin, and thrombin turns fibrinogen into fibrin.
+L This picture explains the laboratory. A long aPTT alone means a problem in the intrinsic arm. A long PT alone means the extrinsic arm. If both are long, look at the stem, or at several factors together (vitamin K deficiency, liver disease, DIC).
+L In the living body the two arms help each other. Tissue factor starts the process with a little thrombin. This thrombin then activates XI, VIII and V, and the intrinsic arm makes the large amount of thrombin. That is why haemophilia patients bleed although their extrinsic arm is normal.
+D B Factor XII is the first step, after contact with a surface. Factor IX comes later, after XI. The statement would be right if it named factor XII.
+D C Calcium (factor IV) links clotting factors to the phospholipid surface. Laboratory tubes with citrate stop clotting because they remove calcium.
+D D The direction is reversed. Thrombin turns soluble fibrinogen into insoluble fibrin. Plasmin, not thrombin, breaks fibrin into fragments.
+N The only step without need for calcium is the early contact phase (XII and XI).
+N Heparin is followed with the aPTT, warfarin with the PT/INR.
+
+@b4-p062b
+L Drugs against clots work in three different places. Antiplatelets stop platelets from sticking together. Anticoagulants slow the clotting factors, so less fibrin forms. Fibrinolytics dissolve a clot that already exists.
+L Aspirin blocks the enzyme COX-1 (cyclo-oxygenase 1) in the platelet for ever. The platelet has no nucleus, so it cannot make new enzyme. Without thromboxane A2 it calls fewer other platelets. The effect ends only when new platelets replace the old ones, after 7-10 days.
+L The place of the clot decides the drug. Arterial clots form in fast flow and are rich in platelets, so heart attack and ischaemic stroke need antiplatelets. Venous clots form in slow flow and are rich in fibrin, so deep vein thrombosis and atrial fibrillation need anticoagulants. The main harm of aspirin is stomach bleeding.
+D B Heparin helps antithrombin to block thrombin and factor Xa. It is an anticoagulant, used for venous thrombosis and watched with the aPTT.
+D C Low molecular weight heparin, such as enoxaparin, blocks mainly factor Xa. It is an anticoagulant for prevention and treatment of venous clots.
+D D Streptokinase turns plasminogen into plasmin, which digests fibrin. It opens a blocked artery in myocardial infarction when angioplasty is not available.
+N Three antiplatelet groups: aspirin (COX-1), clopidogrel and ticagrelor (P2Y12), tirofiban (GP IIb/IIIa).
+N Avoid aspirin in children with viral illness because of Reye syndrome.
+
+@b4-p062e-76
+L Tissue factor is a protein on cells around the blood vessels. Normally the blood never touches it. When the vessel is cut, blood flows out and meets tissue factor. Because this signal comes from outside the blood, the pathway is called extrinsic.
+L Tissue factor binds factor VII, and the pair quickly activates factor X. Then the common pathway makes thrombin and fibrin. The pathway is short and fast, so it is the real starter of clotting in the body.
+L The PT (prothrombin time) copies it: the laboratory adds tissue factor and calcium to plasma and measures the time to clot, normally about 11-14 seconds. INR is the PT in a standard form, so that all laboratories can compare warfarin patients.
+D E The intrinsic pathway begins with factor XII after contact with a foreign surface, such as glass or a catheter. No tissue factor is needed.
+D C A long PT alone is the test result when this pathway is weak, for example with low factor VII. It is a consequence, not a pathway.
+D F Von Willebrand factor also works at the wound, but it holds platelets on collagen. It does not activate factor VII.
+N Tissue factor on monocytes or cancer cells starts clotting inside the vessels. This is the first step of DIC (disseminated intravascular coagulation) in sepsis.
+N Factor VII deficiency: long PT, normal aPTT.
+
+@b4-p060d
+C Age 14 with fever | In a teenager with low counts, fever can mean infection from neutropenia, or leukaemia itself.
+C Fatigue | A sign of anaemia.
+C Pancytopenia | Red cells, white cells and platelets are all low. The problem is probably in the marrow, where all three are made.
+L Pancytopenia has three mechanisms. The marrow is empty (aplastic anaemia, chemotherapy). The marrow is full of the wrong cells (leukaemia, lymphoma, myelofibrosis). Or the marrow works, but cells are destroyed or trapped (large spleen, B12 deficiency with death of cells inside the marrow).
+L Blood tests often cannot separate the first two. The marrow examination can. The aspirate shows the shape of single cells and allows flow cytometry and genetics. The trephine biopsy shows how full the marrow is.
+L Start with the history (drugs, infection), the spleen and nodes, and a blood film. Blasts on the film make leukaemia very likely. At the same time treat danger: fever with a neutrophil count below 0.5 x 10^9/L needs cultures and broad-spectrum antibiotics at once.
+D B Reticulocytes show whether the marrow answers to anaemia. The count would be low here, but it does not say why. It is most useful when haemolysis is suspected.
+D C Electrophoresis finds thalassaemia and sickle cell disease. These cause anaemia, not a fall of all three cell lines.
+D D Iron deficiency lowers only the red cells, and platelets are often high. Choose iron studies for small pale cells.
+N Acute leukaemia in teenagers can have a low, normal or high white cell count.
+N Do not give steroids before the marrow sample; they can hide lymphoblastic leukaemia.
