@@ -62,6 +62,8 @@ The owner's words: the AI questions are for learning, so he needs better, thorou
 
 ## 3. Check before the end
 1. Start one new agent for about 15% of the explanations of each kind (random). It looks for medical errors, wrong normal ranges, a contradiction with the marked answer, and unclear English, and fixes the blocks in `explain/out/`.
+   Ready: run `python3 explain/sample.py` (makes `explain/sample/s1..s5.txt`, 15% of every group), then one agent per file with the prompt "Read /home/claude/work/explain/REVIEW.md in full and follow it exactly. Your sample file: /home/claude/work/explain/sample/s1.txt". s1 and s2 were started on 24 Dec 2026 but stopped by the usage limit with no fixes made: start them again.
+   Old short texts that were wrong are corrected by `tools/patch_texts.py` (add new ones there; run it again after any rebuild of the question data).
 2. Read `explain/doubts.json` (made by the build): questions where a writer doubts the marked answer. Keep the slide's or exam's answer as the key. If it is really wrong or outdated, add a short "current guidelines" line in N. Change a key only when it is clearly wrong, and tell the owner which ones.
 3. Section 6 lists the older tools for the lecture questions and pictures (`ailec/status.py`); that job is finished.
 

@@ -7,7 +7,7 @@ cp $W/ailec/{SPEC,CHECK,PICS,PICCHECK}.md $W/ailec/*.py $W/ailec/{versions,stems
 # pictures: checked ones are in the site (assets/lec); unchecked ones never go to the public repo, only their recipes
 [ -d $W/ailec/recipes ] && cp -r $W/ailec/recipes $H/ailec/
 [ -f $W/ailec/overrides.json ] && cp $W/ailec/overrides.json $H/ailec/
-mkdir -p $H/explain/in; cp $W/explain/SPEC.md $W/explain/*.py $W/explain/batches.json $W/explain/same.json $H/explain/; cp -r $W/explain/out $H/explain/
+mkdir -p $H/explain/in; cp $W/explain/SPEC.md $W/explain/REVIEW.md $W/explain/*.py $W/explain/batches.json $W/explain/same.json $H/explain/; cp -r $W/explain/out $H/explain/
 [ -f $W/explain/doubts.json ] && cp $W/explain/doubts.json $H/explain/; [ -f $W/tools/artifact_live.json ] && cp $W/tools/artifact_live.json $H/tools/
 # question files for the groups that are left, WITHOUT slide text (this repo is public)
 python3 -I - <<'P'
