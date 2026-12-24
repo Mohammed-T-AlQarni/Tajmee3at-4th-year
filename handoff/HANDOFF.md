@@ -3,7 +3,7 @@
 For the next Claude: read this file, then `STATUS.txt` beside it. Together they say what is finished, what is left, and give ready prompts.
 
 ## STATE ON 24 DEC 2026: the explanation job is finished
-All 7618 explanations are written and on the website, and the 15% check (section 3) is done. Left: (a) the claude.ai copy, only from the owner's own Claude account: section 4, one step; (b) answer keys that the owner must decide: `explain/doubts.json`, the most doubtful are in section 8. The steps below are kept for a future job of the same kind.
+All 7618 explanations are written and on the website, and the 15% check (section 3) is done. The claude.ai copy is up to date too. Left: answer keys that the owner must decide: `explain/doubts.json`, the most doubtful are in section 8. The steps below are kept for a future job of the same kind.
 
 ## START HERE: the whole job in 7 steps
 The owner wants you to continue alone, publish by yourself, and stop when the usage limit is reached. Do not ask him to explain the project again.
