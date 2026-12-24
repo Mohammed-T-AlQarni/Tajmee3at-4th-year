@@ -16,7 +16,7 @@ C Elective hip replacement | There is no emergency, so there is time to assess h
 C Cannot fully understand the instructions | This is the warning sign that makes a formal capacity assessment necessary.
 L Capacity means that the patient can make this decision, at this time. Test four abilities: understand the information, remember it long enough, weigh benefits and risks, and communicate a choice.
 L First help him: use simple words, pictures, hearing aids, a quiet room, and repeat the talk on another day. Many patients with mild impairment can then decide for themselves.
-L If he still lacks capacity, the team and his legal representative or family decide in his best interests, using what he would have wanted. He stays part of the discussion. Cognitive impairment also raises the risk of postoperative delirium, so the family should hear about this risk before the operation.
+L If he still lacks capacity, the team and his legal representative or family decide in his best interests, using what he would have wanted. He stays part of the discussion. Warn the family about postoperative delirium.
 D A Going ahead without valid consent is not acceptable for planned surgery. It would be right if he understood and agreed, or in a life-threatening emergency with no representative.
 D B Damage from an old stroke will probably not recover, so waiting has no end. Postponing fits a temporary problem, such as delirium from infection.
 D D Strong sedatives make thinking worse and increase delirium and breathing problems. They do not solve consent. A small dose may suit a very anxious patient who has capacity.
@@ -139,10 +139,10 @@ N Always confirm the tube with a sustained CO2 waveform. A tube in the oesophagu
 @f4-p047a-6
 C 70-year-old with severe heart failure | The heart muscle has little reserve. It may not tolerate the stress and fluid changes of surgery.
 C Symptoms with minimal exertion | Very poor function. The disease limits daily life and can worsen at any time.
-C Bowel obstruction needing surgery | This is urgent, and fluid is lost into the bowel. It adds the letter E and a high aspiration risk.
+C Bowel obstruction needing surgery | This is urgent, and fluid is lost into the bowel. It adds the letter E.
 L To separate class III from class IV in the ASA system (American Society of Anesthesiologists), ask: "Could this disease kill him soon, even without the operation?" If the disease is serious but stable, choose III. If it is a constant threat to life, choose IV.
 L Severe heart failure fits IV. The heart cannot increase its output, so blood pressure drops easily at induction, and extra fluid goes to the lungs.
-L The obstruction makes this harder. He is dry inside the vessels and needs fluid, but too much causes pulmonary oedema. The stomach is full, so he needs a rapid sequence induction. Prepare invasive blood pressure monitoring and a high-dependency or ICU bed.
+L The obstruction makes this harder. He is dry inside the vessels and needs fluid, but too much causes pulmonary oedema. The stomach is full, so he needs a rapid sequence induction, and later an ICU bed.
 D B Class II is mild disease with no real limitation, such as well-controlled hypertension. Breathlessness on slight effort rules it out.
 D C Class III would fit stable, treated heart failure with moderate limitation, or an infarction more than 3 months ago.
 D E Class V means he would die without the operation, for example dead bowel with septic shock. Nothing here says he is dying now.
@@ -171,3 +171,635 @@ D B He would be class II if his diabetes were well controlled, with no organ dam
 D D Class IV would need a constant threat to life, such as diabetic ketoacidosis with shock, sepsis or a recent infarction.
 D E Class V is a dying patient, for example septic shock from dead bowel, who will not survive without the operation.
 N Do not let the word "emergency" push you to a higher number. Decide the number first, then add E.
+
+@f4-p047a-5
+C Well-controlled hypertension | Blood pressure stays in target on treatment. It is a disease, but it does not limit him.
+C Well-controlled diabetes | Glucose is near target and there is no organ damage. This is also mild disease.
+C No emergency | No letter E is needed.
+L The ASA (American Society of Anesthesiologists) class looks at two things: how severe the disease is, and how much it limits the patient. The number of diseases is less important. Two mild diseases usually stay in class II.
+L To check control, look for numbers and for damage. Useful numbers are the clinic blood pressure and the HbA1c. Damage means kidney disease, eye disease, angina, stroke or heart failure. Then ask about function: can he climb two flights of stairs without stopping?
+L On the day of surgery, he continues most blood pressure drugs. Metformin and other tablets are usually omitted while he is fasting. SGLT2 inhibitors (such as empagliflozin) stop 3-4 days before, because they can cause ketoacidosis with a nearly normal glucose.
+D A Class I has no disease at all. It would fit if he had no diagnoses, no medicines, and did not smoke.
+D C Class III would fit if his HbA1c or blood pressure were far above target, or if he had complications such as angina.
+D D Class IV needs a constant threat to life, for example an infarction 3 weeks ago. Stable, controlled disease is far from this.
+N Words decide: "well controlled" gives II, "poorly controlled" gives III, "less than 3 months since infarction or stroke" gives IV.
+
+@f4-p046b
+C Black coffee, no milk | It has no fat, protein or particles, so it is a clear fluid.
+C 3 hours before | The limit for clear fluid is 2 hours. He is already past it.
+C Elective surgery | He is a planned patient, so the normal fasting times are valid.
+L "Clear" does not mean "without colour". It means a liquid without particles, fat or milk. Black coffee is dark but still clear. Water, black tea, apple juice and carbonated drinks are in the same group.
+L Why is milk different? Milk protein forms solid curds in the acid of the stomach, and fat slows emptying. So the stomach handles milk like food.
+L Work in two steps. Name the group: clear fluid. Then compare the times: 3 hours have passed and 2 are needed. He is ready, so a delay gives no benefit. Before starting, still ask about conditions that slow the stomach: pregnancy in labour, diabetes with gastroparesis, bowel obstruction, opioids and drugs such as semaglutide.
+D B A 2-hour delay would make 5 hours in total, with no gain in safety. A delay fits a patient who drank the coffee just now.
+D C Six hours is the full fasting time for milk or a light meal, not an extra waiting time. Clear fluid does not need it.
+D D Nothing here is a reason to cancel. Cancelling fits a new serious problem, such as an acute chest infection before elective surgery.
+N Trap: "a little milk". Many guidelines and exams count it as 6 hours, so always ask what was in the cup.
+
+@f4-p046a
+L The ASA (American Society of Anesthesiologists) wrote two standards for basic monitoring. The first is about people. The second is about what these people must measure.
+L People come first because a machine only gives numbers. A trained person sees the colour of the skin, the movement of the chest, the bleeding and the surgeon's actions, and connects them. Patients can change within seconds, and an alarm without someone to act on it does not save anyone.
+L The second standard has four parts, easy to remember as O-V-C-T: Oxygenation, Ventilation, Circulation, Temperature. Each part has its tool: pulse oximeter and oxygen analyser, capnograph, ECG with blood pressure at least every 5 minutes, and a thermometer when a change in temperature is expected.
+L The rule covers general anaesthesia, regional anaesthesia and monitored sedation. So a patient who is awake under a spinal also needs someone with him all the time.
+D A Pulse oximetry and capnography are equipment, so they belong to Standard II. This would be right if the topic were how to evaluate oxygenation and ventilation.
+N Memory: Standard I = the person, Standard II = the monitors. If the anaesthetist must leave for a short emergency, another qualified person must take over.
+
+@f4-p066a
+L Blood pressure depends on cardiac output and on how tight the vessels are. Surgery is a strong painful stimulus. If the anaesthetic is not deep enough, the brainstem still answers it: noradrenaline and adrenaline rise, the heart beats faster and the vessels tighten.
+L So timing helps you. Pressure that jumps at laryngoscopy, incision or bone work, together with a fast pulse, sweating, tears or movement, points to light anaesthesia. Pressure that rises without a stimulus needs another explanation.
+L Act in order. Check that the reading is real and that the oxygen and CO2 are normal. Check that the vaporiser is not empty and the drip is running. Then deepen the anaesthetic and give an opioid. Only if the pressure stays high should you give an antihypertensive such as labetalol. Giving it first can hide a patient who is awake.
+D A Hypovolaemia lowers the pressure and raises the pulse, because less blood returns to the heart. It fits a patient who is bleeding with a falling pressure.
+D B Malignant hyperthermia can raise the pressure early, but it is very rare. It needs high CO2, rigidity and rising temperature.
+D D Deep block only paralyses the skeletal muscles; it does not raise the pressure. It would matter after surgery, as weak breathing.
+N Danger: a paralysed patient cannot move to show that he is awake. High pressure and a fast pulse may be the only signs of awareness.
+
+@f4-p046c
+C Child | Children have small airways and very active airway reflexes.
+C During extubation | The tube moves against the larynx while the child is only half awake.
+C Stridor | Noise on breathing in: the obstruction is at the vocal cords.
+C Cannot be ventilated | The cords are closed, so gas from the mask cannot enter the trachea.
+L Use the place of the block to separate the two diagnoses. The larynx is outside the chest. When the patient breathes in, a narrow larynx is sucked closed, so the noise comes on inspiration: stridor. The bronchi are inside the chest. They become narrower on breathing out, so the noise comes on expiration: wheeze.
+L The capnograph also helps. In complete laryngospasm there is almost no curve, because no gas passes. In bronchospasm a curve is present, but it climbs slowly like a shark fin.
+L The treatment differs. Closed cords need pressure, oxygen, deeper anaesthesia, and finally a muscle relaxant, because the cords are closed by skeletal muscle. Tight bronchi are smooth muscle, so a relaxant does not open them; salbutamol does.
+D B Bronchospasm gives expiratory wheeze and high airway pressure, often in a child with asthma or a recent chest infection. Stridor points higher, to the larynx.
+N After a strong spasm, watch for negative-pressure pulmonary oedema: pink frothy sputum and low oxygen within minutes to hours. Treat with oxygen and CPAP.
+
+@b12-p091a-1
+C Trauma patient | Pain and stress stop the stomach from emptying.
+C Ate lunch shortly before | Solid food is still in the stomach.
+C Vomited an hour ago | Vomiting never empties the stomach completely. Contents can come up again.
+C Needs immediate intubation | There is no time for fasting.
+L The dangerous period is between loss of consciousness and inflation of the cuff. In these seconds the airway has no protection, and the stomach contents can run into the lungs. Rapid sequence induction makes this period as short as possible.
+L Each step has a reason. Suction is ready. Pre-oxygenation for about 3 minutes fills the lungs with oxygen, so he can stay without breathing safely. A fast sleeping drug is followed at once by a fast relaxant: suxamethonium 1-1.5 mg/kg or rocuronium about 1.2 mg/kg.
+L Mask breaths are avoided because they blow air into the stomach. The tube goes in after about 45-60 seconds, the cuff is inflated, and CO2 confirms the position.
+D A Chin lift and jaw thrust open the airway for a moment but do not protect it. They fit simple obstruction by the tongue.
+D B A tube is needed, but standard slow intubation with mask breaths raises the aspiration risk. It fits a fasted, planned patient.
+D C A laryngeal mask does not seal the airway from vomit. It is only a rescue if intubation fails.
+D E Awake fibreoptic intubation takes time and cooperation. It fits an expected very difficult airway in a stable patient.
+N Suxamethonium raises potassium. Avoid it from about 24-48 hours after major burns or crush injury, and in hyperkalaemia.
+
+@b12-p089c
+C Uncontrolled diabetes and hypertension | Severe systemic disease. Alone, this gives class III.
+C Myocardial infarction 4 weeks ago | Less than 3 months. This is the heaviest finding, and it decides the class.
+C 70 years old | Age alone does not change the class, but it adds to the general risk.
+L When a patient has several diseases, do not calculate an average. Find the class of each one and take the highest. Here diabetes and hypertension give III, and the recent infarction gives IV, so he is IV.
+L Why is the first period after an infarction so dangerous? The scar is still weak, the damaged muscle can start arrhythmias, and other coronary plaques may still be unstable. Surgery adds adrenaline, pain and clotting. A second infarction around surgery has high mortality.
+L The practical result is to delay elective surgery for at least 60 days after an infarction, treat the heart, and improve glucose and blood pressure. If a stent was placed, the date of the stent also matters, because stopping antiplatelet drugs early can block it.
+D A Class I is a healthy person without disease or smoking. He has three serious diagnoses.
+D B Class II would need well-controlled diabetes and hypertension and no heart event.
+D C Class III would be right if the infarction were more than 3 months ago and he were stable now.
+N The same 3-month limit is used for infarction, stroke, transient ischaemic attack and coronary stent.
+
+@b12-p089d
+C Uncontrolled diabetes | High glucose raises the risk of infection, poor healing and silent heart disease.
+C Uncontrolled hypertension | Stiff vessels make the pressure swing up and down during anaesthesia.
+C Scheduled prostatectomy | A planned operation: no letter E, and there is time to improve him.
+L The anaesthetist asks how the diseases are today, not only which diseases exist. "Uncontrolled" changes mild disease into severe disease, so the ASA (American Society of Anesthesiologists) class is III.
+L Long-standing high pressure moves the brain and kidneys to a higher working range. A pressure that looks normal on the monitor may be too low for these organs. So during anaesthesia the pressure is kept close to his usual value, often within 20%.
+L Because surgery is planned, use the time. Check HbA1c, kidney function, potassium and ECG. Adjust the treatment and look for organ damage. Many units postpone elective surgery when the pressure is 180/110 mmHg or higher, or when HbA1c is above about 8-8.5%.
+D A Class I has no systemic disease. It would fit a healthy non-smoker, so his two diagnoses exclude it.
+D B Class II would be right if both diseases were well controlled on treatment and he had normal activity.
+D D Class IV would need a constant threat to life, for example an infarction 4 weeks ago, unstable angina or severe heart failure.
+N Compare two similar patients: uncontrolled diabetes and hypertension alone is III; add an infarction within 3 months and it becomes IV.
+
+@b12-p089e
+C Ate at 7:00 | Start the clock here.
+C Crash at 8:00 | Stop the clock here. After injury the stomach almost stops working.
+C Arrival at 10:00 and theatre at 15:00 | These times do not count, because food stays in the stomach.
+L A normal stomach empties when the parasympathetic system is active. Injury does the opposite: pain and fear activate the sympathetic system, blood moves away from the gut, and opioids given for pain slow the stomach further.
+L So calculate: 8:00 - 7:00 = 1 hour of real emptying. The next 7 hours look like fasting on paper, but a large part of the breakfast is probably still there.
+L In practice, treat him as a full stomach. Use a tracheal tube with rapid sequence induction instead of a laryngeal mask. Extubate him only when he is fully awake, because he can also vomit at the end. When possible, regional anaesthesia for a limb injury keeps his own airway reflexes. Ultrasound of the stomach can show what is left.
+D B Two hours is the time from the crash to hospital arrival. It is not fasting time at all.
+D C Three hours is from the meal to arrival. It would be right if the injury had happened at 10:00.
+D D Eight hours is from the meal to theatre. It would be right for a calm patient without injury, opioids or bowel disease.
+N Formula for trauma: effective fasting time = time of injury minus time of last meal.
+
+@b12-p088e
+L Know what each common drug does around surgery. Loop and thiazide diuretics make the kidney lose sodium. More sodium reaches the last part of the tubule, where it is exchanged for potassium. The volume loss also raises aldosterone, which removes more potassium.
+L Low potassium (normal 3.5-5.0 mEq/L) makes heart cells unstable. It can cause arrhythmias, muscle weakness, slow bowel movement after surgery and a longer effect of muscle relaxants. So measure it before surgery, and correct magnesium too.
+L The other two drugs act on pressure. A beta-blocker protects the heart from adrenaline, and the body gets used to it. An ACE inhibitor blocks angiotensin II, which normally helps to keep pressure up when anaesthesia opens the vessels.
+D A Sudden stopping causes rebound: fast pulse, high pressure and heart ischaemia. Continue it, also on the morning of surgery. Hold a dose only for severe bradycardia or low pressure.
+D B Two months without treatment would leave him with high pressure. These drugs are often held only for the last 24 hours before surgery.
+D D This is not a recognised important effect of beta-blockers. Drugs that do strengthen muscle relaxants are volatile agents, aminoglycosides and magnesium.
+N An ACE inhibitor raises potassium and a loop or thiazide diuretic lowers it. In a patient on both, you cannot guess the value: measure it.
+
+@b12-p091a-2
+C Large goitre | It can push the trachea to one side or make it narrow, so the airway may close when the muscles relax.
+C Vocal cords cannot be seen at endoscopy | A strong sign that normal laryngoscopy will also fail.
+C Scheduled thyroidectomy | There is time to plan the safest method.
+L An awake patient holds the airway open with muscle tone and breathes alone. When we give an induction drug and a relaxant, both are lost. If the mask and the tube then fail, there is no oxygen. So the rule is: when difficulty is expected, do not remove the breathing before the airway is safe.
+L For the awake method, numb the nose, throat and larynx with lidocaine, give oxygen, and use only light sedation. Pass a thin flexible scope through the cords, slide the tube over it, confirm CO2, and only then give the anaesthetic.
+L Before surgery, a CT of the neck and chest shows how narrow the trachea is and if the goitre goes behind the sternum. Afterwards, watch for haematoma and vocal cord palsy.
+D A These manoeuvres help an unconscious patient whose tongue blocks the throat. They do not secure it for surgery.
+D B Standard intubation after induction is unsafe when the cords cannot be seen. It fits a normal airway.
+D C A laryngeal mask sits above the narrowing and may not ventilate. It fits rescue or short simple surgery.
+D D Rapid sequence induction stops her breathing quickly. It fits a full stomach with an expected easy airway.
+N Neck swelling and stridor after thyroidectomy means haematoma: open the wound at the bedside at once.
+
+@b12-p091a-3
+C Obese | The oxygen store in the lungs is small, so the saturation falls quickly.
+C Blunt neck trauma | Swelling or bleeding can distort the airway, and it may become worse each minute.
+C Cannot be intubated | The first plan has failed. Repeated attempts cause more swelling.
+C Difficult to ventilate | Oxygen is now the priority, not the tube.
+L Patients do not die because a tube is missing. They die because oxygen is missing. So after failed intubation, change the aim from "put in the tube" to "give oxygen".
+L Difficult airway guidelines move through four plans. Plan A: intubation. Plan B: a supraglottic airway, such as a laryngeal mask. Plan C: face mask with two people. Plan D: cut into the front of the neck.
+L The laryngeal mask is fast, needs no view of the cords, and can hold the patient while the surgeon prepares. If it fails and the saturation falls, do a cricothyroidotomy at once.
+D A Jaw thrust is useful for tongue obstruction and during mask ventilation. It does not give a stable airway after failed intubation.
+D B Intubation has already failed. Another try fits only if something changes, such as position, blade or operator.
+D D This is a way to intubate a patient with a full stomach. It does not help when intubation is impossible.
+D E It needs time, a clear view and a cooperative patient. It fits before induction, not in a crisis.
+N If the larynx itself may be broken (voice change, air under the skin), a laryngeal mask can fail or cause harm. Call the surgeon early.
+
+@b12-p089f
+L In the embryo, the spinal cord fills the whole canal. Later the bones grow faster than the cord, so the end of the cord seems to move up. In a newborn it is near L3, and in an adult it is near the disc between L1 and L2.
+L Below this level there is no solid cord, only loose nerve roots called the cauda equina. They float in the cerebrospinal fluid and usually move away from a needle. So a needle below L2 is much safer than one above it.
+L To find the level, feel the tops of both iliac crests. The line between them crosses the L4 spine or the L4-L5 space. From there, use L3-L4 or L4-L5 for a spinal anaesthetic or a lumbar puncture. In a child, choose L4-L5 or lower.
+D A Some normal adults have a cord that ends this high, but it is not the usual level. A needle placed here could hit the cord.
+D C L2-L3 is lower than in most adults. It is close to the level in a newborn, where the cord ends near L3.
+D D L3-L4 is a needle level, chosen because the cord has already ended. A cord ending here in an adult suggests a tethered cord.
+N Three levels to keep: cord ends L1-L2, needle at L3-L4 or L4-L5, dural sac ends S2.
+
+@b12-p088d
+C End-tidal CO2 suddenly falls to very low values (normal 35-45 mmHg) | The lungs are ventilated, but little CO2 reaches them.
+C Hypotension | The heart cannot push blood through the lungs, so output drops. This makes a simple disconnection less likely.
+C Sudden start | Points to a mechanical event, such as a clot, air or fat, not to a slow metabolic change.
+L CO2 needs three steps to reach the monitor: the cells make it, the blood carries it to the lungs, and breathing removes it. A sudden fall means that one step has stopped.
+L In embolism the second step stops. Part of the lung still receives air but no blood. This is dead space. Its gas contains no CO2 and dilutes the rest, so the end-tidal value falls. The arterial PaCO2 stays normal or rises, and the difference between them becomes wide.
+L The right ventricle meets a sudden high resistance and fails. Call for help, give 100% oxygen, and support the pressure. Do an echo in theatre. If air is the cause, flood the field with saline and lower the surgical site below the heart.
+D A Sepsis usually develops over hours, with fever and warm skin at first. It can lower CO2 late, through a low output.
+D B Malignant hyperthermia makes much more CO2, so the value rises. Look for rigidity and heat.
+D C Thyroid storm also raises metabolism and CO2, with fever, fast atrial fibrillation and agitation.
+N Low CO2 with low pressure: think embolism, severe bleeding or cardiac arrest. Low CO2 with normal pressure: check the circuit first.
+
+@b12-p092a
+C Soft palate, uvula, fauces and tonsillar pillars all visible | Nothing is hidden by the tongue, so there is much space in the mouth.
+L The Mallampati test compares the size of the tongue with the space in the mouth. A big tongue hides the structures behind it, and it will also block the view of the larynx during laryngoscopy.
+L Do it correctly: the patient sits up, head in a neutral position, mouth wide open, tongue fully out, and makes no sound. Saying "ah" lifts the palate and gives a class that is falsely good.
+L Remember what disappears, step by step. In I you see everything. In II the pillars are lost. In III only the soft palate and the base of the uvula remain. In IV even the soft palate is lost.
+L The test alone misses many difficult airways. Combine it with mouth opening (at least 3 fingers), thyromental distance (more than about 6 cm), neck movement and past problems.
+D B In class II the tonsillar pillars are hidden, but the uvula and fauces are still seen.
+D C In class III you see only the soft palate and the base of the uvula. Expect a harder laryngoscopy.
+D D In class IV only the hard palate is visible. Prepare for a difficult airway.
+N Do not confuse it with the Cormack-Lehane grade, which describes the view of the larynx during laryngoscopy.
+
+@b12-p092b
+C Obese | More soft tissue around the throat and a smaller oxygen store. She becomes hypoxic faster if intubation takes time.
+C Only the hard palate is seen | The tongue hides everything else: the highest class.
+L In this class the tongue fills the mouth. During laryngoscopy the blade must push the tongue away to show the larynx, and here there is little space to push it. So expect a poor view.
+L Obesity adds a second problem. Fat on the chest and abdomen presses the lungs, mostly when she lies flat. The store of oxygen is small, so the saturation can fall in 1-3 minutes without breathing.
+L Plan for both. Raise the head and shoulders until the ear is level with the sternal notch (ramped position). Pre-oxygenate with the head up, and give nasal oxygen during the attempt. Start with a video laryngoscope and keep a bougie and a laryngeal mask ready. If mask ventilation also looks difficult, choose awake intubation. Ask about sleep apnoea.
+D A Class I would show the soft palate, uvula, fauces and tonsillar pillars. It suggests an easy view.
+D B Class II would show the uvula and fauces, with only the pillars hidden behind the tongue.
+D C Class III still shows the soft palate and the base of the uvula. She shows neither.
+N Order from good to bad: pillars, uvula, soft palate, hard palate only. Classes III and IV are the warning classes.
+
+@b12-p088g
+L Prophylaxis is not treatment. The aim is to have a high level of antibiotic in the tissue at the moment when the knife opens the skin and bacteria can enter. Before the cut there is nothing to fight; hours after it, the bacteria are already fixed in the wound.
+L Cefazolin given into a vein reaches the tissue within minutes and has a half-life of about 2 hours. So a dose within 60 minutes before incision is high at the start and lasts for a usual operation. Induction is a practical moment, because the drip is ready and the team can check it.
+L Cefazolin is the common choice, because it covers skin staphylococci and streptococci. Add metronidazole for bowel surgery, to cover anaerobes. Stop within 24 hours: longer courses do not lower infection, but they increase resistance and Clostridioides difficile.
+D B Two hours early is too soon for cefazolin, because the level is already falling. It is acceptable only for slow infusions such as vancomycin.
+D C Three hours early leaves a low tissue level at incision. No standard prophylactic drug is timed this way.
+D D Timing matters: the infection rate rises when the dose is too early or after incision. Any time fits only treatment of an infection already present.
+N If a tourniquet is used, the whole dose must be in before it is inflated, or it cannot reach the limb.
+
+@b12-p089a
+L Surgery injures tissue. Damaged cells and white cells release cytokines, mainly interleukin-1, interleukin-6 and tumour necrosis factor. They raise the set point in the hypothalamus, so the temperature goes up without any infection. A bigger operation gives a bigger rise. It normally settles in 2-3 days.
+L So on day 1, examine the patient first. If he looks well and has a mild fever, no routine cultures or antibiotics are needed. Give paracetamol, get him to sit and walk, and look again.
+L Infection usually needs time to grow, so its fever comes later. But two infections can start in the first 24-48 hours: necrotising fasciitis from group A streptococcus or Clostridium, and leakage from the bowel. Severe pain, a fast pulse, low pressure or a wound with brown fluid means act now.
+D B Atelectasis is common on day 1 and older books blame it, but studies show no real link with fever. Suspect it with low oxygen and quiet lung bases.
+D C Deep vein thrombosis usually appears after about day 5, with a swollen, painful calf.
+D D Line infection needs days for bacteria to grow on the catheter. Think of it with fever and chills and a line in place for several days.
+N Older question banks may still mark atelectasis as the answer. Read the choices: if tissue injury is listed, choose it.
+
+@b12-p088a
+L The trachea leads to the lungs, and only the lungs give out CO2 breath after breath. The oesophagus leads to the stomach, which contains almost none. So CO2 that stays on the screen proves that the tube is in the airway.
+L "Sustained" is the important word. After mask ventilation or a fizzy drink, the stomach can contain a little CO2. It gives a few small waves that quickly disappear. Look for a steady curve for at least seven breaths.
+L Then check the depth. The carina divides into two bronchi, and the right one is wider and more vertical. A tube that is too deep goes to the right, so the left side is silent. Listen to both sides, and look at the mark at the teeth: usually about 21 cm in women and 23 cm in men.
+D B Tidal volume shows how much gas moves, but gas can also move into the stomach. It is useful later, to set the ventilator.
+D C Central venous pressure reflects the filling of the right heart. It says nothing about the tube.
+D D The ECG shows heart rhythm. It changes only late, when a wrong tube has already caused severe hypoxia.
+N Rule: "No trace, wrong place." If there is no CO2 curve, take the tube out and give oxygen by mask, unless you are sure that it is in place.
+
+@b12-p088b
+C Finger probe with two numbers on the display | One number is the oxygen saturation in per cent, the other is the pulse rate.
+L The probe sends two lights through the finger: red and infrared. Haemoglobin with oxygen absorbs more infrared, and haemoglobin without oxygen absorbs more red. The device compares them and looks only at the part that pulses, because that is arterial blood. The result is SpO2 (normal about 95-100%).
+L Know the limits. It needs a pulse, so cold hands, shock and movement give a poor signal. It shows oxygenation, not ventilation: a patient on oxygen can have a high CO2 and still show 98%.
+L Learn the dissociation curve. An SpO2 of 90% means a PaO2 of about 60 mmHg. Below this point the curve is steep, so a small further fall in PaO2 gives a large fall in saturation. That is why 90% is an alarm value.
+D B A capnometer has a sampling line or sensor on the breathing circuit and shows CO2 in mmHg, usually with a curve.
+D C A non-invasive pressure monitor has an inflatable cuff around the arm and shows systolic, diastolic and mean pressure.
+D D A nerve stimulator has two electrodes over a nerve, often the ulnar nerve at the wrist, and gives electric pulses to measure muscle block.
+N Carbon monoxide looks like oxygen to the device, so the reading is falsely normal. Use co-oximetry.
+
+@b12-p088c
+L Prepare for intubation in four groups: patient, position, equipment, drugs. The aim is to have a good view of the larynx and enough oxygen if the first try fails.
+L Pre-oxygenation replaces nitrogen in the lungs with oxygen. After about 3 minutes, a healthy adult can stay without breathing for several minutes. Position helps this: with the head up, the diaphragm moves down and the lungs hold more gas.
+L With the head of the bed down, the abdomen presses on the lungs, the oxygen store becomes smaller, and stomach contents can flow to the throat. That is why it is not part of normal preparation.
+L The equipment list: working light, tube of the correct size plus one smaller, tested cuff, syringe, suction, bag and mask, bougie, laryngeal mask and capnograph.
+D B Suction is standard. Blood, saliva or vomit can hide the larynx at any moment, so it must be on and within reach.
+D C Pre-oxygenation is standard for every patient. It gives time during apnoea, most of all in obesity, pregnancy and illness.
+D D Checking the light and cuff is standard. A failed light or a leaking cuff after induction can become an emergency.
+N One exception: if the patient vomits during induction, tilt the bed head down and suck the mouth clean, so the fluid runs out and not into the lungs.
+
+@b12-p092c
+L Warfarin blocks vitamin K recycling, so the liver makes less factor II, VII, IX and X. After the last tablet the liver needs several days to refill these factors, and factor II is the slowest, with a half-life of about 60-72 hours. This explains the 5 days.
+L Check the INR (international normalised ratio) the day before surgery. The target for most operations is 1.5 or less. If it is still high, a small oral dose of vitamin K helps.
+L Then ask: how dangerous is it to be without warfarin? Most patients with atrial fibrillation do not need any other drug in the gap. Patients with a mechanical mitral valve or a very recent clot may need heparin as a bridge. Restart warfarin 12-24 hours after surgery if the bleeding is controlled.
+D A Most blood pressure drugs continue up to the morning of surgery. Only ACE inhibitors and ARBs are often held for 24 hours.
+D B Inhalers keep the airways open and must continue, also on the day of surgery. Stopping them raises the risk of bronchospasm.
+D D Antibiotics for an infection continue, and a preventive dose is given just before incision. There is no reason to stop days before.
+N Also stopped early: clopidogrel 5 days, ticagrelor 3-5 days, prasugrel 7 days, and SGLT2 inhibitors 3-4 days.
+
+@b12-p093a
+C HR 120 and BP 88/45 after a crash | Shock, probably from bleeding. Tissues get too little oxygen and make lactic acid.
+C pH 7.21 (normal 7.35-7.45) | Clear acidosis.
+C HCO3 15 (normal 22-26 mEq/L) and BE -9 (normal -2 to +2) | Low base: the cause is metabolic.
+C PaCO2 35 (normal 35-45 mmHg) | Not high, so the lungs did not cause it. But it should be lower, to compensate.
+C PaO2 201 on FiO2 0.35 | High because he receives extra oxygen. There is no hypoxia.
+L Go in order. The pH is low: acidosis. HCO3 is low and PaCO2 is not high: metabolic.
+L Check compensation with the Winter formula: 1.5 x 15 + 8 = 30.5 ± 2. The measured value is 35, so he does not breathe out enough CO2. In a trauma patient, look for chest injury, sedatives, head injury or wrong ventilator settings.
+L Check oxygen with the ratio PaO2 / FiO2 = 201 / 0.35 = about 574. Normal is above about 400, so the lungs transfer oxygen well.
+L Treat the cause: stop the bleeding and give blood early. Bicarbonate does not repair poor perfusion.
+D A Metabolic alkalosis needs high pH and high HCO3, as after vomiting. Hypoxia would need a low PaO2.
+D C Respiratory alkalosis has high pH with low PaCO2, as in panic or early embolism.
+D D Respiratory acidosis needs a high PaCO2, as in opioid overdose, and a PaO2 of 201 is not hypoxia.
+N Follow lactate and base excess: when they improve, resuscitation is working.
+V Base excess | -9 | -2 to +2 mEq/L | Low
+
+@b12-p093b
+C pH 7.1 (normal 7.35-7.45) | Severe acidosis. The heart and vessels work poorly at this level.
+C HCO3 8 (normal 22-26 mEq/L) | Very low, so the main cause is metabolic.
+C PaCO2 35 (normal 35-45 mmHg) | It looks normal, but with this bicarbonate it is much too high.
+C PaO2 50 on room air (normal 80-100 mmHg), SaO2 85% (normal 95-100%) | Clear hypoxaemia. It must be part of the answer.
+L First name the acid-base problem: low pH plus low HCO3 is metabolic acidosis. Then read the oxygen as a separate step. A PaO2 below 60 on room air is a serious problem, so the complete description has both parts.
+L Now test the breathing with the Winter formula: 1.5 x 8 + 8 = 20 ± 2. The patient should breathe hard and bring PaCO2 to about 20. It is 35, so the breathing is failing. Tired muscles, lung disease or sedation can be the reason.
+L So he needs oxygen now, probably ventilation, and treatment of the cause: shock, sepsis, ketoacidosis or poison. If you intubate, keep a high breathing rate, or the pH will fall even more.
+D A This names only half of the problem. It would be complete if the PaO2 were about 90.
+D B Pure respiratory acidosis has a PaCO2 above 45, with normal or high HCO3, as in opioid overdose.
+D C Respiratory alkalosis has a high pH and a low PaCO2, for example in panic.
+N Trap: a "normal" PaCO2 in severe metabolic acidosis is not normal. It is a warning of respiratory failure.
+
+@b12-p094c
+C Thin insulated needle with an electric wire | Current leaves only at the tip, so it shows how near the nerve is.
+C Extension tube for injection | One person holds the needle still while another injects the local anaesthetic.
+L A nerve block puts local anaesthetic around a nerve or plexus, not into it. The drug blocks sodium channels, so pain signals cannot travel. The needle must be close to the nerve but not inside it.
+L Two methods find the place. With a nerve stimulator, a small current makes the muscle twitch. A twitch at about 0.3-0.5 mA means the tip is close enough. A twitch below about 0.2 mA suggests that it may be inside the nerve, so pull back. With ultrasound you see the needle, the nerve and the spread of the drug.
+L The short, less sharp bevel tends to push nerve fibres away instead of cutting them. Always aspirate before injecting, and inject in small portions, because drug in a blood vessel can cause seizures and cardiac arrest. The antidote is lipid emulsion.
+D A A spinal needle is long, very thin and has a stylet inside. It has no wire and no tubing.
+D B A Tuohy needle is thicker, has a curved blunt tip and centimetre marks, and often small wings.
+D D "Epidural needle" is another name for the Tuohy type. A catheter passes through it, and it is not insulated.
+N Early signs of local anaesthetic toxicity: numbness around the mouth, metallic taste, ringing in the ears.
+
+@b12-p094d
+C Curved, blunt tip | It turns the catheter along the epidural space and is less likely to pierce the dura.
+C Centimetre marks on the shaft | They show how deep the space is, so you know how much catheter to leave inside.
+L The epidural space lies between the ligamentum flavum and the dura. It contains fat and veins, not fluid. So nothing flows out when you arrive there, and you need another sign.
+L That sign is loss of resistance. You push gently on a syringe of saline while the needle moves. The ligament is firm, so the plunger does not move. When the tip enters the space, the resistance suddenly disappears.
+L A catheter then stays for hours or days. This is why an epidural is good for labour and for pain relief after major surgery. A small test dose shows if the catheter is in a vessel (fast pulse) or in the spinal fluid (fast numb legs).
+D A A spinal needle is thin and straight, with a sharp or pencil-point tip. Clear fluid at its hub confirms the position.
+D C A nerve block needle is insulated and connected to a wire and tubing. It is used away from the spine.
+D D A leg block uses the same insulated type, only longer. It has no curved tip for a catheter in the epidural space.
+N If this large needle pierces the dura, a headache follows in many patients. It is worse when sitting and better when lying flat.
+
+@b12-p095e
+L A patient who wakes up feels pain before he can explain it. The brain is still under the effect of the anaesthetic, so he answers with shouting, pulling at tubes and trying to get up. After surgery almost everyone has a reason for pain, so it is the most common cause.
+L Common does not mean first to check. Hypoxia and high CO2 can also make a patient restless, and they kill within minutes. So look in this order: airway, breathing, SpO2, pulse and pressure. Then glucose, bladder and temperature. Then treat pain.
+L Treat pain with small intravenous doses of an opioid, repeated until he is comfortable, plus paracetamol. Do not give a sedative to a restless patient before you have checked his oxygen. It can stop the breathing that keeps him alive.
+D B Hypoxaemia is the most dangerous cause, but not the most frequent. It would be the answer with SpO2 85% or blue lips, or if asked what to exclude first.
+D C A full bladder is common after spinal anaesthesia or much fluid. Look for a swelling above the pubis.
+D D Residual block gives weak, jerky movements, shallow breathing and an anxious patient who cannot lift the head for 5 seconds.
+N Exam wording: "most common cause" is pain; "first thing to exclude" is hypoxaemia.
+
+@b12-p095a
+L Blood pressure = cardiac output x vascular resistance. Anaesthetic drugs lower both. Propofol and volatile gases relax the vessels, weaken the heart muscle and reduce the reflex that would raise the pulse. So a fall in pressure after induction is expected, and it is larger in old, dry or sick patients.
+L The timing helps to find the cause. Just after induction, before the incision, it is the drugs. After the incision, think of bleeding. A few minutes after an antibiotic or relaxant, think of allergy. After a spinal, the sympathetic block opens the vessels.
+L Act at the same time as you think. Reduce the gas, give a fluid bolus, raise the legs, and give a vasopressor: phenylephrine if the pulse is fast, ephedrine if it is slow. Try to keep the mean pressure at or above 65 mmHg.
+D B Tubocurarine released histamine and blocked ganglia, so it lowered the pressure. It is an old drug, no longer used; modern relaxants rarely do this.
+D C A cardiac event is serious but less common. Think of it with ST changes, a new arrhythmia or known heart disease.
+D D Anaphylaxis is rare. It comes with rash, bronchospasm and a fast pulse soon after a drug, and it needs adrenaline.
+N Low pressure that does not answer to fluid and vasopressors is not "only the anaesthetic". Look again for bleeding, allergy and the heart.
+
+@b12-p095f
+L In an awake person, the muscles of the tongue and throat keep the airway open. In coma, deep sleep or anaesthesia they relax. When he lies on his back, gravity pulls the tongue and the soft palate against the throat wall.
+L Partial obstruction gives snoring. Complete obstruction gives no sound: the chest pulls in while the abdomen goes out, and no air is felt at the mouth. So listen, look and feel.
+L The tongue is attached to the lower jaw, so lifting the jaw is the treatment. If that is not enough, use an oropharyngeal airway when there is no gag reflex, or a nasopharyngeal airway when the reflex is present. Measure the oral one from the corner of the mouth to the angle of the jaw. Suck out blood and vomit.
+D B Laryngeal spasm is a reflex closure of the cords in light anaesthesia, mostly at extubation. It gives stridor, and jaw lift alone may not open it.
+D C Bronchospasm is in the lower airways, so it is not upper obstruction. It gives wheeze and long expiration.
+D D Pharyngeal oedema fits anaphylaxis, burns, angioedema or infection, with swelling, voice change or drooling.
+N Do not put a nasopharyngeal airway in a patient with signs of skull base fracture, such as black eyes or clear fluid from the nose.
+
+@b12-p095d
+L Think of high pressure during surgery in three groups. Stimulus: the anaesthetic or the pain relief is too light. Gas problem: high CO2 or low oxygen. Patient problem: known hypertension, full bladder, high intracranial pressure, or rarely a hormone tumour. The first group is by far the largest.
+L High CO2 raises the pressure because it stimulates the sympathetic system. It is easy to exclude: look at the capnograph. Low oxygen does the same early, and later the pressure falls.
+L A practical test is to give a small dose of a fast opioid or more anaesthetic. If the pressure settles, the cause was the stimulus. If it does not, check the bladder, a tourniquet that has been inflated for a long time, a wrong cuff size, and drugs such as adrenaline given by the surgeon.
+D B Hypercapnia raises pressure, but less often. It would be the answer if the end-tidal CO2 were high, for example 60 mmHg (normal 35-45), with warm, red skin.
+D C A full bladder is possible in long surgery without a catheter. The lower abdomen is swollen and the pressure settles after drainage.
+D D Pheochromocytoma is very rare. Expect sudden attacks of very high pressure, headache, sweating and palpitations, often when the adrenal gland is touched.
+N In known pheochromocytoma, give an alpha-blocker for 1-2 weeks before surgery, and a beta-blocker only after it.
+
+@b12-p095c
+L Under anaesthesia the patient cannot shiver and the skin vessels open. Warm blood moves from the centre of the body to the skin, and heat is lost to the cold room. A core temperature below 36 °C is hypothermia, and it can happen in the first hour.
+L Enzymes work slowly when they are cold. The liver breaks down propofol and muscle relaxants more slowly, and volatile gases dissolve better in cold blood. So the effect is longer and the patient wakes late.
+L The same idea explains other harms. Clotting enzymes and platelets work badly, so he bleeds more. Skin vessels close, less oxygen reaches the wound, and infection increases. On waking, he shivers, which can greatly increase oxygen use and stress the heart.
+L Prevent it: warm the patient before induction, use a forced-air blanket, warm the fluids, and measure the temperature.
+D A Marked cooling depresses the heart, so the typical effect is low pressure. Some rise may occur with shivering after waking, but it is not the classic complication.
+D C Deeper hypothermia slows the pacemaker and causes bradycardia. A fast pulse fits fever, pain or bleeding.
+D D Nausea is linked to female sex, non-smoking, past nausea or motion sickness, and opioids, not to low temperature.
+N In trauma, remember the lethal triad: hypothermia, acidosis and coagulopathy. Each one makes the others worse.
+
+@b12-p094b
+L The value on the screen at the end of a breath comes from alveolar gas. The alveoli are in balance with the blood, so end-tidal CO2 follows arterial CO2. In healthy lungs it is about 2-5 mmHg lower.
+L If the CO2 production is constant, only breathing changes the value. Breathe twice as much, and CO2 falls to about half. Breathe less, and it rises. This is why it shows how adequate ventilation is.
+L Two conditions break this simple link. When cardiac output is low, less CO2 reaches the lungs and the value falls, although the ventilator has not changed. In lung disease or embolism, dead space makes the difference from arterial CO2 larger, so take a blood gas.
+D B It is the best confirmation of a tracheal tube: steady waves mean trachea, no waves mean oesophagus until proven otherwise.
+D C The normal range is 35-45 mmHg. A value of 45-50 is mild hypoventilation, as seen after too much opioid.
+D D Hyperventilation washes CO2 out, so the value falls. A rise means too little ventilation, more production (fever, malignant hyperthermia) or CO2 absorbed during laparoscopy.
+N During CPR (cardiopulmonary resuscitation), a value below 10 mmHg means poor compressions. A sudden jump to 35-40 suggests that the heart has started again.
+
+@b12-p095b
+L The larynx protects the lungs. When blood, saliva or a tube touches it, sensory fibres of the superior laryngeal nerve start a reflex, and the recurrent laryngeal nerve closes the cords. In a deep sleep the reflex is off. In a fully awake person it is controlled. In between, it can stay on and block the airway.
+L This explains the risk factors: a young child, light anaesthesia, surgery in the throat (tonsils, adenoids), a cold in the last weeks, and parents who smoke.
+L It also explains prevention. Clean the throat under vision before the tube comes out, avoid touching the patient during the light phase, and extubate either deep or awake. Lidocaine into a vein can lower the risk.
+D A Children have it several times more often than adults, because their reflexes are stronger and their larynx is narrower.
+D C Bronchodilators relax the smooth muscle of the bronchi. The cords are moved by skeletal muscle, so salbutamol does not open them. It suits wheeze in asthma.
+D D It can occur at both times, but extubation is more typical. At intubation a relaxant usually paralyses the cords.
+N Order of treatment: remove the stimulus, 100% oxygen with CPAP, jaw thrust, propofol, suxamethonium.
+
+@b12-p094a
+L Three different words are often mixed up. SaO2 is the true saturation measured in an arterial sample. SpO2 is the same thing estimated through the skin. PaO2 is the pressure of oxygen dissolved in plasma. The probe gives the second one only.
+L Why does this matter? On the flat upper part of the dissociation curve, very different pressures give the same saturation. A PaO2 of 100 and a PaO2 of 400 mmHg both show about 98-100%. So a patient on high oxygen can lose much lung function before the number falls.
+L Useful pairs: saturation 90% is about PaO2 60, saturation 75% is about PaO2 40 (mixed venous blood). The probe is accurate to about 2-3% between 70 and 100%. Dark skin can make it read a little too high.
+D A It is required for every anaesthetic. The ASA (American Society of Anesthesiologists) standards include it in the evaluation of oxygenation.
+D C It counts the pulse and may show an irregular one, but it cannot name the rhythm. For that you need an ECG.
+D D Only an arterial blood gas measures PaO2. The probe reads the colour of haemoglobin, not the pressure of the gas.
+N Methaemoglobin (after benzocaine, dapsone or prilocaine) pulls the reading to about 85%, and oxygen does not improve it. Treat with methylene blue, but not in G6PD deficiency.
+
+@b12-p096a
+L After intubation, ask two separate questions. Is the tube in the trachea or in the oesophagus? CO2 on the capnograph answers this. Is it at the right depth? Breath sounds on both sides answer this. You need both methods.
+L The correct place for the tip is the middle of the trachea, about 3-5 cm above the carina. The tip moves with the head: chin down pushes it deeper, chin up pulls it out. So check again after every change of position.
+L The cuff has its own rule. Keep its pressure at about 20-30 cmH2O. If it is lower, gas and saliva leak. If it is higher, it stops the blood flow in the tracheal wall and can cause ulcers and later a narrow trachea.
+D A The cuff seals the space around the tube. Tape or a tie fixes it. The statement would be right for the tape.
+D B Position alone is not the main reason to choose it. The main reasons are aspiration risk and controlled ventilation, although it is also the usual choice for prone surgery.
+D C Insertion is guided by laryngoscopy. An X-ray is taken later, in the ICU, to check the depth.
+N Sounds on the right only: the tube is too deep. Release the cuff, pull back 1-2 cm, and listen again.
+K "Airway of choice in unusual patient positions" is defensible: a tracheal tube is the standard for prone or lateral surgery. The marked answer is still the best one; consider rewording that choice.
+
+@b12-p096b
+L Bag-mask ventilation gives oxygen to a patient who does not breathe enough. It needs no laryngoscope and can start in seconds, so it is the first step in cardiac arrest and respiratory failure. It keeps the patient alive while others prepare a tube.
+L The difficult part is the seal. Use the "C-E" grip: thumb and index finger make a C on the mask, and the other three fingers make an E under the jaw. Lift the face into the mask; do not push the mask down. With two people, one holds with both hands and the other presses the bag.
+L Press gently, about 1 second for each breath, until you see the chest rise. Large or fast breaths push air into the stomach, and this causes vomiting. In an adult, 10-12 breaths a minute are enough if there is a pulse.
+D B It must be ready in both places, and also on the wards and in ambulances. Airway emergencies happen everywhere.
+D C The mask itself has no valves. The bag system has a one-way patient valve and an inlet valve, so expired gas does not return.
+D D It gives no protection and can fill the stomach with air. Only a cuffed tube in the trachea protects well.
+N Expect difficult mask ventilation with a beard, obesity, no teeth, age over 55 or snoring.
+
+@b12-p096c
+L A laryngeal mask is a tube with a soft oval cuff. The cuff lies in the lower throat, around the entrance of the larynx, and its tip rests on the upper oesophagus. It stays above the vocal cords, so nothing blocks the way from the throat into the trachea.
+L If stomach contents come up, they can enter the bowl of the mask and then the lungs. High pressure is also a problem: above about 20 cmH2O gas leaks and fills the stomach. So choose fasted patients, short surgery and normal lungs.
+L Its strengths are speed and simplicity. It goes in without seeing the cords, causes less cough and sore throat, and needs no muscle relaxant. Newer types have a second channel to drain the stomach, which lowers the risk but does not remove it.
+D A A full stomach is the main reason to avoid it. Use rapid sequence induction with a cuffed tube.
+D B It is pushed blindly along the hard palate until it stops. A laryngoscope is needed for a tracheal tube.
+D D In head and neck surgery the surgeon works near the airway, and the mask can move. A fixed, reinforced or nasal tube is usual.
+N Contraindications to learn: full stomach, severe reflux, late pregnancy, bowel obstruction, stiff lungs and very limited mouth opening.
+
+@b4-p099e
+L A normal mammogram presses the breast and makes one flat picture. All layers lie on top of each other. In a dense breast, normal white gland tissue can hide a white cancer, or two normal shadows can cross and look like a mass.
+L Tomosynthesis solves this. The X-ray tube moves in an arc and takes many low-dose pictures. The computer builds thin slices, about 1 mm each, so the doctor can scroll through the breast. A hidden mass becomes visible, and a false shadow disappears.
+L The flat picture is still useful. It shows groups of calcifications in one view and allows comparison with old films. So the two are read together. The flat picture can be a separate exposure, or the computer can make it from the slices, which lowers the radiation dose.
+D A Slices alone make it harder to see the pattern of calcifications and to compare with earlier years, so they are normally read with a flat picture.
+D C Computer-aided detection is software that marks suspicious places on an ordinary picture. It adds no depth.
+D D Contrast mammography uses iodine in a vein to show areas with new vessels. It shows blood supply, not slices.
+N The benefits are fewer unnecessary recalls and more invasive cancers found. It still can miss cancer, so a suspicious lump needs a biopsy even with a normal picture.
+
+@b4-p097d
+C 23-year-old with a breast mass | At this age, most lumps are fibroadenomas. Cancer is rare but possible.
+C Irregular posterior border | A benign lump pushes tissue away and has a smooth edge. An irregular edge suggests growth into the tissue.
+L Size worries patients, but the edge matters more. A fibroadenoma grows inside a thin covering, so it is oval, smooth and well defined. A cancer sends cells between the normal tissue, and the border becomes irregular, spiky or unclear.
+L A small lump with a bad border therefore needs a tissue answer, but a small smooth lump can wait. In practice, a core needle biopsy comes first, and then surgery if it shows cancer, atypia, a phyllodes tumour, or a result that does not match the picture.
+L A smooth fibroadenoma is removed when it is larger than about 3 cm, grows, hurts, changes the shape of the breast, or worries the patient.
+D A Small and smooth is the typical safe pattern. Ultrasound and follow-up are enough. Surgery would fit if it grew quickly.
+D C Several similar smooth lumps are usually multiple fibroadenomas. Removing all of them leaves many scars. One that looks different needs a biopsy.
+D D The place behind the areola does not show danger. It would matter with bloody discharge or a pulled-in nipple.
+N Ultrasound signs that need a biopsy: irregular border, taller than wide, dark shadow behind the mass.
+K Irregular margins need core biopsy first; "surgical removal" as the direct step is not modern practice. It is still the best of the listed choices.
+
+@b4-p094d
+C 25 years old | Breast tissue is dense, so ultrasound sees better than a mammogram.
+C Mother had breast cancer | Her risk is higher than average. The mother's age at diagnosis is important to ask.
+C Soft, mobile 2 cm lump | These are benign features, but an examination alone cannot exclude cancer.
+L Every breast lump goes through triple assessment: examination, imaging, and tissue if needed. She has been examined, so imaging is next. In a woman under about 30, that means ultrasound.
+L The ultrasound decides what follows. A simple cyst has clear fluid and thin walls: reassure her. A smooth, oval, solid lump is probably a fibroadenoma: follow it or take a biopsy. An irregular lump needs a core biopsy now.
+L Family history changes two things. It makes the doctor ready to take a biopsy earlier, and it leads to genetic counselling. It does not change the first imaging test for this lump.
+D A Dense tissue hides lesions on a mammogram at 25, and CT has no role in a breast lump. A mammogram first fits a woman of 40 or more.
+D C A biopsy before any imaging may be unnecessary, for example in a cyst. It comes next if the lump looks solid and suspicious.
+D D A gene test tells the future risk, not what this lump is. It would fit a visit about risk without a lump.
+N Ask about breast and ovarian cancer on both sides of the family. The BRCA gene can come from the father too.
+
+@b4-p094c
+C 25 years old | Young breasts contain much gland tissue and little fat. This decides the test.
+C No family history | Average risk.
+C Mobile, well-circumscribed lump | It moves freely and has a clear edge, as in a fibroadenoma.
+L On a mammogram, gland tissue is white and cancer is also white. In a young dense breast it is like looking for a snowball in snow. With age the glands are replaced by fat, which is dark, and lesions become easy to see. So mammography works better after about 40.
+L Ultrasound does not have this problem. It also answers the first important question: is the lump fluid or solid? It uses no radiation and can guide a needle.
+L A fibroadenoma appears oval, wider than tall, with a smooth edge and even grey inside. With this picture in a woman of 25, follow-up is usually enough. She should come back if it grows.
+D B A mammogram has low sensitivity in dense breasts and uses radiation. It is the first test from about 40, or is added when cancer is strongly suspected.
+D C MRI is very sensitive but gives many false alarms and is expensive. It fits screening of BRCA carriers.
+D D A biopsy is not imaging. It follows when the ultrasound shows a solid lump with suspicious or unclear features.
+N Ages to remember: under 30 ultrasound; 40 or more diagnostic mammogram plus ultrasound; 30-39 either, usually ultrasound first.
+
+@b4-p098c
+C 10 days post-partum | The ducts are full of milk, and new nipple cracks let bacteria in.
+C Breast pain and redness | Inflammation of the breast. An abscess can hide below the skin.
+L When milk does not flow out, it stays in the ducts and irritates the tissue. Bacteria, mostly Staphylococcus aureus from the skin or the baby's mouth, enter through a crack and multiply in the milk. The result is a red, hot, painful area, often with fever.
+L The most important question is whether there is pus. Antibiotics treat infected tissue but hardly reach the centre of an abscess. The examination can miss deep pus in a swollen breast, so ultrasound is very useful.
+L Without pus: give an antibiotic for staphylococcus, such as flucloxacillin or cephalexin, plus ibuprofen and cold packs, and continue feeding. With pus: remove it with a needle under ultrasound and repeat if necessary. Cut and drain when the skin is thin or the needle fails.
+D A Untreated infection can become an abscess or sepsis. Going home without drugs fits only simple breast fullness without infection.
+D C A core (Trucut) biopsy is for a suspected tumour. It would fit redness that remains after full antibiotic treatment.
+D D Stopping feeding leaves more milk inside and makes the problem worse. The milk is safe for a healthy baby.
+N Review after 24-48 hours of antibiotics. If she is not better, look again for an abscess or resistant bacteria (MRSA).
+
+@b4-p095a
+C Breastfeeding | Milk in the ducts and small nipple cracks are the usual start.
+C Swollen, tender, red breast | The signs of acute inflammation.
+C Stopped feeding because of pain | Milk now stays inside, and this feeds the infection.
+L Follow the circle: pain stops the feeding, milk collects, the pressure rises, bacteria grow, and the pain becomes worse. Treatment must break this circle. So emptying the breast is as important as the antibiotic.
+L Advise her to feed or to express milk by hand or pump at the normal rate, without strong massage. Give pain relief, and check how the baby takes the nipple. Add flucloxacillin if she has fever, a crack that looks infected, or no improvement in 12-24 hours. Use clindamycin if she has a serious penicillin allergy.
+L Then look for an abscess: a soft, moving, very painful lump, or fever that continues.
+D B Tuberculosis is slow. Expect weeks or months, a painless lump or sinus that drains, and enlarged nodes, in a woman from an area where it is common.
+D C An intraductal papilloma causes bloody discharge from one duct, without redness, heat or fever.
+D D Inflammatory cancer also makes the breast red and swollen, with skin like orange peel. It usually has no fever and does not improve with antibiotics.
+N Safety rule: a red breast that is not clearly better after 1-2 weeks of correct treatment needs imaging and a biopsy.
+
+@b4-p096c
+C 32 years old | She is old enough for both tests: MRI starts at about 25 and mammography at about 30.
+C BRCA2 carrier | Her lifetime risk of breast cancer is about 45-70%, against about 12% in other women.
+C Strong family history | This fits the gene and supports intensive screening.
+L BRCA genes make proteins that repair breaks in DNA. If one copy is faulty from birth and the second is lost in a breast cell, mistakes collect and cancer can start, often at a young age.
+L So screening must start early, when the breast is still dense. A mammogram alone misses many cancers in dense tissue. MRI with contrast shows the new vessels of a tumour, so density matters less. The mammogram still adds something: it shows tiny calcifications of early ductal cancer that MRI can miss. Many centres alternate the two every 6 months.
+L Also discuss prevention: removal of both breasts, removal of ovaries and tubes after she has had her children, and tamoxifen.
+D B CT gives much radiation and shows small breast lesions badly. It is used to stage a known advanced cancer.
+D C Ultrasound finds fewer cancers than MRI in carriers. It is a second choice when MRI is not possible.
+D D Two mammograms a year add radiation but keep the same weakness in dense tissue. No standard programme uses this for her.
+N BRCA2 is also linked to ovarian, pancreatic, prostate and male breast cancer, so relatives need testing.
+
+@b4-p096b
+C 32 years old | Average-risk women do not start screening yet, but high-risk women do.
+C Strong family history | It can place her in the high-risk group even without a known gene fault.
+C Asks about screening | She has no symptoms. A lump would need diagnostic tests instead.
+L First calculate the risk. A model such as Tyrer-Cuzick uses the relatives, their ages and her own history. A lifetime risk of 20% or more means high risk. Chest radiotherapy between 10 and 30 years of age also puts a woman in this group.
+L High risk changes two things: the starting age is earlier, and MRI is added. MRI finds the most cancers in dense young breasts, and the mammogram finds calcifications. Together they miss less than either alone.
+L Tell her the price of MRI: more false alarms, more biopsies, and a contrast injection each year. Offer genetic counselling. The result can also help her sisters and cousins.
+D A Mammograms every 6 months do not correct the poor view in dense tissue. This plan is not standard for any risk group.
+D B Ultrasound adds a little to a mammogram, but less than MRI. Choose it when she cannot have MRI, for example with some pacemakers.
+D D CT is not a screening test for the breast. The radiation is high and small cancers are missed.
+N A common rule for relatives: start screening about 10 years before the age at which the youngest relative was diagnosed, but usually not before 30 for mammograms.
+
+@b4-p094a
+C 39 years old | Papilloma is most common at about 30-50 years.
+C Bloody discharge from one duct | One duct means one local lesion inside it. Hormone problems affect many ducts on both sides.
+C No palpable mass | The lesion is very small. This also makes invasive cancer less likely, but does not exclude it.
+L A papilloma is a small finger-like growth on the wall of a large duct, near the nipple. It has a thin stalk with a vessel inside. The stalk can twist or tear, so blood mixes with the duct fluid and comes out by itself.
+L Pressing one point near the areola often brings out the drop and shows which duct is ill. Ultrasound behind the areola may show a wide duct with a small solid lesion. At 39, a mammogram is added to look for calcifications.
+L Because early duct cancer can look the same, the lesion needs a tissue diagnosis. Removing the one duct (microdochectomy) stops the bleeding and gives the full histology.
+D A Mastitis has pain, heat, redness and often fever, usually in a breastfeeding woman. Discharge, if present, is pus.
+D B Tuberculosis is rare and slow, with a lump, a draining sinus and enlarged armpit nodes.
+D D Duct ectasia gives thick green, brown or creamy discharge, often from several ducts, in older women and smokers.
+N Most frequent cause of bloody discharge from one duct: papilloma. Most important to exclude: ductal carcinoma in situ.
+
+@b4-p093a
+C Firm 2×3 cm mass for 3 months | A lump that stays needs full triple assessment.
+C Peau d'orange | Tumour cells block the small lymph vessels of the skin. The skin swells, but the hair follicles stay fixed, so it looks like orange peel.
+C Right breast is normal | Normal to the hand only. A small second cancer cannot be felt.
+L The findings already suggest cancer, so why not take a biopsy at once? Because a needle causes bleeding and swelling, and these can hide or change the picture. Imaging first shows the real size, other lesions in the same breast, and calcifications. It also shows the best place for the needle.
+L Both breasts are examined because a woman with one breast cancer has a higher chance of another one on the other side. Comparing both sides also makes small differences visible.
+L Next come ultrasound of the breast and armpit, a core biopsy with ER, PR and HER2, then staging. Skin changes mean locally advanced disease, so drug treatment usually comes before surgery.
+D A One side only can miss a hidden cancer in the other breast and gives no comparison. A single side may fit a short follow-up of a known lesion.
+D C The biopsy is necessary, but it is the step after imaging. It would be right if the pictures were already done.
+D D MRI helps later, for example with lobular cancer, dense breasts or cancer in a node with an unknown source.
+N Skin oedema or ulcer is T4b. Inflammatory cancer is T4d. Both are at least stage III.
+
+@b4-p095d
+C 40-year-old, screening | She has no symptoms. The aim is to see as much breast tissue as possible with few pictures.
+L A breast is a three-dimensional organ, and one flat picture cannot show where a lesion is. Two views from different directions solve this. If a shadow is seen in both views, it is probably real. If it is seen in one only, it may be crossed normal tissue.
+L The mediolateral oblique view (MLO) is taken at an angle, along the chest muscle. It shows the most tissue, including the upper outer part and the tail in the armpit, where many cancers grow. It tells you if the lesion is high or low.
+L The craniocaudal view (CC) is taken from above. It tells you if the lesion is on the inner or outer side. The breast is pressed in both views, to make it thin, reduce the dose and stop movement.
+D B The XL view is an exaggerated craniocaudal view for tissue far to the outer side. It is an extra picture for a lesion there.
+D C One view misses some cancers and cannot give the exact place. Two views are the standard.
+D D Compression is used in every picture. "Spot compression" is an extra view of one doubtful area after recall.
+N In a good MLO view, the chest muscle is visible down to the level of the nipple.
+
+@b4-p098d
+C 45 years old | The risk of cancer rises with age, so no lump should be ignored.
+C Complains of a breast mass | This is a symptom. She needs a diagnostic pathway, not screening.
+L The first step for any symptom is to talk and to examine, because the answers choose the tests. Ask how long the lump has been there, if it changes with the period, and about pain, discharge, skin changes, pregnancy, hormones, past biopsies and family history.
+L Then examine. Look with her arms down, up, and on the hips. Feel all four quadrants, the area behind the nipple, and the nodes in both armpits and above the clavicle. Note size, edge, hardness, and whether the lump is fixed to skin or muscle.
+L Now imaging is useful, because the radiologist knows where to look. At 45 this means a diagnostic mammogram plus ultrasound, and then a core biopsy of anything suspicious.
+D A This is the next step after examination. At 45 it is the correct first imaging test.
+D C A biopsy before examination and imaging can miss the target and change the later pictures. It is the third step.
+D D MRI is not a first test for a lump. It fits screening of gene carriers or checking the size of a known lobular cancer.
+N Words matter: "first thing to do" is history and examination, "first imaging" depends on age, "best test to confirm" is core needle biopsy.
+
+@b4-p100a
+C 51 years old and menopausal | The glands are replaced by fat, so a mammogram shows lesions well. The cancer risk is higher at this age.
+C Breast lump | A symptom, so she needs diagnostic pictures, not the screening programme.
+C Painful | Pain is more common in benign disease, but it does not exclude cancer.
+L The words "screening" and "diagnostic" describe the reason, not the machine. Screening is for women without symptoms: two standard views, and a doctor reads them later. Diagnostic is for a problem: a marker shows the place of the lump, extra close views are taken, a radiologist is involved, and ultrasound follows on the same visit.
+L In a woman after menopause, a new lump is suspicious until proven otherwise. Fibroadenomas shrink and cysts become rare without oestrogen, unless she takes hormone therapy. So continue to a core biopsy if there is a solid lesion.
+L A normal mammogram does not end the search. About 10-15% of cancers that can be felt are not visible on it.
+D A Screening views fit a healthy woman without complaints. With a lump, they can miss it and delay the diagnosis.
+D B Ultrasound alone is the first test under 30 and in pregnancy. Here it is added to the mammogram.
+D D MRI fits women with a very high risk, implants that may be broken, or unclear results.
+N A clinically suspicious lump needs a biopsy even when all pictures are normal.
+
+@b4-p094b
+C 52 years old | The breast is mostly fat now, and the risk of cancer is higher.
+C 2-3 cm lump in the upper outer quadrant | This part has the most gland tissue, so about half of all cancers start here.
+C Present for 2 months | It has not gone away with a cycle, so it is a real mass.
+C No axillary nodes | Good, but small deposits in a node cannot be felt. Ultrasound of the armpit is still needed.
+L Each test has its own job. The mammogram looks at the whole breast and the other side, and shows calcifications and spiky masses. Ultrasound looks at one place, tells solid from fluid, and guides the needle. So over 40 they are used together, with the mammogram first.
+L If the result is BI-RADS 4 or 5 (breast imaging score for suspicious lesions), a core needle biopsy follows. It gives the type, the grade, and the ER, PR and HER2 status.
+L If this were cancer of 2-3 cm without nodes, it would be T2 N0, stage II. Surgery with sentinel node biopsy, or drugs first, would then be discussed.
+D A A chest X-ray does not show breast lesions. It may be used to look for lung disease in a known cancer.
+D C Ultrasound alone can miss calcifications. It is enough as the first test in a woman under 30.
+D D MRI is an extra test. It helps with lobular cancer, very dense breasts or a hidden primary.
+N Tumour size in TNM: T1 up to 2 cm, T2 more than 2 to 5 cm, T3 more than 5 cm, T4 skin or chest wall.
+
+@b4-p093d
+C Hard, fixed 5 cm mass | A large tumour attached to deeper tissue. Size is a prognostic factor, but the nodes tell more.
+C FNA shows carcinoma | Fine needle aspiration (FNA) proves malignant cells, but it cannot show if the cancer is invasive.
+L Prognosis means the likely course of the disease. A breast cancer kills by spreading, not by growing in the breast. When cells have already reached the armpit nodes, they have shown that they can leave the tumour, travel and grow in a new place. So hidden cells in bone, liver or lung are more likely.
+L The number of positive nodes also matters. N1 is 1-3 nodes, N2 is 4-9 and N3 is 10 or more. Survival falls with each group.
+L This changes treatment. Positive nodes usually mean chemotherapy or stronger hormone therapy, and radiotherapy to the node areas. If nodes look normal, a sentinel node biopsy checks the first node that drains the tumour.
+D A Oestrogen receptors are good news: the tumour often grows slowly, and hormone drugs such as tamoxifen work. Receptor-negative disease would be the bad sign.
+D C Family history raises the chance of getting cancer. It does not tell how an existing cancer will behave.
+D D Usual ductal hyperplasia is a benign change with a small increase in risk. It says nothing about the outcome of cancer.
+N If metastasis to distant organs is in the list, choose it: stage IV is worse than positive nodes.
+
+@b4-p100b
+C 54 years old | Over 40: the breast is less dense, so a mammogram works well.
+C Breast lump | A symptom that needs triple assessment.
+C History and examination are done | The first part is complete. Imaging is the second part.
+L Learn the order as a chain: examine, picture, needle. Each step prepares the next one. The examination shows where to look. The picture shows the shape and any other lesion. The needle gives the final answer from the exact place.
+L On the mammogram, look for four things: a mass with a spiky edge, tiny irregular calcifications, pulling of the normal tissue (distortion), and a difference between the two sides. Each one makes cancer more likely.
+L The report ends with a BI-RADS number (a score from 0 to 6). It tells you what to do: 1-2 normal or benign, 3 repeat in 6 months, 4-5 biopsy, 6 cancer already proven. 0 means that more pictures are needed.
+D B Ultrasound comes with the mammogram at this age, not instead of it. It would be first if she were under 30 or pregnant.
+D C MRI is for special cases: high genetic risk, lobular cancer or unclear standard tests.
+D D A simple X-ray cannot separate the soft tissues of the breast. A mammogram is a special low-energy X-ray made for this.
+N All three parts must agree. If one part is suspicious and the others are benign, repeat the biopsy or remove the lump.
+
+@b4-p096a
+C 56 years old with a palpable lesion | At this age a new lump is suspicious, so read the picture carefully.
+L Calcifications are small deposits of calcium. Their shape tells how they were made. In a fast-growing cancer inside a duct, the cells in the middle die because no blood reaches them. Calcium settles in this dead material, so the pieces are tiny, irregular and different from each other. "Pleomorphic" means "many shapes".
+L Benign calcium forms slowly in a calm place: an old fibroadenoma, a vessel wall or a cyst wall. These pieces are large, round and similar.
+L For a mass, look at the edge and the density. Cancer pulls the tissue around it and gives a spiky, dense shadow. A benign lump pushes the tissue away and has a smooth edge.
+D A A well-defined lesion in the axillary tail is usually a normal lymph node inside the breast, often with a fatty centre. It would worry you if it were round, dense and without fat.
+D C Low density suggests fat or fluid, as in a lipoma or cyst. A high-density mass would be suspicious.
+D D Smooth borders and large calcifications fit an old fibroadenoma ("popcorn"). Spiky borders would change the answer.
+N Suspicious groups of calcifications without a mass often mean ductal carcinoma in situ. The biopsy is done under mammogram guidance (stereotactic), because ultrasound usually does not show them.
+
+@b4-p101c
+C 60 years old, endobronchial lesion | The tumour grows inside a bronchus, so a bronchoscope could reach it. A central position is typical of squamous cancer.
+C Biopsy shows squamous non-small cell carcinoma | The tissue diagnosis is complete, so no more diagnostic tests are needed.
+L Think of three questions in a fixed order. What is it? The biopsy has answered. Where is it? This is staging. What can we do about it? This is the treatment decision, and it depends on the stage.
+L Staging uses TNM: tumour size and place, nodes, and metastases. Do a CT of the chest and upper abdomen, then a PET-CT for hidden spread. Suspicious nodes in the mediastinum need a sample through the bronchoscope with ultrasound (EBUS). MRI of the brain is added in most stages above the earliest.
+L In general: stages I-II surgery, stage III chemoradiotherapy with immunotherapy or a combined plan, stage IV drugs.
+D A Resectable means that the tumour can be removed completely. You can judge this only after you know the stage. It is the next question after staging.
+D C Operable means that the patient is fit for surgery: lung function, heart and general state. It is checked when the stage allows surgery.
+D D Sputum cytology is a weak diagnostic test for central tumours. A biopsy has already given the answer.
+N Squamous cancer can make a hormone-like protein (PTHrP) that raises calcium. Check calcium if the patient is thirsty, constipated or confused.
+
+@b4-p097b
+C Spiculated mass | Lines go out from the mass like a star. Cancer pulls on the tissue around it and causes scarring.
+C Grouped microcalcifications | Many tiny calcium pieces in a small area suggest dying cancer cells in a duct.
+C 5 o'clock in the left breast | The position on a clock face, seen from the front: the lower part, slightly to the outer side in the left breast.
+L BI-RADS (Breast Imaging Reporting and Data System) turns a picture into a chance of cancer and an action. 1 is normal, 2 is certainly benign, 3 has a risk of 2% or less, 4 has a wide range from more than 2% to less than 95%, and 5 has 95% or more.
+L One suspicious sign often gives 4. Here two strong signs are together, so the radiologist is almost sure, and the score is 5.
+L A high score is still not a diagnosis. Core needle biopsy must follow. If it shows no cancer, the result does not fit the picture, and the lesion must be sampled again or removed.
+D A Score 2 is for clearly benign findings, such as a simple cyst or an old fibroadenoma with coarse calcium.
+D B Score 3 is for a probably benign lesion, such as a smooth oval solid mass. Repeat the imaging in 6 months.
+D C Score 4 is suspicious but not classic, for example an unclear edge or a small group of irregular calcifications.
+N Scores 4 and 5 both need a biopsy. The difference is what you do with a benign result: after 5, do not accept it.
+
+@b4-p101a
+C Multiple masses | Several lumps at the same time favour a benign process. About 10-20% of patients with a fibroadenoma have more than one.
+C Highly mobile | The lump is not attached to the tissue around it. It slips away under the finger.
+C Non-tender | No inflammation, which speaks against infection.
+L A fibroadenoma is an overgrowth of both the gland and the supporting tissue of one breast lobule. It answers to oestrogen. So it appears in the teens and twenties, can grow in pregnancy, and shrinks after menopause.
+L It has a smooth covering and pushes the normal tissue aside. This explains the clear edge, the rubber feeling and the free movement.
+L Confirm it with ultrasound under 30. Biopsy the lesions that are large, growing or not typical. Follow the others, because most stay the same or become smaller. A simple fibroadenoma hardly changes the risk of cancer.
+D B A phyllodes tumour is usually a single lump that grows fast over weeks to months, often above 3-4 cm, in a woman of about 40-50.
+D C Cancer is typically one hard lump with an irregular edge, fixed, with skin or nipple changes in an older woman.
+D D An abscess is hot, red and very painful, often with fever and a soft centre, frequently in a breastfeeding woman.
+N Known special cause: ciclosporin after a kidney transplant can produce multiple fibroadenomas in both breasts.
+
+@b4-p101d-35
+C Smooth, mobile mass | It is not fixed to the tissue around it: a benign pattern.
+C Axillary tail | Breast tissue continues into the armpit, so any breast lesion can also grow here.
+C Mild erythema | This does not belong to the typical picture. It may come from rubbing, but check for infection.
+L Start with the feeling of the lump. Smooth and mobile means that it pushes tissue away. In the list, only one named disease fits this: a fibroadenoma.
+L Then remember the place. The upper outer part of the breast sends a tongue of tissue into the armpit. So a lump there has two groups of causes: breast lesions (fibroadenoma, cyst, cancer) and armpit lesions (lymph node, lipoma, skin cyst, extra breast tissue).
+L Ultrasound separates them. A normal node has a bright fatty centre. A fibroadenoma is an even, oval, solid lesion without this centre. If redness, heat or fever are clear, look for an infected node or an abscess.
+D A Fibrocystic change gives lumpy, tender areas in both breasts that become worse before the period, not one smooth mobile lump.
+D D Invasive ductal carcinoma is hard, irregular and fixed. Skin pulled inwards or hard nodes would make it the answer.
+D F Ultrasound is the correct next test, but it is not a diagnosis. It fits if the request is the best investigation.
+N In a list that mixes diseases and tests, first decide what is asked: "what is it?" or "what do you do?"
+K The stem gives no clear instruction (diagnosis or next step), so "Breast ultrasound" is also defensible. "Mild erythema" does not fit a fibroadenoma; consider removing it or adding "Most likely diagnosis?".

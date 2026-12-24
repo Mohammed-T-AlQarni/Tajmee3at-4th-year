@@ -2,11 +2,11 @@
 C Young man after a road traffic accident | Acute head trauma. The urgent danger is bleeding, so a fast scan is chosen first.
 C Bright white skull on the image | Dense bone absorbs many X-rays. This points to an X-ray based method.
 C Dark fluid in the ventricles | Cerebrospinal fluid (CSF) is close to water, 0-15 Hounsfield units (HU), so it is dark on CT.
-L CT (computed tomography) sends X-rays through the head from many angles. A computer then calculates the density of every small point in HU. Water is 0, air is about -1000, fat is about -100, brain is about 30-40, fresh clot is about 50-90, and dense bone can be 1000 or more. High density is white.
+L CT (computed tomography) sends X-rays through the head from many angles. A computer gives every point a density in HU. Air is about -1000, water 0, brain 30-40, fresh clot 50-90, and dense bone up to 1000 or more. High density is white.
 L So recognise a scan by asking two things. First, look at the skull: bright white means CT; a dark line of bone with bright scalp fat means MRI (magnetic resonance imaging). Second, look at the CSF. It is always dark on CT, but on MRI it changes with the sequence.
-L CT takes seconds, shows fresh blood and fractures, and works with monitors and ventilators near the patient. That is why it comes first after trauma.
+L CT takes seconds, shows fresh blood and fractures, and works with monitors and ventilators near the patient.
 D A SPECT shows blood flow or tracer uptake as blurred colour patches, not sharp anatomy. It fits a study of brain perfusion, for example in epilepsy or dementia.
-D B MRI would show dark cortical bone. It is the better choice later, when CT is normal but the patient stays unconscious and diffuse axonal injury is suspected.
+D B MRI would show dark cortical bone. It is chosen later, when CT is normal but the patient stays unconscious (possible diffuse axonal injury).
 D D Adult skull bone stops the sound beam. Ultrasound fits a newborn, whose open fontanelle lets sound enter and gives a fan-shaped grey image.
 N Rule: look at the bone first. White skull is CT, black skull line is MRI.
 
@@ -15,12 +15,12 @@ C Sudden right-sided weakness | The left side of the brain controls the right si
 C Large dark (hypodense) area | Dead brain tissue holds more water, and water lowers the density on CT. Fresh blood would be white.
 C Cortex and white matter both dark, wedge shape | Everything fed by one artery is damaged together. This is the pattern of an infarct.
 C Left ventricle pressed | The swollen tissue takes space (mass effect).
-L The middle cerebral artery (MCA) feeds the lateral surface of the hemisphere: the face and arm areas, and on the left side usually the language areas. When it is blocked, all this tissue dies as one block. So an infarct respects an artery border, while a tumour or its edema does not.
-L Work in three steps. Density: dark, so not fresh blood. Shape: wedge to the brain surface, including the cortex. Territory: lateral hemisphere, so MCA. The anterior cerebral artery would involve the medial strip and the leg; the posterior artery would involve the occipital lobe and vision.
-D A Atrophy makes sulci and ventricles wide on both sides without a dark territory. It fits an older patient with slow memory loss.
-D B Hydrocephalus means enlarged ventricles from blocked or poorly absorbed CSF. Here the ventricle is compressed. Headache, vomiting and large ventricles would fit.
+L The middle cerebral artery (MCA) feeds the lateral surface of the hemisphere: the face and arm areas, and on the left side usually the language areas. When it is blocked, all this tissue dies as one block. A tumour and its edema do not respect artery borders.
+L Work in three steps. Density: dark, so not fresh blood. Shape: wedge to the brain surface, including the cortex. Territory: lateral hemisphere, so MCA. The anterior artery feeds the medial leg area; the posterior artery feeds the occipital lobe (vision).
+D A Atrophy makes sulci and ventricles wide on both sides without a dark territory. It fits slow memory loss.
+D B Hydrocephalus means enlarged ventricles from blocked or poorly absorbed CSF. Here the ventricle is compressed.
 D C Fresh blood inside the brain is white on CT. A bright area in the basal ganglia in a hypertensive patient would fit.
-D E Blood in the ventricles is bright and forms a level in the back horns. There is no bright material in them here.
+D E Blood in the ventricles is bright and forms a level in the back horns. None is seen here.
 N Swelling after a large MCA infarct peaks at about 3-5 days. Watch for falling consciousness.
 
 @pr-rad3-p032-q39
@@ -167,3 +167,624 @@ D A 0.1 Gy is under every threshold for the lens. No tissue reaction is expected
 D B 0.5 Gy is the newer threshold from 2011. It would be the answer if the current ICRP (International Commission on Radiological Protection) value were asked.
 D C 1 Gy lies in the old range for detectable opacities without visual loss. It was not the classic value for a cataract that impairs sight.
 N Always read whether the old or the current table is meant. Today: lens threshold 0.5 Gy, worker eye limit averaged 20 mSv per year.
+
+@pr-rad3-p007-q18
+L Barium sulfate is a white powder mixed with water. It does not dissolve and the bowel does not absorb it. This makes it very good for outlining the lumen and safe while the bowel wall is intact.
+L The same property makes it dangerous outside the bowel. In the peritoneum it cannot be absorbed or washed away. Mixed with stool bacteria it causes severe peritonitis, and later scars and adhesions.
+L So before any barium study ask one thing: could the wall be broken, or could it break during the study? In toxic megacolon, inflammation goes through the whole wall and paralyses the muscle. The colon becomes wide and thin, over about 6 cm. Pressure from an enema can tear it. The patient has fever, fast heart rate, bloody diarrhoea and a distended abdomen.
+D A Chronic constipation leaves the wall intact, so contrast studies are allowed. It would be a problem only with complete obstruction, where barium can harden above the blockage.
+D B In gastroparesis the stomach empties slowly but the wall is healthy. A barium meal can be done, though a gastric emptying scan measures the delay better.
+D C Malabsorption is a problem of absorption, not of wall strength. A follow-through was traditionally used to look at the small bowel folds.
+N Suspected perforation: use water-soluble contrast or CT. Exception: if aspiration into the lungs is likely, high-osmolar water-soluble contrast is avoided, because it can cause pulmonary edema.
+
+@pr-rad3-p030-q27
+L CT measures only one thing: how much a tissue absorbs X-rays. Grey matter, white matter and a small plaque differ by only a few Hounsfield units, so a small lesion can disappear.
+L MRI (magnetic resonance imaging) uses the hydrogen of water and fat. Normal white matter is rich in myelin, which is fatty and holds little free water. When myelin is lost, water increases. On T2 and FLAIR images this extra water is bright, so even a lesion of a few millimetres stands out. FLAIR also turns normal CSF (cerebrospinal fluid) dark, so plaques next to the ventricles are easier to see.
+L MRI is also better near the skull base and in the posterior fossa, because thick bone creates streaks on CT there.
+L In multiple sclerosis look for oval lesions beside the ventricles, near the cortex, in the brainstem and in the spinal cord.
+D B Calcium has few mobile hydrogen atoms, so it gives a weak and variable MRI signal. CT shows it clearly as bright white, for example in an oligodendroglioma or old infection.
+N Choose CT for acute trauma, fresh blood, bone and calcium. Choose MRI for white matter, spinal cord, posterior fossa, pituitary and very early infarction.
+
+@pr-rad3-p014-q12
+C Road traffic accident | A direct blow can fracture the temporal bone and tear the middle meningeal artery under it.
+C Bright collection on plain CT | Bright means fresh clotted blood.
+C Biconvex, lens shape | Blood is trapped under pressure between bone and dura.
+L The dura is glued to the inner skull, most firmly at the sutures. Arterial blood under high pressure peels the dura away but usually stops at the sutures. So the clot cannot spread sideways; it becomes thick and bulges toward the brain.
+L Compare a subdural clot. Venous blood runs in the space under the dura, where nothing stops it at sutures. It spreads as a thin crescent over the hemisphere.
+L The clinical course can deceive you. The patient may lose consciousness, wake up and talk (lucid interval), then fall quickly into coma as the clot grows. A dilated pupil on the same side means the uncal part of the temporal lobe presses the third nerve.
+D A A subdural clot is crescent-shaped and crosses sutures. An old or alcoholic patient after a small fall, with torn bridging veins, would fit.
+D C An intraparenchymal clot lies inside the brain, with a dark rim of edema around it. Contusion in the frontal or temporal pole would fit.
+D D Subarachnoid blood is thin and fills sulci and cisterns like white lines. Thunderclap headache from a ruptured aneurysm, or trauma, can cause it.
+N Epidural: lens, artery, stops at sutures. Subdural: crescent, veins, crosses sutures but not the falx.
+
+@pr-rad3-p003-q4
+C Dark area on plain CT | More water in the tissue lowers its density.
+C Middle cerebral artery (MCA) territory | All damage lies in the area of one artery, so the cause is ischemia.
+L Brain cells need constant oxygen to make ATP. ATP runs the sodium-potassium pump, which keeps sodium outside the cell. Without blood flow the pump stops in minutes. Sodium enters, water follows, and the cells swell. This is cytotoxic edema: the water is inside the cells.
+L Water then also moves from the vessels to replace what entered the cells, so the total water of the tissue rises. On CT, grey matter becomes as dark as white matter, and the normal border between them disappears.
+L Vasogenic edema is different. The blood-brain barrier leaks, and plasma collects between the cells, mainly in white matter. The cortex is spared, so the edema has a finger-like shape.
+D A Fresh hemorrhage is bright, not dark. A white area in the basal ganglia of a hypertensive patient would show it.
+D B The barrier breaks down hours to days later. This explains contrast enhancement in a subacute infarct and the risk of bleeding after late reperfusion.
+D D Vasogenic edema spreads through white matter around a tumour or abscess and spares the cortex. Steroids help it, but not the edema of an infarct.
+N Diffusion MRI shows cytotoxic edema within minutes: bright on DWI and dark on the ADC map.
+
+@pr-rad3-p006-q16
+L Contrast agents change how much X-ray passes through a space. Positive agents absorb more X-rays than soft tissue, so the space becomes white. Negative agents absorb less, so it becomes black.
+L Why iodine and barium? They have many electrons and high atomic numbers (53 and 56). In the energy range of medical X-rays they absorb strongly by the photoelectric effect. Soft tissue is made mostly of hydrogen, carbon and oxygen, which are light atoms.
+L Their use is different. Barium sulfate does not dissolve, so it is only for the bowel lumen and never for a vessel. Iodinated contrast dissolves in water, so it can go into veins, arteries, the urinary tract and joints. Its main harms are allergy-like reactions and kidney injury in patients with severe kidney disease.
+D A Air is a negative agent and looks black. It is used with barium to open the colon or stomach in double-contrast studies.
+D B Water has almost the same density as soft tissue, so it is called neutral. It opens the stomach or bowel on CT and lets the bright wall stand out.
+D D Carbon dioxide is a negative agent, darker than tissue. It can be injected for leg angiography when iodine is risky, or used to open the colon.
+N MRI is different: gadolinium shortens T1 and makes tissue bright on T1 images. It is not an X-ray absorber in routine use.
+
+@pr-rad3-p014-q13
+C Lens-shaped bright clot after trauma | An acute epidural hematoma, usually arterial, so it can grow within minutes.
+C Midline structures pushed to the other side | The space on the injured side is used up. Brain is already moving.
+L The skull is a closed box with brain, blood and CSF (cerebrospinal fluid). If a clot is added, CSF and venous blood leave first and the pressure stays almost normal. This reserve is small. When it is finished, pressure rises very fast. This is the Monro-Kellie principle.
+L Midline shift shows that the reserve is ending. The brain is pushed under the falx (subfalcine herniation) or down through the tentorium (uncal herniation). The brainstem can be compressed, and breathing stops.
+L Measure it at the level of the septum pellucidum: draw a line between the front and back attachment of the falx, and measure how far the septum is from it. More than 5 mm is a common surgical limit.
+D B A fracture explains how the artery was torn, but it does not kill by itself. It would matter most if it were open or depressed.
+D C The hematoma is the diagnosis. A small one without shift can be watched, so its presence alone says less about danger than the shift does.
+N Warning signs of herniation: a fixed dilated pupil on the clot side, falling GCS (Glasgow Coma Scale), and Cushing's triad of high blood pressure, slow pulse and irregular breathing.
+
+@pr-rad3-p014-q14
+C Epidural hematoma after trauma | Often from a torn middle meningeal artery. Arterial pressure keeps feeding the clot.
+C Midline shift | Pressure is already dangerous, so waiting for a repeat scan is not safe.
+L The aim is to remove the pressure before the brainstem is damaged. The surgeon opens the skull (craniotomy), removes the clot and closes the bleeding vessel. The brain under an epidural clot is often healthy, so an early operation can give a very good recovery. Late surgery, after the pupils are fixed, has a much worse result.
+L While the theatre is prepared, protect the brain: secure the airway if GCS (Glasgow Coma Scale) is 8 or less, keep oxygen and blood pressure normal, raise the head to 30 degrees, and give mannitol or hypertonic saline if herniation begins. Short hyperventilation is only a bridge. Correct any anticoagulant.
+L Lumbar puncture is dangerous here, because removing fluid from below can pull the brain down.
+D A Embolization blocks an artery through a catheter. It does not remove the clot, so the pressure stays. It fits selected chronic subdural hematomas that return after drainage.
+N Surgery for an epidural clot: volume over 30 mL at any GCS, thickness over 15 mm, shift over 5 mm, or coma with unequal pupils.
+
+@pr-rad3-p005-q12
+C Fluid levels like steps | Several loops each hold gas above fluid, at different heights.
+C Erect film | Gravity makes the straight gas-fluid lines. They would not appear lying flat.
+L In a mechanical blockage the bowel above it is still alive and strong. It squeezes hard against the closed point. This moves gas and fluid from loop to loop, and in one loop the two levels stand at different heights. Many loops together look like a ladder.
+L In paralysis the muscle rests. Gas and fluid lie still, levels tend to be at the same height, and gas is found everywhere, also in the colon and rectum.
+L The ear helps the eye. Mechanical obstruction gives cramping pain and loud high-pitched sounds. Ileus gives a quiet abdomen with constant discomfort.
+D A Ileus shows gas in both small and large bowel down to the rectum. A patient three days after surgery, with low potassium or opioids and few bowel sounds, fits.
+D B Large bowel obstruction shows a wide colon at the edges with haustra that do not cross the full width. Cancer and volvulus are the usual causes.
+D D Gastric dilation gives one large gas bubble in the left upper abdomen with one long level. Vomiting of old food in pyloric obstruction fits.
+N Remember 3-6-9: upper limits are 3 cm for small bowel, 6 cm for colon, 9 cm for caecum.
+
+@pr-rad3-p007-q17
+C Newborn | The skull bones have not joined yet. Soft gaps remain between them.
+L Bone reflects and absorbs most of an ultrasound beam, so the adult brain cannot be examined well this way. Between the bones of a newborn lie the fontanelles, covered only by skin and membrane. Soft tissue lets sound pass. The probe is placed on the anterior fontanelle and tilted to make coronal and sagittal images.
+L The anterior fontanelle usually closes between about 9 and 18 months, and the posterior by about 2-3 months. The window becomes smaller each month, so the method works best in the first half year.
+L The most important use is the premature baby. The germinal matrix, next to the lateral ventricles, has thin fragile vessels that bleed easily in the first days. The scan can be repeated in the incubator without moving or sedating the baby.
+D A Deep penetration needs low frequency and still does not pass thick bone well. It would be the reason for choosing a low-frequency probe in an obese abdomen.
+D C High frequency gives sharp images but less depth. It is useful because a baby's brain is near the probe, but without a window it would not help.
+D D Newborn bone is thin but still blocks much of the sound. Thin temporal bone matters in adults, for transcranial Doppler of the main arteries.
+N Fontanelle signs: bulging suggests raised pressure or meningitis; sunken suggests dehydration.
+
+@pr-rad3-p009-q6
+C Coffee-bean shape | Two swollen limbs of one loop lie side by side. Their touching walls make the central line of the bean.
+L The sigmoid colon hangs on a mesentery (mesocolon). If the sigmoid is long and the base of the mesentery is narrow, the loop can turn around itself. Both ends close, so it is a closed loop: gas and fluid enter or form, but cannot leave. The loop becomes enormous and rises out of the pelvis.
+L The twist also closes the veins and then the arteries. Without treatment the wall dies and perforates. This is why it is an emergency.
+L The typical patient is old, lives in a care home, has long-lasting constipation or a neurological disease, and comes with a very large tense abdomen, pain and no stool or gas.
+D A Small bowel obstruction shows many central loops with thin complete folds and stepped levels, not one giant loop. Previous abdominal surgery would support it.
+D B Pneumoperitoneum is gas outside the bowel. You would see a dark crescent under the diaphragm, or both sides of the bowel wall on a supine film.
+D D A twisted caecum rises from the right lower abdomen toward the left upper side, often keeps haustra, and comes with dilated small bowel in a younger adult.
+N No peritonitis: untwist with a sigmoidoscope, leave a rectal tube, then plan sigmoid resection because it often returns. Peritonitis or dead bowel: surgery at once.
+
+@pr-rad3-p009-q7
+C Football shape on the film | One big oval dark area follows the shape of the whole peritoneal cavity, not of any bowel loop.
+L Free gas rises to the highest point. When the patient lies on the back, this is the front of the abdomen, under the umbilicus. A large volume makes one big oval dark area. The falciform ligament, which normally cannot be seen, now has gas on both sides and appears as a thin white line. It looks like the stitches of an American football.
+L So use one question to separate free gas from bowel gas: does the gas have a bowel wall and folds around it? Bowel gas is inside a tube with haustra or valvulae. Free gas has no such border, and it can show the outer side of the bowel wall (Rigler sign).
+L The sign needs much gas, so it is most often described in babies.
+D A Obstructed small bowel makes several separate tubes with folds across them, in the centre. Vomiting and cramping pain with stepped levels would fit.
+D C Sigmoid volvulus is also one large shadow, but it has a wall and a central line and starts in the pelvis. An old constipated patient fits.
+D D Caecal volvulus is a single wide loop with haustra, displaced to the left upper abdomen, together with dilated small bowel.
+N Free gas with peritonitis means perforation: IV fluids, broad antibiotics and urgent surgery. After recent laparoscopy or laparotomy, some free gas can be normal.
+
+@pr-rad3-p010-q10
+C Step-ladder on the film | Short gas-fluid lines stand one above another across the abdomen, like steps.
+L The small bowel is about 6 metres long and folded in the centre of the abdomen. When its lower part is blocked, many loops above fill with gas and fluid. The loops lie one over another, and each has its own fluid level. So the pattern tells you two things: many loops are involved, and the block is probably far down.
+L With a high block, in the duodenum or upper jejunum, only a few loops are wide. Vomiting is early and strong, but the abdomen is not very distended. With a low block, distension is large and vomiting comes later and can smell like stool.
+L CT with IV contrast is the next test. It shows the transition point, where wide bowel changes to narrow bowel, the cause, and poor blood supply.
+D B Free air forms a dark crescent under the diaphragm on an erect film. Sudden severe pain and a rigid abdomen from a perforated ulcer would fit.
+D C Sigmoid volvulus gives one giant bent loop from the pelvis, called a coffee bean. An older patient with chronic constipation fits.
+D D Caecal volvulus gives one large round loop, often in the left upper abdomen. Small bowel levels may be present too, but the giant loop leads.
+N Never forget the groin. A small femoral hernia in an older woman is a classic missed cause.
+
+@pr-rad3-p009-q5
+L A digital image is a table of numbers. The table is the matrix, for example 512 x 512. Each box is one pixel, and its number is shown as one shade of grey.
+L Pixel size = field of view / matrix. Example: a head scan with a field of 256 mm and a matrix of 512 gives 256 / 512 = 0.5 mm. If the field is 512 mm with the same matrix, each pixel is 1 mm, and small details are lost. So to see more detail, use a smaller field or a larger matrix.
+L In CT and MRI each pixel stands for a small block of tissue, the voxel. Its third side is the slice thickness. If one voxel contains bone and brain, the number is the average of both. This is the partial volume effect, and thin slices reduce it.
+D B "Wide width" sounds like window width, the range of densities shown between black and white. A wide window is used for lung and bone, a narrow one for brain.
+D C A slice is a whole cross-sectional image made of many thousands of pixels. Slice thickness belongs to the definition of the voxel.
+D D The field of view is the full area in the image, for example 25 cm for a head. It is divided into pixels; it is not one itself.
+N Pixel is 2D (area). Voxel is 3D (volume) = pixel area x slice thickness.
+
+@pr-rad3-p013-q8
+L Start with normal. The small bowel contains little gas because gas moves through it quickly, and its width is under 3 cm. Gas in the stomach, colon and rectum is normal.
+L In obstruction, two things collect above the block. Swallowed air gives the gas. Saliva, gastric juice, bile and pancreatic juice, several litres each day, give the fluid. The loops become wider than 3 cm. On an erect film the gas stands above the fluid and makes flat levels.
+L So the diagnosis needs width plus levels. Below the block the bowel empties, and gas disappears from the colon and rectum within a day or more. A few short levels alone may be normal or come from gastroenteritis, so do not use levels without looking at width.
+D A 1 cm is a normal or collapsed loop. It would be seen in a healthy person, or below the blocked point.
+D C Rectal gas means that something still passes. It fits ileus, a partial or very early obstruction, or gas introduced during a rectal examination.
+D D Missing levels fit a supine film, a healthy bowel, or loops filled only with fluid. The typical erect film in obstruction has many levels.
+N A normal film does not exclude obstruction. If the story is typical, do CT with IV contrast. It also shows a closed loop or strangulation.
+
+@pr-rad3-p013-q10
+L Ultrasound terms describe brightness and what happens behind an object. Hyperechoic means bright, because many echoes return. Hypoechoic means darker than the tissue around it. Anechoic means black, because fluid gives no echoes.
+L A stone is hard and very different from bile. Almost all sound is reflected at its surface, or absorbed inside, and none passes. So you see a bright curved front and a black strip behind it: the shadow. Fluid does the opposite. Sound passes without loss, so the tissue behind looks brighter than its neighbours: enhancement.
+L Then turn the patient on the left side. A free stone rolls to the new lowest point. This separates it from a polyp.
+D B Brightness is right, but enhancement needs an object that lets sound pass easily. A stone stops sound, so the area behind it must be dark.
+D C The shadow is right, but the front of a stone is bright, not dark. A dark solid mass with irregular shadow suggests, for example, a breast cancer.
+D D This describes something soft or filled with fluid, such as a cyst with some debris. A stone has neither the darkness nor the enhancement.
+N Ultrasound signs of acute cholecystitis: stone, gallbladder wall over 3 mm, fluid around the gallbladder, and pain when the probe presses on it (sonographic Murphy sign).
+
+@pr-rad3-p023-q4
+L Two findings together make the picture: what the object looks like, and what it does to the sound behind it.
+L Bile is fluid, so the normal gallbladder is a black pear-shaped bag. A stone inside is easy to see because it is bright against black. It takes away the sound, so a black band runs from the stone to the bottom of the image. Even stones of a few millimetres can throw a shadow if the beam is focused on them.
+L Now use the pair for other findings. Bright, no shadow, fixed: polyp. Grey, layered, moves slowly, no shadow: sludge. Black, thin wall, bright behind: cyst. Bright with a "dirty" grey shadow: gas.
+L Stones form when bile has too much cholesterol or bilirubin, or when the gallbladder empties badly. Risk factors are female sex, pregnancy, obesity, fast weight loss and hemolysis.
+D A A dark smooth lesion without a shadow is soft tissue or thick fluid. It could be a lymph node or a small solid tumour, not a stone.
+D C A black lesion with a bright zone behind is a simple cyst, for example in the liver or kidney. The fluid lets all sound pass.
+D D This pair does not fit together. A black, fluid lesion lets sound through, so it cannot make a true shadow behind it.
+N Fast the patient about 6 hours before the scan. After a meal the gallbladder is contracted and stones can be missed. Stones without symptoms usually need no surgery.
+
+@pr-rad3-p011-q4
+C After trauma | The first aim is to find an unstable fracture before the patient is moved.
+L A plain film puts all structures on top of each other. In the neck, the shoulders hide C7-T1 and the skull base hides C1-C2, exactly where fractures are missed. CT gives thin slices and can be rebuilt in sagittal and coronal planes, so small fractures and wrong alignment become visible in seconds.
+L Ligaments are soft tissue, and CT does not show them directly. It gives indirect signs: a wide space between spinous processes, a vertebra that slipped forward, facet joints that are open, or swelling in front of the spine. These signs, or a neurological deficit, lead to MRI (magnetic resonance imaging).
+L So the order is: protect the spine, decide by the clinical rules if imaging is needed, CT first, then MRI if the cord or ligaments are in doubt.
+D A X-ray misses many cervical fractures in adults. It is still reasonable for a low-risk child, or where CT is not available.
+D C MRI is the best test for ligaments, discs and cord, but it is slow and weaker for fractures. It is the second step after CT.
+D D Ultrasound cannot see through vertebral bone. In trauma it is used for FAST, the quick search for free fluid in the abdomen, chest and pericardium.
+N NEXUS: no imaging if there is no midline tenderness, no focal deficit, normal alertness, no intoxication and no painful distracting injury.
+
+@pr-rad3-p013-q9
+L To characterise a lesion means to name it, not only to find it. MRI (magnetic resonance imaging) can do this because it asks several questions in one test: is there water, fat, dense cells, or blood flow, and do liver cells work there?
+L Each lesion has a pattern. Cyst: very bright on T2, no enhancement. Hemangioma: very bright on T2, enhances from the edge in nodules and slowly fills the centre. Focal nodular hyperplasia: bright in the arterial phase with a central scar. Hepatocellular carcinoma: bright in the arterial phase, then darker than liver later (washout).
+L Why washout? The tumour is fed mainly by the hepatic artery, while normal liver gets most of its blood from the portal vein. So the tumour lights up early, and the liver lights up later.
+D A Ultrasound is the usual first look and separates cyst from solid. It would be right for screening a cirrhotic patient every 6 months.
+D C Multiphase CT shows the same blood flow pattern and is fast. It is chosen for staging, emergencies, or when MRI is not possible.
+D D PET shows glucose use. Many well-differentiated liver cancers take up little tracer, so it can miss them. It fits a search for metastases of selected cancers.
+N In a cirrhotic liver, a lesion of 1 cm or more with arterial enhancement and washout can be diagnosed as liver cancer without biopsy.
+
+@pr-rad3-p012-q6
+L The gallbladder is near the skin and full of clear fluid, so it is ideal for ultrasound. The test is cheap, safe in pregnancy and possible at the bedside.
+L In one scan you answer four questions. Are there stones? Is the gallbladder inflamed (thick wall, fluid around it, pain under the probe)? Is the common bile duct wide? A usual limit is 6 mm, a little more in old age or after gallbladder removal. Are the ducts in the liver wide?
+L Its weak point is the lower end of the common bile duct, which lies behind the duodenum and its gas. So a stone there can be missed, but a wide duct is an indirect sign. Then MRCP (magnetic resonance cholangiopancreatography) shows the fluid in the ducts without injection or radiation.
+D B CT misses stones with the same density as bile. It is useful for complications, such as perforation, abscess, or a mass in the pancreatic head.
+D C MRI is accurate for duct stones but slower and less available. It fits a wide duct or abnormal liver tests when ultrasound shows no stone.
+D D ERCP goes through the mouth with an endoscope and can cause pancreatitis, bleeding or perforation. It fits a patient who needs stone removal from the duct.
+N Fever, jaundice and right upper pain (Charcot triad) mean cholangitis: antibiotics and early drainage by ERCP.
+
+@pr-rad3-p006-q15
+L The timing of CT in pancreatitis depends on what you want to see. Contrast CT shows perfusion: living pancreas enhances, dead pancreas does not. Early in the attack, swelling and vessel spasm reduce flow in tissue that may still recover, and dead parts are not yet clearly separated. After several days the picture is stable, and the scan shows how much has died.
+L There is a second reason. In the first two days the patient is short of fluid because plasma leaks into the abdomen. The kidneys are at risk, and an early scan rarely changes treatment. The important treatment is IV fluid, pain relief, early feeding when possible, and finding the cause.
+L Follow severity at this time with clinical signs: organ failure for more than 48 hours means severe disease. Rising urea and hematocrit are bad signs.
+D A Immediate CT is only for doubt: for example severe pain with normal lipase, or a rigid abdomen that could be a perforated ulcer.
+D B At 24 hours the pancreas may only look swollen, although necrosis is developing. A normal-looking scan now gives false safety.
+D C At 48 hours necrosis is still incompletely shown. Repeat clinical scoring is useful at this point; imaging for complications gives more a few days later.
+N Gas inside a necrotic collection suggests infection. Treat with antibiotics; drainage is delayed to about 4 weeks if the patient is stable.
+
+@pr-rad3-p006-q13
+C Supine radiograph | Free gas goes to the front of the abdomen, not under the dome of the diaphragm as in the erect position.
+L Cupola means dome. In the supine patient, one high pocket lies in the midline, just behind the front part of the diaphragm (central tendon), under the heart. Gas trapped there makes a dark dome with a sharp upper border. On the film, the heart lies above it and the lower thoracic vertebrae lie behind it.
+L Why learn this? Very sick patients in intensive care cannot stand. Their only film is supine, and free gas can be missed if you search only for a crescent under the diaphragm.
+L Search in order: a dark area over the liver, a dome under the heart (cupola), both sides of the bowel wall (Rigler), a white line of the falciform ligament, and a big oval (football).
+D A Gas over the neck is outside the abdomen. It would suggest gas in soft tissue (surgical emphysema) from an injured airway or esophagus.
+D B Gas over the lumbar spine is usually bowel gas in the transverse colon or small bowel. The cupola pocket lies higher, at the diaphragm.
+D D Pelvic gas is normally in the rectum or sigmoid. In the supine position the pelvis is a low place, so free fluid collects there, not free gas.
+N If there is doubt and the patient is stable, CT is the most sensitive test. It finds even tiny bubbles of free gas.
+
+@pr-rad3-p012-q5
+C Compression from a disc herniation | The structures to see are soft tissue: disc, nerve root and spinal cord.
+L A disc has a soft centre (nucleus pulposus) and a strong ring (annulus fibrosus). If the ring tears, the centre moves out, usually backward and to one side, and presses a nerve root. The result is pain down the leg or arm, numbness and weakness in the area of that root.
+L On T2 MRI (magnetic resonance imaging), CSF (cerebrospinal fluid) is bright, the cord and roots are grey, and a dry damaged disc is dark. So you see directly where the bright fluid is pushed away. MRI also shows a bright signal inside a damaged cord.
+L In the lumbar spine a typical herniation presses the lower root: an L4-L5 disc hits L5 (weak big toe extension), and an L5-S1 disc hits S1 (lost ankle reflex).
+D A X-ray shows only bones and the height of the disc space. It fits suspected fracture, slipping of a vertebra or scoliosis.
+D B CT is best for bone, for example a fracture fragment in the canal. With contrast in the CSF (myelography) it replaces MRI if MRI is impossible.
+D D Ultrasound does not pass through adult vertebrae. It can show the cord in a newborn, whose posterior arches are not yet bone.
+N Urinary retention, numb saddle area and weakness of both legs mean cauda equina syndrome: emergency MRI and urgent decompression.
+
+@pr-rad3-p011-q3
+L Pancreatic enzymes become active inside the gland and digest it and the fat around it. The damage can stay mild (swelling only) or go on to necrosis. The complications lie deep behind the stomach, so the test must show the whole region without being blocked by gas.
+L CT with IV contrast does this. Swollen but bright pancreas means interstitial (edematous) disease. Dark areas without enhancement mean necrosis. It also shows fluid collections, gas from infection, clot in the splenic vein, and a pseudoaneurysm, a weak artery wall that can bleed.
+L Learn the names by time. Before 4 weeks: acute fluid collection, or acute necrotic collection if there is dead tissue. After 4 weeks, with a wall: pseudocyst (fluid only) or walled-off necrosis.
+D B Ultrasound looks for the cause: stones and a wide bile duct. Every patient should have it, but bowel gas often covers the pancreas itself.
+D C MRI shows solid dead tissue inside a collection very well and has no radiation. It is chosen in pregnancy, in contrast allergy, or for duct stones.
+N CT is for complications, not for the diagnosis, which usually needs only typical pain and raised lipase. The most common causes are gallstones and alcohol.
+
+@pr-rad3-p008-q3
+L In the first hours after an artery closes, plain CT can look normal. The early signs are small, so search for them on purpose. They come from two processes.
+L First, the clot itself. Fresh clot is dense, so the middle cerebral artery (MCA) looks like a bright line or dot on one side. Compare with the other side, because calcified walls or high hematocrit can make both sides bright.
+L Second, the tissue takes in water. Grey matter loses its light tone and becomes like white matter. It shows first where the blood supply has little help from other arteries: the insula and the basal ganglia (lentiform nucleus), fed by MCA branches. So the insular ribbon disappears and the basal ganglia lose their clear edges.
+D A Loss of the insular ribbon is a true early sign, but it is not the only one listed. It would be the choice if the others were late findings.
+D B The bright MCA is also true and can be the very first sign. It shows the clot in the vessel, not damaged brain.
+D C Blurred basal ganglia are true too, often in the first hours. They suggest a block in the first part of the MCA, where the small deep branches leave.
+N ASPECTS is a 10-point score of the MCA area. One point is lost for each region with early change; a low score means a large infarct.
+
+@pr-rad3-p005-q9
+C Early | The first hours, before clear dark areas and swelling appear.
+C Parenchymal | The sign must be in the brain tissue itself, not in the artery.
+L Normal grey matter is slightly brighter on CT than white matter, because it has more blood and less fat. So you can see the cortex as a thin light ribbon. In ischemia, water collects in the grey matter and its density falls. When it reaches the density of white matter, the border disappears.
+L Put the CT signs on a time line. Minutes: bright artery from the clot. First hours: lost grey-white border and flat sulci. After about 12-24 hours: clear dark area. Days 3-5: greatest swelling with midline shift. After weeks to months: a dark hole with fluid density and a wide ventricle beside it.
+L A narrow "stroke window" makes small differences in grey easier to see.
+D A The bright middle cerebral artery is early but lies in the vessel. It would be correct if a vascular sign, or a sign of thrombus, were wanted.
+D C Midline shift needs much swelling, so it appears after days in a large infarct. Seen in the first hour, it suggests hemorrhage or tumour.
+D D Mass effect, such as a pressed ventricle, also needs time and volume. It fits day 3 of a large infarct or a big hematoma.
+N Early change in more than one third of the territory means a large infarct and a higher risk of bleeding after thrombolysis.
+
+@pr-rad3-p003-q3
+L Atherosclerosis likes the place where the common carotid artery divides, because blood flow is disturbed there. A plaque can break, and small clots travel to the brain or eye. This gives a transient ischemic attack (TIA), a stroke, or sudden short blindness in one eye (amaurosis fugax).
+L Duplex means two tests in one. The grey image shows the plaque and the wall. Doppler measures the speed of blood. When a tube becomes narrow, the same blood must pass faster, so high speed means tight stenosis. In the internal carotid, a peak systolic speed over about 230 cm/s suggests stenosis of 70% or more.
+L The neck arteries lie near the skin, so ultrasound sees them well. It cannot see the part inside the skull.
+D A CT angiography is fast and shows arch to brain, but needs iodine and radiation. It is the first choice in acute stroke when thrombectomy is considered.
+D B MR angiography avoids radiation but is slower and can overestimate stenosis. It suits confirmation, or a patient who must avoid iodinated contrast.
+D D Catheter angiography goes inside the artery and has a small risk of stroke. It is used when a stent is planned or other tests disagree.
+N Symptomatic stenosis of 70-99%: carotid endarterectomy, best within 2 weeks, plus antiplatelet and statin.
+
+@pr-rad3-p031-q32
+L Contrast stays inside normal brain vessels because the blood-brain barrier is closed. It leaks out where the barrier is broken or where new vessels have no barrier. So a bright ring means an active living wall around a dead centre without blood flow.
+L An abscess starts as cerebritis, a soft infected area without a clear border. In about two weeks the body builds a capsule with many new vessels. The capsule takes contrast; the pus in the centre does not. Around it, vasogenic edema makes the white matter dark.
+L Look for the source: ear or sinus infection (one lesion nearby), or endocarditis and lung infection (many lesions at the grey-white border). Headache, fever and a focal deficit form the classic triad, but often one is missing.
+D A Subdural hemorrhage is a crescent along the surface of the brain. An acute one is bright before contrast, and its place is outside the brain tissue.
+D C Meningitis may show thin enhancement along the sulci, or a normal scan. Fever, neck stiffness and abnormal CSF (cerebrospinal fluid) make the diagnosis.
+D D Subarachnoid hemorrhage shows bright sulci and cisterns on plain CT. Sudden thunderclap headache fits, and contrast is used only to look for the aneurysm.
+N Do not do a lumbar puncture when an abscess is suspected: herniation risk. Treat with IV antibiotics and usually neurosurgical aspiration.
+
+@pr-rad3-p009-q8
+L An enema fills the colon under pressure. A strong wall accepts this; a weak wall can tear. So the danger is decided by the wall, not by the name of the disease.
+L In toxic megacolon, severe inflammation from ulcerative colitis or Clostridioides difficile infection reaches the muscle layer. Nitric oxide and damaged nerves relax the muscle. The colon stops moving, fills with gas and becomes wide and thin. Bacteria and toxins enter the blood, so the patient has fever, fast pulse, low blood pressure and confusion.
+L Diagnosis needs only a plain film with a colon over 6 cm plus signs of toxicity. An enema adds no useful fact and can cause perforation. For the same reason avoid full colonoscopy, opioids and antidiarrhoeal drugs.
+D A If the colonoscope cannot reach the caecum, a barium enema or CT colonography completes the examination. This is a reason to do the study.
+D B Barium shows a colon cancer as a short ring with shoulders. It would be unsafe only if the tumour had perforated or closed the bowel completely.
+D C Quiet or mild inflammatory bowel disease can be examined with barium. The problem begins with a severe acute attack or a wide colon.
+N Treatment: IV fluids, bowel rest, antibiotics, IV steroids if the cause is inflammatory bowel disease, and early surgical review. Perforation or no improvement in 24-72 hours: colectomy.
+
+@pr-rad3-p004-q8
+L Think of the barium enema as water in an old balloon. The thinner and wider the balloon, the easier it breaks. Laplace's law explains it: wall tension grows with the radius, so a wide colon has a high tension even before the enema starts.
+L Toxic megacolon combines everything bad: a wide lumen, a thin inflamed wall and a septic patient. If the wall breaks, barium and stool bacteria enter the peritoneum together, and the mortality is high.
+L Other situations to refuse barium enema: known or suspected perforation, peritonitis, and a recent deep biopsy or polypectomy. When contrast is really needed there, use a water-soluble agent, which the peritoneum can absorb.
+D A Constipation is a common reason to study the colon, for example to find a narrowing or a very wide rectum. The wall is not weak.
+D B Appendicitis is studied by ultrasound or CT, so an enema is not useful, but it is not the classic contraindication. Once perforation is suspected, barium must be avoided.
+D C Crohn's disease in a stable patient can be shown by barium: ulcers, narrow segments and fistulas. It becomes dangerous with an acute wide colon or a perforation.
+N Repeat plain abdominal films every day in severe colitis. A growing colon is a warning before perforation.
+
+@pr-rad3-p024-q9
+L Cholelithiasis means stones in the gallbladder. Choledocholithiasis means stones in the common bile duct. Cholecystitis means an inflamed gallbladder. Examiners like to mix these words.
+L For the ultrasound picture, follow the sound. The probe sends a pulse, and it travels through bile without echoes: black. It meets the stone. The big change in material throws the pulse back: a bright line. Behind the stone no pulse arrives, so no echo returns: a black band. Bright front plus dark behind is the full sign.
+L Symptoms come when a stone moves. A short block of the cystic duct gives biliary colic: pain after fatty food for a few hours, without fever. A long block gives cholecystitis with fever. A stone in the common duct gives jaundice.
+D B The dark band is right, but a stone surface is bright. A dark object with shadow behind its edges could be a solid mass, not a stone.
+D C Bright tissue with a brighter zone behind it is unusual for stones. In the liver, a small hemangioma is bright and may show mild enhancement.
+D D Dark with enhancement points to fluid with some particles, such as an abscess or a cyst containing blood.
+N Enhancement means fluid; shadow means stone, bone or calcium. Symptomatic stones: laparoscopic cholecystectomy.
+
+@pr-rad3-p008-q2
+L MRI brightness depends on how fast hydrogen atoms recover after a radio pulse. On T1 images, tissue that recovers quickly is bright. Fat recovers quickly. Free water recovers slowly, so it is dark.
+L Now apply this to the brain. White matter is full of myelin, a fatty cover of the nerve fibres: brightest of the three. Grey matter has more water: darker grey. CSF (cerebrospinal fluid) is nearly pure water: black. So on T1 the names are true: white matter is white and grey matter is grey.
+L On T2 the order turns around: CSF is brightest, then grey matter, then white matter. Most diseases bring water, so they are dark on T1 and bright on T2. Use T1 for anatomy and T2 for disease.
+D B Bright grey matter with dark white matter belongs to T2-type contrast, but dark CSF does not belong to plain T2. Together they describe FLAIR.
+D C This is the typical T2 image. It would be right for a T2 scan, with bright ventricles as the fast clue.
+D D White matter brighter than grey is T1, while bright CSF is T2. No routine brain sequence shows this mixture.
+N Bright on T1: fat, gadolinium, blood in the subacute stage (methemoglobin), melanin and protein-rich fluid. Look at the ventricles first: dark CSF means T1 or FLAIR.
+
+@pr-rad3-p013-q11
+C Cannot stand | An erect film is impossible.
+C Cannot lie on the side | A left lateral decubitus film is impossible too. The patient must stay on the back.
+L Free gas is seen best when the X-ray beam runs along the gas-tissue border, that is, horizontally. Gas always rises to the top, so only the position of the patient changes the place where you search.
+L Standing: the top is under the diaphragm. Lying on the left side: the top is between the liver and the right abdominal wall. Lying on the back: the top is behind the front abdominal wall. In the last case the machine is turned to shoot from the side, across the table. The dark strip under the front wall is free gas.
+L Why the left side for decubitus? The gas then lies next to the solid liver, where nothing can imitate it. On the right side, the gas bubble of the stomach could confuse you.
+D B Left lateral decubitus needs the patient to turn and stay on the side for some minutes. It is the second choice when standing alone is impossible.
+D C The erect film, best as an erect chest film, needs sitting or standing. It is the first choice in a cooperative patient with suspected perforation.
+D D An oblique position turns the patient partly and gives no clear gas border. Oblique views are used for other tasks, such as the spine or ribs.
+N Wait about 5-10 minutes in the new position before the film, so small bubbles can rise. CT is better than any film.
+
+@pr-rad3-p007-q20
+L Many signs in radiology are names of everyday objects. Learn each with the reason for the shape, then you will not mix them.
+L In sigmoid volvulus one long loop turns around its narrow mesentery. The two limbs fill with gas and lie against each other. The two inner walls together make one thick white line from the pelvis upward. Outside, the loop is round. The result is a coffee bean, or a bent inner tube of a tyre.
+L The wall is stretched so much that the haustra disappear. The colon before the twist is also wide, because stool and gas cannot pass, and the rectum is empty. On CT the twisted mesentery and vessels look like a whirl.
+D A The step-ladder belongs to small bowel obstruction. Expect a patient with previous surgery or a hernia, vomiting, and many central loops with fluid levels.
+D C A crescent of air under the diaphragm means free gas from a perforation. In bone, a crescent line under the joint surface means avascular necrosis.
+D D The string sign is a very thin line of barium through a narrow terminal ileum in Crohn's disease. A young adult with chronic diarrhoea fits.
+N Bird's beak has two meanings: at the twist of a volvulus on contrast enema, and at the lower esophagus in achalasia on barium swallow.
+
+@pr-rad3-p003-q1
+L Penetration depends on size, charge and energy. A large particle with a strong charge pulls electrons from every atom it passes. It loses energy quickly and stops. A photon without charge or mass meets few atoms and travels far.
+L Alpha is two protons and two neutrons, with charge +2. It is about 7000 times heavier than an electron. Beta is one electron. Gamma is only energy, like X-rays.
+L Now the important safety idea: short range does not mean harmless. Outside the body, alpha is stopped by dead skin. Inside the body, all the energy goes into a few cells beside it. The DNA gets dense damage, often double-strand breaks. This is why radon gas, which gives alpha particles in the lungs, causes lung cancer. The same power is used in treatment: radium-223 for bone metastases of prostate cancer.
+D A Beta passes through paper but stops in a few millimetres of plastic or aluminium. Iodine-131 for Graves disease works mainly by beta particles.
+D B Gamma passes through the whole body, so a camera outside can detect it, as in a technetium-99m scan. Thick lead or concrete is needed to weaken it.
+D C Neutrons have no charge and pass deep into matter. Materials rich in hydrogen, such as water, slow them. They are met in nuclear reactors.
+N Radiation weighting factor: alpha 20; X-ray, gamma and beta 1. Protection: time, distance, shielding.
+
+@pr-rad3-p029-q23
+L The first two neck vertebrae are special. The atlas (C1) is a ring that carries the skull; it has no body and no spinous process. The axis (C2) has a tooth that points up, called the odontoid process or dens. During development the body of C1 joined C2 and became this tooth.
+L The joints divide the work. Between skull and C1 you nod "yes". Between C1 and C2 the ring turns around the tooth, as in "no". About half of neck rotation happens here.
+L The tooth is held to the front arch of C1 by the transverse ligament. If this ligament tears, or becomes weak in rheumatoid arthritis or Down syndrome, C1 slides forward and the tooth can press the cord. The space between them should be 3 mm or less in adults.
+D A C1 is the ring around the tooth, not its owner. A burst of this ring after a load on the top of the head is the Jefferson fracture.
+D C C4 is a typical vertebra with a small body and a split spinous process. It lies near the upper border of the thyroid cartilage.
+D D C6 is typical too. It is known for the carotid tubercle on its transverse process and the level where the larynx ends.
+N The open-mouth view shows the tooth in trauma films, but CT is the best test for a fracture. Hangman fracture is also in C2, through both pars.
+
+@pr-rad3-p005-q11
+C Neonate | The skull still has soft gaps between the bones.
+L An acoustic window is a place where sound can enter and return without meeting bone or gas. Other examples are the full bladder for seeing the uterus, the liver for seeing the right kidney, and the spaces between ribs for the heart.
+L In the newborn, the anterior fontanelle is the main window. From here you see the ventricles, the caudothalamic groove where germinal matrix bleeding starts, and the white matter beside the ventricles. The mastoid fontanelle gives a better look at the cerebellum.
+L The grades of germinal matrix hemorrhage follow the ultrasound: grade 1 only in the germinal matrix; grade 2 in the ventricle without widening; grade 3 with a wide ventricle; grade 4 with bleeding damage in the brain beside it.
+D A Ultrasound uses sound waves and has no ionising radiation, so high radiation is false. It would be a reason against CT in a baby.
+D B MRI gives better detail of the brain. Resolution would be the reason to choose MRI at term, for example to see injury after lack of oxygen.
+D D Low cost is a real benefit but not the reason why it works. Without an open window, even a cheap test would show nothing useful.
+N Premature babies are screened in the first 1-2 weeks and again near term, because bleeding and white matter damage can be silent.
+
+@pr-rad4-p024-q10
+C 12 years old, generalized bone pain | Leukemic cells fill the marrow and press the nerves of the bone and periosteum.
+C Pallor | Low red cells: normal marrow is replaced.
+C Petechiae | Low platelets. This finding separates marrow failure from a simple anemia.
+C Large liver and spleen | Malignant cells have spread to these organs.
+C Symmetrical metaphyseal lucent lines | Bone near the growth plate is weak on both sides: a disease of the whole body.
+L Leukemia is a cancer of blood-forming cells. Blasts fill the marrow, so the three normal cell lines fall: anemia (tired, pale), neutropenia (infection), thrombocytopenia (bleeding).
+L The metaphysis grows fastest, around the knee most of all. A sick child makes less new bone there, and a dark transverse band appears. One sided pain with a mass suggests a bone tumour; symmetrical bands suggest a systemic disease.
+D A Sickle cell disease gives anemia and bone pain crises, but platelets are usually normal or high. Look for bone infarcts, H-shaped vertebrae and, at this age, often a small lost spleen.
+D B Thalassemia gives severe anemia and a large spleen from early childhood, with wide marrow spaces and hair-on-end skull. Petechiae do not fit.
+D C Lymphoma usually starts with painless large nodes or a chest mass. Bone lesions are focal and not symmetrical.
+N First tests: blood count and film. Best test: bone marrow with flow cytometry. Lymphoblastic leukemia (ALL) is the most common childhood cancer.
+
+@pr-rad4-p046-q73
+C 14 years old, nausea, vomiting, weight loss | Low cortisol reduces appetite and energy. It can be mistaken for a stomach disease.
+C Skin pigmentation | ACTH (adrenocorticotropic hormone) is high, so the fault is in the adrenal gland, not in the pituitary.
+C Hypotension | Low aldosterone loses salt and water; low cortisol makes vessels react poorly to adrenaline.
+L The adrenal cortex makes cortisol, aldosterone and androgens. In Addison disease the whole cortex is destroyed. The pituitary sees low cortisol and sends more ACTH. ACTH comes from a parent molecule that also gives melanocyte-stimulating hormone, so the skin becomes dark, mainly in palm creases, scars and gums.
+L Without aldosterone the kidney loses sodium and keeps potassium and acid. So expect low sodium, high potassium, low glucose and mild metabolic acidosis.
+L Confirm with a morning cortisol and ACTH, then the short Synacthen test: cortisol does not rise after synthetic ACTH.
+D A Cushing syndrome is too much cortisol: weight gain, round face, purple striae, high blood pressure and slow growth in a child.
+D B Secondary hyperaldosteronism comes from high renin, as in renal artery stenosis or heart failure. Low potassium would fit, not pigmentation.
+D C Conn syndrome is too much aldosterone from the adrenal itself: high blood pressure and low potassium, the opposite of this boy.
+N Suspected crisis: do not wait for results. Give IV hydrocortisone and normal saline, and correct glucose. Life-long hydrocortisone plus fludrocortisone; double the dose in fever.
+
+@pr-rad4-p029-q23
+C 19-year-old with neck swelling | The thyroid is the likely organ. A diffuse swelling in the young is often autoimmune.
+C Colour over the whole gland | Blood flow is raised everywhere, not only in one nodule.
+L In Graves disease an antibody acts like TSH (thyroid-stimulating hormone) on its receptor. The gland receives an endless "work" signal. It grows, makes too much hormone, and needs more blood, so new and wider vessels appear. On color Doppler the whole gland shines with colour. This is the "thyroid inferno". With the stethoscope you may hear a bruit for the same reason.
+L Doppler also helps to separate two causes of high thyroid hormone. In Graves the gland is producing: flow is high. In thyroiditis the gland is damaged and only leaking stored hormone: flow is low. The treatment is different.
+D A Elastography measures stiffness. A stiff nodule raises the suspicion of cancer, so this fits the study of a single nodule, not a diffuse gland.
+D B Homogeneous echogenicity is a normal thyroid: evenly bright, brighter than the neck muscles. In Graves the gland is often darker and slightly uneven.
+D D Size over 3 cm says only that something is large. A goiter of any cause can reach it, so it does not name the disease.
+N First test in any thyroid swelling is TSH. In Graves: low TSH, high free T4 and T3, positive TSH-receptor antibodies.
+
+@pr-rad4-p029-q24
+C 19 years old | Autoimmune thyroid disease is common in the young, although Graves is more frequent in women.
+C Whole gland large with very strong flow | The gland is stimulated everywhere, so a focal tumour is unlikely.
+L Join structure and function. Diffuse and very vascular means the gland is overactive. Ask then for symptoms of high thyroid hormone: weight loss with good appetite, heat intolerance, tremor, fast heart rate, loose stools and anxiety.
+L Three signs point strongly to Graves and not to other causes of hyperthyroidism: eye disease (exophthalmos), thick skin on the shins (pretibial myxedema) and swollen fingertips (acropachy). They come from the immune attack on tissue outside the thyroid. A simple lid lag can occur in any hyperthyroidism.
+L Treatment choices are antithyroid drugs (methimazole), radioactive iodine or surgery. A beta blocker such as propranolol calms the heart and tremor early.
+D B Hypothyroidism is a functional state, not this picture. Tiredness, cold intolerance, weight gain and high TSH (thyroid-stimulating hormone) with an uneven dark gland would fit Hashimoto disease.
+D C Cancer is usually one hard nodule, with irregular edge, tiny calcifications or a taller-than-wide shape, and normal thyroid function.
+D D A parathyroid adenoma is a small oval dark nodule behind the thyroid. High calcium, kidney stones and bone pain would fit.
+N Drug warning: fever or sore throat on methimazole means stop the drug and check the white cells (agranulocytosis). Propylthiouracil is preferred in the first trimester.
+
+@pr-rad4-p044-q62
+C 22 years old | Young breast tissue is dense, so ultrasound works better than mammography.
+C Lactating | Milk stays in the ducts: galactocele, mastitis and abscess are common.
+C Tender mass | Pain suggests infection or a tense milk cyst, but it does not fully exclude cancer.
+C Strong family history | Raises the risk and the need for follow-up, but does not change the first test.
+L The first need is to know if the lump is fluid or solid. Ultrasound answers at once. Milk cyst: well-defined with fluid or a fat-fluid level. Abscess: thick irregular wall, moving debris inside and strong flow around it. Solid mass: needs its shape described, and often a biopsy.
+L A lactating breast has much glandular tissue and milk, which is white on mammography, just like a tumour. Ultrasound does not have this problem and uses no radiation. It can also guide a needle in the same visit.
+D G Breast MRI is for yearly screening of high-risk women and for finding the extent of cancer. Lactating tissue enhances strongly and makes it difficult to read.
+D H Chest CT looks at lungs, mediastinum and vessels. It would fit a suspected lung mass or mediastinal disease, not a lump in the breast.
+D K CT of thorax, abdomen and pelvis searches for metastases. It fits staging after an advanced breast cancer has been proven.
+N Mastitis: flucloxacillin or dicloxacillin and continue breastfeeding. Abscess: antibiotics plus aspiration. No improvement: biopsy.
+
+@pr-rad4-p028-q21
+C 22 years old | Cancer is very rare, and the breast is dense and sensitive to radiation.
+C Pain in one breast | Focal pain may come from a cyst, infection or fibroadenoma, so a targeted look is reasonable.
+L Mammography separates fat (dark) from gland and tumour (both white). In an older breast much gland has changed to fat, so a white tumour is easy to see. In a young breast almost everything is white. The tumour hides, like a snowball in snow.
+L Ultrasound works differently. Gland is bright, while most tumours are darker and cysts are black. So dense tissue makes a good background. The painful point can be examined directly with the probe.
+L The age rule for a focal breast symptom is: under 30 ultrasound first; 40 and over mammography first; 30-39 either is accepted.
+D A Screening mammography is for women without symptoms, usually from 40 at average risk. This patient has a symptom and is far too young.
+D B Diagnostic mammography uses extra views to solve a symptom. It would be first at 45, or second here if ultrasound looks suspicious.
+D C MRI is very sensitive but gives many false alarms. It fits screening in a BRCA carrier or planning in known cancer.
+N Cyclical pain in both breasts before the period is hormonal. Examine, reassure, and advise a well-fitting bra and simple pain relief.
+
+@pr-rad4-p041-q52
+C 25 years old | Fibroadenoma is the most common solid breast lump at this age.
+C Freely mobile | The lump is not fixed to the tissue around it, which is a benign sign.
+C Well circumscribed | A smooth border means it pushes tissue away instead of invading it.
+C No family history | The risk of cancer is low.
+L Every breast lump goes through the triple assessment: examination, imaging and, when needed, tissue. The result is safe only when the three agree.
+L Ultrasound separates the two likely answers. A cyst is black with a thin wall and a bright zone behind it. A fibroadenoma is an oval, evenly dark solid lump that is wider than tall and lies parallel to the skin. Cancer is irregular, often taller than wide, with a dark shadow behind.
+L A fibroadenoma comes from the stroma and glands of a lobule and reacts to estrogen. It can grow in pregnancy and shrink after menopause.
+D B A mammogram in dense breasts can miss the lump and gives radiation. It would be first at 40 or more, together with ultrasound.
+D C MRI is not needed for one simple lump. It fits high-risk screening, implant problems or measuring a known cancer.
+D D Core biopsy is a tissue test, not an imaging modality. It follows when the ultrasound is suspicious or does not fit the examination.
+N A typical fibroadenoma can be followed. Remove or biopsy it if it grows quickly, is large, or looks unusual (phyllodes tumour).
+
+@pr-rad4-p042-q53
+C 25 years old | Imaging starts with ultrasound because the breast is dense.
+C Mother had breast cancer | Her own risk is higher, but most young women with a lump still have a benign one.
+C Soft, mobile, 2 cm | These features suggest a cyst or fibroadenoma, not cancer.
+L Two different problems are present. The first is the lump: what is it now? The second is the inherited risk: what may happen in the future? Solve the lump first.
+L Ultrasound decides the next action. Simple cyst: stop, or aspirate if painful. Typical solid benign lump: follow-up or biopsy, depending on risk. Irregular mass: core biopsy under ultrasound. A core needle takes a piece of tissue, so it shows if a cancer is invasive and gives receptor status; a fine needle takes only cells.
+L With a strong family history the limit for doing a biopsy is lower, but the image still comes first. A biopsy before imaging can cause bleeding that changes the picture.
+D A Mammography hides lesions in dense breasts, and CT has no part in the study of a lump. Mammography would be first after 40.
+D C Biopsy at once skips the look. It would be correct if ultrasound had already shown a solid suspicious mass.
+D D BRCA testing with counseling is useful later, best started with the affected relative. It would be next if she had no lump and asked about her risk.
+N Order: examination, ultrasound, then core biopsy if needed. Ask at which age the mother was diagnosed, and about ovarian cancer.
+
+@pr-rad4-p050-q86
+C Irregular cycles with heavy bleeding | She does not ovulate regularly. Without progesterone the lining grows thick and then bleeds heavily.
+C Frontal hair loss and acne | Hair follicles and oil glands react to too much androgen (male-type hormone).
+C Hb 9.5 and ferritin 3.1 | Empty iron stores (ferritin normal about 15-200 ng/mL). The anemia is already explained by blood loss.
+L Do not stop at the anemia. Ask: why does she lose iron? Heavy periods. Why are the periods heavy? No ovulation. Why no ovulation, plus acne and hair loss? High androgens. So the next test is testosterone.
+L The usual cause is polycystic ovary syndrome (PCOS). Insulin resistance and high LH (luteinizing hormone) push the ovary to make androgens, and follicles stop growing before ovulation. The Rotterdam rule needs two of three: rare ovulation, high androgens (signs or blood test), polycystic ovaries on ultrasound.
+L Exclude imitators: pregnancy, thyroid disease, high prolactin and late-onset congenital adrenal hyperplasia (17-hydroxyprogesterone).
+D C Cortisol is for Cushing syndrome. Purple wide striae, easy bruising, weak thighs and high blood pressure would lead to it.
+D D Abdominal ultrasound does not measure hormones, and the ovaries need a pelvic scan. It fits suspected gallstones or a large spleen.
+D E Vitamin B12 and folate are for anemia with large red cells. A vegan patient or one with numb feet would fit.
+D G Hemoglobin electrophoresis is for microcytic anemia with normal ferritin and affected relatives.
+V Ferritin | 3.1 | women about 15-200 ng/mL | Low
+N Treat both: iron, and combined contraceptive pills to regulate cycles and lower androgens, if there is no contraindication.
+
+@pr-rad4-p050-q87
+C Hemoglobin 10.6 on a routine check | Mild and without symptoms: probably present for years. The normal for men is about 13.5-17.5 g/dL.
+C Mother and both sisters have anemia | Several relatives in two generations suggest an inherited trait.
+C Ferritin 115 (normal) | Iron stores are full, so iron deficiency is unlikely.
+L Hemoglobin is made of heme (with iron) and globin chains. Small pale red cells appear when either part is missing. Iron is fine here, so think of the globin chains: thalassemia.
+L Adult blood is mainly HbA (two alpha, two beta chains), with a little HbA2 (under 3.5%) and very little HbF. In beta-thalassemia trait fewer beta chains are made. The free alpha chains join delta chains instead, so HbA2 rises above 3.5%. Electrophoresis separates and measures these types. It also finds HbS and HbC.
+L The blood count helps too: in trait the red cells are very small but their number is normal or high. In iron deficiency the number is low.
+D A Bone marrow is for unexplained low cell lines, blasts or suspected marrow disease. Fever, bleeding or low platelets would lead to it.
+D E B12 and folate are for large red cells. Poor diet, stomach surgery, alcohol or numb feet would fit.
+D H Erythropoietin is measured when kidney disease or polycythemia is suspected. High hemoglobin would be the usual reason.
+D I The Coombs test looks for antibodies on red cells. Jaundice, high reticulocytes and spherocytes in a sudden anemia would fit.
+V Ferritin | 115 | men about 30-300 ng/mL | Normal
+N Do not give iron without proof of deficiency. If the partner also has beta trait, each child has a 25% chance of thalassemia major, so offer partner testing.
+
+@pr-rad4-p039-q45
+C 30-year-old with a palpable mass | At 30-39 years, ultrasound or diagnostic mammography is accepted as the first test.
+C Label with clock position and distance | "Right 9:00, 2 cm" means the lateral side of the right breast, 2 cm from the nipple. Ultrasound images are marked this way.
+C Brighter zone below the lesion | An artifact that only sound can make.
+L An ultrasound image shows layers from the probe downward: skin as a bright line, dark fat lobules, bright glandular tissue, chest muscle, and ribs with shadows. The image is a small rectangle, not the whole breast.
+L Artifacts help you to recognise the method. Enhancement (bright behind) means sound passed easily, as in a cyst. Shadow (dark behind) means sound was stopped, as in calcium or many cancers. X-ray and magnetic methods do not have these.
+L "Palp" written on the image means that the probe was over the lump that the patient or doctor feels.
+D A MRI shows both breasts together in slices, with the chest wall behind, usually after contrast. It fits high-risk screening or staging of known cancer.
+D B A mammogram shows the whole compressed breast on a black background, with a view label such as CC (from above) or MLO (oblique).
+D D CT shows a slice through the chest with lungs, heart and ribs. A breast mass may be seen on it by chance.
+N Position on ultrasound: side, clock hour, distance from the nipple. Use the same words in the biopsy request.
+
+@pr-rad4-p003-q3
+C Taller than wide | The nodule grows across the normal tissue layers, which suggests invasion.
+C Microcalcifications | Tiny bright points; they can be psammoma bodies of papillary carcinoma.
+C 2 cm | Large enough: a highly suspicious nodule needs needle sampling from 1 cm.
+L Most thyroid nodules are benign, so not every nodule gets a needle. Two facts decide: how suspicious it looks, and how large it is. The TI-RADS system gives points for solid content, dark echo, taller-than-wide shape, irregular border and bright points. More points mean a smaller size limit for fine needle aspiration (FNA): 1 cm for highly suspicious, 1.5 cm for moderate, 2.5 cm for mild.
+L Here the points are high and 2 cm is above 1 cm. So take cells under ultrasound guidance. The report uses the Bethesda system, from I (not enough cells) to VI (malignant).
+L FNA cannot separate follicular adenoma from follicular carcinoma, because this needs to show invasion of the capsule or vessels.
+D A TSH is measured in every nodule. It changes the plan only when it is low: then a radionuclide scan looks for a hot nodule, which is rarely cancer.
+D B Follow-up fits a small or low-suspicion nodule, for example a spongy one of 1 cm. Waiting here could delay treatment.
+D C CT-PET is for spread of known aggressive cancer. It does not name a nodule, and its result would still need FNA.
+N Papillary carcinoma is the most common type. It spreads first to neck nodes, so scan the lateral neck too.
+
+@pr-rad4-p050-q85
+C Headache and blurred vision | Too many platelets block and irritate very small vessels.
+C Just-palpable spleen | The spleen is active in a marrow disease. In a reactive rise it is usually not large.
+C Platelets 900,000/uL | Twice the upper limit.
+C Ferritin 85.7 | Iron deficiency, a common cause of high platelets, is excluded.
+L High platelets have two groups of causes. Reactive: infection, inflammation, bleeding, iron deficiency, surgery or a removed spleen. Here platelets react to signals and work normally. Clonal: one stem cell has a mutation and makes platelets without a signal. This is a myeloproliferative neoplasm.
+L Essential thrombocythemia (ET) is the clonal disease with mainly platelets. About half have JAK2 V617F; others have CALR or MPL. The marrow shows many large mature megakaryocytes. It is also needed to exclude early myelofibrosis, which looks similar but has a worse outcome.
+L The danger is clotting, in arteries and veins. With extremely high counts bleeding can occur too, because von Willebrand factor is used up.
+D D Ultrasound can measure the spleen, but the hand has already found it. It would not show why platelets are high.
+D G Hemoglobin electrophoresis is for microcytic anemia with normal iron and affected relatives.
+D H Erythropoietin helps in high hemoglobin: low in polycythemia vera, high in lung disease or some tumours.
+V Platelets | 900,000/uL | 150,000-450,000/uL | High
+V Ferritin | 85.7 | 15-200 | Normal
+N Treatment: low-dose aspirin for most; add hydroxyurea in high risk (over 60 years or a previous clot).
+
+@pr-rad4-p023-q7
+C 39-year-old woman | Thyroid disease is much more common in women.
+C Neck swelling for 6 months | Slow growth fits a goiter or nodule rather than an acute infection.
+C Dysphagia | The large gland may press the esophagus, which lies behind the trachea.
+L Ask first: does the swelling belong to the thyroid? It moves up on swallowing, because the gland is attached to the larynx and trachea. Ultrasound confirms this and answers more: is it one nodule or many, solid or cystic, are there suspicious signs, and are the neck nodes normal?
+L The thyroid lies just under the skin, so a high-frequency probe gives very sharp images. There is no radiation and no iodine. A needle can be guided in the same visit. TSH is taken at the same time.
+L Pressure symptoms make a second test possible, not a different first test. If the lower border goes behind the sternum, ultrasound cannot follow it, and CT shows the trachea and the chest part.
+D A Contrast CT is the next step for a goiter behind the sternum or a deep neck abscess. Iodine can disturb thyroid function and later radioiodine treatment.
+D B MRI shows invasion of soft tissue without iodine. It fits a large cancer or a tumour near the skull base, after ultrasound.
+D D Neck X-ray shows only a pushed trachea or calcium. It is useful for a swallowed coin or suspected epiglottitis.
+N Red flags: fast growth, hoarse voice, hard fixed lump, neck nodes, previous neck radiation.
+
+@pr-rad4-p026-q16
+C 39 years old | Over 30, so mammography is suitable and useful.
+C Peau d'orange | The skin looks like orange peel because tumour cells block the skin lymphatics. Swollen skin is held down at the hair follicles, which makes small pits.
+C Firm 2 x 3 cm mass | A solid lump under the changed skin: cancer until proven otherwise.
+C Normal right breast on examination | A small cancer can be present and not felt, so this side still needs imaging.
+L The triple assessment is examination, imaging, biopsy, in this order. Imaging first gives the map: size, a second focus, calcifications spreading in the ducts, and the other breast. After a biopsy, blood and swelling can hide these details.
+L Why both breasts? A woman with one breast cancer has a higher risk of another on the other side. The two sides are also compared, because asymmetry is an important sign. Ultrasound then looks at the lump and the axilla.
+D A One-sided mammography loses the comparison and can miss a second cancer. It fits short follow-up of one breast after both were recently imaged.
+D C Core biopsy is necessary and comes next, guided by the images. It gives the cancer type, grade and receptors (estrogen, progesterone, HER2).
+D D MRI fits later questions: the real extent, response to chemotherapy, or a hidden primary with positive axillary nodes.
+N Skin edema from cancer is stage T4. Such locally advanced disease usually gets staging scans and chemotherapy before surgery.
+
+@pr-rad4-p016-q4
+C Lifetime risk 20% | This is the border for high risk. An average woman has about 12-13%.
+C 39 years old | Under 40, average-risk women do not start mammography, but high-risk women start earlier.
+C Positive family history | It is the reason to calculate risk with a model such as Tyrer-Cuzick.
+L Screening looks for cancer in a woman without symptoms. A better test is used when the risk is higher. In high-risk women cancers often grow faster and appear in dense breasts, where mammography is weak.
+L MRI with gadolinium does not depend on density. A cancer needs new leaky vessels, so it takes up contrast quickly and becomes bright. MRI finds more cancers than mammography and ultrasound together. Mammography is still kept because it shows the fine calcifications of ductal carcinoma in situ (DCIS), which MRI can miss.
+L So the tests complete each other: MRI for blood flow, mammography for calcium, ultrasound as extra help or for guiding a needle.
+D A Mammography alone is the plan for average risk, usually from age 40. A lifetime risk under 15% would fit.
+D B CT gives a high dose to the breast and shows small lesions poorly. It fits staging of a proven cancer, not screening.
+D C Ultrasound alone misses calcifications and gives many false alarms. It is the first test for a lump in a woman under 30.
+N Annual MRI also for BRCA carriers and after chest radiation between 10 and 30 years of age.
+
+@pr-rad4-p018-q11
+C Family history of breast cancer | One affected first-degree relative about doubles the risk; more or younger relatives raise it further.
+C Lifetime risk of 20% | She reaches the high-risk group, so mammography needs a partner test.
+L Learn the three risk groups. Average: under 15%, mammography only. Intermediate: 15-20%, mammography, with extra tests discussed case by case, for example for dense breasts. High: 20% or more, mammography plus MRI every year.
+L Who is high risk? A calculated risk of 20% or more, a BRCA1 or BRCA2 mutation, an untested first-degree relative of a carrier, or chest radiation at a young age, for example for Hodgkin lymphoma.
+L Many centres alternate the two tests every six months, so a fast-growing cancer has less time to hide between screens. Ultrasound joins the plan as an additional look, or replaces MRI when a woman cannot enter the scanner or receive gadolinium.
+D A It leaves out MRI, the most sensitive test. This plan is right for a woman of 45 with no family history.
+D B The mistake here is CT. Radiation is high and breast detail is low. CT appears in cancer care only to search for spread.
+D C Ultrasound depends on the operator and cannot replace mammography. It would be chosen alone for a symptom in a pregnant or very young woman.
+N Search the list of answers for MRI: in screening, a risk of 20% is the number that adds it. MRI for screening always needs contrast.
+
+@pr-rad4-p023-q9
+C Features of acromegaly | Too much growth hormone (GH) in an adult: large hands, feet, jaw and tongue, sweating, new diabetes, sleep apnea.
+C Laboratory findings support it | Biochemistry comes first; imaging then finds the source.
+L GH makes the liver produce IGF-1, which grows bone and soft tissue. In adults the growth plates are closed, so bones become thick, not long. In children the same disease causes gigantism.
+L IGF-1 is stable during the day, so it is the first blood test. GH moves up and down, so it is tested after 75 g glucose: normally sugar suppresses GH, but a tumour does not obey.
+L More than 95% of cases come from a pituitary adenoma. MRI with gadolinium shows it: normal pituitary enhances quickly, the adenoma more slowly, so it looks darker. MRI also shows if the optic chiasm is lifted, which causes loss of both outer visual fields.
+D B A sella X-ray can show only an enlarged bony space. It is an old method and says nothing about the tumour itself.
+D C CT shows bone well and the gland less well. It is the choice when MRI is impossible, or to plan the bony route for surgery.
+D D CT-PET is for spread of cancer. It would fit a rare tumour elsewhere that makes GHRH, not a pituitary adenoma.
+N First treatment: transsphenoidal surgery. If disease remains: octreotide or lanreotide, cabergoline, pegvisomant or radiotherapy. Screen for heart disease, diabetes and colon polyps.
+
+@pr-rad4-p045-q70
+C Severe headache | Sudden and maximal within a minute (thunderclap) is the typical story.
+C Bright sulci, fissures and basal cisterns | These spaces normally hold dark CSF (cerebrospinal fluid). White means fresh blood has mixed with it.
+L The large arteries of the brain run in the subarachnoid space, around the circle of Willis. A weak point at a branch can become a berry aneurysm. When it bursts, blood enters the basal cisterns under arterial pressure. Pressure in the head rises at once, so there is headache, vomiting, neck stiffness and sometimes loss of consciousness.
+L CT is almost 100% sensitive in the first 6 hours, then blood is diluted and the test weakens. If CT is normal and suspicion stays, do a lumbar puncture: after about 12 hours it shows xanthochromia, a yellow colour from broken red cells.
+D A Epidural blood is one lens-shaped clot next to the skull, usually with a temporal fracture and a lucid interval after a head injury.
+D B Subdural blood is a crescent over the hemisphere. An older person with a small fall and slowly increasing confusion would fit.
+D D Intracerebral blood is a white mass inside the brain, often in the basal ganglia of a hypertensive patient, with sudden weakness of one side.
+N Complications by time: rebleeding (first 24 hours), hydrocephalus (early), vasospasm (days 4-14). Give oral nimodipine for 21 days, find the aneurysm by CT angiography, then coil or clip it.
+
+@pr-rad4-p015-q3
+C Spiculated mass | Thin lines go out from the mass like a star. The tumour pulls the tissue around it by fibrosis.
+C Architectural distortion | The normal lines of the breast are pulled to one point.
+C Skin thickening | Edema or invasion of the skin.
+C 42 years old, new lump | The image fits a clinical suspicion.
+L BI-RADS turns an image into a number, and each number has an action. 0: incomplete, more images. 1: normal. 2: benign. 3: probably benign, repeat in 6 months. 4: suspicious, biopsy. 5: highly suggestive of cancer, biopsy. 6: already proven cancer.
+L One classical sign is often enough for 4. Three strong signs together, as here, give at least 95% probability: 5. The number expresses the image only; it never replaces tissue.
+L Group 4 has parts: 4A 2-10%, 4B 10-50%, 4C 50-95%. This helps to judge if the biopsy result agrees with the picture.
+D A 6 needs a biopsy that already shows cancer. The same picture would become 6 if she had it before surgery or during chemotherapy.
+D B 4 is for less typical findings, such as an irregular mass without spicules or a group of coarse uneven calcifications.
+D C 3 is for a smooth oval mass that is probably a fibroadenoma. The chance of cancer is 2% or less.
+N Next step: ultrasound of breast and axilla with core biopsy, and receptors (estrogen, progesterone, HER2).
+
+@pr-rad4-p022-q6
+C 44 years old, hypertension on 4 drugs | Resistant hypertension: look for a secondary cause.
+C Features of hyperaldosteronism | Too much aldosterone keeps sodium and loses potassium. Renin is low because volume is high.
+C Changes in both adrenals | The image cannot say which gland makes the hormone.
+L The two main causes need different treatment. One adenoma: remove the gland. Both glands overactive: give a drug for life. So the important fact is the side, not only the picture.
+L Images show shape; they do not show function. An adenoma of 5 mm can be invisible, and a visible nodule can be silent. Adrenal venous sampling (AVS) measures the hormone directly. A catheter goes from the femoral vein into both adrenal veins. Aldosterone is divided by cortisol, to correct for dilution. A ratio about four times higher on one side means that side is the source.
+L The right adrenal vein is short and enters the vena cava directly, so it is the difficult side.
+D A In- and out-of-phase MRI proves fat inside an adenoma. It fits an adrenal mass found by chance, to separate adenoma from metastasis.
+D B Adrenal CT comes first in every patient, mainly to exclude a large carcinoma. It was already done and is not decisive.
+D C Nuclear scans have low sensitivity for tiny adenomas. MIBG fits another disease: pheochromocytoma.
+N Screening test: aldosterone-to-renin ratio, after correcting potassium. A young patient under 35 with low potassium and one clear adenoma may go to surgery without AVS.
+
+@pr-rad4-p005-q9
+C Ashkenazi Jewish | About 1 in 40 carries one of three founder mutations in BRCA1 or BRCA2, much more than in the general population.
+C Mother with breast cancer, aunt with ovarian cancer | Breast and ovary together in one family is the typical BRCA pattern.
+C Routine visit, no symptoms | There is time for a careful risk assessment before any treatment.
+L BRCA1 and BRCA2 repair double-strand breaks of DNA. A person who inherits one damaged copy needs to lose only the second copy in one cell to start a cancer. Inheritance is autosomal dominant: each child has a 50% chance, and it can also come through the father.
+L The lifetime risk for a carrier is about 60-70% for breast cancer. For ovary it is about 40% with BRCA1 and 15-20% with BRCA2.
+L Counseling comes before the blood test. She must understand what a positive, negative or uncertain result means for her, her children and her sisters.
+D A Standard screening fits a woman with no important family history. Here it would miss a possible very high risk.
+D B A mammogram shows cancer today, not a gene. A normal image does not lower her inherited risk. Screening alone fits average risk.
+D D Preventive surgery or tamoxifen comes only after risk is proven and discussed. A known BRCA1 mutation at this age would make it reasonable.
+N Carriers: annual MRI plus mammography, and removal of ovaries and tubes at about 35-40 years for BRCA1, 40-45 for BRCA2.
+
+@pr-rad4-p012-q26
+C Ashkenazi woman of 45 | Her background alone raises the chance of a BRCA mutation.
+C Mother had breast cancer at 48 | Cancer before 50 suggests an inherited cause.
+C Aunt had ovarian cancer | Ovarian cancer at any age in a close relative is a reason for genetic assessment.
+L Take a family history like a detective. Warning signs for a hereditary syndrome are: breast cancer before 50, cancer in both breasts, triple-negative cancer, a man with breast cancer, ovarian, pancreatic or aggressive prostate cancer in the same family, and Ashkenazi ancestry.
+L If signs are present, refer to genetic counseling. "With or without testing" is correct, because the woman decides after she has the information. When possible, test the relative who had cancer first: then a negative result in the patient is easier to trust.
+L The result changes real decisions: MRI screening, timing of ovary removal, and testing of family members. In women with cancer it also opens treatment with PARP inhibitors.
+D A Reassurance fits when only one distant relative had breast cancer at an old age. This family has two related cancers.
+D B She may have a mammogram for her age, but alone it does not answer the genetic risk. It is enough at average risk.
+D D Tamoxifen lowers estrogen-positive cancer in women with proven high risk. It can cause clots and endometrial cancer, so it is not given before assessment.
+N BRCA mutations are autosomal dominant. Always ask about the father's side of the family too.
