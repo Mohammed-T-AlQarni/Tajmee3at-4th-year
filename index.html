@@ -132,6 +132,14 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .donebtn{margin:0 16px 14px;align-self:flex-start;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer;font-size:13px;font-weight:600}
 .donebtn:hover{color:var(--ink);border-color:#4a4f6c}.rcw.done .donebtn{color:var(--ok);border-color:var(--ok)}
 .dtag{color:var(--ok);font-weight:600}
+/* small reset button, top right of every rotation, Shaikah box and AI lecture */
+.rst{flex:none;width:34px;height:34px;padding:0;display:grid;place-items:center;border-radius:10px;border:1px solid rgba(190,100,106,.5);background:linear-gradient(130deg,#5a2c32,#2b1c22);color:#eab6b6;cursor:pointer;position:relative}
+.rst::after{content:"";position:absolute;inset:-5px}.rst:hover{filter:brightness(1.2)}.rst:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}
+.qtop{position:relative}.qtop:has(.rst){padding-right:46px}.qtop>.rst{position:absolute;top:5px;right:0}.rst[disabled]{opacity:.35;cursor:default;filter:none}
+.rsw{position:relative}.rsw>.rst{position:absolute;top:12px;right:12px;z-index:1}.rcw.rsw .rc h3,.rcw.rsw .solo h3,.rcb .rc h3{padding-right:42px}
+.shw{position:relative}.shw>.rst{position:absolute;top:9px;right:21px;z-index:1}.shw .shb .t{padding-right:40px;min-height:30px}
+.rcb,.lecw{position:relative;display:flex}.rcb>.rc,.lecw>.lec{flex:1;min-width:0}.lecw>.rst{position:absolute;top:10px;right:12px;z-index:1}.lecw>.lec{padding-right:58px}
+.modal .btn.danger{background:linear-gradient(120deg,#7a2c33,#3c171c);border:1px solid #a5545b;color:#fbe3e3}.modal .btn.danger:hover{filter:brightness(1.15)}.modal b{color:var(--ink)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
 .modal .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:440px;width:100%}
 .modal h3{font-size:20px;margin-bottom:10px}.modal p,.modal li{color:var(--mut);font-size:15px;line-height:1.5}.modal ul{margin:8px 0 16px 18px}
@@ -366,6 +374,46 @@ document.getElementById('blocks').addEventListener('click',e=>{
   S.block=b.dataset.block;save();goHome();
 });
 
+/* ---------- reset one rotation, Shaikah box or AI lecture ---------- */
+const RKIND={p:s=>q=>!q.sh&&slug(q.r)===s,s:s=>q=>q.sh&&slug(q.pr)===s,a:s=>q=>slug(q.r)===s,l:s=>q=>q.lid===s};
+function resetSet(k){
+  const w=k[0],s=k.slice(2),qs=(w==='p'?Object.values(BYP):w==='s'?SHQ:AQ).filter(RKIND[w](s));if(!qs.length)return null;
+  const r=qs[0].r,name=w==='p'?r:w==='s'?'Shaikah MCQs · '+qs[0].pr:w==='a'?r+' (AI questions)':((LECS.find(x=>x.id===s)||{}).l||'this lecture');
+  let a=0,ok=0,m=0;qs.forEach(q=>{const x=S.answers[q.i];if(x){a++;if(x.ok)ok++;}if(S.mistakes[q.i])m++;});
+  const dn=w==='p'&&!!S.done[r];
+  return {w:w,qs:qs,r:r,name:name,a:a,ok:ok,m:m,dn:dn,any:!!(a||m||dn),what:w==='l'?'lecture':w==='s'?'Shaikah part':'rotation'};
+}
+function rstBtn(k){
+  const x=resetSet(k);if(!x)return '';
+  return `<button class="rst" data-reset="${k}" ${x.any?'':'disabled'} title="${x.any?'Reset':'Nothing to reset yet'}" aria-label="Reset ${esc(x.name)}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.4"/><path d="M3.5 3.4v5h5"/></svg></button>`;
+}
+function doReset(k){
+  const x=resetSet(k);if(!x)return;const ids={};
+  x.qs.forEach(q=>{ids[q.i]=1;delete S.answers[q.i];delete S.mistakes[q.i];});
+  for(const p in S.pos)if(ids[S.pos[p]])delete S.pos[p];
+  if(x.w==='p')delete S.done[x.r];
+  if(V)S.practice='all';
+  save();closeModal();route();
+}
+function askReset(k){
+  const x=resetSet(k);if(!x||!x.any)return;closeModal();
+  const other=x.w==='p'?' Its Shaikah MCQs and AI questions are not touched.':x.w==='s'?' The past questions of this rotation are not touched.':x.w==='a'?' All its lectures go back to 0. Its past questions are not touched.':' The other lectures are not touched.';
+  const d=document.createElement('div');d.className='modal';d.id='modal';
+  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Reset ${esc(x.name)}?</h3>
+   <p id="mrd">Are you sure you want to reset this ${x.what}? This cannot be undone.</p>
+   <ul><li><b>${x.a} answered question${x.a===1?'':'s'}</b>${x.a?` (${x.ok} correct)`:''} will be forgotten, and the ${x.what} goes back to <b>0 / ${x.qs.length}</b>.</li>
+   <li>They are also taken out of your total count and your correct percentage.</li>
+   ${x.m?`<li>${x.m} question${x.m===1?' leaves':'s leave'} your Review mistakes list.</li>`:''}${x.dn?'<li>The "done" mark is removed.</li>':''}
+   <li>The questions stay, so you can solve them again.${other}</li></ul>
+   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Yes, reset to 0</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener('click',e=>{if(e.target===d)closeModal();});
+  document.getElementById('mcancel').onclick=closeModal;
+  document.getElementById('mok').onclick=()=>doReset(k);
+  document.getElementById('mcancel').focus();
+}
+document.getElementById('app').addEventListener('click',e=>{const b=e.target.closest('.rst');if(b){e.preventDefault();askReset(b.dataset.reset);}});
+
 /* ---------- done rotations ---------- */
 const dkey=r=>(AI()?'ai:':'')+r;
 function isDone(r){return !!(S.done&&S.done[dkey(r)]);}
@@ -403,9 +451,9 @@ function rotations(){
 function shBox(r){
   const qs=shQs(r);if(!qs.length)return '';
   let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});
-  return `<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Shaikah MCQs <span class="vnew">NEW</span></span>
+  return `<div class="shw">${rstBtn('s:'+slug(r))}<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Shaikah MCQs <span class="vnew">NEW</span></span>
     <span class="prog" style="display:block" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></span>
-    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span><span class="go shgo">${a?'Continue':'Start'} Shaikah MCQs →</span></a>`;
+    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span><span class="go shgo">${a?'Continue':'Start'} Shaikah MCQs →</span></a></div>`;
 }
 /* ---------- AI: block -> rotation -> lecture ---------- */
 const AIB=[['12','Blocks 1 & 2'],['34','Blocks 3 & 4']];
@@ -420,16 +468,16 @@ function renderAIBlock(b){
   const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))].sort((x,y)=>x.localeCompare(y)),nm=(AIB.find(x=>x[0]===b)||[])[1];
   app.innerHTML=`<div class="qtop"><a class="btn" href="#ai">← Blocks</a><h2>${esc(nm)}</h2></div><div class="grid">`+rs.map(r=>{
     const l=ls.filter(x=>x.r===r),rd=l.filter(x=>x.n).length;
-    return `<a class="rc" href="#ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a>`;}).join('')+`</div>`;
+    return `<div class="rcb rsw">${rstBtn('a:'+slug(r))}<a class="rc" href="#ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a></div>`;}).join('')+`</div>`;
 }
 function renderAIRot(s){
   const ls=LECS.filter(x=>slug(x.r)===s);if(!ls.length){renderAIHome();return;}
   const r=ls[0].r,b=ls[0].b;
-  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai-b-${b}">← Rotations</a><h2>${esc(r)}</h2></div>
+  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai-b-${b}">← Rotations</a><h2>${esc(r)}</h2>${rstBtn('a:'+s)}</div>
    <p class="src">Choose the lecture you studied and solve its questions.</p><div class="lecs">`+ls.map((x,k)=>{
     const c=tally(AQ.filter(q=>q.lid===x.id));
     if(!x.n)return `<div class="lec soon"><span class="no">${k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>Coming soon</small></span></div>`;
-    return `<a class="lec${c.a===c.n?' full':''}" href="#ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions${x.np?` · ${x.np} with pictures`:''} · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a>`;}).join('')+`</div>
+    return `<div class="lecw">${rstBtn('l:'+x.id)}<a class="lec${c.a===c.n?' full':''}" href="#ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions${x.np?` · ${x.np} with pictures`:''} · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a></div>`;}).join('')+`</div>
    <a class="go past" style="margin:18px 0 0" href="#r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`;
 }
 function openLec(id){
@@ -451,7 +499,7 @@ function renderHome(){
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
     const dn=isDone(r);
     const nw=qs.some(q=>q.nw);
-    return `<div class="rcw${dn?' done':''}${nw?' new':''}"><a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}${nw?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
+    return `<div class="rcw rsw${dn?' done':''}${nw?' new':''}">${rstBtn('p:'+slug(r))}<a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}${nw?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
       <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} past years →</a>
@@ -493,7 +541,7 @@ function cur(){return BY[V.list[V.idx]];}
 function renderQuiz(focusCard){
   const title=V.mode==='review'?'Review mistakes':V.rot, back=V.lec?'#ai-r-'+slug(V.lr):HOME();
   if(V.list.length)needMore(cur());
-  let html=`<div class="qtop"><a class="btn" href="${back}">← ${V.lec?'Lectures':AI()?'Blocks':'Rotations'}</a><h2>${esc(title)}</h2></div>`;
+  let html=`<div class="qtop"><a class="btn" href="${back}">← ${V.lec?'Lectures':AI()?'Blocks':'Rotations'}</a><h2>${esc(title)}</h2>${V.mode!=='rot'?'':rstBtn(V.lec?'l:'+V.lec:V.sh?'s:'+slug(SHQ.find(q=>q.r===V.rot).pr):'p:'+slug(V.rot))}</div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
       ${V.sh||V.lec?'':'<label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>'}

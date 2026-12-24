@@ -53,6 +53,9 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2e. Reset buttons (24 Dec 2026)
+Small faded red button (circular arrow), top right of each rotation card, Shaikah box, AI rotation, AI lecture and inside an open rotation. It asks first (`askReset`), then `doReset` deletes the answers, mistakes, saved position and done mark of only that part. Keys: `p:` past, `s:` Shaikah, `a:` AI rotation, `l:` AI lecture.
+
 ## 2d. Thorough explanations ("More explanation" arrow): FINISHED on 24 Dec 2026
 The owner's words: the AI questions are for learning, so he needs better, thorough explanations, with the normal value beside each lab number, and an obvious arrow button that opens them. He wants this for ALL questions: past years, Shaikah, AI, Health. Slides are the main reference.
 - **On the site already:** the table "Normal values" (all questions with lab numbers) and the violet "More explanation" button. The button appears only when a question has an explanation, so publishing half-finished work is safe.
