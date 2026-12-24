@@ -54,7 +54,12 @@ try:
         pg.goto(BASE + '#r-nephrology'); pg.wait_for_selector('.opt')
         pg.keyboard.press('1'); pg.keyboard.press('Enter'); pg.wait_for_selector('.fb')
         ok('keyboard 1 + Enter grades', True)
-        ok('explanation sections open by default', pg.locator('.fb details[open]').count() == 3)
+        # with a thorough explanation the three old sections move into the "More explanation" box; without one they stay open below the answer
+        pg.wait_for_timeout(1500)
+        if pg.evaluate("!!(window.RQC_X||{})[Q0]".replace('Q0', "Object.keys(JSON.parse(localStorage.getItem('clinical-rotations-block-1-2-v1')).answers)[0]")):
+            pg.click('#more'); box = pg.inner_text('#morebox').lower(); pg.click('#more')
+            ok('old sections moved into More explanation', pg.locator('.fb details[open]').count() == 0 and 'if the case changes' in box and 'references:' in box and 'keep in mind' in box, box[:120])
+        else: ok('explanation sections open by default', pg.locator('.fb details[open]').count() == 3)
         first_id = pg.evaluate('JSON.parse(localStorage.getItem("clinical-rotations-block-1-2-v1")).answers')
         ok('answer saved under the existing storage key', len(first_id) == 1)
         pg.reload(); pg.wait_for_selector('.opt')
