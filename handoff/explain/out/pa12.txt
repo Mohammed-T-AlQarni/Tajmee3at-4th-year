@@ -15,7 +15,7 @@ C One of the commonest bleeding disorders | Von Willebrand disease is the most c
 L When a vessel is cut, collagen is exposed. VWF sticks to the collagen and catches platelets through their glycoprotein Ib receptor. Without enough VWF the platelets are normal in number but cannot hold on.
 L VWF also carries factor VIII and protects it from breakdown. If VWF is very low, factor VIII falls too, and the aPTT (activated partial thromboplastin time) may be long.
 L Diagnosis needs three tests: VWF antigen (amount), VWF activity (function) and factor VIII. Desmopressin releases stored VWF from the vessel wall, so it helps in type 1. Tranexamic acid protects the clot and is useful for gum bleeding.
-D A Factor VIII is a clotting factor, not a platelet helper.
+D A Factor VIII is a clotting factor, not a platelet helper. Its lack gives joint and muscle bleeding in boys.
 D D Low platelets also cause gum bleeding, but then the number of platelets is the problem, not a helper factor. Expect petechiae and a low count.
 D E DIC (disseminated intravascular coagulation) happens in a very sick patient, such as one with sepsis.
 D F Factor XIII makes the fibrin clot strong. Its lack is very rare and gives delayed bleeding and umbilical stump bleeding with normal routine tests.
@@ -234,7 +234,8 @@ N PT and aPTT memory aid: PT plays "outside" (extrinsic, VII). PTT plays "inside
 N Mild haemophilia can have a normal aPTT. If the history is strong, measure the factors anyway.
 
 @b4-p062d
-C Same patient: age 70, months of rectal bleeding, small pale cells | The suspected cause of the anaemia is iron loss. The test must now prove it.
+C Age 70 with months of rectal bleeding | Each bleed takes iron out of the body.
+C Low MCV and MCH (small, pale cells) | The suspected cause is iron deficiency. The test must now prove it.
 L Iron studies look at different places. Ferritin is the store. Serum iron is what travels in the blood. Transferrin is the transport protein, measured as TIBC (total iron-binding capacity). Transferrin saturation = serum iron / TIBC x 100. Example: iron 30, TIBC 450 µg/dL. 30 / 450 x 100 = about 7%, which is low (normal 20-50%).
 L In iron deficiency the store is empty, so ferritin is low. The liver makes more transferrin to catch more iron, so TIBC rises. In chronic disease the iron is locked inside macrophages: ferritin is normal or high and TIBC is low.
 L Ferritin also rises with inflammation, infection, liver disease and cancer. So a normal ferritin in a patient with cancer does not exclude iron deficiency. Then a low saturation helps.
@@ -253,7 +254,7 @@ D C Platelets are stored at room temperature, so bacteria can grow. High fever, 
 D D Hepatitis C is now very rare in screened blood, and it causes liver disease after years, not early death.
 N Compare: TRALI = low or normal pressure, fever, normal heart. TACO (transfusion-associated circulatory overload) = high pressure, raised neck veins, better with diuretics.
 N Older lists put TRALI first. In recent US (FDA) reports TACO is first and TRALI second.
-K Outdated as a plain fact: FDA summaries since 2017 rank TACO first (32% of deaths 2017-2021) and TRALI second (21%); AABB news 29 Sep 2023. TACO is not among the choices, so TRALI stays the best answer. Suggest adding "after TACO" to the short explanation.
+K Outdated: FDA data 2017-2021 rank TACO first (32%) and TRALI second (21%) (AABB news, 29 Sep 2023). TACO is not among the choices, so TRALI stays the best answer.
 
 @b4-p064a-97
 L Fibrinogen (factor I) is the raw material of a clot. Thrombin cuts it into fibrin threads, and factor XIII ties the threads together. The liver makes it, and the normal level is about 200-400 mg/dL.
@@ -308,3 +309,754 @@ D C Electrophoresis finds thalassaemia and sickle cell disease. These cause anae
 D D Iron deficiency lowers only the red cells, and platelets are often high. Choose iron studies for small pale cells.
 N Acute leukaemia in teenagers can have a low, normal or high white cell count.
 N Do not give steroids before the marrow sample; they can hide lymphoblastic leukaemia.
+
+@b4-p060a
+C Painful swollen joints | Blood inside the joint (haemarthrosis). This is the typical site of a clotting factor problem.
+C After minor trauma | The force was too small to explain the bleeding, so haemostasis is weak.
+C Since childhood | The disorder is inherited.
+L A joint has a rich network of small vessels in its lining but little tissue factor. It therefore depends strongly on the factor VIII and IX amplification step. When factor VIII is missing, a small twist fills the joint with blood. Knees, ankles and elbows suffer most.
+L Blood in the joint is not harmless. Iron from the red cells irritates the lining, which becomes thick and bleeds more easily. After many episodes the cartilage is destroyed. Regular prophylaxis (factor VIII, or emicizumab, an antibody that does the work of factor VIII) prevents this. Treat an acute bleed with factor at once.
+D A DIC is acute and has a trigger such as sepsis. A patient with years of joint bleeding and good health between episodes does not fit.
+D B Glanzmann thrombasthenia is a platelet aggregation defect. Nosebleeds, gum bleeding and bruises since infancy with a normal platelet count would suggest it.
+D C ITP (immune thrombocytopenia) gives sudden petechiae in a well child, often after a viral infection, with a low platelet count.
+D E Sickle cell disease causes bone and joint pain from blocked vessels, not from bleeding, and pain comes without trauma.
+N Platelet problem: immediate, small, skin and mucosa. Factor problem: delayed, large, joints and muscles.
+N No aspirin or other NSAIDs for the joint pain; use paracetamol.
+
+@b4-p059c
+C Ten days of bloody diarrhoea | Points to Shiga toxin-producing E. coli (STEC), such as O157:H7.
+C Pallor, jaundice, Hb 6.5 | Red cells are being destroyed.
+C Schistocytes | Broken red cells. They were cut by small clots in the vessels, so this is a mechanical haemolysis.
+C Platelets 77 | Platelets are used up in the small clots.
+C Creatinine 3.2 | Acute kidney injury.
+C Normal PT and aPTT | Clotting factors are not used up. This separates the case from DIC.
+L In haemolytic uraemic syndrome (HUS) the toxin passes from the gut to the blood and binds to the lining of small vessels, mostly in the kidney. The damaged lining attracts platelets. Tiny platelet clots form, block the glomeruli and cut the passing red cells. One event explains the three findings: haemolysis, low platelets and kidney failure.
+L Give careful fluids, blood for severe anaemia, and dialysis when needed. Most young patients recover their kidney function.
+D A Iron deficiency develops slowly, with small cells. It does not cause jaundice, schistocytes or a high creatinine.
+D B Disseminated intravascular coagulation also gives schistocytes and low platelets, but PT and aPTT are long and fibrinogen is low.
+D D Medium-vessel vasculitis, such as polyarteritis nodosa, brings weeks of fever, weight loss, hypertension, nerve palsies and abdominal pain, without schistocytes.
+N Schistocytes + low platelets + normal clotting = HUS or TTP. Kidney and diarrhoea favour HUS; confusion favours TTP.
+N Avoid antibiotics and loperamide in STEC infection; they may raise the risk of HUS.
+V Creatinine | 3.2 | 0.6-1.2 mg/dL | High
+
+@b4-p059b
+C Muscle haematoma and haemarthrosis | Deep bleeding, so a clotting factor is missing.
+C Two maternal uncles affected | The gene comes through the mother's family and only men are ill. This is X-linked inheritance.
+L Draw the family tree. The grandmother is a carrier: she has one good X and one faulty X. Her sons have a 50% chance to be ill, and here two are. Her daughter, the patient's mother, is a healthy carrier. She gave the faulty X to her son. In about one third of patients there is no family history, because the mutation is new.
+L Haemophilia A (factor VIII) and B (factor IX) both sit in the intrinsic pathway, so the test for this pathway is long: aPTT (activated partial thromboplastin time, normal about 25-35 s). After that, mixing with normal plasma corrects it, and the factor assay gives the final diagnosis and the severity.
+L The other routine tests stay normal, and this is helpful. A normal platelet count and PT make platelet disease, liver disease and DIC unlikely.
+D A PT/INR measures factor VII and the common pathway. It would be long with warfarin, vitamin K deficiency or liver disease.
+D C Prothrombin is factor II, in the common pathway. Low prothrombin would make both PT and aPTT long, and it is not X-linked.
+D D Low platelets give petechiae and gum bleeding, not joint bleeding. The count is normal in haemophilia.
+N Affected father: all daughters are carriers and no son is affected.
+N Carrier women can bleed at surgery or birth, so measure their factor level before.
+
+@b4-p057d-43
+C Epistaxis and bruising | A real bleeding tendency.
+C Prolonged PT and aPTT | Both arms of the clotting system look abnormal, so look at the part they share.
+C Corrected by mixing | Normal plasma supplied something. It is a missing factor, not an inhibitor.
+C Normal bleeding time and fibrinogen | Platelets work and nothing is being consumed.
+L Put the factors in groups. Only aPTT: VIII, IX, XI, XII. Only PT: VII. Both tests: X, V, II and fibrinogen, the common pathway. Fibrinogen is normal here, so X, V or II remain. Factor V is the only one of these in the list.
+L Factor V is the helper of factor X. Together they turn prothrombin into thrombin quickly. Without factor V, little thrombin is made. The inherited form is rare and autosomal recessive, so boys and girls are equally affected and the parents may be related.
+L There is no pure factor V product in routine use. Fresh frozen plasma is given for bleeding. Vitamin K does not help, because factor V does not depend on it.
+D A Von Willebrand disease has a normal PT. It also gives nosebleeds, but bleeding time is usually long.
+D B DIC prolongs both tests, but fibrinogen and platelets are low and the patient is acutely ill.
+D C Factor XII deficiency gives a long aPTT with a normal PT. These people do not bleed.
+D E Antiphospholipid antibodies do not correct on mixing, and they cause clots, not nosebleeds.
+N Vitamin K deficiency also prolongs both tests and corrects. Separate it: factor V is normal in vitamin K deficiency, but low in liver disease.
+
+@b4-p058e
+C Spontaneous bruising for 2 years | A long, mild problem of primary haemostasis.
+C Mother with menorrhagia | A bleeding tendency in both generations suggests autosomal dominant inheritance.
+C Normal FBC, PT and aPTT | Platelet number and clotting factors are normal. The routine tests do not measure platelet adhesion.
+L Type 1 von Willebrand disease is a partial lack of von Willebrand factor (VWF). There is enough for daily life, but not for heavy challenges: periods, tooth extraction, childbirth, surgery. Factor VIII, which VWF protects, stays above the level at which the aPTT becomes long. So all screening tests are normal.
+L This gives an important lesson: a normal clotting screen does not exclude a bleeding disorder. The history is the better test. Ask about nosebleeds, dental bleeding, bleeding after surgery, periods and relatives. If the history is positive, request VWF antigen, VWF activity and factor VIII.
+L The level changes. Stress, inflammation, oestrogen and pregnancy raise it, and people with blood group O have lower values. Repeat a borderline test.
+D A Immune thrombocytopenia needs a low platelet count. Bruises with petechiae and platelets below 100,000/µL would fit.
+D B Myelodysplastic syndrome is a marrow disease, mostly of older people. The blood count shows anaemia or other low counts, often with a high MCV.
+D D TTP (thrombotic thrombocytopenic purpura) is an emergency with low platelets, schistocytes and often confusion. A two-year mild course is impossible.
+N Bleeding with normal routine tests: think VWD, platelet function defect, factor XIII deficiency, or fragile vessels.
+N Before dental work: test dose of desmopressin, plus tranexamic acid.
+
+@b4-p057d-44
+C Recurrent miscarriages at 32 years | The placenta is damaged by antibodies and small clots.
+C Prolonged aPTT without bleeding | The test is disturbed, but the patient does not bleed.
+C Not corrected by mixing | Something in the plasma blocks the test: an inhibitor.
+L Mixing works like this. Take half patient plasma and half normal plasma. The mixture always contains at least 50% of every factor, which is enough for a normal aPTT. If the result is still long, a factor cannot be the problem. An antibody must be blocking the reaction.
+L In antiphospholipid syndrome (APS) the antibody binds phospholipid with its protein, beta2-glycoprotein I. In the tube it takes away the phospholipid that the reagent needs, so clotting is slow. In the body it activates vessel walls, platelets and complement. The result is thrombosis in veins or arteries and loss of pregnancies.
+L APS needs one clinical event (clot or pregnancy loss) and a positive antibody that is still positive after at least 12 weeks. It can stand alone or come with lupus.
+D A Von Willebrand disease may prolong the aPTT, but mixing corrects it, and the patient bleeds.
+D B DIC prolongs PT as well, with low platelets and fibrinogen, in an acute illness.
+D C Factor XII deficiency is also a long aPTT without bleeding, but mixing corrects it.
+D D Factor V deficiency prolongs both PT and aPTT, and mixing corrects both.
+N After a clot, APS needs long-term warfarin. Direct oral anticoagulants are not advised, above all when all three antibodies are positive.
+N Warfarin harms the fetus; use heparin with low-dose aspirin in pregnancy.
+
+@b4-p057c
+C Meningococcal infection | Neisseria meningitidis releases much endotoxin, one of the strongest triggers of clotting.
+C Purpura fulminans | Large, dark, painful skin patches that become necrotic. Small skin vessels are blocked by clots.
+C Schistocytes | Red cells are cut while they pass through fibrin threads in small vessels.
+L Endotoxin makes blood cells and vessel walls produce tissue factor, and thrombin is formed everywhere. At the same time the natural brake, protein C, is used up. Without this brake the clots grow in the skin, fingers and toes. That is why the child has bleeding spots and dying skin together.
+L This process is disseminated intravascular coagulation (DIC). The laboratory shows low platelets, long PT and aPTT, low fibrinogen and high D-dimer.
+L The adrenal glands may also bleed (Waterhouse-Friderichsen syndrome). Think of it when the shock does not improve with fluids and vasopressors, and give hydrocortisone.
+D A A pure platelet disorder gives petechiae in a well child. It does not cause skin necrosis, schistocytes or shock.
+D C Haemophilia A shows bleeding into joints and muscles since early childhood. Infection does not trigger it and the film is normal.
+D D Abnormal factor VIII function is only another form of haemophilia A. The aPTT alone would be long.
+N Fever with a rash that does not fade under glass: give ceftriaxone immediately. Do not wait for lumbar puncture.
+N Close contacts need prophylaxis (rifampicin, ciprofloxacin or ceftriaxone).
+
+@b4-p057d-45
+C Septic shock in a child | The strongest and most common setting for disseminated intravascular coagulation (DIC).
+C Long PT and aPTT | Factors of both pathways are low.
+C Low fibrinogen (normal about 200-400 mg/dL) | It is used faster than the liver makes it. This is the clue for consumption.
+L Use three questions. First, is the patient acutely ill? Yes, so an acquired disease is more likely than an inherited one. Second, which tests are abnormal? Both PT and aPTT, so many factors or the common pathway. Third, is fibrinogen low? Yes, so clotting is active in the whole body. Together they mean DIC.
+L A score helps to follow the disease. It uses four simple tests: platelets, D-dimer, PT and fibrinogen. Repeat them every few hours, because the trend is more important than one value.
+L The main treatment is antibiotics, fluids and vasopressors, and drainage of any source. If the child bleeds, give platelets, plasma, and cryoprecipitate for low fibrinogen.
+D A Von Willebrand disease never lowers fibrinogen and PT is normal. It would be a well child with nosebleeds.
+D C Factor XII deficiency prolongs only the aPTT and causes no bleeding. It would be a chance finding in a well child.
+D D Factor V deficiency prolongs both tests, but fibrinogen is normal and the problem exists from birth.
+D E In antiphospholipid syndrome the aPTT is long and mixing does not correct it. Fibrinogen is normal.
+N Severe liver failure can look the same. Factor VIII helps: low in DIC, normal or high in liver disease.
+
+@b4-p061c
+C Age 90 with 4 months of rectal bleeding | Long, slow blood loss empties the iron stores.
+C Pale | Anaemia.
+C Ejection systolic murmur at the base | Fast, thin blood gives a flow murmur. At this age calcified aortic stenosis is also possible.
+L Iron is not only for haemoglobin. Cells that renew quickly, such as nails, tongue and the corners of the mouth, also need iron enzymes. When iron is low, the nail plate becomes thin and soft, then flat, and at last hollow like a spoon. This is koilonychia. A smooth sore tongue and cracks at the mouth corners have the same reason.
+L Aortic stenosis and bleeding can be linked. The narrow valve destroys the large von Willebrand factor molecules, and small fragile vessels in the colon (angiodysplasia) bleed. This is Heyde syndrome.
+D B Leukonychia means white nails. It is a sign of low albumin, for example in cirrhosis or nephrotic syndrome.
+D C A large spleen points to haemolysis, portal hypertension, lymphoma or myeloproliferative disease. Blood loss does not enlarge it.
+D D A large liver could mean metastases or heart failure, but it is not a sign of iron lack. Weight loss and a hard, irregular edge would suggest it.
+N Koilonychia is specific but not common. Its absence does not exclude iron deficiency; ferritin decides.
+N A slow-rising pulse and a soft second heart sound mean true aortic stenosis, not a flow murmur.
+
+@b4-p060e
+C Pregnancy | The fetus, placenta and growing maternal blood volume need much new DNA, so folate use rises strongly.
+C Macrocytic anaemia (MCV above 100 fL) | The nucleus matures slowly, but the cell keeps growing.
+L Folate is needed to make thymidine, a building block of DNA. The body stores folate for only a few months. When need rises and vomiting or a poor diet lowers intake, stores can empty within one pregnancy. Vitamin B12 stores last for years, so B12 lack is less likely to appear in this short time.
+L Folate comes from green leaves, beans and liver, and long cooking destroys it. Risk is higher with twins, haemolytic anaemia, coeliac disease and antiepileptic drugs such as phenytoin.
+L Measure both folate and B12 before treatment. The usual preventive dose is 0.4 mg daily, started before conception and continued for the first 12 weeks. Women at high risk take a higher dose, 4-5 mg.
+D B Iron deficiency is the most common anaemia in pregnancy, but the cells are small. A low MCV and low ferritin would make it right.
+D C B12 deficiency is likely in a vegan, after stomach or ileal surgery, or with numb feet. No such clue is given.
+D D Hypothyroidism can give mild macrocytosis. Expect tiredness, cold intolerance, constipation and a high TSH.
+N Iron and folate lack together can give a normal MCV. A high RDW reveals the mixture.
+N The neural tube closes by about day 28 after conception, before many women know that they are pregnant.
+
+@b4-p058c
+L Fresh frozen plasma (FFP) is the liquid part of blood, frozen soon after donation. It contains all clotting factors, fibrinogen, antithrombin and proteins C and S. It contains no working platelets. So ask: is the problem a missing plasma protein? If yes, FFP can help. If the problem is the platelet itself, FFP cannot.
+L A qualitative platelet disorder means normal number but poor function. Causes are aspirin, clopidogrel, uraemia and inherited defects such as Glanzmann. Treatment: stop the drug, give desmopressin (useful in uraemia), and transfuse platelets when bleeding is serious.
+L FFP has real risks: fluid overload, allergy and lung injury. It must match the ABO group. Do not use it only to improve a slightly high INR or as a volume expander.
+D A Lack of several factors, as in liver disease or DIC with bleeding, is a classic reason for FFP. It would be wrong only when a specific concentrate exists, as in haemophilia.
+D B In massive bleeding, red cells alone dilute the clotting factors. FFP is given early, together with red cells and platelets in a balanced ratio.
+D D Prothrombin complex concentrate (PCC) is faster and needs less volume. When it is not available, FFP supplies factors II, VII, IX and X.
+N Which product? Low fibrinogen: cryoprecipitate. Low platelets or poor function: platelets. Many factors: FFP. Haemophilia: factor concentrate.
+N Thaw time matters: FFP needs about 20-30 minutes, so order it early.
+
+@b4-p057b
+L Factor VIII is a helper protein. It holds factor IX in the right position on the platelet surface, so that factor X is activated very quickly. When factor VIII is low, the first small clot forms through tissue factor, but the large wave of thrombin does not come. The clot is weak and breaks.
+L The gene lies on the X chromosome. The most common mutation in severe disease is an inversion in intron 22, which stops production. So the usual problem is quantity. The level predicts the life of the patient. Below 1%: spontaneous joint bleeds. 1-5%: bleeding after small injuries. Above 5%: bleeding mainly after surgery or major trauma.
+L Treatment follows the mechanism: give factor VIII, release stored factor VIII with desmopressin in mild disease, or use emicizumab, which joins factors IXa and X like a bridge and replaces the work of factor VIII.
+D A A minority of patients make a normal amount of a factor VIII that works badly. The usual and defining problem is a low level.
+D C Lack of von Willebrand factor is a different disease with mucosal bleeding. Factor VIII may be low there too, but only because its carrier is missing.
+D D Lack of factor IX is haemophilia B. Bleeding looks the same, and only the factor assay separates them.
+N About one in four or five severe patients develops antibodies against factor VIII. Then bypass products (activated PCC or recombinant factor VIIa) are used.
+N Low factor VIII in a girl: test for von Willebrand disease first.
+
+@b4-p058a
+L Haemostasis has a fast stage and a strong stage. In the fast stage the vessel becomes narrow, platelets stick to collagen through von Willebrand factor (VWF), they change shape and release ADP and thromboxane A2, and more platelets join. This takes seconds to minutes and gives a soft plug. It is primary haemostasis.
+L In the strong stage clotting factors make fibrin, which ties the plug together. This is secondary haemostasis.
+L The bedside follows from this. If the plug does not form, bleeding starts immediately after a cut, in skin and mucosa: petechiae, nosebleeds, gum bleeding, heavy periods. If the plug forms but fibrin is missing, bleeding comes after hours and goes deep: joints, muscles, behind the peritoneum. So the site and time of bleeding tell you which tests to request.
+D B Clotting factors belong to the second stage. They make the fibrin net and are tested with PT and aPTT.
+D C Fibrinolysis comes last. Plasmin removes the clot when the vessel is repaired; D-dimer is its product.
+D D Antithrombin is a brake. It blocks thrombin and factor Xa, so that the clot stays local. Lack of it causes thrombosis, and heparin works through it.
+N Tests for the first stage: platelet count, blood film, VWF tests, platelet function tests. The old bleeding time is now rarely used.
+N Petechiae that do not fade under pressure and appear on the lower legs: check the platelet count first.
+
+@b4-p060h
+L The time of a bleed after surgery tells you its cause. During the operation, a vessel is cut and not closed: primary haemorrhage. In the first 24 hours the patient warms up, wakes up and has pain, and the blood pressure returns to normal. A vessel that was in spasm, or a loose ligature, now opens. This is reactive (reactionary) haemorrhage.
+L Days later, usually between day 5 and day 14, bacteria soften the vessel wall and the clot. The vessel breaks open. This is secondary haemorrhage. A small "warning bleed" may come first.
+L Look for the signs in this order: fast pulse, cold hands, low urine output, blood in the drain, swelling of the wound, and only later low blood pressure. An empty drain does not exclude bleeding, because a clot can block it. Resuscitate, correct the clotting and call the surgeon; the patient often returns to theatre.
+D A Bleeding during the operation is primary haemorrhage. The surgeon sees it and controls it at once.
+D C Infection is the cause of secondary haemorrhage. Expect fever, pus and a red wound about one week after surgery.
+D D Day 5 to 14 is the time of secondary haemorrhage. It would fit a tonsillectomy patient who bleeds one week later.
+N After thyroid surgery, a reactive bleed can press the airway. Open the wound at the bedside if the patient cannot breathe.
+N Memory aid: primary = knife, reactive = pressure rises, secondary = sepsis.
+
+@b4-p060g
+L Warfarin blocks the recycling of vitamin K, so the liver makes weak factors II, VII, IX and X. INR (international normalised ratio) is the prothrombin time in a form that every laboratory can compare. A person without warfarin has about 1. An INR of 2.5 means that the plasma clots much more slowly.
+L The range is a balance. Below 2 the protection against stroke and venous clots falls quickly. Above about 4 the risk of brain bleeding rises quickly. Between 2 and 3 most patients have good protection with acceptable bleeding. A mechanical mitral valve has slow flow over metal, so clots form more easily and the target is higher.
+L The effect starts slowly. Factor VII falls in the first day, but factor II needs several days. So in acute thrombosis heparin is given together with warfarin for at least 5 days and until INR is 2 or more for 24 hours.
+D A An INR of 0.5 is lower than in a healthy person, so it is not a treatment target. A high clotting risk needs a higher value, not a lower one.
+D B An INR of 5.5 is an overdose. Even without bleeding, hold one or two doses and look for a drug interaction.
+D C Checking every 6 hours belongs to heparin infusion, where aPTT is measured. Warfarin changes over days.
+N Antibiotics, amiodarone and azoles raise INR. Rifampicin, carbamazepine and green leafy vegetables lower it.
+N Serious bleeding on warfarin: prothrombin complex concentrate plus intravenous vitamin K.
+
+@b4-p060c
+L Pallor means less haemoglobin in the small vessels near the surface. To see it, choose a place where the tissue is thin, has many capillaries and has little pigment. The inner side of the lower eyelid is such a place. Skin colour does not change it.
+L How to examine: use daylight, pull the lower lid down gently and ask the patient to look up. Compare the front rim with the deeper part. Normally the front rim is clearly red and the deeper part is paler. In anaemia the front rim is pale as well, so the difference disappears.
+L Pallor helps when it is present, because it makes anaemia more likely. Absent pallor does not exclude mild anaemia. So a blood count is needed in every patient with suspicious symptoms.
+D A Nail beds become pale with cold, smoking, peripheral vascular disease or nail polish. They are better for cyanosis, clubbing and spoon nails.
+D B The face depends on natural skin colour, make-up, fear and temperature. Facial pallor alone can be normal for that person.
+D C The mouth and tongue are useful for central cyanosis, a smooth tongue and dry mucosa. Lip colour and pigment make pallor less certain.
+N Signs that give the cause: spoon nails (iron), smooth red tongue (B12, folate), jaundice (haemolysis), petechiae (marrow failure).
+N A red eye from conjunctivitis can hide pallor. Then look at the palm creases.
+
+@b4-p061b
+L Think of transferrin as buses and iron as passengers. TIBC (total iron-binding capacity) counts all seats. Serum iron counts the passengers. Transferrin saturation is the percentage of seats that are taken.
+L In iron deficiency there are few passengers, so the liver sends more buses. TIBC goes up (normal about 250-450 µg/dL), and the saturation falls, often below 16-20%. The marrow cells are hungry and put more transferrin receptors on their surface; some come off into the blood, so the soluble receptor rises.
+L In chronic inflammation the body hides iron from bacteria. Interleukin-6 raises hepcidin, which closes the iron gate of the gut and the macrophages. Serum iron falls here too, but the stores are full, so the liver makes fewer buses: TIBC is low and ferritin is normal or high.
+D A Serum iron is low in iron deficiency. High iron fits iron overload, sideroblastic anaemia, haemolysis, or a tablet taken shortly before the test.
+D C A low TIBC suggests chronic disease, iron overload, or a liver that makes little protein. It would be right for anaemia in rheumatoid arthritis.
+D D A normal soluble receptor speaks for chronic disease, because it is not changed by inflammation. In true iron lack it is high.
+N Serum iron is low in both diseases. TIBC and ferritin separate them, and they move in opposite directions.
+N Pregnancy and oral contraceptives raise transferrin, so TIBC can be high without iron deficiency.
+
+@b4-p059a
+L The aPTT (activated partial thromboplastin time) needs factors XII, XI, IX, VIII, X, V, II and fibrinogen. It does not measure platelets, and it does not measure von Willebrand factor (VWF). So a disease of VWF can only change the aPTT indirectly, through factor VIII.
+L VWF protects factor VIII. In mild disease, type 1, factor VIII stays above about 30-40% of normal. This is enough for a normal aPTT. In severe disease, type 3, factor VIII falls below 10%, and the aPTT becomes long. Because type 1 is by far the most common, most patients have a normal result.
+L So when the history shows gum bleeding, nosebleeds or heavy periods, do not stop at normal PT and aPTT. Ask for VWF antigen, VWF activity and factor VIII.
+D B Factor VIII is missing directly, so the aPTT is long in moderate and severe disease. It corrects with normal plasma.
+D C Factor IX belongs to the same pathway, so the test is long here too. The factor assay separates it from haemophilia A.
+D D Lupus anticoagulant takes away phospholipid from the reagent and makes the test long. It does not correct with normal plasma, and the patient clots.
+N Bleeding with a normal aPTT and PT: VWD, platelet function defect, or factor XIII deficiency.
+N A long aPTT without any bleeding: factor XII deficiency, lupus anticoagulant, or heparin in the sample.
+
+@b4-p060f
+L Ferritin is the storage protein for iron inside cells. A small part leaks into the blood, and this part shows how full the store is. When the store is empty, ferritin must be low. So a high ferritin and pure iron deficiency do not go together.
+L Learn the picture as a chain. The store is empty: ferritin low. Less iron travels: serum iron low. The liver makes more transport protein: TIBC (total iron-binding capacity) high. The red cell gets too little iron: MCV (cell size) and MCH (haemoglobin per cell) low, RDW (variation in size) high.
+L A high ferritin has other meanings: inflammation, infection, liver disease, cancer, or real iron overload as in haemochromatosis and repeated transfusions. When a patient has both inflammation and iron lack, ferritin may look normal. Many doctors then accept a limit of 100 ng/mL and check that the transferrin saturation is below 20%.
+D A High TIBC is typical: more empty transport protein is made to catch iron. A low value would be the exception and suggests chronic disease.
+D C Low serum iron is typical, although it also occurs in chronic disease and changes during the day.
+D D Low MCV is typical in established deficiency. In the early stage it can still be normal.
+N Low ferritin proves iron deficiency. Next find the cause: periods, gut bleeding, diet, coeliac disease.
+N First response to iron tablets: reticulocytes rise after about one week, and Hb by about 1-2 g/dL in 2-4 weeks.
+
+@b4-p058b
+L The liver makes nearly all clotting proteins, but only some need vitamin K. Vitamin K helps an enzyme to add a carboxyl group to them. With this group they hold calcium and sit on the platelet surface. The list is: factors II, VII, IX, X, and the brakes protein C, protein S (and protein Z).
+L Antithrombin works in another way. It is a trap: it binds thrombin and factor Xa and blocks them for ever. It needs no calcium and no vitamin K. Heparin makes this trap about a thousand times faster, and this is how heparin works.
+L The list explains a danger of warfarin. Protein C has a short life, like factor VII. In the first days the brake is lost before factors II and X fall, so clotting increases for a short time. Heparin at the start protects the patient.
+D A Protein C needs vitamin K. Early loss of it on warfarin causes painful skin necrosis of the breast, thigh or buttock.
+D C Factor II (prothrombin) needs vitamin K. It lives longest, so the full effect of warfarin takes about 5 days.
+D D Factor VII needs vitamin K and has the shortest life. It is the reason why PT and INR change first.
+N Memory aid: 1972 = factors 10, 9, 7, 2, plus C and S.
+N Antithrombin falls in nephrotic syndrome (lost in urine) and heparin may then work poorly.
+
+@b4-p061a
+L Haemostasis stops blood loss but keeps the blood liquid elsewhere. It has four steps. Step 1: the injured vessel contracts, by a nerve reflex and by endothelin from its lining. This slows the flow and gives time. Step 2: platelets stick to collagen and to each other. Step 3: clotting factors make thrombin, and thrombin makes fibrin. Step 4: plasmin removes the clot when the wall is healed.
+L Names help you with the direction. The ending "-ogen" means inactive material that is waiting. Fibrinogen becomes fibrin, prothrombin becomes thrombin, plasminogen becomes plasmin. The body does not turn the active form back into the waiting form.
+L Each step can fail or be blocked by a drug. Aspirin and clopidogrel act on step 2, heparin and warfarin on step 3, and tranexamic acid stops step 4, so the clot stays longer.
+D B Platelets move toward the wound, not away. Exposed collagen and von Willebrand factor attract them. Moving away would mean no plug and long bleeding.
+D C Thrombin comes from prothrombin. "Thrombogen" is only an old name for this precursor, so the written direction is reversed.
+D D Fibrinogen changes to fibrin under thrombin. The reverse does not occur; plasmin cuts fibrin into fragments such as D-dimer.
+N Vessel spasm explains why a completely cut small artery can bleed less than a partly cut one, which cannot pull back.
+N Cold and acidosis weaken platelets and clotting factors. Keep the trauma patient warm.
+
+@b4-p060i
+L Shock means that the tissues get too little oxygen. In bleeding, class III is the point where the body can no longer hide the loss. About one third of the blood volume, 1500-2000 mL in an adult, is gone.
+L Follow the numbers from class I to IV. Pulse: below 100, 100-120, 120-140, above 140. Urine in mL per hour: above 30, 20-30, 5-15, almost none. Mind: slightly anxious, mildly anxious, confused, lethargic. Systolic pressure is normal in the first two and low in the last two. If you know two of these signs, you can place the patient.
+L Treatment in class III: high-flow oxygen, two large cannulas, blood group and cross-match, early red cells with plasma and platelets, tranexamic acid within 3 hours in trauma, and quick control of the source. Clear fluids alone cool the patient and dilute the clotting factors.
+D B A loss of 750 mL is the border between classes I and II. The pulse would be about 100 and the pressure normal.
+D C Normal pressure and urine fit class I, similar to a blood donor. In class III both are reduced.
+D D More than 40% with lethargy is class IV. The pulse is above 140 and urine almost stops; death is near without immediate blood and surgery.
+N Falling pressure means at least class III. Do not wait for it before calling for blood.
+N Hidden places of large bleeding: chest, abdomen, pelvis, long bones, and the floor.
+
+@b4-p059e
+L Before surgery the most useful tool is a bleeding history: earlier operations, tooth extraction, childbirth, bruises, family and drugs. If the history is clean, laboratory screening adds little. If one test must be chosen from a list, the platelet count gives a real number that is linked to risk.
+L Platelets make the first plug in every small cut vessel. Normal is 150,000-450,000/µL. Most operations are safe above 50,000/µL. Brain, spinal cord and eye surgery need about 100,000/µL, because a small bleed there causes great harm. Below 10,000-20,000/µL bleeding can start without any injury.
+L Remember what the count cannot show: function. A patient on clopidogrel, or with uraemia, has a normal number but weak platelets. The history closes this gap.
+D A Whole blood clotting time is an old, inexact test. It becomes long only in very severe factor deficiency, so mild haemophilia is missed.
+D B Bleeding time depends on the person who makes the cut, on skin and on temperature. Studies showed that it does not predict surgical bleeding, so most hospitals have stopped it.
+D D D-dimer shows that fibrin was broken down. It helps to exclude venous thrombosis and to support DIC; it rises after any surgery.
+N Positive bleeding history: add PT, aPTT, von Willebrand tests, and talk to a haematologist.
+N Low count with a well patient: check the film for platelet clumps caused by the EDTA tube.
+
+@g4-p073a
+C Age 5 with DVT (deep vein thrombosis) | Rare in children. Look for a reason: central venous line (the most common), cancer, infection, nephrotic syndrome, inherited thrombophilia.
+C After initial parenteral therapy | The child has already had heparin for some days. Now an oral drug must continue the treatment.
+L Direct oral anticoagulants (DOACs) block one clotting factor directly. Dabigatran blocks thrombin (factor IIa). Rivaroxaban, apixaban and edoxaban block factor Xa; you can see "xa" in their names. Warfarin is different: it lowers vitamin K-dependent factors, needs INR checks, and food changes its effect.
+L Dabigatran needs at least 5 days of heparin first, in adults too. In children the dose follows age and weight, and there are capsules and granules. The kidneys remove most of the drug, so check creatinine. The main harm is bleeding. Idarucizumab reverses it.
+D B Apixaban blocks factor Xa and is a first choice in adults, without heparin before it. Its approval for children came later than that of dabigatran.
+D C Edoxaban blocks factor Xa and also needs heparin first, but it is a drug for adults.
+D D Warfarin can be used in children, but it is a vitamin K antagonist and not a DOAC. It would be right with a mechanical heart valve.
+N No DOAC with a mechanical valve or with triple-positive antiphospholipid syndrome.
+N Current practice: rivaroxaban and, since 2025 in the USA, apixaban are also approved for children with venous thrombosis.
+K Two choices are now defensible: the FDA approved apixaban on 17 April 2025 for VTE from birth, after at least 5 days of initial anticoagulation. The short explanation's apixaban sentence is outdated.
+
+@g4-p069a-15
+C Previously healthy man of African origin | The gene is on the X chromosome, so men are mainly affected.
+C Dark reddish-brown urine | Free haemoglobin passes through the kidney. Red cells are breaking inside the vessels.
+C Mild normocytic anaemia | Cells have normal size, so production is not the problem.
+C Heinz bodies | Lumps of damaged haemoglobin inside the cell, seen only with a special (supravital) stain.
+C Bite cells | The spleen has bitten out these lumps.
+L Red cells meet oxygen radicals every day. Their protection is glutathione, and glutathione needs NADPH. The enzyme G6PD (glucose-6-phosphate dehydrogenase) is the only source of NADPH in a red cell. Without enough enzyme, an infection, an oxidant drug or fava beans damages haemoglobin and membrane, and the cells burst 1-3 days later.
+L Between attacks the patient is well, because the stress is absent. In the African type only old red cells lack the enzyme. They die first, the young ones survive, and the attack stops by itself. Treatment is to remove the trigger, give fluids, and transfuse if anaemia is severe.
+D F Sickle cell anaemia starts in early childhood with pain crises. The film shows sickle cells and Howell-Jolly bodies, not bite cells.
+D A Iron deficiency gives small pale cells and develops slowly.
+D I Alpha trait gives small cells for life without attacks of haemolysis. Here cell size is normal and the attack is sudden.
+D E Haemoglobin S alone in one gene (sickle trait) usually gives a normal blood count and film.
+N Test the enzyme about 2-3 months after the attack. During it, young cells hide the deficiency.
+
+@g4-p069a-14
+C Mother from Vietnam | In South-East Asia, a chromosome with both alpha genes deleted (cis) is common.
+C Hydropic stillborn at 34 weeks | Severe anaemia before birth led to heart failure with fluid everywhere.
+C Hepatosplenomegaly and extramedullary haematopoiesis | Liver and spleen make blood because the marrow alone is not enough.
+L Count the alpha genes. A person has four. If each parent carries two deleted genes on one chromosome, one child in four gets no alpha gene at all. From about the third month the fetus needs alpha chains to make HbF (two alpha, two gamma). Without alpha chains, four gamma chains join together. This is haemoglobin Bart's.
+L Bart's holds oxygen so tightly that it does not release it in the tissues. The fetus suffocates although the blood contains haemoglobin. The heart works harder, fails, and fluid collects in skin, chest and abdomen (hydrops).
+L Couples at risk can be found early: both have small red cells with normal ferritin and normal HbA2. DNA tests confirm it, and the fetus can be tested.
+D B HbA (two alpha, two beta) is the normal adult type. Without alpha genes it cannot be made.
+D C HbA2 has two alpha and two delta chains. It rises in beta-thalassaemia trait, but it also needs alpha chains.
+D E HbS comes from a changed beta chain. The newborn is healthy, because HbF protects during the first months.
+D I Trait means two genes are lost. The person has small cells and almost no symptoms; both parents here probably have it.
+N Hydrops has two groups: immune (rhesus antibodies) and non-immune (Bart's, parvovirus B19, heart defects, chromosomal disease).
+
+@g4-p065a
+C Young Mediterranean patient | Beta thalassaemia is common around the Mediterranean Sea and in the Middle East.
+C Jaundice | Red cells or their precursors are destroyed, so bilirubin rises.
+C Abdominal pain | A large spleen or pigment gallstones from long haemolysis can cause it.
+C Raised HbA2 (normal about 1.5-3.5%) | The marker of too few beta chains.
+L Adult haemoglobin HbA has two alpha and two beta chains. In beta thalassaemia the gene for beta works poorly or not at all. The body uses the similar delta chain instead, so HbA2 (two alpha, two delta) rises. HbF, with gamma chains, may rise too.
+L The alpha chains that find no partner form lumps. They kill the young red cells in the marrow and damage those that leave it. The result is small pale cells, anaemia, jaundice and an enlarged spleen.
+L Use a simple map for inherited haemolysis. Haemoglobin quantity: thalassaemia. Haemoglobin quality: sickle cell. Membrane: spherocytosis. Enzyme: G6PD or pyruvate kinase deficiency.
+D B A membrane defect, such as hereditary spherocytosis, also gives jaundice, gallstones and a big spleen. HbA2 is normal and the film shows spherocytes.
+D C Autoimmune haemolysis gives a positive direct Coombs test. It often follows lupus, lymphoma or drugs, and haemoglobin fractions are normal.
+D D An enzyme defect, such as G6PD deficiency, causes sudden attacks after fava beans, drugs or infection, with bite cells and normal HbA2.
+N Iron deficiency can lower HbA2 and hide beta trait. Correct the iron first, then repeat electrophoresis.
+N Two carriers have a 25% risk of a child with thalassaemia major, so test the partner.
+
+@g4-p073b
+L Warfarin does not stop on the day of the last tablet. The liver needs several days to make new working factors II, VII, IX and X. Rivaroxaban works within 2-4 hours. If both effects are full together, the patient can bleed. If you wait until warfarin has gone completely, a clot can form. The INR shows how much warfarin effect remains.
+L The steps are: stop warfarin, check INR every day or two, and give the first rivaroxaban dose when INR is below the limit for that drug. No heparin bridge is needed.
+L Each drug has its own number: rivaroxaban below 3, edoxaban 2.5 or less, apixaban and dabigatran below 2. Before the change, check kidney function, other drugs and the reason for treatment. Rivaroxaban 15 mg and 20 mg tablets must be taken with food, because food improves absorption.
+D A Below 2 is the limit for apixaban and dabigatran. With rivaroxaban, waiting so long would leave more time without full protection.
+D B An INR of 2.5 or less is the limit for edoxaban. It is close, but it is not the general number for rivaroxaban.
+D D An INR just below 4 is above the usual treatment range. Adding a second anticoagulant there would give a high bleeding risk.
+N Do not use INR to follow rivaroxaban. It can change the INR, but the number does not show the drug effect.
+N European labelling for deep vein thrombosis uses 2.5 or less for rivaroxaban; below 3 is for atrial fibrillation and the US label.
+
+@g4-p070a
+L Staging answers one question: how far has the lymphoma spread? Lymphoma begins in lymph tissue, which is everywhere in the body. So the stage is not based on the size of one tumour, but on the node regions and the diaphragm.
+L Work in steps. Count the node regions. One region is stage I. Two or more on one side of the diaphragm is stage II. Both sides is stage III. Spread to marrow, liver or lung in a diffuse way is stage IV. Example: nodes in the neck and the groin are on both sides of the diaphragm, so stage III.
+L Then add a letter. B means fever above 38 °C, drenching night sweats, or loss of more than 10% of weight in 6 months. A means none of these. The Lugano update uses PET-CT, which shows active disease in nodes of normal size and also measures the response to treatment.
+D A Hodgkin lymphoma is a type of lymphoma with Reed-Sternberg cells. The name tells the disease, not the stage.
+D B Non-Hodgkin lymphoma is the other large group, with B-cell and T-cell types. It is also a diagnosis and not a staging system.
+D D TNM describes tumour, nodes and metastasis. It is used for solid cancers such as breast, colon and lung.
+N Diagnosis comes before staging: take a whole lymph node (excision biopsy). Fine-needle aspiration alone is not enough.
+N Chronic lymphocytic leukaemia has its own systems: Rai and Binet.
+
+@g4-p067a
+L Plasma cell disease is a line with three stations. MGUS (monoclonal gammopathy of undetermined significance): M-protein below 3 g/dL, marrow plasma cells below 10%, no damage. Smouldering myeloma: M-protein 3 g/dL or more, or plasma cells 10-60%, still no damage. Active myeloma: clonal plasma cells with a myeloma-defining event.
+L So the numbers for protein and plasma cells only move a patient from the first to the second station. The step to active disease depends on damage or on a sign that damage will come very soon.
+L Damage is CRAB: Calcium high, Renal failure, Anaemia, Bone lesions. Early signs are SLiM: Sixty per cent plasma cells or more, Light chain ratio 100 or more, MRI with more than one focal lesion. Amyloidosis also means that the protein is harming organs. One of these ends the diagnosis "smouldering", and treatment starts.
+D A M-protein of 3 g/dL or more is an entry criterion for smouldering disease. It separates it from MGUS, not from active myeloma.
+D B Light chains in the urine of 500 mg per 24 hours or more are also an entry criterion for the smouldering stage.
+D C Plasma cells of 10-60% belong to the smouldering definition. From 60% upward the disease counts as active even without symptoms.
+N About 10% of patients with smouldering myeloma progress each year during the first 5 years. MGUS progresses in about 1% per year.
+N Before you say "smouldering", do whole-body imaging (low-dose CT, PET-CT or MRI) to exclude silent bone lesions.
+
+@g4-p067b
+L In multiple myeloma one plasma cell clone grows in the marrow and makes one identical antibody, the M-protein. A specific test must show this clone or its product. Electrophoresis shows a sharp spike, immunofixation names it (for example IgG kappa), free light chains find small pieces, and the marrow shows the cells.
+L General blood tests show only that something is wrong. ESR (erythrocyte sedimentation rate) is high because the extra protein makes red cells stick in rolls (rouleaux). It is also high in infection, arthritis, anaemia and age. CRP (C-reactive protein) rises with any inflammation. The CBC (complete blood count) shows anaemia, which has a hundred causes.
+L These general tests still have a use. An older patient with back pain, anaemia and a very high ESR should get protein electrophoresis. CBC, calcium and creatinine then show organ damage.
+D A Viscosity is measured when much M-protein makes the blood thick. Headache, blurred vision and nosebleeds are the reason to request it.
+D B Serum and urine protein studies find the M-protein. They are the first specific tests when myeloma is suspected.
+D D The marrow shows clonal plasma cells, 10% or more, and gives genetic risk. It is needed for the diagnosis.
+N Urine dipstick finds albumin and misses light chains. A negative dipstick with a high urine protein suggests Bence Jones protein.
+N A bone scan is poor in myeloma, because bone is destroyed without new bone. Use CT, PET-CT or MRI.
+K Serum viscosity is not specific for myeloma either (it is typical in Waldenström macroglobulinaemia), so it is partly defensible. The marked answer is still the best.
+
+@g4-p071a
+L Most tumours narrow the bowel. Adenocarcinoma makes hard fibrous tissue, which pulls the wall inward like a ring. Lymphoma is different. It is made of soft lymphoid cells that fill the wall without fibrous tissue. The wall becomes very thick, but the lumen stays open.
+L The cells also destroy the muscle and the nerve plexus in the wall. A wall without muscle tone cannot hold its shape, so the lumen becomes wider. This is called aneurysmal dilatation. On CT, look for a long segment with a thick, even wall, a wide lumen, large nodes in the mesentery, and no obstruction above it.
+L The stomach is the most common site in the gut. MALT lymphoma of the stomach is linked to Helicobacter pylori, and early disease may disappear after eradication. In the small bowel, the terminal ileum is typical, because it has much lymphoid tissue. Coeliac disease raises the risk of T-cell lymphoma.
+D A The apple-core sign is a short ring with sharp shoulders in the colon. It means adenocarcinoma, with constipation, bleeding and later obstruction.
+D B The coffee-bean sign is a hugely dilated loop on a plain film. It means sigmoid volvulus, often in an old, constipated patient.
+D C Swirling mesenteric vessels on CT mean a twisted bowel (volvulus). Sudden pain and vomiting, bile-stained in a baby, would fit.
+N Biopsy decides. Send enough tissue for immunostaining, not only for routine histology.
+N Bowel lymphoma can perforate, also at the start of chemotherapy, because the tumour in the wall melts away.
+
+@b4-p048a
+C Hair-on-end skull | The marrow space is so full that new bone forms in vertical lines through the outer table.
+C Rodent (chipmunk) face | Marrow grows in the cheek bones and upper jaw, so the face becomes wide and the teeth stick out.
+C Rib-within-rib appearance | Marrow breaks through the rib cortex and forms a second outline.
+C Premature epiphyseal fusion | Growth plates close early, so the arms and legs stay short.
+L In thalassaemia major the beta chains are missing. Free alpha chains kill the young red cells inside the marrow. The kidneys feel low oxygen and send much erythropoietin. The marrow obeys and grows up to many times its size, but the new cells die as well. This is ineffective erythropoiesis. The growing marrow pushes the bones from inside.
+L Regular transfusion, usually to keep Hb above about 9-10 g/dL before each unit, switches off erythropoietin and protects the face and bones. The price is iron overload, so the child also needs chelation. These bone changes therefore mean late or poor treatment.
+D B Sickle cell disease can show a mild hair-on-end skull. Its typical bone signs come from infarction: H-shaped vertebrae and avascular necrosis.
+D C Hereditary spherocytosis has haemolysis, but the marrow works effectively. Expect jaundice, gallstones and a big spleen, with a normal face.
+D D Long, severe iron deficiency rarely changes the skull. The face and ribs stay normal, and ferritin is low.
+N Symptoms begin at about 6 months of age, when HbF falls and beta chains should replace gamma chains.
+N Stem cell transplant can cure it; gene therapy is available in some centres.
+
+@b4-p049d-41
+C Bone pain | The marrow is overfilled with cancer cells, so pressure rises and the periosteum is lifted.
+C Pallor | Few red cells.
+C Petechiae | Few platelets. Tiny bleeds appear in the skin.
+C Symmetrical metaphyseal lucent lines | Dark bands near the growth plates of the knees and wrists. The fast-growing bone is made badly during a severe illness.
+L The marrow has space for only one owner. In acute leukaemia, immature cells (blasts) fill it. Normal cells cannot grow, so the child has anaemia, infections and bleeding. The same crowd of cells causes bone pain, often at night, and the child may limp or refuse to walk.
+L Acute lymphoblastic leukaemia (ALL) is the most common cancer of children. Many children are first treated for "growing pains" or arthritis. The clue is the combination: bone pain plus pallor or bruises is never simple growing pain.
+L Do a blood count and film today. Then a marrow examination with flow cytometry and genetics. Before chemotherapy look at the chest X-ray for a mediastinal mass, and at potassium, phosphate, calcium and uric acid for tumour lysis.
+D A Aplastic anaemia also gives pallor and petechiae, but the marrow is empty, so there is no bone pain and no lucent band.
+D H Osteomyelitis gives fever and pain at one point in one bone. Signs on both sides and petechiae do not fit.
+D I Sickle cell disease gives bone pain from infarcts, but platelets are normal and petechiae are absent.
+D K Thalassaemia major shows widened marrow and a hair-on-end skull, with anaemia since infancy.
+N A normal white cell count does not exclude leukaemia.
+
+@b4-p050a-45
+C 12 years old with bone pain | Growing pains do not cause abnormal blood signs. Think of the marrow.
+C Pallor and petechiae | Two cell lines are failing: red cells and platelets.
+C Symmetrical metaphyseal lucent lines | Transverse dark bands on both sides. A local disease would affect one side only, so this is a general disease.
+L Read the X-ray and the skin together. The bands show that bone growth is disturbed everywhere. The skin and colour show marrow failure. One disease explains both: leukaemia, usually the lymphoblastic type at this age.
+L The bands are called leukaemic lines. They are best seen at the knee, where growth is fastest. They are not fully specific: severe chronic illness, neuroblastoma metastases and scurvy can look similar. This is why the blood film and the marrow, not the X-ray, make the diagnosis.
+L If the child has fever, a neutrophil count is urgent, because infection can kill faster than the leukaemia. Treatment is chemotherapy for 2-3 years, including drugs into the spinal fluid. Most children with the lymphoblastic type are cured.
+D J Aplastic anaemia has the same blood picture. The marrow biopsy would show fat and few cells, and bones look normal.
+D C Sickle cell disease shows H-shaped vertebrae and infarcts. It does not lower the platelets in this way.
+D I Osteomyelitis would destroy one metaphysis, with fever, local swelling and high inflammatory markers.
+D A Thalassaemia major is known since the first year of life. Bones are wide, and the face changes.
+N Two or more low cell lines plus bone pain: blood film on the same day.
+
+@b4-p049c-35
+C 13 years old | Acute lymphoblastic leukaemia is the usual type in childhood, with a peak at 2-5 years, but teenagers get it too.
+C Lower limb petechiae | Red dots that do not fade on pressure. Platelets are too few, and standing pressure makes the legs the first place.
+C Lucent metaphyseal bands | Weak new bone beside the growth plate, a sign of severe general disease.
+L Petechiae in a child have three groups of causes. Too few platelets made (leukaemia, aplastic anaemia). Too many destroyed (immune thrombocytopenia). Or a normal count with damaged vessels (meningococcal infection, IgA vasculitis, scurvy). The X-ray bands move this case to the first group, because the marrow itself is diseased.
+L In leukaemia, blasts sit inside the marrow and disturb the zone where cartilage becomes bone. The new bone is thin and looks dark on X-ray. With treatment normal bone returns.
+L The full blood count usually shows anaemia and low platelets. White cells can be high, normal or low. Marrow examination confirms the disease and gives the subtype, which decides the treatment.
+D A Sickle cell disease causes pain attacks, jaundice and H-shaped vertebrae from infarction. Platelets are normal or high, so petechiae do not appear. Attacks since early childhood and sickle cells on the film would support it.
+N Well child, petechiae, only platelets low: immune thrombocytopenia. Pallor, bone pain, large nodes or spleen: leukaemia until excluded.
+N Petechiae plus fever in an ill child: treat as meningococcal sepsis first.
+
+@b4-p051b-56
+C Hereditary disorder with recurrent haemarthroses | Joint bleeding means a missing clotting factor.
+C PT normal, aPTT prolonged | The problem is in the intrinsic pathway: factor VIII, IX or XI.
+C Corrected by mixing | A factor is missing. There is no inhibitor.
+C Factor IX low | This names the disease.
+L See how each result makes the list shorter. Joint bleeding removes platelet problems. A normal PT removes liver disease, vitamin K deficiency and DIC. Correction by normal plasma removes antibodies. Then only the assay can separate factor VIII, IX and XI, because these patients look the same.
+L Haemophilia B is the lack of factor IX. It is much less common than haemophilia A. Factor IX stays longer in the blood than factor VIII (half-life about 18-24 hours against 8-12), so the injections can be less frequent.
+L Practical rules are the same for both types: treat a bleed early, prevent bleeds with regular factor, no intramuscular injections, no aspirin, vaccinate against hepatitis B, and plan each operation with a haematologist.
+D A Haemophilia A has the same picture and the same routine tests. A low factor VIII with normal factor IX would make it right.
+D G Von Willebrand disease causes mucosal bleeding in both sexes. Factor VIII may be low, but factor IX is normal.
+D D DIC would show a long PT, low platelets and low fibrinogen in an acutely ill patient, not a lifelong problem.
+N Factor XI deficiency (haemophilia C) also prolongs only the aPTT, but spontaneous joint bleeding is unusual. It is autosomal and more frequent in Ashkenazi Jews.
+N Desmopressin does not raise factor IX.
+
+@b4-p049d-36
+C Frequent ER visits and a hereditary disease | Repeated attacks of pain suggest vaso-occlusive crises.
+C Mid-back pain at 16 years | Vertebral infarction is one cause of back pain in this disease.
+C Box-like central endplate depression (H-shaped vertebrae) | Only the centre of the endplate has sunk. The edges kept their height.
+L HbS sticks together when oxygen is low. The red cell becomes long and hard and blocks small vessels. In a vertebra, the centre of the endplate gets blood from the ends of long, thin arteries, while the edge has extra supply from other vessels. So the centre infarcts and stops growing, and the edge grows on. From the side the vertebra looks like the letter H.
+L The same process explains the other problems: painful hands in infants, avascular necrosis of the hip, stroke, chest crisis and a small destroyed spleen.
+L Diagnosis is by haemoglobin electrophoresis or HPLC (a similar method). Long-term care: vaccines, penicillin in childhood, folic acid, hydroxyurea and stroke screening.
+D K Thalassaemia major widens the marrow and thins the bone. The vertebrae look porous, but a central step is not typical, and pain attacks are not the main problem.
+D G Leukaemia weakens the spine and can cause flat collapsed vertebrae, together with pallor, bruises and fever.
+D H Osteomyelitis of the spine destroys the disc and both neighbouring endplates at one level, with fever.
+D F Hereditary spherocytosis is inherited too, but it gives jaundice, gallstones and a big spleen, not bone infarcts.
+N Fish-mouth vertebrae have a smooth curve and mean soft bone (osteoporosis, osteomalacia). A square step means infarction.
+
+@b4-p050a-43
+C Frequent ER visits at 16 years | A chronic disease with sudden attacks, typical for painful crises.
+C Mid-back pain | Blocked small vessels in the vertebrae.
+C H-shaped vertebrae | A square dent in the middle of the upper and lower endplates. This is nearly diagnostic.
+L A sudden attack of pain in sickle cell disease has common triggers: cold, dehydration, infection, tiredness, high altitude and low oxygen. Ask about them, because avoiding them prevents the next visit.
+L In the emergency department, give strong analgesia fast, within about 30 minutes, often an opioid. Add fluids if the patient is dry, oxygen if saturation is low, and treat infection. Then search for danger: chest pain with new shadows (chest syndrome), very low haemoglobin, weakness on one side, or fever.
+L The vertebral change itself is old and permanent. It tells you the diagnosis, not the reason for today's pain. Frequent crises, three or more per year, are a reason for hydroxyurea.
+D A Thalassaemia major shows a hair-on-end skull and wide ribs from marrow growth. Anaemia with transfusions since infancy would be in the history.
+D H Leukaemia in a teenager gives bone pain with pallor, petechiae and lucent bands. The film shows blasts.
+D I Osteomyelitis is also common in these patients. Fever, one very tender point and rising CRP would change the diagnosis.
+D L Extramedullary haematopoiesis gives soft masses beside the spine. The vertebral shape is not a square step.
+N Gaucher disease can also give H-shaped vertebrae. A huge spleen and low platelets would point to it.
+N Fever of 38.5 °C or more in sickle cell disease: cultures and antibiotics at once.
+
+@b4-p051a-54
+C SCD with severe LUQ (left upper quadrant) pain | The spleen is the painful organ.
+C Postural hypotension | Blood volume is falling fast. Shock is near.
+C Tender spleen 6 cm | It has enlarged suddenly because blood is trapped inside.
+C Hb 5.8 | Far below the usual level of these patients, which is about 6-9 g/dL, often 7-8.
+C Reticulocytes 4% | The marrow still works. This removes aplastic crisis.
+L In sequestration, sickled cells block the outflow of the spleen. Blood goes in but cannot come out. A large part of the blood volume can pool in the spleen within hours. So the patient has two problems: anaemia and shock.
+L Most patients with HbSS lose the spleen by many small infarcts before school age, so this crisis is typical in young children. An adult with a remaining spleen often has HbSC or sickle beta-thalassaemia.
+L Give fluid and a careful red cell transfusion at once. Do not aim for a high Hb: when the spleen opens again, the trapped cells return and the blood becomes thick.
+D F Aplastic crisis gives a very low Hb too, but reticulocytes are below about 1% and the spleen does not enlarge.
+D E A painful crisis hurts in bones, back or chest. Hb stays near the usual level and blood pressure is normal.
+D B Acute chest syndrome needs a new lung shadow with fever, cough or low oxygen.
+D A Left lower lobe pneumonia may hurt in the upper abdomen, but a big spleen and falling Hb do not fit.
+N Teach parents to feel the spleen and to come quickly when it grows.
+
+@b4-p051a-52
+C SCD and 3 days of chest pain | Two main causes: infarction of ribs or sternum, or disease inside the lung.
+C Worse on movement, sternal tenderness | The pain is in the bone of the chest wall.
+C No dyspnoea or fever, normal CXR | The lungs look clean, so acute chest syndrome is not present now.
+L A painful crisis is a small bone infarct. Sickled cells block vessels in the marrow, the tissue lacks oxygen, and inflammation presses on the nerves. There is no blood test that proves it. The diagnosis is clinical, after dangerous causes are excluded.
+L Chest wall pain has a special danger. The patient breathes shallowly to avoid pain. The lung bases collapse, oxygen falls, and more cells sickle. After 2-3 days this can become acute chest syndrome, a leading cause of death.
+L So treat the pain well and watch: regular strong analgesia, ten slow breaths with an incentive spirometer every two hours while awake, fluids without overload, and repeated oxygen checks. Repeat the X-ray if fever, cough or low oxygen appears.
+D B Acute chest syndrome is defined by a new shadow on X-ray plus fever, chest pain or breathing signs. The X-ray is clear here.
+D C Pulmonary embolism gives sudden dyspnoea, fast pulse and low oxygen. Pressing on the sternum does not cause its pain.
+D A Pneumonia needs fever, cough and a shadow on the X-ray. All three are absent here.
+D H Osteomyelitis gives fever with one swollen, hot, tender point, and it does not settle in some days.
+N Too much opioid also reduces breathing. Check sedation, breathing rate and saturation.
+
+@b4-p046e-53
+C Confusion | Small clots in the brain vessels.
+C Schistocytes | Red cells are cut by clots in small vessels: microangiopathic haemolysis.
+C Creatinine 2.4 | The kidney vessels are involved too.
+C Normal coagulation | Clotting factors are not consumed, so this is not DIC.
+C Type 1 diabetes | An autoimmune disease. TTP is usually autoimmune as well.
+L TTP means thrombotic thrombocytopenic purpura. The enzyme ADAMTS13 normally cuts long von Willebrand factor into short pieces. In TTP an antibody blocks the enzyme. The long strings stay on the vessel wall and catch platelets, and platelet clots close small vessels in the brain, heart and kidney.
+L The treatment follows directly. Plasma exchange takes out the antibody and the long strings, and donor plasma brings new enzyme. Steroids and rituximab stop the antibody. Caplacizumab stops platelets from binding to the strings. Without exchange most patients die, so start on suspicion and take the ADAMTS13 sample before the first exchange.
+D A Simple transfusion helps severe anaemia or stable sickle cell patients before surgery. It does not remove the antibody.
+D B Red cell exchange replaces sickle cells with normal cells. It is for stroke or severe chest syndrome in sickle cell disease.
+D D Intravenous immunoglobulin is for immune thrombocytopenia with serious bleeding, or Guillain-Barré syndrome. There, schistocytes are absent.
+N Schistocytes + low platelets without another cause = TTP until proven otherwise. Do not wait for all five classic signs.
+N If exchange is delayed, give plasma infusion meanwhile.
+V Creatinine | 2.4 | 0.6-1.2 mg/dL | High
+
+@b4-p046a
+C Beta-thalassaemia major on monthly transfusions | He cannot make enough HbA. His life depends on donor blood.
+C A week of dizziness and palpitations, Hb 7.4 | Anaemia before the next transfusion. The heart beats faster to carry oxygen.
+C Jaundice | Red cells and their precursors are destroyed.
+C Hepatosplenomegaly | Liver and spleen make blood outside the marrow, remove damaged cells and store iron.
+L The marrow in this disease is not lazy. It is overfull with young red cells. But free alpha chains form lumps in these cells, and most die before they leave the marrow. Production is high and output is low: this is ineffective erythropoiesis. A smaller part of the anaemia comes from haemolysis of the cells that do leave.
+L Iron is the second problem. Each unit of blood brings about 200-250 mg of iron, and the body has no way to remove it. In addition, the sick marrow lowers hepcidin, so the gut absorbs too much. Iron goes to the heart, liver and glands. Chelation starts after about 10-20 transfusions or when ferritin passes 1000 ng/mL.
+D A Monthly transfusion means dependence. Transfusion-independent forms are the trait and many cases of thalassaemia intermedia.
+D B The inheritance is autosomal recessive: both parents carry the gene and each child has a 25% risk. Hereditary spherocytosis is a typical dominant example.
+D C Endocrine failure (short stature, late puberty, diabetes) is common, but the heart is the main cause of death through iron cardiomyopathy and arrhythmia.
+N Fever in a patient on deferoxamine: think of Yersinia infection and stop the drug.
+N Increasing need for blood with a huge spleen: hypersplenism, consider splenectomy.
+
+@b4-p050a-42
+C SCD (sickle cell disease) with hip pain at 23 years | The femoral head has a poor blood supply and is a typical place for infarction.
+C Normal vital signs and WBC | No fever and no high white cells, so infection is unlikely.
+C Subcortical lesions with serpiginous sclerotic rims | A wavy white border like a snake. The body builds new bone around the dead area.
+L The femoral head receives most of its blood from small end arteries. Sickled cells block them and the bone dies. At first the X-ray is normal, because dead bone keeps its shape. Later the repair zone gives the white wavy line. If the patient keeps loading the hip, the bone under the cartilage breaks (crescent sign), the head becomes flat, and arthritis follows.
+L MRI is the best early test, because it sees the change weeks to months before the X-ray. Look at the other hip as well; both sides are often affected. Before collapse, reduce the load and consider core decompression. After collapse with strong pain, hip replacement is the usual solution.
+D I Osteomyelitis would give fever, high CRP and white cells, and bone destruction with periosteal reaction, not a sharp snake-like border.
+D C Sickle cell disease is already known in him. The task is to name the complication seen on the X-ray.
+D H Leukaemia gives general bone pain, pallor and petechiae, with ill-defined lucent areas on both sides.
+D L Extramedullary haematopoiesis makes soft masses near the spine, not lesions inside the femur.
+N Other causes of the same disease: steroids, alcohol, femoral neck fracture, lupus, diving.
+
+@b4-p051a-50
+C Not known to have SCD | This is the key phrase. Acute chest syndrome is a diagnosis only for sickle cell patients.
+C Fever 39.5 °C with chest pain and dyspnoea for 2 days | An acute infection of the lung.
+C SpO2 88% | Low oxygen. The alveoli are filled, so blood passes without taking up oxygen.
+C Bilateral infiltrates | Both lungs are involved, so it is severe.
+C CTPA negative (CT pulmonary angiography) | No clot in the lung arteries.
+L Pneumonia means that germs have reached the alveoli, and the alveoli fill with fluid and white cells. This explains fever, cough and low oxygen. The pain is sharp on breathing when the pleura is inflamed.
+L Next steps: oxygen, blood and sputum cultures, and antibiotics quickly. CURB-65 gives one point each for Confusion, Urea above 7 mmol/L, Respiratory rate 30 or more, low Blood pressure, and age 65 or more. The score can be low in a young man, but low oxygen and shadows on both sides still mean hospital admission.
+D B The same picture in a patient with sickle cell disease would be acute chest syndrome. It would also need early transfusion.
+D C Pulmonary embolism gives sudden dyspnoea, often with a clear X-ray. The negative scan excludes it.
+D D Acute heart failure also gives shadows in both lungs, but expect heart disease, raised neck veins and no high fever.
+D E A painful crisis occurs in sickle cell disease and does not cause infiltrates.
+N Severe pneumonia in a young adult: test for influenza, COVID-19, Legionella and HIV.
+V Temperature | 39.5 °C | 36.1-37.5 °C | High
+
+@b4-p049d-39
+C 25 years old with left-sided weakness | A stroke in the right side of the brain. At this age look for an unusual cause.
+C Unknown haemoglobinopathy | A disease of haemoglobin can damage vessels.
+C Circle of Willis occlusion | The large arteries at the base of the brain have slowly closed.
+C "Puff of smoke" collaterals | Many thin new vessels that try to replace the closed arteries.
+L In sickle cell disease, stiff red cells rub and stick to the wall of the internal carotid and middle cerebral arteries. Free haemoglobin also removes nitric oxide, which keeps vessels open. The wall becomes thick and the lumen narrow over years. Small collaterals grow. They are weak and can bleed.
+L Narrow arteries make blood flow faster. Transcranial Doppler measures this speed in children from 2 to 16 years. A speed of 200 cm/s or more means high risk, and regular transfusion prevents the first stroke. In an acute stroke, exchange transfusion brings HbS below 30%.
+D K Thalassaemia major is a haemoglobin disease too, but its main damage is iron overload and bone change. Stroke with this vessel picture is rare.
+D J Thalassaemia minor gives small red cells and no symptoms. It is found by chance on a blood count.
+D F Hereditary spherocytosis affects the red cell membrane, not haemoglobin, and causes jaundice and gallstones.
+D G Leukaemia can cause a brain bleed through low platelets, or blocked vessels with a very high white count, but large arteries stay open.
+N Moyamoya also exists as a separate disease, mostly in East Asia, and with Down syndrome or neurofibromatosis type 1.
+
+@b4-p050a-48
+C Left weakness at 25 years | Damage of the right motor cortex or its tracts.
+C Haemoglobinopathy | Of the common ones, sickle cell disease is the one that blocks arteries.
+C "Puff of smoke" on the angiogram | The Japanese word is moyamoya. It means a net of fragile collateral vessels.
+L Do not think only of small vessels in sickle cell disease. Small vessels cause pain, bone infarcts and spleen loss. But large arteries are damaged too, and this causes stroke. About one in ten patients with HbSS had a stroke before age 20 in the time before screening.
+L Act fast when weakness appears: CT to exclude bleeding, then MRI with vessel imaging, haemoglobin and cross-match. Give exchange transfusion, because it lowers HbS without making the blood thicker. A simple transfusion to a high Hb would raise viscosity and could make the stroke worse.
+L After the first stroke the risk of another is very high. Regular monthly transfusion lowers it. Iron chelation is then needed. Some patients need bypass surgery to the brain or a stem cell transplant.
+D A Thalassaemia major needs transfusion for anaemia. Bone changes and iron-damaged heart and glands are its usual picture.
+D B Thalassaemia minor is a harmless carrier state and does not close arteries.
+D J Aplastic anaemia can cause brain bleeding from low platelets. The angiogram would show normal large vessels.
+D G Hereditary spherocytosis is a membrane disease with a normal haemoglobin type. Expect jaundice, gallstones and a big spleen instead.
+N Sudden weakness in any sickle cell patient is a stroke until proven otherwise, also in a child.
+
+@b4-p050a-46
+C Repeated transfusions | A long-lasting severe anaemia, most likely thalassaemia.
+C Paravertebral lobulated masses on CXR | Smooth, round masses beside the spine, often on both sides. This is active marrow tissue outside the bone.
+L Before birth, liver and spleen make blood. In severe chronic anaemia the kidneys send much erythropoietin and wake up these old places. Marrow also breaks out through the thin ribs and vertebrae and forms masses in the posterior mediastinum. This is extramedullary haematopoiesis: blood formation outside the marrow.
+L The masses are smooth, have no calcium, and do not destroy the bone near them. The usual patient has thalassaemia with too few transfusions, since good transfusion switches off the signal. Most have no symptoms and need no biopsy, because these masses bleed easily. CT or MRI, together with the blood picture, is enough.
+L If a mass presses the spinal cord, the legs become weak. Then transfusion, hydroxyurea, low-dose radiotherapy or surgery is used.
+D A Thalassaemia major is the likely disease behind it, but the masses themselves are the complication to be named.
+D C Sickle cell disease rarely forms such masses. H-shaped vertebrae and infarcts are its typical signs in the spine.
+D H Leukaemia or lymphoma would enlarge nodes in the anterior or middle mediastinum, with fever, weight loss or low counts.
+D I Spinal osteomyelitis can form a paravertebral abscess, with fever, severe pain and a destroyed disc.
+N Differential of a posterior mediastinal mass: neurogenic tumour, abscess, aortic aneurysm, blood-forming tissue.
+K The underlying disease, thalassaemia major, is also among the choices and fits "repeated transfusions", so two answers are defensible.
+
+@b4-p051a-53
+C Recent sore throat | A viral infection. Parvovirus B19 is the typical germ.
+C Hb 4.5 with fatigue, dyspnoea and dizziness | Dangerous anaemia. Tissues get too little oxygen.
+C Reticulocytes 0.1% | The marrow has stopped making red cells. In sickle cell disease the usual value is high, often above 5%.
+C Normal bilirubin and LDH | No extra haemolysis.
+C No splenomegaly | Blood is not trapped in the spleen.
+L A healthy red cell lives 120 days. A sickle cell lives only about 10-20 days. The marrow normally balances this by working many times faster. Parvovirus B19 enters the red cell precursors and stops production for about 7-10 days. A healthy person hardly notices it, but in sickle cell disease Hb falls quickly.
+L Use the reticulocytes as a switch. Low: production has stopped, so aplastic crisis. High: cells are lost or destroyed, so sequestration or haemolysis. Then check the spleen and bilirubin.
+L Transfuse slowly, because the patient has had time to adapt and the heart can become overloaded. The marrow recovers by itself.
+D G Sequestration also drops Hb sharply, but the spleen is large and tender and reticulocytes are normal or high.
+D B Acute chest syndrome can cause dyspnoea, but it needs a new shadow on X-ray.
+D D Severe anaemia can lead to heart failure, but the empty reticulocyte count shows the first cause.
+D E A painful crisis is about pain, with Hb near the usual level.
+N Parvovirus is dangerous in pregnancy (fetal hydrops). Keep the patient away from pregnant staff.
+N The same crisis occurs in spherocytosis and thalassaemia.
+
+@b4-p051b-59
+C 35 years with 5 years of menorrhagia | A long, clear source of iron loss.
+C Hb 7.7 | Severe anaemia, reached slowly, so the patient may feel only tired.
+C MCV 56 | Extremely small cells.
+C Platelets 616 | A reactive rise that goes with iron deficiency and bleeding.
+C Normal electrophoresis | HbA2 and HbF are not raised, so beta-thalassaemia is not supported.
+L Calculate the loss. A normal period is about 30-40 mL of blood. More than 80 mL each month is heavy. This loses about 40 mg of iron or more, on top of the normal daily loss of about 1 mg. Food gives only 1-2 mg per day, so the stores slowly empty.
+L Treatment has two arms. Arm 1: iron, one tablet daily or every second day, between meals if tolerated. Tea, milk and antacids reduce absorption. Intravenous iron is for intolerance, malabsorption or very severe deficiency. Arm 2: stop the loss with tranexamic acid or a levonorgestrel intrauterine system, and look for fibroids with ultrasound.
+D H Alpha trait has a normal electrophoresis and small cells too, but Hb is near normal and iron stores are full.
+D F Chronic disease gives a mild anaemia, usually with normal cell size, and ferritin is not low.
+D J Beta-thalassaemia major starts in infancy and shows very high HbF on electrophoresis.
+D G Von Willebrand disease can be the reason for heavy periods, but it does not itself make small cells. Ask about other bleeding.
+N No rise after one month of tablets: check intake, ongoing bleeding, coeliac disease, wrong diagnosis.
+V Platelets | 616 | 150-450 x10^9/L | High
+
+@b4-p051b-58
+C SLE (systemic lupus erythematosus) at 61 years | A chronic inflammatory disease, the soil for this type of anaemia.
+C Hb 8.5 with MCV 69 | Anaemia with small cells. In chronic disease cells are often normal in size, but they can become small when it lasts long.
+C Low iron (serum iron normal about 60-170 µg/dL) | This alone does not separate the two main causes.
+C Low TIBC (total iron-binding capacity, normal about 250-450 µg/dL) | The key. In iron deficiency it would be high.
+C Normal electrophoresis | Beta-thalassaemia and HbH disease are unlikely.
+L Inflammation releases interleukin-6, and the liver answers with the hormone hepcidin. Hepcidin destroys ferroportin, the only door through which iron leaves gut cells and macrophages. The iron is in the body but locked in. The marrow sees too little, so the cells become small. Inflammation also weakens the effect of erythropoietin.
+L The liver sees full stores and makes less transferrin, so TIBC is low. Ferritin is normal or high.
+L Iron tablets work poorly, because the gut door is closed. Treat the lupus.
+D C Iron deficiency also has low iron and small cells, but TIBC is high and ferritin low. Heavy bleeding would support it.
+D H Alpha trait shows normal serum iron and TIBC, with small cells for life and only slight anaemia.
+D E B12 deficiency makes large cells, so a low MCV speaks against it.
+D I Haemoglobin H disease gives small cells with haemolysis and a big spleen. Electrophoresis shows the HbH band.
+N Both diseases together: ferritin below 100 ng/mL in inflammation suggests added iron deficiency.
+
+@b4-p051b-57
+C ICU, pneumonia and septic shock at 70 years | A strong trigger for clotting in the whole body.
+C Thrombocytopenia (normal 150,000-450,000/µL) | Platelets are used up.
+C Prolonged PT and aPTT | Many clotting factors are used up.
+C Low fibrinogen | The raw material of the clot is used up too. This makes consumption very likely.
+L Disseminated intravascular coagulation (DIC) is never a disease on its own. There is always a cause behind it: sepsis, trauma, cancer, obstetric emergency, severe pancreatitis or a wrong blood transfusion. If you make this diagnosis, name the cause in the same sentence.
+L The patient has two dangers at one time. Small clots reduce flow in kidneys, lungs, skin and brain, and this leads to organ failure. Lack of platelets and factors leads to oozing from drips, wounds and mucosa. In sepsis the clotting side is often stronger; in obstetric DIC the bleeding side.
+L So treatment depends on what you see. Without bleeding, treat the sepsis and watch the numbers. With bleeding, give platelets if below about 50,000/µL, plasma, and cryoprecipitate if fibrinogen is low.
+D E B12 deficiency can lower platelets, but clotting tests stay normal and the cells are large.
+D A Haemophilia A prolongs only the aPTT, with normal platelets and fibrinogen, and it is known since childhood.
+D G Von Willebrand disease never prolongs the PT. Gum and nose bleeding for life would fit.
+N In the ICU, low platelets also come from heparin (HIT, usually day 5-10), drugs and sepsis itself. In these, fibrinogen is not low.
+
+@b4-p050a-49
+C Lactating woman, 42 years | Cysts are most common between 35 and 50 years. Milk-filled cysts also occur during lactation.
+C 3 cm, non-tender | No sign of infection.
+C Anechoic | Completely black on ultrasound: no echoes, so only fluid inside.
+C Posterior enhancement | The area behind it is brighter, because sound passes easily through fluid.
+L Ultrasound language is simple. Fluid is black and bright behind. A solid mass is grey. A cancer is grey or dark, irregular, often taller than wide, and dark behind, because it swallows the sound.
+L A breast cyst forms when a small duct is blocked and the lobule fills with fluid. When it is black, with a thin smooth wall and nothing solid inside, it is a simple cyst. This is benign and does not raise the cancer risk in a clear way. No biopsy is needed.
+L If the cyst hurts or worries the patient, remove the fluid with a fine needle. The lump should disappear completely. She can continue breastfeeding.
+D F An abscess in lactation is hot, red and very painful, with fever. Ultrasound shows a thick wall and moving debris, not clear black fluid.
+D D Cancer is a hard, irregular, fixed lump with a dark shadow behind it. Skin dimpling or a hard node would raise suspicion.
+N Bloody fluid, a solid part inside, or a lump that remains after aspiration: send for core biopsy or excision.
+N Any lump in a lactating woman that stays more than about 2 weeks needs ultrasound. Do not wait until breastfeeding ends.
+
+@b4-p049d-40
+C Palpable lump in a lactating 42-year-old | Possible causes: cyst, galactocele, abscess, fibroadenoma, lactating adenoma, cancer.
+C Well-defined 3 cm lesion | A clear smooth border is a benign feature.
+C Non-tender | An infection is unlikely.
+C Anechoic with posterior acoustic enhancement | The lump is pure fluid, not tissue.
+L Every breast lump gets a triple assessment: clinical examination, imaging and, if needed, tissue. Ultrasound comes first in women below 40 and in pregnancy or lactation, because the breast is dense and mammography sees less. Above 40, mammography is usually added.
+L Ask three questions about a fluid lesion. Is the wall thin? Is the inside completely black? Is there no solid part? Three times yes means a simple cyst (BI-RADS 2, a benign result), and no tissue is needed. If there is low echo inside but no solid part, it is a complicated cyst and gets a control scan. If there is a thick wall or a solid part, it is a complex lesion and needs a biopsy.
+D C An abscess follows mastitis. Expect fever, a red hot area and strong pain. Ultrasound shows thick, uneven fluid. Treatment is antibiotics with needle aspiration.
+D D A cancer is solid with an irregular border and shadow behind. Delay is common in lactation, because lumps are blamed on milk.
+N Galactocele: a milk-filled cyst during or after lactation. Aspiration gives milk and is both test and treatment.
+N Clear, green or brown fluid can be thrown away. Bloody fluid goes to cytology.
+
+@b4-p049c-34
+C Frequent ER visits | Repeated painful crises.
+C Unknown inherited disease | The parents may be healthy carriers, because inheritance is autosomal recessive.
+C Back pain with H-shaped vertebral bodies | The centre of each endplate has infarcted and stopped growing.
+L Sickle cell disease comes from one changed amino acid: valine replaces glutamic acid at position 6 of the beta chain. Without oxygen, the changed haemoglobin molecules join into long fibres. The cell becomes a stiff sickle, blocks small vessels and dies early. So there are two groups of problems: blocked vessels (pain, bone, spleen, brain, lung) and haemolysis (anaemia, jaundice, gallstones).
+L The spine is a good example of the first group. The middle of the endplate has the weakest blood supply, so it dies first. The edges continue to grow, and a step appears.
+L Confirm with haemoglobin electrophoresis: mostly HbS, some HbF and no HbA in HbSS. After that, look for silent damage of eyes, kidneys, hips and lung pressure, and update the vaccines against pneumococcus, meningococcus and Haemophilus.
+D B Leukaemia is usually not inherited and has a short history. It gives pallor, bruises, fever, lucent metaphyseal bands or flat collapsed vertebrae, and blasts on the film.
+N Trait (HbAS) is not a disease: normal blood count and no crises in daily life.
+N Two carriers have a 25% risk of an affected child in each pregnancy. Screening before marriage detects them.
+
+@b4-p046c
+C Sickle cell disease | The spleen does not work, so germs in the blood are not removed well.
+C Fever a week ago | Bacteria may have been in the blood and settled in the joint.
+C Swollen, painful, red knee | An acutely inflamed joint. The fluid is inside the joint, not only in the bone.
+L Pus in a joint destroys cartilage within days, because enzymes from white cells digest it. So a hot joint is an emergency. The knee is the joint most often affected in adults.
+L Take fluid with a needle before antibiotics, if this does not cause delay. Send it for Gram stain, culture, cell count and crystals. More than 50,000 white cells per µL, mostly neutrophils, strongly suggests infection, but a lower number does not exclude it. Take blood cultures as well.
+L Then give intravenous antibiotics against Staphylococcus aureus, and in sickle cell disease also against Salmonella, for example with ceftriaxone. The pus must be washed out or drained repeatedly.
+D A Avascular necrosis gives slow pain on loading, mostly in the hip, without redness or fever. X-ray or MRI shows it.
+D B Osteomyelitis gives a deep tender point in the bone, often in the shaft. The joint can still be moved with little pain.
+D D Pneumonia gives cough, dyspnoea and lung crackles. It could be the source of the germ, but it does not explain the knee.
+N Ask the patient to move the joint. If even a small movement is very painful, suspect pus inside.
+N A painful crisis can also cause a joint effusion. Only the fluid test separates them.
+
+@b4-p047e
+C Improves on hydroxyurea | Fewer pain attacks. This comes after some weeks to months, not on the first day.
+C Sickle cell disease | The pain comes from HbS that forms fibres without oxygen and makes cells stiff.
+L HbS molecules join into long fibres when they lose oxygen. Fetal haemoglobin (HbF) has gamma chains in place of beta chains. It does not fit into the fibre, so it breaks the chain. This is why babies with the disease are well until about 6 months, when HbF falls.
+L Hydroxyurea blocks ribonucleotide reductase, an enzyme needed for DNA. The marrow reacts by making red cells with more HbF. The drug has other useful effects: larger red cells with more water, fewer neutrophils and platelets, and less sticking to the vessel wall.
+L It is offered to adults with three or more moderate or severe crises in one year or with acute chest syndrome, and to children from about 9 months of age. Check the blood count regularly, because the main harm is a low neutrophil or platelet count. A rising MCV shows that the patient takes the drug.
+D B Less HbF would allow longer fibres and more crises. This is what happens naturally in the first year of life.
+D C HbA cannot rise, because patients with HbSS have no normal beta gene. HbA rises only after blood transfusion.
+D D 2,3-BPG helps haemoglobin to release oxygen. More of it means more HbS without oxygen, and so more sickling.
+N Contraception is advised for women and men on the drug.
+N Hydroxyurea prevents crises. It does not treat an acute one.
+
+@b4-p046e-54
+C Sickle cell disease | Red cells sickle when oxygen is low, when the patient is cold, dry or acidotic.
+C Surgery next week | A planned operation. There is time to prepare.
+L Anaesthesia and surgery bring all triggers together: low oxygen, cold theatre, no drinking, pain and slow breathing afterwards. The feared result is acute chest syndrome in the days after surgery.
+L A simple transfusion adds normal HbA cells. This dilutes the sickle cells and brings more oxygen. The target is Hb about 10 g/dL. Example: Hb 7.5 needs 10 - 7.5 = 2.5 g/dL more, so about 2-3 units in an adult. Do not go far above 10, because thick blood flows slowly and sickles.
+L Other steps matter as much: tell the blood bank early so that Rh and Kell matched blood is found, keep the patient warm, start fluids before surgery, give oxygen as needed, treat pain well and use breathing exercises.
+D B Exchange removes sickle cells while adding normal ones. It is for stroke, severe chest syndrome, or when Hb is already high (about 9 or more) before major surgery.
+D C Plasma exchange removes proteins and antibodies. It is for thrombotic thrombocytopenic purpura or Guillain-Barré syndrome.
+D D Immunoglobulin changes the immune response. It is for immune thrombocytopenia, Kawasaki disease or Guillain-Barré syndrome.
+N A trial in low- and medium-risk surgery (TAPS) showed fewer serious complications with transfusion before surgery.
+N New anaemia and dark urine 1-2 weeks after transfusion: delayed haemolytic reaction.
+
+@b4-p049d-38
+C Young man with SCD | A weak spleen and areas of dead bone make bone infection easy.
+C Fever and leg pain | Infection or a painful crisis. Imaging must help.
+C Intramedullary lesion with rim enhancement on MRI | A ring that takes up contrast around a centre that does not. This is pus with an inflamed wall: an abscess.
+C Cortical breakthrough | The pus has made a hole in the hard outer bone.
+L In sickle cell disease the gut wall has small infarcts, so Salmonella can pass into the blood. Dead bone gives it a place to live. This is why Salmonella is typical here, while Staphylococcus aureus is the usual germ in other people and is also common here.
+L Bone infarct and infection look similar, and infarcts are far more frequent. Points for infection: fever that stays, one very tender place, high CRP, positive blood culture, and pus or a broken cortex on MRI.
+L Take blood cultures and a sample of bone or pus before antibiotics if the patient is stable. Drain the abscess. Then give intravenous antibiotics that cover both germs, usually for about 6 weeks in total.
+D B Avascular necrosis is dead bone without germs. MRI shows a wavy line at the joint end of the bone, without a pus pocket or fever.
+D I Sickle cell disease is his background illness, but it does not name the new lesion.
+D G Leukaemia changes the marrow in many bones and comes with low blood counts, not with one ring-shaped lesion.
+N Early X-ray is normal for about 10-14 days. MRI is the best early test.
+
+@b4-p050a-47
+C SCD with fever and leg pain | The common dilemma: bone infarct or bone infection.
+C Rim enhancement inside the marrow | Living inflamed tissue around a dead or liquid centre, so a collection of pus.
+C Cortical breakthrough | Pressure and enzymes have opened the bone. An uncomplicated infarct does not do this.
+L Follow the path of the infection. Germs arrive with the blood and settle in the marrow. Pus forms in a closed space and the pressure rises. Vessels are squeezed and bone dies (sequestrum). The pus finds a way through the cortex and lifts the periosteum. Later new bone grows around it (involucrum), and a sinus may open to the skin.
+L The steps show why timing matters. In the first days antibiotics alone can cure. When there is an abscess or dead bone, antibiotics do not reach the germs well, so a surgeon must drain and clean it.
+L Choose drugs for Salmonella and Staphylococcus aureus, for example ceftriaxone plus an anti-staphylococcal drug, then change them by culture. Follow the CRP; it should fall within days.
+D K Avascular necrosis gives hip or shoulder pain on loading, with normal temperature and a wavy sclerotic border.
+D C Sickle cell disease explains the risk, but the MRI shows a new infection, which needs its own name and treatment.
+D H Leukaemia causes pain in many bones with pallor and petechiae; the marrow signal is changed everywhere.
+D L Extramedullary haematopoiesis lies outside the bone, mostly near the spine, and gives no fever.
+N Swelling and redness over the bone with fever for more than a few days: do not call it a simple crisis.
+
+@b4-p050a-44
+C Young woman | An inherited anaemia is more likely than cancer at this age.
+C Diffuse low signal of the vertebral bodies on MRI | Fatty adult marrow is bright on T1 images. Low signal everywhere means that active red marrow, or iron from transfusions, has replaced the fat.
+C Multiple paraspinal soft-tissue masses | Marrow tissue has grown out of the bone beside the spine.
+L Put both findings together. The marrow in the bones is working at maximum, and there are extra blood-making masses outside. Only a long-lasting need for red cells does this. Thalassaemia intermedia and poorly transfused thalassaemia major are the usual causes; other chronic haemolytic anaemias and myelofibrosis are less common.
+L The masses near the thoracic spine can grow into the canal. Ask about weak legs, numbness and bladder problems, and examine the reflexes. If the cord is pressed, act the same day. Transfusion lowers the signal for blood production and the masses shrink. Low-dose radiotherapy works quickly, because blood-forming tissue is very sensitive.
+D H Leukaemia also gives diffuse low signal, but the patient has fever, bleeding and low counts. Many paraspinal masses are unusual.
+D A Thalassaemia major is a cause of this picture. The masses themselves have another name, and that name is needed here.
+D I Osteomyelitis affects one or two neighbouring vertebrae with the disc, and gives pain and fever.
+D D Breast cancer metastases are many separate spots, often in older women, and they destroy bone.
+N Check blood count, film, electrophoresis and ferritin before any biopsy.
+K Thalassaemia major is the likely cause and is also among the choices, so two answers are partly defensible.
