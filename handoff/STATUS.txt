@@ -1,12 +1,8 @@
-EXPLANATIONS: 7443 of 7618 different questions written; groups finished 80 of 84
+EXPLANATIONS: 7618 of 7618 different questions written; groups finished 84 of 84
 Order: ai = AI lectures, sh = Shaikah, pr = Pathology and Radiology past years, pa = other past years, he = Health
-Not finished: he02(52/83) he03(45/82) he04(17/83) he05(42/83)
+Not finished: none
 
-Ready prompts for the next 4 groups, one agent each (or do them yourself, one by one):
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he02 (input /home/claude/work/explain/in/he02.txt, output /home/claude/work/explain/out/he02.txt). 52 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he03 (input /home/claude/work/explain/in/he03.txt, output /home/claude/work/explain/out/he03.txt). 45 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he04 (input /home/claude/work/explain/in/he04.txt, output /home/claude/work/explain/out/he04.txt). 17 questions are already in the output file: continue after them.
-- Read /home/claude/work/explain/SPEC.md in full and follow it exactly. Your batch: he05 (input /home/claude/work/explain/in/he05.txt, output /home/claude/work/explain/out/he05.txt). 42 questions are already in the output file: continue after them.
+All written. Now: check a sample (HANDOFF.md section 3), then tools/publish.sh
 
 --- older job: AI lecture questions and pictures ---
 152 lectures | not written: 0 | needs repair: 0 | written but not checked: 0 | done: 152
