@@ -53,6 +53,9 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2f. "Add to Review mistakes" (24 Dec 2026)
+After answering, a small red pill in the result box, or the key R, puts the question in Review mistakes and counts it as wrong (`toggleAgain`); again = undo. In Review mistakes itself R means Not yet.
+
 ## 2e. Reset buttons (24 Dec 2026)
 Small faded red button (circular arrow), top right of each rotation card, Shaikah box, AI rotation, AI lecture and inside an open rotation. It asks first (`askReset`), then `doReset` deletes the answers, mistakes, saved position and done mark of only that part. Keys: `p:` past, `s:` Shaikah, `a:` AI rotation, `l:` AI lecture.
 
