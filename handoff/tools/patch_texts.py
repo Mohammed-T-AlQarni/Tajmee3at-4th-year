@@ -14,13 +14,30 @@ KEY={'h-occ-p68-60':(1,dict(pk='D',kc=1,px=[3],cn='First aid measures are Sectio
 STEM={'h-eth-p30-1':('The medical record facilitates:','The medical record facilitates all of the following EXCEPT:'),
 'h-eth-p30-3':('before sign any document makes sure that:','Before signing any document, make sure of all of the following EXCEPT:'),
 'h-eth-p30-4':('regarding the medical prescriptions','Regarding medical prescriptions, all of the following are correct EXCEPT:')}
+# differences from the reference file "All Health Lectures by Malak" (Dec 2026): (new correct option or None = note only, old option, note)
+# note: a = answer in the file, w = why, r = where in the file
+MK={
+'h-eth-p14-39':(1,2,dict(w='The treatment has high risk but one clear best choice, so it needs informed consent and no shared decision. Sharing the decision fits when there are two or more reasonable options.',r='Lecture 13, page 57, Q6')),
+'h-eth-p17-49':(0,1,dict(w='She refused the receptionist and she is stable, so there is time to wait for a female doctor.',r='Lecture 1, page 4, Q8')),
+'h-eth-p18-50':(1,0,dict(w='The order of guardians is son, father, mother, brother, and then other relatives. There is no son in the options, so it is the father. The husband is not in this order.',r='Lecture 10, page 49, Q7 (order of guardians: page 47)')),
+'h-eth-p26-77':(0,1,dict(w='It is her body and her decision. A competent pregnant woman may refuse an abortion.',r='Lecture 20, page 71, Q1')),
+'h-occ-p35-29':(2,1,dict(w='The question says "chronic". The bends is acute; the chronic effect of pressure is necrosis of the bone heads.',r='Lecture 4, page 20, Q29')),
+'h-eth-p28-1':(0,1,dict(w='Confidentiality means not sharing the information. The old answer (disclosing it) is the opposite of the definition.',r='Lecture 5, page 27, Q13')),
+'h-eth-p50a-10':(None,None,dict(a='Unjustified disclosure',w='A secret of one spouse is not told to the other without consent. The file adds that one older key says "justified". This list has no choice for "unjustified disclosure of a secret", so the marked answer here was not changed.',r='Lecture 6, page 30, Q10')),
+'h-eth-p44-3':(None,None,dict(a='The printed answer is doubtful: she should be treated',w='She is 17, so she is a minor, and lifesaving treatment must not be delayed. Refusal is respected in the 19-year-old version.',r='Lecture 9, page 46, Q23'))}
 f=S+'health_questions.js'; t=open(f).read(); a=t.index('=')+1; d=json.loads(t[a:].strip().rstrip(';')); c=0; seen=set()
 for q in d['q']:
     i=q['i']
     if i in KEY and q['a']!=KEY[i][0]: q['a'],q['au']=KEY[i]; c+=1
     if i in STEM and q['s']==STEM[i][0]: q['s']=STEM[i][1]; c+=1
-    seen|={i}&(set(KEY)|set(STEM))
-assert seen==set(KEY)|set(STEM), 'missing question'
+    if i in MK:
+        new,old,m=MK[i]; m=dict(m); m['l']=1 if new is not None else 0
+        if new is not None:
+            m['a']='ABCDEFGH'[new]+'. '+q['o'][new]; m['o']='ABCDEFGH'[old]+'. '+q['o'][old]; au={'pk':'ABCDEFGH'[old],'px':[old]}
+            if q['a']!=new: assert q['a']==old,i; q['a']=new; q['au']=au; c+=1
+        if q.get('mk')!=m: q['mk']=m; c+=1
+    seen|={i}&(set(KEY)|set(STEM)|set(MK))
+assert seen==set(KEY)|set(STEM)|set(MK), 'missing question'
 if c: open(f,'w').write(t[:a]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+t[len(t.rstrip().rstrip(';').rstrip()):])
 print('health keys and stems corrected:',c)
 done=0; left=set(FIX)

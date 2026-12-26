@@ -620,7 +620,7 @@ function questionHTML(q){
     let cls='',tag='';
     const isPdf=!!(q.au&&q.au.px&&q.au.px.includes(i));
     if(a){ if(i===right){cls='right';tag=i===selIdx?'✓ Your answer, correct':'✓ Correct answer';}
-           else if(isPdf){cls='pdf';tag=(i===selIdx?'✗ Your answer · ':'')+'PDF answer · see explanation ↓';}
+           else if(isPdf){cls='pdf';tag=(i===selIdx?'✗ Your answer · ':'')+(q.mk?'Previous answer':'PDF answer')+' · see explanation ↓';}
            else if(i===selIdx){cls='wrong';tag='✗ Your answer';} }
     h+=`<li><button class="opt ${cls}" role="radio" aria-checked="${i===selIdx}" data-i="${i}" ${a?'disabled':''}><span class="k">${L}</span><span dir="auto">${esc(o)}</span>${tag?`<span class="tag">${tag}</span>`:''}</button></li>`;
   });
@@ -703,13 +703,14 @@ function feedbackHTML(q){
   let h=`<div class="fb ${ok?'':'no'}" role="status"><div class="fbh"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>${againHTML(q,ok)}</div>`+
     (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
     <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>${nvHTML(q)}${moreHTML(q)}
+    ${q.mk?`<div class="note mk"><b>All Health Lectures by Malak says:</b> <span dir="auto">${esc(q.mk.a)}</span><br><b>Why:</b> ${esc(q.mk.w)}<br><b>Reference:</b> ${esc(q.mk.r)}${q.mk.o?`<br><b>Our previous answer:</b> <span dir="auto">${esc(q.mk.o)}</span>`:''}</div>`:''}
     ${q.pt?`<div class="point"><b>From Shaikah's file:</b> ${esc(q.pt)}</div>`:''}
     ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
     ${q.m&&!moreOf(q)?`<details open><summary>More detailed explanation</summary><p>${esc(q.m)}</p></details>`:''}
     ${q.v&&q.v.length&&!moreOf(q)?`<details open><summary>Clinical variations</summary><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></details>`:''}
     ${q.au&&q.au.ai&&q.src?`<details open><summary>Built from this past question</summary>${BYP[q.src.base]?`<p>${esc(BYP[q.src.base].s)}</p>`:''}<p class="based">Clinical variation used: ${esc(q.src.var)}</p></details>`:''}
     ${q.f&&q.f.length&&!moreOf(q)?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
-    ${q.hl?`<p class="based">Health past question: ${(q.au||{}).kc?'the printed answer was corrected.':'the answer is the one given in the past-paper file. It has not been reviewed by a doctor.'}</p>`:''}`;
+    ${q.hl?`<p class="based">Health past question: ${(q.au||{}).kc?'the printed answer was corrected.':q.mk&&q.mk.l?'the answer follows All Health Lectures by Malak.':'the answer is the one given in the past-paper file. It has not been reviewed by a doctor.'}</p>`:''}`;
   const au=q.au||{};
   if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}

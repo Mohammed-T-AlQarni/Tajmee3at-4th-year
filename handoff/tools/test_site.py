@@ -220,6 +220,8 @@ try:
         pg.click('[data-block="health"]'); pg.wait_for_timeout(150)
         names = pg.locator('.rc h3').all_inner_texts()
         ok('Health tab shows only the two health rotations', sorted(names) == ['Medical Ethics', 'Occupational Medicine'] and pg.locator('.shb').count() == 0, str(names))
+        mk = pg.evaluate('''async()=>{const t=await (await fetch('data/health_questions.js')).text();const q=JSON.parse(t.slice(t.indexOf('=')+1).trim().replace(/;$/,'')).q.filter(x=>x.mk);return [q.length,q.filter(x=>x.mk.l).length,q.every(x=>x.mk.a&&x.mk.w&&/page \\d+/.test(x.mk.r)&&(!x.mk.l||x.au.px[0]!==x.a))]}''')
+        ok('reference-file notes (Malak): 8, of them 6 changed answers', mk == [8, 6, True], str(mk))
         ok('Health count in stats', str(nh) in pg.inner_text('#stats'))
         pg.goto(BASE + '#r-medical-ethics'); pg.wait_for_selector('.opt'); pg.locator('.opt').first.click(); pg.click('#check'); pg.wait_for_selector('.fb')
         ok('Health question gives the file answer note', 'answer is the one given in the past-paper file' in pg.inner_text('.fb'))

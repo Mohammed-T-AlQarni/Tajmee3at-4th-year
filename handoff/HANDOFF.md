@@ -53,6 +53,12 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2g. Reference file for Health: "All Health Lectures by Malak" (26 Dec 2026)
+The owner's reference answer key for Occupational Medicine and Medical Ethics (PDF, 84 pages; not in this repo). All 425 Health questions were compared: the same answer except 8. The note is the field `mk` of a question (`MK` in `tools/patch_texts.py`), shown as "All Health Lectures by Malak says" with why, page and our previous answer.
+- Answer changed to the file's: h-eth-p14-39, p17-49, p18-50, p26-77, p28-1, h-occ-p35-29.
+- Note only, because the file's answer is not among the choices: h-eth-p50a-10, h-eth-p44-3.
+For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
+
 ## 2f. "Add to Review mistakes" (24 Dec 2026)
 After answering, a small red pill in the result box, or the key R, puts the question in Review mistakes and counts it as wrong (`toggleAgain`); again = undo. In Review mistakes itself R means Not yet.
 
@@ -111,7 +117,7 @@ If AI lecture questions or pictures changed (not needed for the current job): fi
 
 ## 8. Answer keys for the owner to decide (nothing changed yet)
 Changed already, shown on the site as "Answer key revised": h-occ-p68-60 (first aid = section 4), h-occ-p30-15 (Taser = high voltage, low current). The word EXCEPT was added to h-eth-p30-1, p30-3, p30-4. All in `tools/patch_texts.py`.
-- Opposite answers for the same case: h-eth-p06-13 / p22-64 (HIV and the husband), h-eth-p18-50 / p38-16 / p45-5 (who consents), h-eth-p50a-10 / p41b-30, h-occ-p35-29 / p44-57 (divers), b4-p011d / g3-p065a (potassium in DKA).
-- Another answer fits better: h-eth-p26-77, p28-1, p14-39, p17-49, p43b-11.
+- Opposite answers for the same case: h-eth-p06-13 / p22-64 (HIV and the husband), b4-p011d / g3-p065a (potassium in DKA).
+- Another answer fits better: h-eth-p43b-11.
 - Outdated: h-occ-p63-44 (maternity leave is 12 weeks since February 2025), pr-rad2-p007-q15 (cataract threshold 0.5 Gy), g4-p073a and b12-p252d-40 (apixaban approved for children in 2025).
 - Stem problem: g3-p030a (TSH should be low), h-eth-p44-3 (age 17 or 19), h-eth-p28-2, h-occ-p18-12 (70 days, not 90).
