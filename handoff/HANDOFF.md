@@ -59,6 +59,9 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 - Note only, because the file's answer is not among the choices: h-eth-p50a-10, h-eth-p44-3.
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
+## 2g. Shuffled choices when reviewing mistakes (30 Dec 2026)
+In Review mistakes and in the "My mistakes" filter (`freshMode()`), `cur()` returns a shuffled copy (`shuffled(q)`, `q.p[j]` = original index). "All of the above" stays last. The saved answer always uses the ORIGINAL letter. Normal solving is not shuffled.
+
 ## 2f. "Add to Review mistakes" (24 Dec 2026)
 After answering, a small red pill in the result box, or the key R, puts the question in Review mistakes and counts it as wrong (`toggleAgain`); again = undo. In Review mistakes itself R means Not yet.
 

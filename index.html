@@ -536,12 +536,27 @@ function openRot(rot){
 }
 function openReview(){V={mode:'review',idx:0,sel:null,checked:false};buildList();primeCurrent();renderQuiz();}
 function primeCurrent(){
-  V.sel=null;V.checked=false;
+  V.sel=null;V.checked=false;V.q=null;
   const id=V.list[V.idx];if(!id)return;
   const a=S.answers[id];
   if(a&&!freshMode()){V.sel=a.sel;V.checked=true;}
 }
-function cur(){return BY[V.list[V.idx]];}
+function cur(){const id=V.list[V.idx],q=BY[id];if(!q||!freshMode())return q;if(!V.q||V.q.i!==id)V.q=shuffled(q);return V.q;}
+/* Reviewing mistakes: the choices come in a new order every time, so the place of the answer cannot be memorised.
+   Returns a copy of the question; p[j] = original index of the choice now shown at j. "All of the above" and the like stay last. */
+const LASTOPT=/^\W*((all|none|both|neither)\W*$|(all|none) (of )?(the above|them)\b)/i, lastOrder={};
+function shuffled(q){
+  const all=q.o.map((_,i)=>i),mv=all.filter(i=>!LASTOPT.test(q.o[i])),end=all.filter(i=>LASTOPT.test(q.o[i]));
+  if(mv.length<2)return q;
+  let p,n=0;
+  do{const m=mv.slice();for(let i=m.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[m[i],m[j]]=[m[j],m[i]];}p=m.concat(end);}
+  while(++n<20&&(p.join()===all.join()||(mv.length>2&&p.join()===lastOrder[q.i])));
+  lastOrder[q.i]=p.join();
+  const c=Object.assign({},q,{p:p,o:p.map(i=>q.o[i]),a:p.indexOf(q.a)});
+  if(q.wo)c.wo=p.map(i=>q.wo[i]);
+  if(q.au&&q.au.px)c.au=Object.assign({},q.au,{px:q.au.px.map(i=>p.indexOf(i))});
+  return c;
+}
 function renderQuiz(focusCard){
   const title=V.mode==='review'?'Review mistakes':V.rot, back=V.lec?'#ai-r-'+slug(V.lr):HOME();
   if(V.list.length)needMore(cur());
@@ -552,7 +567,7 @@ function renderQuiz(focusCard){
       <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
       ${rotProgress()}</div>`;
   }else{
-    html+=`<p class="src">Each question is shown as a fresh attempt. After you answer, choose <b>Understood</b> to take it off this list, or <b>Not yet</b> to see it again after about 10% of the remaining questions — even if you got it right.</p>`;
+    html+=`<p class="src">Each question is shown as a fresh attempt, with its choices in a new order every time. After you answer, choose <b>Understood</b> to take it off this list, or <b>Not yet</b> to see it again after about 10% of the remaining questions — even if you got it right.</p>`;
   }
   if(!V.list.length){
     html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
@@ -668,7 +683,7 @@ function moreHTML(q){
   <div class="morebox" id="morebox" hidden>
    ${x.c?`<h4>What each clue means</h4><ul class="clue">${x.c.map(c=>`<li><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join('')}</ul>`:''}
    <h4>${x.c?'How to think about it':'Learn the idea'}</h4>${x.l.map(p=>`<p>${esc(p)}</p>`).join('')}
-   ${x.d?`<h4>${q.lc?'How the others would look':'The other options'}</h4><ul class="oth">${x.d.map((d,i)=>d?`<li><b>${esc(q.o[i])}:</b> ${esc(d)}</li>`:'').join('')}</ul>`:''}
+   ${x.d?`<h4>${q.lc?'How the others would look':'The other options'}</h4><ul class="oth">${q.o.map((o,j)=>{const d=x.d[q.p?q.p[j]:j];return d?`<li><b>${esc(o)}:</b> ${esc(d)}</li>`:'';}).join('')}</ul>`:''}
    ${x.n?`<div class="keyp"><b>Keep in mind</b>${x.n.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`:''}
    ${!q.lc&&q.v&&q.v.length?`<h4>If the case changes</h4><ul>${q.v.map(v=>`<li>${esc(v)}</li>`).join('')}</ul>`:''}
    ${x.r&&!q.lc?`<p class="based">From your slides: ${x.r.map(r=>`${esc(T(r[0]))}, slide${/,/.test(r[1])?'s':''} ${esc(r[1])}`).join('; ')}</p>`:''}
@@ -712,10 +727,11 @@ function feedbackHTML(q){
     ${q.f&&q.f.length&&!moreOf(q)?`<details open><summary>References</summary><ul class="refs">${q.f.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
     ${q.hl?`<p class="based">Health past question: ${(q.au||{}).kc?'the printed answer was corrected.':q.mk&&q.mk.l?'the answer follows All Health Lectures by Malak.':'the answer is the one given in the past-paper file. It has not been reviewed by a doctor.'}</p>`:''}`;
   const au=q.au||{};
-  if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${L}. ${esc(au.cn||'')}</div>`;}
+  if(au.kc){h+=`<div class="note">Answer key revised: the source printed ${esc(au.pk)}${au.px?' (yellow option above)':''}; the answer here is ${q.p?LET[q.p[q.a]]:L}. ${esc(au.cn||'')}</div>`;}
   else if(au.ks){h+=`<div class="note">The source gave no answer; this key was supplied. ${esc(au.cn||'')}</div>`;}
   else if(au.rc){h+=`<div class="note">Rebuilt question: ${esc(typeof au.rc==='string'?au.rc:'options were incomplete in the source and plausible distractors were added.')}</div>`;}
   else if(au.cn){h+=`<div class="note">Editor's note: ${esc(au.cn)}</div>`;}
+  if(q.p&&(au.kc||/\b[A-J]\b/.test((au.cn||'')+(typeof au.rc==='string'?au.rc:''))))h+=`<p class="based">Letters in this note follow the original order: ${q.p.map((i,j)=>[i,j]).sort((x,y)=>x[0]-y[0]).map(x=>LET[x[0]]+' is now '+LET[x[1]]).join(', ')}.</p>`;
   if(!V.checkedNow&&!freshMode()){h+=`<div class="acts"><button class="btn" id="retry">Try again</button></div>`;}
   return h+`</div>`;
 }
@@ -733,7 +749,7 @@ function choose(i){
 function check(){
   if(V.checked||V.sel==null)return;const q=cur();const ok=LET.indexOf(V.sel)===q.a;
   const prev=S.answers[q.i];
-  S.answers[q.i]={sel:V.sel,ok:ok,n:(prev?prev.n:0)+1,t:Date.now()};
+  S.answers[q.i]={sel:q.p?LET[q.p[LET.indexOf(V.sel)]]:V.sel,ok:ok,n:(prev?prev.n:0)+1,t:Date.now()};
   if(!freshMode()){if(ok)delete S.mistakes[q.i];else S.mistakes[q.i]=1;}
   else if(!ok)S.mistakes[q.i]=1;           // in review, Understood / Not yet decides
   save();V.checked=true;V.checkedNow=true;

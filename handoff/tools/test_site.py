@@ -91,10 +91,10 @@ try:
         pg.goto(BASE + '#review'); pg.wait_for_selector('.opt')
         ok('review shows a fresh attempt (no previous selection or feedback)',
            pg.locator('.fb').count() == 0 and pg.locator('.opt[aria-checked=true]').count() == 0)
-        pg.locator('.opt').nth(wrong).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
+        pg.locator('.opt').nth(pg.evaluate('(cur().a+1)%cur().o.length')).click(); pg.click('#check'); pg.wait_for_selector('.fb.no')
         pg.reload(); pg.wait_for_selector('.opt')
         ok('wrong retry stays in the queue after reload', 'Review mistakes (1)' in pg.inner_text('#blocks') and pg.locator('.fb').count() == 0)
-        pg.locator('.opt').nth(q1['a']).click(); pg.click('#check'); pg.wait_for_selector('.fb:not(.no)')
+        pg.locator('.opt').nth(pg.evaluate('cur().a')).click(); pg.click('#check'); pg.wait_for_selector('.fb:not(.no)')
         ok('review shows Understood / Not yet buttons', pg.locator('#understood').count() == 1 and pg.locator('#notyet').count() == 1)
         ok('correct answer stays until you choose', 'Review mistakes (1)' in pg.inner_text('#blocks'))
         pg.click('#understood'); pg.wait_for_timeout(300)
@@ -192,7 +192,7 @@ try:
         pg.goto(BASE + '#review'); pg.reload(); pg.wait_for_selector('.opt')
         first_stem = pg.inner_text('#stem')
         cq = next(q for q in ids if q['s'] == first_stem)
-        pg.locator('.opt').nth(cq['a']).click(); pg.keyboard.press('Enter'); pg.wait_for_selector('#notyet')
+        pg.locator('.opt').nth(pg.evaluate('cur().a')).click(); pg.keyboard.press('Enter'); pg.wait_for_selector('#notyet')
         pg.click('#notyet'); pg.wait_for_timeout(300)
         ok('Not yet keeps it in mistakes even when correct', 'Review mistakes (31)' in pg.inner_text('#blocks'))
         seen = None
@@ -402,7 +402,7 @@ try:
         # "Add to Review mistakes" (button and R)
         c7 = br.new_context(viewport={'width': 834, 'height': 1100}); p7 = c7.new_page(); e7 = []; p7.on('pageerror', lambda e: e7.append(str(e)))
         def st(): return p7.evaluate("(()=>{const s=JSON.parse(localStorage.getItem('clinical-rotations-block-1-2-v1')||'{}'),a=Object.values(s.answers||{});return [a.length,a.filter(x=>x.ok).length,Object.keys(s.mistakes||{}).length]})()")
-        def right(): p7.evaluate("(()=>{const t=document.getElementById('stem').textContent,q=[...RQC_DATA.q,...RQC_SH.q,...(window.RQC_LEC?RQC_LEC.q:[])].find(x=>x.s===t&&x.o.length===document.querySelectorAll('.opt').length);window._a=q.a})()"); p7.locator('.opt').nth(p7.evaluate('_a')).click(); p7.keyboard.press('Enter'); p7.wait_for_timeout(150)
+        def right(): p7.locator('.opt').nth(p7.evaluate('cur().a')).click(); p7.keyboard.press('Enter'); p7.wait_for_timeout(150)
         for n_, h_ in enumerate(('#r-nephrology', '#r-shaikah-mcqs-nephrology', '#ai-l-' + lids[0])):
             p7.goto(BASE + h_); p7.wait_for_selector('.opt'); p7.wait_for_timeout(300)
             p7.keyboard.press('r'); ok('R does nothing before answering ' + h_, st()[2] == n_ and p7.locator('#again').count() == 0)
@@ -414,6 +414,35 @@ try:
         p7.goto(BASE + '#review'); p7.wait_for_selector('.opt'); ok('the added questions are in Review mistakes', 'of 2' in p7.inner_text('#app'))
         right(); p7.keyboard.press('Enter'); p7.wait_for_timeout(200); ok('Understood takes it off and counts it right again', st()[1:] == [1, 2], st())
         ok('no script errors with R', not e7, e7[:2]); c7.close()
+        # choices are shuffled whenever mistakes are reviewed
+        c8 = br.new_context(viewport={'width': 834, 'height': 1100}); p8 = c8.new_page(); e8 = []; p8.on('pageerror', lambda e: e8.append(str(e)))
+        p8.goto(BASE + '#ai-l-' + lids[0]); p8.wait_for_selector('.opt')
+        p8.goto(BASE + '#r-nephrology'); p8.wait_for_selector('.opt'); p8.wait_for_timeout(300)
+        reg = "window._by={};[...RQC_DATA.q,...RQC_PR.q,...RQC_SH.q,...RQC_HEALTH.q,...(window.RQC_LEC?RQC_LEC.q:[])].forEach(q=>_by[q.i]=q)"; p8.evaluate(reg)
+        bad = p8.evaluate("""()=>{let bad=[],n=0,pos={},same=0;for(const q of Object.values(window._by)){for(let k=0;k<3;k++){const c=shuffled(q);if(!c.p)continue;n++;
+          if(c.o[c.a]!==q.o[q.a]||c.p[c.a]!==q.a||c.o.length!==q.o.length||[...c.o].sort().join('|')!==[...q.o].sort().join('|')||(q.wo&&c.wo[c.a]!==q.wo[q.a])||(q.au&&q.au.px&&c.au.px.some((x,i)=>c.o[x]!==q.o[q.au.px[i]])))bad.push(q.i);
+          if(c.p.join()===q.o.map((_,i)=>i).join())same++;const l=q.o.findIndex(x=>/^all of the above/i.test(x));if(l>=0&&c.p.indexOf(l)<q.o.length-2)bad.push('last '+q.i);if(q.o.length===4)pos[c.a]=(pos[c.a]||0)+1;}}
+          return {bad:bad.slice(0,5),n,same,pos}}""")
+        ok('shuffle keeps the right answer for every question', not bad['bad'] and bad['n'] > 20000 and bad['same'] == 0, bad)
+        ok('the answer lands on A, B, C and D about equally', min(bad['pos'].values()) > 0.8 * max(bad['pos'].values()), bad['pos'])
+        def opts(): return [x.strip() for x in p8.locator('.opt span[dir=auto]').all_inner_texts()]
+        def rt(): return p8.evaluate("(()=>{const q=_by[cur().i];return q.o[q.a]})()")
+        plain = opts(); ok('normal solving keeps the original order', plain == p8.evaluate("_by[cur().i].o.map(x=>x.trim())"))
+        p8.evaluate("(()=>{const q=_by[cur().i];choose((q.a+1)%q.o.length);check()})()")
+        seen = []
+        for _ in range(5):
+            p8.goto(BASE + '#home'); p8.goto(BASE + '#review'); p8.wait_for_selector('.opt'); p8.wait_for_timeout(120); seen.append(tuple(opts()))
+        ok('Review mistakes: new order each visit', all(x != tuple(plain) for x in seen) and all(x != y for x, y in zip(seen, seen[1:])), seen[:2])
+        w = [i for i, x in enumerate(opts()) if x != rt().strip()][0]; p8.keyboard.press(str(w + 1)); picked = opts()[w]; p8.keyboard.press('Enter'); p8.wait_for_timeout(200)
+        ok('order stays still after checking, marks are right', opts() == list(seen[-1]) and picked in p8.inner_text('.opt.wrong') and rt().strip() in p8.inner_text('.opt.right') and rt().strip() in p8.inner_text('.fb p'))
+        ok('the saved answer is the real choice', p8.evaluate("(()=>{const q=_by[cur().i];return q.o['ABCDEFGHIJ'.indexOf(JSON.parse(localStorage.getItem('clinical-rotations-block-1-2-v1')).answers[q.i].sel)].trim()})()") == picked)
+        if p8.locator('#more').count():
+            p8.locator('#more').click(); ok('explanations stay with their own choice', p8.evaluate("(()=>{const q=_by[cur().i],x=RQC_X[q.i];return [...document.querySelectorAll('.oth li')].every(l=>{const i=q.o.findIndex(o=>l.textContent.startsWith(o+':'));return i>=0&&l.textContent.includes(x.d[i])})})()"))
+        p8.keyboard.press('n'); p8.wait_for_timeout(200); ok('Not yet: comes back in another order', tuple(opts()) != seen[-1], opts())
+        p8.goto(BASE + '#r-nephrology'); p8.wait_for_selector('.opt'); p8.select_option('#fprac', 'mistakes'); p8.wait_for_timeout(200); ok('"My mistakes" inside a rotation is shuffled too', opts() != plain and sorted(opts()) == sorted(plain))
+        p8.goto(BASE + '#ai-l-' + lids[0]); p8.wait_for_selector('#fprac'); p8.select_option('#fprac', 'all'); p8.wait_for_selector('.opt'); ao = opts(); p8.evaluate("(()=>{const q=_by[cur().i];choose((q.a+1)%q.o.length);check()})()")
+        p8.goto(BASE + '#ai-review'); p8.wait_for_timeout(300); p8.locator('.opt').count() or p8.click('#revbtn'); p8.wait_for_selector('.opt'); ok('AI Review mistakes is shuffled', opts() != ao and sorted(opts()) == sorted(ao))
+        ok('no script errors with shuffle', not e8, e8[:2]); c8.close()
         ctx.close(); br.close()
 finally:
     srv.terminate()
