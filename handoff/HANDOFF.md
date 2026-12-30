@@ -60,7 +60,7 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
 ## 2m. AI look (30 Dec 2026, chosen by the owner after many examples)
-AI pages only: blackish background (#0c0c0d, neutral, not green or navy), deep green instead of gold, red "Tajme3at AI" title with a soft red glow. EVERY box fades from its colour on the left into the dark on the right, outline too: no flat filled boxes. The CSS is the last block in `<style>`. While reviewing AI mistakes the same block is dark red. He refused: neon signs, bright gradients, a green background. Home page, past papers, Shaikah and the locked page were not to change.
+AI pages only: blackish background (#0c0c0d, neutral, not green or navy), deep green instead of gold, red "Tajme3at AI" title with a soft red glow. EVERY box fades from its colour on the left into the dark on the right, outline too: no flat filled boxes. The CSS is the last block in `<style>`. A PICKED answer before checking stays dark with only a green outline and a green letter (no fill): the fill comes only after checking, green for correct and red for wrong. While reviewing AI mistakes the same block is dark red. He refused: neon signs, bright gradients, a green background. Home page, past papers, Shaikah and the locked page were not to change.
 
 ## 2l. Header (30 Dec 2026)
 The "What's new" message is gone at the owner's request: the home page has a short overview "What is Tajme3at?" (`#about`), in English letters only (do not write the name in Arabic). The top bar of the AI pages is not sticky: it scrolls away with the page.
