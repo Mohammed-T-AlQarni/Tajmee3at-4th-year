@@ -59,7 +59,7 @@ try:
         # with a thorough explanation the three old sections move into the "More explanation" box; without one they stay open below the answer
         pg.wait_for_timeout(1500)
         if pg.evaluate("!!(window.RQC_X||{})[Q0]".replace('Q0', "Object.keys(JSON.parse(localStorage.getItem('clinical-rotations-block-1-2-v1')).answers)[0]")):
-            pg.click('#more'); box = pg.inner_text('#morebox').lower(); pg.click('#more')
+            pg.click('#more'); ok('opened explanation is a neutral box', '120, 122, 134' in pg.evaluate('getComputedStyle(document.getElementById("morebox")).backgroundImage')); box = pg.inner_text('#morebox').lower(); pg.click('#more')
             ok('old sections moved into More explanation', pg.locator('.fb details[open]').count() == 0 and 'if the case changes' in box and 'references:' in box and 'keep in mind' in box, box[:120])
         else: ok('explanation sections open by default', pg.locator('.fb details[open]').count() == 3)
         first_id = pg.evaluate('JSON.parse(localStorage.getItem("clinical-rotations-block-1-2-v1")).answers')
@@ -214,7 +214,7 @@ try:
         pg.evaluate('localStorage.clear()'); pg.goto(BASE + '#home'); pg.reload(); pg.wait_for_selector('.rc')
         chips = pg.locator('#blocks [data-block]').all_inner_texts()
         ok('tabs in order, Health last', chips == ['All blocks', 'Blocks 1 & 2', 'Block 3', 'Block 4', 'Health'], str(chips))
-        ok('Health tab is soft gold', pg.evaluate('getComputedStyle(document.querySelector("[data-block=health]")).color') == 'rgb(211, 183, 124)')
+        ok('Health tab is soft gold', pg.evaluate('getComputedStyle(document.querySelector("[data-block=health]")).color') == 'rgb(220, 184, 120)')
         ok('old big Health box is gone', pg.locator('#hbtn').count() == 0 and 'Click here for Health' not in pg.inner_text('body'))
         ok('Health also under All blocks', 'Medical Ethics' in pg.locator('.rc h3').all_inner_texts())
         pg.click('[data-block="3"]'); pg.wait_for_timeout(150)
@@ -295,7 +295,8 @@ try:
         rots = sorted({q['pr'] for q in SH}); past = {q['r'] for q in D['q']}
         ab = pg.inner_text('#about'); ok('overview explains the five parts, in English, without an update message', all(x in ab for x in ('Past papers', 'Shaikah questions', 'AI questions', 'Review mistakes', 'Reset all')) and "What's new" not in pg.inner_text('body') and not re.search('[\u0600-\u06ff]', pg.inner_text('.hd')))
         ok('one violet box per rotation in her file', pg.locator('.shb').count() == len(rots), f"{pg.locator('.shb').count()} vs {len(rots)}")
-        ok('box outline is violet', pg.evaluate('getComputedStyle(document.querySelector(".shb")).borderTopColor') == 'rgb(138, 123, 189)' and pg.evaluate('getComputedStyle(document.querySelector(".shb")).backgroundColor') == 'rgba(0, 0, 0, 0)')
+        ok('box outline is violet', 'rgb(88, 54, 168)' in pg.evaluate('getComputedStyle(document.querySelector(".shb")).backgroundImage'))
+        ok('no flat filled boxes on the home page', pg.evaluate('[...document.querySelectorAll(".rcw,.shb,.go,.btn,.chip,.wn,.aibtn,.lockbtn,.rst,.rstall")].every(e=>getComputedStyle(e).backgroundImage.includes("gradient"))'))
         ok('box wording', all('Start Shaikah MCQs' in x for x in pg.locator('.shb').all_inner_texts()))
         for r in rots:
             c = pg.locator('.rcw', has=pg.locator('h3', has_text=re.compile('^' + re.escape(r) + r'(\s*NEW)?$')))
