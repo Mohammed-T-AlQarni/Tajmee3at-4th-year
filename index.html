@@ -157,6 +157,8 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .empty{background:var(--card);border-radius:16px;padding:28px;text-align:center}
 .foot{color:var(--mut);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
 .foot a{color:#9fced6}
+.rall{display:flex;justify-content:center;margin:28px 0 8px}.rstall{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:10px 20px;border-radius:12px;border:1px solid rgba(190,100,106,.5);background:linear-gradient(130deg,#5a2c32,#2b1c22);color:#eab6b6;font:700 15px/1 Figtree,system-ui,sans-serif;cursor:pointer}
+.rstall:hover{filter:brightness(1.2)}.rstall:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}.rstall[disabled]{opacity:.35;cursor:default;filter:none}
 </style>
 <main class="wrap" id="app" tabindex="-1"><p>Loading questions…</p></main>
 
@@ -573,8 +575,30 @@ function renderHome(){
   }).join('')+`</div>`:'').join(''):SEC?`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">No mistakes here yet</h3><p>Questions that you get wrong will appear here and stay.</p></div>`:`<div class="empty">No questions in this block.</div>`)+
   (SEC?`<div class="foot">Rotations with the most mistakes come first. This list is saved in this browser only.</div>`:(S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files, except where a note says that the key was revised; they have not been reviewed by a doctor. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
-   ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
+   ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>
+   <div class="rall"><button type="button" class="rstall" id="rstall" ${allCount().any?'':'disabled'}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.4"/><path d="M3.5 3.4v5h5"/></svg>Reset all</button></div>`);
 }
+/* Reset all, at the bottom of the home page: the whole normal site goes back to 0. ROOT.ever and ROOT.sec (the locked page) are never touched. */
+function allCount(){
+  const A=ROOT.answers,ids=Object.keys(A),m=Object.keys(ROOT.mistakes).length,d=Object.keys(ROOT.done).length;
+  return {a:ids.length,ok:ids.filter(i=>A[i].ok).length,m:m,d:d,any:!!(ids.length||m||d)};
+}
+function askResetAll(){
+  const x=allCount();if(SEC||!x.any)return;closeModal();
+  const d=document.createElement('div');d.className='modal';d.id='modal';
+  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Reset the whole website?</h3>
+   <p id="mrd">Are you sure? Everything goes back to 0: past years, Shaikah, Health and AI, in all blocks. This cannot be undone.</p>
+   <ul><li><b>${x.a} answered question${x.a===1?'':'s'}</b>${x.a?` (${x.ok} correct)`:''} will be forgotten.</li>
+   ${x.m?`<li>Review mistakes is emptied (${x.m} question${x.m===1?'':'s'}).</li>`:''}${x.d?`<li>${x.d} "done" mark${x.d===1?' is':'s are'} removed.</li>`:''}
+   <li>The questions stay, so you can solve them again.</li>${ROOT.xo?'<li><b>The locked page is not touched.</b> It keeps all your mistakes.</li>':''}</ul>
+   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Yes, reset all</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener('click',e=>{if(e.target===d)closeModal();});
+  document.getElementById('mcancel').onclick=closeModal;
+  document.getElementById('mok').onclick=()=>{ROOT.answers={};ROOT.mistakes={};ROOT.pos={};ROOT.done={};ROOT.practice='all';save();closeModal();route();scrollTo(0,0);};
+  document.getElementById('mcancel').focus();
+}
+document.getElementById('app').addEventListener('click',e=>{if(e.target.closest('#rstall'))askResetAll();});
 
 /* ---------- quiz ---------- */
 let V=null; // view state: {mode:'rot'|'review', rot, list:[ids], idx, sel, checked, fresh}

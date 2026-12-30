@@ -481,6 +481,13 @@ try:
         go9('#x-ai-review'); ok('AI: solve all', p9.evaluate('cur().i') == i4)
         p9.click('#modesw'); p9.wait_for_selector('.rcw'); ok('back to the normal site', p9.url.endswith('#home') and p9.locator('.rcw').count() > 20 and not p9.evaluate("document.body.classList.contains('red')"))
         p9.reload(); p9.wait_for_selector('.rcw'); p9.click('#lockbtn'); p9.wait_for_timeout(200); ok('the password is asked only once', p9.url.endswith('#x') and p9.locator('#pw').count() == 0)
+        ok('no Reset all on the locked page', p9.locator('#rstall').count() == 0)
+        go9('#ai-l-' + lids[1]); ans(True); go9('#r-cardiology'); ans(False); go9('#home', '.rcw'); b4 = root()
+        p9.click('#rstall'); p9.keyboard.press('Enter'); p9.wait_for_timeout(80); ok('Reset all: Enter means Cancel', root()['answers'] == b4['answers'] and p9.locator('#modal').count() == 0)
+        p9.click('#rstall'); ok('Reset all asks and says the locked page is safe', 'locked page is not touched' in p9.inner_text('#modal')); p9.click('#mok'); p9.wait_for_timeout(200); af = root()
+        ok('Reset all clears past, Shaikah, AI, mistakes and done', not af['answers'] and not af['mistakes'] and not af['done'] and p9.locator('.stat b').nth(1).inner_text() == '0' and p9.locator('#rstall').is_disabled())
+        ok('Reset all does not touch the locked page', af['ever'] == b4['ever'] and af['sec'] == b4['sec'] and af['xo'] == 1 and len(af['ever']) >= 5)
+        p9.reload(); p9.wait_for_selector('.rcw'); go9('#x', '.rcw'); ok('its mistakes are still there after Reset all', 'Solve all (4)' in p9.inner_text('#revbtn'), p9.inner_text('#revbtn')); go9('#home', '.rcw')
         # first visit after the update: old progress is carried in
         p9.evaluate(f"localStorage.setItem('{K9}',JSON.stringify({{schema:'rcq2',answers:{{'{i1}':{{sel:'A',ok:false,n:1,t:5}},'{i2}':{{sel:'A',ok:true,n:2,t:6}},'{i3}':{{sel:'A',ok:true,n:1,t:6}}}},mistakes:{{'{i1}':1}}}}))"); p9.goto(BASE + '#home'); p9.reload(); p9.wait_for_selector('.rcw')
         ok('old mistakes are carried in, repeated ones as maybe', root()['ever'] == {i1: {'n': 1, 't': 5}, i2: {'n': 1, 't': 6, 'g': 1}}, root()['ever'])

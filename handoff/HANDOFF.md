@@ -59,6 +59,9 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 - Note only, because the file's answer is not among the choices: h-eth-p50a-10, h-eth-p44-3.
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
+## 2k. Reset all (30 Dec 2026)
+Button at the bottom of the home page (`askResetAll`): all normal progress to 0 in every part, after a warning. Never touches the locked page (`ROOT.ever`, `ROOT.sec`) and is not shown there.
+
 ## 2j. AI page colours (30 Dec 2026)
 The AI blue was made a darker navy at the owner's request (then darker again the same day: background #02040A, cards #0A0F1D, choices #131A2E). The gold stays as it was.
 
