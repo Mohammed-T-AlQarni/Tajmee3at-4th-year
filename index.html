@@ -107,7 +107,7 @@ a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(-
 <div class="mode" id="modebar" hidden role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>AI questions</span></div><a class="sw topast" id="modesw" href="#home" hidden>← Back to Tajme3at past questions</a></div></div>
 <header class="hd">
   <div class="wrap">
-    <button type="button" class="lockbtn" id="lockbtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="9.5" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>All my mistakes</button>
+    <button type="button" class="lockbtn" id="lockbtn" aria-label="All my mistakes, locked page"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="9.5" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></button>
     <div id="aitag"></div>
     <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
     <p id="sub" style="max-width:66ch">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
@@ -244,9 +244,9 @@ body.sh{--act:linear-gradient(120deg,#433b60,#282537);--actb:var(--vio);--actt:#
 @media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:0 0 auto}}
 /* ---------- the locked page button and password ---------- */
 .hd .wrap{position:relative}
-.lockbtn{position:absolute;top:0;right:max(4vw,14px);z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:12px;border:1px solid #7d3a41;background:linear-gradient(125deg,#5c242b,#24151a);color:#f0c9c9;font:700 14px/1 Figtree,system-ui,sans-serif;cursor:pointer}
+.lockbtn{position:absolute;top:0;right:max(4vw,14px);z-index:2;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;border:1px solid #7d3a41;background:linear-gradient(125deg,#5c242b,#24151a);color:#f0c9c9;font:700 14px/1 Figtree,system-ui,sans-serif;cursor:pointer}
 .lockbtn[hidden]{display:none}.lockbtn:hover{filter:brightness(1.2)}.lockbtn:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}
-@media(max-width:480px){body:not(.sec) .hd h1{padding-right:170px;min-height:44px}}
+@media(max-width:480px){body:not(.sec) .hd h1{padding-right:56px;min-height:44px}}
 .pwr{display:flex;gap:8px}.pwr input{flex:1;background:#14131a;border:1px solid #6b343a;border-radius:12px;padding:10px 14px;min-height:48px;font-size:18px;letter-spacing:.06em}.pwr input:focus{outline:2px solid #a5545b;outline-offset:0}
 .dots{-webkit-text-security:disc}.modal .pwe{color:#efa3a3;min-height:22px;margin:8px 0 12px}
 .modal.red .box{border-color:#6b343a;background:linear-gradient(160deg,#2a1a20,#1a181f)}
