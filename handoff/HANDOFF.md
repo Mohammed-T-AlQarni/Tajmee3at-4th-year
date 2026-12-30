@@ -59,6 +59,9 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 - Note only, because the file's answer is not among the choices: h-eth-p50a-10, h-eth-p44-3.
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
+## 2m. AI look (30 Dec 2026, chosen by the owner after many examples)
+AI pages only: blackish background (#0c0c0d, neutral, not green or navy), deep green instead of gold, red "Tajme3at AI" title with a soft red glow. EVERY box fades from its colour on the left into the dark on the right, outline too: no flat filled boxes. The CSS is the last block in `<style>`. While reviewing AI mistakes the same block is dark red. He refused: neon signs, bright gradients, a green background. Home page, past papers, Shaikah and the locked page were not to change.
+
 ## 2l. Header (30 Dec 2026)
 The "What's new" message is gone at the owner's request: the home page has a short overview "What is Tajme3at?" (`#about`), in English letters only (do not write the name in Arabic). The top bar of the AI pages is not sticky: it scrolls away with the page.
 
@@ -118,7 +121,7 @@ If AI lecture questions or pictures changed (not needed for the current job): fi
 - When the usage limit is reached, save, stop and wait. Never continue on paid extra usage.
 - Never publish unchecked answers. Keep the slide's or exam's answer as the key and add a "Current guidelines" note when practice differs.
 - Wrong options must be believable and all options the same length, so the right answer does not stand out. Explain from the lecture, with slide numbers.
-- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = dark gold, Review mistakes = dark red. Answer choices keep the normal dark card colour (the owner refused coloured choices); only their OUTLINE when hovered or chosen is soft pink in past years and Shaikah, soft gold in AI. The "More explanation" button is fading violet in past years and Shaikah, fading gold in AI, fading dark red when reviewing mistakes. A chosen option has ONE outline, in the colour of its choices.
+- Design: dark, calm, soft fades. No bright or flat solid colours. Past years = dark cyan, Shaikah = violet outline, AI = blackish with deep green and a red title, Review mistakes = dark red. Answer choices keep the normal dark card colour (the owner refused coloured choices); only their OUTLINE when hovered or chosen is soft pink in past years and Shaikah, soft green in AI. The "More explanation" button is fading violet in past years and Shaikah, fading deep green in AI, fading dark red when reviewing mistakes. A chosen option has ONE outline, in the colour of its choices.
 - "NEW" labels go on cards only, never inside questions.
 - Write in short, simple English.
 
