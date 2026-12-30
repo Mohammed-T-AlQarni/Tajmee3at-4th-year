@@ -60,7 +60,7 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
 ## 2j. AI page colours (30 Dec 2026)
-The AI blue was made a darker navy at the owner's request (background #070B16, cards #101729, choices #192239). The gold stays as it was.
+The AI blue was made a darker navy at the owner's request (then darker again the same day: background #02040A, cards #0A0F1D, choices #131A2E). The gold stays as it was.
 
 ## 2i. Locked page "All my mistakes" (30 Dec 2026)
 Dark red button at the top right (lock icon only, no text, as the owner asked), opens with a password (asked once per browser, saved as `xo`). **Never write the password in this public repo or in the page**: the page holds only two hashes (`LOCK`); the owner knows it. In the original workspace it is in `private/lock.txt` (tests use it; without the file they open the page through storage). It is a simple lock, not real security.
