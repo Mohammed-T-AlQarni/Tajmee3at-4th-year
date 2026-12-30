@@ -35,16 +35,16 @@ select{background:var(--card2);border:1px solid var(--line);border-radius:10px;p
 body{background:linear-gradient(180deg,#131318 0%,#101115 420px) no-repeat,var(--bg)}
 body,.hd,.card,.rc,.rcw,.opt,.btn,.chip{transition:background-color .35s,border-color .35s,color .35s}
 /* ---------- AI mode: NeuroState theme (gold on charcoal) ---------- */
-body.ai{--bg:#0E151B;--card:#1A242D;--card2:#26313B;--line:#3D464F;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#d3ab6c;--pinkd:#b98f51;
-  background:radial-gradient(ellipse at top right,#1C2833 0%,#121A21 55%,#0E151B 100%) fixed;background-color:#0E151B}
-body.ai .btn:hover{background:#303c47}
+body.ai{--bg:#070B16;--card:#101729;--card2:#192239;--line:#2B3553;--ink:#ECE6DA;--mut:#A9B3BC;--pink:#d3ab6c;--pinkd:#b98f51;
+  background:radial-gradient(ellipse at top right,#111A32 0%,#0B1120 55%,#070B16 100%) fixed;background-color:#070B16}
+body.ai .btn:hover{background:#222d4a}
 body.ai{--act:linear-gradient(120deg,#5c4a2b,#2c2519);--actb:#8f7444;--actt:#f0dcb4}
-body.ai .prog{background:#121A21}
-body.ai .opt .k{background:#121A21;color:#d3ab6c}
+body.ai .prog{background:#0B1120}
+body.ai .opt .k{background:#0B1120;color:#d3ab6c}
 body.ai .opt[aria-checked=true] .k{background:var(--act);color:var(--actt)}
-body.ai .bdg{background:#121A21;color:#cfd6dc}
+body.ai .bdg{background:#0B1120;color:#cfd6dc}
 body.ai .bdg.t{background:#3a2e17;color:#d3ab6c}
-body.ai .set,body.ai .fb{background:#121A21}
+body.ai .set,body.ai .fb{background:#0B1120}
 body.ai .fb .refs li{color:#cfd6dc}
 body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 /* mode bar */
@@ -59,11 +59,11 @@ body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 .mode .sw.toai:hover{filter:brightness(1.1)}
 .mode .sw.topast{background:linear-gradient(120deg,#2a5d67,#1b3d45);border:1px solid #4f8791;color:#d6eef1}
 .mode .sw.topast:hover{filter:brightness(1.14)}
-body.ai .mode{background:#121A21;border-bottom:1px solid #2c3640}
+body.ai .mode{background:#0B1120;border-bottom:1px solid #222b46}
 body.ai .mode .dotm{background:#d3ab6c;box-shadow:0 0 0 4px rgba(211,171,108,.16)}
 body.ai .mode .msg{color:#d3ab6c}
 .aitag{display:inline-block;font:700 12px/1 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#d3ab6c;border:1px solid #d3ab6c;border-radius:999px;padding:6px 10px;margin-bottom:10px}
-body.ai .hd{background:linear-gradient(180deg,rgba(14,21,27,0) 50%,#0E151B 100%),linear-gradient(120deg,#141c23 0%,#1C2833 55%,#2b281f 100%);border-bottom:1px solid #4a3f2c}
+body.ai .hd{background:linear-gradient(180deg,rgba(7,11,22,0) 50%,#070B16 100%),linear-gradient(120deg,#0b1120 0%,#111A32 55%,#2b281f 100%);border-bottom:1px solid #4a3f2c}
 body.ai .hd h1{font-family:Lora,Georgia,serif;font-style:italic;font-weight:600;color:#d3ab6c}
 body.ai .hd p{color:#cfd6dc}
 body.ai .stat b{color:#d3ab6c}
@@ -73,8 +73,8 @@ body.ai.deep #sub,body.ai.deep #aitag{display:none}body.ai.deep .hd{padding:14px
 .aib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
 .rc.big{padding:28px 24px}.rc.big h3{font-size:26px;margin-bottom:8px}
 .lecs{display:grid;gap:10px}
-.lec{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:linear-gradient(120deg,var(--card),#1d252c);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.lec .no{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:#121A21;color:#d3ab6c}
+.lec{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:linear-gradient(120deg,var(--card),#131a2c);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.lec .no{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:#0B1120;color:#d3ab6c}
 .lec .nm{flex:1}.lec .nm b{display:block;font-size:17px;line-height:1.3}.lec .nm small{color:var(--mut);font-size:13px}.lec .prog{height:5px;margin:8px 0 0}
 .lec .st{flex:none;color:#d3ab6c;font-weight:700;font-size:15px}
 a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(--ok)}
