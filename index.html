@@ -49,7 +49,7 @@ body.ai .fb .refs li{color:#cfd6dc}
 body.ai .rc:hover,body.ai .rcw:hover{border-color:#6b5a3a}
 /* mode bar */
 .mode[hidden]{display:none}
-.mode{position:sticky;top:0;z-index:40;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);background:#211820}
+.mode{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);background:#211820}
 .mode .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .mode .msg{flex:1 1 240px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center}
 .mode .dotm{flex:none;width:12px;height:12px;border-radius:50%;background:#d68ca9;box-shadow:0 0 0 4px rgba(214,140,169,.15)}
@@ -111,10 +111,14 @@ a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(-
     <div id="aitag"></div>
     <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
     <p id="sub" style="max-width:66ch">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
-    <section class="wn" id="whatsnew" aria-labelledby="wnh"><h2 id="wnh">What's new in <span dir="rtl" lang="ar">تجميعات</span> V2</h2>
-      <p><b>Shaikah MCQs.</b> Shaikah (MED222) wrote a file called "End of Year Important Info", with the points she says you must know from the Q bank for every rotation. We turned each point into an MCQ. They are <b>not</b> past-paper questions.</p>
-      <p>Each rotation now has two buttons: <b class="cy">Start past years</b> and <b class="vio">Start Shaikah MCQs</b>. The answers follow her file, and a note appears where current guidelines differ.</p>
-      <p><b>AI lecture questions.</b> Studied a lecture? Open <a href="#ai" style="color:#d3ab6c;font-weight:700">AI questions</a>, choose the lecture and solve its case MCQs before you start the past years.</p></section>
+    <section class="wn" id="about" aria-labelledby="wnh"><h2 id="wnh">What is Tajme3at?</h2>
+      <ul>
+      <li><b class="cy">Past papers:</b> real MCQs and EMQs from previous years, by rotation, for Blocks 1 to 4 and Health.</li>
+      <li><b class="vio">Shaikah questions:</b> MCQs made from the "End of Year Important Info" file by Shaikah (MED222). They are not past papers.</li>
+      <li><b class="gd">AI questions:</b> MCQs made by AI from our lecture slides. Study a lecture, then test yourself on it.</li>
+      <li><b class="rd">Review mistakes:</b> every question you got wrong comes back until you press Understood.</li>
+      <li><b class="rd">Reset all:</b> the button at the bottom of this page. It starts everything again from 0.</li>
+      </ul></section>
     <div class="stats" id="stats" aria-live="polite"></div>
     <div class="bar-row" role="group" aria-label="Block filter" id="blocks"></div>
   </div>
@@ -157,6 +161,7 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .empty{background:var(--card);border-radius:16px;padding:28px;text-align:center}
 .foot{color:var(--mut);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
 .foot a{color:#9fced6}
+.modal .stp{margin:0 0 8px;font-size:13px;font-weight:700;color:#e0a0a0}
 .rall{display:flex;justify-content:center;margin:28px 0 8px}.rstall{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:10px 20px;border-radius:12px;border:1px solid rgba(190,100,106,.5);background:linear-gradient(130deg,#5a2c32,#2b1c22);color:#eab6b6;font:700 15px/1 Figtree,system-ui,sans-serif;cursor:pointer}
 .rstall:hover{filter:brightness(1.2)}.rstall:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}.rstall[disabled]{opacity:.35;cursor:default;filter:none}
 </style>
@@ -212,7 +217,7 @@ main.wrap{padding-top:22px;padding-bottom:60px}
 .bdg.nw{background:#22d3ee;color:#04232a;font-weight:800}
 .wn{margin-top:16px;max-width:760px;border:1px solid var(--vio);border-radius:16px;padding:14px 18px;background:transparent}
 .wn[hidden]{display:none}
-.wn h2{font-size:20px;color:var(--ink)}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#d5d3da}.wn .vio{color:#b5a9d8}.wn .cy{color:#9fced6}
+.wn h2{font-size:20px;color:var(--ink)}.hd .wn p{margin:8px 0 0;max-width:none;font-size:15px;color:#d5d3da}.wn .vio{color:#b5a9d8}.wn .cy{color:#9fced6}.wn .gd{color:#d3ab6c}.wn .rd{color:#e0a3a3}.wn ul{margin:8px 0 0;padding-left:20px}.wn li{margin:5px 0;font-size:15px;color:#d5d3da}
 .shb{display:block;margin:0 12px 12px;padding:12px 14px;border:1.5px solid var(--vio);border-radius:13px;background:transparent;color:var(--ink);text-decoration:none}
 .shb:hover{background:var(--card2);border-color:#a698d4}
 .shb:focus-visible{outline-color:#a698d4}
@@ -252,6 +257,9 @@ body.sh{--act:linear-gradient(120deg,#433b60,#282537);--actb:var(--vio);--actt:#
 .pwr{display:flex;gap:8px}.pwr input{flex:1;background:#14131a;border:1px solid #6b343a;border-radius:12px;padding:10px 14px;min-height:48px;font-size:18px;letter-spacing:.06em}.pwr input:focus{outline:2px solid #a5545b;outline-offset:0}
 .dots{-webkit-text-security:disc}.modal .pwe{color:#efa3a3;min-height:22px;margin:8px 0 12px}
 .modal.red .box{border-color:#6b343a;background:linear-gradient(160deg,#2a1a20,#1a181f)}
+/* AI pages: "More explanation" in faded gold */
+body.ai .more{border-color:#a98647;background:linear-gradient(120deg,#6f5830,#2d2416);color:#fbeccb;box-shadow:0 0 0 3px rgba(211,171,108,.13)}body.ai .more:focus-visible{outline-color:#e6cb95}
+body.ai .morebox{border-color:#54452a;background:linear-gradient(160deg,#1a1711,#0b0f1b)}body.ai .morebox h4{color:#dcbb80}body.ai .morebox .clue li{border-top-color:#33301f}
 /* ---------- reviewing mistakes (normal and locked): same dark theme, faded dark red instead of cyan, violet and gold ---------- */
 body.red.red{--act:linear-gradient(120deg,#6b2b32,#2c171b);--actb:#8c4047;--actt:#f6dada;--pink:#cf8f8f;--pinkd:#a5545b;--vio:#8c4047}
 body.red.red .hd{background:linear-gradient(180deg,rgba(16,17,21,0) 45%,var(--bg) 100%),linear-gradient(120deg,#2a161a 0%,#1a151a 50%,#141318 100%);border-bottom:1px solid #41242a}
@@ -347,8 +355,8 @@ function setMode(m){
   document.getElementById('modemsg').lastElementChild.innerHTML=SEC?'<a href="#x">All my mistakes</a>':'AI questions';
   document.getElementById('aitag').innerHTML=AI()&&!SEC?'<span class="aitag">AI made · from our lectures</span>':'';
   const t=document.getElementById('ttl');t.textContent=SEC?'All my mistakes':AI()?'Tajme3at AI':'Tajme3at';t.href=SEC?'#x':HOME();
-  document.getElementById('sub').innerHTML=SEC?'Every question you ever got wrong on this device: past years, Shaikah, Health and AI. They all stay here, even after you press Understood, solve them right, or reset a rotation.':AI()?'Study a lecture, then test yourself on it here. When you can solve its questions, you are ready for the past years.<br>Every question is made from the lecture slides and explained with the slide number. They are <b>not</b> past-paper questions.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
-  document.getElementById('whatsnew').hidden=AI()||SEC;document.getElementById('lockbtn').hidden=SEC;
+  document.getElementById('sub').innerHTML=SEC?'Every question you ever got wrong on this device: past years, Shaikah, Health and AI. They all stay here, even after you press Understood, solve them right, or reset a rotation.':AI()?'MCQs made by AI from our lecture slides, with the slide number in the explanation. Study a lecture, then test yourself on it here. They are <b>not</b> past papers.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+  document.getElementById('about').hidden=AI()||SEC;document.getElementById('lockbtn').hidden=SEC;
 }
 function setMsg(){
   const sh=V&&V.mode==='rot'&&V.sh&&!SEC;document.body.classList.toggle('sh',!!sh);document.body.classList.toggle('red',SEC||!!V&&freshMode());
@@ -583,19 +591,26 @@ function allCount(){
   const A=ROOT.answers,ids=Object.keys(A),m=Object.keys(ROOT.mistakes).length,d=Object.keys(ROOT.done).length;
   return {a:ids.length,ok:ids.filter(i=>A[i].ok).length,m:m,d:d,any:!!(ids.length||m||d)};
 }
-function askResetAll(){
-  const x=allCount();if(SEC||!x.any)return;closeModal();
-  const d=document.createElement('div');d.className='modal';d.id='modal';
-  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Reset the whole website?</h3>
-   <p id="mrd">Are you sure? Everything goes back to 0: past years, Shaikah, Health and AI, in all blocks. This cannot be undone.</p>
+function askResetAll(step){
+  const x=allCount();if(SEC||!x.any)return;step=step||1;closeModal();
+  const T=[`<h3 id="mrh">Reset the whole website?</h3>
+   <p id="mrd">Everything goes back to 0: past years, Shaikah, Health and AI, in all blocks.</p>
    <ul><li><b>${x.a} answered question${x.a===1?'':'s'}</b>${x.a?` (${x.ok} correct)`:''} will be forgotten.</li>
    ${x.m?`<li>Review mistakes is emptied (${x.m} question${x.m===1?'':'s'}).</li>`:''}${x.d?`<li>${x.d} "done" mark${x.d===1?' is':'s are'} removed.</li>`:''}
-   <li>The questions stay, so you can solve them again.</li>${ROOT.xo?'<li><b>The locked page is not touched.</b> It keeps all your mistakes.</li>':''}</ul>
-   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Yes, reset all</button></div></div>`;
+   <li>The questions stay, so you can solve them again.</li>${ROOT.xo?'<li><b>The locked page is not touched.</b> It keeps all your mistakes.</li>':''}</ul>`,
+   `<h3 id="mrh">Are you really sure?</h3><p id="mrd">This cannot be undone. Nobody can bring your progress back, and there is no copy of it.</p><p>To clear only one part, press Cancel and use the small reset button on that rotation.</p>`,
+   `<h3 id="mrh">Last warning</h3><p id="mrd">When you press the button below, <b>${x.a} answer${x.a===1?'':'s'}</b> ${x.a===1?'is':'are'} deleted immediately.${ROOT.xo?' The locked page stays as it is.':''}</p>`][step-1];
+  const no='<button class="btn" id="mcancel">Cancel</button>',yes=`<button class="btn danger" id="mok">${['Yes, continue','Yes, I am sure','Delete all my progress'][step-1]}</button>`;
+  const d=document.createElement('div');d.className='modal';d.id='modal';
+  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><p class="stp">Warning ${step} of 3</p>${T}
+   <div class="acts">${step===2?yes+no:no+yes}</div></div>`;            // the buttons change sides, so pressing twice in one place cannot pass
   document.body.appendChild(d);
   d.addEventListener('click',e=>{if(e.target===d)closeModal();});
   document.getElementById('mcancel').onclick=closeModal;
-  document.getElementById('mok').onclick=()=>{ROOT.answers={};ROOT.mistakes={};ROOT.pos={};ROOT.done={};ROOT.practice='all';save();closeModal();route();scrollTo(0,0);};
+  document.getElementById('mok').onclick=()=>{
+    if(step<3){askResetAll(step+1);return;}
+    ROOT.answers={};ROOT.mistakes={};ROOT.pos={};ROOT.done={};ROOT.practice='all';save();closeModal();route();scrollTo(0,0);
+  };
   document.getElementById('mcancel').focus();
 }
 document.getElementById('app').addEventListener('click',e=>{if(e.target.closest('#rstall'))askResetAll();});
@@ -676,8 +691,7 @@ function renderQuiz(focusCard){
 /* Put the new question in the middle of the screen: stem at the top, every option visible. */
 function centerQ(){
   const c=document.getElementById('qcard');if(!c)return;
-  const ol=c.querySelector('.opts')||c, bar=document.getElementById('modebar');
-  const top0=bar?bar.getBoundingClientRect().bottom:0, avail=window.innerHeight-top0;
+  const ol=c.querySelector('.opts')||c, top0=0, avail=window.innerHeight-top0;
   const r1=c.getBoundingClientRect(), r2=ol.getBoundingClientRect(), h=r2.bottom-r1.top;
   const y=window.scrollY+r1.top-top0-(h<avail?(avail-h)/2:8);
   const smooth=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -781,7 +795,7 @@ function moreHTML(q){
 function toggleMore(open){
   const b=document.getElementById('more'),x=document.getElementById('morebox');if(!b)return false;
   const o=open==null?b.getAttribute('aria-expanded')!=='true':open;b.setAttribute('aria-expanded',String(o));x.hidden=!o;b.firstElementChild.textContent=o?'Hide explanation':'More explanation';
-  if(o){const bar=document.getElementById('modebar').getBoundingClientRect().bottom,t=b.getBoundingClientRect().top;if(t>window.innerHeight*.55)window.scrollBy({top:t-bar-14,behavior:'smooth'});}
+  if(o){const bar=Math.max(0,document.getElementById('modebar').getBoundingClientRect().bottom),t=b.getBoundingClientRect().top;if(t>window.innerHeight*.55)window.scrollBy({top:t-bar-14,behavior:'smooth'});}
   return true;
 }
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#more')){toggleMore();document.getElementById('more').blur();}});
@@ -843,7 +857,7 @@ function check(){
   if(!ok)noteWrong(q.i);
   save();V.checked=true;V.checkedNow=true;
   renderHeader();renderQuiz();
-  const fb=document.querySelector('.fb');if(fb){const bar=document.getElementById('modebar').getBoundingClientRect().bottom,t=fb.getBoundingClientRect().top;if(t<bar+8||t>window.innerHeight-180)window.scrollBy({top:t-bar-12,behavior:'smooth'});}
+  const fb=document.querySelector('.fb');if(fb){const bar=Math.max(0,document.getElementById('modebar').getBoundingClientRect().bottom),t=fb.getBoundingClientRect().top;if(t<bar+8||t>window.innerHeight-180)window.scrollBy({top:t-bar-12,behavior:'smooth'});}
 }
 /* Anki-style: Understood takes it off the list; Not yet puts it back after ~10% of what is left. */
 function grade(understood){

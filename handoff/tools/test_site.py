@@ -1,3 +1,4 @@
+import re
 import os
 """Browser tests for the static site (Playwright + Chrome). Run: python3 tools/test_site.py"""
 import json, os, subprocess, sys, time
@@ -292,7 +293,7 @@ try:
         # ---- Shaikah MCQs ----
         SH = json.loads((lambda s: s[s.index('=') + 1:].rstrip().rstrip(';'))(open(os.path.join(SITE, 'data/shaikah_questions.js')).read()))['q']
         rots = sorted({q['pr'] for q in SH}); past = {q['r'] for q in D['q']}
-        ok("What's new box shown", 'V2' in pg.inner_text('#whatsnew') and 'Shaikah MCQs' in pg.inner_text('#whatsnew'))
+        ab = pg.inner_text('#about'); ok('overview explains the five parts, in English, without an update message', all(x in ab for x in ('Past papers', 'Shaikah questions', 'AI questions', 'Review mistakes', 'Reset all')) and "What's new" not in pg.inner_text('body') and not re.search('[\u0600-\u06ff]', pg.inner_text('.hd')))
         ok('one violet box per rotation in her file', pg.locator('.shb').count() == len(rots), f"{pg.locator('.shb').count()} vs {len(rots)}")
         ok('box outline is violet', pg.evaluate('getComputedStyle(document.querySelector(".shb")).borderTopColor') == 'rgb(138, 123, 189)' and pg.evaluate('getComputedStyle(document.querySelector(".shb")).backgroundColor') == 'rgba(0, 0, 0, 0)')
         ok('box wording', all('Start Shaikah MCQs' in x for x in pg.locator('.shb').all_inner_texts()))
@@ -481,10 +482,14 @@ try:
         go9('#x-ai-review'); ok('AI: solve all', p9.evaluate('cur().i') == i4)
         p9.click('#modesw'); p9.wait_for_selector('.rcw'); ok('back to the normal site', p9.url.endswith('#home') and p9.locator('.rcw').count() > 20 and not p9.evaluate("document.body.classList.contains('red')"))
         p9.reload(); p9.wait_for_selector('.rcw'); p9.click('#lockbtn'); p9.wait_for_timeout(200); ok('the password is asked only once', p9.url.endswith('#x') and p9.locator('#pw').count() == 0)
+        go9('#ai-l-' + lids[0]); p9.evaluate('scrollTo(0,600)'); p9.wait_for_timeout(100); ok('AI top bar stays at the top of the page', p9.evaluate("document.getElementById('modebar').getBoundingClientRect().bottom<=0")); go9('#x', '.rcw')
         ok('no Reset all on the locked page', p9.locator('#rstall').count() == 0)
         go9('#ai-l-' + lids[1]); ans(True); go9('#r-cardiology'); ans(False); go9('#home', '.rcw'); b4 = root()
         p9.click('#rstall'); p9.keyboard.press('Enter'); p9.wait_for_timeout(80); ok('Reset all: Enter means Cancel', root()['answers'] == b4['answers'] and p9.locator('#modal').count() == 0)
-        p9.click('#rstall'); ok('Reset all asks and says the locked page is safe', 'locked page is not touched' in p9.inner_text('#modal')); p9.click('#mok'); p9.wait_for_timeout(200); af = root()
+        p9.click('#rstall'); ok('Reset all asks and says the locked page is safe', 'locked page is not touched' in p9.inner_text('#modal') and 'Warning 1 of 3' in p9.inner_text('#modal'))
+        x1 = p9.locator('#mok').bounding_box()['x']; p9.click('#mok'); ok('second warning, buttons on the other side, nothing deleted', 'Warning 2 of 3' in p9.inner_text('#modal') and p9.locator('#mok').bounding_box()['x'] < p9.locator('#mcancel').bounding_box()['x'] and root()['answers'] == b4['answers'])
+        p9.click('#mok'); ok('third warning, nothing deleted', 'Warning 3 of 3' in p9.inner_text('#modal') and root()['answers'] == b4['answers']); p9.click('#mcancel'); ok('Cancel at the last warning keeps everything', root()['answers'] == b4['answers'] and p9.locator('#modal').count() == 0)
+        p9.click('#rstall'); p9.click('#mok'); p9.click('#mok'); p9.click('#mok'); p9.wait_for_timeout(200); af = root()
         ok('Reset all clears past, Shaikah, AI, mistakes and done', not af['answers'] and not af['mistakes'] and not af['done'] and p9.locator('.stat b').nth(1).inner_text() == '0' and p9.locator('#rstall').is_disabled())
         ok('Reset all does not touch the locked page', af['ever'] == b4['ever'] and af['sec'] == b4['sec'] and af['xo'] == 1 and len(af['ever']) >= 5)
         p9.reload(); p9.wait_for_selector('.rcw'); go9('#x', '.rcw'); ok('its mistakes are still there after Reset all', 'Solve all (4)' in p9.inner_text('#revbtn'), p9.inner_text('#revbtn')); go9('#home', '.rcw')
