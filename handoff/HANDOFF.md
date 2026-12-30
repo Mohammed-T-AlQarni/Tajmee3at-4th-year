@@ -59,6 +59,12 @@ The owner's reference answer key for Occupational Medicine and Medical Ethics (P
 - Note only, because the file's answer is not among the choices: h-eth-p50a-10, h-eth-p44-3.
 For new differences: add to `MK`, run `tools/patch_texts.py`, correct the block in `explain/out/`, publish.
 
+## 2i. Locked page "All my mistakes" (30 Dec 2026)
+Dark red button at the top right, opens with a password (asked once per browser, saved as `xo`). **Never write the password in this public repo or in the page**: the page holds only two hashes (`LOCK`); the owner knows it. In the original workspace it is in `private/lock.txt` (tests use it; without the file they open the page through storage). It is a simple lock, not real security.
+- `ROOT.ever[id]={n,t,g}`: every question ever answered wrong or added with R, for good. Not Understood, not a right answer, not Reset removes it. `g` = guess from older progress (answered more than once), shown as "Maybe wrong before".
+- Addresses `#x`, `#x-r-..`, `#x-review`, `#x-ai..`: the same pages with `SEC=true`. `useScope()` narrows Q, SHQ, AQ and LECS to `ever` and switches `S` to `ROOT.sec`, a separate progress. Links in page code must use `${X}`.
+- Colours: `body.red` (locked page and every review of mistakes) = same dark theme with faded dark red.
+
 ## 2h. Shuffled choices when reviewing mistakes (30 Dec 2026)
 In Review mistakes and in the "My mistakes" filter (`freshMode()`), `cur()` returns a shuffled copy (`shuffled(q)`, `q.p[j]` = original index). "All of the above" stays last. The saved answer always uses the ORIGINAL letter. Normal solving is not shuffled.
 

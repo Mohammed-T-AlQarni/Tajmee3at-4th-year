@@ -107,6 +107,7 @@ a.lec:hover{border-color:#7d6541}.lec.soon{opacity:.55}.lec.full .no{color:var(-
 <div class="mode" id="modebar" hidden role="region" aria-label="Question mode"><div class="wrap"><div class="msg" id="modemsg" aria-live="polite"><span class="dotm"></span><span>AI questions</span></div><a class="sw topast" id="modesw" href="#home" hidden>← Back to Tajme3at past questions</a></div></div>
 <header class="hd">
   <div class="wrap">
+    <button type="button" class="lockbtn" id="lockbtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="9.5" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>All my mistakes</button>
     <div id="aitag"></div>
     <h1><a href="#home" id="ttl" style="color:inherit;text-decoration:none">Tajme3at</a></h1>
     <p id="sub" style="max-width:66ch">Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b></p>
@@ -241,6 +242,37 @@ body.sh{--act:linear-gradient(120deg,#433b60,#282537);--actb:var(--vio);--actt:#
 .kbd{font-size:13px;color:var(--mut);margin-top:12px}
 .ulist .card{margin-bottom:10px}
 @media(max-width:600px){.stem{font-size:17px}.qtop .btn{flex:0 0 auto}}
+/* ---------- the locked page button and password ---------- */
+.hd .wrap{position:relative}
+.lockbtn{position:absolute;top:0;right:max(4vw,14px);z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:12px;border:1px solid #7d3a41;background:linear-gradient(125deg,#5c242b,#24151a);color:#f0c9c9;font:700 14px/1 Figtree,system-ui,sans-serif;cursor:pointer}
+.lockbtn[hidden]{display:none}.lockbtn:hover{filter:brightness(1.2)}.lockbtn:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}
+@media(max-width:480px){body:not(.sec) .hd h1{padding-right:170px;min-height:44px}}
+.pwr{display:flex;gap:8px}.pwr input{flex:1;background:#14131a;border:1px solid #6b343a;border-radius:12px;padding:10px 14px;min-height:48px;font-size:18px;letter-spacing:.06em}.pwr input:focus{outline:2px solid #a5545b;outline-offset:0}
+.dots{-webkit-text-security:disc}.modal .pwe{color:#efa3a3;min-height:22px;margin:8px 0 12px}
+.modal.red .box{border-color:#6b343a;background:linear-gradient(160deg,#2a1a20,#1a181f)}
+/* ---------- reviewing mistakes (normal and locked): same dark theme, faded dark red instead of cyan, violet and gold ---------- */
+body.red.red{--act:linear-gradient(120deg,#6b2b32,#2c171b);--actb:#8c4047;--actt:#f6dada;--pink:#cf8f8f;--pinkd:#a5545b;--vio:#8c4047}
+body.red.red .hd{background:linear-gradient(180deg,rgba(16,17,21,0) 45%,var(--bg) 100%),linear-gradient(120deg,#2a161a 0%,#1a151a 50%,#141318 100%);border-bottom:1px solid #41242a}
+body.red.red .hd h1{color:#e9c4c4}body.red.red .stat b,body.red.red .stat b[style]{color:#dba3a3!important}
+body.red.red .mode{background:#1a1317;border-bottom:1px solid #41242a}body.red.red .mode .dotm{background:#a5545b;box-shadow:0 0 0 4px rgba(165,84,91,.18)}body.red.red .mode .msg,body.red.red .mode .msg a{color:#e3b3b3;text-decoration:none}
+body.red.red .mode .sw.topast{background:var(--act);border-color:var(--actb);color:var(--actt)}
+body.red.red .aitag{color:#dba3a3;border-color:#8c4047}
+body.red.red .chip[aria-pressed=true]{background:linear-gradient(120deg,#4d2329,#21161a);border-color:#8c4047;color:#f3d6d6}
+body.red.red .chip.gold{border-color:#6b343a;color:#dba3a3}
+body.red.red .aibtn{border-color:#7d3a41;color:#e3b3b3;background:linear-gradient(100deg,#1b181d 0%,#231a1f 60%,#3a1d22 100%)}body.red.red .aibtn small{color:#e8d5d5}
+body.red.red .rc:not(.rcw .rc):hover,body.red.red .rcw:hover,body.red.red a.lec:hover{border-color:#7d3a41}
+body.red.red .prog i{background:linear-gradient(90deg,#54242a,#b8686c)}
+body.red.red .go{background:var(--act);border-color:var(--actb);color:var(--actt)}body.red.red .shgo{background:linear-gradient(120deg,#43232b,#22171c);border-color:#6b343a;color:#eccaca}
+body.red.red .shb{border-color:#6b343a;background:linear-gradient(120deg,#2a1b21,#1d1a21)}body.red.red .shb .t{color:#e3b3b3}
+body.red.red .lec .no{background:#1a1317;color:#dba3a3}body.red.red .lec .st{color:#dba3a3}body.red.red .lec{background:linear-gradient(120deg,var(--card),#21191e)}
+body.red.red .bdg.t{background:#33201f;color:#e6bcbc}body.red.red .bdg.ai,body.red.red .bdg.shq{border-color:#8c4047;color:#dba3a3}.bdg.xw{background:linear-gradient(120deg,#5c242b,#331b20);color:#f3d0d0;font-weight:700}
+@media(hover:hover){body.red.red .opt:not([disabled]):hover{border-color:rgba(165,84,91,.5)}}
+body.red.red .opt[aria-checked=true]:not(.right):not(.wrong):not(.pdf){border-color:#8c4047}body.red.red .opt[aria-checked=true]:not(.right):not(.wrong):not(.pdf) .k{background:linear-gradient(120deg,#7a343b,#3c1b20);color:#fbe3e3}
+body.red.red .opt:not(.right):not(.wrong):not(.pdf):not([aria-checked=true]) .k{background:#2f3346;color:var(--ink)}
+body.red.red .opt:focus-visible{outline-color:#8c4047}body.red.red .opt.wrong{border-color:#ee8585}
+body.red.red .more{border-color:#8c4047;background:linear-gradient(120deg,#64292f,#2c171b);color:#fbe6e6;box-shadow:0 0 0 3px rgba(165,84,91,.14)}body.red.red .more:focus-visible{outline-color:#e0a0a0}
+body.red.red .morebox{border-color:#5a2e34;background:linear-gradient(160deg,#281a1f,#1b181e)}body.red.red .morebox h4{color:#e3b3b3}body.red.red .morebox .clue li{border-top-color:#43292f}
+body.red.red .keyp,body.red.red .point{border-left-color:#8c4047}body.red.red .foot a{color:#dba3a3}body.red.red :focus-visible{outline-color:#b8686c}
 </style>
 
 <script src="data/questions.js"></script>
@@ -254,21 +286,22 @@ const KEY='clinical-rotations-block-1-2-v1';
 const D=window.RQC_DATA||{q:[],u:[]};
 const HD=window.RQC_HEALTH||{q:[],u:[]};
 const PRD=window.RQC_PR||{q:[],u:[]};
-const SHQ=(window.RQC_SH||{q:[]}).q;                 // MCQs made from Shaikah's file, kept apart from past questions
+let SHQ=(window.RQC_SH||{q:[]}).q;                 // MCQs made from Shaikah's file, kept apart from past questions
 const PQ=D.q.concat(HD.q,PRD.q,SHQ), U=D.u.concat(HD.u,PRD.u), BYP={}, BYA={};
-let AQ=[], LECS=[], aiState='';           // lecture questions: data/lecture_questions.js, loaded on first use
+const SHQ0=SHQ;let AQ0=[], LECS0=[], AQ=[], LECS=[], aiState='';           // lecture questions: data/lecture_questions.js, loaded on first use
 PQ.forEach(q=>{BYP[q.i]=q;});
 function loadAI(){
   if(aiState==='loading')return; aiState='loading';
   const s=document.createElement('script');s.src='data/lecture_questions.js';
-  s.onload=()=>{const d=window.RQC_LEC||{l:[],q:[]};AQ=d.q;LECS=d.l;AQ.forEach((q,k)=>{BYA[q.i]=q;RANK[q.i]=k;});aiState='ready';if(AI())Q=AQ;route();};
+  s.onload=()=>{const d=window.RQC_LEC||{l:[],q:[]};AQ0=AQ=d.q;LECS0=LECS=d.l;AQ.forEach((q,k)=>{BYA[q.i]=q;RANK[q.i]=k;});aiState='ready';route();};
   s.onerror=()=>{aiState='';s.remove();if(AI())app.innerHTML='<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">The AI questions did not load</h3><p>Check your connection and try again.</p><button class="btn pri" onclick="location.reload()">Try again</button></div>';};
   document.head.appendChild(s);
 }
 let Q=PQ, BY=BYP, MODE='past';
 const AI=()=>MODE==='ai';
-const H=k=>(AI()?'#ai-':'#')+k;               // H('home') H('r-x') H('review')
-const HOME=()=>AI()?'#ai':'#home';
+let SEC=false, X='#';                           // SEC: the locked page "All my mistakes"; its addresses start with #x
+const H=k=>X+(AI()?'ai-':'')+k;               // H('home') H('r-x') H('review')
+const HOME=()=>AI()?X+'ai':SEC?'#x':'#home';
 const app=document.getElementById('app');
 const BLOCKS=[['all','All blocks'],['1-2','Blocks 1 & 2'],['3','Block 3'],['4','Block 4'],['health','Health']];
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -303,18 +336,20 @@ const RANK={};
   }
 })();
 function setMode(m){
-  if(m===MODE&&document.body.classList.contains('ready'))return;
-  MODE=m;Q=AI()?AQ:PQ;BY=AI()?BYA:BYP;
-  document.body.classList.add('ready');document.body.classList.toggle('ai',AI());
-  document.title=AI()?'Tajme3at AI · lecture questions':'Tajme3at';
-  document.getElementById('modesw').hidden=!AI();document.getElementById('modebar').hidden=!AI();   // top bar only on the AI pages
-  document.getElementById('aitag').innerHTML=AI()?'<span class="aitag">AI made · from our lectures</span>':'';
-  const t=document.getElementById('ttl');t.textContent=AI()?'Tajme3at AI':'Tajme3at';t.href=HOME();
-  document.getElementById('sub').innerHTML=AI()?'Study a lecture, then test yourself on it here. When you can solve its questions, you are ready for the past years.<br>Every question is made from the lecture slides and explained with the slide number. They are <b>not</b> past-paper questions.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
-  document.getElementById('whatsnew').hidden=AI();
+  if(document.body.dataset.mode===m+SEC)return;
+  document.body.dataset.mode=m+SEC;MODE=m;BY=AI()?BYA:BYP;
+  document.body.classList.add('ready');document.body.classList.toggle('ai',AI()&&!SEC);document.body.classList.toggle('sec',SEC);
+  document.title=SEC?'All my mistakes · Tajme3at':AI()?'Tajme3at AI · lecture questions':'Tajme3at';
+  const sw=document.getElementById('modesw');sw.hidden=document.getElementById('modebar').hidden=!AI()&&!SEC;   // top bar on the AI pages and on the locked page
+  sw.textContent=SEC?'← Back to Tajme3at':'← Back to Tajme3at past questions';
+  document.getElementById('modemsg').lastElementChild.innerHTML=SEC?'<a href="#x">All my mistakes</a>':'AI questions';
+  document.getElementById('aitag').innerHTML=AI()&&!SEC?'<span class="aitag">AI made · from our lectures</span>':'';
+  const t=document.getElementById('ttl');t.textContent=SEC?'All my mistakes':AI()?'Tajme3at AI':'Tajme3at';t.href=SEC?'#x':HOME();
+  document.getElementById('sub').innerHTML=SEC?'Every question you ever got wrong on this device: past years, Shaikah, Health and AI. They all stay here, even after you press Understood, solve them right, or reset a rotation.':AI()?'Study a lecture, then test yourself on it here. When you can solve its questions, you are ready for the past years.<br>Every question is made from the lecture slides and explained with the slide number. They are <b>not</b> past-paper questions.':'Past-paper MCQs and EMQs for Blocks 1 to 4, checked against current guidelines, with an explanation for every answer.<br><b>Includes all files from 219-224 (Canva).</b>';
+  document.getElementById('whatsnew').hidden=AI()||SEC;document.getElementById('lockbtn').hidden=SEC;
 }
 function setMsg(){
-  const sh=V&&V.mode==='rot'&&V.sh;document.body.classList.toggle('sh',!!sh);
+  const sh=V&&V.mode==='rot'&&V.sh&&!SEC;document.body.classList.toggle('sh',!!sh);document.body.classList.toggle('red',SEC||!!V&&freshMode());
 }
 const byRank=(a,b)=>RANK[a.i]-RANK[b.i];
 window.RQC_RANK=RANK;
@@ -323,12 +358,13 @@ const blockLabel=b=>b==='1-2'?'Blocks 1 & 2':b==='H'?'Health':'Block '+b;
 /* ---------- storage ---------- */
 let S={schema:'rcq2',answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false,done:{}};
 let storageOK=true;
+const ROOT=S;                                  // everything that is saved; on the locked page S is ROOT.sec, its own progress
 function load(){
   try{
     const raw=localStorage.getItem(KEY);
     if(!raw)return;
     const o=JSON.parse(raw);
-    if(o&&o.schema==='rcq2'){S=Object.assign(S,o);}
+    if(o&&o.schema==='rcq2'){Object.assign(S,o);}
     else{
       // earlier version of the site: keep a backup, then carry over any answers that match current ids
       localStorage.setItem(KEY+'-backup',raw);
@@ -344,32 +380,52 @@ function load(){
   delete S.repeats; S.noDup=!!S.noDup; if(!S.done||typeof S.done!=='object')S.done={};
   for(const id in S.mistakes)if(!BYP[id]&&id.indexOf('lec-')!==0)delete S.mistakes[id];
 }
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){storageOK=false;}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ROOT));}catch(e){storageOK=false;}}
 load();
+/* ---------- every question ever answered wrong: ROOT.ever[id]={n: times, t: last time, g: 1 = only a guess} ----------
+   Nothing removes a question from it: not Understood, not a right answer, not a reset. Only undoing R does. */
+if(!ROOT.ever||typeof ROOT.ever!=='object'){
+  const E=ROOT.ever={};
+  for(const id in ROOT.mistakes)E[id]={n:1,t:(ROOT.answers[id]||{}).t||Date.now()};
+  for(const id in ROOT.answers){const a=ROOT.answers[id];if(E[id])continue;if(!a.ok)E[id]={n:1,t:a.t};else if(a.n>1)E[id]={n:1,t:a.t,g:1};}
+  if(Object.keys(E).length)save();
+}
+ROOT.sec=Object.assign({answers:{},mistakes:{},pos:{},block:'all',type:'all',practice:'all',noDup:false,done:{}},ROOT.sec);
+function noteWrong(id){const e=ROOT.ever[id];if(!e||e.g)ROOT.ever[id]={n:1,t:Date.now()};else{e.n++;e.t=Date.now();}}
+function unnoteWrong(id){const e=ROOT.ever[id];if(!e)return;if(e.n>1)e.n--;else delete ROOT.ever[id];}
+const wasWrong=q=>!!ROOT.ever[q.i];
+/* choose what the pages work on: the whole site, or only the questions that were ever wrong */
+function useScope(){
+  S=SEC?ROOT.sec:ROOT;X=SEC?'#x-':'#';
+  SHQ=SEC?SHQ0.filter(wasWrong):SHQ0;AQ=SEC?AQ0.filter(wasWrong):AQ0;
+  if(SEC){const c={};AQ.forEach(q=>{c[q.lid]=(c[q.lid]||0)+1;});LECS=LECS0.filter(x=>c[x.id]).map(x=>Object.assign({},x,{n:c[x.id],np:0,nw:0}));}else LECS=LECS0;
+  Q=AI()?AQ:SEC?PQ.filter(wasWrong):PQ;
+}
+const LOCK=[3090504115,546753219];
 
 /* ---------- header ---------- */
 function blockQ(){return Q.filter(q=>!q.sh&&inBlock(q,S.block)&&shown(q));}
 function shQs(r){return AI()?[]:SHQ.filter(q=>inBlock(q,S.block)&&(!r||q.pr===r));}
-function mistakeIds(){return Object.keys(S.mistakes).filter(id=>BY[id]&&(AI()||inBlock(BY[id],S.block)&&shown(BY[id])));}
+function mistakeIds(){if(SEC)return Q.filter(q=>AI()||inBlock(q,S.block)).map(q=>q.i);return Object.keys(S.mistakes).filter(id=>BY[id]&&(AI()||inBlock(BY[id],S.block)&&shown(BY[id])));}
 function renderHeader(){
   const st=document.getElementById('stats'),bl=document.getElementById('blocks');if(AI()){
     let an=0,okk=0;AQ.forEach(q=>{const a=S.answers[q.i];if(a){an++;if(a.ok)okk++;}});
-    st.innerHTML=`<div class="stat"><b>${AQ.length}</b><span>lecture questions</span></div><div class="stat"><b>${an}</b><span>answered</span></div><div class="stat"><b>${an?Math.round(okk*100/an):0}%</b><span>correct when answered</span></div>`;
-    bl.innerHTML=`<span class="grow"></span><a class="btn pri" href="#ai-review" id="revbtn">Review mistakes (${mistakeIds().length})</a>`;return;}
+    st.innerHTML=`<div class="stat"><b>${AQ.length}</b><span>${SEC?'AI mistakes':'lecture questions'}</span></div><div class="stat"><b>${an}</b><span>answered</span></div><div class="stat"><b>${an?Math.round(okk*100/an):0}%</b><span>correct when answered</span></div>`;
+    bl.innerHTML=`<span class="grow"></span>${SEC?'<a class="btn" href="#x">← Past and Shaikah mistakes</a>':''}<a class="btn pri" href="${H('review')}" id="revbtn">${SEC?'Solve all AI mistakes':'Review mistakes'} (${mistakeIds().length})</a>`;return;}
   const sq=shQs();
   const qs=blockQ(); let ans=0,ok=0,done=0,cnt=0;
   qs.forEach(q=>{if(isDone(q.r)){done++;return;}const a=S.answers[q.i];if(a){ans++;if(a.ok)ok++;}});
   document.getElementById('stats').innerHTML=
-    `<div class="stat"><b>${qs.length}</b><span>past questions</span></div>`+
+    `<div class="stat"><b>${qs.length}</b><span>${SEC?'past-year mistakes':'past questions'}</span></div>`+
     `<div class="stat"><b>${ans+done}</b><span>${done?'answered or marked done':'answered'}</span></div>`+
     `<div class="stat"><b>${ans?Math.round(ok*100/ans):0}%</b><span>correct when answered${done?' (done rotations not counted)':''}</span></div>`+
     (sq.length?`<div class="stat"><b style="color:#b5a9d8">${sq.filter(q=>S.answers[q.i]).length} / ${sq.length}</b><span>Shaikah MCQs answered</span></div>`:'')+
     (storageOK?'':`<div class="stat"><b>!</b><span>progress cannot be saved in this browser</span></div>`);
   const n=mistakeIds().length;
-  document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="#ai"><span>AI questions</span><small>MCQs for every lecture →</small></a>`+BLOCKS.map(([k,l])=>
+  document.getElementById('blocks').innerHTML=`<a class="aibtn" id="aibtn" href="${X}ai"><span>${SEC?'AI mistakes':'AI questions'}</span><small>${SEC?(aiState==='ready'?AQ.length:Object.keys(ROOT.ever).filter(i=>i.indexOf('lec-')===0).length)+' questions':'MCQs for every lecture'} →</small></a>`+BLOCKS.map(([k,l])=>
     `<button class="chip${k==='health'?' gold':''}" data-block="${k}" aria-pressed="${S.block===k}">${esc(l)}</button>`).join('')+
-    `<span class="grow"></span>`+(AI()?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
-    `<a class="btn pri" href="${H('review')}" id="revbtn">Review mistakes (${n})</a>`;
+    `<span class="grow"></span>`+(AI()||SEC?'':`<button class="chip" id="dupbtn" aria-pressed="${S.noDup}">${S.noDup?'Duplicates deleted · tap to bring back':'Delete duplicates ('+Q.filter(q=>isRep(q)&&inBlock(q,S.block)).length+')'}</button>`)+
+    `<a class="btn pri" href="${H('review')}" id="revbtn">${SEC?'Solve all':'Review mistakes'} (${n})</a>`;
 }
 document.getElementById('blocks').addEventListener('click',e=>{
   const goHome=()=>{const h=HOME();if(location.hash===h||(!AI()&&location.hash===''))route();else location.hash=h;};
@@ -381,7 +437,7 @@ document.getElementById('blocks').addEventListener('click',e=>{
 /* ---------- reset one rotation, Shaikah box or AI lecture ---------- */
 const RKIND={p:s=>q=>!q.sh&&slug(q.r)===s,s:s=>q=>q.sh&&slug(q.pr)===s,a:s=>q=>slug(q.r)===s,l:s=>q=>q.lid===s};
 function resetSet(k){
-  const w=k[0],s=k.slice(2),qs=(w==='p'?Object.values(BYP):w==='s'?SHQ:AQ).filter(RKIND[w](s));if(!qs.length)return null;
+  const w=k[0],s=k.slice(2),qs=(w==='p'?Q:w==='s'?SHQ:AQ).filter(RKIND[w](s));if(!qs.length)return null;
   const r=qs[0].r,name=w==='p'?r:w==='s'?'Shaikah MCQs · '+qs[0].pr:w==='a'?r+' (AI questions)':((LECS.find(x=>x.id===s)||{}).l||'this lecture');
   let a=0,ok=0,m=0;qs.forEach(q=>{const x=S.answers[q.i];if(x){a++;if(x.ok)ok++;}if(S.mistakes[q.i])m++;});
   const dn=w==='p'&&!!S.done[r];
@@ -403,7 +459,11 @@ function askReset(k){
   const x=resetSet(k);if(!x||!x.any)return;closeModal();
   const other=x.w==='p'?' Its Shaikah MCQs and AI questions are not touched.':x.w==='s'?' The past questions of this rotation are not touched.':x.w==='a'?' All its lectures go back to 0. Its past questions are not touched.':' The other lectures are not touched.';
   const d=document.createElement('div');d.className='modal';d.id='modal';
-  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Reset ${esc(x.name)}?</h3>
+  d.innerHTML=SEC?`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Start ${esc(x.name)} again?</h3>
+   <p id="mrd">Your ${x.a} answer${x.a===1?'':'s'} on this page ${x.a===1?'is':'are'} cleared, so you can solve ${x.qs.length===1?'this question':'these '+x.qs.length+' questions'} again from 0.</p>
+   <ul><li><b>The questions stay here.</b> Your list of mistakes is never deleted.</li><li>The normal pages are not touched.</li></ul>
+   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Yes, start again</button></div></div>`
+  :`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mrh" aria-describedby="mrd"><h3 id="mrh">Reset ${esc(x.name)}?</h3>
    <p id="mrd">Are you sure you want to reset this ${x.what}? This cannot be undone.</p>
    <ul><li><b>${x.a} answered question${x.a===1?'':'s'}</b>${x.a?` (${x.ok} correct)`:''} will be forgotten, and the ${x.what} goes back to <b>0 / ${x.qs.length}</b>.</li>
    <li>They are also taken out of your total count and your correct percentage.</li>
@@ -455,34 +515,35 @@ function rotations(){
 function shBox(r){
   const qs=shQs(r);if(!qs.length)return '';
   let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});
-  return `<div class="shw">${rstBtn('s:'+slug(r))}<a class="shb" href="#r-${slug(shRot(r))}"><span class="t">Shaikah MCQs <span class="vnew">NEW</span></span>
+  return `<div class="shw">${rstBtn('s:'+slug(r))}<a class="shb" href="${X}r-${slug(shRot(r))}"><span class="t">Shaikah MCQs${SEC?'':' <span class="vnew">NEW</span>'}</span>
     <span class="prog" style="display:block" role="img" aria-label="${a} of ${qs.length} answered"><i style="width:${Math.round(a*100/qs.length)}%"></i></span>
-    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span><span class="go shgo">${a?'Continue':'Start'} Shaikah MCQs →</span></a></div>`;
+    <span class="row"><span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'made from her file'}</span></span><span class="go shgo">${a?'Continue':'Start'} Shaikah ${SEC?'mistakes':'MCQs'} →</span></a></div>`;
 }
 /* ---------- AI: block -> rotation -> lecture ---------- */
 const AIB=[['12','Blocks 1 & 2'],['34','Blocks 3 & 4']];
 function tally(qs){let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});return {n:qs.length,a:a,ok:ok,p:qs.length?Math.round(a*100/qs.length):0};}
 const bar=(c)=>`<div class="prog" role="img" aria-label="${c.a} of ${c.n} answered"><i style="width:${c.p}%"></i></div><div class="row"><span>${c.a} / ${c.n} answered</span><span>${c.a?Math.round(c.ok*100/c.a)+'% correct':'not started'}</span></div>`;
 function renderAIHome(){
-  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Choose your blocks</h2></div><div class="aib">`+AIB.map(([b,l])=>{
+  if(SEC&&!AQ.length){app.innerHTML='<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">No AI mistakes yet</h3><p>AI questions that you get wrong will appear here.</p></div>';return;}
+  app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Choose your blocks</h2></div><div class="aib">`+AIB.filter(b=>!SEC||LECS.some(x=>x.b===b[0])).map(([b,l])=>{
     const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))];
-    return `<a class="rc big" href="#ai-b-${b}"><h3>${esc(l)}</h3><div class="meta">${rs.length} rotations · ${ls.length} lectures</div>${bar(tally(AQ.filter(q=>q.b===b)))}</a>`;}).join('')+`</div>`;
+    return `<a class="rc big" href="${X}ai-b-${b}"><h3>${esc(l)}</h3><div class="meta">${rs.length} rotations · ${ls.length} lectures</div>${bar(tally(AQ.filter(q=>q.b===b)))}</a>`;}).join('')+`</div>`;
 }
 function renderAIBlock(b){
   const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))].sort((x,y)=>x.localeCompare(y)),nm=(AIB.find(x=>x[0]===b)||[])[1];
-  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai">← Blocks</a><h2>${esc(nm)}</h2></div><div class="grid">`+rs.map(r=>{
+  app.innerHTML=`<div class="qtop"><a class="btn" href="${X}ai">← Blocks</a><h2>${esc(nm)}</h2></div><div class="grid">`+rs.map(r=>{
     const l=ls.filter(x=>x.r===r),rd=l.filter(x=>x.n).length;
-    return `<div class="rcb rsw">${rstBtn('a:'+slug(r))}<a class="rc" href="#ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a></div>`;}).join('')+`</div>`;
+    return `<div class="rcb rsw">${rstBtn('a:'+slug(r))}<a class="rc" href="${X}ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a></div>`;}).join('')+`</div>`;
 }
 function renderAIRot(s){
   const ls=LECS.filter(x=>slug(x.r)===s);if(!ls.length){renderAIHome();return;}
   const r=ls[0].r,b=ls[0].b;
-  app.innerHTML=`<div class="qtop"><a class="btn" href="#ai-b-${b}">← Rotations</a><h2>${esc(r)}</h2>${rstBtn('a:'+s)}</div>
-   <p class="src">Choose the lecture you studied and solve its questions.</p><div class="lecs">`+ls.map((x,k)=>{
+  app.innerHTML=`<div class="qtop"><a class="btn" href="${X}ai-b-${b}">← Rotations</a><h2>${esc(r)}</h2>${rstBtn('a:'+s)}</div>
+   <p class="src">${SEC?'Choose a lecture and solve the questions you got wrong in it.':'Choose the lecture you studied and solve its questions.'}</p><div class="lecs">`+ls.map((x,k)=>{
     const c=tally(AQ.filter(q=>q.lid===x.id));
     if(!x.n)return `<div class="lec soon"><span class="no">${k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>Coming soon</small></span></div>`;
-    return `<div class="lecw">${rstBtn('l:'+x.id)}<a class="lec${c.a===c.n?' full':''}" href="#ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions${x.np?` · ${x.np} with pictures`:''} · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a></div>`;}).join('')+`</div>
-   <a class="go past" style="margin:18px 0 0" href="#r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`;
+    return `<div class="lecw">${rstBtn('l:'+x.id)}<a class="lec${c.a===c.n?' full':''}" href="${X}ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions${x.np?` · ${x.np} with pictures`:''} · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a></div>`;}).join('')+`</div>
+   ${SEC?'':`<a class="go past" style="margin:18px 0 0" href="${X}r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`}`;
 }
 function openLec(id){
   const x=LECS.find(y=>y.id===id);if(!x||!x.n){V=null;renderAIHome();return;}
@@ -493,23 +554,24 @@ function openLec(id){
 function renderHome(){
   if(AI()){renderAIHome();return;}
   const rs=rotations();
-  [...new Set(shQs().map(q=>q.pr))].forEach(r=>{if(!rs.some(x=>x[0]===r)&&!D.q.some(q=>q.r===r))rs.push([r,[]]);});
-  rs.sort((a,b)=>a[0].localeCompare(b[0]));
+  [...new Set(shQs().map(q=>q.pr))].forEach(r=>{if(!rs.some(x=>x[0]===r)&&(SEC||!D.q.some(q=>q.r===r)))rs.push([r,[]]);});
+  const cnt=x=>x[1].length+shQs(x[0]).length;
+  rs.sort((a,b)=>(SEC?cnt(b)-cnt(a):0)||a[0].localeCompare(b[0]));   // locked page: most mistakes first
   const nu=U.filter(u=>inBlock(u,S.block)).length;
   app.innerHTML=`<div class="toolbar"><h2 class="grow" style="font-size:24px">Rotations</h2></div>`+
   (rs.length?[rs.filter(x=>x[1].length&&shQs(x[0]).length),rs.filter(x=>!(x[1].length&&shQs(x[0]).length))].map((g,k)=>g.length?`<div class="grid${k?' small':''}"${k&&g.length===rs.length?' style="margin-top:0"':''}>`+g.map(([r,qs])=>{
-    if(!qs.length)return `<div class="rcw only"><div class="solo"><h3>${esc(r)}</h3><div class="meta">${esc([...new Set(shQs(r).map(q=>blockLabel(q.b)))].join(', '))} · Shaikah MCQs only, no past questions</div></div>${shBox(r)}</div>`;
+    if(!qs.length)return `<div class="rcw only"><div class="solo"><h3>${esc(r)}</h3><div class="meta">${esc([...new Set(shQs(r).map(q=>blockLabel(q.b)))].join(', '))} · ${SEC?'only Shaikah mistakes':'Shaikah MCQs only, no past questions'}</div></div>${shBox(r)}</div>`;
     let a=0,ok=0,m=0,e=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}q.t==='EMQ'?e++:m++;});
     const blocks=[...new Set(qs.map(q=>blockLabel(q.b)))].join(', ');
     const dn=isDone(r);
-    const nw=qs.some(q=>q.nw);
+    const nw=!SEC&&qs.some(q=>q.nw);
     return `<div class="rcw rsw${dn?' done':''}${nw?' new':''}">${rstBtn('p:'+slug(r))}<a class="rc" href="${H('r-'+slug(r))}"><h3>${esc(r)}${nw?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${esc(blocks)} · ${m} MCQ · ${e} EMQ</div>
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
-      <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} past years →</a>
-      <button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>${shBox(r)}</div>`;
-  }).join('')+`</div>`:'').join(''):`<div class="empty">No questions in this block.</div>`)+
-  ((S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files, except where a note says that the key was revised; they have not been reviewed by a doctor. These questions also appear under All blocks.</div>`:'')+
+      <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} ${SEC?'past mistakes':'past years'} →</a>
+      ${SEC?'<span style="height:10px"></span>':`<button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>`}${shBox(r)}</div>`;
+  }).join('')+`</div>`:'').join(''):SEC?`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">No mistakes here yet</h3><p>Questions that you get wrong will appear here and stay.</p></div>`:`<div class="empty">No questions in this block.</div>`)+
+  (SEC?`<div class="foot">Rotations with the most mistakes come first. This list is saved in this browser only.</div>`:(S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files, except where a note says that the key was revised; they have not been reviewed by a doctor. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>
    ${S.block==='health'?'':'Answers and explanations were reviewed against the cited guidelines and textbooks; printed keys that were wrong are corrected and the change is shown under the answer. '}Progress is saved in this browser only.</div>`);
 }
@@ -534,14 +596,15 @@ function openRot(rot){
   if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);
   primeCurrent();renderQuiz();
 }
-function openReview(){V={mode:'review',idx:0,sel:null,checked:false};buildList();primeCurrent();renderQuiz();}
+const allPos=()=>'all|'+MODE+'|'+S.block;     // locked page, Solve all: continue where you stopped
+function openReview(){V={mode:'review',idx:0,sel:null,checked:false};buildList();const p=SEC&&S.pos[allPos()];if(p&&V.list.indexOf(p)>=0)V.idx=V.list.indexOf(p);primeCurrent();renderQuiz();}
 function primeCurrent(){
   V.sel=null;V.checked=false;V.q=null;
   const id=V.list[V.idx];if(!id)return;
   const a=S.answers[id];
-  if(a&&!freshMode()){V.sel=a.sel;V.checked=true;}
+  if(a&&!freshMode()){const p=cur().p;V.sel=p?LET[p.indexOf(LET.indexOf(a.sel))]:a.sel;V.checked=true;}
 }
-function cur(){const id=V.list[V.idx],q=BY[id];if(!q||!freshMode())return q;if(!V.q||V.q.i!==id)V.q=shuffled(q);return V.q;}
+function cur(){const id=V.list[V.idx],q=BY[id];if(!q||!(freshMode()||SEC))return q;if(!V.q||V.q.i!==id)V.q=shuffled(q);return V.q;}
 /* Reviewing mistakes: the choices come in a new order every time, so the place of the answer cannot be memorised.
    Returns a copy of the question; p[j] = original index of the choice now shown at j. "All of the above" and the like stay last. */
 const LASTOPT=/^\W*((all|none|both|neither)\W*$|(all|none) (of )?(the above|them)\b)/i, lastOrder={};
@@ -558,20 +621,20 @@ function shuffled(q){
   return c;
 }
 function renderQuiz(focusCard){
-  const title=V.mode==='review'?'Review mistakes':V.rot, back=V.lec?'#ai-r-'+slug(V.lr):HOME();
+  setMsg();const title=V.mode==='review'?(SEC?AI()?'All AI mistakes':'All past and Shaikah mistakes':'Review mistakes'):V.rot, back=V.lec?X+'ai-r-'+slug(V.lr):HOME();
   if(V.list.length)needMore(cur());
   let html=`<div class="qtop"><a class="btn" href="${back}">← ${V.lec?'Lectures':AI()?'Blocks':'Rotations'}</a><h2>${esc(title)}</h2>${V.mode!=='rot'?'':rstBtn(V.lec?'l:'+V.lec:V.sh?'s:'+slug(SHQ.find(q=>q.r===V.rot).pr):'p:'+slug(V.rot))}</div>`;
   if(V.mode==='rot'){
     html+=`<div class="filters">
       ${V.sh||V.lec?'':'<label>Type <select id="ftype"><option value="all">MCQ and EMQ</option><option value="MCQ">MCQ only</option><option value="EMQ">EMQ only</option></select></label>'}
-      <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">My mistakes</option></select></label>
+      <label>Practice <select id="fprac"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="mistakes">${SEC?'Wrong again':'My mistakes'}</option></select></label>
       ${rotProgress()}</div>`;
   }else{
-    html+=`<p class="src">Each question is shown as a fresh attempt, with its choices in a new order every time. After you answer, choose <b>Understood</b> to take it off this list, or <b>Not yet</b> to see it again after about 10% of the remaining questions — even if you got it right.</p>`;
+    html+=SEC?`<p class="src">Every question you ever got wrong, with its choices in a new order every time. <b>Understood</b> takes you to the next question, <b>Not yet</b> brings this one back after about 10% of the remaining questions. Nothing is removed from this list.</p>`:`<p class="src">Each question is shown as a fresh attempt, with its choices in a new order every time. After you answer, choose <b>Understood</b> to take it off this list, or <b>Not yet</b> to see it again after about 10% of the remaining questions — even if you got it right.</p>`;
   }
   if(!V.list.length){
     html+=`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">${V.mode==='review'||S.practice==='mistakes'?'No mistakes to review':S.practice==='unanswered'?'Everything here is answered':'No questions match these filters'}</h3>
-      <p>${V.mode==='review'?'Questions you get wrong appear here until you answer them correctly.':'Change the filters above or pick another rotation.'}</p>
+      <p>${V.mode==='review'?(SEC?'Questions that you get wrong will appear here and stay.':'Questions you get wrong appear here until you answer them correctly.'):'Change the filters above or pick another rotation.'}</p>
       <a class="btn pri" href="${back}">Back to ${V.lec?'lectures':AI()?'blocks':'rotations'}</a></div>`;
     app.innerHTML=html;wireFilters();return;
   }
@@ -627,6 +690,7 @@ function questionHTML(q){
   const a=V.checked, right=q.a;
   let h=q.lc?`<div class="badges"><span class="bdg">${esc(q.r)}</span>${V.lec?'':`<span class="bdg">${esc(q.l)}</span>`}<span class="bdg ai">AI made</span></div>`:`<div class="badges"><span class="bdg">${esc(blockLabel(q.b))}</span><span class="bdg t">${q.t}</span><span class="bdg">${esc(q.sh?q.pr:q.r)}</span>${q.l?`<span class="bdg">${esc(q.l)}</span>`:''}${isRep(q)?'<span class="bdg">Repeated question</span>':''}${q.sh?'<span class="bdg shq">Shaikah MCQ</span>':''}</div>
     <div class="src">${q.sh?"Made from: "+esc(srcLine(q))+" · not a past-paper question":"Source: "+esc(srcLine(q))}</div>`;
+  if(SEC){const e=ROOT.ever[q.i];if(e)h=h.replace('<div class="badges">',`<div class="badges"><span class="bdg xw">${e.g?'Maybe wrong before':'Wrong '+(e.n===1?'once':e.n+' times')}</span>`);}
   if(q.e){h+=`<div class="set"><b>${esc(q.e.st||'Option list')}</b>Choose the single best option from the list below for this scenario.</div>`;}
   if(!q.lc)h+=figs(q.fig);
   h+=`<p class="stem" id="stem" dir="auto">${esc(q.s)}</p>${q.lc?figs(q.fig):''}<ul class="opts" role="radiogroup" aria-labelledby="stem">`;
@@ -648,15 +712,15 @@ function questionHTML(q){
 function againInner(on){return on?'✓ In Review mistakes <kbd>R</kbd><small>undo</small>':'+ Add to Review mistakes <kbd>R</kbd>';}
 function againHTML(q,ok){
   if(freshMode())return '';
-  const on=!!S.mistakes[q.i];
-  if(on&&!ok)return '<span class="again in">In Review mistakes</span>';
+  const on=!!ROOT.mistakes[q.i];
+  if(on&&!ok&&!SEC)return '<span class="again in">In Review mistakes</span>';
   return `<button type="button" class="again${on?' on':''}" id="again" aria-pressed="${on}" title="Counts as solved wrong, so it comes back in Review mistakes">${againInner(on)}</button>`;
 }
 function toggleAgain(){
   const b=document.getElementById('again'),q=cur();if(!b||!q||!V.checked)return false;
-  const on=!S.mistakes[q.i],a=S.answers[q.i];
-  if(on)S.mistakes[q.i]=1;else delete S.mistakes[q.i];
-  if(a)a.ok=on?false:LET.indexOf(a.sel)===q.a;
+  const on=!ROOT.mistakes[q.i],a=S.answers[q.i];
+  if(on)ROOT.mistakes[q.i]=1;else delete ROOT.mistakes[q.i];
+  if(!SEC){if(on)noteWrong(q.i);else unnoteWrong(q.i);if(a)a.ok=on?false:LET.indexOf(a.sel)===q.a;}   // on the locked page R only puts it back in the normal Review mistakes
   save();renderHeader();b.className='again'+(on?' on':'');b.setAttribute('aria-pressed',String(on));b.innerHTML=againInner(on);
   return true;
 }
@@ -702,21 +766,21 @@ function lecFeedback(q,ok,L){
   const last=V.mode==='rot'&&V.idx===V.list.length-1;
   const pq=(q.pa||[]).map(id=>BYP[id]).filter(x=>x&&!x.sh)[0];
   return `<div class="fb ${ok?'':'no'}" role="status"><div class="fbh"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>${againHTML(q,ok)}</div>`+
-   (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+
+   (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· ${SEC&&V.mode==='review'?'next question':'remove'}</small></button></div>`:'')+
    `<p>${ok?'':`The correct answer is <b>${L}. ${esc(q.o[q.a])}</b>. `}${esc(q.w)}</p>${figs(q.fa)}${nvHTML(q)}${moreHTML(q)}
     <div class="keyp"><b>Remember:</b> ${esc(q.k)}</div>
     <div class="whyn"><b>Why the others are wrong</b><ul>${q.o.map((o,i)=>i===q.a?'':`<li><b>${LET[i]}. ${esc(o)}:</b> ${esc(q.wo[i])}</li>`).join('')}</ul></div>
     ${q.gn?`<div class="note"><b>Current guidelines:</b> ${esc(q.gn)}</div>`:''}
     ${pq?`<details><summary>A past question on this point</summary><p>${esc(pq.s)}</p><p><b>Answer:</b> ${esc(pq.o[pq.a])}</p></details>`:''}
     <p class="based"><span class="bdg">${TAGS[q.tg]||''}</span> From the lecture${q.fl?' (file '+q.fl+')':''}, slide${q.sl.length>1?'s':''} ${q.sl.join(', ')}</p>
-    ${last?`<div class="acts"><a class="btn" href="#ai-r-${slug(q.r)}">Next lecture</a><a class="go past" style="margin:0" href="#r-${slug(q.r)}">Start ${esc(q.r)} past years →</a></div>`:''}
+    ${last?`<div class="acts"><a class="btn" href="${X}ai-r-${slug(q.r)}">Next lecture</a><a class="go past" style="margin:0" href="${X}r-${slug(q.r)}">Start ${esc(q.r)} past years →</a></div>`:''}
     ${!V.checkedNow&&!freshMode()?`<div class="acts"><button class="btn" id="retry">Try again</button></div>`:''}</div>`;
 }
 function feedbackHTML(q){
   const ok=LET.indexOf(V.sel)===q.a, L=LET[q.a];
   if(q.lc)return lecFeedback(q,ok,L);
   let h=`<div class="fb ${ok?'':'no'}" role="status"><div class="fbh"><h3>${ok?'✓ Correct':'✗ Incorrect'}</h3>${againHTML(q,ok)}</div>`+
-    (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· remove</small></button></div>`:'')+`
+    (freshMode()&&V.checkedNow?`<div class="grade" role="group" aria-label="How well do you know this?"><button class="btn ny" id="notyet">↻ Not yet <small>· shows again soon</small></button><button class="btn un" id="understood">✓ Understood <small>· ${SEC&&V.mode==='review'?'next question':'remove'}</small></button></div>`:'')+`
     <p>${ok?'':`The correct answer is <b>${L}. <span dir="auto">${esc(q.o[q.a])}</span></b>. `}${esc(q.w||'')}</p>${nvHTML(q)}${moreHTML(q)}
     ${q.mk?`<div class="note mk"><b>All Health Lectures by Malak says:</b> <span dir="auto">${esc(q.mk.a)}</span><br><b>Why:</b> ${esc(q.mk.w)}<br><b>Reference:</b> ${esc(q.mk.r)}${q.mk.o?`<br><b>Our previous answer:</b> <span dir="auto">${esc(q.mk.o)}</span>`:''}</div>`:''}
     ${q.pt?`<div class="point"><b>From Shaikah's file:</b> ${esc(q.pt)}</div>`:''}
@@ -752,6 +816,7 @@ function check(){
   S.answers[q.i]={sel:q.p?LET[q.p[LET.indexOf(V.sel)]]:V.sel,ok:ok,n:(prev?prev.n:0)+1,t:Date.now()};
   if(!freshMode()){if(ok)delete S.mistakes[q.i];else S.mistakes[q.i]=1;}
   else if(!ok)S.mistakes[q.i]=1;           // in review, Understood / Not yet decides
+  if(!ok)noteWrong(q.i);
   save();V.checked=true;V.checkedNow=true;
   renderHeader();renderQuiz();
   const fb=document.querySelector('.fb');if(fb){const bar=document.getElementById('modebar').getBoundingClientRect().bottom,t=fb.getBoundingClientRect().top;if(t<bar+8||t>window.innerHeight-180)window.scrollBy({top:t-bar-12,behavior:'smooth'});}
@@ -760,9 +825,10 @@ function check(){
 function grade(understood){
   if(!V||!V.checked||!freshMode())return;
   const id=V.list[V.idx];if(!id)return;
+  if(SEC&&V.mode==='review'&&understood){move(V.idx>=V.list.length-1?0:V.idx+1);return;}   // the list never gets shorter
   V.list.splice(V.idx,1);
   if(understood){delete S.mistakes[id];}
-  else{S.mistakes[id]=1;const rest=V.list.length-V.idx;const gap=Math.max(1,Math.round(rest*0.1));V.list.splice(Math.min(V.list.length,V.idx+gap),0,id);}
+  else{if(!SEC)S.mistakes[id]=1;const rest=V.list.length-V.idx;const gap=Math.max(1,Math.round(rest*0.1));V.list.splice(Math.min(V.list.length,V.idx+gap),0,id);}
   save();V.removed=null;V.checkedNow=false;
   if(V.idx>=V.list.length)V.idx=Math.max(0,V.list.length-1);
   primeCurrent();renderHeader();renderQuiz(true);
@@ -771,7 +837,7 @@ function move(to){
   if(freshMode()&&V.removed){const k=V.list.indexOf(V.removed);if(k>=0){V.list.splice(k,1);if(to>k)to--;}V.removed=null;}
   if(!V.list.length){V.idx=0;renderQuiz();return;}
   V.idx=Math.max(0,Math.min(V.list.length-1,to));V.checkedNow=false;
-  if(V.lec)S.pos['lec|'+V.lec+'|'+S.practice]=V.list[V.idx];else if(V.mode==='rot')S.pos[MODE+'|'+V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
+  if(V.lec)S.pos['lec|'+V.lec+'|'+S.practice]=V.list[V.idx];else if(SEC&&V.mode==='review')S.pos[allPos()]=V.list[V.idx];else if(V.mode==='rot')S.pos[MODE+'|'+V.rot+'|'+S.block+'|'+S.type+'|'+S.practice+'|'+(S.noDup?'u':'a')]=V.list[V.idx];save();
   primeCurrent();renderQuiz(true);
 }
 function wireQuiz(){
@@ -779,7 +845,7 @@ function wireQuiz(){
   const c=document.getElementById('check');c&&(c.onclick=check);
   const ny=document.getElementById('notyet');ny&&(ny.onclick=()=>grade(false));
   const un=document.getElementById('understood');un&&(un.onclick=()=>grade(true));
-  const r=document.getElementById('retry');r&&(r.onclick=()=>{V.sel=null;V.checked=false;V.checkedNow=false;renderQuiz(true);});
+  const r=document.getElementById('retry');r&&(r.onclick=()=>{V.sel=null;V.q=null;V.checked=false;V.checkedNow=false;renderQuiz(true);});
   document.getElementById('prev').onclick=()=>move(V.idx-1);
   document.getElementById('next').onclick=()=>move(freshMode()&&V.removed?V.idx+1:V.idx+1);
   const go=()=>{const n=parseInt(document.getElementById('jmp').value,10);if(n>=1)move(n-1);};
@@ -788,7 +854,7 @@ function wireQuiz(){
 }
 document.addEventListener('keydown',e=>{
   if(document.getElementById('modal')||document.querySelector('dialog.lb'))return;
-  if(!V||!location.hash.match(/^#(r-|review|ai-l-|ai-review)/))return;
+  if(!V||!location.hash.match(/^#(x-)?(r-|review|ai-l-|ai-review)/))return;
   const t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='SELECT'||t.tagName==='TEXTAREA'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key;
@@ -822,12 +888,35 @@ function renderUnscored(){
    ${u.o.length?`<ol type="A">${u.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`:''}<div class="note">Why unscored: ${esc(u.why)}</div></div>`).join('')+`</div>`;
 }
 
+/* ---------- locked page: the password is asked once in each browser ---------- */
+function askPass(){
+  closeModal();
+  const d=document.createElement('div');d.className='modal red';d.id='modal';
+  d.innerHTML=`<form class="box" role="dialog" aria-modal="true" aria-labelledby="pwh" novalidate><h3 id="pwh">Write the password</h3>
+   <div class="pwr"><input id="pw" class="dots" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-labelledby="pwh" aria-describedby="pwe"><button type="button" class="btn" id="pwsee" aria-pressed="false">Show</button></div>
+   <p id="pwe" class="pwe" role="alert"></p>
+   <div class="acts"><button type="button" class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Open</button></div></form>`;
+  document.body.appendChild(d);
+  const i=document.getElementById('pw'),see=document.getElementById('pwsee');
+  d.addEventListener('click',e=>{if(e.target===d)closeModal();});
+  document.getElementById('mcancel').onclick=closeModal;
+  see.onclick=()=>{const on=i.classList.toggle('dots');see.textContent=on?'Show':'Hide';see.setAttribute('aria-pressed',String(!on));i.focus();};
+  d.querySelector('form').onsubmit=e=>{e.preventDefault();const w=i.value.trim();
+    if(hsh('tj|'+w)===LOCK[0]&&hsh(w+'|tj')===LOCK[1]){ROOT.xo=1;save();closeModal();location.hash='#x';}
+    else{document.getElementById('pwe').textContent=w?'Wrong password. Capital and small letters matter.':'Write the password first.';i.select();}};
+  i.focus();
+}
+document.getElementById('lockbtn').onclick=()=>{if(ROOT.xo)location.hash='#x';else askPass();};
+
 /* ---------- routing ---------- */
 function route(){
-  let h=location.hash.replace('#','');document.body.classList.toggle('deep',/^ai-/.test(h));
+  let h=location.hash.replace('#','');
+  SEC=/^x(-|$)/.test(h);
+  if(SEC){if(!ROOT.xo){history.replaceState(null,'','#home');SEC=false;h='home';askPass();}else h=h.slice(2);}
+  document.body.classList.toggle('deep',/^ai-/.test(h));
   if(h==='ai'||h.indexOf('ai-')===0){setMode('ai');h=h==='ai'?'home':h.slice(3);
-    if(aiState!=='ready'){V=null;renderHeader();setMsg();app.innerHTML='<p>Loading lecture questions…</p>';loadAI();return;}}else setMode('past');
-  renderHeader();
+    if(aiState!=='ready'){useScope();V=null;renderHeader();setMsg();app.innerHTML='<p>Loading lecture questions…</p>';loadAI();return;}}else setMode('past');
+  useScope();renderHeader();
   if(h==='review'){openReview();}
   else if(AI()){
     if(h.indexOf('l-')===0)openLec(h.slice(2));

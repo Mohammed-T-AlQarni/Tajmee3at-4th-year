@@ -1,3 +1,4 @@
+import os
 """Browser tests for the static site (Playwright + Chrome). Run: python3 tools/test_site.py"""
 import json, os, subprocess, sys, time
 from playwright.sync_api import sync_playwright
@@ -443,6 +444,47 @@ try:
         p8.goto(BASE + '#ai-l-' + lids[0]); p8.wait_for_selector('#fprac'); p8.select_option('#fprac', 'all'); p8.wait_for_selector('.opt'); ao = opts(); p8.evaluate("(()=>{const q=_by[cur().i];choose((q.a+1)%q.o.length);check()})()")
         p8.goto(BASE + '#ai-review'); p8.wait_for_timeout(300); p8.locator('.opt').count() or p8.click('#revbtn'); p8.wait_for_selector('.opt'); ok('AI Review mistakes is shuffled', opts() != ao and sorted(opts()) == sorted(ao))
         ok('no script errors with shuffle', not e8, e8[:2]); c8.close()
+        # locked page "All my mistakes" (the password is private: private/lock.txt, not in the repo; without it the test opens the page through storage)
+        PW = open('/home/claude/work/private/lock.txt').read().strip() if os.path.exists('/home/claude/work/private/lock.txt') else ''
+        ok('password is not written in the page', not PW or PW not in open('/home/claude/work/out/site/index.html').read())
+        c9 = br.new_context(viewport={'width': 834, 'height': 1100}); p9 = c9.new_page(); e9 = []; p9.on('pageerror', lambda e: e9.append(str(e)))
+        K9 = 'clinical-rotations-block-1-2-v1'
+        def root(): return json.loads(p9.evaluate(f"localStorage.getItem('{K9}')") or '{}')
+        def ans(good): p9.locator('.opt').nth(p9.evaluate('cur().a') if good else p9.evaluate('(cur().a+1)%cur().o.length')).click(); p9.keyboard.press('Enter'); p9.wait_for_timeout(120)
+        def go9(h_, sel='.opt'): p9.goto(BASE + h_); p9.wait_for_selector(sel); p9.wait_for_timeout(250)
+        go9('#r-nephrology'); i1 = p9.evaluate('cur().i'); ans(False); p9.keyboard.press('Enter'); p9.wait_for_timeout(100); i2 = p9.evaluate('cur().i'); ans(True)
+        ok('only the wrong one is in the history', list(root()['ever']) == [i1], root()['ever'])
+        p9.keyboard.press('r'); ok('R adds it to the history', set(root()['ever']) == {i1, i2}); p9.keyboard.press('r'); ok('undoing R takes it out', set(root()['ever']) == {i1}); p9.keyboard.press('r')
+        go9('#r-shaikah-mcqs-nephrology'); i3 = p9.evaluate('cur().i'); ans(False); go9('#ai-l-' + lids[0]); i4 = p9.evaluate('cur().i'); ans(False)
+        go9('#review'); ok('normal Review mistakes is dark red', p9.evaluate("document.body.classList.contains('red')") and p9.inner_text('h2:has-text("Review")') == 'Review mistakes')
+        for _ in range(3): ans(True); p9.keyboard.press('2'); p9.wait_for_timeout(120)
+        ok('Understood empties Review mistakes but not the history', len(root()['mistakes']) == 1 and set(root()['ever']) == {i1, i2, i3, i4}, root()['ever'])
+        go9('#home', '.rcw'); ok('normal pages keep their colours', not p9.evaluate("document.body.classList.contains('red')"))
+        p9.click('[data-reset="p:nephrology"]'); p9.click('#mok'); ok('Reset does not touch the history', set(root()['ever']) == {i1, i2, i3, i4} and i1 not in root()['answers'])
+        go9('#x-r-nephrology', '#pw'); ok('the address alone does not open it', p9.url.endswith('#home') and p9.inner_text('#pwh') == 'Write the password'); p9.keyboard.press('Escape')
+        p9.click('#lockbtn')
+        if PW:
+            for bad_ in (PW.lower(), PW.upper(), PW + 's', ''): p9.fill('#pw', bad_); p9.keyboard.press('Enter'); p9.wait_for_timeout(60); ok('wrong password stays closed', p9.locator('#pw').count() == 1 and p9.inner_text('#pwe') != '' and not root().get('xo'))
+            p9.fill('#pw', PW); p9.keyboard.press('Enter')
+        else: p9.evaluate(f"(()=>{{const s=JSON.parse(localStorage.getItem('{K9}'));s.xo=1;localStorage.setItem('{K9}',JSON.stringify(s))}})()"); p9.goto(BASE + '#x'); p9.reload()
+        p9.wait_for_selector('.shb'); p9.wait_for_timeout(200); ok('the right password opens it', p9.url.endswith('#x') and p9.inner_text('#ttl') == 'All my mistakes' and p9.locator('.rcw').count() == 1)
+        ok('it counts past, Shaikah and AI', '0 / 2 answered' in p9.inner_text('.rcw .rc') and '0 / 1 answered' in p9.inner_text('.shb') and '1 questions' in p9.inner_text('#aibtn') and 'Solve all (3)' in p9.inner_text('#revbtn'), p9.inner_text('#blocks'))
+        go9('#x-review'); seen9 = set()
+        for _ in range(3): seen9.add(p9.evaluate('cur().i')); ans(True); p9.keyboard.press('2'); p9.wait_for_timeout(120)
+        ok('Solve all shows each one and never gets shorter', seen9 == {i1, i2, i3} and 'of 3' in p9.inner_text('#app') and len(root()['ever']) == 4, sorted(seen9))
+        n0 = root()['ever'][p9.evaluate('cur().i')]['n']; cid = p9.evaluate('cur().i'); ans(False); ok('wrong again is counted', root()['ever'][cid]['n'] == n0 + 1 and 'Wrong ' in p9.inner_text('.xw')); p9.keyboard.press('1'); p9.wait_for_timeout(100); ok('Not yet keeps the length', 'of 3' in p9.inner_text('#app'))
+        base = dict(root()['answers']); go9('#x', '.rcw'); ok('Solve all fills the rotation progress too', '2 / 2 answered' in p9.inner_text('.rcw .rc')); p9.click('[data-reset="p:nephrology"]'); p9.click('#mok'); go9('#x-r-nephrology'); ord1 = p9.locator('.opt span[dir=auto]').all_inner_texts(); ans(True); ok('rotation inside it: own progress, normal progress untouched', root()['answers'] == base and len([x for x in root()['sec']['answers'] if x in (i1, i2)]) == 1 and 'of 2' in p9.inner_text('#app'))
+        p9.reload(); p9.wait_for_selector('.opt.right'); ok('a solved question stays marked right after reload', 'Your answer, correct' in p9.inner_text('.opt.right'))
+        p9.keyboard.press('r'); ok('R there puts it back in the normal Review mistakes', p9.evaluate('cur().i') in root()['mistakes'])
+        go9('#x', '.rcw'); p9.click('[data-reset="p:nephrology"]'); ok('reset there explains that the list stays', 'The questions stay here' in p9.inner_text('#modal')); p9.click('#mok'); p9.wait_for_timeout(150); ok('reset there starts from 0 and keeps the list', '0 / 2 answered' in p9.inner_text('.rcw .rc') and len(root()['ever']) == 4)
+        p9.click('#aibtn'); p9.wait_for_selector('.rc.big'); p9.click('.rc.big'); p9.click('.rcb .rc'); p9.wait_for_selector('.lec'); ok('AI: only lectures with mistakes', p9.locator('.lec').count() == 1); p9.click('.lec'); p9.wait_for_selector('.opt'); ok('AI: only the wrong question', p9.evaluate('cur().i') == i4 and 'of 1' in p9.inner_text('#app') and not p9.evaluate("document.body.classList.contains('ai')"), p9.url)
+        go9('#x-ai-review'); ok('AI: solve all', p9.evaluate('cur().i') == i4)
+        p9.click('#modesw'); p9.wait_for_selector('.rcw'); ok('back to the normal site', p9.url.endswith('#home') and p9.locator('.rcw').count() > 20 and not p9.evaluate("document.body.classList.contains('red')"))
+        p9.reload(); p9.wait_for_selector('.rcw'); p9.click('#lockbtn'); p9.wait_for_timeout(200); ok('the password is asked only once', p9.url.endswith('#x') and p9.locator('#pw').count() == 0)
+        # first visit after the update: old progress is carried in
+        p9.evaluate(f"localStorage.setItem('{K9}',JSON.stringify({{schema:'rcq2',answers:{{'{i1}':{{sel:'A',ok:false,n:1,t:5}},'{i2}':{{sel:'A',ok:true,n:2,t:6}},'{i3}':{{sel:'A',ok:true,n:1,t:6}}}},mistakes:{{'{i1}':1}}}}))"); p9.goto(BASE + '#home'); p9.reload(); p9.wait_for_selector('.rcw')
+        ok('old mistakes are carried in, repeated ones as maybe', root()['ever'] == {i1: {'n': 1, 't': 5}, i2: {'n': 1, 't': 6, 'g': 1}}, root()['ever'])
+        ok('no script errors on the locked page', not e9, e9[:2]); c9.close()
         ctx.close(); br.close()
 finally:
     srv.terminate()
