@@ -468,7 +468,7 @@ try:
         if PW:
             for bad_ in (PW.lower(), PW.upper(), PW + 's', ''): p9.fill('#pw', bad_); p9.keyboard.press('Enter'); p9.wait_for_timeout(60); ok('wrong password stays closed', p9.locator('#pw').count() == 1 and p9.inner_text('#pwe') != '' and not root().get('xo'))
             p9.fill('#pw', PW); p9.keyboard.press('Enter')
-        else: p9.evaluate(f"(()=>{{const s=JSON.parse(localStorage.getItem('{K9}'));s.xo=1;localStorage.setItem('{K9}',JSON.stringify(s))}})()"); p9.goto(BASE + '#x'); p9.reload()
+        else: p9.evaluate(f"(()=>{{const s=JSON.parse(localStorage.getItem('{K9}'));s.xo=1;localStorage.setItem('{K9}',JSON.stringify(s))}})()"); p9.reload(); p9.wait_for_selector('.rcw'); p9.goto(BASE + '#x')
         p9.wait_for_selector('.shb'); p9.wait_for_timeout(200); ok('the right password opens it', p9.url.endswith('#x') and p9.inner_text('#ttl') == 'All my mistakes' and p9.locator('.rcw').count() == 1)
         ok('it counts past, Shaikah and AI', '0 / 2 answered' in p9.inner_text('.rcw .rc') and '0 / 1 answered' in p9.inner_text('.shb') and '1 questions' in p9.inner_text('#aibtn') and 'Solve all (3)' in p9.inner_text('#revbtn'), p9.inner_text('#blocks'))
         go9('#x-review'); seen9 = set()
@@ -494,6 +494,12 @@ try:
         ok('Reset all clears past, Shaikah, AI, mistakes and done', not af['answers'] and not af['mistakes'] and not af['done'] and p9.locator('.stat b').nth(1).inner_text() == '0' and p9.locator('#rstall').is_disabled())
         ok('Reset all does not touch the locked page', af['ever'] == b4['ever'] and af['sec'] == b4['sec'] and af['xo'] == 1 and len(af['ever']) >= 5)
         p9.reload(); p9.wait_for_selector('.rcw'); go9('#x', '.rcw'); ok('its mistakes are still there after Reset all', 'Solve all (4)' in p9.inner_text('#revbtn'), p9.inner_text('#revbtn')); go9('#home', '.rcw')
+        go9('#ai', '.hyb'); ok('study material is an option in AI questions', 'High-Yield study material' in p9.inner_text('.hyb')); p9.click('.hyb'); p9.wait_for_selector('a.lec'); hy = p9.evaluate('RQC_STUDY.map(x=>x.s)')
+        ok('one sheet for each Block 1-2 rotation', len(hy) == 16 and p9.locator('a.lec').count() == 16)
+        for s9 in hy:
+            go9('#ai-study-' + s9, '.hys'); bad9 = p9.evaluate("[...document.querySelectorAll('.tw')].some(t=>t.querySelectorAll('tbody tr').length<1)||app.innerText.includes('**')||document.documentElement.scrollWidth>innerWidth")
+            if bad9 or p9.locator('.hys').count() < 5 or p9.locator('.go.past[href="#r-' + s9 + '"]').count() != 1: ok('study sheet ' + s9, False)
+        go9('#ai-study-cardiac-surgery', '.hys'); tx9 = p9.inner_text('#app'); ok('classifications are complete (DeBakey, Stanford)', all(x in tx9 for x in ('IIIa', 'IIIb', 'Stanford')))
         # first visit after the update: old progress is carried in
         p9.evaluate(f"localStorage.setItem('{K9}',JSON.stringify({{schema:'rcq2',answers:{{'{i1}':{{sel:'A',ok:false,n:1,t:5}},'{i2}':{{sel:'A',ok:true,n:2,t:6}},'{i3}':{{sel:'A',ok:true,n:1,t:6}}}},mistakes:{{'{i1}':1}}}}))"); p9.goto(BASE + '#home'); p9.reload(); p9.wait_for_selector('.rcw')
         ok('old mistakes are carried in, repeated ones as maybe', root()['ever'] == {i1: {'n': 1, 't': 5}, i2: {'n': 1, 't': 6, 'g': 1}}, root()['ever'])

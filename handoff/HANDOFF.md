@@ -53,6 +53,11 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2p. High-Yield study material (31 Dec 2026)
+The owner asked for one short sheet per rotation, **Blocks 1 & 2 only**, to read before solving: what past papers and Shaikah repeat, with short reasons, tables, traps and memory tricks, never bare bullets. When a paper asks about one class of a classification, the sheet gives ALL its classes and a star marks the ones asked. It is an option at the top of AI questions (`#ai-study`, `#ai-study-<slug>`, `renderStudy`), in the AI colours; not in the locked page.
+- Text: `study/md/*.md` (format explained at the top of `tools/build_study.py`), built into `data/study.js` by `publish.sh`. `study/src.py` lists what is asked, repeated ones first.
+- A box "Exam answer" is used where two papers, or a paper and practice, disagree. Example: postpartum PE with a normal X-ray has the key CTPA in Radiology B1 (pr-rad1-p003-q1, p014-q42) and V/Q in Radiology B2 (pr-rad2-p040-q28). Not changed; the owner can decide.
+
 ## 2g. Reference file for Health: "All Health Lectures by Malak" (26 Dec 2026)
 The owner's reference answer key for Occupational Medicine and Medical Ethics (PDF, 84 pages; not in this repo). All 425 Health questions were compared: the same answer except 8. The note is the field `mk` of a question (`MK` in `tools/patch_texts.py`), shown as "All Health Lectures by Malak says" with why, page and our previous answer.
 - Answer changed to the file's: h-eth-p14-39, p17-49, p18-50, p26-77, p28-1, h-occ-p35-29.
