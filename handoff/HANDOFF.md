@@ -53,6 +53,9 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2q. Mark as done on AI rotations (31 Dec 2026)
+Same button, confirmation and "Undo done" as past years, on every AI rotation card and at the bottom of the AI rotation page (`doneBtn`). Saved as `S.done['ai:'+rotation]`, separate from the past-years mark. A done rotation counts as finished and stays out of the correct percentage (`tallyD`). Reset removes the mark. Not shown on the locked page.
+
 ## 2p. High-Yield study material (31 Dec 2026)
 The owner asked for one short sheet per rotation, **Blocks 1 & 2 only**, to read before solving: what past papers and Shaikah repeat, with short reasons, tables, traps and memory tricks, never bare bullets. When a paper asks about one class of a classification, the sheet gives ALL its classes and a star marks the ones asked. It is an option at the top of AI questions (`#ai-study`, `#ai-study-<slug>`, `renderStudy`), in the AI colours; not in the locked page.
 - Text: `study/md/*.md` (format explained at the top of `tools/build_study.py`), built into `data/study.js` by `publish.sh`. `study/src.py` lists what is asked, repeated ones first.

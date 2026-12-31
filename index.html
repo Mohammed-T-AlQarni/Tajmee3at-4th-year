@@ -417,6 +417,11 @@ body.red.red.red:not(.ai) .opt:not(.right):not(.wrong):not(.pdf):not([aria-check
 .sb{border-radius:10px;padding:10px 12px;border:1px solid transparent}.sb span{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
 .sb.trap{background:linear-gradient(100deg,rgba(165,46,40,0.36),rgba(165,46,40,0.1) 48%,rgba(165,46,40,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(165,46,40,0.8),rgba(165,46,40,0.14)) border-box}.sb.trap span{color:#ee9a92}.sb.rem{background:linear-gradient(100deg,rgba(47,133,93,0.32),rgba(47,133,93,0.09) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(47,133,93,0.8),rgba(47,133,93,0.12)) border-box}.sb.rem span{color:#7cc7a0}.sb.why,.sb.two{background:linear-gradient(100deg,rgba(120,120,126,0.2),rgba(120,120,126,0.06) 48%,rgba(120,120,126,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(120,120,126,0.5),rgba(120,120,126,0.1)) border-box}.sb.why span,.sb.two span{color:#c9c9ce}
 @media(max-width:480px){.hys{padding:14px 12px}.tw th,.tw td{padding:8px 9px}}
+/* Mark as done on AI rotations: same button as past years, in the AI colours */
+body.ai .rcw .rc:hover{border:0}body.ai .donebtn{min-height:44px;padding:8px 16px;font-size:14px}.dnrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.dnrow .donebtn{margin:0}
+body.ai.ai:not(.red) .rcw{border:1.5px solid transparent;background:linear-gradient(100deg,rgba(120,120,126,0.1),rgba(120,120,126,0.04) 48%,rgba(120,120,126,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(120,120,126,0.38),rgba(120,120,126,0.14) 75%,rgba(120,120,126,0.08)) border-box}
+body.ai.ai:not(.red) .rcw.done{background:linear-gradient(100deg,rgba(47,133,93,0.3),rgba(47,133,93,0.09) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(47,133,93,0.95),rgba(47,133,93,0.22) 75%,rgba(47,133,93,0.13)) border-box}
+body.ai.ai:not(.red) .donebtn{border:1px solid transparent;color:#cfd8d3;background:linear-gradient(100deg,rgba(47,133,93,0.34),rgba(47,133,93,0.1) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#141415,#141415) padding-box,linear-gradient(100deg,rgba(47,133,93,0.85),rgba(47,133,93,0.2)) border-box}body.ai.ai:not(.red) .donebtn:hover{filter:brightness(1.2)}body.ai.ai:not(.red) .donebtn:focus-visible{outline:2px solid #5fae84;outline-offset:2px}body.ai.ai:not(.red) .dtag,body.ai.ai:not(.red) .done .donebtn{color:#7cc7a0}
 </style>
 
 <script src="data/questions.js"></script>
@@ -553,8 +558,8 @@ function shQs(r){return AI()?[]:SHQ.filter(q=>inBlock(q,S.block)&&(!r||q.pr===r)
 function mistakeIds(){if(SEC)return Q.filter(q=>AI()||inBlock(q,S.block)).map(q=>q.i);return Object.keys(S.mistakes).filter(id=>BY[id]&&(AI()||inBlock(BY[id],S.block)&&shown(BY[id])));}
 function renderHeader(){
   const st=document.getElementById('stats'),bl=document.getElementById('blocks');if(AI()){
-    let an=0,okk=0;AQ.forEach(q=>{const a=S.answers[q.i];if(a){an++;if(a.ok)okk++;}});
-    st.innerHTML=`<div class="stat"><b>${AQ.length}</b><span>${SEC?'AI mistakes':'lecture questions'}</span></div><div class="stat"><b>${an}</b><span>answered</span></div><div class="stat"><b>${an?Math.round(okk*100/an):0}%</b><span>correct when answered</span></div>`;
+    let an=0,okk=0,dd=0;AQ.forEach(q=>{if(isDone(q.r)){dd++;return;}const a=S.answers[q.i];if(a){an++;if(a.ok)okk++;}});
+    st.innerHTML=`<div class="stat"><b>${AQ.length}</b><span>${SEC?'AI mistakes':'lecture questions'}</span></div><div class="stat"><b>${an+dd}</b><span>${dd?'answered or marked done':'answered'}</span></div><div class="stat"><b>${an?Math.round(okk*100/an):0}%</b><span>correct when answered${dd?' (done rotations not counted)':''}</span></div>`;
     bl.innerHTML=`<span class="grow"></span>${SEC?'<a class="btn" href="#x">← Past and Shaikah mistakes</a>':''}<a class="btn pri" href="${H('review')}" id="revbtn">${SEC?'Solve all AI mistakes':'Review mistakes'} (${mistakeIds().length})</a>`;return;}
   const sq=shQs();
   const qs=blockQ(); let ans=0,ok=0,done=0,cnt=0;
@@ -584,8 +589,8 @@ function resetSet(k){
   const w=k[0],s=k.slice(2),qs=(w==='p'?Q:w==='s'?SHQ:AQ).filter(RKIND[w](s));if(!qs.length)return null;
   const r=qs[0].r,name=w==='p'?r:w==='s'?'Shaikah MCQs · '+qs[0].pr:w==='a'?r+' (AI questions)':((LECS.find(x=>x.id===s)||{}).l||'this lecture');
   let a=0,ok=0,m=0;qs.forEach(q=>{const x=S.answers[q.i];if(x){a++;if(x.ok)ok++;}if(S.mistakes[q.i])m++;});
-  const dn=w==='p'&&!!S.done[r];
-  return {w:w,qs:qs,r:r,name:name,a:a,ok:ok,m:m,dn:dn,any:!!(a||m||dn),what:w==='l'?'lecture':w==='s'?'Shaikah part':'rotation'};
+  const dk=w==='p'?r:w==='a'?'ai:'+r:'',dn=!!(dk&&S.done[dk]);
+  return {w:w,qs:qs,r:r,name:name,a:a,ok:ok,m:m,dk:dk,dn:dn,any:!!(a||m||dn),what:w==='l'?'lecture':w==='s'?'Shaikah part':'rotation'};
 }
 function rstBtn(k){
   const x=resetSet(k);if(!x)return '';
@@ -595,7 +600,7 @@ function doReset(k){
   const x=resetSet(k);if(!x)return;const ids={};
   x.qs.forEach(q=>{ids[q.i]=1;delete S.answers[q.i];delete S.mistakes[q.i];});
   for(const p in S.pos)if(ids[S.pos[p]])delete S.pos[p];
-  if(x.w==='p')delete S.done[x.r];
+  if(x.dk)delete S.done[x.dk];
   if(V)S.practice='all';
   save();closeModal();route();
 }
@@ -666,7 +671,8 @@ function shBox(r){
 /* ---------- AI: block -> rotation -> lecture ---------- */
 const AIB=[['12','Blocks 1 & 2'],['34','Blocks 3 & 4']];
 function tally(qs){let a=0,ok=0;qs.forEach(q=>{const s=S.answers[q.i];if(s){a++;if(s.ok)ok++;}});return {n:qs.length,a:a,ok:ok,p:qs.length?Math.round(a*100/qs.length):0};}
-const bar=(c)=>`<div class="prog" role="img" aria-label="${c.a} of ${c.n} answered"><i style="width:${c.p}%"></i></div><div class="row"><span>${c.a} / ${c.n} answered</span><span>${c.a?Math.round(c.ok*100/c.a)+'% correct':'not started'}</span></div>`;
+const tallyD=qs=>{const c=tally(qs.filter(q=>!isDone(q.r)));c.d=qs.length-c.n;c.n=qs.length;c.p=c.n?Math.round((c.a+c.d)*100/c.n):0;return c;};
+const bar=(c)=>c.d?`<div class="prog" role="img" aria-label="${c.a+c.d} of ${c.n} answered or marked done"><i style="width:${c.p}%"></i></div><div class="row"><span>${c.a+c.d} / ${c.n} answered or done</span><span>${c.a?Math.round(c.ok*100/c.a)+'% correct':''}</span></div>`:`<div class="prog" role="img" aria-label="${c.a} of ${c.n} answered"><i style="width:${c.p}%"></i></div><div class="row"><span>${c.a} / ${c.n} answered</span><span>${c.a?Math.round(c.ok*100/c.a)+'% correct':'not started'}</span></div>`;
 /* ---------- High-Yield study material: one short sheet for each rotation of Blocks 1 & 2 (data/study.js, built by tools/build_study.py) ---------- */
 let studyP=null;
 const STAR='<i class="st1" role="img" aria-label="asked before">★</i>',stars=t=>t.replace(/★/g,STAR);
@@ -695,13 +701,15 @@ function renderAIHome(){
   if(SEC&&!AQ.length){app.innerHTML='<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">No AI mistakes yet</h3><p>AI questions that you get wrong will appear here.</p></div>';return;}
   app.innerHTML=hyBtn(' top')+`<div class="toolbar"><h2 class="grow" style="font-size:24px">Choose your blocks</h2></div><div class="aib">`+AIB.filter(b=>!SEC||LECS.some(x=>x.b===b[0])).map(([b,l])=>{
     const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))];
-    return `<a class="rc big" href="${X}ai-b-${b}"><h3>${esc(l)}</h3><div class="meta">${rs.length} rotations · ${ls.length} lectures</div>${bar(tally(AQ.filter(q=>q.b===b)))}</a>`;}).join('')+`</div>`;
+    return `<a class="rc big" href="${X}ai-b-${b}"><h3>${esc(l)}</h3><div class="meta">${rs.length} rotations · ${ls.length} lectures</div>${bar(tallyD(AQ.filter(q=>q.b===b)))}</a>`;}).join('')+`</div>`;
 }
+const doneBtn=r=>SEC||!AQ.some(q=>q.r===r)?'':`<button type="button" class="donebtn" data-rot="${slug(r)}" aria-label="${isDone(r)?'Undo done':'Mark as done'}: ${esc(r)}">${isDone(r)?'Undo done':'Mark as done'}</button>`;
 function renderAIBlock(b){
   const ls=LECS.filter(x=>x.b===b),rs=[...new Set(ls.map(x=>x.r))].sort((x,y)=>x.localeCompare(y)),nm=(AIB.find(x=>x[0]===b)||[])[1];
   app.innerHTML=`<div class="qtop"><a class="btn" href="${X}ai">← Blocks</a><h2>${esc(nm)}</h2></div>${b==='12'?hyBtn(' top'):''}<div class="grid">`+rs.map(r=>{
     const l=ls.filter(x=>x.r===r),rd=l.filter(x=>x.n).length;
-    return `<div class="rcb rsw">${rstBtn('a:'+slug(r))}<a class="rc" href="${X}ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${bar(tally(AQ.filter(q=>q.r===r)))}</a></div>`;}).join('')+`</div>`;
+    const dn=isDone(r),rq=AQ.filter(q=>q.r===r);
+    return `<div class="rcw rcb rsw${dn?' done':''}">${rstBtn('a:'+slug(r))}<a class="rc" href="${X}ai-r-${slug(r)}"><h3>${esc(r)}${l.some(x=>x.nw)?' <span class="newtag">NEW</span>':''}</h3><div class="meta">${l.length} lecture${l.length>1?'s':''}${rd<l.length?` · ${rd} ready`:''}</div>${dn?`<div class="prog" role="img" aria-label="Marked as done"><i style="width:100%"></i></div><div class="row"><span>${rq.length} / ${rq.length} done</span><span class="dtag">✓ Done · not in %</span></div>`:bar(tally(rq))}</a>${doneBtn(r)}</div>`;}).join('')+`</div>`;
 }
 function renderAIRot(s){
   const ls=LECS.filter(x=>slug(x.r)===s);if(!ls.length){renderAIHome();return;}
@@ -711,7 +719,7 @@ function renderAIRot(s){
     const c=tally(AQ.filter(q=>q.lid===x.id));
     if(!x.n)return `<div class="lec soon"><span class="no">${k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>Coming soon</small></span></div>`;
     return `<div class="lecw">${rstBtn('l:'+x.id)}<a class="lec${c.a===c.n?' full':''}" href="${X}ai-l-${x.id}"><span class="no">${c.a===c.n?'✓':k+1}</span><span class="nm"><b>${esc(x.l)}</b><small>${c.n} questions${x.np?` · ${x.np} with pictures`:''} · ${c.a?c.a+' answered, '+Math.round(c.ok*100/c.a)+'% correct':'not started'}</small><span class="prog" style="display:block"><i style="width:${c.p}%"></i></span></span><span class="st">${c.a===0?'Start':c.a<c.n?'Continue':'Open'} →</span></a></div>`;}).join('')+`</div>
-   ${SEC?'':`<a class="go past" style="margin:18px 0 0" href="${X}r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`}`;
+   ${SEC?'':`<a class="go past" style="margin:18px 0 0" href="${X}r-${slug(r)}">Finished the lectures? Start ${esc(r)} past years →</a>`}${SEC?'':`<div class="dnrow${isDone(r)?' done':''}">${doneBtn(r)}${isDone(r)?'<span class="dtag">✓ Marked as done</span>':''}</div>`}`;
 }
 function openLec(id){
   const x=LECS.find(y=>y.id===id);if(!x||!x.n){V=null;renderAIHome();return;}
