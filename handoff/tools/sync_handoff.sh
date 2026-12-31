@@ -17,7 +17,7 @@ for b in C.B:
         t=open(f'/home/claude/work/explain/in/{b}.txt').read(); open(f'/home/claude/tajmee3at-4th-year/handoff/explain/in/{b}.txt','w').write('\n'.join(l for l in t.split('\n') if not l.startswith('  SLIDE [')))
 P
 { python3 $W/explain/next.py 100; echo; echo "--- older job: AI lecture questions and pictures ---"; python3 $W/ailec/status.py; } > $H/STATUS.txt
-mkdir -p $H/study; cp -r $W/study/md $W/study/src.py $H/study/
+mkdir -p $H/study; cp -r $W/study/md $W/study/src.py $W/study/tbl_sort.json $H/study/
 cp -r $W/sheikha/items $W/sheikha/shaikah.json $H/sheikha/
 python3 -I -c "
 import json;L=json.load(open('$W/ailec/lectures.json'))

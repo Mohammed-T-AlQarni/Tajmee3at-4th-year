@@ -422,6 +422,10 @@ body.ai .rcw .rc:hover{border:0}body.ai .donebtn{min-height:44px;padding:8px 16p
 body.ai.ai:not(.red) .rcw{border:1.5px solid transparent;background:linear-gradient(100deg,rgba(120,120,126,0.1),rgba(120,120,126,0.04) 48%,rgba(120,120,126,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(120,120,126,0.38),rgba(120,120,126,0.14) 75%,rgba(120,120,126,0.08)) border-box}
 body.ai.ai:not(.red) .rcw.done{background:linear-gradient(100deg,rgba(47,133,93,0.3),rgba(47,133,93,0.09) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(47,133,93,0.95),rgba(47,133,93,0.22) 75%,rgba(47,133,93,0.13)) border-box}
 body.ai.ai:not(.red) .donebtn{border:1px solid transparent;color:#cfd8d3;background:linear-gradient(100deg,rgba(47,133,93,0.34),rgba(47,133,93,0.1) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#141415,#141415) padding-box,linear-gradient(100deg,rgba(47,133,93,0.85),rgba(47,133,93,0.2)) border-box}body.ai.ai:not(.red) .donebtn:hover{filter:brightness(1.2)}body.ai.ai:not(.red) .donebtn:focus-visible{outline:2px solid #5fae84;outline-offset:2px}body.ai.ai:not(.red) .dtag,body.ai.ai:not(.red) .done .donebtn{color:#7cc7a0}
+/* Pathology: delete the questions of deleted lectures */
+.tblbtn{margin:0 16px 14px;align-self:stretch;text-align:left;border:1px solid transparent;border-radius:12px;padding:9px 14px;min-height:44px;cursor:pointer;color:#f0cfcf;line-height:1.35;background:linear-gradient(100deg,rgba(165,46,54,.42),rgba(165,46,54,.12) 48%,rgba(165,46,54,.03) 88%) padding-box,linear-gradient(#131316,#131316) padding-box,linear-gradient(100deg,rgba(165,46,54,.85),rgba(165,46,54,.16)) border-box}
+.tblbtn b{display:block;font-size:14px;font-weight:600}.tblbtn small{display:block;font-size:13px;color:#c9c3c4}.tblbtn:hover{filter:brightness(1.15)}.tblbtn:focus-visible{outline:2px solid #e0a0a0;outline-offset:2px}
+.tblbtn.off{color:#d5d5da;background:linear-gradient(100deg,rgba(120,122,134,.24),rgba(120,122,134,.06) 60%) padding-box,linear-gradient(#131316,#131316) padding-box,linear-gradient(100deg,rgba(120,122,134,.6),rgba(120,122,134,.14)) border-box}
 </style>
 
 <script src="data/questions.js"></script>
@@ -460,7 +464,13 @@ const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').rep
 const inBlock=(q,b)=>b==='all'||(b==='health'?q.b==='H':q.b===b);
 const shRot=r=>'Shaikah MCQs · '+r;
 const isRep=q=>!!(q.au&&q.au.dup);
-const shown=q=>!S.noDup||!isRep(q);
+/* Past pathology questions from lectures the university deleted (TBL, laboratory overview, molecular). Sorted by AI: tools/build_tbl.py.
+   ROOT.noTbl[rotation] hides them in this browser only; the locked page never hides anything. */
+const TBLQ={"Pathology B1":[["Pathology of the lung (TBL)","19:60,61,62 20:63,64,65 21:66 23:74,75,76 24:80 28:92 31:4,5,6 33:10,11,12 38:26,27,28 39:29,30 40:31,32,33,34,35 46:16,17,18,19,20 47:1,2 48:7,8 51:22,23 52:24,25,26,27,28 53:29 58:54,55,56 59:57,58,59,60,61 61:67,68,69,70,71"],["Pathology of the gastrointestinal tract (TBL)","53:31,33"],["Histopathology laboratory overview","21:68 28:94 29:95,96,97"],["General molecular pathology","21:67 28:93 53:32 54:34"]],"Pathology B2":[["Renal pathology (TBL)","10:25 11:26,27 12:28,29 13:31,33 14:34,35 15:42 16:54 17:56 20:67 21:70,71 22:74 25:82 26:86,87 27:88,89,90 28:91,92 29:93 47:2 48:4 49:8 50:9,10 51:11,12 58:11,12 59:13,14,15 60:16,17,18 61:19,20,21 62:22,23 63:24,25,26 64:27,28,29 65:30,31,32 66:33,34,35 67:36,37 68:39,40 69:42,43 70:45,46,47 71:48,49,50 72:51,52,53 73:54"],["Histopathology laboratory overview","4:6 5:7,8 23:75 25:81,84 39:126 40:127,128,129 41:130,131,132,133 42:134,135 54:1,2,3 55:4"],["General molecular pathology","5:9,10 6:11 24:79,80 42:136,137 43:138,139,140 44:142,143 45:144,145,146 46:147,148 55:5,6 56:7,8 57:9,10"]],"Pathology B3":[["Renal pathology (TBL)","120:204,205"],["Pathology of the gastrointestinal tract (TBL)","8:11,12 9:13,14,15 11:21,22,23 12:26 15:5 18:19,20 19:21,22,23,24 22:8,9 23:12,13,14,15,16 25:1,2,3 31:1,2,3 32:4,5 36:16 37:17,18 38:19,20 39:21,22 40:23,24 41:25 42:26,27,28 43:29,31 44:32,33 45:34,35 49:2 50:6 51:8,9 52:10 53:11,12,13,14,15 55:21,22,23 56:24,25,26 57:27,28,29 58:30,31 59:33,35,36 60:37,38 61:39,40,41,42,43 62:44,45,46 63:47,48,49 64:50,51,52 65:53,54,55 66:56,57,58 67:60 68:61,62,63 69:64,65,66 70:67,68 71:70,71,72 72:73,74,75 74:77,78 75:80"],["Histopathology laboratory overview","3:2,3 10:18,20 13:29"],["General molecular pathology","3:1,4 9:16 10:17,19 121:206"]],"Pathology B4":[["Breast pathology (TBL)","3:1 4:5 8:22 9:27 10:29 13:41,42,43 15:49,50 16:53,54,55 17:56,57,58 18:59,60,61 19:62,63,64 20:65,66,67,68 21:69,70,71 32:110,111 33:112,113 42:6 44:8,9,10,11,12 46:18,19 47:1,2,3 48:4,5,6 49:7,8 58:1,2,3 59:4,5,6 60:7,8,9 61:10,11,12 62:13,14,15 63:16,17,18 64:19,20,21 65:22,23,24 66:25,26,27 67:28,29"],["Histopathology laboratory overview","3:2 9:24,25 30:104 31:106,107"],["General molecular pathology","8:20 10:28 30:103,105 31:108"]]};
+const TBLI={},TBLN={};
+for(const r in TBLQ){TBLN[r]=0;TBLQ[r].forEach(g=>{g[2]=0;g[1].split(' ').forEach(t=>{const [pg,n]=t.split(':');n.split(',').forEach(k=>{const i='pr-path'+r.slice(-1)+'-p'+pg.padStart(3,'0')+'-q'+k;if(BYP[i]){TBLI[i]=r;g[2]++;TBLN[r]++;}});});});}
+const tblOff=r=>!SEC&&!!(ROOT.noTbl&&ROOT.noTbl[r]);
+const shown=q=>(!S.noDup||!isRep(q))&&!(TBLI[q.i]&&tblOff(q.r));
 /* Stable "random" order: originals keep source order, each repeat is placed far from its original. */
 function hsh(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
 const RANK={};
@@ -655,6 +665,30 @@ document.getElementById('app').addEventListener('click',e=>{
   if(isDone(r)){delete S.done[dkey(r)];save();route();}else askDone(r);
 });
 
+/* ---------- pathology: questions from deleted lectures ---------- */
+const tblBtn=r=>SEC||!TBLN[r]?'':tblOff(r)?`<button type="button" class="tblbtn off" data-tbl="${slug(r)}"><b>${TBLN[r]} TBL questions deleted</b><small>Tap to bring them back</small></button>`
+  :`<button type="button" class="tblbtn" data-tbl="${slug(r)}"><b>Delete AI-flagged TBL questions (${TBLN[r]})</b><small>Also laboratory overview and molecular</small></button>`;
+function askTbl(r){
+  closeModal();
+  const d=document.createElement('div');d.className='modal';d.id='modal';
+  d.innerHTML=`<div class="box" role="alertdialog" aria-modal="true" aria-labelledby="mth" aria-describedby="mtd"><h3 id="mth">Delete ${TBLN[r]} questions from ${esc(r)}?</h3>
+   <p id="mtd">Are you sure you want to delete the questions that AI thinks are from the deleted lectures?</p>
+   <ul>${TBLQ[r].map(g=>`<li><b>${esc(g[0])}</b>: ${g[2]} question${g[2]===1?'':'s'}</li>`).join('')}
+   <li>AI chose them by reading each question, so a few may be wrong.</li>
+   <li>They leave this rotation, your totals and Review mistakes. You can bring them back with the same button.</li></ul>
+   <div class="acts"><button class="btn" id="mcancel">Cancel</button><button class="btn danger" id="mok">Yes, delete ${TBLN[r]}</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener('click',e=>{if(e.target===d)closeModal();});
+  document.getElementById('mcancel').onclick=closeModal;
+  document.getElementById('mok').onclick=()=>{(ROOT.noTbl=ROOT.noTbl||{})[r]=1;save();closeModal();route();};
+  document.getElementById('mcancel').focus();
+}
+document.getElementById('app').addEventListener('click',e=>{
+  const b=e.target.closest('.tblbtn');if(!b)return;e.preventDefault();
+  const r=Object.keys(TBLQ).find(x=>slug(x)===b.dataset.tbl);if(!r)return;
+  if(tblOff(r)){delete ROOT.noTbl[r];save();route();}else askTbl(r);
+});
+
 /* ---------- home ---------- */
 function rotations(){
   const m=new Map();
@@ -745,7 +779,7 @@ function renderHome(){
       <div class="prog" role="img" aria-label="${dn?'Marked as done':a+' of '+qs.length+' answered'}"><i style="width:${dn?100:Math.round(a*100/qs.length)}%"></i></div>
       <div class="row">${dn?`<span>${qs.length} / ${qs.length} done</span><span class="dtag">✓ Done · not in %</span>`:`<span>${a} / ${qs.length} answered</span><span>${a?Math.round(ok*100/a)+'% correct':'not started'}</span>`}</div></a>
       <a class="go past" href="${H('r-'+slug(r))}">${a&&!dn?'Continue':'Start'} ${SEC?'past mistakes':'past years'} →</a>
-      ${SEC?'<span style="height:10px"></span>':`<button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>`}${shBox(r)}</div>`;
+      ${SEC?'<span style="height:10px"></span>':`<button class="donebtn" data-rot="${slug(r)}">${dn?'Undo done':'Mark as done'}</button>`}${tblBtn(r)}${shBox(r)}</div>`;
   }).join('')+`</div>`:'').join(''):SEC?`<div class="empty"><h3 style="font-size:22px;margin-bottom:8px">No mistakes here yet</h3><p>Questions that you get wrong will appear here and stay.</p></div>`:`<div class="empty">No questions in this block.</div>`)+
   (SEC?`<div class="foot">Rotations with the most mistakes come first. This list is saved in this browser only.</div>`:(S.block==='health'?`<div class="foot">Occupational Medicine and Medical Ethics past questions. Answers are the ones given in the past-paper files, except where a note says that the key was revised; they have not been reviewed by a doctor. These questions also appear under All blocks.</div>`:'')+
   `<div class="foot">${nu} further items from this block could not be answered reliably (missing options, two correct answers or a missing image) and are kept out of scoring. <a href="#unscored">See the unscored items</a>.<br>

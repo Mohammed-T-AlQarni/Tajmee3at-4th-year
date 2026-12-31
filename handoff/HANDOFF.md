@@ -53,6 +53,11 @@ The owner confirmed that the doctors agreed to show pictures from their slides o
 ## 2c. Pictures in the past-year questions (finished)
 Every picture in the original past-paper files was compared with the site. The missing ones, and the picture questions left out earlier, are added by `tools/patch_past_pics.py`. Run it again after any rebuild of `data/questions.js` or `data/pathrad_questions.js`.
 
+## 2r. Pathology: questions of deleted lectures (31 Dec 2026)
+The university deleted these pathology lectures: lung (Block 1), renal (Block 2), GIT (Block 3), breast (Block 4), all TBL, plus "Histopathology laboratory overview" and "General molecular pathology" in all blocks. The owner did NOT want the questions removed from the site: each pathology card on the home page has the button "Delete AI-flagged TBL questions (N)". It asks first, lists the lectures with counts, then hides them in that browser (`ROOT.noTbl`), and the same button brings them back. The locked page is not affected.
+- 401 questions: B1 69, B2 116, B3 127, B4 89. Sorting: `study/tbl_sort.json` (A = flagged, B/C = doubtful, K = kept); after a change run `tools/build_tbl.py` and replace the `TBLQ` line in index.html.
+- Not flagged: 9 bladder questions (the Male genital system lecture covers the bladder) and 11 doubtful ones.
+
 ## 2q. Mark as done on AI rotations (31 Dec 2026)
 Same button, confirmation and "Undo done" as past years, on every AI rotation card and at the bottom of the AI rotation page (`doneBtn`). Saved as `S.done['ai:'+rotation]`, separate from the past-years mark. A done rotation counts as finished and stays out of the correct percentage (`tallyD`). Reset removes the mark. Not shown on the locked page.
 
