@@ -428,6 +428,10 @@ body.ai.ai:not(.red) .donebtn{border:1px solid transparent;color:#cfd8d3;backgro
 .tblbtn.off{color:#d5d5da;background:linear-gradient(100deg,rgba(120,122,134,.24),rgba(120,122,134,.06) 60%) padding-box,linear-gradient(#131316,#131316) padding-box,linear-gradient(100deg,rgba(120,122,134,.6),rgba(120,122,134,.14)) border-box}
 /* Study sheets: the longer explanation comes first, the key points after it */
 .hys h4{font-size:15px;line-height:1.3;margin:0 0 8px;color:#d7e9df}.hys .kp{margin-top:18px;padding-top:14px;border-top:1px solid #2b2b2e}.und p{font-size:16px;line-height:1.65;margin:0 0 12px;max-width:68ch}.und p:last-child{margin-bottom:0}.kpo .und,.kpo .kp{display:none}.hys .del{font-size:14px;line-height:1.45;color:#ee9a92;margin:0 0 12px}
+/* Quick check at the end of each study sheet */
+.hyq{margin:18px 0 0;padding:16px;scroll-margin-top:10px}.hyq:focus{outline:none}.hyq h3{font-size:20px;line-height:1.3;margin:0 0 4px;color:#7cc7a0}.hyq p{line-height:1.55;margin:0 0 12px}.hyq .qkn{font-size:14px;color:#b9bcc2;margin:0 0 10px}.hyq .qkq{font-size:18px;line-height:1.45;font-weight:600;color:#fff}.qkend b{font-size:26px;color:#fff}
+.qko{display:grid;gap:10px;margin:0 0 14px}.qko button{display:flex;gap:12px;align-items:flex-start;text-align:left;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);min-height:48px;padding:12px 14px;border-radius:12px;cursor:pointer;border:1px solid transparent;background:linear-gradient(100deg,rgba(120,120,126,0.14),rgba(120,120,126,0.05) 48%,rgba(120,120,126,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(120,120,126,0.45),rgba(120,120,126,0.12)) border-box}.qko button span{color:#9fc9b3;font-weight:700}.qko button:hover:enabled{filter:brightness(1.2)}.qko button:focus-visible{outline:2px solid #5fae84;outline-offset:2px}.qko button:disabled{cursor:default;opacity:1;color:#c3c5ca}
+.qko button.r{color:#fff;background:linear-gradient(100deg,rgba(47,133,93,0.6),rgba(47,133,93,0.2) 48%,rgba(47,133,93,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(47,133,93,0.95),rgba(47,133,93,0.2)) border-box}.qko button.w{color:#fff;background:linear-gradient(100deg,rgba(165,46,40,0.55),rgba(165,46,40,0.18) 48%,rgba(165,46,40,.03) 88%) padding-box,linear-gradient(#121213,#121213) padding-box,linear-gradient(100deg,rgba(165,46,40,0.95),rgba(165,46,40,0.2)) border-box}.qko button.r::after{content:'✓';margin-left:auto}.qko button.w::after{content:'✕';margin-left:auto}
 </style>
 
 <script src="data/questions.js"></script>
@@ -713,6 +717,27 @@ const bar=(c)=>c.d?`<div class="prog" role="img" aria-label="${c.a+c.d} of ${c.n
 let studyP=null,kpOnly=false;
 const STAR='<i class="st1" role="img" aria-label="asked before">★</i>',stars=t=>t.replace(/★/g,STAR);
 const hyBtn=c=>SEC?'':`<a class="hyb${c||''}" href="#ai-study"><span>High-Yield study material<small>Blocks 1 &amp; 2 · one short sheet for each rotation</small></span><span aria-hidden="true">→</span></a>`;
+/* Quick check at the end of each sheet: short key-point questions. Kept apart: nothing is saved, no mistakes list, no score elsewhere. */
+function quickCheck(Z){
+  const box=document.getElementById('hyq');let i=0,ok=0,ord=[];
+  const mix=()=>{ord=[0,1,2,3];for(let j=3;j>0;j--){const k=Math.floor(Math.random()*(j+1));[ord[j],ord[k]]=[ord[k],ord[j]];}};
+  function ask(f){
+    if(i>=Z.length){
+      box.innerHTML=`<h3>Quick check</h3><p class="qkend"><b>${ok} of ${Z.length}</b> right</p><p>${ok===Z.length?'All right. You are ready for the past years.':ok>=Z.length*.8?'Very good. Read again only the topics you missed.':'Read the key points once more, then try again.'}</p><button type="button" class="btn pri" id="qkre">Try again</button>`;
+      const b=document.getElementById('qkre');b.onclick=()=>{i=0;ok=0;ask(1);};b.focus({preventScroll:true});return;
+    }
+    mix();const q=Z[i];
+    box.innerHTML=`<h3>Quick check</h3><p class="qkn">Question ${i+1} of ${Z.length}${i?` · ${ok} right`:''}</p><p class="qkq">${esc(q[0])}</p><div class="qko">`+ord.map((o,j)=>`<button type="button" data-o="${o}"><span>${'ABCD'[j]}</span>${esc(q[1][o])}</button>`).join('')+`</div><div aria-live="polite" id="qkf"></div>`;
+    if(f)box.focus({preventScroll:true});
+    box.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
+      const r=b.dataset.o==='0';if(r)ok++;
+      box.querySelectorAll('[data-o]').forEach(x=>{x.disabled=true;if(x.dataset.o==='0')x.className='r';else if(x===b)x.className='w';});
+      document.getElementById('qkf').innerHTML=`<p class="sb ${r?'rem':'trap'}"><span>${r?'Right':'Wrong. The answer is '+esc(q[1][0])}</span>${esc(q[2])}</p><button type="button" class="btn pri" id="qknx">${i+1<Z.length?'Next question':'See my score'}</button>`;
+      const n=document.getElementById('qknx');n.onclick=()=>{i++;ask(1);if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:'start'});};n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
+    });
+  }
+  ask();
+}
 function renderStudy(s){
   const at=location.hash;
   if(!window.RQC_STUDY){
@@ -729,9 +754,11 @@ function renderStudy(s){
   const n=L[(k+1)%L.length],past=PQ.some(q=>!q.sh&&slug(q.r)===d.s);
   const lng=d.x.some(x=>x.h.indexOf('class="und"')>=0),kpT=()=>kpOnly?'Show the explanations':'Key points only';
   app.innerHTML=`<div class="hyp${lng&&kpOnly?' kpo':''}"><div class="qtop"><a class="btn" href="#ai-study">← All sheets</a><h2>${esc(d.t)}</h2></div><p class="src">${esc(d.i)} ${STAR} = asked in past papers or Shaikah.</p>
-   ${lng?`<button type="button" class="btn" id="kpbtn" style="margin:0 0 14px">${kpT()}</button>`:''}<div class="hyj" role="group" aria-label="Topics">`+d.x.map((x,j)=>`<button type="button" data-hy="${j}">${esc(x.t)}</button>`).join('')+`</div>`+
+   ${lng?`<button type="button" class="btn" id="kpbtn" style="margin:0 0 14px">${kpT()}</button>`:''}<button type="button" class="btn" id="qkgo" style="margin:0 0 14px">Quick check · ${d.z.length} questions ↓</button><div class="hyj" role="group" aria-label="Topics">`+d.x.map((x,j)=>`<button type="button" data-hy="${j}">${esc(x.t)}</button>`).join('')+`</div>`+
    d.x.map((x,j)=>`<section class="card hys" id="hy${j}" tabindex="-1"><h3>${esc(x.t)}${x.r?' '+STAR:''}</h3>${stars(x.h)}</section>`).join('')+
+   `<section class="card hyq" id="hyq" tabindex="-1" aria-label="Quick check"></section>`+
    (past?`<a class="go past" style="margin:18px 0 0" href="#r-${d.s}">Finished reading? Start ${esc(d.t)} past years →</a>`:'')+`<div class="qtop" style="margin-top:14px"><a class="btn" href="#ai-study-${n.s}">Next sheet: ${esc(n.t)} →</a></div></div>`;
+  quickCheck(d.z);document.getElementById('qkgo').onclick=()=>{const e=document.getElementById('hyq');e.scrollIntoView({block:'start'});e.focus({preventScroll:true});};
   const kb=document.getElementById('kpbtn');if(kb)kb.onclick=()=>{kpOnly=!kpOnly;app.querySelector('.hyp').classList.toggle('kpo',kpOnly);kb.textContent=kpT();};
   app.querySelectorAll('[data-hy]').forEach(b=>b.onclick=()=>{const e=document.getElementById('hy'+b.dataset.hy);e.scrollIntoView({block:'start'});e.focus({preventScroll:true});});
 }

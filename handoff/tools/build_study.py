@@ -1,7 +1,8 @@
 """High-Yield study sheets (AI questions > High-Yield study material): study/md/*.md -> out/site/data/study.js
 File format: "@ Title | slug", "= one line intro", "## Topic" (a star at the end = repeated topic), tables with |, "- " points,
 "! " exam trap, "* " remember, "> " why, "? " exam answer and practice differ, "~ " a paragraph of the "Understand it" part (comes first, the key points follow under their own small heading),
-"% " marks a topic from a lecture the university deleted, anything else = a sentence. **bold** and the star work everywhere."""
+"% " marks a topic from a lecture the university deleted, anything else = a sentence.
+Quick check: study/quiz/<slug>.txt, one question a line: question | right answer | wrong | wrong | wrong | explanation (the page shuffles the answers). **bold** and the star work everywhere."""
 import re,json,glob,html,os
 W='/home/claude/work'; OUT=W+'/out/site/data/study.js'
 def inl(s):
@@ -41,7 +42,11 @@ def sheet(f):
         elif l.strip(): h.append('<p>'+inl(l)+'</p>'); i+=1
         else: i+=1
     for x in secs: x['h']=''.join(x['h'])
-    return {'s':s,'t':t,'i':intro,'m':max(4,round(words/130)),'x':secs}
+    z=[]
+    for l in open(W+'/study/quiz/'+s+'.txt').read().strip().split('\n'):
+        p=[x.strip() for x in l.split('|')]; assert len(p)==6 and len(set(p[1:5]))==4,(s,l)
+        z.append([p[0],p[1:5],p[5]])
+    return {'s':s,'t':t,'i':intro,'m':max(4,round(words/130)),'x':secs,'z':z}
 D=[sheet(f) for f in sorted(glob.glob(W+'/study/md/*.md'))]
 D.sort(key=lambda d:d['t'])
 open(OUT,'w').write('window.RQC_STUDY='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n')

@@ -517,6 +517,14 @@ try:
         for s9 in ('pathology-b2', 'dermatology', 'rheumatology'):
             go9('#ai-study-' + s9, '.und'); ok('longer explanation in every topic: ' + s9, p9.locator('.und').count() == p9.locator('.hys').count() == p9.locator('.hys .kp').count())
         p9.click('#kpbtn'); ok('Key points only hides the explanations and keeps the points', not p9.locator('.und').first.is_visible() and p9.locator('.tw').first.is_visible()); p9.click('#kpbtn'); ok('explanations come back', p9.locator('.und').first.is_visible())
+        qz = p9.evaluate("RQC_STUDY.map(d=>[d.s,d.z.length,d.z.every(q=>q[1].length===4&&new Set(q[1]).size===4&&q[2].length>5)])"); ok('every sheet has a quick check', all(a[1] >= 15 and a[2] for a in qz), qz)
+        before = p9.evaluate('JSON.stringify(localStorage)'); go9('#ai-study-cardiac-surgery', '#hyq .qko'); p9.click('#qkgo'); nq = p9.evaluate("RQC_STUDY.find(d=>d.s==='cardiac-surgery').z.length")
+        for i in range(nq):
+            w = i == 1; p9.click('.qko [data-o="%d"]' % (1 if w else 0)); tf = p9.inner_text('#qkf')
+            if i < 2: ok('quick check says ' + ('wrong and gives the answer' if w else 'right') + ' with an explanation', ('Wrong. The answer is' if w else 'Right') in tf and len(tf) > 40, tf)
+            p9.click('#qknx')
+        ok('quick check gives the score', f'{nq - 1} of {nq}' in p9.inner_text('#hyq')); p9.click('#qkre'); ok('quick check can be repeated', 'Question 1 of' in p9.inner_text('#hyq'))
+        ok('quick check changes nothing in the progress', p9.evaluate('JSON.stringify(localStorage)') == before)
         go9('#ai-study-cardiac-surgery', '.hys'); tx9 = p9.inner_text('#app'); ok('classifications are complete (DeBakey, Stanford)', all(x in tx9 for x in ('IIIa', 'IIIb', 'Stanford')))
         # first visit after the update: old progress is carried in
         p9.evaluate(f"localStorage.setItem('{K9}',JSON.stringify({{schema:'rcq2',answers:{{'{i1}':{{sel:'A',ok:false,n:1,t:5}},'{i2}':{{sel:'A',ok:true,n:2,t:6}},'{i3}':{{sel:'A',ok:true,n:1,t:6}}}},mistakes:{{'{i1}':1}}}}))"); p9.goto(BASE + '#home'); p9.reload(); p9.wait_for_selector('.rcw')
