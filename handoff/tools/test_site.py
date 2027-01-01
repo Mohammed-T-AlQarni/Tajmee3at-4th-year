@@ -514,6 +514,9 @@ try:
         for s9 in hy:
             go9('#ai-study-' + s9, '.hys'); bad9 = p9.evaluate("[...document.querySelectorAll('.tw')].some(t=>t.querySelectorAll('tbody tr').length<1)||app.innerText.includes('**')||document.documentElement.scrollWidth>innerWidth")
             if bad9 or p9.locator('.hys').count() < 5 or p9.locator('.go.past[href="#r-' + s9 + '"]').count() != 1: ok('study sheet ' + s9, False)
+        for s9 in ('pathology-b2', 'dermatology', 'rheumatology'):
+            go9('#ai-study-' + s9, '.und'); ok('longer explanation in every topic: ' + s9, p9.locator('.und').count() == p9.locator('.hys').count() == p9.locator('.hys .kp').count())
+        p9.click('#kpbtn'); ok('Key points only hides the explanations and keeps the points', not p9.locator('.und').first.is_visible() and p9.locator('.tw').first.is_visible()); p9.click('#kpbtn'); ok('explanations come back', p9.locator('.und').first.is_visible())
         go9('#ai-study-cardiac-surgery', '.hys'); tx9 = p9.inner_text('#app'); ok('classifications are complete (DeBakey, Stanford)', all(x in tx9 for x in ('IIIa', 'IIIb', 'Stanford')))
         # first visit after the update: old progress is carried in
         p9.evaluate(f"localStorage.setItem('{K9}',JSON.stringify({{schema:'rcq2',answers:{{'{i1}':{{sel:'A',ok:false,n:1,t:5}},'{i2}':{{sel:'A',ok:true,n:2,t:6}},'{i3}':{{sel:'A',ok:true,n:1,t:6}}}},mistakes:{{'{i1}':1}}}}))"); p9.goto(BASE + '#home'); p9.reload(); p9.wait_for_selector('.rcw')

@@ -1,6 +1,7 @@
 """High-Yield study sheets (AI questions > High-Yield study material): study/md/*.md -> out/site/data/study.js
 File format: "@ Title | slug", "= one line intro", "## Topic" (a star at the end = repeated topic), tables with |, "- " points,
-"! " exam trap, "* " remember, "> " why, "? " exam answer and practice differ, anything else = a sentence. **bold** and the star work everywhere."""
+"! " exam trap, "* " remember, "> " why, "? " exam answer and practice differ, "~ " a paragraph of the "Understand it" part (comes first, the key points follow under their own small heading),
+"% " marks a topic from a lecture the university deleted, anything else = a sentence. **bold** and the star work everywhere."""
 import re,json,glob,html,os
 W='/home/claude/work'; OUT=W+'/out/site/data/study.js'
 def inl(s):
@@ -28,6 +29,13 @@ def sheet(f):
             p=[]
             while i<len(T) and T[i].startswith('- '): p.append('<li>'+inl(T[i][2:])+'</li>'); i+=1
             h.append('<ul>'+''.join(p)+'</ul>')
+        elif l.startswith('% '[:1]) and not l[1:].strip():
+            h.append('<p class="del">From a deleted lecture (TBL, laboratory or molecular). Skip it if it is not in your exam.</p>'); i+=1
+        elif l.startswith('~ '):
+            p=[]
+            while i<len(T) and (T[i].startswith('~ ') or (T[i].startswith('* ') and p)):
+                p.append('<p>'+inl(T[i][2:])+'</p>' if T[i][0]=='~' else '<p class="sb rem"><span>Remember</span>'+inl(T[i][2:])+'</p>'); i+=1
+            h.append('<div class="und"><h4>Understand it</h4>'+''.join(p)+'</div><h4 class="kp">Key points</h4>')
         elif l[:2] in BOX:
             c,n=BOX[l[:2]]; h.append(f'<p class="sb {c}"><span>{n}</span>{inl(l[2:])}</p>'); i+=1
         elif l.strip(): h.append('<p>'+inl(l)+'</p>'); i+=1

@@ -64,6 +64,7 @@ Same button, confirmation and "Undo done" as past years, on every AI rotation ca
 ## 2p. High-Yield study material (31 Dec 2026)
 The owner asked for one short sheet per rotation, **Blocks 1 & 2 only**, to read before solving: what past papers and Shaikah repeat, with short reasons, tables, traps and memory tricks, never bare bullets. When a paper asks about one class of a classification, the sheet gives ALL its classes and a star marks the ones asked. It is an option at the top of AI questions (`#ai-study`, `#ai-study-<slug>`, `renderStudy`), in the AI colours; not in the locked page.
 - Text: `study/md/*.md` (format explained at the top of `tools/build_study.py`), built into `data/study.js` by `publish.sh`. `study/src.py` lists what is asked, repeated ones first.
+- 1 Jan 2027: the owner found most sheets too short but fine, and asked for longer explanations in **Pathology B2, Dermatology and Rheumatology** only. Each topic there starts with "Understand it" (`~ ` lines: why each key point is true); the old key points stay unchanged under it. The button "Key points only" hides the explanations. Topics of deleted lectures carry a small note (`%` line).
 - A box "Exam answer" is used where two papers, or a paper and practice, disagree. Example: postpartum PE with a normal X-ray has the key CTPA in Radiology B1 (pr-rad1-p003-q1, p014-q42) and V/Q in Radiology B2 (pr-rad2-p040-q28). Not changed; the owner can decide.
 
 ## 2g. Reference file for Health: "All Health Lectures by Malak" (26 Dec 2026)
