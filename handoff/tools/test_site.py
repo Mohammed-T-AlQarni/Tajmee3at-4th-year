@@ -519,11 +519,17 @@ try:
         p9.click('#kpbtn'); ok('Key points only hides the explanations and keeps the points', not p9.locator('.und').first.is_visible() and p9.locator('.tw').first.is_visible()); p9.click('#kpbtn'); ok('explanations come back', p9.locator('.und').first.is_visible())
         qz = p9.evaluate("RQC_STUDY.map(d=>[d.s,d.z.length,d.z.every(q=>q[1].length===4&&new Set(q[1]).size===4&&q[2].length>5)])"); ok('every sheet has a quick check', all(a[1] >= 15 and a[2] for a in qz), qz)
         before = p9.evaluate('JSON.stringify(localStorage)'); go9('#ai-study-cardiac-surgery', '#hyq .qko'); p9.click('#qkgo'); nq = p9.evaluate("RQC_STUDY.find(d=>d.s==='cardiac-surgery').z.length")
-        for i in range(nq):
-            w = i == 1; p9.click('.qko [data-o="%d"]' % (1 if w else 0)); tf = p9.inner_text('#qkf')
-            if i < 2: ok('quick check says ' + ('wrong and gives the answer' if w else 'right') + ' with an explanation', ('Wrong. The answer is' if w else 'Right') in tf and len(tf) > 40, tf)
-            p9.click('#qknx')
-        ok('quick check gives the score', f'{nq - 1} of {nq}' in p9.inner_text('#hyq')); p9.click('#qkre'); ok('quick check can be repeated', 'Question 1 of' in p9.inner_text('#hyq'))
+        hd = lambda: p9.inner_text('#hyq .qkn'); qq = lambda: p9.inner_text('#hyq .qkq'); wq = None; back = []
+        p9.click('.qko [data-o="0"]'); tf = p9.inner_text('#qkf'); ok('quick check: right answer, explanation, only Next question', 'Right' in tf and len(tf) > 40 and p9.locator('#qknx').count() == 1 and p9.locator('#qkny').count() == 0, tf); p9.click('#qknx')
+        wq = qq(); p9.click('.qko [data-o="1"]'); tf = p9.inner_text('#qkf'); ok('quick check: wrong answer gives the answer, Not yet and Understood', 'Wrong. The answer is' in tf and 'Not yet' in tf and 'Understood' in tf, tf); ok('quick check: the two buttons fit their text', p9.evaluate("[...document.querySelectorAll('#hyq .grade .btn')].every(b=>b.scrollWidth<=b.clientWidth+1&&b.offsetHeight>=44)")); p9.click('#qkny')
+        for i in range(60):
+            if p9.locator('#qkre').count(): break
+            if qq() == wq: back.append((i, hd()))
+            p9.click('.qko [data-o="0"]')
+            if p9.locator('#qkny').count(): p9.click('#qkny' if len(back) == 1 else '#qkun')
+            else: p9.click('#qknx')
+        ok('quick check: Not yet brings it back after 3 others, Understood ends it', [x[0] for x in back] == [3, 7] and all('Again' in x[1] for x in back), back)
+        ok('quick check gives the score', f'{nq - 1} of {nq}' in p9.inner_text('#hyq')); p9.click('#qkre'); ok('quick check can be repeated', 'Question 1 of' in p9.inner_text('#hyq')); p9.click('.qko [data-o="2"]'); p9.click('#qkun'); ok('quick check: Understood goes on to the next question', 'Question 2 of' in hd() and '0 right' in hd(), hd())
         ok('quick check changes nothing in the progress', p9.evaluate('JSON.stringify(localStorage)') == before)
         go9('#ai-study-cardiac-surgery', '.hys'); tx9 = p9.inner_text('#app'); ok('classifications are complete (DeBakey, Stanford)', all(x in tx9 for x in ('IIIa', 'IIIb', 'Stanford')))
         # first visit after the update: old progress is carried in
