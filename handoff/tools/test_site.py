@@ -514,7 +514,7 @@ try:
         for s9 in hy:
             go9('#ai-study-' + s9, '.hys'); bad9 = p9.evaluate("[...document.querySelectorAll('.tw')].some(t=>t.querySelectorAll('tbody tr').length<1)||app.innerText.includes('**')||document.documentElement.scrollWidth>innerWidth")
             if bad9 or p9.locator('.hys').count() < 5 or p9.locator('.go.past[href="#r-' + s9 + '"]').count() != 1: ok('study sheet ' + s9, False)
-        for s9 in ('pathology-b2', 'dermatology', 'rheumatology'):
+        for s9 in ('pathology-b2', 'dermatology', 'cardiology', 'pulmonology', 'rheumatology'):
             go9('#ai-study-' + s9, '.und'); ok('longer explanation in every topic: ' + s9, p9.locator('.und').count() == p9.locator('.hys').count() == p9.locator('.hys .kp').count())
         p9.click('#kpbtn'); ok('Key points only hides the explanations and keeps the points', not p9.locator('.und').first.is_visible() and p9.locator('.tw').first.is_visible()); p9.click('#kpbtn'); ok('explanations come back', p9.locator('.und').first.is_visible())
         qz = p9.evaluate("RQC_STUDY.map(d=>[d.s,d.z.length,d.z.every(q=>q[1].length===4&&new Set(q[1]).size===4&&q[2].length>5)])"); ok('every sheet has a quick check', all(a[1] >= 15 and a[2] for a in qz), qz)
