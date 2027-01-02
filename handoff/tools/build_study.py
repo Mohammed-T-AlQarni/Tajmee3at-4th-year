@@ -11,7 +11,7 @@ def inl(s):
     return s.replace(' ★','\u00a0★')
 BOX={'! ':('trap','Exam trap'),'* ':('rem','Remember'),'> ':('why','Why'),'? ':('two','Exam answer')}
 def sheet(f):
-    T=open(f).read().strip().split('\n'); t,s=[x.strip() for x in T[0][1:].split('|')]; intro=T[1][1:].strip(); secs=[]; h=[]; i=2; words=len(re.findall(r'\w+',' '.join(T)))
+    T=open(f).read().strip().split('\n'); t,s=[x.strip() for x in T[0][1:].split('|')]; intro=T[1][1:].strip(); secs=[]; h=[]; i=2; words=len(re.findall(r'\w+',' '.join(T))); short=len(re.findall(r'\w+',' '.join(l for l in T if not l.startswith('~'))))
     while i<len(T):
         l=T[i]
         if l.startswith('## '):
@@ -46,7 +46,7 @@ def sheet(f):
     for l in open(W+'/study/quiz/'+s+'.txt').read().strip().split('\n'):
         p=[x.strip() for x in l.split('|')]; assert len(p)==6 and len(set(p[1:5]))==4,(s,l)
         z.append([p[0],p[1:5],p[5]])
-    return {'s':s,'t':t,'i':intro,'m':max(4,round(words/130)),'x':secs,'z':z}
+    return {'s':s,'t':t,'i':intro,'m':max(4,round(words/130)),'k':max(4,round(short/130)),'x':secs,'z':z}
 D=[sheet(f) for f in sorted(glob.glob(W+'/study/md/*.md'))]
 D.sort(key=lambda d:d['t'])
 open(OUT,'w').write('window.RQC_STUDY='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n')

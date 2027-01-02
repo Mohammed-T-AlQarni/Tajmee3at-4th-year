@@ -516,7 +516,9 @@ try:
             if bad9 or p9.locator('.hys').count() < 5 or p9.locator('.go.past[href="#r-' + s9 + '"]').count() != 1: ok('study sheet ' + s9, False)
         for s9 in ('pathology-b2', 'dermatology', 'cardiology', 'pulmonology', 'rheumatology'):
             go9('#ai-study-' + s9, '.und'); ok('longer explanation in every topic: ' + s9, p9.locator('.und').count() == p9.locator('.hys').count() == p9.locator('.hys .kp').count())
-        p9.click('#kpbtn'); ok('Key points only hides the explanations and keeps the points', not p9.locator('.und').first.is_visible() and p9.locator('.tw').first.is_visible()); p9.click('#kpbtn'); ok('explanations come back', p9.locator('.und').first.is_visible())
+        vis = lambda: (p9.locator('.und').first.is_visible(), p9.locator('.tw').first.is_visible()); ok('expanded sheet opens in the full version', vis() == (True, True))
+        p9.click('#kps'); ok('Short version hides the explanations and keeps the points', vis() == (False, True) and p9.get_attribute('#kps', 'aria-pressed') == 'true')
+        p9.reload(); go9('#ai-study-cardiology', '.hys'); ok('the short version is remembered in every sheet', vis() == (False, True)); p9.click('#kpf'); ok('Full version brings the explanations back', vis() == (True, True))
         qz = p9.evaluate("RQC_STUDY.map(d=>[d.s,d.z.length,d.z.every(q=>q[1].length===4&&new Set(q[1]).size===4&&q[2].length>5)])"); ok('every sheet has a quick check', all(a[1] >= 15 and a[2] for a in qz), qz)
         before = p9.evaluate('JSON.stringify(localStorage)'); go9('#ai-study-cardiac-surgery', '#hyq .qko'); p9.click('#qkgo'); nq = p9.evaluate("RQC_STUDY.find(d=>d.s==='cardiac-surgery').z.length")
         hd = lambda: p9.inner_text('#hyq .qkn'); qq = lambda: p9.inner_text('#hyq .qkq'); wq = None; back = []
